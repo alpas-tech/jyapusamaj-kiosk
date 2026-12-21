@@ -50,6 +50,7 @@ export function integrate() {
       }),
     }));
     const RECS = M('AUDIO_LICENSING.json', { licensedRecordings: [] }).licensedRecordings;
+    const VIDS = M('AUTHENTIC_VIDEO.json', { videos: [] }).videos;
     const entities = published.map(e => {
       const { _file, status, statusReason, version, ...rest } = e;
       return {
@@ -59,6 +60,8 @@ export function integrate() {
         voice: voiced(derived[e.id].narration.id),
         recordings: RECS.filter(r => r.entityIds.includes(e.id) && fs.existsSync(path.join(P.public, r.file))).map(r => ({ id: r.id, title: r.title, description: r.description, file: r.file,
           duration: r.duration, place: r.place, recorded: r.recorded, recordist: r.recordist, source: r.source, sourceUrl: r.sourceUrl, licence: r.licence, kind: r.kind })),
+        videos: VIDS.filter(v => v.entityIds.includes(e.id) && fs.existsSync(path.join(P.public, v.file))).map(v => ({ id: v.id, title: v.title, description: v.description, file: v.file, poster: v.poster,
+          duration: v.processing.duration, width: v.processing.width, height: v.processing.height, place: v.place, recorded: v.recorded, creator: v.creator, licence: v.licence, source: v.source, sourceUrl: v.sourceUrl })),
         photos: { hero: photo(PH.byEntity[e.id]?.hero), gallery: (PH.byEntity[e.id]?.gallery ?? []).map(photo).filter(Boolean),
           scenes: Object.values(PH.byEntity[e.id]?.scenes ?? {}).map(photo).filter(Boolean) },
         i18n: {
@@ -291,8 +294,8 @@ export function report() {
       ['Test on the actual 32" Rockchip kiosk', 'NOT DONE — only CPU-throttled desktop Chrome tested'],
       ['Commercial use of Nepal Bhasa audio', 'BLOCKED — mms-tts-new is CC BY-NC; replace for commercial deployment'],
       ['Photograph identification review', 'NOT DONE — production/PHOTO_REVIEW_QUEUE.md lists every doubt, non-Patan instance and review correction'],
-      ['Licensed recordings of Newar music / instruments', 'NOT AVAILABLE — Commons, Internet Archive and Openverse surveyed (manifests/MEDIA_SOURCE_REGISTRY.json); compatible items are only behind Freesound login (credentials needed) or need the rights holder\'s permission (Lahana radio, NC-licensed songs). Field recordings with the community would be the authentic replacement'],
-      ['Authentic video of festivals and dances', 'NOT AVAILABLE — no openly licensed Newar footage found; story films are original productions from licensed photographs'],
+      ['Licensed recordings of Newar music / instruments', 'PARTIAL — 2 Lalitpur music videos (dhime, bansuri) with sound; no recordings for the other instruments. Commons, Internet Archive and Openverse surveyed (manifests/MEDIA_SOURCE_REGISTRY.json); compatible items are only behind Freesound login (credentials needed) or need the rights holder\'s permission (Lahana radio, NC-licensed songs). Field recordings with the community would be the authentic replacement'],
+      ['Authentic video of festivals and dances', 'NOT AVAILABLE — only two openly licensed Newar music clips from Lalitpur were found (bundled on the dhime, bansuri and music topics); no festival or dance footage with a compatible licence'],
       ['Human Nepal Bhasa pronunciation recordings', 'NOT AVAILABLE — no Lingua Libre Nepal Bhasa recordings; vocabulary audio is synthetic and labelled'],
     ];
     // production metrics: every number computed from the manifests, none asserted

@@ -73,6 +73,30 @@
         "Nepal"
       ],
       "result": "Search endpoint returned HTTP 410 Gone; not used."
+    },
+    {
+      "source": "Wikimedia Commons categories 'Videos from Nepal', 'Videos from Wiki Loves Folklore 2025 in Nepal'",
+      "media": "video",
+      "queries": [
+        "category listing (paced)"
+      ],
+      "result": "2 Lalitpur Newar music clips bundled (CC BY-SA). Others not Newar/Patan or unsuitable."
+    },
+    {
+      "source": "Wellcome Collection catalogue API",
+      "media": "images",
+      "queries": [
+        "Nepal (images, PDM/CC0/CC BY)"
+      ],
+      "result": "2 bundled: C. C. Taylor photograph of Newar men (c. 1860, PDM); 19th-c. 'Patun temple' watercolour (PDM)."
+    },
+    {
+      "source": "Library of Congress (loc.gov)",
+      "media": "images",
+      "queries": [
+        "Patan Nepal"
+      ],
+      "result": "HTTP 403 to automated clients; not bypassed."
     }
   ],
   "researchOnly": [
@@ -153,6 +177,41 @@
       "medium": "audio",
       "licence": "CC BY 4.0",
       "reason": "Nepal tracks are from Pokhara, Muktinath, Braga, Timang and Ghorepani — not Newar or Kathmandu Valley; using them would substitute unrelated music for Newar tradition."
+    },
+    {
+      "title": "尼泊尔民众庆祝尤麻瑞·普什节 (Yomari Punhi procession, China News Service, 2025)",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%B0%BC%E6%B3%8A%E5%B0%94%E6%B0%91%E4%BC%97%E5%BA%86%E7%A5%9D%E5%B0%A4%E9%BA%BB%E7%91%9E%C2%B7%E6%99%AE%E4%BB%80%E8%8A%82.webm",
+      "medium": "video",
+      "licence": "CC BY 3.0",
+      "reason": "Burned-in Chinese captions, channel watermark and end card throughout; Kathmandu procession, not Patan. Cropping out captions would alter the footage."
+    },
+    {
+      "title": "Bhairab Dance – Newari Cultural Dance (Ranipauwa, Pokhara, 2016)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bhairab_Dance_-_Newari_Cultural_Dance.webm",
+      "medium": "video",
+      "licence": "CC BY-SA 4.0",
+      "reason": "Pokhara Newar community, not the Patan dances described in the kiosk; 2.5-hour recording. Candidate for a future 'Newar diaspora' note only."
+    },
+    {
+      "title": "Music Newari Culture (12 s, same event as the bundled bansuri clip)",
+      "url": "https://commons.wikimedia.org/wiki/File:Music_Newari_Culture.webm",
+      "medium": "video",
+      "licence": "CC BY-SA 4.0",
+      "reason": "Redundant with the longer clip from the same event."
+    },
+    {
+      "title": "Threshing rice by hand (Brian Dell, 2010)",
+      "url": "https://commons.wikimedia.org/wiki/File:Threshing_rice_by_hand_1920x1080.ogv",
+      "medium": "video",
+      "licence": "Public domain",
+      "reason": "Location within Nepal not recorded; cannot be identified as Jyapu/Kathmandu Valley farming."
+    },
+    {
+      "title": "AsanTol Kathmandu Nepal (360°)",
+      "url": "https://commons.wikimedia.org/wiki/File:AsanTol_Kathmandu_Nepal.webm",
+      "medium": "video",
+      "licence": "CC BY-SA 4.0",
+      "reason": "Kathmandu market street, no Lalitpur topic match."
     }
   ],
   "blockedOnCredentials": [

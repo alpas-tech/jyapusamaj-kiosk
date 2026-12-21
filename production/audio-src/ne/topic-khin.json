@@ -1,0 +1,18 @@
+{
+ "id": "topic-khin",
+ "hash": "ba9df3025530",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7799,
+ "text": "खिं बाजा, दाफा खिं वा लाला खिं। खिं दुवैतिर छाला भएको, पिपाजस्तो आकारको बाजा हो, जुन हत्केलाले बजाइन्छ। लाला खिंका रूपमा यो दाफा भक्ति भजनको मुख्य बाजा हो, र पाटनमा दाफा खिंलाई विशेष मूल्यवान् मानिन्छ।",
+ "seconds": 19.8,
+ "charsPerSec": 10.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

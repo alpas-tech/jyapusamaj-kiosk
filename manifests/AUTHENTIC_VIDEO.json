@@ -1,0 +1,107 @@
+{
+  "_note": "Licensed third-party footage, unedited apart from transcoding and audio level-matching. Story films are listed separately in VIDEO_MANIFEST.",
+  "videos": [
+    {
+      "id": "vid-cultural-program-lalitpur-2014",
+      "entityIds": [
+        "dhime-baja-groups",
+        "newar-music-tradition"
+      ],
+      "title": "Newar musicians at a cultural programme in Lalitpur",
+      "description": "Men in Dhaka topi play dhime drums, bansuri flutes and cymbals as they process through a Lalitpur street.",
+      "place": "Lalitpur (Patan)",
+      "recorded": "2014-02-20",
+      "creator": "Krish Dulal",
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Cultural Program in Lalitpur.ogv",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cultural_Program_in_Lalitpur.ogv",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cultural_Program_in_Lalitpur.ogv",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "permissions": {
+        "commercial": true,
+        "modification": true,
+        "redistribution": true,
+        "attributionRequired": true,
+        "shareAlike": true
+      },
+      "originalFile": "production/video-src/cultural-program-in-lalitpur.ogv",
+      "originalSha256": "ff110765b8595e7224d9861c7b20813c6fbc20bccd99a74ae9830ab1d08a32a8",
+      "downloaded": "2026-12-21",
+      "authenticity": "authentic-video",
+      "consent": "Adults performing in a public street procession; published openly by the videographer.",
+      "culturalContext": "Public cultural programme (not a closed rite); used on music topics only.",
+      "identificationEvidence": "Commons description: 'Newar people playing musical instruments during Cultural Program in Lalitpur.' Frames show dhime drums, bansuri flutes and cymbals.",
+      "curatedBy": "research agent (directive 3 video survey)",
+      "file": "media/video/vid-cultural-program-lalitpur-2014.mp4",
+      "poster": "media/video/vid-cultural-program-lalitpur-2014.jpg",
+      "bytes": 66928839,
+      "processing": {
+        "sha256": "ff110765b8595e7224d9861c7b20813c6fbc20bccd99a74ae9830ab1d08a32a8",
+        "duration": 114.98,
+        "width": 1280,
+        "height": 720,
+        "gainDb": -4.77,
+        "inputLUFS": -13.23,
+        "outputLUFS": -18.13,
+        "outputTP": -2.61,
+        "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+        "modifications": [
+          "transcoded to H.264/AAC",
+          "audio static gain -4.77 dB + −1.5 dBTP limiter"
+        ]
+      }
+    },
+    {
+      "id": "vid-bansuri-ensemble-lalitpur-2019",
+      "entityIds": [
+        "bansuri",
+        "newar-music-tradition"
+      ],
+      "title": "Bansuri ensemble with dhime, Lalitpur",
+      "description": "Women and men in Newar dress play bansuri flutes together, accompanied by dhime drums, at an indoor event in Lalitpur district.",
+      "place": "Lalitpur district",
+      "recorded": "2019-05-18",
+      "creator": "Janak Bhatta",
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Music Newari Culture1.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Music_Newari_Culture1.webm",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Music_Newari_Culture1.webm",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "permissions": {
+        "commercial": true,
+        "modification": true,
+        "redistribution": true,
+        "attributionRequired": true,
+        "shareAlike": true
+      },
+      "originalFile": "production/video-src/music-newari-culture1.webm",
+      "originalSha256": "fa9861e47d1760b8d134674bc42231679af3ed49728e3db1738dd1360927d616",
+      "downloaded": "2026-12-21",
+      "authenticity": "authentic-video",
+      "consent": "Adults performing at a public event; published openly by the videographer.",
+      "culturalContext": "Performance at a public event; used on music/instrument topics only.",
+      "identificationEvidence": "Commons description: 'Music performed by Newar people (Newari cultural dress) at Lalitpur district.' Frames show bansuri flutes and dhime drums.",
+      "curatedBy": "research agent (directive 3 video survey)",
+      "file": "media/video/vid-bansuri-ensemble-lalitpur-2019.mp4",
+      "poster": "media/video/vid-bansuri-ensemble-lalitpur-2019.jpg",
+      "bytes": 19827847,
+      "processing": {
+        "sha256": "fa9861e47d1760b8d134674bc42231679af3ed49728e3db1738dd1360927d616",
+        "duration": 33.63,
+        "width": 1920,
+        "height": 1080,
+        "gainDb": -9.19,
+        "inputLUFS": -8.81,
+        "outputLUFS": -18.01,
+        "outputTP": -8.17,
+        "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+        "modifications": [
+          "transcoded to H.264/AAC",
+          "audio static gain -9.19 dB + −1.5 dBTP limiter"
+        ]
+      }
+    }
+  ]
+}

@@ -6,6 +6,7 @@
     "reproduction-of-artwork": "Photograph of a painting/manuscript; credited as an artwork reproduction; never animated.",
     "museum-object-photograph": "Museum studio photograph of a historical object (CC0 open access); credited as such; never animated.",
     "authentic-field-recording": "Real recording made on location; level-matched only (processing recorded per file).",
+    "authentic-video": "Licensed footage of a real event; transcoded and level-matched only, never edited or retimed.",
     "synthetic-speech:*": "Text-to-speech narration; labelled \"synthetic voice\"; never presented as a human recording.",
     "original-synthetic-ambient": "Project-made ambient bed; labelled; not traditional music.",
     "original-production-from-licensed-photographs": "Story film assembled from the licensed photographs with synthetic narration; credits burned in.",
@@ -13,11 +14,12 @@
     "ai-generated-image": "None used."
   },
   "counts": {
-    "authentic-photograph": 389,
-    "reproduction-of-artwork": 14,
+    "authentic-photograph": 390,
+    "reproduction-of-artwork": 15,
     "museum-object-photograph": 9,
     "authentic-photograph-shown-with-depth-parallax (modified display, labelled)": 389,
     "authentic-field-recording": 1,
+    "authentic-video": 2,
     "synthetic-speech:en": 563,
     "synthetic-speech:ne": 136,
     "synthetic-speech:new": 156,
@@ -415,7 +417,8 @@
       "photo-newar-buddhism-2015-03-30-04-15-nepal-926-patan-lalitpur-golden-temple-1676",
       "photo-kumha-pyakhan-kumah-pyakhan-dance-754404",
       "photo-chatamari-meat-chatamari-9226e1",
-      "photo-tayo-necklace-tayo-circa-19th-century-ce-shah-period-nepal-v-a-mus-c0f902"
+      "photo-tayo-necklace-tayo-circa-19th-century-ce-shah-period-nepal-v-a-mus-c0f902",
+      "photo-newar-people-nepal-three-newar-men-selling-produce-seated-6ae7ed"
     ],
     "reproduction-of-artwork": [
       "photo-rana-period-hridaya-jail",
@@ -431,7 +434,8 @@
       "photo-newar-literature-manuscript-of-seventy-tales-of-the-parrot-written-in-newar",
       "photo-newar-buddhism-paubha-waumha-tara",
       "photo-chaitya-ushnishavijaya-within-a-chaitya-commemoratin-0c12ea",
-      "photo-kathmandu-valley-temple-banner-with-pilgrimage-sites-and-scen-fa0c89"
+      "photo-kathmandu-valley-temple-banner-with-pilgrimage-sites-and-scen-fa0c89",
+      "photo-history-of-lalitpur-nepal-patun-temple-watercolour-by-an-indian--907a21"
     ],
     "museum-object-photograph": [
       "photo-lost-wax-metal-casting-bodhisattva-avalokiteshvara-seated-with-hand-b7afa8",
@@ -837,6 +841,10 @@
     ],
     "authentic-field-recording": [
       "rec-patan-thunderstorm-2014"
+    ],
+    "authentic-video": [
+      "vid-cultural-program-lalitpur-2014",
+      "vid-bansuri-ensemble-lalitpur-2019"
     ],
     "synthetic-speech:en": [
       "en/story-2015-earthquake-and-recovery-1",

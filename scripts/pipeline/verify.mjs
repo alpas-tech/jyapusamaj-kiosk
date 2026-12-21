@@ -34,16 +34,21 @@ export function verify() {
     const k = readJSON(path.join(dist, 'data/knowledge.json'));
     // every asset referenced by the bundle must ship in dist
     const voiceRefs = v => Object.values(v ?? {}).flatMap(x => [x.audio, x.subtitles, x.timing]);
-    const photoRefs = p => p ? [p.small, p.large, p.master, p.depth] : [];
+    const photoRefs = p => p ? [p.small, p.large, p.master, p.depth, ...Object.values(p.webp ?? {})] : [];
     const refs = [
-      ...k.entities.flatMap(e => [e.illustration, ...voiceRefs(e.voice), ...[e.photos.hero, ...e.photos.gallery, ...e.photos.scenes].flatMap(photoRefs)]),
-      ...k.stories.flatMap(s => [s.bed?.file, ...Object.values(s.films ?? {}).map(f => f.file), ...s.scenes.flatMap(sc => [sc.image, ...voiceRefs(sc.voice), ...photoRefs(sc.photo)])]),
+      ...k.entities.flatMap(e => [e.illustration, ...voiceRefs(e.voice), ...(e.recordings ?? []).map(r => r.file), ...(e.videos ?? []).flatMap(v => [v.file, v.poster]), ...[e.photos.hero, ...e.photos.gallery, ...e.photos.scenes].flatMap(photoRefs)]),
+      ...k.stories.flatMap(s => [s.bed?.file, ...Object.values(s.films ?? {}).flatMap(f => [f.file, f.subtitles]), ...s.scenes.flatMap(sc => [sc.image, ...voiceRefs(sc.voice), ...photoRefs(sc.photo)])]),
       ...k.vocab.map(v => v.voice?.audio),
     ].filter(Boolean).map(r => r.replace(/^\//, ''));
     // every photograph must carry provenance; no clip may be labelled with the wrong language
     for (const e of k.entities) for (const p of [e.photos.hero, ...e.photos.gallery]) if (p && (!p.licence || !p.sourceUrl || !p.credit)) result.failures.push(`photo without provenance: ${p.id}`);
     for (const e of k.entities) for (const [l, v] of Object.entries(e.voice ?? {})) if (!v.audio.includes(`/narration/${l}/`)) result.failures.push(`voice language mismatch: ${e.id} ${l}`);
     result.missingFiles = refs.filter(r => !fs.existsSync(path.join(dist, r)));
+    // A git-based host (Netlify) builds from the repository, so a referenced asset that is not tracked would 404 there
+    // even though it exists on this machine. Reported separately: it does not affect the offline kiosk package.
+    try { const tracked = new Set(execSync('git ls-files -z public', { cwd: ROOT, maxBuffer: 1 << 28 }).toString().split('\0'));
+      result.untrackedAssets = [...new Set(refs)].filter(r => !tracked.has(`public/${r}`)); if (result.untrackedAssets.length) console.log(`  ! ${result.untrackedAssets.length} referenced assets are not in git (web deployments would miss them), e.g. ${result.untrackedAssets.slice(0, 3).join(', ')}`);
+    } catch { /* not a git checkout */ }
     if (!fs.existsSync(path.join(dist, 'sw.js'))) result.failures.push('service worker missing');
 
     const chrome = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(f => fs.existsSync(f));

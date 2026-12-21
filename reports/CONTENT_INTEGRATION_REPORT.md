@@ -12,13 +12,14 @@ Every published entity is generated into category listings, a topic screen, sear
 | Severity | Count |
 |---|---|
 | error | 0 |
-| warn | 50 |
-| info | 240 |
+| warn | 51 |
+| info | 239 |
 
 | Severity | Kind | Item | Detail |
 |---|---|---|---|
 | warn | missing-subtitles | sakimila-punhi | ne narration not yet aligned |
 | warn | missing-subtitles | licchavi-period | ne narration not yet aligned |
+| warn | missing-subtitles | nepal-sambat-era | ne narration not yet aligned |
 | warn | narration-rate | ne/story-araniko-1 | speaking rate 16.93 chars/s outside bounds: words probably dropped; regenerate with tools/narrate.py ne |
 | warn | narration-rate | ne/story-araniko-4 | speaking rate 16.13 chars/s outside bounds: words probably dropped; regenerate with tools/narrate.py ne |
 | warn | narration-rate | ne/topic-2015-earthquake-and-recovery | speaking rate 20.85 chars/s outside bounds: words probably dropped; regenerate with tools/narrate.py ne |
@@ -68,7 +69,7 @@ Every published entity is generated into category listings, a topic screen, sear
 | warn | narration-rate | ne/topic-takha | speaking rate 18.82 chars/s outside bounds: words probably dropped; regenerate with tools/narrate.py ne |
 | warn | narration-rate | ne/topic-tiki-jhya-window | speaking rate 19.9 chars/s outside bounds: words probably dropped; regenerate with tools/narrate.py ne |
 
-<details><summary>Informational findings (240)</summary>
+<details><summary>Informational findings (239)</summary>
 
 | Kind | Item | Detail |
 |---|---|---|
@@ -193,7 +194,6 @@ Every published entity is generated into category listings, a topic screen, sear
 | missing-translation | licchavi-period | no Nepali / Nepal Bhasa title found in sources |
 | ne-narration-pending | malla-period | Nepali narration not generated yet |
 | missing-translation | malla-period | no Nepali / Nepal Bhasa title found in sources |
-| ne-narration-pending | nepal-sambat-era | Nepali narration not generated yet |
 | ne-narration-pending | newar-people | Nepali narration not generated yet |
 | ne-narration-pending | rana-period | Nepali narration not generated yet |
 | missing-translation | rana-period | no Nepali / Nepal Bhasa title found in sources |

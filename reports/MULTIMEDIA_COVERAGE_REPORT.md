@@ -4,9 +4,9 @@ Generated 2026-12-21. All figures are measured from the built bundle and manifes
 
 | Asset type | Count | Provenance / method |
 |---|---|---|
-| Licensed photographs | 402 | Wikimedia Commons; CC BY 2.0 ×34, CC BY-SA 4.0 ×217, CC BY-SA 2.0 ×9, CC BY-SA 3.0 ×97, CC BY 3.0 ×3, CC0 ×20, Public domain ×18, CC BY 4.0 ×4. Registry: manifests/MEDIA_PROVENANCE.json |
+| Licensed images | 414 | Wikimedia Commons + AIC/CMA open access (CC0); CC BY 2.0 ×34, CC BY-SA 4.0 ×216, CC BY-SA 2.0 ×9, CC BY-SA 3.0 ×97, CC BY 3.0 ×3, CC0 ×20, Public domain ×18, CC BY 4.0 ×4, CC0 1.0 (public-domain work, AIC open access) ×9, CC0 1.0 (CMA open access) ×2, Public Domain Mark 1.0 ×2. Registry: manifests/MEDIA_PROVENANCE.json |
 | Topics with a hero photograph | 153/190 | Others show a labelled generated reconstruction |
-| Depth maps (living photographs) | 390 | Depth-Anything-V2-Small; animation labelled in UI |
+| Depth maps (living photographs) | 389 | Depth-Anything-V2-Small; animation labelled in UI |
 | Narration clips (English) | 563 | Kokoro-82M, 147 min |
 | Narration clips (Nepali, draft translation) | 136 | ngo-nepali-tts-v1, 37 min |
 | Narration clips (Nepal Bhasa, sourced text, unverified) | 156 | facebook/mms-tts-new (CC BY-NC), 9 min |
@@ -15,7 +15,7 @@ Generated 2026-12-21. All figures are measured from the built bundle and manifes
 | Low-confidence alignments (review) | 156 | Flagged for listening |
 | Story films (1080p H.264) | new 0, ne 0, en 86 | tools/film.py; only when every scene has narration in that language |
 | Ambient beds | 4 | Original synthetic, labelled; manifests/AUDIO_LICENSING.json |
-| Licensed recordings (music/soundscape) | 0 | Used only in their own cultural context |
+| Licensed recordings (music/soundscape) | 1 | Used only in their own cultural context |
 | Narrator characters | 8 | Original 2.5D vector rig with viseme lip sync (content/characters/) |
 | Topic illustrations (SVG reconstructions) | 197 | Generated artistic reconstruction, labelled |
 

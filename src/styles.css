@@ -67,6 +67,10 @@ button { font: inherit; cursor: pointer; color: inherit; }
 .ln-synthetic { border-style: dashed; }
 .ln-authentic { border-style: solid; border-color: var(--gold); }
 .recordings { margin-top: 1.25rem; }
+.videos { margin-top: 1.25rem; }
+.video-clip { margin: .6rem 0 0; display: grid; gap: .45rem; }
+.video-clip video { width: 100%; height: auto; background: #000; border-radius: 6px; }
+.video-clip figcaption { display: grid; gap: .35rem; font-size: .95rem; }
 .recording { display: grid; gap: .45rem; margin-top: .6rem; }
 .recording .btn-listen { justify-content: flex-start; text-align: left; }
 .recording-desc { margin: 0; font-size: .95rem; opacity: .85; }

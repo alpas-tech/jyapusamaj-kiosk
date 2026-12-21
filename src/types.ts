@@ -9,6 +9,8 @@ export interface Photo {
 }
 export interface Recording { id: string; title: string; description: string; file: string; duration: number; place: string; recorded: string | null;
   recordist: string; source: string; sourceUrl: string; licence: string; kind: 'field-recording' | 'music' }
+export interface VideoClip { id: string; title: string; description: string; file: string; poster: string; duration: number; width: number; height: number;
+  place: string; recorded: string | null; creator: string; licence: string; source: string; sourceUrl: string }
 export interface Category { id: string; order: number; title: L10n; blurb: string; icon: string; count: number; subcategories: string[];
   i18n?: { ne: { title: string; blurb: string } | null; neSubcategories?: Record<string, string> } }
 export interface Entity {
@@ -29,6 +31,7 @@ export interface Entity {
   voice: Voices;
   photos: { hero: Photo | null; gallery: Photo[]; scenes: Photo[] };
   recordings: Recording[];
+  videos: VideoClip[];
   i18n: { ne: { title: string; summary: string; status: string } | null; new: { title: string; lead: string | null; article: string; status: string } | null };
   quiz: { q: string; options: string[]; answer: number; explain: string }[]; formats: string[]; version: number;
 }

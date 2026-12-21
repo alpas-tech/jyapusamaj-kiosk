@@ -1,0 +1,18 @@
+{
+ "id": "topic-ghya-chaku",
+ "hash": "643e79af8f44",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7769,
+ "text": "घ्यू चाकु। चाकु उखुको सख्खर उमालेर सयौँ पटक तानेर बनाइने चम्किलो गुलियो हो। माघको पहिलो दिन घ्यू चाकु सँल्हु मा घ्यूसँग खाइने यसले कडा जाडोको अन्त्यमा शरीर तताउँछ भन्ने विश्वास गरिन्छ। योमरीभित्र पनि चाकु भरिन्छ।",
+ "seconds": 20.04,
+ "charsPerSec": 10.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, ReactNode } from 'react';
-import type { Photo, Voice, Lang, Recording } from '../types';
+import type { Photo, Voice, Lang, Recording, VideoClip } from '../types';
 import { url, useT, useLang, LANG_NAME, HTML_LANG, type Txt } from '../data';
 
 // ---------------------------------------------------------------- icons (no emoji / glyph fonts)
@@ -201,4 +201,17 @@ function RecordingRow({ r }: { r: Recording }) {
       <span className="credit">{r.place}{r.recorded && <> · {r.recorded.slice(0, 4)}</>} · {r.recordist} · {r.licence.replace(/ \(.*$/, '')} · {r.source.split(' — ')[0]}</span>
     </div>
   );
+}
+
+// ---------------------------------------------------------------- authentic video footage (licensed, unedited)
+export function Videos({ list }: { list: VideoClip[] }) {
+  const t = useT();
+  if (!list?.length) return null;
+  return <section className="videos"><h3>{t('authenticFootage')}</h3>{list.map(v => (
+    <figure key={v.id} className="video-clip">
+      <video src={url(v.file)} poster={url(v.poster)} controls playsInline preload="none" style={{ aspectRatio: `${v.width} / ${v.height}` }} />
+      <figcaption><span lang="en">{v.description}</span>
+        <div className="narr-meta"><span className="langnote ln-authentic">{t('authenticVideo')}</span></div>
+        <span className="credit">{v.place}{v.recorded && <> · {v.recorded.slice(0, 4)}</>} · {v.creator} · {v.licence} · {v.source}</span></figcaption>
+    </figure>))}</section>;
 }

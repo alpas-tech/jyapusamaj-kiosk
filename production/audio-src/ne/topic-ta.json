@@ -1,0 +1,18 @@
+{
+ "id": "topic-ta",
+ "hash": "f3aff63ee1b2",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7694,
+ "text": "ताः, झ्याली। ताः डोरीले जोडिएको सानो झ्यालीको जोडी हो। यसले दाफा भजन र गुंला सङ्गीतमा ताल मिलाउँछ, र साना ताःले पवित्र चर्या नृत्यका गीतमा साथ दिन्छन्।",
+ "seconds": 12.76,
+ "charsPerSec": 11.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

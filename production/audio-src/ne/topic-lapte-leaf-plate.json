@@ -1,0 +1,18 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "2e8859ed2e04",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7419,
+ "text": "लप्टे, पातको टपरी। लप्टे सालका पातहरू गाँसेर बनाइएको पातको टपरी हो, जसमा नेवार भोज पस्किन्छ। परम्परागत भोजको नाम लप्टे भ्वय् यसैबाट रहेको हो। यो प्लास्टिकरहित र कुहिएर मल बन्ने भाँडो हो।",
+ "seconds": 20.44,
+ "charsPerSec": 9.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

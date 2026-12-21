@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-21",
-  "count": 412,
+  "count": 414,
   "qualityNotes": {
     "lowResolution": [
       "photo-mha-puja-mhapuja-mandala",
@@ -28395,6 +28395,138 @@
       "downloaded": "2026-12-21",
       "modifications": [
         "museum open-access image",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG",
+        "WebP derivatives (same pixels)"
+      ]
+    },
+    {
+      "id": "photo-newar-people-nepal-three-newar-men-selling-produce-seated-6ae7ed",
+      "entityId": "newar-people",
+      "role": "gallery",
+      "scene": null,
+      "kind": "photograph",
+      "caption": "Three Newar men seated with produce, baskets and a water jar, photographed by Clarence Comyn Taylor about 1860. Wellcome Collection.",
+      "width": 1600,
+      "height": 1147,
+      "files": {
+        "master": {
+          "path": "media/photos/newar-people/nepal-three-newar-men-selling-produce-seated-6ae7ed-master.jpg",
+          "bytes": 725933,
+          "sha256": "5b149dddaadd8bbd923198e4c4fba1eccf51a1486d1222a6f562631a552f7da9"
+        },
+        "large": {
+          "path": "media/photos/newar-people/nepal-three-newar-men-selling-produce-seated-6ae7ed-large.jpg",
+          "bytes": 485135,
+          "sha256": "e0ecaa73023bfb514064fc65667faaf1eeaf35f4a2100e42b3a7263486c53cc6"
+        },
+        "small": {
+          "path": "media/photos/newar-people/nepal-three-newar-men-selling-produce-seated-6ae7ed-small.jpg",
+          "bytes": 97662,
+          "sha256": "f045dbcf3d13bb312381ea38ef3ff3532b2b1cf49e95aea47e773a4b5ab7c99b"
+        },
+        "masterWebp": {
+          "path": "media/photos/newar-people/nepal-three-newar-men-selling-produce-seated-6ae7ed-master.webp",
+          "bytes": 470050,
+          "sha256": "7454753e5d5da1f1e4806ca42551ac4c4dcaa1c9b515b1b769b606386e8e0507"
+        },
+        "largeWebp": {
+          "path": "media/photos/newar-people/nepal-three-newar-men-selling-produce-seated-6ae7ed-large.webp",
+          "bytes": 377196,
+          "sha256": "cb5c7f3a19a1931778bb8e1d36ec7650614712fe66931d632ce7d732584101da"
+        },
+        "smallWebp": {
+          "path": "media/photos/newar-people/nepal-three-newar-men-selling-produce-seated-6ae7ed-small.webp",
+          "bytes": 78072,
+          "sha256": "b7a33b25cd0789ed18ba10e68f80b8f845c9edd6c995f8ed76cd75aee1d45fdf"
+        }
+      },
+      "depth": null,
+      "checks": {
+        "dhash": "864353570f27078e",
+        "sharpness": 844.3,
+        "meanLuma": 145.8,
+        "clippedDark": 0,
+        "clippedLight": 0,
+        "lowResolution": false,
+        "soft": false,
+        "sameFileAs": []
+      },
+      "source": "Wellcome Collection",
+      "sourceUrl": "https://wellcomecollection.org/works/hmhkv27m",
+      "originalUrl": "https://iiif.wellcomecollection.org/image/V0037689/full/1920,/0/default.jpg",
+      "creator": "Taylor, Clarence Comyn (1830–1879)",
+      "licence": "Public Domain Mark 1.0",
+      "licenceFamily": "PDM 1.0",
+      "downloaded": "2026-12-21",
+      "modifications": [
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG",
+        "WebP derivatives (same pixels)"
+      ]
+    },
+    {
+      "id": "photo-history-of-lalitpur-nepal-patun-temple-watercolour-by-an-indian--907a21",
+      "entityId": "history-of-lalitpur",
+      "role": "gallery",
+      "scene": null,
+      "kind": "artwork",
+      "caption": "A temple in Patan: 19th-century watercolour labelled ‘Patun temple’ in English and Devanagari, by an unidentified painter. Wellcome Collection.",
+      "width": 1253,
+      "height": 1600,
+      "files": {
+        "master": {
+          "path": "media/photos/history-of-lalitpur/nepal-patun-temple-watercolour-by-an-indian--907a21-master.jpg",
+          "bytes": 1231997,
+          "sha256": "87a68a17f1a0d27708168b9732b348b5e4d3727655e98ee11a2742f54a005ee2"
+        },
+        "large": {
+          "path": "media/photos/history-of-lalitpur/nepal-patun-temple-watercolour-by-an-indian--907a21-large.jpg",
+          "bytes": 718208,
+          "sha256": "af78bee22fdab9bfe3ee6c86452453e8a34e68352f5b9203c8637c53c10315fd"
+        },
+        "small": {
+          "path": "media/photos/history-of-lalitpur/nepal-patun-temple-watercolour-by-an-indian--907a21-small.jpg",
+          "bytes": 119364,
+          "sha256": "08dc0b17bb746603ebb6e3eac5d37e40a007a44b734bc9fb7d8db2773d042ef7"
+        },
+        "masterWebp": {
+          "path": "media/photos/history-of-lalitpur/nepal-patun-temple-watercolour-by-an-indian--907a21-master.webp",
+          "bytes": 968696,
+          "sha256": "5d0ea4b061a9a96a21d240aa5e60f327a29cedbe1a61519e10e53aa50fdf9e10"
+        },
+        "largeWebp": {
+          "path": "media/photos/history-of-lalitpur/nepal-patun-temple-watercolour-by-an-indian--907a21-large.webp",
+          "bytes": 645608,
+          "sha256": "17b815fb2a88506b3e25869f45724bdd96f85fa41f3ec6b26966a73645f2a814"
+        },
+        "smallWebp": {
+          "path": "media/photos/history-of-lalitpur/nepal-patun-temple-watercolour-by-an-indian--907a21-small.webp",
+          "bytes": 104176,
+          "sha256": "491253de7032924caa84ad967e51b42b186ba196905a64c1f3f25f093d1aea28"
+        }
+      },
+      "depth": null,
+      "checks": {
+        "dhash": "acccce9e9e1f75f6",
+        "sharpness": 3540.5,
+        "meanLuma": 162.9,
+        "clippedDark": 0.0001,
+        "clippedLight": 0,
+        "lowResolution": false,
+        "soft": false,
+        "sameFileAs": []
+      },
+      "source": "Wellcome Collection",
+      "sourceUrl": "https://wellcomecollection.org/works/gau52f8f",
+      "originalUrl": "https://iiif.wellcomecollection.org/image/V0045807/full/1920,/0/default.jpg",
+      "creator": null,
+      "licence": "Public Domain Mark 1.0",
+      "licenceFamily": "PDM 1.0",
+      "downloaded": "2026-12-21",
+      "modifications": [
         "resized",
         "metadata stripped",
         "re-encoded JPEG",

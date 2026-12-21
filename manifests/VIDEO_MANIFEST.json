@@ -1,7 +1,66 @@
 {
   "generated": "2026-12-21",
-  "_note": "Story films are original productions assembled from the licensed photographs listed in IMAGE_MANIFEST, with synthetic narration and labelled depth-parallax motion. No third-party video footage is bundled: none with a compatible licence was found (see MEDIA_SOURCE_REGISTRY.rejected / researchOnly).",
-  "authenticFootage": [],
+  "_note": "authenticFootage: licensed third-party video, unedited apart from transcoding and audio level-matching. films: original story productions assembled from the licensed photographs in IMAGE_MANIFEST, with synthetic narration and labelled depth-parallax motion.",
+  "authenticFootage": [
+    {
+      "id": "vid-cultural-program-lalitpur-2014",
+      "entityIds": [
+        "dhime-baja-groups",
+        "newar-music-tradition"
+      ],
+      "file": "media/video/vid-cultural-program-lalitpur-2014.mp4",
+      "poster": "media/video/vid-cultural-program-lalitpur-2014.jpg",
+      "bytes": 66928839,
+      "sha256": "ff110765b8595e7224d9861c7b20813c6fbc20bccd99a74ae9830ab1d08a32a8",
+      "duration": 114.98,
+      "width": 1280,
+      "height": 720,
+      "gainDb": -4.77,
+      "inputLUFS": -13.23,
+      "outputLUFS": -18.13,
+      "outputTP": -2.61,
+      "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+      "modifications": [
+        "transcoded to H.264/AAC",
+        "audio static gain -4.77 dB + −1.5 dBTP limiter"
+      ],
+      "creator": "Krish Dulal",
+      "licence": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cultural_Program_in_Lalitpur.ogv",
+      "originalFile": "production/video-src/cultural-program-in-lalitpur.ogv",
+      "originalSha256": "ff110765b8595e7224d9861c7b20813c6fbc20bccd99a74ae9830ab1d08a32a8",
+      "authenticity": "authentic-video"
+    },
+    {
+      "id": "vid-bansuri-ensemble-lalitpur-2019",
+      "entityIds": [
+        "bansuri",
+        "newar-music-tradition"
+      ],
+      "file": "media/video/vid-bansuri-ensemble-lalitpur-2019.mp4",
+      "poster": "media/video/vid-bansuri-ensemble-lalitpur-2019.jpg",
+      "bytes": 19827847,
+      "sha256": "fa9861e47d1760b8d134674bc42231679af3ed49728e3db1738dd1360927d616",
+      "duration": 33.63,
+      "width": 1920,
+      "height": 1080,
+      "gainDb": -9.19,
+      "inputLUFS": -8.81,
+      "outputLUFS": -18.01,
+      "outputTP": -8.17,
+      "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+      "modifications": [
+        "transcoded to H.264/AAC",
+        "audio static gain -9.19 dB + −1.5 dBTP limiter"
+      ],
+      "creator": "Janak Bhatta",
+      "licence": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Music_Newari_Culture1.webm",
+      "originalFile": "production/video-src/music-newari-culture1.webm",
+      "originalSha256": "fa9861e47d1760b8d134674bc42231679af3ed49728e3db1738dd1360927d616",
+      "authenticity": "authentic-video"
+    }
+  ],
   "films": [
     {
       "id": "story-2015-earthquake-and-recovery",

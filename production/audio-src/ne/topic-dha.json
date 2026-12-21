@@ -1,0 +1,18 @@
+{
+ "id": "topic-dha",
+ "hash": "c4a465d40e16",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7427,
+ "text": "धाः बाजा। धाः दुवैतिर छाला भएको बाजा हो, जुन धिमेभन्दा अलि सानो हुन्छ र काँधमाथिबाट पेटीमा झुण्ड्याइन्छ। यो पवित्र गुंला महिनाको बौद्ध जुलुसको सङ्गीत गुंला बाजाको मुख्य बाजा हो।",
+ "seconds": 16.84,
+ "charsPerSec": 10.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

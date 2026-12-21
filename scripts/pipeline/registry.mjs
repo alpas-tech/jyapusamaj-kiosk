@@ -42,6 +42,7 @@ export function registry() {
     const storyM = M('STORY_MANIFEST.json', { stories: [] });
     const refs = readJSON(path.join(P.staging, 'media-references.json'), { searches: [], researchOnly: [], rejected: [], blockedOnCredentials: [] });
     const K = readJSON(path.join(P.public, 'data/knowledge.json'));
+    const AV = M('AUTHENTIC_VIDEO.json', { videos: [] }).videos;
     const today = new Date().toISOString().slice(0, 10);
 
     // ---------------- images
@@ -81,8 +82,8 @@ export function registry() {
       }
     }
     writeJSON(path.join(P.manifests, 'VIDEO_MANIFEST.json'), { generated: today,
-      _note: 'Story films are original productions assembled from the licensed photographs listed in IMAGE_MANIFEST, with synthetic narration and labelled depth-parallax motion. No third-party video footage is bundled: none with a compatible licence was found (see MEDIA_SOURCE_REGISTRY.rejected / researchOnly).',
-      authenticFootage: [], films, totals: Object.fromEntries(['new', 'ne', 'en'].map(l => [l, { films: films.filter(x => x.lang === l).length, minutes: +(films.filter(x => x.lang === l).reduce((s, x) => s + x.duration, 0) / 60).toFixed(1), bytes: films.filter(x => x.lang === l).reduce((s, x) => s + (x.bytes ?? 0), 0) }])) });
+      _note: 'authenticFootage: licensed third-party video, unedited apart from transcoding and audio level-matching. films: original story productions assembled from the licensed photographs in IMAGE_MANIFEST, with synthetic narration and labelled depth-parallax motion.',
+      authenticFootage: AV.map(v => ({ id: v.id, entityIds: v.entityIds, file: v.file, poster: v.poster, bytes: v.bytes, ...v.processing, creator: v.creator, licence: v.licence, sourceUrl: v.sourceUrl, originalFile: v.originalFile, originalSha256: v.originalSha256, authenticity: v.authenticity })), films, totals: Object.fromEntries(['new', 'ne', 'en'].map(l => [l, { films: films.filter(x => x.lang === l).length, minutes: +(films.filter(x => x.lang === l).reduce((s, x) => s + x.duration, 0) / 60).toFixed(1), bytes: films.filter(x => x.lang === l).reduce((s, x) => s + (x.bytes ?? 0), 0) }])) });
 
     // ---------------- audio
     const low = new Set((subs.lowConfidence ?? []).map(x => `${x.lang}/${x.id}`));
@@ -103,6 +104,7 @@ export function registry() {
     const addL = (l, kind, id) => { const L = licenceInfo(l); (lic[L.family] ??= { ...L, labels: new Set(), assets: { image: [], audio: [], model: [] } }); lic[L.family].labels.add(l); lic[L.family].assets[kind].push(id); };
     images.forEach(i => addL(i.licence, 'image', i.id));
     audio.fieldRecordings.forEach(r => addL(r.licence, 'audio', r.id));
+    AV.forEach(v => addL(v.licence, 'audio', v.id)); // video with soundtrack
     audio.beds.forEach(b => addL(b.licence, 'audio', b.id));
     const engines = {};
     for (const c of narr.clips) (engines[`${c.engine}|${c.modelLicence}`] ??= []).push(`${c.lang}/${c.id}`);
@@ -125,6 +127,7 @@ export function registry() {
     images.forEach(i => addC(i.kind === 'artwork' ? 'reproduction-of-artwork' : i.kind === 'object' ? 'museum-object-photograph' : 'authentic-photograph', i.id));
     images.filter(i => i.depth).forEach(i => addC('authentic-photograph-shown-with-depth-parallax (modified display, labelled)', i.id));
     audio.fieldRecordings.forEach(r => addC('authentic-field-recording', r.id));
+    AV.forEach(v => addC('authentic-video', v.id));
     audio.narration.forEach(n => addC(`synthetic-speech:${n.lang}`, `${n.lang}/${n.id}`));
     audio.beds.forEach(b => addC('original-synthetic-ambient', b.id));
     films.forEach(f => addC('original-production-from-licensed-photographs', `${f.lang}/${f.id}`));
@@ -136,6 +139,7 @@ export function registry() {
         'reproduction-of-artwork': 'Photograph of a painting/manuscript; credited as an artwork reproduction; never animated.',
         'museum-object-photograph': 'Museum studio photograph of a historical object (CC0 open access); credited as such; never animated.',
         'authentic-field-recording': 'Real recording made on location; level-matched only (processing recorded per file).',
+        'authentic-video': 'Licensed footage of a real event; transcoded and level-matched only, never edited or retimed.',
         'synthetic-speech:*': 'Text-to-speech narration; labelled "synthetic voice"; never presented as a human recording.',
         'original-synthetic-ambient': 'Project-made ambient bed; labelled; not traditional music.',
         'original-production-from-licensed-photographs': 'Story film assembled from the licensed photographs with synthetic narration; credits burned in.',
@@ -161,22 +165,22 @@ export function registry() {
         narration: Object.fromEntries(['new', 'ne', 'en'].map(l => [l, voice[l] ? 'synthetic' : 'missing'])),
         subtitles: Object.fromEntries(['new', 'ne', 'en'].map(l => [l, voice[l]?.subtitles ? 'aligned' : voice[l] ? 'not-aligned' : 'missing'])),
         story: st ? (Object.keys(filmBy[st.id] ?? {}).length ? `film:${Object.keys(filmBy[st.id]).join(',')}` : 'interactive-only') : 'none',
-        audio: (e.recordings ?? []).length ? 'authentic-field-recording' : 'none',
-        video: 'none (no licensed footage)',
+        audio: (e.recordings ?? []).length ? 'authentic-field-recording' : (e.videos ?? []).length ? 'authentic (video soundtrack)' : 'none',
+        video: (e.videos ?? []).length ? 'authentic' : 'none (no licensed footage)',
       };
       const required = ['photo', 'narration', 'subtitles', ...(NEEDS[e.category] ?? [])];
       const missing = [];
       if (!['authentic'].includes(have.photo)) missing.push(`photo (${have.photo})`);
       for (const n of NEEDS[e.category] ?? []) {
-        if (n === 'video') missing.push('authentic video');
-        if (n === 'instrument-recording' || n === 'music-recording') missing.push(`${n.replace('-', ' ')} (none licensed)`);
+        if (n === 'video' && !(e.videos ?? []).length) missing.push('authentic video');
+        if ((n === 'instrument-recording' || n === 'music-recording') && !(e.videos ?? []).length) missing.push(`${n.replace('-', ' ')} (none licensed)`);
         if (n === 'human-pronunciation') missing.push('human Nepal Bhasa pronunciation (synthetic only)');
         if (n === 'manuscript-or-inscription-image' && !photosAll.length) missing.push('manuscript/inscription image');
       }
       return {
         id: e.id, category: e.category, title: e.title.en, route: `#/topic/${e.id}`,
         sources: e.sources, hero: pb.hero ?? null, gallery: pb.gallery ?? [], sceneImages: pb.scenes ?? {}, recordings: (e.recordings ?? []).map(r => r.id),
-        illustration: e.illustration, narration: voice, story: st ? { id: st.id, route: st.route, films: filmBy[st.id] ?? {} } : null,
+        videos: (e.videos ?? []).map(v => v.id), illustration: e.illustration, narration: voice, story: st ? { id: st.id, route: st.route, films: filmBy[st.id] ?? {} } : null,
         gaps: (gapBy[e.id] ?? []).map(g => g.reason), coverage: have, required, missing,
       };
     });
@@ -189,7 +193,7 @@ export function registry() {
     for (const t of topics) { const c = (byCat[t.category] ??= { topics: 0, authenticPhoto: 0, gapDocumented: 0, narrationNew: 0, narrationNe: 0, narrationEn: 0, film: 0, authenticAudio: 0, authenticVideo: 0 });
       c.topics++; if (t.coverage.photo === 'authentic') c.authenticPhoto++; if (t.coverage.photo === 'gap-documented') c.gapDocumented++;
       if (t.narration.new) c.narrationNew++; if (t.narration.ne) c.narrationNe++; if (t.narration.en) c.narrationEn++; if (t.coverage.story.startsWith('film')) c.film++;
-      if (t.recordings.length) c.authenticAudio++; }
+      if (t.recordings.length || t.videos.length) c.authenticAudio++; if (t.videos.length) c.authenticVideo++; }
     const report = {
       generated: today, topics: topics.length,
       totals: {
@@ -198,14 +202,14 @@ export function registry() {
         narration: { new: count(t => t.narration.new), ne: count(t => t.narration.ne), en: count(t => t.narration.en) },
         subtitlesAligned: { new: count(t => t.coverage.subtitles.new === 'aligned'), ne: count(t => t.coverage.subtitles.ne === 'aligned'), en: count(t => t.coverage.subtitles.en === 'aligned') },
         storiesWithFilm: { new: films.filter(f => f.lang === 'new').length, ne: films.filter(f => f.lang === 'ne').length, en: films.filter(f => f.lang === 'en').length },
-        authenticAudio: count(t => t.recordings.length), authenticVideo: 0, humanPronunciation: 0, instrumentRecordings: 0,
+        authenticAudio: count(t => t.recordings.length || t.videos.length), authenticVideo: count(t => t.videos.length), humanPronunciation: 0, instrumentRecordings: count(t => t.category === 'instruments' && t.videos.length),
         images: images.length, lowResolutionImages: qualityNotes.lowResolution.length, softImages: qualityNotes.soft.length, sameFileReuseGroups: qualityNotes.sameFileReuse.length,
       },
       byCategory: byCat,
       requirementStatus: [
         { requirement: 'Authentic photograph per topic', status: `${count(t => t.coverage.photo === 'authentic')}/${topics.length}`, complete: count(t => t.coverage.photo === 'authentic') === topics.length },
-        { requirement: 'Authentic video (festivals, dances)', status: 'none licensed; story films are original productions from photographs', complete: false },
-        { requirement: 'Instrument / music recordings', status: 'none licensed (Commons, Internet Archive, Openverse surveyed; Freesound blocked on credentials)', complete: false },
+        { requirement: 'Authentic video (festivals, dances, music)', status: `${AV.length} licensed clip(s) on ${count(t => t.videos.length)} topics; festival and dance footage: none licensed`, complete: false },
+        { requirement: 'Instrument / music recordings', status: `${count(t => ['instruments', 'music'].includes(t.category) && t.videos.length)} of ${count(t => ['instruments', 'music'].includes(t.category))} music/instrument topics have authentic footage with sound`, complete: false },
         { requirement: 'Human Nepal Bhasa pronunciation', status: 'none available (no Lingua Libre "new" category); synthetic MMS voice only, labelled', complete: false },
         { requirement: 'Authentic soundscape', status: `${audio.fieldRecordings.length} field recording(s)`, complete: false },
         { requirement: 'Narration in all three languages', status: `new ${count(t => t.narration.new)}, ne ${count(t => t.narration.ne)}, en ${count(t => t.narration.en)} of ${topics.length}`, complete: count(t => t.narration.new && t.narration.ne && t.narration.en) === topics.length },
@@ -223,6 +227,8 @@ export function registry() {
         { id: 'aic', name: 'Art Institute of Chicago', access: 'Public API api.artic.edu + IIIF; only is_public_domain works', terms: 'https://www.artic.edu/open-access/open-access-images', images: srcCount['Art Institute of Chicago'] ?? 0 },
         { id: 'cma', name: 'Cleveland Museum of Art', access: 'Open Access API (cc0=1)', terms: 'https://www.clevelandart.org/open-access', images: srcCount['Cleveland Museum of Art'] ?? 0 },
         { id: 'internet-archive', name: 'Internet Archive (radio aporee ::: maps collection)', access: 'advancedsearch + metadata API; direct download of the original file', terms: 'https://archive.org/about/terms.php', audio: audio.fieldRecordings.length },
+        { id: 'wellcome', name: 'Wellcome Collection', access: 'Catalogue API + IIIF; PDM / CC0 / CC BY only', terms: 'https://wellcomecollection.org/pages/terms-and-conditions', images: srcCount['Wellcome Collection'] ?? 0 },
+        { id: 'commons-video', name: 'Wikimedia Commons (video)', access: 'category listing + imageinfo; original file download', terms: 'https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia', videos: AV.length },
         { id: 'project', name: 'Project-generated', access: 'local generators (TTS models, tools/ambient.py, scripts/lib/illustrate.mjs, tools/film.py)', narration: narr.clips.length, beds: audio.beds.length, illustrations: assets.assets.length, films: films.length },
       ],
       layout: {
@@ -233,6 +239,6 @@ export function registry() {
       searches: refs.searches, researchOnly: refs.researchOnly, rejected: refs.rejected, blockedOnCredentials: refs.blockedOnCredentials });
 
     console.log(`  images ${images.length} (low-res ${qualityNotes.lowResolution.length}, soft ${qualityNotes.soft.length}, reuse groups ${qualityNotes.sameFileReuse.length}); films ${films.length}; narration ${narr.clips.length}; field recordings ${audio.fieldRecordings.length}`);
-    console.log(`  coverage: authentic photo ${report.totals.authenticPhoto}/${topics.length}; video 0; instrument audio 0; human pronunciation 0`);
+    console.log(`  coverage: authentic photo ${report.totals.authenticPhoto}/${topics.length}; authentic video ${report.totals.authenticVideo} topics; instrument footage ${report.totals.instrumentRecordings}; human pronunciation ${report.totals.humanPronunciation}`);
   });
 }

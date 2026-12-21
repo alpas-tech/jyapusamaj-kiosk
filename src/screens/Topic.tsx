@@ -3,7 +3,7 @@ import { url } from '../data';
 import { useData, useT, useTitle, useLang, useText, LANG_NAME } from '../data';
 import { href } from '../router';
 import { Illustration, ProcessSteps, TopicCard, VerifyBadge, Empty } from '../components/ui';
-import { LivingPhoto, Picture, Credit, LangNote, Tx, Icon, Narration, Recordings } from '../components/media';
+import { LivingPhoto, Picture, Credit, LangNote, Tx, Icon, Narration, Recordings, Videos } from '../components/media';
 import type { Entity, Photo } from '../types';
 
 const TABS = ['overview', 'history', 'practice', 'terms', 'related', 'sources'] as const;
@@ -71,6 +71,7 @@ export function TopicScreen({ id, tab: tabParam }: { id: string; tab?: string })
           </div>
           {photos.length > 1 && <section className="gallery"><h3>{t('gallery')}</h3><div className="gallery-grid">
             {photos.map(p => <figure key={p.id}><Picture p={p} sizes="(min-width: 1400px) 260px, 40vw" /><figcaption>{p.caption}<Credit p={p} /></figcaption></figure>)}</div></section>}
+          <Videos list={e.videos} />
           <Recordings list={e.recordings} />
           <Illustration e={e} />
         </aside>

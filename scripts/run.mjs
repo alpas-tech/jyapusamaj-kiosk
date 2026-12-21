@@ -28,6 +28,7 @@ const STAGES = {
   'audio:master': prod.audioMaster,
   'subtitles:align': prod.subtitles,
   'audio:beds': prod.beds,
+  'video:process': prod.videos,
   'content:integrate': publish.integrate,
   'media:registry': registry.registry,
   'content:index': publish.index,
@@ -37,7 +38,7 @@ const STAGES = {
 };
 const ORDER = ['research:discover', 'research:ingest', 'research:validate', 'knowledge:build', 'knowledge:relationships',
   'content:generate', 'stories:generate', 'quizzes:generate', 'content:localize', 'assets:generate',
-  'voice:jobs', 'photos:register', 'audio:master', 'subtitles:align', 'audio:beds', 'content:integrate', 'media:registry', 'content:index', 'content:audit', 'production:verify', 'coverage:report'];
+  'voice:jobs', 'photos:register', 'audio:master', 'subtitles:align', 'audio:beds', 'video:process', 'content:integrate', 'media:registry', 'content:index', 'content:audit', 'production:verify', 'coverage:report'];
 
 const name = process.argv[2];
 try {

@@ -73,7 +73,7 @@
       "obligation": "Credit creator + licence on screen (Credit line) and in the About screen; adapted derivatives (resized, WebP, depth parallax, film frames) are distributed under the same licence.",
       "counts": {
         "images": 216,
-        "audio": 0
+        "audio": 1
       },
       "assets": {
         "image": [
@@ -294,7 +294,9 @@
           "photo-chatamari-meat-chatamari-9226e1",
           "photo-tayo-necklace-tayo-circa-19th-century-ce-shah-period-nepal-v-a-mus-c0f902"
         ],
-        "audio": [],
+        "audio": [
+          "vid-bansuri-ensemble-lalitpur-2019"
+        ],
         "model": []
       }
     },
@@ -344,7 +346,7 @@
       "obligation": "Credit creator + licence on screen (Credit line) and in the About screen; adapted derivatives (resized, WebP, depth parallax, film frames) are distributed under the same licence.",
       "counts": {
         "images": 97,
-        "audio": 0
+        "audio": 1
       },
       "assets": {
         "image": [
@@ -446,7 +448,9 @@
           "photo-janku-ceremony-celebration-of-janko-and-upanayana-44",
           "photo-kumha-pyakhan-kumah-pyakhan-dance-754404"
         ],
-        "audio": [],
+        "audio": [
+          "vid-cultural-program-lalitpur-2014"
+        ],
         "model": []
       }
     },
@@ -603,6 +607,7 @@
     {
       "family": "PDM 1.0",
       "labels": [
+        "Public Domain Mark 1.0",
         "Public Domain Mark 1.0 (as published by the recordist on radio aporee ::: maps)"
       ],
       "commercial": true,
@@ -613,11 +618,14 @@
       "engine": null,
       "obligation": null,
       "counts": {
-        "images": 0,
+        "images": 2,
         "audio": 1
       },
       "assets": {
-        "image": [],
+        "image": [
+          "photo-newar-people-nepal-three-newar-men-selling-produce-seated-6ae7ed",
+          "photo-history-of-lalitpur-nepal-patun-temple-watercolour-by-an-indian--907a21"
+        ],
         "audio": [
           "rec-patan-thunderstorm-2014"
         ],

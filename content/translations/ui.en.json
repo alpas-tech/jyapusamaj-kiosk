@@ -110,5 +110,7 @@
   "museumObject": "Museum object photograph",
   "museumObjectShort": "Museum object",
   "fieldRecordings": "Field recordings",
-  "authenticRecording": "Authentic field recording (not synthetic)"
+  "authenticRecording": "Authentic field recording (not synthetic)",
+  "authenticFootage": "Video",
+  "authenticVideo": "Authentic video recording (not generated)"
 }

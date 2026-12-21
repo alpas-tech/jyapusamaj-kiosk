@@ -207,6 +207,41 @@ export function subtitles() {
 export const BED_BY_CATEGORY = { festivals: 'dawn', dances: 'dawn', music: 'dawn', food: 'warm', clothing: 'warm', 'jyapu-community': 'warm',
   'community-institutions': 'warm', folklore: 'legend', history: 'legend', spirituality: 'legend', rituals: 'legend', 'heritage-sites': 'legend',
   'cultural-preservation': 'legend', craftsmanship: 'workshop', architecture: 'workshop', arts: 'workshop', agriculture: 'workshop', language: 'warm', scripts: 'warm', instruments: 'dawn' };
+// ---------------------------------------------------------------- authentic video (licensed footage)
+// Original files stay untouched in production/video-src (re-downloadable: originalUrl + sha256). The kiosk copy is
+// H.264 High@4.1 (Rockchip hardware decode), ≤1080p, CRF 23 / ≤4.5 Mb/s, AAC 128k with the soundtrack level-matched
+// to −18 LUFS by static gain into a −1.5 dBTP limiter — no edits, no cuts, no added music. Poster frame at 30 %.
+export function videos() {
+  return stage('video:process', async () => {
+    const out = path.join(P.media, 'video'); fs.mkdirSync(out, { recursive: true });
+    const list = [];
+    for (const r of fs.readdirSync(P.staging).filter(f => /^video-.*\.json$/.test(f)).flatMap(f => readJSON(path.join(P.staging, f)))) {
+      const src = path.join(ROOT, r.originalFile); const mp4 = path.join(out, `${r.id}.mp4`); const poster = path.join(out, `${r.id}.jpg`);
+      if (!fs.existsSync(src) && !fs.existsSync(mp4)) { console.log(`  ✗ ${r.id}: original missing (download ${r.originalUrl})`); continue; }
+      let processing = readJSON(path.join(out, `${r.id}.json`), null);
+      if (!fs.existsSync(mp4) || processing?.sha256 !== r.originalSha256) {
+        const sha = createHash('sha256').update(fs.readFileSync(src)).digest('hex');
+        if (sha !== r.originalSha256) { console.log(`  ✗ ${r.id}: checksum mismatch`); continue; }
+        const m0 = await measure(src); const gain = +(-18 - +m0.input_i).toFixed(2);
+        await run('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', src, '-map', '0:v:0', '-map', '0:a:0', '-vf', "scale='min(1920,iw)':-2", '-c:v', 'libx264', '-profile:v', 'high', '-level', '4.1', '-pix_fmt', 'yuv420p',
+          '-crf', '23', '-maxrate', '4500k', '-bufsize', '9M', '-af', `volume=${gain}dB,alimiter=limit=${(10 ** (-1.5 / 20)).toFixed(4)}:attack=5:release=80:level=false`, '-c:a', 'aac', '-b:a', '128k', '-ar', '48000',
+          '-movflags', '+faststart', mp4 + '.part.mp4']);
+        fs.renameSync(mp4 + '.part.mp4', mp4);
+        const { stdout } = await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration:stream=width,height', '-of', 'json', mp4]);
+        const pr = JSON.parse(stdout); const dur = +pr.format.duration; const vs = pr.streams.find(x => x.width);
+        await run('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-ss', String(dur * 0.3), '-i', mp4, '-frames:v', '1', '-vf', 'scale=1280:-2', '-q:v', '4', poster]);
+        const m1 = await measure(mp4);
+        processing = { sha256: sha, duration: +dur.toFixed(2), width: vs.width, height: vs.height, gainDb: gain, inputLUFS: +m0.input_i, outputLUFS: +m1.input_i, outputTP: +m1.input_tp,
+          codec: 'H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s', modifications: ['transcoded to H.264/AAC', `audio static gain ${gain} dB + −1.5 dBTP limiter`, ...(vs.width < 1920 ? [] : [])] };
+        writeJSON(path.join(out, `${r.id}.json`), processing);
+      }
+      list.push({ ...r, file: pubUrl(mp4), poster: pubUrl(poster), bytes: fs.statSync(mp4).size, processing });
+    }
+    writeJSON(path.join(P.manifests, 'AUTHENTIC_VIDEO.json'), { _note: 'Licensed third-party footage, unedited apart from transcoding and audio level-matching. Story films are listed separately in VIDEO_MANIFEST.', videos: list });
+    console.log(`  ${list.length} authentic video clip(s)`);
+  });
+}
+
 export function beds() {
   return stage('audio:beds', async () => {
     const src = path.join(SRC, 'beds'); const out = path.join(P.media, 'beds'); fs.mkdirSync(out, { recursive: true });

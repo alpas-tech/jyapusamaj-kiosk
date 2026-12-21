@@ -1,0 +1,18 @@
+{
+ "id": "topic-naykhin",
+ "hash": "d1f2e64b5565",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7568,
+ "text": "नायखिं बाजा। नायखिं, नाय खिं, खड्गी, नाय, समुदायसँग जोडिएको, दुवैतिर छाला भएको बेलनाकार बाजा हो। यसको घेरामा लट्ठीले र छालामा हत्केलाले बजाइन्छ, र यो चाडपर्व, देवपूजा र मलामीको जुलुसमा बजाइन्छ।",
+ "seconds": 17.64,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}
