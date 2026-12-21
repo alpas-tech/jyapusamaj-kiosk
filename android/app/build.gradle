@@ -1,0 +1,94 @@
+plugins {
+    id 'com.android.application'
+}
+
+// The web shell comes from ../dist (built by `npm run build`). Override with -PwebDist=/path/to/other/dist.
+def webDist = file(project.findProperty('webDist') ?: "$rootDir/../dist")
+def publicFonts = file("$rootDir/../public/fonts")
+
+// Release signing is optional. keystore.properties is gitignored; see docs/ANDROID_KIOSK_PROVISIONING.md.
+def ksFile = rootProject.file('keystore.properties')
+def ks = new Properties()
+if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
+
+android {
+    namespace 'org.jyapusamaj.newa.kiosk'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'org.jyapusamaj.newa.kiosk'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+        resourceConfigurations += ['en', 'ne']
+    }
+    signingConfigs {
+        if (ksFile.exists()) {
+            release {
+                storeFile rootProject.file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksFile.exists()) signingConfig signingConfigs.release
+        }
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint {
+        abortOnError true
+        checkReleaseBuilds false
+        // targetSdk 34 is deliberate: this is a sideloaded kiosk for Android 8-14, not a Play Store app.
+        disable 'ExpiredTargetSdkVersion', 'OldTargetApi', 'GradleDependency', 'AndroidGradlePluginVersion'
+    }
+    testOptions { unitTests.returnDefaultValues = false }
+}
+
+abstract class SyncWebShell extends DefaultTask {
+    @Internal File webDist
+    @InputFiles @PathSensitive(PathSensitivity.RELATIVE) abstract ConfigurableFileCollection getShellFiles()
+    @InputFiles @PathSensitive(PathSensitivity.RELATIVE) abstract ConfigurableFileCollection getFontFiles()
+    @OutputDirectory abstract DirectoryProperty getOutputDir()
+    @javax.inject.Inject abstract FileSystemOperations getFs()
+
+    @TaskAction void run() {
+        if (!new File(webDist, 'index.html').exists())
+            throw new GradleException("No web build at $webDist. Run `npm run build` first, or pass -PwebDist=<dir>.")
+        fs.sync { spec ->
+            spec.from(shellFiles.asFileTree) { into 'www' }
+            spec.from(fontFiles.asFileTree) { into 'www/fonts' }
+            spec.into(outputDir)
+            spec.duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+        }
+    }
+}
+
+// Shell, data, fonts, SVG artwork and small photo derivatives only. Films, narration and large photos are delivered as a
+// signed content package. sw.js is left out: the app answers every request itself.
+def syncShell = tasks.register('syncWebShell', SyncWebShell) {
+    it.webDist = webDist
+    shellFiles.from(fileTree(webDist) {
+        include 'index.html', 'assets/**', 'brand/**', 'data/**', 'fonts/**', 'media/map/**', 'media/illustrations/**', 'media/photos/**/*-small.webp'
+        exclude '**/.*'
+    })
+    fontFiles.from(fileTree(publicFonts) { include '*.ttf', 'OFL.txt' })
+}
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        variant.sources.assets.addGeneratedSourceDirectory(syncShell) { it.outputDir }
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20180813'
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Kiosk" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/museum_black</item>
+        <item name="android:colorPrimary">@color/heritage_red</item>
+        <item name="android:colorAccent">@color/antique_gold</item>
+        <item name="android:statusBarColor">@color/museum_black</item>
+        <item name="android:navigationBarColor">@color/museum_black</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

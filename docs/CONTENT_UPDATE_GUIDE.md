@@ -1,0 +1,77 @@
+# Content update guide
+
+Films, narration, photographs and texts reach the kiosk as a signed folder on a USB drive or from a computer. The app itself does not change.
+
+## On the computer: build a package
+
+Needs Node.js 20 and the private key `android/keys/content-signing.private.pem`.
+
+```sh
+npm run build                                   # makes dist/
+node scripts/content-package.mjs build          # makes build/content-package/newa-content-<date>/
+node scripts/content-package.mjs verify build/content-package/newa-content-<date>
+```
+
+The full package has about 6,200 files and 2.7 GB. Building takes seconds, because media files are hard-linked instead of copied when they are on the same disk. Test the result in a browser before you package it.
+
+| Option of `build` | Meaning |
+|---|---|
+| `--version 2027.01.10` | Name of the version. Default: today's date |
+| `--out /Volumes/USB` | Write directly to the USB drive |
+| `--since <older package or its manifest.json>` | Leave out files the kiosk already has. Much smaller, but it works **only** on a kiosk that has that older version. Check it with `verify … --partial` |
+| `--min-app 2` | Refuse installation on apps with a lower `versionCode` |
+| `--dist DIR`, `--key FILE` | Other web build, other private key |
+
+Keep the `manifest.json` of each version you deliver. You need it for `--since`.
+
+## On the USB drive
+
+```
+USB drive
+└── newa-content-2027.01.10
+    ├── manifest.json
+    ├── manifest.sig
+    └── objects/
+```
+
+- FAT32 is the safest format. Folder at the top level, not inside another one and not zipped.
+- Eject the drive properly. Then you can check the copy with `verify /Volumes/USB/newa-content-…`
+
+## On the kiosk
+
+1. Plug in the drive.
+2. Hold the top-left corner for 5 seconds, enter the PIN, open **Content**.
+3. Press **Install** next to the version and confirm. Do not unplug the drive while it copies.
+4. Wait for "Version … is installed", then press **Close staff area**.
+5. Watch the exhibition start. Open one film and one narration.
+
+The old version keeps running until everything is checked. Files that did not change are not copied again. If it is interrupted, start again: it continues where it stopped.
+
+From a computer instead of a drive: step 4 of [ANDROID_KIOSK_PROVISIONING.md](ANDROID_KIOSK_PROVISIONING.md).
+
+## Go back
+
+- **By itself:** a new version is on trial until the page has reported three signs of life. If it does not start three times, the previous version returns after about 2 minutes. This does not detect wrong texts or a missing film, so look at the exhibition yourself.
+- **By hand:** Content → **Go back to previous version**. The kiosk keeps the current and the previous version.
+
+## Messages
+
+| Message | Meaning |
+|---|---|
+| Not signed by the project, or it was changed | Built with another key, or `manifest.json` was edited. Build it again |
+| The package is incomplete | Copy interrupted, or a `--since` package on a kiosk without the older version |
+| A file is damaged or was changed | Copy it again, perhaps to another drive |
+| Needs a newer version of the app | Update the APK first |
+| Not enough free storage | Content → **Free unused space**. A full package needs its full size once more only where files changed |
+
+## Signing key
+
+- `node scripts/content-package.mjs keygen` creates the pair. It refuses to overwrite an existing key. For this project the key already exists.
+- Never commit, mail or copy the private key to a kiosk. Keep an offline backup. The public key is part of the source code.
+- **Change the key:** move the old private key away and run `keygen`. The new public key is added below the old one, so both are trusted. Build and install a new APK on all kiosks. Then remove the old block from `content_signing_public.pem` in the next release. If the old key was stolen, remove it at once.
+
+## What was tested
+
+- The full package was built and verified on a Mac.
+- On emulators, packages of 95 to 506 MB were installed from a virtual USB drive and from a computer, including damaged, forged and incomplete ones, and rollback.
+- **Not tested:** the full 2.7 GB package on a kiosk, and real USB drives. Measure the time of the first full installation on site.
