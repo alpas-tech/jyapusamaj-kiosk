@@ -23,7 +23,7 @@ export function integrate() {
       const wp = k => { const w = r.files[k].replace(/\.jpg$/, '.webp'); return fs.existsSync(path.join(P.public, w)) ? w : null; };
       const webp = wp('master') && wp('large') && wp('small') ? { master: wp('master'), large: wp('large'), small: wp('small') } : null;
       return { id: r.id, small: r.files.small, large: r.files.large, master: r.files.master, webp, depth: r.depth, w: r.width, h: r.height,
-        caption: r.caption, location: r.location, creator: r.creator, licence: r.licence, licenceUrl: r.licenceUrl, sourceUrl: r.sourceUrl,
+        caption: r.caption, captionNe: T('ne', 'long.json')?.captions?.[r.id] ?? null, location: r.location, creator: r.creator, licence: r.licence, licenceUrl: r.licenceUrl, sourceUrl: r.sourceUrl,
         credit: `${r.creator ?? 'Unknown creator'} · ${r.licence} · ${r.source ?? 'Wikimedia Commons'}`, source: r.source ?? 'Wikimedia Commons', kind: r.kind ?? 'photograph' }; };
     const narr = new Map(M('NARRATION_MANIFEST.json', { clips: [] }).clips.map(c => [`${c.lang}/${c.id}`, c]));
     const voiced = id => Object.fromEntries(['new', 'ne', 'en'].map(l => { const c = narr.get(`${l}/${id}`); if (!c) return [l, null];
@@ -31,7 +31,7 @@ export function integrate() {
       return [l, { audio: c.file, subtitles: timed ? `${base}.vtt` : null, timing: timed ? `${base}.timing.json` : null, duration: c.duration, label: c.label, voice: c.voice?.character ?? null }]; })
       .filter(([, v]) => v));
     const T = (lang, f) => { const p = path.join(P.content, 'translations', lang, f); return fs.existsSync(p) ? readJSON(p) : null; };
-    const neS = T('ne', 'stories.json'), neE = T('ne', 'entities.json'), neQ = T('ne', 'quizzes.json'), neC = T('ne', 'categories.json'), neSub = T('ne', 'subcategories.json'), nwE0 = T('new', 'entities.json');
+    const neS = T('ne', 'stories.json'), neE = T('ne', 'entities.json'), neQ = T('ne', 'quizzes.json'), neC = T('ne', 'categories.json'), neSub = T('ne', 'subcategories.json'), neL = T('ne', 'long.json'), nwE0 = T('new', 'entities.json');
     // Only exact / alias article matches may stand as a topic's Nepal Bhasa title; 'broader'/'partial' matches are reviewer references.
     const nwE = nwE0 && { ...nwE0, items: Object.fromEntries(Object.entries(nwE0.items).filter(([, v]) => ['exact', 'alias'].includes(v.match))) };
 
@@ -65,7 +65,7 @@ export function integrate() {
         photos: { hero: photo(PH.byEntity[e.id]?.hero), gallery: (PH.byEntity[e.id]?.gallery ?? []).map(photo).filter(Boolean),
           scenes: Object.values(PH.byEntity[e.id]?.scenes ?? {}).map(photo).filter(Boolean) },
         i18n: {
-          ne: neE?.items?.[e.id] ? { title: neE.items[e.id].title, summary: neE.items[e.id].summary, status: neE._meta.status } : null,
+          ne: neE?.items?.[e.id] ? { title: neE.items[e.id].title, summary: neE.items[e.id].summary, status: neE._meta.status, long: neL?.topics?.[e.id] ?? null } : null,
           new: nwE?.items?.[e.id] ? { title: nwE.items[e.id].title, lead: nwE.items[e.id].lead ?? null, article: nwE.items[e.id].article, status: nwE._meta?.status ?? 'sourced-unverified' } : null,
         },
         storyId: stories.find(s => s.entityId === e.id)?.id ?? null,
@@ -76,12 +76,12 @@ export function integrate() {
       };
     });
     const usedSources = new Set(entities.flatMap(e => [...e.sources, ...e.timeline.flatMap(t => t.sources)]));
-    const timeline = readJSON(path.join(P.content, 'timelines/master-timeline.json')).events.filter(ev => pubIds.has(ev.entityId)).map(({ status, ...ev }) => ev);
+    const timeline = readJSON(path.join(P.content, 'timelines/master-timeline.json')).events.filter(ev => pubIds.has(ev.entityId)).map(({ status, ...ev }) => ({ ...ev, ne: neL?.timeline?.[ev.label] ? { label: neL.timeline[ev.label], date: neL.dates?.[ev.date] ?? ev.date } : null }));
     const quiz = readJSON(path.join(P.content, 'quizzes/quiz-bank.json')).questions.filter(q => pubIds.has(q.entityId))
       .map(q => ({ ...q, i18n: { ne: neQ?.items?.[q.id] && neQ.items[q.id].options.length === q.options.length ? neQ.items[q.id] : null } }));
     // Nepal Bhasa term pronunciations (MMS, unverified) keyed exactly as voice:jobs names them.
     const termAudio = t => { if (!t.term) return null; const c = narr.get(`new/${termId(t.term)}`); return c ? { audio: c.file, duration: c.duration, label: c.label } : null; };
-    const vocab = readJSON(path.join(P.content, 'translations/nepal-bhasa-terms.json')).terms.filter(t => pubIds.has(t.entityId)).map(t => ({ ...t, voice: termAudio(t) }));
+    const vocab = readJSON(path.join(P.content, 'translations/nepal-bhasa-terms.json')).terms.filter(t => pubIds.has(t.entityId)).map(t => ({ ...t, meaningNe: neL?.vocab?.[t.meaning] ?? null, voice: termAudio(t) }));
     const categories = cats.map(c => ({ ...c, i18n: { ne: neC?.items?.[c.id] ?? null, neSubcategories: neSub?.items ?? {} }, count: entities.filter(e => e.category === c.id).length,
       subcategories: [...new Set(entities.filter(e => e.category === c.id).map(e => e.subcategory))] })).filter(c => c.count > 0);
     const bundle = {
@@ -95,7 +95,7 @@ export function integrate() {
     writeJSON(path.join(P.data, 'ui.json'), { en: readJSON(path.join(P.content, 'translations/ui.en.json')), ne: readJSON(path.join(P.content, 'translations/ui.ne.json')),
       new: Object.fromEntries(Object.entries(nwUI).filter(([k, v]) => !k.startsWith('_') && v?.text).map(([k, v]) => [k, v.text])) });
 
-    const routes = ['#/', '#/timeline', '#/quiz', '#/search', '#/language', '#/connections', '#/about',
+    const routes = ['#/', ...['explore', 'stories', 'watch', 'photos', 'listen', 'timeline', 'calendar', 'map', 'architecture', 'music', 'food', 'clothing', 'language', 'script', 'play', 'play/memory', 'play/puzzle', 'play/order', 'play/match', 'quiz', 'guides', 'connections', 'search', 'about', 'credits', 'credits/photos'].map(r => `#/${r}`),
       ...categories.map(c => `#/category/${c.id}`), ...entities.map(e => `#/topic/${e.id}`), ...stories.map(s => `#/story/${s.id}`)];
     writeJSON(path.join(P.manifests, 'PUBLICATION_MANIFEST.json'), {
       published: entities.length, heldBack: all.length - entities.length, routes: routes.length,

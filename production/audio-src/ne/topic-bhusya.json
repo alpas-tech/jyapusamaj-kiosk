@@ -1,0 +1,18 @@
+{
+ "id": "topic-bhusya",
+ "hash": "d1c11ae38da5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7366,
+ "text": "भूस्याः झ्याली। भूस्याः धातुका ठूला झ्यालीको जोडी हो, जसले धिमे र धाः बाजा समूहका लागि तालको चक्र मिलाउँछ। काठमाडौँमा यसका दुई प्लेट जानीजानी असमान बनाइन्छन् र फरक फरक तरिकाले समातिन्छन्।",
+ "seconds": 16.68,
+ "charsPerSec": 11.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,28 @@
+{
+ "attribution": "Map data © OpenStreetMap contributors, ODbL 1.0",
+ "retrieved": "2026-12-21",
+ "maps": {
+  "patan": {
+   "file": "media/map/patan.webp",
+   "bbox": {
+    "s": 27.665,
+    "w": 85.3095,
+    "n": 27.681,
+    "e": 85.3365
+   },
+   "width": 3200,
+   "height": 2141
+  },
+  "valley": {
+   "file": "media/map/valley.webp",
+   "bbox": {
+    "s": 27.6,
+    "w": 85.235,
+    "n": 27.738,
+    "e": 85.46
+   },
+   "width": 3200,
+   "height": 2216
+  }
+ }
+}

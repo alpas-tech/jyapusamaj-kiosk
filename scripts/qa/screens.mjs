@@ -1,44 +1,35 @@
 #!/usr/bin/env node
-// QA screenshots of the built kiosk (dist/) at the kiosk's native 1920×1080.
-//   node scripts/qa/screens.mjs [route ...] [--lang new|ne|en] [--quality high|balanced|low] [--cpu 4] [--wait 2500]
-// Writes reports/screens/<name>.png. With --cpu N, Chrome's CPU is throttled N× (approximates the Rockchip SoC).
-import fs from 'node:fs';
-import path from 'node:path';
-import http from 'node:http';
-
+// Screenshots and layout checks of the built kiosk (dist/) at its native 1920x1080, several pages at a time.
+//   node scripts/qa/screens.mjs [route ...] [--lang new|ne|en] [--quality high|balanced|low] [--size 1920x1080] [--wait 1800] [--scale 1.3] [--contrast]
+// Writes reports/screens/<name>.jpg and reports/qa/screens-<lang>.json. Checks: console errors, broken images, text cut off or
+// outside the screen, and touch targets under 48 CSS px.
+import fs from 'node:fs'; import path from 'node:path'; import puppeteer from 'puppeteer-core'; import { serve, chromePath } from './serve.mjs';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..');
-const args = process.argv.slice(2); const flag = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args.splice(i, 2)[1] : d; };
-const lang = flag('--lang', 'new'), quality = flag('--quality', 'high'), cpu = +flag('--cpu', 1), wait = +flag('--wait', 2500);
-const routes = args.length ? args : ['attract', '', 'topic/krishna-mandir', 'category/architecture', 'quiz', 'characters'];
-const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.m4a': 'audio/mp4', '.mp4': 'video/mp4', '.vtt': 'text/vtt', '.ttf': 'font/ttf', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.png': 'image/png' };
-const dist = path.join(ROOT, 'dist'); const out = path.join(ROOT, 'reports/screens'); fs.mkdirSync(out, { recursive: true });
-const srv = await new Promise(res => { const s = http.createServer((req, rsp) => {
-  let f = path.join(dist, decodeURIComponent(req.url.split('?')[0])); if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
-  if (!fs.existsSync(f)) { rsp.writeHead(404); return rsp.end(); }
-  rsp.writeHead(200, { 'content-type': TYPES[path.extname(f)] ?? 'application/octet-stream' }); fs.createReadStream(f).pipe(rsp);
-}).listen(0, () => res(s)); });
-const base = `http://127.0.0.1:${srv.address().port}/`;
-const chrome = ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(f => fs.existsSync(f));
-const { default: puppeteer } = await import('puppeteer-core');
-const browser = await puppeteer.launch({ executablePath: chrome, headless: 'new', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio', '--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist'] });
-const report = [];
-for (const r of routes) {
-  const page = await browser.newPage(); await page.setViewport({ width: 1920, height: 1080 });
-  const errors = []; page.on('console', m => m.type() === 'error' && errors.push(m.text())); page.on('pageerror', e => errors.push(String(e)));
-  if (cpu > 1) { const c = await page.createCDPSession(); await c.send('Emulation.setCPUThrottlingRate', { rate: cpu }); }
-  const t0 = Date.now();
-  await page.goto(`${base}?quality=${quality}#/`, { waitUntil: 'networkidle0' });
-  if (r !== 'attract') {
-    await page.click(`.begin-${lang}`).catch(() => {});
-    if (r) await page.evaluate(h => { location.hash = '#/' + h; }, r);
-  }
-  await new Promise(z => setTimeout(z, wait));
-  const name = `${(r || 'home').replace(/\//g, '_')}-${lang}-${quality}${cpu > 1 ? `-cpu${cpu}` : ''}`;
-  await page.screenshot({ path: path.join(out, `${name}.png`) });
-  const fps = await page.evaluate(() => new Promise(res => { let n = 0; const t = performance.now(); const f = () => { n++; if (performance.now() - t < 1000) requestAnimationFrame(f); else res(n); }; requestAnimationFrame(f); }));
-  report.push({ route: r, name, ms: Date.now() - t0, fps, errors });
-  console.log(`${name}: ${fps} fps${errors.length ? `, ${errors.length} console errors: ${errors[0].slice(0, 160)}` : ''}`);
-  await page.close();
+const args = process.argv.slice(2); const flag = (n, d) => { const i = args.indexOf(n); return i >= 0 ? args.splice(i, 2)[1] : d; }; const bool = n => { const i = args.indexOf(n); return i >= 0 && !!args.splice(i, 1); };
+const lang = flag('--lang', 'new'), quality = flag('--quality', 'balanced'), wait = +flag('--wait', 1800), [w, h] = flag('--size', '1920x1080').split('x').map(Number), scale = flag('--scale', ''), contrast = bool('--contrast');
+export const ALL = ['attract', 'welcome', '', 'explore', 'category/festivals', 'category/food', 'topic/dhime', 'topic/haku-patasi/steps', 'topic/krishna-mandir/anatomy', 'topic/yomari-punhi/words', 'topic/mataya/related', 'topic/history-of-lalitpur/history', 'topic/kachila', 'topic/dhime/sources', 'story/story-yomari-punhi', 'stories', 'watch', 'watch/story-rice-cultivation', 'photos', 'listen', 'timeline', 'calendar/10', 'calendar/2', 'map/patan', 'map/valley', 'architecture', 'music', 'music/mwali', 'food', 'food/yomari', 'clothing', 'clothing/haku-patasi', 'language', 'script', 'play', 'play/memory', 'play/puzzle', 'play/order', 'play/match', 'quiz', 'guides', 'guides/grandmother', 'connections/dhime', 'search', 'about', 'credits', 'credits/photos', 'credits/sources', 'nowhere'];
+const routes = args.length ? args : ALL; const out = path.join(ROOT, 'reports/screens'); fs.mkdirSync(out, { recursive: true }); fs.mkdirSync(path.join(ROOT, 'reports/qa'), { recursive: true });
+const srv = await serve(path.join(ROOT, 'dist')); const br = await puppeteer.launch({ executablePath: chromePath(), headless: 'new', args: ['--autoplay-policy=no-user-gesture-required', '--mute-audio', '--use-angle=metal', '--enable-webgl', '--ignore-gpu-blocklist'] });
+const report = []; const queue = [...routes];
+async function one(r) {
+  const ctx = await br.createBrowserContext(); const pg = await ctx.newPage(); if (scale || contrast) await pg.evaluateOnNewDocument((s, c) => { window.NewaKiosk = { getConfig: () => JSON.stringify({ accessibility: { textScale: s || 1, highContrast: c } }), setVolume() {}, heartbeat() {}, logError() {}, requestAdmin() {}, sessionReset() {} }; }, +scale, contrast); await pg.setViewport({ width: w, height: h }); const errors = []; pg.on('console', m => m.type() === 'error' && errors.push(m.text().slice(0, 200))); pg.on('pageerror', e => errors.push(String(e).slice(0, 200))); pg.on('response', x => x.status() >= 400 && errors.push(`${x.status()} ${x.url()}`));
+  const special = r === 'attract' || r === 'welcome';
+  await pg.goto(`${srv.url}?quality=${quality}#/${special ? '' : r || 'explore'}`, { waitUntil: 'domcontentloaded' }); await pg.waitForSelector('.shell, .attract', { timeout: 15000 });
+  if (r === 'welcome') { await pg.click('.attract'); await pg.waitForSelector('.cwindow'); }
+  if (!special) { const btn = `.lang-switch [lang="${lang}"]`; if (lang !== 'new') { await pg.waitForSelector(btn, { timeout: 5000 }).then(() => pg.click(btn)).catch(async () => { await pg.evaluate(() => { location.hash = '#/explore'; }); await pg.waitForSelector(btn); await pg.click(btn); await pg.evaluate(x => { location.hash = '#/' + x; }, r); }); } if (r === '') await pg.evaluate(() => { location.hash = '#/'; }); }
+
+  await new Promise(z => setTimeout(z, special ? 4200 : wait));
+  const q = await pg.evaluate(() => {
+    const W = innerWidth, H = innerHeight, bad = { small: [], out: [], cut: [], img: [] }; const desc = e => `${e.className?.baseVal ?? e.className ?? e.tagName}`.slice(0, 40) + ' "' + (e.innerText ?? '').slice(0, 30).replace(/\n/g, ' ') + '"';
+    const scroller = e => { for (let p = e.parentElement; p; p = p.parentElement) if (p.matches('.rail-box, .paged-box, .map-box, .map-card ol, .sheet') || (p.scrollHeight > p.clientHeight + 2 && /auto|scroll/.test(getComputedStyle(p).overflowY)) || (p.scrollWidth > p.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(p).overflowX))) return true; return false; };
+    document.querySelectorAll('img').forEach(i => { if (i.complete && !i.naturalWidth && i.loading !== 'lazy') bad.img.push(i.currentSrc || i.src); });
+    document.querySelectorAll('button, a, input').forEach(e => { const r = e.getBoundingClientRect(); if (!r.width) return; if ((r.width < 47 || r.height < 47) && W > 1200) bad.small.push(`${desc(e)} ${Math.round(r.width)}x${Math.round(r.height)}`); if (!scroller(e) && (r.right > W + 2 || r.bottom > H + 2 || r.left < -2 || r.top < -2)) bad.out.push(desc(e)); });
+    document.querySelectorAll('h1,h2,h3,p,b,small,span,button,li').forEach(e => { if (![...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()) || !e.getClientRects().length) return; const s = getComputedStyle(e); if (s.webkitLineClamp !== 'none') return; const r = e.getBoundingClientRect(); if (r.left >= W || r.top >= H) return; if (scroller(e)) return; for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) { const o = getComputedStyle(p); if (o.webkitLineClamp !== 'none') break; if (o.overflowY !== 'visible' || p.matches('.shell')) { const q = p.getBoundingClientRect(); if (r.bottom > q.bottom + 3 || r.right > q.right + 3 || r.top < q.top - 6) bad.cut.push(desc(e)); break; } } });
+    return { ...bad, title: document.querySelector('h1')?.innerText ?? '' };
+  });
+  const name = `${(r || 'home').replace(/\//g, '_')}-${lang}${w === 1920 ? '' : `-${w}x${h}`}${scale ? `-x${scale}` : ''}${contrast ? '-hc' : ''}`; await pg.screenshot({ path: path.join(out, `${name}.jpg`), type: 'jpeg', quality: 78 }); report.push({ route: r, name, errors, ...q }); await ctx.close();
 }
-await browser.close(); srv.close();
-fs.writeFileSync(path.join(out, `report-${lang}-${quality}${cpu > 1 ? `-cpu${cpu}` : ''}.json`), JSON.stringify(report, null, 2));
+await Promise.all(Array.from({ length: 5 }, async () => { while (queue.length) { const r = queue.shift(); try { await one(r); } catch (e) { report.push({ route: r, errors: ['QA: ' + String(e).slice(0, 200)], small: [], out: [], cut: [], img: [] }); } } }));
+await br.close(); srv.close(); report.sort((a, b) => routes.indexOf(a.route) - routes.indexOf(b.route)); let n = 0;
+for (const r of report) { const l = ['errors', 'img', 'out', 'cut', 'small'].flatMap(k => r[k].length ? [`${k}(${r[k].length}): ${[...new Set(r[k])].slice(0, 4).join(' | ')}`] : []); if (l.length) { n++; console.log(`${r.route || 'home'}\n   ${l.join('\n   ')}`); } }
+fs.writeFileSync(path.join(ROOT, `reports/qa/screens-${lang}${w === 1920 ? '' : `-${w}x${h}`}${scale ? `-x${scale}` : ''}${contrast ? '-hc' : ''}.json`), JSON.stringify({ date: new Date().toISOString(), size: `${w}x${h}`, quality, report }, null, 1)); console.log(`${report.length} screens, ${n} with findings`);

@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-21T08:33:23.451Z",
+ "size": "390x844",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "home",
+   "name": "home-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Mul Chowk"
+  },
+  {
+   "route": "welcome",
+   "name": "welcome-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": ""
+  },
+  {
+   "route": "category/festivals",
+   "name": "category_festivals-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Festivals & Jatras"
+  },
+  {
+   "route": "topic/mataya/related",
+   "name": "topic_mataya_related-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Mataya (Festival of Lights of Patan)"
+  },
+  {
+   "route": "watch",
+   "name": "watch-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Cinema"
+  },
+  {
+   "route": "listen",
+   "name": "listen-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Listening room"
+  },
+  {
+   "route": "map/patan",
+   "name": "map_patan-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [
+    " \"Kathmandu Valley\""
+   ],
+   "cut": [
+    " \"Kathmandu Valley\""
+   ],
+   "img": [],
+   "title": "Heritage map"
+  },
+  {
+   "route": "music",
+   "name": "music-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Dhime (Dhimay) drum"
+  },
+  {
+   "route": "connections/dhime",
+   "name": "connections_dhime-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Connections"
+  },
+  {
+   "route": "story/story-yomari-punhi",
+   "name": "story_story-yomari-punhi-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "The harvest is in"
+  },
+  {
+   "route": "topic/krishna-mandir/anatomy",
+   "name": "topic_krishna-mandir_anatomy-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Krishna Mandir, Patan"
+  },
+  {
+   "route": "guides/grandmother",
+   "name": "guides_grandmother-en-390x844",
+   "errors": [],
+   "small": [],
+   "out": [
+    " \"Haku Patasi (black sari with r\"",
+    " \"Janku (Old-Age Ceremonies)\""
+   ],
+   "cut": [
+    " \"Haku Patasi (black sari with r\""
+   ],
+   "img": [],
+   "title": "Yomari Punhi"
+  }
+ ]
+}

@@ -1,122 +1,69 @@
-import { useEffect, useRef, useState } from 'react';
-import { useData, useT, useText, url, useLang, HTML_LANG, LANG_NAME } from '../data';
-import { href } from '../router';
-import { LivingPhoto, Credit, quality, LangNote, Tx, Icon, Subtitle, loadTiming, useAudioClock, type Timing } from '../components/media';
+// Story player. One timeline per language: the lengths of the recorded scene narrations. Subtitles, lip sync,
+// picture changes and the seek bar all read the narration clock, so there are no estimated timings anywhere.
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useData, useT, useText, url, useLang, HTML_LANG } from '../data';
+import { go } from '../router';
+import { Btn, Icon, LangNote, LivingPhoto, Credit, Tx, mmss } from '../ui/kit';
+import { Seek, SPEEDS, VideoStage } from '../ui/Viewer';
+import { quality, Subtitle, loadTiming, useAudioClock, type Timing } from '../components/media';
 import { Narrator } from '../components/Narrator';
-import { LangSwitch } from '../App';
+import { LangSwitch, VolumeControl, NotFound } from '../App';
+import { set, useSettings } from '../core/store';
 import { playBed, duck, stopBed } from '../components/bed';
 import type { Photo, Story, Entity } from '../types';
 
-/** Which picture a scene shows: its own matched photograph, else the topic's photographs in turn, else the
- *  labelled reconstruction. Captions always describe what the photograph really shows. */
 function sceneVisual(s: Story, e: Entity, n: number): { photo: Photo | null; image: string } {
-  const sc = s.scenes[n];
-  if (sc.photo) return { photo: sc.photo, image: sc.image };
-  const pool = [e.photos.hero, ...e.photos.gallery].filter(Boolean) as Photo[];
-  return { photo: pool.length ? pool[n % pool.length] : null, image: sc.image };
+  const sc = s.scenes[n]; if (sc.photo) return { photo: sc.photo, image: sc.image };
+  const pool = [e.photos.hero, ...e.photos.gallery].filter(Boolean) as Photo[]; return { photo: pool.length ? pool[n % pool.length] : null, image: sc.image };
 }
-
-export function StoryPlayer({ id }: { id: string }) {
-  const { storyById, byId } = useData(); const t = useT(); const tx = useText(); const { lang } = useLang();
-  const s = storyById.get(id);
-  const [n, setN] = useState(0);
-  const [playing, setPlaying] = useState(true);
-  const [subs, setSubs] = useState(true);
-  const [finished, setFinished] = useState(false);
-  const [timing, setTiming] = useState<Timing | null>(null);
-  const audio = useRef<HTMLAudioElement>(null);
-  const now = useAudioClock(audio);
-  const scene = s?.scenes[n];
-  const voice = scene ? tx.voice(scene.voice) : null;
-  const [filmFailed, setFilmFailed] = useState<string | null>(null); // film URL that failed to load → interactive story instead
-
-  useEffect(() => {
-    setTiming(null); loadTiming(voice?.timing ?? null).then(setTiming);
-    const a = audio.current; if (!a) return; a.currentTime = 0;
-    if (playing) a.play().catch(() => setPlaying(false));
-  }, [id, n, voice?.audio]);
-  useEffect(() => { const a = audio.current; if (!a) return; if (playing && !finished) a.play().catch(() => setPlaying(false)); else a.pause(); }, [playing]);
-  useEffect(() => { playBed(s?.bed?.file ?? null); return () => { stopBed(); }; }, [id]);
-  useEffect(() => { duck(playing && !finished); }, [playing, finished]);
-  useEffect(() => {
-    const k = (ev: KeyboardEvent) => { if (ev.key === 'ArrowRight') next(); if (ev.key === 'ArrowLeft') prev(); if (ev.key === ' ') setPlaying(p => !p); };
-    addEventListener('keydown', k); return () => removeEventListener('keydown', k);
-  });
-  if (!s || !scene) return <div className="pad"><a href={href('')}>{t('back')}</a></div>;
-  // Low-power profile: play the pre-rendered film (hardware H.264 decode) in the best available language.
-  const film = (['new', 'ne', 'en'] as const).filter(l => lang === 'en' ? l === 'en' : lang === 'ne' ? l !== 'new' : true).map(l => s.films?.[l] && { ...s.films[l]!, lang: l }).find(Boolean);
-  if (quality() === 'low' && film && filmFailed !== film.file) return (
-    <div className="story">
-      <video className="story-video" src={url(film.file)} autoPlay controls playsInline onEnded={() => setFinished(true)} onError={() => setFilmFailed(film.file)}>
-        {film.subtitles && <track kind="subtitles" src={url(film.subtitles)} srcLang={HTML_LANG[film.lang]} label={LANG_NAME[film.lang]} default />}
-      </video>
-      {film.lang !== lang && <div className="story-film-note"><LangNote txt={{ lang: film.lang, status: film.lang === 'ne' ? 'draft' : 'source' }} /></div>}
-      <header className="story-head"><a className="btn ghost light" href={href(`topic/${s.entityId}`)}><Icon name="close" />{t('close')}</a><div className="story-titles" /><LangSwitch /></header>
-    </div>
-  );
-  const e = byId.get(s.entityId)!;
-  const next = () => { if (n < s.scenes.length - 1) { setN(n + 1); setFinished(false); } else { setFinished(true); setPlaying(false); } };
-  const prev = () => { if (n > 0) { setN(n - 1); setFinished(false); } };
-  const vis = sceneVisual(s, e, n);
-  const heading = tx.heading(scene); const title = tx.story(s);
-  // subtitle text is always the transcript of the audio actually playing
-  const textLang = voice?.lang ?? heading.lang;
-  const fallbackText = textLang === 'ne' && scene.i18n.ne ? scene.i18n.ne.narration : scene.narration;
-
-  return (
-    <div className="story">
-      <div className="story-stage">
-        {s.scenes.map((sc, i) => {
-          if (Math.abs(i - n) > 1) return null;
-          const v = sceneVisual(s, e, i);
-          return <div key={sc.n} className={`scene ${i === n ? 'on' : ''}`}>
-            {v.photo ? <LivingPhoto p={v.photo} seed={i} playing={i === n && playing} />
-              : <img src={url(v.image)} alt="" className={`scene-recon ${i === n && playing ? 'kenburns' : ''}`} />}
-          </div>;
-        })}
-      </div>
-      <div className="story-shade" />
-      <header className="story-head">
-        <a className="btn ghost light" href={href(`topic/${e.id}`)}><Icon name="close" />{t('close')}</a>
-        <div className="story-titles">
-          <Tx txt={title} className="kicker" />
-          <Tx key={`${n}-${heading.lang}`} txt={heading} as="h1" className="scene-title" />
-        </div>
-        <LangSwitch />
-      </header>
-      <div className="story-provenance">
-        {vis.photo ? <><span className="prov-caption">{vis.photo.caption}{vis.photo.location && ` — ${vis.photo.location}`}</span><Credit p={vis.photo} animated /></>
-          : <span className="recon light">{t('reconstruction')}</span>}
-        {s.bed?.kind === 'original-synthetic-ambient' && <span className="credit">{t('bedSynthetic')}</span>}
-      </div>
-      {voice?.voice && (
-        <div className="story-narrator">
-          <div className="narrator-medal"><Narrator who={voice.voice} getTime={() => audio.current?.currentTime ?? 0} visemes={timing?.visemes ?? null} speaking={playing && !finished} /></div>
-          <div className="narrator-meta"><span>{t('narratedBy')} {t('char_' + voice.voice)}</span><LangNote txt={{ lang: voice.lang, status: voice.lang === 'en' ? 'source' : voice.lang === 'ne' ? 'draft' : 'sourced-unverified' }} always /><span className="langnote ln-synthetic">{t('syntheticVoice')}</span></div>
-        </div>
-      )}
-      {subs && <div className="story-sub" aria-live="polite">
-        {timing ? <Subtitle timing={timing} now={now} lang={textLang} /> : <p className="subtitle" lang={textLang}>{!playing ? fallbackText : ''}</p>}
-      </div>}
-      {finished && (
-        <div className="story-end">
-          <Tx txt={title} as="h2" />
-          <div className="row">
-            <button className="btn primary" onClick={() => { setN(0); setFinished(false); setPlaying(true); }}><Icon name="replay" />{t('replay')}</button>
-            <a className="btn light" href={href(`topic/${e.id}`)}>{t('readMore')}: {tx.title(e).text}</a>
-            {e.quiz.length > 0 && <a className="btn light" href={href(`quiz/${e.id}`)}><Icon name="quiz" />{t('takeQuiz')}</a>}
-          </div>
-        </div>
-      )}
-      {voice && <audio ref={audio} src={url(voice.audio)} preload="auto" onEnded={() => setTimeout(next, 1100)} />}
-      <div className="story-controls">
-        <button className="btn ghost light" onClick={prev} disabled={n === 0} aria-label={t('previous')}><Icon name="prev" /></button>
-        <button className="btn light big" onClick={() => setPlaying(!playing)} aria-label={playing ? t('pause') : t('play')}><Icon name={playing ? 'pause' : 'play'} size={28} /></button>
-        <button className="btn ghost light" onClick={next} aria-label={t('next')}><Icon name="next" /></button>
-        <div className="dots">{s.scenes.map((sc, i) => <button key={sc.n} className={i === n ? 'on' : i < n ? 'done' : ''} onClick={() => { setN(i); setFinished(false); }} aria-label={`${t('scene')} ${i + 1}`}>
-          {i === n && voice && <i style={{ width: `${Math.min(100, (now / voice.duration) * 100)}%` }} />}</button>)}</div>
-        <button className={`btn ghost light ${subs ? 'on' : ''}`} onClick={() => setSubs(!subs)} aria-pressed={subs}><Icon name="cc" />{subs ? t('on') : t('off')}</button>
-      </div>
-    </div>
-  );
+const RETURN = 15;
+export function StoryPlayer({ id }: { id: string }) { const { storyById } = useData(); const s = storyById.get(id); return s ? <Player key={s.id} s={s} /> : <NotFound />; }
+function Player({ s }: { s: Story }) {
+  const { byId } = useData(); const t = useT(); const tx = useText(); const { lang } = useLang(); const { captions, reduced } = useSettings(); const e = byId.get(s.entityId)!;
+  const [n, setN] = useState(0); const [playing, setPlaying] = useState(true); const [ended, setEnded] = useState(false); const [timing, setTiming] = useState<Timing | null>(null);
+  const [sp, setSp] = useState(0); const [bad, setBad] = useState(false); const [ui, setUi] = useState(true); const [left, setLeft] = useState(RETURN); const [film, setFilm] = useState(false); const [full, setFull] = useState(false);
+  const audio = useRef<HTMLAudioElement>(null); const now = useAudioClock(audio); const pending = useRef<number | null>(null); const hide = useRef<number>(); const retry = useRef(0);
+  const voices = useMemo(() => s.scenes.map(sc => tx.voice(sc.voice)), [s, lang]); const starts = useMemo(() => { let a = 0; return voices.map(v => { const x = a; a += v?.duration ?? 6; return x; }); }, [voices]);
+  const total = starts[starts.length - 1] + (voices[voices.length - 1]?.duration ?? 6); const v = voices[n]; const scene = s.scenes[n];
+  // Changing language keeps the scene and the same fraction of it; each language has its own measured length.
+  const frac = useRef(0); const lastLang = useRef(lang); if (v && lastLang.current === lang) frac.current = Math.min(.98, now / v.duration);
+  useEffect(() => { if (lastLang.current !== lang) { lastLang.current = lang; pending.current = frac.current * (voices[n]?.duration ?? 0); } }, [lang]);
+  useEffect(() => { let ok = true; setTiming(null); setBad(false); loadTiming(v?.timing ?? null).then(x => ok && setTiming(x)); return () => { ok = false; }; }, [v?.audio]);
+  const start = () => { const a = audio.current; if (!a) return; if (pending.current !== null) { a.currentTime = pending.current; pending.current = null; } a.playbackRate = SPEEDS[sp]; if (playing && !ended) a.play().catch(() => setPlaying(false)); };
+  useEffect(() => { const a = audio.current; if (!a) return; a.playbackRate = SPEEDS[sp]; if (playing && !ended) a.play().catch(() => setPlaying(false)); else a.pause(); }, [playing, ended, sp]);
+  // The next scene's sound is fetched before it is needed.
+  useEffect(() => { const x = voices[n + 1]; if (x) { fetch(url(x.audio)).catch(() => {}); loadTiming(x.timing); } }, [n, voices]);
+  useEffect(() => { playBed(s.bed?.file ?? null); return () => { stopBed(); }; }, [s.id]); useEffect(() => { duck(playing && !ended); }, [playing, ended]);
+  const close = () => go(`topic/${e.id}`);
+  useEffect(() => { if (!ended) return; setLeft(RETURN); const id = setInterval(() => setLeft(x => { if (x <= 1) { clearInterval(id); close(); } return x - 1; }), 1000); return () => clearInterval(id); }, [ended]);
+  const wake = () => { setUi(true); clearTimeout(hide.current); hide.current = window.setTimeout(() => setUi(false), 5000); }; useEffect(() => { wake(); return () => clearTimeout(hide.current); }, []);
+  const to = (i: number, at = 0) => { setEnded(false); if (i === n) { if (audio.current) audio.current.currentTime = at; } else { pending.current = at; setN(i); } };
+  const next = () => n < s.scenes.length - 1 ? to(n + 1) : (setEnded(true), setPlaying(false)); const prev = () => now > 3 || n === 0 ? to(n, 0) : to(n - 1);
+  const seek = (x: number) => { let i = starts.length - 1; while (i > 0 && starts[i] > x) i--; to(i, x - starts[i]); };
+  const toggle = () => { if (ended) { to(0); setPlaying(true); } else setPlaying(p => !p); };
+  useEffect(() => { const k = (ev: KeyboardEvent) => { wake(); if (ev.key === 'ArrowRight') next(); if (ev.key === 'ArrowLeft') prev(); if (ev.key === ' ') toggle(); if (ev.key === 'Escape') close(); }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); });
+  useEffect(() => { const f = () => setFull(!!document.fullscreenElement); document.addEventListener('fullscreenchange', f); return () => document.removeEventListener('fullscreenchange', f); }, []);
+  const fail = () => { if (retry.current < 2) { retry.current++; pending.current = now; setTimeout(() => audio.current?.load(), 600); } else setBad(true); };
+  const films = (lang === 'en' ? ['en'] : lang === 'ne' ? ['ne', 'en'] : ['new', 'ne', 'en']) as ('new' | 'ne' | 'en')[]; const fl = films.find(l => s.films?.[l]);
+  if (film && fl) return <VideoStage films={{ title: tx.story(s).text, file: s.films[fl]!.file, subtitles: s.films[fl]!.subtitles, lang: fl }} onClose={() => setFilm(false)} />;
+  const vis = sceneVisual(s, e, n); const heading = tx.heading(scene), title = tx.story(s); const tl = v?.lang ?? heading.lang; const text = tl === 'ne' && scene.i18n.ne ? scene.i18n.ne.narration : scene.narration;
+  const inScene = pending.current ?? now;
+  return <div className={`story ${ui || !playing || ended ? 'ui' : ''}`} onPointerMove={wake} onPointerDown={wake}>
+    <div className="story-stage" onClick={() => playing ? (ui ? setPlaying(false) : wake()) : toggle()}>{s.scenes.map((sc, i) => { if (Math.abs(i - n) > 1) return null; const x = sceneVisual(s, e, i); return <div key={sc.n} className={`scene ${i === n ? 'on' : ''}`}>{x.photo ? <LivingPhoto p={x.photo} seed={i} playing={i === n && playing} /> : <img src={url(x.image)} alt="" className="scene-recon" />}</div>; })}</div>
+    <div className="story-shade" />
+    <header className="story-head"><Btn icon="back" kind="glass" onClick={close}>{t('back')}</Btn><div><Tx txt={title} as="span" className="kicker" /><Tx key={`${n}${heading.lang}`} txt={heading} as="h1" /></div><LangSwitch /></header>
+    <div className="story-prov">{vis.photo ? <><Tx txt={tx.or(vis.photo.caption, vis.photo.captionNe)} /><Credit p={vis.photo} animated={!reduced && quality() !== 'low'} /></> : <span>{t('reconstruction')}</span>}{s.bed && <span className="credit">{t('bedSynthetic')}</span>}</div>
+    {v?.voice && <div className="story-who"><span className="medal medal-xl"><Narrator who={v.voice} getTime={() => audio.current?.currentTime ?? 0} visemes={timing?.visemes ?? null} speaking={playing && !ended} /></span><span><b>{t('char_' + v.voice)}</b><small>{t('syntheticVoice')}</small><LangNote txt={{ lang: v.lang, status: v.lang === 'en' ? 'source' : v.lang === 'ne' ? 'draft' : 'sourced-unverified' }} /></span></div>}
+    {captions && !ended && !bad && <div className="story-sub">{timing ? <Subtitle timing={timing} now={now} lang={tl} /> : !playing && <p className="subtitle" lang={HTML_LANG[tl]}>{text}</p>}</div>}
+    {bad && <div className="story-end"><h2>{t('mediaError')}</h2><p lang={HTML_LANG[tl]}>{text}</p><div className="row"><Btn icon="replay" onClick={() => { retry.current = 0; setBad(false); audio.current?.load(); }}>{t('tryAgain')}</Btn><Btn icon="next" kind="primary" onClick={next}>{t('next')}</Btn></div></div>}
+    {ended && <div className="story-end"><Tx txt={title} as="h2" /><div className="row"><Btn icon="replay" kind="primary big" onClick={toggle}>{t('replay')}</Btn><Btn icon="info" kind="glass big" onClick={close}>{t('readMore')}</Btn>{e.quiz.length > 0 && <Btn icon="quiz" kind="glass big" to={`quiz/${e.id}`}>{t('takeQuiz')}</Btn>}</div><small>{t('returning')} {left}</small></div>}
+    {v && <audio ref={audio} src={url(v.audio)} preload="auto" onLoadedMetadata={start} onEnded={() => setTimeout(next, 700)} onError={fail} />}
+    <div className="story-bar"><div className="story-line"><span className="time">{mmss(starts[n] + inScene)}</span><Seek now={starts[n] + inScene} total={total} onSeek={seek} marks={starts.slice(1)} /><span className="time">{mmss(total)}</span></div>
+      <div className="story-btns"><Btn icon="prev" kind="glass" onClick={prev} aria-label={t('previous')} /><Btn icon={ended ? 'replay' : playing ? 'pause' : 'play'} kind="primary big" onClick={toggle} aria-label={t(playing ? 'pause' : 'play')} /><Btn icon="next" kind="glass" onClick={next} aria-label={t('next')} />
+        <span className="story-n">{t('scene')} {n + 1} / {s.scenes.length}</span><span className="sill-gap" />
+        <Btn icon="speed" kind="glass" onClick={() => setSp((sp + 1) % SPEEDS.length)} aria-label={t('speed')}>{SPEEDS[sp]}×</Btn><Btn icon="cc" kind={`glass ${captions ? 'on' : ''}`} onClick={() => set({ captions: !captions })} aria-pressed={captions}>{t('captions')}</Btn>
+        {fl && <Btn icon="film" kind="glass" onClick={() => { audio.current?.pause(); stopBed(); setFilm(true); }}>{t('storyFilm')}</Btn>}<VolumeControl />
+        {document.fullscreenEnabled && <Btn icon={full ? 'shrink' : 'expand'} kind="glass" onClick={() => full ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {})} aria-label={t('fullscreen')} />}</div></div>
+  </div>;
 }
+export { Icon };

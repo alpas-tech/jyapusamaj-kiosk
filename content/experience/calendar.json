@@ -1,0 +1,179 @@
+{
+ "_note": "Nepal Sambat lunar months; Nepal Bhasa month names and Gregorian spans as recorded in the topic nepal-sambat-calendar (cited sources). Festivals are placed by the lunar date stated in each topic. Solar festivals (Bisket Jatra, Ghya Chaku) and festivals that cross a month boundary (Swanti, Rato Machhindranath, Bhoto Jatra) are placed where they usually begin or fall; exact dates change every year. Needs community review.",
+ "months": [
+  {
+   "n": 1,
+   "rom": "Kachhala",
+   "new": "कछला",
+   "span": "Oct–Nov",
+   "greg": [
+    10,
+    11
+   ],
+   "topics": [
+    "nepal-sambat-new-year",
+    "mha-puja",
+    "sakimila-punhi"
+   ]
+  },
+  {
+   "n": 2,
+   "rom": "Thinla",
+   "new": "थिंला",
+   "span": "Nov–Dec",
+   "greg": [
+    11,
+    12
+   ],
+   "topics": [
+    "yomari-punhi",
+    "jyapu-day"
+   ]
+  },
+  {
+   "n": 3,
+   "rom": "Pwanhela",
+   "new": "प्वँहेला",
+   "span": "Dec–Jan",
+   "greg": [
+    12,
+    1
+   ],
+   "topics": [
+    "ghya-chaku"
+   ]
+  },
+  {
+   "n": 4,
+   "rom": "Sila",
+   "new": "सिला",
+   "span": "Jan–Feb",
+   "greg": [
+    1,
+    2
+   ],
+   "topics": [
+    "swasthani-shree-panchami-sila-chahre"
+   ]
+  },
+  {
+   "n": 5,
+   "rom": "Chila",
+   "new": "चिला",
+   "span": "Feb–Mar",
+   "greg": [
+    2,
+    3
+   ],
+   "topics": [
+    "holi-in-newar-tradition",
+    "pahan-charhe",
+    "ghode-jatra"
+   ]
+  },
+  {
+   "n": 6,
+   "rom": "Chaula",
+   "new": "चौला",
+   "span": "Mar–Apr",
+   "greg": [
+    3,
+    4
+   ],
+   "topics": [
+    "seto-machhindranath-jatra",
+    "bisket-jatra"
+   ]
+  },
+  {
+   "n": 7,
+   "rom": "Bachhala",
+   "new": "बछला",
+   "span": "Apr–May",
+   "greg": [
+    4,
+    5
+   ],
+   "topics": [
+    "rato-machhindranath-jatra",
+    "buddha-jayanti",
+    "bhoto-jatra"
+   ]
+  },
+  {
+   "n": 8,
+   "rom": "Tachhala",
+   "new": "तछला",
+   "span": "May–Jun",
+   "greg": [
+    5,
+    6
+   ],
+   "topics": [
+    "sithi-nakha"
+   ]
+  },
+  {
+   "n": 9,
+   "rom": "Dila",
+   "new": "दिला",
+   "span": "Jun–Jul",
+   "greg": [
+    6,
+    7
+   ],
+   "topics": [
+    "ropain-transplanting",
+    "gathamuga-charhe"
+   ]
+  },
+  {
+   "n": 10,
+   "rom": "Gunla",
+   "new": "गुंला",
+   "span": "Jul–Aug",
+   "greg": [
+    7,
+    8
+   ],
+   "topics": [
+    "gunla",
+    "nag-panchami",
+    "kumbheshwar-janai-purnima-mela",
+    "gai-jatra-saparu",
+    "mataya",
+    "krishna-janmashtami-patan",
+    "pancha-dan",
+    "gunla-bajan"
+   ]
+  },
+  {
+   "n": 11,
+   "rom": "Yanla",
+   "new": "ञंला",
+   "span": "Aug–Sep",
+   "greg": [
+    8,
+    9
+   ],
+   "topics": [
+    "yenya-indra-jatra"
+   ]
+  },
+  {
+   "n": 12,
+   "rom": "Kaula",
+   "new": "कौला",
+   "span": "Sep–Oct",
+   "greg": [
+    9,
+    10
+   ],
+   "topics": [
+    "mohani-dashain",
+    "sikali-jatra",
+    "swanti-tihar"
+   ]
+  }
+ ]
+}

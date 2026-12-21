@@ -1,0 +1,93 @@
+{
+ "_note": "Character-guided discovery: which fictional narrator leads to which topics, in order.",
+ "guides": [
+  {
+   "who": "grandmother",
+   "topics": [
+    "yomari-punhi",
+    "kwati",
+    "mha-puja",
+    "samay-baji",
+    "haku-patasi",
+    "janku-ceremony"
+   ]
+  },
+  {
+   "who": "grandfather",
+   "topics": [
+    "history-of-lalitpur",
+    "krishna-mandir",
+    "lalitpur-name-legend",
+    "siddhi-narasimha-malla",
+    "kumbheshwar-temple",
+    "rato-machhindranath-legend"
+   ]
+  },
+  {
+   "who": "musician",
+   "topics": [
+    "dhime",
+    "newar-music-tradition",
+    "dhime-baja-groups",
+    "gunla-bajan",
+    "kartik-nach",
+    "lakhe-dance"
+   ]
+  },
+  {
+   "who": "farmer",
+   "topics": [
+    "jyapu-agriculture",
+    "ropain-transplanting",
+    "rice-cultivation",
+    "jyapu-community",
+    "sithi-nakha",
+    "beaten-rice-baji"
+   ]
+  },
+  {
+   "who": "artisan",
+   "topics": [
+    "newar-wood-carving",
+    "tiki-jhya-window",
+    "lost-wax-metal-casting",
+    "repousse-metalwork",
+    "newar-pottery",
+    "newar-pagoda-architecture"
+   ]
+  },
+  {
+   "who": "guide",
+   "topics": [
+    "patan-durbar-square",
+    "golden-temple-hiranya-varna-mahavihar",
+    "mul-chowk",
+    "sundari-chowk",
+    "manga-hiti",
+    "jyapu-museum-lalitpur"
+   ]
+  },
+  {
+   "who": "explorerF",
+   "topics": [
+    "gurumapa-legend",
+    "yomari",
+    "pulukisi",
+    "mataya",
+    "newar-mask-making",
+    "ranjana-script"
+   ]
+  },
+  {
+   "who": "explorerM",
+   "topics": [
+    "nag-panchami",
+    "gathamuga-charhe",
+    "manga-hiti",
+    "dhime",
+    "juju-dhau",
+    "kirtipur"
+   ]
+  }
+ ]
+}

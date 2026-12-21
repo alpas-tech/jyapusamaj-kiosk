@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-21T08:19:40.465Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "music",
+   "name": "music-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "धिमय्"
+  },
+  {
+   "route": "architecture",
+   "name": "architecture-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "नेवार प्यागोडा वास्तुकला"
+  },
+  {
+   "route": "credits/photos",
+   "name": "credits_photos-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    " \"Entrance gate of Tanga Baha (J\""
+   ],
+   "img": [],
+   "title": "स्रोत र श्रेय"
+  },
+  {
+   "route": "play/puzzle",
+   "name": "play_puzzle-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "तस्बिर जोड्नुहोस्"
+  },
+  {
+   "route": "home",
+   "name": "home-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "नेवार माटाका भाँडा"
+  },
+  {
+   "route": "food/yomari",
+   "name": "food_yomari-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "नसात्वँसा"
+  }
+ ]
+}

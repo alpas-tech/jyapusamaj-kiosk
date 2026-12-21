@@ -1,0 +1,173 @@
+{
+ "_note": "Marker positions for the heritage map. Each position names its open source. Positions of festival topics mark where the festival centres.",
+ "places": [
+  {
+   "id": "patan-durbar-square",
+   "map": "patan",
+   "lat": 27.6729,
+   "lon": 85.325,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "krishna-mandir",
+   "map": "patan",
+   "lat": 27.67362,
+   "lon": 85.32496,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "keshav-narayan-chowk-patan-museum",
+   "map": "patan",
+   "lat": 27.67344,
+   "lon": 85.32534,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "mul-chowk",
+   "map": "patan",
+   "lat": 27.673,
+   "lon": 85.32523,
+   "source": "OpenStreetMap contributors (ODbL 1.0); Taleju temple node"
+  },
+  {
+   "id": "sundari-chowk",
+   "map": "patan",
+   "lat": 27.67272,
+   "lon": 85.32513,
+   "source": "OpenStreetMap contributors (ODbL 1.0); Tusha Hiti node"
+  },
+  {
+   "id": "manga-hiti",
+   "map": "patan",
+   "lat": 27.67352,
+   "lon": 85.32553,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "golden-temple-hiranya-varna-mahavihar",
+   "map": "patan",
+   "lat": 27.67523,
+   "lon": 85.32461,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "kumbheshwar-temple",
+   "map": "patan",
+   "lat": 27.67658,
+   "lon": 85.32605,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "mahabouddha-temple",
+   "map": "patan",
+   "lat": 27.669,
+   "lon": 85.32714,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "uku-bahal",
+   "map": "patan",
+   "lat": 27.66822,
+   "lon": 85.32725,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "nag-bahal",
+   "map": "patan",
+   "lat": 27.67593,
+   "lon": 85.32407,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "pimbahal-pokhari",
+   "map": "patan",
+   "lat": 27.67611,
+   "lon": 85.32111,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0)"
+  },
+  {
+   "id": "jyapu-museum-lalitpur",
+   "map": "patan",
+   "lat": 27.67378,
+   "lon": 85.33194,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "ashoka-stupas-of-patan",
+   "map": "patan",
+   "lat": 27.66493,
+   "lon": 85.32333,
+   "source": "OpenStreetMap contributors (ODbL 1.0); Lagankhel (southern) stupa"
+  },
+  {
+   "id": "rato-machhindranath-bunga-dyah",
+   "map": "patan",
+   "lat": 27.67032,
+   "lon": 85.32288,
+   "source": "OpenStreetMap contributors (ODbL 1.0); Ta Baha temple, Patan"
+  },
+  {
+   "id": "bhoto-jatra",
+   "map": "patan",
+   "lat": 27.6729,
+   "lon": 85.31354,
+   "source": "OpenStreetMap contributors (ODbL 1.0); Jawalakhel"
+  },
+  {
+   "id": "bungamati",
+   "map": "valley",
+   "lat": 27.62,
+   "lon": 85.3,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0)"
+  },
+  {
+   "id": "khokana",
+   "map": "valley",
+   "lat": 27.64,
+   "lon": 85.29,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0)"
+  },
+  {
+   "id": "kirtipur",
+   "map": "valley",
+   "lat": 27.67806,
+   "lon": 85.27694,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0)"
+  },
+  {
+   "id": "patan-durbar-square",
+   "map": "valley",
+   "lat": 27.6729,
+   "lon": 85.325,
+   "source": "OpenStreetMap contributors (ODbL 1.0)"
+  },
+  {
+   "id": "yenya-indra-jatra",
+   "map": "valley",
+   "lat": 27.70415,
+   "lon": 85.30647,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0); Kathmandu Durbar Square"
+  },
+  {
+   "id": "bisket-jatra",
+   "map": "valley",
+   "lat": 27.67203,
+   "lon": 85.42811,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0); Bhaktapur Durbar Square"
+  },
+  {
+   "id": "gunla",
+   "map": "valley",
+   "lat": 27.715,
+   "lon": 85.29,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0); Swayambhu"
+  },
+  {
+   "id": "dyo-pyakhan-bode",
+   "map": "valley",
+   "lat": 27.68056,
+   "lon": 85.38194,
+   "source": "Wikipedia coordinates (CC BY-SA 4.0); Madhyapur Thimi municipality"
+  }
+ ]
+}

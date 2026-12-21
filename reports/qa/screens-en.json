@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-21T08:20:28.686Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "attract",
+   "name": "attract-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": ""
+  },
+  {
+   "route": "welcome",
+   "name": "welcome-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": ""
+  },
+  {
+   "route": "",
+   "name": "home-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Newar Pottery"
+  },
+  {
+   "route": "explore",
+   "name": "explore-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Choose a theme"
+  },
+  {
+   "route": "category/festivals",
+   "name": "category_festivals-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Festivals & Jatras"
+  },
+  {
+   "route": "category/food",
+   "name": "category_food-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Food & Feasts"
+  },
+  {
+   "route": "topic/dhime",
+   "name": "topic_dhime-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Dhime (Dhimay) drum"
+  },
+  {
+   "route": "topic/haku-patasi/steps",
+   "name": "topic_haku-patasi_steps-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Haku Patasi (black sari with red border)"
+  },
+  {
+   "route": "topic/krishna-mandir/anatomy",
+   "name": "topic_krishna-mandir_anatomy-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Krishna Mandir, Patan"
+  },
+  {
+   "route": "topic/yomari-punhi/words",
+   "name": "topic_yomari-punhi_words-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Yomari Punhi"
+  },
+  {
+   "route": "topic/mataya/related",
+   "name": "topic_mataya_related-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Mataya (Festival of Lights of Patan)"
+  },
+  {
+   "route": "topic/history-of-lalitpur/history",
+   "name": "topic_history-of-lalitpur_history-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "History of Lalitpur (Patan)"
+  },
+  {
+   "route": "topic/kachila",
+   "name": "topic_kachila-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Kachila"
+  },
+  {
+   "route": "topic/dhime/sources",
+   "name": "topic_dhime_sources-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Dhime (Dhimay) drum"
+  },
+  {
+   "route": "story/story-yomari-punhi",
+   "name": "story_story-yomari-punhi-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "The harvest is in"
+  },
+  {
+   "route": "stories",
+   "name": "stories-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Stories"
+  },
+  {
+   "route": "watch",
+   "name": "watch-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Cinema"
+  },
+  {
+   "route": "watch/story-rice-cultivation",
+   "name": "watch_story-rice-cultivation-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    "time \"0:02\"",
+    "time \"0:57\"",
+    " \"1×\""
+   ],
+   "img": [],
+   "title": "Cinema"
+  },
+  {
+   "route": "photos",
+   "name": "photos-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Photographs 414"
+  },
+  {
+   "route": "listen",
+   "name": "listen-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Listening room"
+  },
+  {
+   "route": "timeline",
+   "name": "timeline-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Timeline"
+  },
+  {
+   "route": "calendar/10",
+   "name": "calendar_10-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Festival year"
+  },
+  {
+   "route": "calendar/2",
+   "name": "calendar_2-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Festival year"
+  },
+  {
+   "route": "map/patan",
+   "name": "map_patan-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Heritage map"
+  },
+  {
+   "route": "map/valley",
+   "name": "map_valley-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Heritage map"
+  },
+  {
+   "route": "architecture",
+   "name": "architecture-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Newar Pagoda Architecture"
+  },
+  {
+   "route": "music",
+   "name": "music-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Dhime (Dhimay) drum"
+  },
+  {
+   "route": "music/mwali",
+   "name": "music_mwali-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Mwali (Muhali)"
+  },
+  {
+   "route": "food",
+   "name": "food-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Food"
+  },
+  {
+   "route": "food/yomari",
+   "name": "food_yomari-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    " \"See how it is made\"",
+    " \"Explore\""
+   ],
+   "img": [],
+   "title": "Food"
+  },
+  {
+   "route": "clothing",
+   "name": "clothing-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Dress"
+  },
+  {
+   "route": "clothing/haku-patasi",
+   "name": "clothing_haku-patasi-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    "credit \"Wikimedman · CC BY-SA 4.0\""
+   ],
+   "img": [],
+   "title": "Dress"
+  },
+  {
+   "route": "language",
+   "name": "language-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Nepal Bhasa"
+  },
+  {
+   "route": "script",
+   "name": "script-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Nepal Lipi"
+  },
+  {
+   "route": "play",
+   "name": "play-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Play"
+  },
+  {
+   "route": "play/memory",
+   "name": "play_memory-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Find the pairs"
+  },
+  {
+   "route": "play/puzzle",
+   "name": "play_puzzle-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Mend the picture"
+  },
+  {
+   "route": "play/order",
+   "name": "play_order-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Put it in order"
+  },
+  {
+   "route": "play/match",
+   "name": "play_match-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Match the words"
+  },
+  {
+   "route": "quiz",
+   "name": "quiz-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Which ritual is performed on Nepal Sambat New Year?"
+  },
+  {
+   "route": "guides",
+   "name": "guides-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Companions"
+  },
+  {
+   "route": "guides/grandmother",
+   "name": "guides_grandmother-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Yomari Punhi"
+  },
+  {
+   "route": "connections/dhime",
+   "name": "connections_dhime-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Connections"
+  },
+  {
+   "route": "search",
+   "name": "search-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": ""
+  },
+  {
+   "route": "about",
+   "name": "about-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Jyapu Samaj, Lalitpur (Yala)"
+  },
+  {
+   "route": "credits",
+   "name": "credits-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Sources and credits"
+  },
+  {
+   "route": "credits/photos",
+   "name": "credits_photos-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    " \"Entrance gate of Tanga Baha (J\""
+   ],
+   "img": [],
+   "title": "Sources and credits"
+  },
+  {
+   "route": "credits/sources",
+   "name": "credits_sources-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "Sources and credits"
+  },
+  {
+   "route": "nowhere",
+   "name": "nowhere-en",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "title": "This page does not exist"
+  }
+ ]
+}

@@ -1,149 +1,51 @@
-import { useState } from 'react';
+import { useMemo, useState, type ReactNode } from 'react';
+import { useData, useT, useText } from '../data';
+import { Backdrop, Btn, Cover, Credit, Icon, LangNote, Listen, LivingPhoto, Paged, Picture, Tx, TopicTile, Rail, HTML_LANG } from '../ui/kit';
+import { Anatomy, Steps } from '../ui/Anatomy';
+import { PhotoViewer, VideoStage, RecordingCard } from '../ui/Viewer';
+import { say } from '../core/media';
 import { url } from '../data';
-import { useData, useT, useTitle, useLang, useText, LANG_NAME } from '../data';
-import { href } from '../router';
-import { Illustration, ProcessSteps, TopicCard, VerifyBadge, Empty } from '../components/ui';
-import { LivingPhoto, Picture, Credit, LangNote, Tx, Icon, Narration, Recordings, Videos } from '../components/media';
-import type { Entity, Photo } from '../types';
+import { go } from '../router';
+import { NotFound } from '../App';
+import type { Photo } from '../types';
 
-const TABS = ['overview', 'history', 'practice', 'terms', 'related', 'sources'] as const;
-type Tab = typeof TABS[number];
-type Audience = 'tourist' | 'child' | 'advanced';
-
-export function TopicScreen({ id, tab: tabParam }: { id: string; tab?: string }) {
-  const { byId, catById } = useData(); const t = useT(); const tx = useText(); const { lang } = useLang();
-  const e = byId.get(id);
-  const [tab, setTab] = useState<Tab>((TABS as readonly string[]).includes(tabParam ?? '') ? tabParam as Tab : 'overview');
-  const [aud, setAud] = useState<Audience>('tourist');
-  if (!e) return <div className="pad"><h2>{t('noResults')}</h2><a href={href('')}>{t('back')}</a></div>;
-  const cat = catById.get(e.category);
-  const tabs = TABS.filter(x => x !== 'terms' || e.nepalBhasa.length > 0);
-  const tt = tx.title(e); const sm = tx.summary(e); const ct = cat ? tx.cat(cat) : null;
-  const photos = [e.photos.hero, ...e.photos.gallery, ...e.photos.scenes].filter((p, i, a): p is Photo => !!p && a.findIndex(x => x?.id === p.id) === i);
-  const others = (['new', 'ne', 'en'] as const).map(l => ({ l, v: l === 'en' ? e.title.en : l === 'ne' ? (e.i18n.ne?.title ?? e.title.ne) : (e.i18n.new?.title ?? e.title.new) })).filter(x => x.v && x.l !== tt.lang);
-  return (
-    <div className="topic">
-      <section className={`topic-hero ${e.photos.hero ? '' : 'no-photo'}`}>
-        {e.photos.hero ? <LivingPhoto p={e.photos.hero} seed={2} className="topic-hero-photo" /> : <img className="topic-hero-recon" src={url(e.illustration)} alt="" />}
-        <div className="topic-hero-copy">
-          <div className="crumbs"><a href={href('')}>{t('home')}</a> / <a href={href(`category/${e.category}`)}>{ct?.text}</a></div>
-          <Tx txt={tt} as="h1" />
-          <div className="names">
-            {others.map(x => <span key={x.l} lang={x.l}>{x.v} <small>{LANG_NAME[x.l]}</small></span>)}
-            {e.altNames.length > 0 && <span className="alt">{e.altNames.join(' · ')}</span>}
-          </div>
-          <LangNote txt={tt} />
-        </div>
-        <div className="topic-hero-credit">{e.photos.hero ? <><span>{e.photos.hero.caption}</span><Credit p={e.photos.hero} animated={!!e.photos.hero.depth} /></> : <span className="recon">{t('reconstruction')}</span>}</div>
-      </section>
-      <div className="topic-grid">
-        <article className="topic-body">
-          <div className="summary-block">
-            <Tx txt={sm} as="p" className="topic-summary" />
-            <LangNote txt={sm} />
-            {sm.lang === 'new' && e.i18n.new?.article && <small className="src-note">{t('sources')}: {e.i18n.new.article} · CC BY-SA 4.0</small>}
-          </div>
-          <div className="badges"><VerifyBadge e={e} /><span className="badge badge-review">{t('reviewPending')}</span></div>
-          <div className="audience" role="tablist">
-            {(['tourist', 'child', 'advanced'] as Audience[]).filter(a => a !== 'advanced' || e.audiences.advanced).map(a => (
-              <button key={a} role="tab" aria-selected={aud === a} className={aud === a ? 'on' : ''} onClick={() => setAud(a)}>
-                {a === 'tourist' ? t('forVisitors') : a === 'child' ? t('forChildren') : t('deepDive')}
-              </button>))}
-          </div>
-          <p className={`audience-text aud-${aud}`} lang="en">{e.audiences[aud]}</p>
-          <div className="tabs" role="tablist">{tabs.map(x => <button key={x} role="tab" aria-selected={tab === x} className={tab === x ? 'on' : ''} onClick={() => setTab(x)}>{t(x === 'related' ? 'related' : x)}</button>)}</div>
-          {lang !== 'en' && <LangNote txt={{ lang: 'en', status: 'source' }} />}
-          <div className="tab-panel" lang="en">
-            {tab === 'overview' && <Overview e={e} />}
-            {tab === 'history' && <HistoryTab e={e} />}
-            {tab === 'practice' && <PracticeTab e={e} />}
-            {tab === 'terms' && <TermsTab e={e} />}
-            {tab === 'related' && <RelatedTab e={e} />}
-            {tab === 'sources' && <SourcesTab e={e} />}
-          </div>
-        </article>
-        <aside className="topic-media">
-          <Narration v={tx.voice(e.voice)} lang={lang} />
-          <div className="topic-actions">
-            {e.storyId && <a className="btn primary" href={href(`story/${e.storyId}`)}><Icon name="play" />{t('watchStory')}</a>}
-            {e.quiz.length > 0 && <a className="btn" href={href(`quiz/${e.id}`)}><Icon name="quiz" />{t('takeQuiz')}</a>}
-            <a className="btn" href={href(`connections/${e.id}`)}><Icon name="link" />{t('connections')}</a>
-          </div>
-          {photos.length > 1 && <section className="gallery"><h3>{t('gallery')}</h3><div className="gallery-grid">
-            {photos.map(p => <figure key={p.id}><Picture p={p} sizes="(min-width: 1400px) 260px, 40vw" /><figcaption>{p.caption}<Credit p={p} /></figcaption></figure>)}</div></section>}
-          <Videos list={e.videos} />
-          <Recordings list={e.recordings} />
-          <Illustration e={e} />
-        </aside>
-      </div>
-    </div>
-  );
+export function TopicScreen({ id, tab }: { id: string; tab?: string }) {
+  const { byId, catById, k } = useData(); const t = useT(); const tx = useText(); const e = byId.get(id);
+  const [pic, setPic] = useState(0); const [view, setView] = useState<number | null>(null); const [vid, setVid] = useState<number | null>(null);
+  const pics = useMemo(() => e ? [...new Map([e.photos.hero, ...e.photos.gallery, ...e.photos.scenes].filter(Boolean).map(p => [p!.id, p!])).values()] as Photo[] : [], [e]);
+  if (!e) return <NotFound />;
+  const c = catById.get(e.category)!; const ti = tx.title(e), su = tx.summary(e), voice = tx.voice(e.voice); const newLead = e.i18n.new?.lead;
+  const lg = tx.long(e); const P = ({ h, x, ne }: { h?: string; x: string | null; ne?: string | null }) => x ? <>{h && <h3>{t(h)}</h3>}<Tx txt={tx.or(x, ne)} as="p" /></> : null;
+  const L = ({ h, x }: { h: string; x: string[] }) => x.length ? <section className="keep"><h3>{t(h)}</h3><ul lang="en">{x.map((s, i) => <li key={i}>{s}</li>)}</ul></section> : null;
+  const tl = e.timeline; const terms = e.nepalBhasa;
+  const vocab = (term: string | null, rom: string) => k.vocab.find(v => v.entityId === e.id && v.romanized === rom && v.term === term)?.voice;
+  const chapters: { id: string; label: string; icon: string; body: ReactNode; wide?: boolean }[] = [
+    { id: 'overview', label: 'overview', icon: 'info', body: <><Tx txt={su} as="p" className="lead" />{newLead && su.lang !== 'new' && <p lang="new">{newLead}</p>}<P x={e.description} ne={lg?.description} />
+      {e.facts.length > 0 && <section className="fact keep"><h3>{t('facts')}</h3><Tx txt={tx.or(e.facts[0], lg?.fact)} as="p" /></section>}{e.audiences.child && <section className="keep kids"><h3>{t('forChildren')}</h3><Tx txt={tx.or(e.audiences.child, lg?.child)} as="p" /></section>}<P h="forVisitors" x={e.audiences.tourist} /></> },
+    (e.history || tl.length) && { id: 'history', label: 'history', icon: 'timeline', body: <><P x={e.history} />{e.period && <P h="when" x={e.period} />}{tl.length > 0 && <ol className="mini-tl">{tl.map((x, i) => <li key={i} className="keep">{(() => { const ne = k.timeline.find(v => v.label === x.label && v.entityId === e.id)?.ne; return <><b>{tx.or(x.date, ne?.date).text}</b><Tx txt={tx.or(x.label, ne?.label)} /></>; })()}</li>)}</ol>}</> },
+    (e.culturalSignificance || e.religiousSignificance || e.socialSignificance || e.symbolism.length) && { id: 'meaning', label: 'significance', icon: 'link', body: <><P h="culturalSignificance" x={e.culturalSignificance} ne={lg?.culturalSignificance} /><P h="religiousSignificance" x={e.religiousSignificance} /><P h="socialSignificance" x={e.socialSignificance} /><L h="symbolism" x={e.symbolism} /></> },
+    (e.practices.length || e.traditions.length || e.regionalVariations.length) && { id: 'practice', label: 'practice', icon: 'hand', body: <><L h="practices" x={e.practices} /><L h="traditions" x={e.traditions} />{e.regionalVariations.length > 0 && <section><h3>{t('regionalVariations')}</h3>{e.regionalVariations.map((r, i) => <p key={i} lang="en" className="keep"><b>{r.place}</b> — {r.note}</p>)}</section>}<L h="where" x={e.geography} /><L h="communities" x={e.communities} />{e.audiences.advanced && <P h="deepDive" x={e.audiences.advanced} />}</> },
+    e.process?.length && { id: 'steps', label: 'process', icon: 'steps', body: <Steps e={e} />, wide: true },
+    e.hotspots.length && { id: 'anatomy', label: 'lookClosely', icon: 'search', body: <Anatomy e={e} />, wide: true },
+    terms.length && { id: 'words', label: 'terms', icon: 'sound', body: <dl className="words">{terms.map((w, i) => { const v = vocab(w.term, w.romanized); return <div key={i} className="keep">{v && <Btn icon="volume" kind="quiet" onClick={() => say(url(v.audio))} aria-label={`${t('listen')}: ${w.romanized}`} />}<dt>{w.term && <b lang="new">{w.term}</b>}<i>{w.romanized}</i></dt><Tx txt={tx.or(w.meaning, k.vocab.find(v => v.meaning === w.meaning)?.meaningNe)} as="dd" /></div>; })}<p className="muted keep">{t('syntheticVoice')} · {t('statusUnverified')}</p></dl> },
+    { id: 'related', label: 'related', icon: 'grid', body: <div className="rel">{e.connections.slice(0, 9).map(r => byId.get(r.id)).filter(Boolean).map(r => <TopicTile key={r!.id} e={r!} />)}{!e.connections.length && e.recommendations.slice(0, 6).map(r => byId.get(r.id)).filter(Boolean).map(r => <TopicTile key={r!.id} e={r!} />)}</div>, wide: true },
+    { id: 'sources', label: 'sources', icon: 'source', body: <><p className="muted">{e.verification === 'corroborated' ? t('verified') : t('singleSource')} · {t('reviewPending')}</p><ol className="sources" lang="en">{e.sources.map(s => k.sources.find(x => x.id === s)).filter(Boolean).map(s => <li key={s!.id} className="keep"><b>{s!.title}</b>{s!.publisher && <span> {s!.publisher}</span>}{s!.url && <small>{s!.url}</small>}</li>)}</ol></> },
+  ].filter(Boolean) as any;
+  const cur = chapters.find(x => x.id === tab) ?? chapters[0]; const hero = pics[pic] ?? null; const media = e.videos.length + e.recordings.length;
+  return <article className={`topic ${cur.wide ? 'topic-wide' : ''}`}>
+    <div className="topic-env" key={hero?.id ?? 'none'}>{hero ? <LivingPhoto p={hero} playing={view === null && vid === null} /> : <><Backdrop name="explore" dim="blur" /><div className="topic-recon"><Cover e={e} eager /></div></>}</div><div className="topic-shade" />
+    <header className="topic-head"><a className="eyebrow" href={`#/category/${c.id}`}><Icon name="back" />{tx.cat(c).text}</a><Tx txt={ti} as="h1" />{ti.lang !== 'en' && ti.text !== e.title.en && <span className="alt" lang="en">{e.title.en}</span>}</header>
+    <nav className="chapters" role="tablist">{chapters.map(x => <button key={x.id} role="tab" aria-selected={x.id === cur.id} className={x.id === cur.id ? 'on' : ''} onClick={() => { history.replaceState(null, '', `#/topic/${e.id}/${x.id}`); dispatchEvent(new HashChangeEvent('hashchange')); }}><Icon name={x.icon} /><span>{t(x.label)}</span></button>)}</nav>
+    <section className="topic-panel" role="tabpanel" key={cur.id}>{cur.wide ? cur.body : <Paged id={`${e.id}${cur.id}`}>{cur.body}</Paged>}{!cur.wide && cur.id !== 'sources' && <LangNote txt={cur.id === 'overview' ? su : cur.id === 'words' ? tx.or('x', 'x') : { lang: 'en', status: 'source' }} />}</section>
+    <aside className="topic-media">
+      <Listen v={voice} />
+      <div className="topic-acts">{e.storyId && <Btn icon="story" kind="primary" to={`story/${e.storyId}`}>{t('watchStory')}</Btn>}{e.quiz.length > 0 && <Btn icon="quiz" kind="glass" to={`quiz/${e.id}`}>{t('takeQuiz')}</Btn>}<Btn icon="link" kind="glass" to={`connections/${e.id}`} aria-label={t('connections')} /></div>
+      {media > 0 && <div className="topic-av">{e.videos.map((v, i) => <button key={v.id} className="av" onClick={() => setVid(i)}><img src={url(v.poster)} alt="" /><span><Icon name="play" />{v.title}</span></button>)}{e.recordings.map(r => <RecordingCard key={r.id} r={r} />)}</div>}
+      {pics.length > 0 && <div className="thumbs">{pics.length > 1 && pics.slice(0, 5).map((p, i) => <button key={p.id} className={i === pic ? 'on' : ''} onClick={() => setPic(i)} aria-label={p.caption}><Picture p={p} sizes="160px" /></button>)}<Btn icon="expand" kind="glass" onClick={() => setView(pic)} aria-label={t('photos')} /></div>}
+      {hero && <div className="topic-credit"><Tx txt={tx.or(hero.caption, hero.captionNe)} /><Credit p={hero} animated /></div>}
+    </aside>
+    {view !== null && <PhotoViewer list={pics.map(p => ({ p, e }))} start={view} onClose={() => setView(null)} />}
+    {vid !== null && <VideoStage v={e.videos[vid]} onClose={() => setVid(null)} />}
+  </article>;
 }
-
-const List = ({ items }: { items: string[] }) => items.length ? <ul className="bullets">{items.map((x, i) => <li key={i}>{x}</li>)}</ul> : <Empty />;
-const Para = ({ text }: { text: string | null }) => text ? <>{text.split(/\n+/).map((p, i) => <p key={i}>{p}</p>)}</> : <Empty />;
-
-function Overview({ e }: { e: Entity }) {
-  const t = useT();
-  return <>
-    <Para text={e.description} />
-    <dl className="facts-row">
-      <div><dt>{t('where')}</dt><dd>{e.geography.join(' · ') || '—'}</dd></div>
-      <div><dt>{t('when')}</dt><dd>{e.period ?? '—'}</dd></div>
-      <div><dt>{t('communities')}</dt><dd>{e.communities.join(' · ') || '—'}</dd></div>
-    </dl>
-    {e.facts.length > 0 && <div className="didyouknow"><h3>{t('facts')}</h3><ul>{e.facts.map((f, i) => <li key={i}>{f}</li>)}</ul></div>}
-  </>;
-}
-function HistoryTab({ e }: { e: Entity }) {
-  const t = useT();
-  return <>
-    <h3>{t('history')}</h3><Para text={e.history} />
-    {e.timeline.length > 0 && <ol className="mini-timeline">{e.timeline.map((x, i) => <li key={i}><b>{x.date}</b><span>{x.label}</span></li>)}</ol>}
-    <h3>{t('culturalSignificance')}</h3><Para text={e.culturalSignificance} />
-    {e.religiousSignificance && <><h3>{t('religiousSignificance')}</h3><Para text={e.religiousSignificance} /></>}
-    {e.socialSignificance && <><h3>{t('socialSignificance')}</h3><Para text={e.socialSignificance} /></>}
-    {e.symbolism.length > 0 && <><h3>{t('symbolism')}</h3><List items={e.symbolism} /></>}
-  </>;
-}
-function PracticeTab({ e }: { e: Entity }) {
-  const t = useT();
-  return <>
-    <ProcessSteps e={e} />
-    {e.traditions.length > 0 && <><h3>{t('traditions')}</h3><List items={e.traditions} /></>}
-    {e.practices.length > 0 && <><h3>{t('practices')}</h3><List items={e.practices} /></>}
-    {e.regionalVariations.length > 0 && <><h3>{t('regionalVariations')}</h3>
-      <table className="compare"><tbody>{e.regionalVariations.map((v, i) => <tr key={i}><th>{v.place}</th><td>{v.note}</td></tr>)}</tbody></table></>}
-    {!e.process?.length && !e.traditions.length && !e.practices.length && !e.regionalVariations.length && <Empty />}
-  </>;
-}
-function TermsTab({ e }: { e: Entity }) {
-  const t = useT();
-  return <div className="term-grid">{e.nepalBhasa.map((x, i) => (
-    <div key={i} className="term">
-      {x.term && <div className="term-dev" lang="new">{x.term}</div>}
-      <div className="term-rom">{x.romanized}</div>
-      <div className="term-mean"><small>{t('meaning')}</small> {x.meaning}</div>
-    </div>))}</div>;
-}
-function RelatedTab({ e }: { e: Entity }) {
-  const { byId } = useData(); const t = useT();
-  const conn = e.connections.map(c => ({ c, x: byId.get(c.id) })).filter(v => v.x);
-  const shown = new Set(conn.map(v => v.c.id));
-  const rec = e.recommendations.filter(r => !shown.has(r.id)).map(r => ({ r, x: byId.get(r.id) })).filter(v => v.x);
-  return <>
-    {conn.length ? <div className="card-grid sm">{conn.map(({ c, x }) => <TopicCard key={c.id} e={x!} size="sm" why={c.relation} />)}</div> : <Empty />}
-    {rec.length > 0 && <><h3>{t('youMightLike')}</h3><div className="card-grid sm">{rec.map(({ r, x }) => <TopicCard key={r.id} e={x!} size="sm" why={r.why} />)}</div></>}
-  </>;
-}
-function SourcesTab({ e }: { e: Entity }) {
-  const { k } = useData(); const t = useT();
-  const src = e.sources.map(id => k.sources.find(s => s.id === id)).filter(Boolean);
-  return <>
-    <p className="muted">Research confidence: <b>{e.confidence}</b> · verification: <b>{e.verification}</b> · content version {e.version}</p>
-    <ol className="sources">{src.map(s => <li key={s!.id}>
-      <b>{s!.title}</b>{s!.publisher && <> — {s!.publisher}</>} <span className={`rel rel-${s!.reliability}`}>{s!.type}</span>
-      {s!.url && <div className="src-url">{s!.url}</div>}{s!.accessed && <small>{t('accessed')} {s!.accessed}</small>}
-    </li>)}</ol>
-  </>;
-}
+export const topicGo = go; export { HTML_LANG, Rail };

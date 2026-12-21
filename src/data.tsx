@@ -66,6 +66,10 @@ export function useText() {
     lang,
     title: (e: Entity) => pick(lang, { new: e.i18n.new?.title ?? e.title.new, ne: e.i18n.ne?.title ?? e.title.ne, en: e.title.en }),
     summary: (e: Entity) => pick(lang, { new: e.i18n.new?.lead, ne: e.i18n.ne?.summary, en: e.summary }),
+    /** Longer Nepali drafts, used for Nepali and as the visible fallback for Nepal Bhasa. */
+    long: (e: Entity) => lang === 'en' ? null : e.i18n.ne?.long ?? null,
+    /** English source text with its Nepali draft, when there is one. */
+    or: (en: string, ne?: string | null) => pick(lang, { ne, en }),
     cat: (c: Category) => pick(lang, { new: c.title.new, ne: c.i18n?.ne?.title ?? c.title.ne, en: c.title.en }),
     blurb: (c: Category) => pick(lang, { ne: c.i18n?.ne?.blurb, en: c.blurb }),
     sub: (c: Category, s: string) => pick(lang, { ne: c.i18n?.neSubcategories?.[s], en: s }),

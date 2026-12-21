@@ -2,27 +2,17 @@ import { useEffect, useRef, useState, ReactNode } from 'react';
 import type { Photo, Voice, Lang, Recording, VideoClip } from '../types';
 import { url, useT, useLang, LANG_NAME, HTML_LANG, type Txt } from '../data';
 
-// ---------------------------------------------------------------- icons (no emoji / glyph fonts)
-const PATHS: Record<string, string> = {
-  play: 'M8 5v14l11-7z', pause: 'M7 5h4v14H7zM13 5h4v14h-4z', close: 'M6 6l12 12M18 6L6 18', prev: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7',
-  replay: 'M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4', cc: 'M4 6h16v12H4zM10 10.5a2 2 0 1 0 0 3M16 10.5a2 2 0 1 0 0 3', story: 'M4 5h16v14H4zM10 9l5 3-5 3z',
-  quiz: 'M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.5', link: 'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1',
-  info: 'M12 8v.5M12 11v6', search: 'M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM15.5 15.5L20 20', globe: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z',
-  film: 'M4 5h16v14H4zM8 5v14M16 5v14M4 9h4M4 15h4M16 9h4M16 15h4', camera: 'M4 8h4l2-2h4l2 2h4v11H4zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z', frame: 'M3 4h18v16H3zM6 7h12v10H6zM6 17l4-5 3 3 2-2 3 4',
-  back: 'M19 12H5M11 18l-6-6 6-6', volume: 'M5 10v4h3l4 4V6L8 10zM16 9a4 4 0 0 1 0 6',
-};
-export function Icon({ name, size = 22 }: { name: keyof typeof PATHS | string; size?: number }) {
-  return <svg className="icon" width={size} height={size} viewBox="0 0 24 24" aria-hidden fill={['play', 'pause'].includes(name) ? 'currentColor' : 'none'}
-    stroke="currentColor" strokeWidth={['play', 'pause'].includes(name) ? 0 : 1.8} strokeLinecap="round" strokeLinejoin="round"><path d={PATHS[name] ?? PATHS.info} /></svg>;
-}
+export { Icon } from '../ui/icons';
+import { Icon } from '../ui/icons';
+import { getConfig, getSettings, useSettings } from '../core/store';
 
 // ---------------------------------------------------------------- quality profile
 // high: WebGL depth parallax + 1080p film · balanced: CSS Ken Burns · low: static images, no motion.
 export type Quality = 'high' | 'balanced' | 'low';
 export function quality(): Quality {
-  const q = new URLSearchParams(location.search).get('quality') ?? localStorage.getItem('kiosk.quality');
+  if (getSettings().reduced) return 'low';
+  const q = new URLSearchParams(location.search).get('quality') ?? localStorage.getItem('kiosk.quality') ?? getConfig().quality;
   if (q === 'high' || q === 'balanced' || q === 'low') return q;
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return 'low';
   const cores = navigator.hardwareConcurrency ?? 4; const mem = (navigator as any).deviceMemory ?? 4;
   return cores >= 6 && mem >= 4 ? 'high' : 'balanced';
 }
