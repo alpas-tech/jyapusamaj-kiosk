@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-21T09:44:17.157Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "topic/haku-patasi/steps",
+   "name": "topic_haku-patasi_steps-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Haku patasi (sari negro con borde rojo)"
+  },
+  {
+   "route": "topic/krishna-mandir/anatomy",
+   "name": "topic_krishna-mandir_anatomy-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Krishna Mandir, Patan"
+  },
+  {
+   "route": "topic/mataya/related",
+   "name": "topic_mataya_related-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Mataya (la fiesta de las luces de Patan)"
+  },
+  {
+   "route": "topic/dhime",
+   "name": "topic_dhime-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Tambor dhime (dhimay)"
+  }
+ ]
+}

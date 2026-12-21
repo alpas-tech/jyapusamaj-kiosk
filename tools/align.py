@@ -28,6 +28,21 @@ if LANG != "en":
     import uroman as ur
     U = ur.Uroman()
 
+if LANG == "ja":
+    import fugashi
+    TAG = fugashi.Tagger()
+if LANG == "zh":
+    import jieba
+def segment(text):
+    """Words for scripts written without spaces; punctuation stays with the word before it."""
+    if LANG == "zh": parts = [(w, w) for w in jieba.cut(text) if w.strip()]
+    elif LANG == "ja": parts = [(w.surface, getattr(w.feature, "pron", None) or getattr(w.feature, "kana", None) or w.surface) for w in TAG(text)]  # kanji are read by the dictionary, not as Chinese
+    else: return None
+    out = []
+    for w, r in parts:
+        if out and not re.search(r"\w", w): out[-1] = (out[-1][0] + w, out[-1][1])
+        else: out.append((w, r))
+    return out
 def romanise(word):
     if LANG == "en": r = word
     else: r = U.romanize_string(word)
@@ -36,6 +51,8 @@ def romanise(word):
     return r
 
 def tokens(text):
+    seg = segment(text)
+    if seg: return [(w, romanise(re.sub(r"[^\w]", "", r))) for w, r in seg]
     raw = [w for w in re.split(r"\s+", text) if w]
     out = []
     for w in raw:

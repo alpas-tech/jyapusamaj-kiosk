@@ -1,4 +1,39 @@
 {
   "format": 1,
-  "packs": []
+  "packs": [
+    {
+      "code": "hi",
+      "file": "data/packs/hi.json",
+      "format": 1,
+      "version": "bacd06803a97",
+      "bytes": 465174,
+      "sha256": "755e43ca063894016d0d48187c6644271fa097a5f8103d78a7cf4cdbc44f2dde",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 0.3246726034573075,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
+      "code": "es",
+      "file": "data/packs/es.json",
+      "format": 1,
+      "version": "7e37773580d8",
+      "bytes": 284504,
+      "sha256": "2dd2dc87b0d6ec4ff79c0995c3a92ab6698c3b211bcc8119f4a961aa4a3a9483",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 0.4033525405971713,
+        "narration": 0,
+        "subtitles": 0
+      }
+    }
+  ]
 }

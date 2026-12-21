@@ -27,7 +27,7 @@ DEV = "mps" if torch.backends.mps.is_available() else "cpu"
 # plausible chars/second (incl. spaces) per language; outside → retry
 # ne: natural narration measured at ~11–13 chars/s; above ~15.5 the Qwen3-TTS fine-tune has dropped words (found by
 # forced-alignment scores collapsing on long texts), so the bound is tight and long texts are synthesised per sentence.
-RATE = {"en": (8, 22), "ne": (7, 15.5), "new": (4, 22)}[LANG]
+RATE = {"en": (8, 22), "ne": (7, 15.5), "new": (4, 22), "zh": (2.5, 7.5), "ja": (3.5, 10), "ko": (3, 10), "th": (6, 20)}.get(LANG, (7, 22))
 
 def key(j): return hashlib.sha1(f"{j['text']}|{j.get('voice')}|{ENGINE}".encode()).hexdigest()[:12]
 
@@ -85,8 +85,24 @@ elif LANG == "new":
         torch.manual_seed(seed)
         with torch.no_grad(): w = mdl(**tok(text, return_tensors="pt")).waveform[0].numpy()
         return w, mdl.config.sampling_rate
+elif jobs and jobs[0]["voice"].get("engine") == "kokoro":  # language packs (content/i18n/voices.json)
+    ENGINE = "kokoro-82m"
+    from kokoro import KPipeline
+    pipe = KPipeline(lang_code=jobs[0]["voice"]["code"], repo_id="hexgrad/Kokoro-82M")
+    import re
+    lex = ROOT / f"content/i18n/pronunciation/{LANG}.json"
+    LEX = json.loads(lex.read_text())["words"] if lex.exists() else {}
+    say = lambda t: re.sub(r"\w+", lambda m: LEX.get(m[0].lower(), m[0]), t) if LEX else t  # respelled for the voice only, word for word
+    ENGINE += "+lex" + hashlib.sha1(json.dumps(LEX, sort_keys=True).encode()).hexdigest()[:6] if LEX else ""
+    def synth(text, voice, seed):
+        text = say(text)
+        # sentence by sentence: long inputs would be cut at the model's 510-phoneme limit; the pause between sentences is real silence
+        out = []
+        for s in [x for x in re.split(r"(?<=[。！？])|(?<=[.!?।])\s+", text) if x and x.strip()]:
+            out += [np.concatenate([x.audio.numpy() for x in pipe(s.strip(), voice=voice["voice"], speed=0.95)]), np.zeros(int(24000 * 0.22), dtype=np.float32)]
+        return np.concatenate(out[:-1]), 24000
 else:
-    sys.exit("lang must be en | ne | new")
+    sys.exit(f"no narration engine for {LANG}: see content/i18n/voices.json")
 
 done = skipped = failed = 0; t0 = time.time()
 for idx, j in enumerate(jobs):

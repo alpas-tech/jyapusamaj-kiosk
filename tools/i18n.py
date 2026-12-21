@@ -59,6 +59,7 @@ def strings():
     print(f"{len(L)} strings, {sum(len(x['en']) for x in L)} characters; first tier {len(a)} / {sum(len(x['en']) for x in a)}")
     return L
 
+ROMAN = {r: i for i, r in enumerate("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI".split(), 1)}  # centuries in Romance languages, Russian…
 SCRIPT = {"deva": r"[\u0900-\u097f]", "hans": r"[\u4e00-\u9fff]", "hant": r"[\u4e00-\u9fff]", "jpan": r"[\u3040-\u30ff\u4e00-\u9fff]", "kore": r"[\uac00-\ud7af]",
           "beng": r"[\u0980-\u09ff]", "thai": r"[\u0e00-\u0e7f]", "arab": r"[\u0600-\u06ff]", "cyrl": r"[\u0400-\u04ff]", "latn": r"[A-Za-z\u00c0-\u024f\u1e00-\u1eff]"}
 MIN = {"hans": .16, "hant": .16, "jpan": .22, "kore": .28}
@@ -75,8 +76,8 @@ def problems(lang, src, tr, terms):
         if len(en) > 60 and len(t) < len(en) * MIN.get(sc, .5): w("looks shortened")
         if len(en) > 40 and len(t) > len(en) * 2.4: w("looks padded")
         if sc == "latn" and t == en and len(en.split()) > 4: w("untranslated")
-        a, b = digits(en), digits(t)
-        miss = [n for n in a if a.count(n) > b.count(n) and n > 12]
+        a, b = digits(en), digits(t) + [ROMAN[r] for r in re.findall(r'\b[IVX]{1,5}\b', t) if r in ROMAN]
+        miss = [n for n in a if a.count(n) > b.count(n) and n > 12 and not (x['kind'] == 'narration' and n < 22)]  # centuries may be spelled out for the voice
         if miss and x["kind"] != "ui": w(f"number {miss} lost")
         if re.search(r"[\u2014]", t) and "\u2014" not in en: w("em dash added")
         for g in terms:

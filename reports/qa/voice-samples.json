@@ -1,0 +1,100 @@
+{
+ "ja/jf_alpha": {
+  "similarity": 1.0,
+  "seconds": 10.3,
+  "charsPerSec": 5.3,
+  "heard": "パタンの古い中庭に太鼓の音が響きますジャプの農民はディメを打ちおばあさんは祭りのためにヨマリを作ります",
+  "date": "2026-12-21"
+ },
+ "ja/jf_tebukuro": {
+  "similarity": 0.97,
+  "seconds": 12.4,
+  "charsPerSec": 4.4,
+  "heard": "パタンの古い中庭に太鼓の音が響きます。ジャプの農民はリメを打ち、おばあさんは祭りのためにヨマリを作ります。",
+  "date": "2026-12-21"
+ },
+ "ja/jm_kumo": {
+  "similarity": 0.941,
+  "seconds": 11.6,
+  "charsPerSec": 4.7,
+  "heard": "パタンの古い中庭に太鼓の音が響きますジャプの農民はディメを打ちおばあさんは祭りのために読まりを作ります",
+  "date": "2026-12-21"
+ },
+ "zh/zf_xiaoxiao": {
+  "similarity": 0.853,
+  "seconds": 8.4,
+  "charsPerSec": 4.5,
+  "heard": "在帕坛古老的庭院里鼓声阵阵,甲浦农民敲起嫡眉鼓奶奶正在为节日制作甜米糕",
+  "date": "2026-12-21"
+ },
+ "zh/zf_xiaoyi": {
+  "similarity": 0.882,
+  "seconds": 8.3,
+  "charsPerSec": 4.6,
+  "heard": "在帕唐古老的庭院里,鼓声阵阵,甲普农民敲起嫡眉鼓,奶奶正在为节日制作甜米糕",
+  "date": "2026-12-21"
+ },
+ "zh/zm_yunxi": {
+  "similarity": 0.882,
+  "seconds": 8.1,
+  "charsPerSec": 4.7,
+  "heard": "在帕潭古老的庭院里鼓声阵阵甲浦农民敲起迪美鼓奶奶正在为节日制作甜米糕",
+  "date": "2026-12-21"
+ },
+ "zh/zm_yunjian": {
+  "similarity": 0.882,
+  "seconds": 8.5,
+  "charsPerSec": 4.5,
+  "heard": "在帕潭古老的庭院里鼓声阵阵甲浦农民敲起迪美鼓奶奶正在为节日制作甜米糕",
+  "date": "2026-12-21"
+ },
+ "es/ef_dora": {
+  "similarity": 0.973,
+  "seconds": 8.5,
+  "charsPerSec": 16.0,
+  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores giapu tocan el deime y la abuela prepara yomari para la fiesta.",
+  "date": "2026-12-21"
+ },
+ "es/em_alex": {
+  "similarity": 0.973,
+  "seconds": 8.6,
+  "charsPerSec": 15.9,
+  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores giapu tocan el deime y la abuela prepara yomari para la fiesta.",
+  "date": "2026-12-21"
+ },
+ "es/em_santa": {
+  "similarity": 0.973,
+  "seconds": 8.6,
+  "charsPerSec": 15.9,
+  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores giapu tocan el deime y la abuela prepara yomari para la fiesta.",
+  "date": "2026-12-21"
+ },
+ "hi/hf_alpha": {
+  "similarity": 0.956,
+  "seconds": 10.1,
+  "charsPerSec": 11.4,
+  "heard": "पाटन के पुराने चौक में धोल की आवाज गुंजती है, ज्यापू किसान धिमे बजाते हैं और दादी त्योहार के लिए योम्री बनाती हैं।",
+  "date": "2026-12-21"
+ },
+ "hi/hf_beta": {
+  "similarity": 0.933,
+  "seconds": 9.1,
+  "charsPerSec": 12.6,
+  "heard": "पाटन के पुराने चौक में धोल की आवाज गुंचती है, ज्यापु किसान धिमे बजाते हैं और दादी त्योहार के लिए योम्री बनाती हैं.",
+  "date": "2026-12-21"
+ },
+ "hi/hm_omega": {
+  "similarity": 0.956,
+  "seconds": 10.7,
+  "charsPerSec": 10.8,
+  "heard": "पाटन के पुराने चौक में धोल की आवाज गुंजती है, ज्यापू किसान धिमे बजाते हैं और दादी त्योहार के लिए योम्री बनाती हैं।",
+  "date": "2026-12-21"
+ },
+ "hi/hm_psi": {
+  "similarity": 0.944,
+  "seconds": 10.8,
+  "charsPerSec": 10.6,
+  "heard": "पाटन के पुराने चौक में धोल की आवाज गुंजती है, ज्यापु किसान धिमे बजाते हैं और दादी त्योहार के लिए योम्री बनाती हैं.",
+  "date": "2026-12-21"
+ }
+}

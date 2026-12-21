@@ -18,6 +18,9 @@ Readers: museum visitors standing at a touchscreen in Lalitpur, Nepal. Many are 
 9. Names of newspapers, licences and website titles stay as they are.
 10. Address the visitor politely and in one consistent form (for example Sie, usted, vous, आप, です・ます).
 
+11. Centuries in the form your language uses (siglo XVII, XVIIe siècle, 17世紀). In `narration` rows write them so that a voice reads them correctly.
+12. If the English itself looks wrong or contradicts another row, translate it as it is and report the id. Do not correct facts silently.
+
 **Check** with `python3 tools/i18n.py check <lang> NN`. It looks for missing rows, wrong script, lost numbers, shortened text and terms rendered differently. Fix real problems; a flag that is wrong in context (for example an inflected term) may stay, or add the form to `terms.json`.
 
 All drafts are published as "AI draft, awaiting review" until a native speaker has reviewed them.
