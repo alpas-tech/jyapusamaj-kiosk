@@ -87,7 +87,7 @@ export function integrate() {
     const bundle = {
       generated: new Date().toISOString(), contentVersion: entities.reduce((n, e) => n + e.version, 0),
       notice: 'All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; photographs shown with depth motion are animated, not original footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.',
-      categories, entities, stories, timeline, quiz, vocab,
+      categories, entities, stories, timeline, quiz, vocab, texts: neL?.texts ?? {},
       sources: reg.sources.filter(s => usedSources.has(s.id)).map(({ aliases, usedBy, ...s }) => s),
     };
     writeJSON(path.join(P.data, 'knowledge.json'), bundle);

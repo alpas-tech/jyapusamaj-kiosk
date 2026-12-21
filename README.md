@@ -2,6 +2,10 @@
 
 An offline, touch-first museum kiosk about Newa civilization, Jyapu heritage, Lalitpur (Patan / Yala) and Jyapu Samaj. All of the app's content is generated from a structured, source-cited cultural knowledge repository. No cultural topic is hardcoded in the UI.
 
+> **Documentation:** start with [docs/PRODUCTION_READINESS.md](docs/PRODUCTION_READINESS.md) for what is finished and what is not, [docs/KIOSK_SETUP_GUIDE.md](docs/KIOSK_SETUP_GUIDE.md) to install, [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) and [docs/SCREEN_INVENTORY.md](docs/SCREEN_INVENTORY.md) to change the app.
+> **Checks:** `npm run production:verify`, `npm run qa:flows`, `npm run qa:screens`, `npm run qa:soak`.
+> **Android kiosk app:** `android/` (native wrapper with setup wizard, PIN and administration).
+
 ## Quick start
 
 ```bash

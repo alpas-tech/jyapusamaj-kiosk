@@ -1,0 +1,18 @@
+{
+ "id": "topic-digu-dyah",
+ "hash": "7a3a115741f3",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7696,
+ "text": "दिगु द्यः, कुलदेवताको पूजा। दिगु पूजा एउटै पुर्खाबाट आएका सबै घरपरिवारले हरेक वर्ष गर्ने कुलदेवता, दिगु द्यः, को पूजा हो। यसले परिवारका छरिएका शाखाहरूलाई कुलका थकालीको नेतृत्वमा फेरि एकै ठाउँमा भेला गराउँछ।",
+ "seconds": 18.28,
+ "charsPerSec": 11.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

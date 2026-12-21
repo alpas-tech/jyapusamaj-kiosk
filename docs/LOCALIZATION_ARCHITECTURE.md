@@ -19,7 +19,7 @@ Nepal Bhasa → Nepali → English, for each text separately. The screen names t
 `source` (written in English from cited sources), `draft` (AI translation, not reviewed), `sourced-unverified` (copied from a Nepal Bhasa source, not checked by a speaker), `verified` (a named reviewer has approved it). **Nothing is `verified` yet.**
 
 ## Nepal Bhasa is not finished
-There is no dependable automatic translation into Nepal Bhasa, so the project does not invent it. Completing the default language needs a translator. Order of work: about 195 interface strings, the 140 topics without a Nepal Bhasa title, then stories. Paste approved text into the `new/` files with `status: "verified"` and the reviewer's name, and run `npm run content:integrate`.
+There is no dependable automatic translation into Nepal Bhasa, so the project does not invent it. Completing the default language needs a translator. Order of work: about 198 interface strings, the 140 topics without a Nepal Bhasa title, then stories. Paste approved text into the `new/` files with `status: "verified"` and the reviewer's name, and run `npm run content:integrate`.
 
 ## Rules in code
 - `t(key)` for interface, `tx.*` and `<Tx>` for content; both set `lang` on the element.

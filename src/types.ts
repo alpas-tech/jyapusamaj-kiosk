@@ -52,7 +52,7 @@ export interface Source { id: string; title: string; publisher: string | null; u
 export interface QuizQ { id: string; entityId: string; category: string; q: string; options: string[]; answer: number; explain: string;
   i18n: { ne: { q: string; options: string[]; explain: string } | null } }
 export interface Knowledge {
-  generated: string; contentVersion: number; notice: string;
+  generated: string; contentVersion: number; notice: string; texts?: Record<string, string>;
   categories: Category[]; entities: Entity[]; stories: Story[];
   timeline: { date: string; sortYear: number; label: string; ne?: { label: string; date: string } | null; sources: string[]; entityId: string; entityTitle: string; category: string }[];
   quiz: QuizQ[];

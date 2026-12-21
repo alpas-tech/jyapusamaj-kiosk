@@ -21,7 +21,7 @@ export function WatchScreen({ id }: { id?: string }) {
   const v = vids.find(x => x.id === id); const s = id ? storyById.get(id) : undefined; const fl = s && (['new', 'ne', 'en'] as const).filter(l => tx.lang === 'new' || l !== 'new').filter(l => tx.lang !== 'en' || l === 'en').find(l => s.films[l]);
   const close = () => go('watch');
   return <div className="watch"><Backdrop name="watch" dim="dark" /><ScreenHead title={t('watch')} />
-    <section className="watch-real"><h2>{t('authenticFootage')}</h2>{vids.map(x => <a key={x.id} className="screenpic" href={href(`watch/${x.id}`)}><img src={url(x.poster)} alt="" /><span><Icon name="play" /><b>{x.title}</b><small>{x.place} · {mmss(x.duration)} · {x.creator}</small></span></a>)}<p className="muted">{t('watchNote')}</p></section>
+    <section className="watch-real"><h2>{t('authenticFootage')}</h2>{vids.map(x => <a key={x.id} className="screenpic" href={href(`watch/${x.id}`)}><img src={url(x.poster)} alt="" /><span><Icon name="play" /><b>{tx.more(x.title).text}</b><small>{tx.more(x.place).text} · {mmss(x.duration)} · {x.creator}</small></span></a>)}<p className="muted">{t('watchNote')}</p></section>
     <section className="watch-films"><header><h2>{t('storyFilms')} <small>{films.length}</small></h2>{nav}</header><div className="film-grid">{page.map(f => <a key={f.id} className="film" href={href(`watch/${f.id}`)}><Cover e={byId.get(f.entityId)!} sizes="300px" label={false} /><span><Tx txt={tx.story(f)} as="b" /></span></a>)}</div></section>
     {v && <VideoStage v={v} onClose={close} />}{s && fl && <VideoStage films={{ title: tx.story(s).text, file: s.films[fl]!.file, subtitles: s.films[fl]!.subtitles, lang: fl }} onClose={close} />}</div>;
 }

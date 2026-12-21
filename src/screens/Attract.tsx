@@ -32,7 +32,7 @@ export function Attract({ onBegin }: { onBegin: () => void }) {
     {it.kind === 'brand' && <div className="at-brand" key={i}><Mark animate /><Wordmark /><NewaWord /></div>}
     {it.kind === 'photo' && it.text && <div className="at-feature" key={`f${i}`}>{(() => { const ti = tx.title(it.e), su = tx.summary(it.e); return <><Tx txt={ti} as="h2" />{ti.lang !== 'en' && <span className="at-en" lang="en">{it.e.title.en}</span>}<Tx txt={su} as="p" /></>; })()}</div>}
     {it.kind !== 'brand' && <span className="at-corner"><Mark /><Wordmark sub={false} /></span>}
-    <span className="at-credit">{it.kind === 'photo' ? <><Tx txt={tx.or(it.p.caption, it.p.captionNe)} /><Credit p={it.p} animated /></> : it.kind === 'video' ? <span className="credit">{it.v.title} · {it.v.creator} · {it.v.licence}</span> : <span className="credit">Jyapu Samaj, Lalitpur · ज्यापु समाज, ललितपुर</span>}</span>
+    <span className="at-credit">{it.kind === 'photo' ? <><Tx txt={tx.or(it.p.caption, it.p.captionNe)} /><Credit p={it.p} animated /></> : it.kind === 'video' ? <span className="credit">{tx.more(it.v.title).text} · {it.v.creator} · {it.v.licence}</span> : <span className="credit">Jyapu Samaj, Lalitpur · ज्यापु समाज, ललितपुर</span>}</span>
     <span className="at-touch"><i><Icon name="hand" /></i><span><b lang="ne">सुरु गर्न छुनुहोस्</b><small lang="en">Touch to begin</small></span></span>
   </button>;
 }
