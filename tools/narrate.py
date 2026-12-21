@@ -44,7 +44,7 @@ elif LANG == "ne":
     ENGINE = "ngo-nepali-tts-v1"
     from qwen_tts.inference.qwen3_tts_model import Qwen3TTSModel
     m = Qwen3TTSModel.from_pretrained("nepalgetonline/ngo-nepali-tts-v1", device_map=DEV, dtype=torch.float32)
-    import re
+    import re, gc
     def chunks(text, limit=150):
         """Sentences (। ? ! .), merged up to `limit` chars; an over-long sentence is split at commas."""
         sents = [x.strip() for x in re.split(r"(?<=[।?!.])\s+", text) if x.strip()]
@@ -57,8 +57,13 @@ elif LANG == "ne":
         return out
     def synth_one(text, voice, seed):
         torch.manual_seed(seed)
-        wavs, sr = m.generate_custom_voice(text=text, speaker=voice["voice"], language="Auto", temperature=0.7, top_p=0.9)
-        return np.asarray(wavs[0], dtype=np.float32), sr
+        with torch.inference_mode():
+            wavs, sr = m.generate_custom_voice(text=text, speaker=voice["voice"], language="Auto", temperature=0.7, top_p=0.9)
+        w = np.asarray(wavs[0], dtype=np.float32).copy(); del wavs
+        # the MPS caching allocator keeps a block per sequence length and never shrinks: release it after every chunk
+        gc.collect()
+        if DEV == "mps": torch.mps.empty_cache()
+        return w, sr
     def synth(text, voice, seed):
         # each chunk gets its own rate check and retries, so a dropped clause is caught where it happens
         pieces, sr = [], 24000

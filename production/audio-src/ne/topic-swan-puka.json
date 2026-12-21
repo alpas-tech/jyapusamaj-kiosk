@@ -1,0 +1,18 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "4df3f158151a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7953,
+ "text": "स्वँ पुका। स्वँ पुका फोक्सोभित्र मसलेदार घोल भरेर, उमालेर, टुक्रा पारेर तारिने नेवार भोजको परिकार हो। परम्परागत रूपमा यसलाई विशेष भोजमा मुख्य खानापछि र मिठाइअघि पस्किन्छ।",
+ "seconds": 15.64,
+ "charsPerSec": 10.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

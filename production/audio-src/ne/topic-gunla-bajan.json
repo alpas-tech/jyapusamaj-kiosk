@@ -1,0 +1,18 @@
+{
+ "id": "topic-gunla-bajan",
+ "hash": "4daed1a4429c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7138,
+ "text": "गुंला बाजा। गुंला बाजा नेपाल संवत्को पवित्र दशौँ महिना गुंला, करिब अगस्ट, मा नेवारहरूले जुलुसमा बजाउने बौद्ध भक्ति सङ्गीत हो। धाः बाजाको अगुवाइमा समूहहरूले बिहान सबेरै स्वयम्भूको परिक्रमा गर्छन् र स्तूप तथा बहालहरूमा पुग्छन्।",
+ "seconds": 20.28,
+ "charsPerSec": 11.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}
