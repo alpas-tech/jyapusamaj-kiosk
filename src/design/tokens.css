@@ -5,6 +5,7 @@
 @font-face { font-family: 'Noto Sans Devanagari'; src: url('../../public/fonts/NotoSansDevanagari.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: 'Noto Sans Newa'; src: url('../../public/fonts/NotoSansNewa.ttf') format('truetype'); font-display: swap; }
 @font-face { font-family: 'Nithya Ranjana'; src: url('../../public/fonts/NithyaRanjanaNU-Regular.otf') format('opentype'); font-display: swap; }
+:root { --full: 100vh; } @supports (height: 100dvh) { :root { --full: 100dvh; } } /* older kiosk WebViews have no dvh */
 :root {
   /* brand */
   --red: #8B3026; --red-deep: #6b2119; --red-bright: #b04534; --gold: #D4AF67; --gold-deep: #7d5a1c; --wood: #38251C; --wood-deep: #241711;

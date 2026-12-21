@@ -1,0 +1,18 @@
+{
+ "id": "topic-ihi-bel-bibaha",
+ "hash": "b0fdaef9dbe5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7864,
+ "text": "ईही, बेल विवाह। ईही एउटा नेवार संस्कार हो, जसमा सामान्यतया पाँचदेखि नौ वर्षका साना केटीहरूको बेलको फलले प्रतिनिधित्व गर्ने दैवी बेहुलासँग प्रतीकात्मक विवाह गरिन्छ। यसले केटीलाई आफ्नो परिवार र जातको पूर्ण सदस्य बनाउँछ।",
+ "seconds": 20.48,
+ "charsPerSec": 10.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

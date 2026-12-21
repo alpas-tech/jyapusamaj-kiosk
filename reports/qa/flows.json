@@ -1,117 +1,117 @@
 {
- "ran": "2026-12-21T08:40:31.684Z",
+ "ran": "2026-12-21T08:56:33.726Z",
  "passed": 22,
  "total": 22,
  "results": [
   {
    "test": "attract to welcome to home, Nepal Bhasa by default",
    "ok": true,
-   "ms": 3000
+   "ms": 3413
   },
   {
    "test": "the warning can be dismissed",
    "ok": true,
-   "ms": 5013
+   "ms": 5384
   },
   {
    "test": "changing language keeps the topic",
    "ok": true,
-   "ms": 1208
+   "ms": 1266
   },
   {
    "test": "idle session warns, then resets everything",
    "ok": true,
-   "ms": 7841
+   "ms": 7077
   },
   {
    "test": "subtitles follow the narration clock",
    "ok": true,
-   "ms": 1860
+   "ms": 1968
   },
   {
    "test": "a broken recording does not hold the session open",
    "ok": true,
-   "ms": 7195
+   "ms": 6588
   },
   {
    "test": "changing language keeps the place in a story",
    "ok": true,
-   "ms": 3943
+   "ms": 3467
   },
   {
    "test": "no reset while a video plays",
    "ok": true,
-   "ms": 10603
+   "ms": 10618
   },
   {
    "test": "the page holds no PIN, no admin screen and no way to unlock",
    "ok": true,
-   "ms": 925
+   "ms": 1469
   },
   {
    "test": "configuration from the native app is applied live",
    "ok": true,
-   "ms": 1228
+   "ms": 1521
   },
   {
    "test": "volume and mute reach the native app",
    "ok": true,
-   "ms": 1338
+   "ms": 1887
   },
   {
    "test": "native pause and resume hold the story",
    "ok": true,
-   "ms": 1787
-  },
-  {
-   "test": "quiz can be finished",
-   "ok": true,
-   "ms": 1198
+   "ms": 2009
   },
   {
    "test": "no reset while narration plays; reset after it stops",
    "ok": true,
-   "ms": 13947
+   "ms": 14035
+  },
+  {
+   "test": "quiz can be finished",
+   "ok": true,
+   "ms": 1831
   },
   {
    "test": "only one voice at a time",
    "ok": true,
-   "ms": 2621
+   "ms": 3116
   },
   {
    "test": "search finds a topic with the on-screen keyboard",
    "ok": true,
-   "ms": 932
+   "ms": 1112
   },
   {
    "test": "an unknown address offers a way home",
    "ok": true,
-   "ms": 352
+   "ms": 335
   },
   {
    "test": "ordering game can be won",
    "ok": true,
-   "ms": 2299
-  },
-  {
-   "test": "puzzle can be solved",
-   "ok": true,
-   "ms": 3474
+   "ms": 2603
   },
   {
    "test": "holding the mark for five seconds asks the native app, a short press does not",
    "ok": true,
-   "ms": 8624
+   "ms": 8835
+  },
+  {
+   "test": "puzzle can be solved",
+   "ok": true,
+   "ms": 4462
   },
   {
    "test": "works with the network cut after the first load",
    "ok": true,
-   "ms": 4772
+   "ms": 6633
   },
   {
    "test": "memory game can be won",
    "ok": true,
-   "ms": 12313
+   "ms": 12700
   }
  ]
 }

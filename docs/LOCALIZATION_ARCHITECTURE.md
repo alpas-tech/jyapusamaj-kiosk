@@ -7,8 +7,8 @@ Languages: Nepal Bhasa (`new`, default), Nepali (`ne`), English (`en`).
 |---|---|---|
 | Interface | `content/translations/ui.en.json`, `ui.ne.json`, `new/ui.json` | English and Nepali complete. Nepal Bhasa only where a source gave the word |
 | Topic titles and summaries | `content/topics/`, `ne/entities.json`, `new/entities.json` | Nepali draft complete. Nepal Bhasa from matching Nepal Bhasa Wikipedia articles only |
-| Descriptions, significance, facts, steps, parts, timeline, captions | `ne/long.json` | Nepali draft complete |
-| History, symbolism, practices, regional notes, visitor notes | — | **English only** |
+| Descriptions, history, significance, symbolism, practices, regional and visitor notes, facts, steps, parts, timeline, captions | `ne/long.json` | Nepali draft complete |
+| Source titles, photo credits, web addresses | — | Left in the original language on purpose |
 | Stories, quizzes | `ne/stories.json`, `ne/quizzes.json` | Nepali draft complete |
 | Android setup and administration | `android/app/src/main/res/` | See [KIOSK_SETUP_GUIDE.md](KIOSK_SETUP_GUIDE.md) |
 
