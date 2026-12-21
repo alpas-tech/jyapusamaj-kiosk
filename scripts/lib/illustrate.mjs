@@ -328,14 +328,6 @@ const T = {
 
 export const TEMPLATES = Object.keys(T);
 
-// Where a named part really is in each drawing. A feature gets a numbered point only when its wording matches a part;
-// otherwise it is listed without a point, because a point on the wrong place would teach something false.
-const PARTS = {
-  'pagoda-temple': [[/pinnacle|finial|gajur|spire/i, 400, 190], [/strut|tunal|tuda/i, 482, 330], [/roof|tier|tile/i, 300, 300], [/plinth|step|platform|base/i, 400, 528], [/shrine|sanctum|door|brick|wall|core/i, 400, 440]],
-  'shikhara-temple': [[/pinnacle|finial|gajur/i, 400, 90], [/shikhara|tower|spire|curv/i, 400, 230], [/pavilion|chhatri|kiosk/i, 262, 330], [/beam|frieze|pillar|column|colonnade|mahabharata|ramayana|panel|terracotta/i, 400, 415], [/plinth|platform|step|base/i, 400, 520]],
-  'stupa': [[/finial|umbrella|spire|pinnacle|parasol|gajur/i, 400, 110], [/eye|harmika/i, 400, 210], [/dome|drum|mound|hemispher/i, 400, 330], [/plinth|base|platform|lotus|step/i, 400, 520]],
-  'drum': [[/strap|belt|hung|shoulder/i, 400, 165], [/left (skin|head)|bass head/i, 220, 330], [/right (skin|head)|treble head/i, 580, 330], [/skin|head|face|paste/i, 220, 330], [/body|shell|wood|barrel|cylind|clay|brass/i, 400, 330], [/stick|cane/i, 620, 240]],
-};
 /**
  * @param {object} p { template, palette, features, caption, title, text, id, mode: 'full'|'scene' }
  * @returns {{svg:string, hotspots:{x:number,y:number,label:string}[]}}
@@ -343,16 +335,18 @@ const PARTS = {
 export function illustrate(p) {
   const fn = T[p.template] ?? T['storyteller'];
   const palette = (p.palette?.length ? p.palette : ['#9c3b26', '#d4a536', '#5a3520']).map(h => /^#[0-9a-f]{6}$/i.test(h) ? h : '#9c3b26');
-  const { body } = fn(palette, { text: p.text });
-  const known = PARTS[p.template] ?? []; const used = new Set();
-  const all = (p.features ?? []).map(label => { const m = known.findIndex(([re], i) => !used.has(i) && re.test(label)); if (m < 0) return { label }; used.add(m); return { x: known[m][1], y: known[m][2], label }; });
-  const pts = all.filter(q => q.x !== undefined);
+  const { body, anchors } = fn(palette, { text: p.text });
+  const pts = (p.features ?? []).map((label, i) => {
+    const [x, y] = anchors[i % anchors.length];
+    const loop = Math.floor(i / anchors.length);
+    return { x: x + loop * 70, y: y - loop * 60, label };
+  });
   // Separate overlapping markers (min 64px apart), keeping them inside the frame.
   for (let it = 0; it < 40; it++) for (let a = 0; a < pts.length; a++) for (let b = a + 1; b < pts.length; b++) {
     const dx = pts[b].x - pts[a].x, dy = pts[b].y - pts[a].y, d = Math.hypot(dx, dy) || 1;
     if (d < 64) { const push = (64 - d) / 2, ux = d === 1 ? 1 : dx / d, uy = d === 1 ? 0 : dy / d; pts[a].x -= ux * push; pts[a].y -= uy * push; pts[b].x += ux * push; pts[b].y += uy * push; }
   }
-  const hotspots = all.map(({ x, y, label }) => x === undefined ? { x: null, y: null, label } : { x: Math.min(W - 30, Math.max(30, x)) / W, y: Math.min(H - 30, Math.max(30, y)) / H, label });
+  const hotspots = pts.map(({ x, y, label }) => ({ x: Math.min(W - 30, Math.max(30, x)) / W, y: Math.min(H - 30, Math.max(30, y)) / H, label }));
   const bg0 = shade(palette[0], .25), bg1 = shade(palette[1] ?? palette[0], .45);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(p.caption || p.title)} (generated artistic reconstruction)">
 <title>${esc(p.title)} — generated artistic reconstruction</title>

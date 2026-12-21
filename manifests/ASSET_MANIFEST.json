@@ -1,5 +1,5 @@
 {
-  "count": 576,
+  "count": 574,
   "illustrations": 197,
   "sceneIllustrations": 373,
   "assets": [
@@ -6647,14 +6647,6 @@
       "license": "Project-generated; no third-party imagery"
     },
     {
-      "id": "font-Eczar.ttf",
-      "kind": "font",
-      "file": "public/fonts/Eczar.ttf",
-      "provenance": "third-party",
-      "license": "SIL Open Font License 1.1 (public/fonts/OFL.txt)",
-      "source": "https://github.com/google/fonts"
-    },
-    {
       "id": "font-NotoSans.ttf",
       "kind": "font",
       "file": "public/fonts/NotoSans.ttf",
@@ -6666,14 +6658,6 @@
       "id": "font-NotoSansDevanagari.ttf",
       "kind": "font",
       "file": "public/fonts/NotoSansDevanagari.ttf",
-      "provenance": "third-party",
-      "license": "SIL Open Font License 1.1 (public/fonts/OFL.txt)",
-      "source": "https://github.com/google/fonts"
-    },
-    {
-      "id": "font-NotoSansNewa.ttf",
-      "kind": "font",
-      "file": "public/fonts/NotoSansNewa.ttf",
       "provenance": "third-party",
       "license": "SIL Open Font License 1.1 (public/fonts/OFL.txt)",
       "source": "https://github.com/google/fonts"

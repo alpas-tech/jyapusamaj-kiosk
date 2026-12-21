@@ -4,7 +4,7 @@ export interface Voice { audio: string; subtitles: string | null; timing: string
 export type Voices = Partial<Record<Lang, Voice>>;
 export interface Photo {
   id: string; small: string; large: string; master: string; webp: { master: string; large: string; small: string } | null; depth: string | null; w: number; h: number;
-  caption: string; captionNe?: string | null; location: string | null; creator: string | null; licence: string; licenceUrl: string | null; sourceUrl: string;
+  caption: string; location: string | null; creator: string | null; licence: string; licenceUrl: string | null; sourceUrl: string;
   credit: string; source: string; kind: 'photograph' | 'artwork' | 'object';
 }
 export interface Recording { id: string; title: string; description: string; file: string; duration: number; place: string; recorded: string | null;
@@ -13,8 +13,6 @@ export interface VideoClip { id: string; title: string; description: string; fil
   place: string; recorded: string | null; creator: string; licence: string; source: string; sourceUrl: string }
 export interface Category { id: string; order: number; title: L10n; blurb: string; icon: string; count: number; subcategories: string[];
   i18n?: { ne: { title: string; blurb: string } | null; neSubcategories?: Record<string, string> } }
-/** Draft Nepali versions of the longer topic texts (content/translations/ne/long.json). */
-export interface LongText { description: string; fact: string | null; child: string | null; culturalSignificance: string | null; steps: [string, string][]; features: string[] }
 export interface Entity {
   id: string; category: string; subcategory: string; title: L10n; altNames: string[];
   nepalBhasa: { term: string | null; romanized: string; meaning: string }[];
@@ -29,12 +27,12 @@ export interface Entity {
   sources: string[]; confidence: 'high' | 'medium' | 'low'; verification: string;
   translationStatus: { ne: string; new: string };
   visual: { template: string; palette: string[]; features: string[]; caption: string };
-  illustration: string; hotspots: { x: number | null; y: number | null; label: string }[]; storyId: string | null;
+  illustration: string; hotspots: { x: number; y: number; label: string }[]; storyId: string | null;
   voice: Voices;
   photos: { hero: Photo | null; gallery: Photo[]; scenes: Photo[] };
   recordings: Recording[];
   videos: VideoClip[];
-  i18n: { ne: { title: string; summary: string; status: string; long?: LongText | null } | null; new: { title: string; lead: string | null; article: string; status: string } | null };
+  i18n: { ne: { title: string; summary: string; status: string } | null; new: { title: string; lead: string | null; article: string; status: string } | null };
   quiz: { q: string; options: string[]; answer: number; explain: string }[]; formats: string[]; version: number;
 }
 export interface Scene {
@@ -52,11 +50,11 @@ export interface Source { id: string; title: string; publisher: string | null; u
 export interface QuizQ { id: string; entityId: string; category: string; q: string; options: string[]; answer: number; explain: string;
   i18n: { ne: { q: string; options: string[]; explain: string } | null } }
 export interface Knowledge {
-  generated: string; contentVersion: number; notice: string; texts?: Record<string, string>;
+  generated: string; contentVersion: number; notice: string;
   categories: Category[]; entities: Entity[]; stories: Story[];
-  timeline: { date: string; sortYear: number; label: string; ne?: { label: string; date: string } | null; sources: string[]; entityId: string; entityTitle: string; category: string }[];
+  timeline: { date: string; sortYear: number; label: string; sources: string[]; entityId: string; entityTitle: string; category: string }[];
   quiz: QuizQ[];
-  vocab: { term: string | null; romanized: string; meaning: string; meaningNe?: string | null; entityId: string; entityTitle: string; category: string; voice: { audio: string; duration: number; label: string } | null }[];
+  vocab: { term: string | null; romanized: string; meaning: string; entityId: string; entityTitle: string; category: string; voice: { audio: string; duration: number; label: string } | null }[];
   sources: Source[];
 }
 export interface SearchDoc { id: string; type: 'topic' | 'story'; category: string; title: string; ne: string | null; new: string | null; alt: string[]; terms: string[]; text: string }
