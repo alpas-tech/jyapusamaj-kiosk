@@ -118,6 +118,46 @@ async function select() {
   console.log(`✓ ${rec.id} (${c.museum}, ${c.licence}) → ${files.large}`);
 }
 
-const cmd = { find, select }[args[0]];
+// Wellcome Collection (public catalogue API + IIIF; only PDM / CC0 / CC BY images):
+//   node scripts/media/museum.mjs wellcome <imageId> --entity <id> --kind photograph|artwork|object --caption "…" --evidence "…" [--role gallery] [--no-depth]
+async function wellcome() {
+  const imageId = args[1]; const id = flag('--entity'); const role = flag('--role', 'gallery'), kind = flag('--kind', 'photograph'), domain = flag('--domain', 'museum');
+  if (!id) throw new Error('--entity required');
+  const img = await get(`https://api.wellcomecollection.org/catalogue/v2/images/${imageId}`);
+  const loc = img.locations[0]; const lic = loc.license?.id;
+  const LIC = { pdm: ['Public Domain Mark 1.0', 'https://creativecommons.org/publicdomain/mark/1.0/', 'public-domain/CC0', false], 'cc-0': ['CC0 1.0', 'https://creativecommons.org/publicdomain/zero/1.0/', 'public-domain/CC0', false], 'cc-by': ['CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/', 'CC BY', true] }[lic];
+  if (!LIC) throw new Error(`licence ${lic} not accepted`);
+  const work = await get(`https://api.wellcomecollection.org/catalogue/v2/works/${img.source.id}?include=contributors,production,notes`);
+  const base = loc.url.replace(/\/info\.json$/, '');
+  const c = { title: work.title, pageUrl: `https://wellcomecollection.org/works/${work.id}`, image: `${base}/full/1920,/0/default.jpg` };
+  const slug = c.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 44) + '-' + createHash('sha1').update(c.pageUrl).digest('hex').slice(0, 6);
+  const dir = path.join(ROOT, 'public/media/photos', id); fs.mkdirSync(dir, { recursive: true });
+  const tmp = path.join(ROOT, 'build/museum', `wellcome-${imageId}.jpg`); fs.mkdirSync(path.dirname(tmp), { recursive: true });
+  fs.writeFileSync(tmp, await get(c.image, false));
+  const files = {};
+  for (const [k, w, q] of [['master', 1920, 86], ['large', 1600, 82], ['small', 800, 78]]) {
+    const out = path.join(dir, `${slug}-${k}.jpg`);
+    execFileSync('magick', [tmp, '-auto-orient', '-resize', `${w}x${w}>`, '-strip', '-interlace', 'Plane', '-quality', String(q), out]);
+    files[k] = path.relative(path.join(ROOT, 'public'), out).split(path.sep).join('/');
+  }
+  const [w, h] = execFileSync('magick', ['identify', '-format', '%w %h', path.join(ROOT, 'public', files.large)]).toString().split(' ').map(Number);
+  const creator = work.contributors?.map(x => x.agent.label).join('; ') || null;
+  const rec = {
+    id: `photo-${id}-${slug}`, entityId: id, role, caption: flag('--caption'), files, width: w, height: h,
+    source: 'Wellcome Collection', sourceTitle: `${work.title} (${work.notes?.find(n => /Reference$/.test(n.noteType.label))?.contents?.[0] ?? work.id})`, sourceUrl: c.pageUrl, originalUrl: c.image,
+    creator: creator ? creator.replace(/,\s*(\d{4})-(\d{4})\.?$/, ' ($1–$2)') : null, credit: 'Wellcome Collection', licence: LIC[0], licenceUrl: LIC[1], licenceKind: LIC[2],
+    attributionRequired: LIC[3], shareAlike: false, dateTaken: null, objectDate: work.production?.map(p => p.label).join('; ') || null,
+    downloaded: new Date().toISOString().slice(0, 10), modifications: ['resized', 'metadata stripped', 're-encoded JPEG'],
+    scene: null, location: 'Wellcome Collection, London', identificationEvidence: flag('--evidence'), curationNote: flag('--note'),
+    kind, noDepth: args.includes('--no-depth') || kind !== 'photograph', authenticity: kind === 'artwork' ? 'reproduction-of-artwork' : kind === 'object' ? 'museum-object-photograph' : 'authentic-historical-photograph',
+    curatedBy: `research agent (${domain})`,
+  };
+  const reg = path.join(ROOT, 'research/staging', `photos-${domain}.json`);
+  const list = fs.existsSync(reg) ? JSON.parse(fs.readFileSync(reg)) : [];
+  fs.writeFileSync(reg, JSON.stringify([...list.filter(x => x.id !== rec.id), rec], null, 2)); fs.rmSync(tmp);
+  console.log(`✓ ${rec.id} (Wellcome, ${LIC[0]}) → ${files.large}`);
+}
+
+const cmd = { find, select, wellcome }[args[0]];
 if (!cmd) { console.log('commands: find | select'); process.exit(2); }
 cmd().catch(e => { console.error('✗', e.message); process.exit(1); });

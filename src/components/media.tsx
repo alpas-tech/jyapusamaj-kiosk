@@ -42,11 +42,14 @@ export function Tx({ txt, as: As = 'span', className }: { txt: Txt; as?: any; cl
 
 // ---------------------------------------------------------------- photographs
 export function Picture({ p, className, sizes = '100vw', eager = false, alt }: { p: Photo; className?: string; sizes?: string; eager?: boolean; alt?: string }) {
-  const img = <img className={className} src={url(p.large)} srcSet={`${url(p.small)} 800w, ${url(p.large)} 1600w, ${url(p.master)} 1920w`} sizes={sizes}
+  // If a WebP derivative is missing on the server, a <picture> would show a broken image (no automatic fallback),
+  // so an error drops the <source> and the browser loads the JPEG.
+  const [noWebp, setNoWebp] = useState(false);
+  const img = <img onError={() => !noWebp && p.webp && setNoWebp(true)} className={className} src={url(p.large)} srcSet={`${url(p.small)} 800w, ${url(p.large)} 1600w, ${url(p.master)} 1920w`} sizes={sizes}
     alt={alt ?? p.caption} loading={eager ? 'eager' : 'lazy'} decoding="async" draggable={false} />;
   // WebP (same pixels, smaller files) where generated; the JPEG <img> stays the fallback and carries class/alt.
   // display:contents keeps <picture> out of layout so existing CSS on the <img> applies unchanged.
-  if (!p.webp) return img;
+  if (!p.webp || noWebp) return img;
   return <picture style={{ display: 'contents' }}><source type="image/webp" srcSet={`${url(p.webp.small)} 800w, ${url(p.webp.large)} 1600w, ${url(p.webp.master)} 1920w`} sizes={sizes} />{img}</picture>;
 }
 export function Credit({ p, animated = false }: { p: Photo; animated?: boolean }) {

@@ -11,6 +11,3 @@ build/commons-audio
 reports/screens
 *.try*.m4a
 
-# Regenerable build outputs kept out of git (rebuild: tools/film.py <lang>, tools/imgcheck.py); shipped in the kiosk package
-public/media/films/
-public/media/photos/**/*.webp

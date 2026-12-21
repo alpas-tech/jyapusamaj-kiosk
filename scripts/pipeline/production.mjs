@@ -50,7 +50,7 @@ export function photos() {
       if (!r.licence || !r.sourceUrl) { problems.push({ id: r.id, problem: 'incomplete provenance' }); continue; }
       const depth = r.files.large.replace(/-large\.jpg$/, '-depth.png');
       // artworks and museum objects are never depth-animated: parallax would misrepresent a painting or a studio object photograph
-      ok.push({ ...r, depth: r.kind === 'photograph' && fs.existsSync(path.join(P.public, depth)) ? depth : null });
+      ok.push({ ...r, depth: r.kind === 'photograph' && !r.noDepth && fs.existsSync(path.join(P.public, depth)) ? depth : null });
     }
     const byEntity = {};
     for (const r of ok) {

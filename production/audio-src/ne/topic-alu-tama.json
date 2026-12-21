@@ -1,0 +1,18 @@
+{
+ "id": "topic-alu-tama",
+ "hash": "3402d54b708e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7820,
+ "text": "आलु तामा, आलु र तामाको तरकारी। आलु तामा, नेवार प्रयोगमा छो वा छों क्वाः, आलु, तामा र सिमीको तरकारी हो। यो समय् बजिको थालमा पर्छ र नेवार भोजमा पातको दुनामा पस्किइन्छ।",
+ "seconds": 15.08,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -28,6 +28,7 @@ export function StoryPlayer({ id }: { id: string }) {
   const now = useAudioClock(audio);
   const scene = s?.scenes[n];
   const voice = scene ? tx.voice(scene.voice) : null;
+  const [filmFailed, setFilmFailed] = useState<string | null>(null); // film URL that failed to load → interactive story instead
 
   useEffect(() => {
     setTiming(null); loadTiming(voice?.timing ?? null).then(setTiming);
@@ -44,9 +45,9 @@ export function StoryPlayer({ id }: { id: string }) {
   if (!s || !scene) return <div className="pad"><a href={href('')}>{t('back')}</a></div>;
   // Low-power profile: play the pre-rendered film (hardware H.264 decode) in the best available language.
   const film = (['new', 'ne', 'en'] as const).filter(l => lang === 'en' ? l === 'en' : lang === 'ne' ? l !== 'new' : true).map(l => s.films?.[l] && { ...s.films[l]!, lang: l }).find(Boolean);
-  if (quality() === 'low' && film) return (
+  if (quality() === 'low' && film && filmFailed !== film.file) return (
     <div className="story">
-      <video className="story-video" src={url(film.file)} autoPlay controls playsInline onEnded={() => setFinished(true)}>
+      <video className="story-video" src={url(film.file)} autoPlay controls playsInline onEnded={() => setFinished(true)} onError={() => setFilmFailed(film.file)}>
         {film.subtitles && <track kind="subtitles" src={url(film.subtitles)} srcLang={HTML_LANG[film.lang]} label={LANG_NAME[film.lang]} default />}
       </video>
       {film.lang !== lang && <div className="story-film-note"><LangNote txt={{ lang: film.lang, status: film.lang === 'ne' ? 'draft' : 'source' }} /></div>}
