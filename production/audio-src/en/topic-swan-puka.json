@@ -1,0 +1,18 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "4e11b3bca503",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7948,
+ "text": "Swan Puka. Swan puka is a Newar feast dish of lungs filled with a spiced batter, boiled, sliced and fried. It is traditionally served at special dinners after the main course and before dessert. An example of the Newar practice of using nearly every part of an animal.",
+ "seconds": 18.5,
+ "charsPerSec": 14.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-licchavi-period",
+ "hash": "52698b83271c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7290,
+ "text": "The Licchavi Period. The Licchavi dynasty ruled the Kathmandu Valley from about 400 to 879 CE, creating the first well-documented Nepalese state. Its Sanskrit inscriptions, beginning with King Manadeva's of 464 CE, are the earliest written records of the valley. Licchavi sculpture, inscriptions and chaityas are among the oldest surviving works of art in the valley, and the period laid the foundations of later Newar urban and religious life, including early forms of the guthi system.",
+ "seconds": 35.025,
+ "charsPerSec": 13.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

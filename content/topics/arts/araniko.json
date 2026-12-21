@@ -1,0 +1,168 @@
+{
+  "id": "araniko",
+  "category": "arts",
+  "subcategory": "artist biography",
+  "title": {
+    "en": "Araniko, the Newar Artist",
+    "ne": "अरनिको",
+    "new": null
+  },
+  "altNames": [
+    "Arniko",
+    "Aniko",
+    "Anige",
+    "Duke of Liang"
+  ],
+  "nepalBhasa": [],
+  "summary": "Araniko (about 1244/45–1306) was a Newar artist from the Kathmandu Valley who led Nepali craftsmen to Tibet and then served the Mongol Yuan court in China, where he designed the White Stupa in Beijing. He is the best-documented Himalayan artist of his time and a national icon in Nepal.",
+  "description": "Araniko, known in Chinese records as Anige, was a young Newar artist who left the Kathmandu Valley in the 1260s and spent almost his whole working life at the court of the Mongol emperor Kublai Khan. Most of what is known about him comes from Chinese sources, especially his official biography and his funerary stele, because Nepali records do not mention him. In Tibet he supervised the building of a golden stupa for the Sakya lama Phagpa, who then sent him to Kublai Khan. At court he impressed the emperor by repairing a bronze statue and rose to become director of all artisan classes. His most famous surviving work is the White Stupa (Miaoying Temple) in Beijing, about 51 metres tall. His epitaph credits him with three stupas, nine great Buddhist temples, two Confucian shrines, one Daoist temple and countless images, and he directed very large teams of artisans, including Chinese craftsmen. Portraits of Kublai Khan and Empress Chabi and several sculptures have been attributed to him, but none can be securely proven to be his. In Nepal, stamps, the Araniko Highway and a television channel are named after him, and he has been declared a national icon.",
+  "history": "Kublai Khan asked his spiritual teacher Phagpa to build a golden stupa in Tibet. According to Nepali Times and Wikipedia, Phagpa asked King Jayabhimadeva of Nepal for 100 artists, but only 80 could be sent, and the teenage Araniko volunteered to lead them in 1260. The Rubin Museum essay instead says Phagpa invited him to the Yuan court in 1261 with twenty-four other Himalayan artisans. After the Tibetan stupa was finished, Phagpa accepted him as a disciple and sent him to Kublai Khan. Wikipedia dates his appointment as director of all artisan classes to 1273. Kublai ordered the White Stupa built in 1271; the Rubin Museum says Araniko and Rinchen Gyeltsen supervised its design between 1270 and 1279 and that it was consecrated in 1279, while Wikipedia gives a construction period of 1279–1288. He also built a stupa at Mount Wutai around 1301. He received the title Duke of Liang, trained at least two of his sons and many Chinese artists, and died in 1306.",
+  "culturalSignificance": "Araniko is the best-known example of the Newar artists whose skill was prized across Asia. Scholars credit Yuan-era patronage of his workshop with artistic and technical innovations that outlasted the dynasty, and the White Stupa became a model for later stupas in China.",
+  "religiousSignificance": "His major works were Buddhist monuments. Phagpa initiated him into Buddhist teachings, and he made a Mahakala image used in a protection ritual for Kublai Khan, according to Nepali Times.",
+  "socialSignificance": "In Nepal Araniko is honoured as a symbol of the long Nepal–China relationship; historian Satya Mohan Joshi argued he deserved to be a national icon. Nepali Times notes that he nevertheless remains something of an enigma at home.",
+  "traditions": [
+    "Newar stupa and image-making traditions carried to Tibet and China"
+  ],
+  "geography": [
+    "Kathmandu Valley (birthplace; possibly Patan)",
+    "Sakya, Tibet",
+    "Dadu (Beijing), China",
+    "Mount Wutai, China"
+  ],
+  "period": "13th century (c. 1244/45–1306)",
+  "communities": [
+    "Newar artists and craftsmen"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan vs Kathmandu (birthplace)",
+      "note": "Wikipedia notes historian Baburam Acharya suggested he may have come from Patan; Nepali Times describes him as coming from Kathmandu. No Nepali record confirms either."
+    }
+  ],
+  "practices": [
+    "Stupa and temple design",
+    "Bronze image repair and casting",
+    "Portrait painting (attributed)",
+    "Directing large artisan workshops"
+  ],
+  "process": null,
+  "symbolism": [
+    "The White Stupa of Beijing as a monument of Newar skill abroad",
+    "A national icon of Nepal–China friendship"
+  ],
+  "events": [],
+  "facts": [
+    "Araniko is called Anige in Chinese sources.",
+    "The White Stupa in Beijing is about 51 metres (167 feet) tall.",
+    "His epitaph lists three stupas, nine Buddhist temples, two Confucian shrines and one Daoist temple.",
+    "He held the title Duke of Liang at the Yuan court.",
+    "Nepal's Araniko Highway is named after him."
+  ],
+  "audiences": {
+    "child": "Long ago, a young Newar artist named Araniko travelled over the mountains to Tibet and China. The emperor Kublai Khan loved his work, and Araniko built a huge white stupa in Beijing that still stands today.",
+    "tourist": "Araniko's best-known work is the White Stupa at Miaoying Temple in Beijing. In Nepal you will meet his name on the Araniko Highway to the Tibetan border and on postage stamps.",
+    "advanced": "Anige is the best-documented Himalayan artist of the 13th century thanks to his Yuanshi biography and his 1316 spirit-way stele. Sources disagree on his birth year (1244 or 1245), on the size of the group he travelled with (80 Nepali artists in 1260, or 25 Himalayan artisans in 1261), and on the White Stupa's dates; attributions of portable works to him remain unproven."
+  },
+  "timeline": [
+    {
+      "date": "1260 CE",
+      "sortYear": 1260,
+      "label": "Leads Nepali artists to Tibet to build a golden stupa for Phagpa (Rubin Museum dates his invitation to 1261)",
+      "sources": ["src-gapa-002", "src-gapa-003", "src-gapa-001"]
+    },
+    {
+      "date": "1271 CE",
+      "sortYear": 1271,
+      "label": "Kublai Khan orders the White Stupa to be built in Dadu (Beijing)",
+      "sources": ["src-gapa-001"]
+    },
+    {
+      "date": "1273 CE",
+      "sortYear": 1273,
+      "label": "Named director of all artisan classes",
+      "sources": ["src-gapa-003"]
+    },
+    {
+      "date": "1279 CE",
+      "sortYear": 1279,
+      "label": "White Stupa consecrated (Wikipedia gives construction as 1279–1288)",
+      "sources": ["src-gapa-001", "src-gapa-003"]
+    },
+    {
+      "date": "1306 CE",
+      "sortYear": 1306,
+      "label": "Death of Araniko",
+      "sources": ["src-gapa-001", "src-gapa-002", "src-gapa-003"]
+    }
+  ],
+  "related": [
+    { "id": "lost-wax-metal-casting", "relation": "craft tradition he carried abroad" },
+    { "id": "paubha-painting", "relation": "Newar painting tradition credited with influence in China" },
+    { "id": "chaitya", "relation": "Newar stupa tradition" },
+    { "id": "newar-buddhism", "relation": "religious context of his work" },
+    { "id": "lalitpur-city", "relation": "possible birthplace" },
+    { "id": "newar-people", "relation": "community of origin" }
+  ],
+  "sources": ["src-gapa-001", "src-gapa-002", "src-gapa-003"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "not-started" },
+  "visual": {
+    "template": "stupa",
+    "palette": ["#f4f1ea", "#c9a227", "#8b1e1e", "#3a3a3a"],
+    "features": [
+      "Large white bottle-shaped stupa on a stepped base",
+      "Bronze canopy and finial on top",
+      "Young Newar artist directing craftsmen",
+      "Mountain route from Nepal to Tibet"
+    ],
+    "caption": "Artistic reconstruction of the White Stupa in Beijing, designed by Araniko"
+  },
+  "story": {
+    "title": "Araniko's journey",
+    "scenes": [
+      {
+        "heading": "A call from Tibet",
+        "narration": "In the year 1260, the Mongol emperor Kublai Khan asked his teacher Phagpa to build a golden stupa in Tibet. Phagpa asked the king of Nepal for skilled Newar artists, and a gifted teenager named Araniko offered to lead them.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "The golden stupa",
+        "narration": "In Tibet, Araniko supervised the building of the stupa. Phagpa was so impressed that he made Araniko his disciple and sent him on to the emperor's court in China.",
+        "visual": "stupa"
+      },
+      {
+        "heading": "At the court of Kublai Khan",
+        "narration": "Araniko won the emperor's trust by repairing a damaged bronze statue. In time he became director of all the empire's artisans and was later given the title Duke of Liang.",
+        "visual": "metal-craft"
+      },
+      {
+        "heading": "The White Stupa",
+        "narration": "Kublai Khan ordered a great white stupa for his capital, today's Beijing. Araniko helped design it, and it was consecrated in 1279. About fifty-one metres tall, it still stands at the Miaoying Temple.",
+        "visual": "stupa"
+      },
+      {
+        "heading": "A lasting name",
+        "narration": "Araniko died in China in 1306. Nepal remembers him with stamps and with the Araniko Highway, and he is honoured as one of the country's national icons.",
+        "visual": "storyteller"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which famous monument in Beijing is linked to Araniko?",
+      "options": ["The Great Wall", "The White Stupa", "The Forbidden City", "The Temple of Heaven"],
+      "answer": 1,
+      "explain": "Araniko helped design and supervise the White Stupa at Miaoying Temple in Beijing."
+    },
+    {
+      "q": "Which emperor did Araniko serve?",
+      "options": ["Ashoka", "Kublai Khan", "Akbar", "Genghis Khan"],
+      "answer": 1,
+      "explain": "Araniko worked at the Yuan court of Kublai Khan."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

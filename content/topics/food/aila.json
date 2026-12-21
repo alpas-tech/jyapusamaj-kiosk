@@ -1,0 +1,160 @@
+{
+  "id": "aila",
+  "category": "food",
+  "subcategory": "traditional drink",
+  "title": {
+    "en": "Aila (Newar distilled spirit)",
+    "ne": null,
+    "new": "अयला:"
+  },
+  "altNames": [
+    "Ayla",
+    "Aaila"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "anti",
+      "meaning": "the traditional vessel from which aila is poured"
+    },
+    {
+      "term": null,
+      "romanized": "shaga",
+      "meaning": "good luck; aila is offered for shaga on special occasions"
+    }
+  ],
+  "summary": "Aila is a strong spirit that Newar households distil from fermented rice or millet. It is offered to deities and ancestors, poured for guests as a sign of respect at feasts, and features in rituals such as Yenya (Indra Jatra). Presented here as cultural information, not encouragement to drink.",
+  "description": "Aila is made by fermenting rice, other grains or millet with marcha, a traditional fermentation starter, for several days and then distilling the mixture over a wood fire in traditional clay and copper vessels. The strength and quality depend on the flame and the cooling water. It is a strong spirit; ECS Nepal reports it is traditionally overproof, and its quality is tested by whether it will light. Production is mostly a household skill passed on within Newar families. It is usually prepared before festivals and socio-cultural events, offered to the gods first, and then served. At feasts it is poured from a vessel called the anti into small earthen bowls. Aged bottles are prized for occasions such as weddings.",
+  "history": "ECS Nepal reports that aila was traditionally made from rice that would otherwise go to waste after each harvest.",
+  "culturalSignificance": "Serving aila to guests is a form of respect in many Newar homes, and it is a usual companion to Newar food.",
+  "religiousSignificance": "Aila is offered to gods, ancestors and guests. In Tantric tradition, foods are grouped into meat, fish and alcohol, and offering alcohol is believed to please the Tantric deities. During Yenya (Indra Jatra), liquor is poured through a pipe from the mouth of Swet Bhairab to the crowd, which local belief associates with good health.",
+  "socialSignificance": "Aila is offered for shaga (good luck) on occasions such as birthdays, graduations and journeys. A Kathmandu Post guide to Newar feasts advises guests to keep to about two small servings and top up their bowl with water.",
+  "traditions": [
+    "Offered to deities before festivals",
+    "Poured from the anti at feasts",
+    "Offered for shaga (good luck)",
+    "Poured from Swet Bhairab's mouth at Indra Jatra"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Jyapu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Households",
+      "note": "Some families flavour aila with fruits, flowers or herbs; millet gives a stronger taste than rice."
+    }
+  ],
+  "practices": [
+    "Household distillation",
+    "Ageing in bottles for special occasions",
+    "Offering before serving"
+  ],
+  "process": [
+    {
+      "step": "Ferment",
+      "detail": "Cooked rice, other grains or millet are mixed with marcha (a traditional starter) and left to ferment for at least four to five days."
+    },
+    {
+      "step": "Distil",
+      "detail": "The fermented mash is heated over a wood fire in traditional clay and copper vessels."
+    },
+    {
+      "step": "Control quality",
+      "detail": "The heat of the flame and the cooling water determine the strength and quality."
+    },
+    {
+      "step": "Offer and serve",
+      "detail": "The spirit is offered to deities, then poured from an anti for guests."
+    }
+  ],
+  "symbolism": [
+    "Blessing and good luck (shaga)",
+    "Respect towards guests"
+  ],
+  "events": [
+    "yenya-indra-jatra"
+  ],
+  "facts": [
+    "Aila is distilled from fermented rice or millet.",
+    "It is offered to the gods before it is served.",
+    "At feasts it is poured from a vessel called the anti."
+  ],
+  "audiences": {
+    "child": "Aila is a very strong drink for grown-ups that Newar families make at home. It is offered to the gods at festivals. It is not for children.",
+    "tourist": "Aila is served in many Newar restaurants. It is a very strong spirit: if you choose to try it, drink responsibly and only if of legal drinking age.",
+    "advanced": "Its ritual role is framed in Tantric categories (mamsa, matsya, madya). Household production methods vary and are only summarised here."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "thwon",
+      "relation": "companion drink"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "served with"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "poured at"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "poured at Swet Bhairab during"
+    },
+    {
+      "id": "choila",
+      "relation": "served with"
+    }
+  ],
+  "sources": [
+    "src-food-011",
+    "src-food-010",
+    "src-food-035",
+    "src-food-012",
+    "src-food-031"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "drink",
+    "palette": [
+      "#EAF2F2",
+      "#8C5A3C",
+      "#B87333",
+      "#2F2A24"
+    ],
+    "features": [
+      "clear spirit",
+      "poured from a spouted metal vessel (anti)",
+      "small earthen bowl",
+      "served beside a feast plate"
+    ],
+    "caption": "Aila poured from an anti (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is aila poured from at a Newar feast?",
+      "options": [
+        "A glass bottle",
+        "A vessel called the anti",
+        "A teapot"
+      ],
+      "answer": 1,
+      "explain": "Aila is poured from a traditional vessel called the anti."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

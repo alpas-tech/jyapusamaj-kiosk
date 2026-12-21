@@ -1,0 +1,173 @@
+{
+  "id": "pancha-dan",
+  "category": "festivals",
+  "subcategory": "buddhist-almsgiving",
+  "title": {
+    "en": "Pancha Dan (Panjaran)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Pañcadān",
+    "Panjaran",
+    "Panchadan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Panjaran",
+      "meaning": "Newar name for the almsgiving festival, interpreted as \"offering of five gifts\""
+    }
+  ],
+  "summary": "A yearly Newar Buddhist almsgiving festival in the holy month of Gunla, when the Buddhist community gives grain, salt and money to Vajracharya and Shakya, and Dipankara Buddha images are displayed. It is the annual form of Samyak.",
+  "description": "Pancha Dan, also called Panjaran, is one of the highlights of Gunla for Newar Buddhists. Bajracharya and Shakya men go on an alms round, collecting rice and money. Households and roadsides set up shrines with Buddha statues and paubha paintings. The main gifts are unhusked rice, husked rice, wheat, salt and money, along with everyday monastic utensils. Donors recite verses for each gift. A procession follows a fixed route through the main monastery courtyards (bahal and bahi) of each town. In Patan, the Dipankara figures are placed at the end of the procession in the Nag Bahal courtyard. For the rest of Gunla, these images are displayed in monastery courtyards and guarded by Vajracharya and Shakya who stay in the monastery for the month. Dates vary between Kathmandu and Lalitpur.",
+  "history": "The ISTB entry traces the festival to an episode about Dipankara Buddha, the first of the twenty-four Buddhas before Shakyamuni, in the Kapishavadana. It notes the name may come from older compounds and is now read as \"the offering of five gifts\".",
+  "culturalSignificance": "It keeps alive the giving relationship between Newar Buddhist householders and the hereditary monastic castes.",
+  "religiousSignificance": "Giving to the Sangha earns merit and recalls offerings to Dipankara Buddha.",
+  "socialSignificance": "Some Dipankara images were donated by wealthy patrons and bear their faces.",
+  "traditions": [
+    "Alms round by Vajracharya and Shakya",
+    "Offering five kinds of gifts",
+    "Displaying Dipankara images and paubhas"
+  ],
+  "geography": [
+    "Patan (Nag Bahal)",
+    "Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Vajracharya",
+    "Shakya",
+    "Newar Buddhist householders"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Dipankara figures gather at the end of the procession at Nag Bahal."
+    },
+    {
+      "place": "Kathmandu and Lalitpur",
+      "note": "Dates of Panjaran vary between towns."
+    }
+  ],
+  "practices": [
+    "Giving rice, wheat, salt and money",
+    "Reciting verses for each gift"
+  ],
+  "process": null,
+  "symbolism": [
+    "Five gifts"
+  ],
+  "events": [
+    "Gunla",
+    "Samyak Mahadan (five-yearly form in Patan)"
+  ],
+  "facts": [
+    "The main gifts are unhusked rice, husked rice, wheat, salt and money.",
+    "Its annual form corresponds to Samyak, held every five years in Patan."
+  ],
+  "audiences": {
+    "child": "During Pancha Dan, Buddhist families give rice, grain and salt to Buddhist priests who walk from house to house, just as people gave gifts to the Buddha long ago.",
+    "tourist": "Held during Gunla (around August). In Patan, look for Dipankara images and paubha paintings displayed in monastery courtyards and on roadside shrines.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "samyak-mahadan",
+      "relation": "yearly counterpart of"
+    },
+    {
+      "id": "gunla",
+      "relation": "held during"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "receive alms"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "receive alms"
+    },
+    {
+      "id": "paubha-painting",
+      "relation": "displayed"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "procession visits"
+    }
+  ],
+  "sources": [
+    "src-fest-021",
+    "src-fest-017"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#d4a017",
+      "#8d6e63",
+      "#ffffff",
+      "#b71c1c"
+    ],
+    "features": [
+      "Baskets of rice, wheat and salt",
+      "Robed Vajracharya and Shakya on an alms round",
+      "Dipankara image with crown"
+    ],
+    "caption": "Artistic reconstruction of Pancha Dan almsgiving"
+  },
+  "story": {
+    "title": "The five gifts",
+    "scenes": [
+      {
+        "heading": "A gift to a past Buddha",
+        "narration": "Buddhist stories tell of gifts offered to Dipankara, the first of the twenty-four Buddhas before Shakyamuni. Pancha Dan recalls that giving.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The alms round",
+        "narration": "In the holy month of Gunla, Vajracharya and Shakya men walk an alms round, and households give rice, wheat, salt and money while reciting verses.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Buddhas in the courtyards",
+        "narration": "Dipankara images and paubha paintings are displayed in courtyards. In Patan, the procession ends with the Dipankara figures at Nag Bahal.",
+        "visual": "courtyard"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which of these is one of the main gifts of Pancha Dan?",
+      "options": [
+        "Salt",
+        "Gold",
+        "Silk",
+        "Horses"
+      ],
+      "answer": 0,
+      "explain": "The main gifts are unhusked rice, husked rice, wheat, salt and money."
+    },
+    {
+      "q": "Who receives the alms?",
+      "options": [
+        "Vajracharya and Shakya",
+        "The king",
+        "Soldiers",
+        "Merchants"
+      ],
+      "answer": 0,
+      "explain": "Vajracharya and Shakya receive the offerings."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

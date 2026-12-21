@@ -1,0 +1,52 @@
+{
+  "id": "story-navadurga-dance",
+  "entityId": "navadurga-dance",
+  "title": "The goddesses come to Patan",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#b71c1c",
+    "#1a237e",
+    "#d4a017",
+    "#212121",
+    "#f5f5f5"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The goddess of Thecho",
+      "narration": "In Thecho, a Newar village in Lalitpur, the temple of Navadurga Bhawani holds nine powerful goddesses worshipped as one.",
+      "spoken": "In Thecho, a Newar village in Lalitpur, the temple of Navadurga Bhawani holds nine powerful goddesses worshipped as one.",
+      "visual": "deity-shrine",
+      "audioId": "story-navadurga-dance-1",
+      "hash": "87ae966b2208"
+    },
+    {
+      "n": 2,
+      "heading": "Becoming the gods",
+      "narration": "Before the dance, the performers pray at the deity house and put on the masks, costumes and jewellery of the goddesses and their companions.",
+      "spoken": "Before the dance, the performers pray at the deity house and put on the masks, costumes and jewellery of the goddesses and their companions.",
+      "visual": "masked-dance",
+      "audioId": "story-navadurga-dance-2",
+      "hash": "9dde6fedc7ae"
+    },
+    {
+      "n": 3,
+      "heading": "Dancing in the palace",
+      "narration": "On Bijaya Dashami the masked deities dance in Mul Chowk, the old palace courtyard of Patan Durbar Square, and then move on to Mangalbazar.",
+      "spoken": "On Bijaya Dashami the masked deities dance in Mul Chowk, the old palace courtyard of Patan Durbar Square, and then move on to Mangalbazar.",
+      "visual": "dancers",
+      "audioId": "story-navadurga-dance-3",
+      "hash": "3ee7eec9d0d1"
+    },
+    {
+      "n": 4,
+      "heading": "Every twelve years",
+      "narration": "Every twelve years Thecho and Sunakothi hold a great jatra lasting months. New masks are made, everyone shares a huge feast, and the village follows strict rules until the final dance.",
+      "spoken": "Every twelve years Thecho and Sunakothi hold a great jatra lasting months. New masks are made, everyone shares a huge feast, and the village follows strict rules until the final dance.",
+      "visual": "community-gathering",
+      "audioId": "story-navadurga-dance-4",
+      "hash": "f885cb78d49f"
+    }
+  ]
+}

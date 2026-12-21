@@ -1,0 +1,81 @@
+{
+  "id": "2015-earthquake-and-recovery",
+  "category": "history",
+  "subcategory": "modern-history",
+  "title": { "en": "The 2015 Earthquake and Patan's Heritage Recovery", "ne": null, "new": null },
+  "altNames": ["Gorkha earthquake", "25 April 2015 earthquake", "Patan Durbar Square reconstruction"],
+  "nepalBhasa": [],
+  "summary": "The earthquake of 25 April 2015 destroyed or damaged many Malla-period monuments in Patan Durbar Square, including Char Narayan and Harishankar temples. Local volunteers, craftspeople, the Department of Archaeology and the Kathmandu Valley Preservation Trust spent the following decade rebuilding them, largely with original materials.",
+  "description": "On the afternoon of Saturday 25 April 2015, a powerful earthquake struck Nepal, and in about 45 seconds it brought down many 16th- and 17th-century temples in the Durbar Squares of Kathmandu, Bhaktapur and Patan. Nationally, 754 monuments in 20 districts were destroyed or damaged, 133 of them reduced to rubble. In Patan Durbar Square, the Char Narayan temple, begun in 1563, collapsed to its plinth; the Harishankar temple, built in 1706, almost completely collapsed; and the gilded statue of King Yoganarendra Malla fell from its pillar of 1693. Krishna Mandir, Bhimsen temple and Vishveshvara temple were damaged to varying degrees. Within a week, local volunteers had rescued fragments and stored them in the Patan Museum courtyard. The Kathmandu Valley Preservation Trust (KVPT), working with the Department of Archaeology, Patan and Lalitpur municipalities, the Patan Museum, local guthis and residents, led much of the reconstruction, funded by many international partners. Local carvers, metalworkers and masons did the work, reusing as much original material as possible: about 2,000 parts of Harishankar were documented and repaired, and 90 percent of its original recovered material was reused. Yoganarendra Malla's pillar was re-erected in 2016 and the statue restored by 2017; conservation of Krishna Mandir finished in 2018; and Char Narayan was rebuilt by October 2019.",
+  "history": "Patan Durbar Square had been listed as part of the Kathmandu Valley World Heritage Site in 1979. Reconstruction work was in full swing by May 2016. KVPT's campaign ran from 2015 to 2025 and stabilised, restored or rebuilt more than 20 major monuments. Of 162 rescued roof-strut arms from Char Narayan, 102 could not be reinstalled and are displayed in the Patan Museum.",
+  "culturalSignificance": "The recovery kept traditional Newar building crafts alive and showed a conservation approach that values the original material of monuments over replacement.",
+  "religiousSignificance": "Because local custom forbids worshipping a broken image, the damaged statue at Harishankar was replaced with a replica. Priests resumed daily rituals at the temples soon after the quake.",
+  "socialSignificance": "KVPT's director Rohit Ranjitkar observed that losing the shrines made people value them more, because they were left without places to worship. Neighbourhood groups and guthis were partners in the work.",
+  "traditions": [],
+  "geography": ["Patan Durbar Square", "Patan Museum", "Kathmandu Valley"],
+  "period": "2015–2025",
+  "communities": ["Newar", "Patan residents", "Newar craftspeople"],
+  "regionalVariations": [],
+  "practices": ["Salvaging and cataloguing fragments", "Traditional carving, metalwork and masonry", "Reusing original materials"],
+  "process": [
+    { "step": "Rescue", "detail": "Volunteers collected carved fragments from the rubble and stored them in the Patan Museum courtyard within a week." },
+    { "step": "Documentation", "detail": "Thousands of architectural elements were sorted, catalogued and repaired; about 2,000 parts for Harishankar alone." },
+    { "step": "Rebuilding", "detail": "Local carvers, metalworkers and masons rebuilt temples using traditional techniques, reinstalling original parts where possible." },
+    { "step": "Display", "detail": "Original pieces that could not be reused, such as 102 strut arms from Char Narayan, are shown in the Patan Museum." }
+  ],
+  "symbolism": [],
+  "events": ["Earthquake 25 April 2015", "Yoganarendra Malla pillar re-erected 2016", "Krishna Mandir conservation completed 2018", "Char Narayan rebuilt October 2019"],
+  "facts": [
+    "The earthquake struck on 25 April 2015.",
+    "754 monuments in 20 districts were destroyed or damaged; 133 were reduced to rubble.",
+    "The Harishankar rebuild reused about 90 percent of its original recovered material.",
+    "KVPT stabilised, restored or rebuilt more than 20 major monuments between 2015 and 2025."
+  ],
+  "audiences": {
+    "child": "In 2015 a big earthquake knocked down some of Patan's temples. People saved the carved pieces, and skilled craftspeople spent years putting the temples back together.",
+    "tourist": "Look closely at the rebuilt Char Narayan and Harishankar temples in Patan Durbar Square, then see the original carved struts that could not be reused, on display in the Patan Museum.",
+    "advanced": "Patan's reconstruction is often cited for its emphasis on retaining original fabric and on community partnership; progress slowed after the pandemic as costs rose and national priorities shifted."
+  },
+  "timeline": [
+    { "date": "1563 CE", "sortYear": 1563, "label": "Construction of Char Narayan temple begins in Patan", "sources": ["src-hist-032"] },
+    { "date": "1706 CE", "sortYear": 1706, "label": "Harishankar temple built in Patan Durbar Square", "sources": ["src-hist-032"] },
+    { "date": "25 April 2015", "sortYear": 2015.31, "label": "Earthquake destroys and damages monuments in Patan Durbar Square", "sources": ["src-hist-002", "src-hist-032", "src-hist-033"] },
+    { "date": "2016 CE", "sortYear": 2016, "label": "Yoganarendra Malla's pillar re-erected", "sources": ["src-hist-032"] },
+    { "date": "2018 CE", "sortYear": 2018, "label": "Conservation of Krishna Mandir completed", "sources": ["src-hist-032"] },
+    { "date": "October 2019", "sortYear": 2019.8, "label": "Rebuilding of Char Narayan temple completed", "sources": ["src-hist-031"] }
+  ],
+  "related": [
+    { "id": "patan-durbar-square", "relation": "damaged and rebuilt" },
+    { "id": "krishna-mandir", "relation": "conserved" },
+    { "id": "keshav-narayan-chowk-patan-museum", "relation": "stored fragments at" },
+    { "id": "newar-heritage-preservation", "relation": "part of" },
+    { "id": "newar-wood-carving", "relation": "craft used in rebuilding" },
+    { "id": "history-of-lalitpur", "relation": "recent chapter of" }
+  ],
+  "sources": ["src-hist-031", "src-hist-032", "src-hist-033", "src-hist-002"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": ["#8b2e16", "#6b4423", "#c9a227", "#d9d4c7"],
+    "features": ["Pagoda temple under bamboo scaffolding", "Carved wooden struts laid out for repair", "Craftspeople carving timber", "Brick plinth of a collapsed temple"],
+    "caption": "Artistic reconstruction of temple rebuilding in Patan Durbar Square"
+  },
+  "story": {
+    "title": "Rebuilding Patan's temples",
+    "scenes": [
+      { "heading": "Forty-five seconds", "narration": "On the afternoon of 25 April 2015, a strong earthquake shook Nepal. In about forty-five seconds, centuries-old temples in Patan Durbar Square fell.", "visual": "pagoda-temple" },
+      { "heading": "Saving every piece", "narration": "Within a week, local volunteers gathered the carved wooden and stone pieces from the rubble and stored them safely in the Patan Museum courtyard.", "visual": "community-gathering" },
+      { "heading": "Old skills, new work", "narration": "Carvers, metalworkers and masons repaired thousands of parts. For the Harishankar temple, about ninety percent of the original recovered material was used again.", "visual": "wood-craft" },
+      { "heading": "Temples return", "narration": "The king's pillar statue rose again in 2016 and 2017, Krishna Mandir's conservation finished in 2018, and Char Narayan was rebuilt by October 2019.", "visual": "timeline" }
+    ]
+  },
+  "quiz": [
+    { "q": "When did the earthquake strike?", "options": ["25 April 2015", "26 September 1768", "10 September 1994", "19 June 2019"], "answer": 0, "explain": "The earthquake struck on 25 April 2015." },
+    { "q": "Where were rescued temple fragments stored?", "options": ["In the Patan Museum courtyard", "In a bank", "Abroad", "In a river"], "answer": 0, "explain": "Volunteers stored them in the Patan Museum courtyard." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

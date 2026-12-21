@@ -1,0 +1,51 @@
+{
+  "id": "story-saptapatal-pond",
+  "entityId": "saptapatal-pond",
+  "title": "The Pond That Came Back",
+  "category": "cultural-preservation",
+  "status": "published",
+  "palette": [
+    "#3C6E8F",
+    "#8C4A2F",
+    "#6B8E4E",
+    "#E8E2D0"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "An old pond",
+      "narration": "Beside a white Ashoka stupa in Lagankhel lay a great pond, said to date from the Licchavi era. A royal canal brought it water from the hills to the south.",
+      "spoken": "Beside a white Ashoka stupa in Lagankhel lay a great pond, said to date from the Licchavi era. A royal canal brought it water from the hills to the south.",
+      "visual": "water-spout",
+      "audioId": "story-saptapatal-pond-1",
+      "hash": "9ad624b8d57c"
+    },
+    {
+      "n": 2,
+      "heading": "Lost",
+      "narration": "Roads cut the canal, and the pond dried up. Over the years, buildings rose on its land, and it shrank to a patch of grass and rubbish.",
+      "spoken": "Roads cut the canal, and the pond dried up. Over the years, buildings rose on its land, and it shrank to a patch of grass and rubbish.",
+      "visual": "map",
+      "audioId": "story-saptapatal-pond-2",
+      "hash": "cbdb7d9d1103"
+    },
+    {
+      "n": 3,
+      "heading": "The long fight",
+      "narration": "In 2004 local resident Purna Sthapit went to the Supreme Court. Hearings were delayed again and again, but in 2019 the court ruled that the land belonged to the pond.",
+      "spoken": "In 2004 local resident Purna Sthapit went to the Supreme Court. Hearings were delayed again and again, but in 2019 the court ruled that the land belonged to the pond.",
+      "visual": "community-gathering",
+      "audioId": "story-saptapatal-pond-3",
+      "hash": "e46aa6969c7f"
+    },
+    {
+      "n": 4,
+      "heading": "Water again",
+      "narration": "Lalitpur Metropolitan City rebuilt the pond with a walkway, gardens and rest platforms. It opened in August 2026, and the city is now reviving the old canal.",
+      "spoken": "Lalitpur Metropolitan City rebuilt the pond with a walkway, gardens and rest platforms. It opened in August 2026, and the city is now reviving the old canal.",
+      "visual": "water-spout",
+      "audioId": "story-saptapatal-pond-4",
+      "hash": "6194e4cb5f37"
+    }
+  ]
+}

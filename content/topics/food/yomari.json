@@ -1,0 +1,272 @@
+{
+  "id": "yomari",
+  "category": "food",
+  "subcategory": "festival sweet",
+  "title": {
+    "en": "Yomari",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Yo:mari"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "इर्हमधे",
+      "romanized": "irhamadhe",
+      "meaning": "name of the dish in a 1440 stone inscription at Pashupati (Classical Newar), per Wikipedia citing A Dictionary of Classical Newar"
+    },
+    {
+      "term": "एलमाधे",
+      "romanized": "elamadhe",
+      "meaning": "name of the dish by the end of the 17th century"
+    },
+    {
+      "term": "थिंला",
+      "romanized": "Thinla",
+      "meaning": "the Nepal Sambat month whose full moon is Yomari Punhi"
+    },
+    {
+      "term": null,
+      "romanized": "yomari phonegu",
+      "meaning": "children going door to door singing and asking for yomari"
+    },
+    {
+      "term": null,
+      "romanized": "mayo / bayo",
+      "meaning": "two yomari forms: mayo filled with black lentils, bayo with chaku and sesame (Kathmandu Post)"
+    }
+  ],
+  "summary": "Yomari is a steamed dumpling of new-harvest rice flour, shaped like a teardrop and filled with chaku (molasses) and sesame or with khuwa. It is the heart of Yomari Punhi, the December full-moon festival of thanks for the rice harvest.",
+  "description": "Yomari is a steamed dumpling with a covering of rice-flour dough and a sweet filling, usually chaku (cane molasses) mixed with roasted sesame, or khuwa (milk solids). Savoury versions with lentils or minced meat are also made. A handful of kneaded dough is formed into an egg or teardrop shape with an opening on one side, filled and steamed. Families make yomari together on Yomari Punhi, the full moon of the month of Thinla (around December), which marks the end of the rice harvest and honours Annapurna, goddess of grain. Some yomari are shaped into deities such as Lakshmi, Ganesh and Kubera and placed in the grain store as thanks. Beyond the festival, yomari garlands are given to children on even-numbered birthdays up to twelve, and yomari are gifts in pregnancy and at old-age ceremonies.",
+  "history": "Wikipedia, citing a dictionary of Classical Newar, records the dish as irhamadhe in a 1440 stone inscription at Pashupati, and as elamadhe by the end of the 17th century. The Bhasa Vamsavali chronicle states that people in Kathmandu made yomari from the time of King Amshuverma (6th century CE). The Kathmandu Post suggests it may descend from the Indian modaka, a sweet rice dumpling.",
+  "culturalSignificance": "Yomari Punhi is a post-harvest festival of the Newar community, also known as Dhanya Purnima, and Onlinekhabar notes the day is also called Jyapu Diwas, linking it to the Jyapu farming community.",
+  "religiousSignificance": "Yomari are offered to Annapurna and placed in the grain store in thanks for a good harvest. Legend says Kubera, god of wealth, blessed those who make yomari in the shapes of gods on this full moon. For birthday rites and for the Machhindranath Jatra, rice is filled into yomari instead of molasses paste (Joshi 2022).",
+  "socialSignificance": "Children and young people go door to door singing for yomari (yomari phonegu). Parents feed yomari to pregnant daughters, and children receive garlands of two, four, six and more yomari on even-numbered birthdays up to age twelve. Jyapu households make yomari for a child's second birthday and share them with family and friends (ECS Nepal).",
+  "traditions": [
+    "Made by the whole family on Yomari Punhi",
+    "Shaped into deities and placed in the grain store",
+    "Yomari phonegu: door-to-door singing for yomari",
+    "Yomari garlands on even-numbered birthdays up to 12",
+    "Gift during pregnancy and at Janko (old-age ceremony)",
+    "Rice-filled yomari used for the Machhindranath Jatra"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Panauti (legendary origin)",
+    "Lalitpur",
+    "Sankhu",
+    "Harisiddhi"
+  ],
+  "period": "Recorded from at least 1440 CE (inscription); chronicles attribute it to the 6th century",
+  "communities": [
+    "Newar",
+    "Jyapu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Panauti",
+      "note": "Named in legend as Panchal, the place where a couple first made yomari."
+    },
+    {
+      "place": "Sankhu and Harisiddhi",
+      "note": "Sankhu holds a procession for Ganesh and Harisiddhi performs a masked dance on Yomari Punhi (Kathmandu Post)."
+    },
+    {
+      "place": "Ritual use (Machhindranath Jatra and birthdays)",
+      "note": "Rice is filled into yomari instead of molasses paste (Joshi 2022)."
+    }
+  ],
+  "practices": [
+    "Fillings: chaku and sesame, khuwa and coconut, black lentils, or minced meat",
+    "Steamed like momo"
+  ],
+  "process": [
+    {
+      "step": "Knead the dough",
+      "detail": "Flour from newly harvested rice is kneaded into a soft dough."
+    },
+    {
+      "step": "Shape",
+      "detail": "A handful of dough is shaped into an egg or teardrop with an opening at one side; some are moulded into deities."
+    },
+    {
+      "step": "Fill",
+      "detail": "The hollow is filled with chaku and roasted sesame, or with khuwa, and the opening is closed into a point."
+    },
+    {
+      "step": "Steam",
+      "detail": "The dumplings are steamed."
+    },
+    {
+      "step": "Offer",
+      "detail": "Yomari are offered in the grain store and to the gods before being shared."
+    }
+  ],
+  "symbolism": [
+    "Thanks for the rice harvest",
+    "Wealth and prosperity (Kubera legend)",
+    "Mayo and bayo forms said to represent the two sexes",
+    "Shape compared to a fig, a fish, a temple finial or the jambhara citrus (longevity, fertility)"
+  ],
+  "events": [
+    "yomari-punhi",
+    "rato-machhindranath-jatra"
+  ],
+  "facts": [
+    "Yomari Punhi falls on the full moon of the Nepal Sambat month of Thinla, around December.",
+    "Children wear yomari garlands on their 2nd, 4th, 6th, 8th, 10th and 12th birthdays.",
+    "A 1440 inscription at Pashupati already names the dish, as irhamadhe.",
+    "The name is often explained as \"favourite bread\": yo (liked) plus mari (bread)."
+  ],
+  "audiences": {
+    "child": "Yomari is a sweet steamed dumpling shaped like a little teardrop, with sticky brown molasses and sesame inside. Families make them together in winter to say thank you for the rice harvest.",
+    "tourist": "Yomari Punhi falls on the December full moon; Newar households and eateries across Patan, Kathmandu and Bhaktapur make yomari then, and many restaurants now sell them all year.",
+    "advanced": "The earliest dated attestation cited (1440 inscription) comes via Wikipedia from Malla et al., A Dictionary of Classical Newar (2000); the Amshuverma attribution rests on the later Bhasa Vamsavali. The Kathmandu Post proposes a link to the Indian modaka, which remains a hypothesis."
+  },
+  "timeline": [
+    {
+      "date": "6th century CE (chronicle claim)",
+      "sortYear": 605,
+      "label": "Bhasa Vamsavali states yomari were made from the time of King Amshuverma",
+      "sources": [
+        "src-food-003",
+        "src-food-006"
+      ]
+    },
+    {
+      "date": "1440 CE",
+      "sortYear": 1440,
+      "label": "Dish named irhamadhe in a stone inscription at Pashupati",
+      "sources": [
+        "src-food-006"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "yomari-punhi",
+      "relation": "central food of"
+    },
+    {
+      "id": "ghya-chaku",
+      "relation": "filled with chaku"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "rice-filled yomari used at"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "made in Jyapu homes for birthdays"
+    },
+    {
+      "id": "janku-ceremony",
+      "relation": "given at old-age ceremonies"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "celebrates the harvest of"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "chronicle dates it to"
+    }
+  ],
+  "sources": [
+    "src-food-003",
+    "src-food-006",
+    "src-food-017",
+    "src-food-031",
+    "src-food-032",
+    "src-food-008",
+    "src-food-033"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#F4EEDC",
+      "#6B3E1E",
+      "#C9A56B",
+      "#2F2A24"
+    ],
+    "features": [
+      "white teardrop-shaped steamed rice dumpling",
+      "pointed tail at one end",
+      "dark chaku and sesame filling visible at the opening",
+      "smooth steamed surface"
+    ],
+    "caption": "Yomari, the harvest dumpling (artistic reconstruction)"
+  },
+  "story": {
+    "title": "The couple of Panauti and the god of wealth",
+    "scenes": [
+      {
+        "heading": "A new harvest",
+        "narration": "Long ago, the story goes, a couple in Panchal, the town now called Panauti, wanted to try something new with the fresh rice from their fields.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "A new shape",
+        "narration": "They shaped the rice flour into a dumpling, filled it with sweet molasses and sesame, and steamed it. They shared it with their neighbours, who loved it.",
+        "visual": "food-item"
+      },
+      {
+        "heading": "A stranger at the door",
+        "narration": "Kubera, the god of wealth, was passing through in disguise. The couple offered him yomari too. Pleased by their generosity, he revealed himself and blessed them with prosperity.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A promise for every year",
+        "narration": "Kubera said that anyone who makes yomari in the shapes of gods on the full moon of Thinla would be blessed in the same way. So families still gather to make them each December.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Into the grain store",
+        "narration": "Today, some yomari are shaped as Lakshmi, Ganesh or Kubera and placed in the grain store as thanks for the harvest, while children go door to door singing for a share.",
+        "visual": "harvest"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What festival is yomari made for?",
+      "options": [
+        "Yomari Punhi",
+        "Gai Jatra",
+        "Holi"
+      ],
+      "answer": 0,
+      "explain": "Yomari Punhi, the December full moon, is named after the dumpling."
+    },
+    {
+      "q": "What is the classic sweet filling of yomari?",
+      "options": [
+        "Chocolate",
+        "Chaku (molasses) and sesame",
+        "Cheese"
+      ],
+      "answer": 1,
+      "explain": "Yomari is usually filled with chaku and sesame, or with khuwa."
+    },
+    {
+      "q": "On which birthdays do Newar children wear yomari garlands?",
+      "options": [
+        "Odd-numbered birthdays",
+        "Even-numbered birthdays up to 12",
+        "Only the first"
+      ],
+      "answer": 1,
+      "explain": "Children receive yomari garlands on the 2nd, 4th, 6th, 8th, 10th and 12th birthdays."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

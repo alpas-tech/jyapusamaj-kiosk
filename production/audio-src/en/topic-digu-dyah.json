@@ -1,0 +1,18 @@
+{
+ "id": "topic-digu-dyah",
+ "hash": "35ed396f17c3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7092,
+ "text": "Digu Dyah. Digu Puja is the yearly worship of the lineage deity by all households descended from a common ancestor. It reunites scattered branches of a family under the leadership of the lineage head. Acts as a binding link between relatives who now live in separate nuclear families.",
+ "seconds": 18.85,
+ "charsPerSec": 15.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

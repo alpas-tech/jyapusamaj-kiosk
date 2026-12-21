@@ -1,0 +1,18 @@
+{
+ "id": "topic-mha-puja",
+ "hash": "60acc80a4901",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7399,
+ "text": "Mha Puja. A Newar ritual of worshipping one's own body and self, held on the evening of the first day of the Nepal Sambat year during Swanti, with a mandala drawn for each family member. It is a uniquely Newar ritual that puts the living self at the centre, rather than gods or ancestors.",
+ "seconds": 19.875,
+ "charsPerSec": 14.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

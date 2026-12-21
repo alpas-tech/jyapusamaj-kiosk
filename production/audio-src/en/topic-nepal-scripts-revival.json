@@ -1,0 +1,18 @@
+{
+ "id": "topic-nepal-scripts-revival",
+ "hash": "30fd9f1ecc39",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7648,
+ "text": "Reviving Ranjana and Nepal Lipi. After decades of decline, the Newar scripts Ranjana and Prachalit are returning through workshops, school lessons, digital fonts, apps and municipal signboards in Kathmandu, Lalitpur and Bhaktapur. Script revival is part of a wider Newar movement to keep their language and identity visible in public life.",
+ "seconds": 22.975,
+ "charsPerSec": 14.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

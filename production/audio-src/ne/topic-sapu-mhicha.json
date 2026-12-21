@@ -1,0 +1,17 @@
+{
+ "id": "topic-sapu-mhicha",
+ "hash": "e2b345271fe9",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7526,
+ "text": "सपु म्हिचा। सपु म्हिचा भैँसीको पाते भुँडीका साना थैलीमा हड्डीको मासी भरेर, धागोले बाँधेर, उमालेर अनि तारेर बनाइने दुर्लभ नेवार परिकार हो। यो चाडपर्वका विशेष भोजमा पस्किन्छ, परम्परागत रूपमा ज्वाइँको सम्मानमा।",
+ "seconds": 18.68,
+ "charsPerSec": 11.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

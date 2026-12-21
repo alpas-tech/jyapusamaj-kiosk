@@ -1,0 +1,124 @@
+{
+  "id": "devi-pyakhan",
+  "category": "dances",
+  "subcategory": "masked dance",
+  "title": {
+    "en": "Devi Pyakhan (Devi Naach, Kathmandu)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Devi Naach",
+    "Devi Nach",
+    "Dee dance",
+    "Dance for Peace"
+  ],
+  "nepalBhasa": [],
+  "summary": "Devi Pyakhan is the masked goddess dance of Kilagal in Kathmandu, one of the official dances of Indra Jatra. Dancers in metal masks perform at five sites as the Kumari's chariot passes, and in it the demon escapes rather than being killed.",
+  "description": "The Devi Pyakhan belongs to Kilagal Tole in Kathmandu and is performed during Indra Jatra (Yenya), including on the opening morning when the Yosin pole is raised. Dancers wear face-sized metal masks with crowns decorated with seasonal flowers, unlike the clay masks of other dances, and portray deities and demons; sources list characters such as Bhairav, Kumari, Chandi, a demon (Daitya), Kankal, Vetal and others. It is performed at Hanuman Dhoka, Jaisidewal, Bangemudha, Indrachowk and Kilagal, each performance ending when the Kumari's chariot reaches that site, and performances can last around eight hours a day. Dhime and bhusya music accompanies it. Unusually, the demon escapes instead of being killed, which is why it is called \"the dance for peace\".",
+  "history": "A song sung during the dance names kings, which local performers link to the Licchavi king Gunakamadeva, also credited with starting Indra Jatra; this is a traditional attribution rather than a documented date.",
+  "culturalSignificance": "One of the official dances of Kathmandu's Indra Jatra and distinct from the others in attire and performance.",
+  "religiousSignificance": "Honours the goddess and accompanies the Kumari chariot procession.",
+  "socialSignificance": "Performed by local residents of Kilagal; some performers have danced the same role, such as Bhairav, for decades.",
+  "traditions": [
+    "Performed as the Kumari chariot passes",
+    "Metal masks with flower crowns"
+  ],
+  "geography": [
+    "Kilagal (Kathmandu)",
+    "Hanuman Dhoka",
+    "Jaisidewal",
+    "Indrachowk",
+    "Bangemudha"
+  ],
+  "period": "Traditionally attributed to the Licchavi period; living tradition",
+  "communities": [
+    "Newar residents of Kilagal"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Performances at five sites",
+    "Up to eight hours a day"
+  ],
+  "process": null,
+  "symbolism": [
+    "The demon escapes: a dance for peace"
+  ],
+  "events": [
+    "Indra Jatra (Yenya)",
+    "Kumari Jatra"
+  ],
+  "facts": [
+    "Devi Pyakhan dancers wear metal masks, unlike the clay masks of other dances.",
+    "In this dance the demon escapes instead of being killed."
+  ],
+  "audiences": {
+    "child": "In the Devi dance, gods and a demon dance in shiny metal masks. Instead of being defeated, the demon runs away, so it is called the dance for peace.",
+    "tourist": "See the Devi Pyakhan in Kathmandu during Indra Jatra (September) at Hanuman Dhoka, Jaisidewal, Indrachowk or Kilagal.",
+    "advanced": "Sources differ on the number of characters (seven vs eleven performances) and on the antiquity of the tradition."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "performed during"
+    },
+    {
+      "id": "kumari-jatra",
+      "relation": "accompanies"
+    },
+    {
+      "id": "dhime",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "bhusya",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "relation": "related goddess dance"
+    }
+  ],
+  "sources": [
+    "src-music-032",
+    "src-music-031"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#b8860b",
+      "#c0392b",
+      "#f5f5f5",
+      "#2c3e50"
+    ],
+    "features": [
+      "Face-sized metal masks",
+      "Crowns decorated with flowers",
+      "Group of deity and demon dancers"
+    ],
+    "caption": "Devi Pyakhan: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Why is the Devi Pyakhan called \"the dance for peace\"?",
+      "options": [
+        "The demon escapes instead of being killed",
+        "There is no music",
+        "It is danced only at night"
+      ],
+      "answer": 0,
+      "explain": "Unlike other dances, the demon escapes rather than being killed."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

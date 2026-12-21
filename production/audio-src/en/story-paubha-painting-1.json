@@ -1,0 +1,18 @@
+{
+ "id": "story-paubha-painting-1",
+ "hash": "114040845998",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7221,
+ "text": "Before any paint touches cloth, the painter chooses a deity and studies it in old Sanskrit texts, so every hand, colour and symbol is right.",
+ "seconds": 9.05,
+ "charsPerSec": 15.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

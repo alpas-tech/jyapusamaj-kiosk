@@ -1,0 +1,18 @@
+{
+ "id": "topic-gwaramari",
+ "hash": "b7fe364b59e7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7269,
+ "text": "Gwaramari. Gwaramari is a small, puffy, deep-fried dough ball, crisp outside and soft inside. It is a morning food of Patan and Kathmandu, eaten hot with milk tea, and sold out early. A traditional Newar breakfast snack of the Kathmandu Valley.",
+ "seconds": 17.35,
+ "charsPerSec": 14.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "term-a1f8c64d388b",
+ "hash": "20f79f84822c",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7964,
+ "text": "गुंला",
+ "seconds": 1.2,
+ "charsPerSec": 4.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

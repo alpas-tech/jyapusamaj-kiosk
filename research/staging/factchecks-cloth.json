@@ -1,0 +1,251 @@
+[
+  {
+    "entityId": "haku-patasi",
+    "claim": "Haku patasi is a black sari with a red border associated with Jyapu women",
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-002",
+      "src-cloth-003"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "haku-patasi",
+    "claim": "It is worn without a petticoat and higher than an ordinary sari, allowing work movement",
+    "sources": [
+      "src-cloth-002",
+      "src-cloth-003"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "haku-patasi",
+    "claim": "Black dye made by boiling kafal bark in a copper phosi",
+    "sources": [
+      "src-cloth-003"
+    ],
+    "result": "single-source",
+    "note": "Global InCH only."
+  },
+  {
+    "entityId": "jyapu-attire-female",
+    "claim": "Ensemble includes misālan blouse and gā shawl",
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-002"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "jyapu-attire-female",
+    "claim": "Jani/patuka white waist cloth and sachika red hair thread",
+    "sources": [
+      "src-cloth-002"
+    ],
+    "result": "single-source",
+    "note": ""
+  },
+  {
+    "entityId": "jyapu-attire-male",
+    "claim": "Men's dress is tapālan long shirt with suruwā trousers",
+    "sources": [
+      "src-cloth-001"
+    ],
+    "result": "single-source",
+    "note": "Wikipedia, partly self-published citation; consistent with search snippets from other pages."
+  },
+  {
+    "entityId": "jyapu-attire-male",
+    "claim": "Kathmandu Jyapus wear red, yellow and green caps at Ghode Jatra",
+    "sources": [
+      "src-cloth-014"
+    ],
+    "result": "single-source",
+    "note": ""
+  },
+  {
+    "entityId": "bhadgaule-topi",
+    "claim": "Black cap named after Bhadgaon (Bhaktapur), worn especially by Newa men",
+    "sources": [
+      "src-cloth-015",
+      "src-cloth-016",
+      "src-cloth-017"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "bhadgaule-topi",
+    "claim": "Compulsory for entering government offices in the Panchayat era",
+    "sources": [
+      "src-cloth-015",
+      "src-cloth-016"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ga-shawl",
+    "claim": "Gā is wrapped diagonally across the chest with one arm outside",
+    "sources": [
+      "src-cloth-002",
+      "src-cloth-001"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia says wrapped around upper body; Onlinekhabar gives diagonal detail."
+  },
+  {
+    "entityId": "newar-jewellery",
+    "claim": "Lunswan is a gold head ornament worn by brides",
+    "sources": [
+      "src-cloth-004",
+      "src-cloth-002",
+      "src-cloth-007"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-jewellery",
+    "claim": "Tuki studs are worn on the ear helix by older women",
+    "sources": [
+      "src-cloth-008",
+      "src-cloth-007",
+      "src-cloth-004"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-jewellery",
+    "claim": "Traditional jewellers were Bajracharya vs Shakya/Sunar",
+    "sources": [
+      "src-cloth-008",
+      "src-cloth-005"
+    ],
+    "result": "conflicting",
+    "note": "Logged as variation; both shown."
+  },
+  {
+    "entityId": "tayo-necklace",
+    "claim": "Tayo worn by Kumari, Ihi girls, brides",
+    "sources": [
+      "src-cloth-006",
+      "src-cloth-004",
+      "src-cloth-012"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kalli-anklets",
+    "claim": "Kalli are chunky silver anklets essential because patasi is knee-length",
+    "sources": [
+      "src-cloth-002",
+      "src-cloth-004",
+      "src-cloth-007"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kalli-anklets",
+    "claim": "Tutibaggi put on bride by father-in-law",
+    "sources": [
+      "src-cloth-004"
+    ],
+    "result": "single-source",
+    "note": ""
+  },
+  {
+    "entityId": "ihi-attire",
+    "claim": "Girls at Ihi are dressed as brides in red/gold with jewellery",
+    "sources": [
+      "src-cloth-010",
+      "src-cloth-001"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ihi-attire",
+    "claim": "Jyapu ihi parsi is black, yellow and red with a red stripe",
+    "sources": [
+      "src-cloth-009"
+    ],
+    "result": "single-source",
+    "note": "Academic (Kathmandu Jyapu)."
+  },
+  {
+    "entityId": "janku-attire",
+    "claim": "First old-age Janku at 77 years 7 months 7 days",
+    "sources": [
+      "src-cloth-011",
+      "src-cloth-006"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "janku-attire",
+    "claim": "Widows regain red clothing and gold at Bura Janko",
+    "sources": [
+      "src-cloth-010"
+    ],
+    "result": "single-source",
+    "note": ""
+  },
+  {
+    "entityId": "kumari-attire",
+    "claim": "Kumari wears only red, with painted third eye",
+    "sources": [
+      "src-cloth-013",
+      "src-cloth-012"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kumari-attire",
+    "claim": "Patan Kumari chosen from Hakha Bahal lineage",
+    "sources": [
+      "src-cloth-013"
+    ],
+    "result": "single-source",
+    "note": ""
+  },
+  {
+    "entityId": "newar-bridal-attire",
+    "claim": "Bride wears red and gold brocade sari and gold jewellery",
+    "sources": [
+      "src-cloth-010",
+      "src-cloth-004"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-handloom-weaving",
+    "claim": "Weaving was a major household industry; Jyapu weave patasi on hand looms",
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-002",
+      "src-cloth-003"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-handloom-weaving",
+    "claim": "Chhipa dyers now known as Ranjitkar",
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-003"
+    ],
+    "result": "corroborated",
+    "note": "Global InCH names Ranjitkars as dyers."
+  }
+]

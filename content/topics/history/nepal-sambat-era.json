@@ -1,0 +1,80 @@
+{
+  "id": "nepal-sambat-era",
+  "category": "history",
+  "subcategory": "calendars-and-eras",
+  "title": { "en": "Nepal Sambat Era", "ne": "नेपाल सम्बत", "new": null },
+  "altNames": ["Nepal Sambat", "Nepal Samvat", "Nepal Era", "Nepal Vatsara", "नेपाल सम्वत्"],
+  "nepalBhasa": [
+    { "term": null, "romanized": "thwa", "meaning": "Waxing (bright) half of a lunar month" },
+    { "term": null, "romanized": "ga", "meaning": "Waning (dark) half of a lunar month" },
+    { "term": null, "romanized": "Kachhala", "meaning": "First month of the Nepal Sambat year" },
+    { "term": null, "romanized": "Gunla", "meaning": "Tenth month, holy for Newar Buddhists" }
+  ],
+  "summary": "Nepal Sambat is the Newar lunar calendar era, which began on 20 October 879 CE. It was Nepal's official era until 1769. Revived by a Newar movement, it is now recognised as a national calendar, and its New Year is celebrated with Mha Puja during Swanti (Tihar).",
+  "description": "Nepal Sambat is a lunar calendar era that began on 20 October 879 CE, during the reign of the Thakuri king Raghavadeva. Its exact origins are uncertain. A popular legend credits Sankhadhar Sakhwa, a Kathmandu merchant, with founding it: an astrologer foretold that sand from a river would turn to gold at a certain hour, Sankhadhar collected the sand, and he used the gold to pay off the debts of the people, starting a new era to mark the occasion. Historians debate whether he existed. The earliest surviving palm-leaf manuscripts dated in the era are from NS 28 and NS 40 (908 and 920 CE), and the name Nepal Vatsara first appears in NS 148 (1028 CE). Through the Malla period the era was used for royal decrees, land grants, inscriptions and religious texts. Years have 353 to 355 days, with an extra month added about every three years. Each month runs from new moon to new moon and is divided into a waxing half (thwa) and a waning half (ga). The twelve months are Kachhala, Thinla, Pwanhela, Sila, Chila, Chaula, Bachhala, Tachhala, Dila, Gunla, Yanla and Kaula. New Year falls during the Swanti festival, when Newars perform Mha Puja, a ritual to purify the soul and pray for long life.",
+  "history": "After the Gorkha conquest of 1769 the era lost its official status, replaced first by the Shaka era and later by Bikram Sambat; the Rana government formalised this in 1903. Newars kept using Nepal Sambat for religious and cultural purposes. A revival movement won its first success on 18 November 1999, when the government declared Sankhadhar Sakhwa a national hero, and a commemorative postage stamp followed on 26 October 2003. Official recognition as a national calendar is dated to 2007 by nepalsambat.com and to a government decision of 25 October 2011 by Wikipedia. Since 11 November 2023, Nepal Sambat has appeared in official government documents alongside Bikram Sambat.",
+  "culturalSignificance": "Nepal Sambat is a central symbol of Newar identity and of the Nepal Bhasa movement; its New Year is marked with rallies and celebrations across the valley.",
+  "religiousSignificance": "Festival dates throughout the Newar year, including Gunla, the holy month for Newar Buddhists, are set by the Nepal Sambat lunar calendar.",
+  "socialSignificance": "The campaign to restore Nepal Sambat was a long-running civic movement; the honouring of Sankhadhar Sakhwa in 1999 made him the first commoner to be declared a national hero, posthumously.",
+  "traditions": ["Mha Puja on New Year", "Nepal Sambat New Year rallies", "Dating festivals by the lunar calendar"],
+  "geography": ["Kathmandu Valley", "Nepal"],
+  "period": "879 CE to present",
+  "communities": ["Newar"],
+  "regionalVariations": [],
+  "practices": ["Dating religious documents and festivals", "Adding an intercalary month about every three years"],
+  "process": null,
+  "symbolism": ["Sankhadhar Sakhwa freeing the people from debt"],
+  "events": ["Era begins 20 October 879", "Official use ends 1769", "Sankhadhar Sakhwa declared national hero 1999", "Used in official documents from 2023"],
+  "facts": [
+    "Nepal Sambat began on 20 October 879 CE.",
+    "It was the official era of Nepal until the end of the Malla dynasty in 1769.",
+    "Sankhadhar Sakhwa was declared a national hero on 18 November 1999.",
+    "The Nepal Sambat New Year is celebrated with Mha Puja during Swanti (Tihar)."
+  ],
+  "audiences": {
+    "child": "Nepal Sambat is a calendar that follows the moon. Its New Year comes during Tihar, when Newar families do a special puja for themselves, called Mha Puja.",
+    "tourist": "Visit during Tihar (October–November) to see Nepal Sambat New Year rallies with music and traditional dress in Patan and Kathmandu.",
+    "advanced": "The founding of the era is debated: some historians link it to a religious event at Pashupati, others accept the Sankhadhar tradition as legend. The ruler at the epoch, Raghavadeva, is not necessarily its founder."
+  },
+  "timeline": [
+    { "date": "20 October 879 CE", "sortYear": 879, "label": "Nepal Sambat era begins", "sources": ["src-hist-027", "src-hist-028", "src-hist-044"] },
+    { "date": "1769 CE", "sortYear": 1769, "label": "Nepal Sambat loses official status after the Gorkha conquest", "sources": ["src-hist-027", "src-hist-028"] },
+    { "date": "18 November 1999", "sortYear": 1999, "label": "Sankhadhar Sakhwa declared a national hero", "sources": ["src-hist-027", "src-hist-028"] },
+    { "date": "11 November 2023", "sortYear": 2023, "label": "Nepal Sambat included in official government documents", "sources": ["src-hist-027"] }
+  ],
+  "related": [
+    { "id": "nepal-sambat-calendar", "relation": "calendar system of" },
+    { "id": "nepal-sambat-new-year", "relation": "new year of" },
+    { "id": "mha-puja", "relation": "celebrated with" },
+    { "id": "swanti-tihar", "relation": "new year falls during" },
+    { "id": "gunla", "relation": "holy month of" },
+    { "id": "malla-period", "relation": "official era in" },
+    { "id": "nepal-bhasa-revival", "relation": "revived by" }
+  ],
+  "sources": ["src-hist-027", "src-hist-028", "src-hist-044", "src-hist-001"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "not-started" },
+  "visual": {
+    "template": "calendar",
+    "palette": ["#c9a227", "#7a1f1f", "#1f2a44", "#efe3c8"],
+    "features": ["Lunar calendar wheel with twelve months", "Waxing and waning moon halves", "Merchant figure with a sack of golden sand", "Palm-leaf manuscript"],
+    "caption": "Artistic reconstruction of the Nepal Sambat lunar calendar"
+  },
+  "story": {
+    "title": "The sand that turned to gold",
+    "scenes": [
+      { "heading": "A prophecy", "narration": "Legend says an astrologer foretold that sand from a river near Kathmandu would turn to gold at a special hour.", "visual": "storyteller" },
+      { "heading": "Sankhadhar's choice", "narration": "A merchant named Sankhadhar Sakhwa collected the sand. When it turned to gold, he did not keep it for himself but used it to pay off the debts of the people.", "visual": "community-gathering" },
+      { "heading": "A new era", "narration": "A new era was started to mark this act. Historians date the beginning of Nepal Sambat to 20 October 879, though whether Sankhadhar truly lived is still debated.", "visual": "calendar" },
+      { "heading": "Lost and found again", "narration": "Nepal Sambat was the official era until 1769. Newars kept it alive, and in 1999 Sankhadhar was declared a national hero. Today it appears in government documents again.", "visual": "timeline" }
+    ]
+  },
+  "quiz": [
+    { "q": "When did the Nepal Sambat era begin?", "options": ["464 CE", "879 CE", "1482 CE", "1769 CE"], "answer": 1, "explain": "Nepal Sambat began on 20 October 879 CE." },
+    { "q": "Who is the legendary founder of Nepal Sambat?", "options": ["Sankhadhar Sakhwa", "Arniko", "Manadeva", "Siddhi Narasimha Malla"], "answer": 0, "explain": "Legend credits the merchant Sankhadhar Sakhwa." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

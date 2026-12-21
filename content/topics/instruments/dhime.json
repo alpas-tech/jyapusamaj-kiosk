@@ -1,0 +1,259 @@
+{
+  "id": "dhime",
+  "category": "instruments",
+  "subcategory": "membranophone (drum)",
+  "title": {
+    "en": "Dhime (Dhimay) drum",
+    "ne": null,
+    "new": "धिमय्"
+  },
+  "altNames": [
+    "Dhimay",
+    "Dhimaya",
+    "Dhime baja drum",
+    "Mū dhimay",
+    "Mā dhimay",
+    "Yalepvaḥ dhimay",
+    "Dhāḥcā"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "धिमय्",
+      "romanized": "dhimay",
+      "meaning": "The large double-headed processional drum of the Newars"
+    },
+    {
+      "term": "मा धिमे",
+      "romanized": "mā dhime",
+      "meaning": "The larger dhimay, made from a hollowed log"
+    },
+    {
+      "term": null,
+      "romanized": "mankhah / mankah",
+      "meaning": "The left, hand-played drum head"
+    },
+    {
+      "term": null,
+      "romanized": "nasah",
+      "meaning": "The right drum head, struck with a stick"
+    },
+    {
+      "term": null,
+      "romanized": "tāḥkutsa",
+      "meaning": "Name used in Patan for the dhimay stick; said to mean \"snake\""
+    }
+  ],
+  "summary": "The dhime is a large two-headed cylindrical drum, one head played by hand and the other with a thin cane or bamboo stick. It leads Newar processions and is above all the drum of the Jyapu farmers of the Kathmandu Valley.",
+  "description": "The dhime (also written dhimay) is the best-known drum of Newar music. Its body is a cylinder or slight barrel of wood or hammered brass, and both ends are covered with skin, usually goat skin. The player hangs it from a shoulder strap and plays standing, holding it at a slight angle: the left head (mankhah) is struck with the left hand, while the right head (nasah) is struck with a thin stick of cane or bamboo, often curved at one end. A red tuning paste applied inside the left head deepens its sound. Drums are never played alone but at least in pairs, together with large bhusya cymbals and other idiophones that keep the rhythmic cycle; the whole group is called a dhime baja. In processions the dhime always marches at the front. Sizes are not standardised and sources give different measurements. In Kathmandu two kinds are distinguished: the big ritual mū dhimay and the smaller, livelier yalepvaḥ dhimay used for celebrations. Although it is mainly played by Jyapu farmers, other communities play it too, and since the 1990s women have increasingly learned it.",
+  "history": "Local legend credits the god Mahadev (Shiva) with inventing the dhime. Later Malla-period ritual handbooks, under the name dhemāsa, give the drum a prominent place, and it is recorded in palace theatre performances. A paubha painting dated 1853 in the Rubin Museum shows two dhimay drums with bhusya cymbals and a bamboo pole, giving an idea of nineteenth-century formations. In 1995 the smaller yalepvaḥ dhimay became one of the first Newar instruments taught to young women in Kathmandu.",
+  "culturalSignificance": "For the Jyapu, dhime training has been a major event in a young man's life and the drum is a marker of neighbourhood identity. Its sound opens jatras, life-cycle rituals and, increasingly, weddings and civic events.",
+  "religiousSignificance": "The drum is regarded as a tactile and sonic form of Nasa Dyah, the Newar god of music and dance, and is played in his honour. The drum heads are consecrated and are not allowed to touch the ground. In Patan the two heads are said to correspond to the wrathful (tāṇḍava) and gentle (lāsya) aspects of Shiva's dance.",
+  "socialSignificance": "Traditionally the drums belong not to individual players but to the neighbourhood music associations (Nasa Dyah guthi). Learning was organised by community and, for a long time, restricted to boys; this has changed since the 1990s and 2000s, including among Jyapu women in Thecho, Lalitpur.",
+  "traditions": [
+    "Played in pairs with bhusya cymbals as a dhime baja",
+    "Leads religious processions and chariot festivals",
+    "A Dewa Taal invocation beat is played before the main rhythm",
+    "Played for Nasa Dyah before other music"
+  ],
+  "geography": [
+    "Kathmandu",
+    "Lalitpur (Patan)",
+    "Bhaktapur",
+    "Kirtipur",
+    "Thecho (Lalitpur)",
+    "Kathmandu Valley"
+  ],
+  "period": "Legendary origin; documented in later Malla-period ritual texts; living tradition",
+  "communities": [
+    "Jyapu (Maharjan, Dangol and related farming clans)",
+    "Newar people",
+    "Kumah potters (yalepvaḥ dhimay)",
+    "Duĩ (Putuvar) of outlying villages"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Two distinct drums: the large ritual mū dhimay and the smaller yalepvaḥ dhimay. The right head is identified with Nasa Dyah. Teaching is organised in theory every twelve years and is strictly ritualised."
+    },
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "The two heads are linked to the wrathful and gentle aspects of Shiva's dance. Teaching is more liberal and not tied to a ritual calendar. The stick is called tāḥkutsa. In 1997, 34 dhimay groups were counted in Patan for 45 Jyapu neighbourhoods."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "The left head is called haima and is associated with Haimādyaḥ, a deity specific to Bhaktapur."
+    }
+  ],
+  "practices": [
+    "Left hand strikes the mankhah head; the stick strikes the nasah head",
+    "A combined stroke on both heads is called dha",
+    "Rhythmic cycles in Kathmandu include cvoḥ, lantā, partā and jati",
+    "Repainting of auspicious signs such as the svastika on drum heads for festivals"
+  ],
+  "process": [
+    {
+      "step": "Shell",
+      "detail": "A cylinder of wood (sometimes partly covered with metal foil) or hammered brass forms the body. Older drums follow the natural shape of the log."
+    },
+    {
+      "step": "Heads",
+      "detail": "Both ends are covered with dried skin, usually goat skin; one source also mentions cow skin."
+    },
+    {
+      "step": "Tuning paste",
+      "detail": "A red tuning paste is applied to the inside of the left head to deepen its tone."
+    },
+    {
+      "step": "Holding",
+      "detail": "The drum hangs from a shoulder strap and is held at a slight angle while the player stands."
+    },
+    {
+      "step": "Playing",
+      "detail": "The left hand strikes the left head, either near the top for a long ringing tone or downward for a crisp tone. A thin cane or bamboo stick, held between thumb and index finger, strikes the right head with a supple wrist."
+    }
+  ],
+  "symbolism": [
+    "A sonic form of Nasa Dyah",
+    "Its roar is likened to the lioness and tigress attendants of the music god",
+    "Drum heads represent paired masculine and feminine, or wrathful and gentle, principles"
+  ],
+  "events": [
+    "Rato Machhindranath (Bunga Dyah) chariot festival",
+    "Indra Jatra (Yenya)",
+    "Bisket Jatra",
+    "Gai Jatra",
+    "Pahan Charhe",
+    "Nepal Sambat New Year",
+    "Krishna Janmashtami",
+    "Ihi, Bratabandha and Janko rituals"
+  ],
+  "facts": [
+    "The dhime is never played alone: at least two drums play together with cymbals.",
+    "The drum heads are sacred and must not touch the ground.",
+    "In 1997 there were 34 dhime groups in Patan for its 45 Jyapu neighbourhoods.",
+    "In 2005 Jyapu women in Thecho, Lalitpur, held a dhime competition after girls had once been forbidden to touch the drum."
+  ],
+  "audiences": {
+    "child": "The dhime is a big, loud drum that farmers in Patan carry on their shoulders. They hit one side with a hand and the other side with a thin stick, and it always walks at the front of the parade.",
+    "tourist": "Listen for the dhime at almost any festival procession in Patan, Kathmandu or Bhaktapur, especially during the Rato Machhindranath chariot festival and Indra Jatra. It is usually played by groups of Jyapu musicians with large brass cymbals.",
+    "advanced": "Bernède (2016) places the dhimay within the North Indian ḍhol family and documents a syllable-based (bol) teaching repertoire in Kathmandu, where each neighbourhood has its own invocation for Nasa Dyah. Measurements differ widely between sources, and practice, terminology and teaching rules vary between Kathmandu, Patan and Bhaktapur."
+  },
+  "timeline": [
+    {
+      "date": "1853 CE",
+      "sortYear": 1853,
+      "label": "Paubha painting (Rubin Museum) shows two dhimay with bhusya cymbals and a bamboo pole",
+      "sources": [
+        "src-music-009"
+      ]
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "The smaller yalepvaḥ dhimay is among the first Newar instruments taught to young women in Kathmandu",
+      "sources": [
+        "src-music-009"
+      ]
+    },
+    {
+      "date": "2005 CE",
+      "sortYear": 2005,
+      "label": "Jyapu women play dhime publicly in a competition at Thecho, Lalitpur",
+      "sources": [
+        "src-music-035"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "dhime-baja-groups",
+      "relation": "played by"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "traditional drum of"
+    },
+    {
+      "id": "bhusya",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "nasa-dyah",
+      "relation": "regarded as a form of"
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "relation": "taught through"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "played in"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "played in"
+    },
+    {
+      "id": "lakhe-dance",
+      "relation": "accompanies"
+    }
+  ],
+  "sources": [
+    "src-music-001",
+    "src-music-009",
+    "src-music-013",
+    "src-music-024",
+    "src-music-035",
+    "src-music-025"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "drum",
+    "palette": [
+      "#8b5a2b",
+      "#e8d9b5",
+      "#b22222",
+      "#c9a227"
+    ],
+    "features": [
+      "Long double-headed cylindrical shell of wood or hammered brass",
+      "Goat-skin heads at both ends",
+      "Left head struck by hand, with tuning paste inside",
+      "Right head struck with a thin cane stick curved at one end",
+      "Hung from a shoulder strap and played standing"
+    ],
+    "caption": "Dhime drum: artistic reconstruction based on documented construction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How is the dhime played?",
+      "options": [
+        "With two sticks",
+        "One head by hand and the other with a thin stick",
+        "By shaking it",
+        "By blowing into it"
+      ],
+      "answer": 1,
+      "explain": "The left head is struck by hand and the right head with a thin cane or bamboo stick."
+    },
+    {
+      "q": "Which community is most closely linked to the dhime?",
+      "options": [
+        "Jyapu farmers",
+        "Khadgi butchers",
+        "Vajracharya priests"
+      ],
+      "answer": 0,
+      "explain": "The dhime is mainly played by Jyapu farmers, though other communities play it too."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

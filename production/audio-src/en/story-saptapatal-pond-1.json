@@ -1,0 +1,18 @@
+{
+ "id": "story-saptapatal-pond-1",
+ "hash": "9269e6668f68",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7991,
+ "text": "Beside a white Ashoka stupa in Lagankhel lay a great pond, said to date from the Licchavi era. A royal canal brought it water from the hills to the south.",
+ "seconds": 11.85,
+ "charsPerSec": 13.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

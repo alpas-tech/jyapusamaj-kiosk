@@ -1,0 +1,18 @@
+{
+ "id": "story-patan-durbar-square-1",
+ "hash": "df592afa7866",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7754,
+ "text": "Long before the palace, this spot in the middle of Lalitpur was a crossroads. Over many centuries people built shrines, water spouts and houses around it.",
+ "seconds": 11.25,
+ "charsPerSec": 13.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

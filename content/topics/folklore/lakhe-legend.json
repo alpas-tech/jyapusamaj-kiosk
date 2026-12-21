@@ -1,0 +1,177 @@
+{
+  "id": "lakhe-legend",
+  "category": "folklore",
+  "subcategory": "legend",
+  "title": {
+    "en": "Lakhe, the demon protector",
+    "ne": null,
+    "new": "लाखे"
+  },
+  "altNames": [
+    "Lakhey",
+    "Lākhe",
+    "Majipa Lakhey"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "लाखे",
+      "romanized": "Lākhe",
+      "meaning": "a demon of Newar folklore, shown with a fierce red face and fangs"
+    },
+    {
+      "term": null,
+      "romanized": "Lasin",
+      "meaning": "a female Lakhe"
+    },
+    {
+      "term": null,
+      "romanized": "Jhyalincha",
+      "meaning": "the small boy-character who teases the Lakhe during the dance"
+    },
+    {
+      "term": null,
+      "romanized": "khawpa",
+      "meaning": "the Lakhe mask"
+    }
+  ],
+  "summary": "Lakhe are fanged, wild-haired demons of Newar folklore who, legend says, once lived in forests but became protectors of the towns. The best-known tale tells of a Lakhe who fell in love with a town girl and was spared on condition he guard its children.",
+  "description": "In Newar folklore, Lakhe are demons with ferocious faces, bulging eyes, protruding fangs and manes of red, white or black hair. They are said to have once lived in the forests and later to have become protectors of the townspeople. The most famous story concerns Majipa, in Kathmandu, said to be haunted by flesh-eating demons. One Lakhe fell in love with a local girl and visited her in human form. When he was caught, the king did not punish him; instead he let him live with the girl on condition that he give up eating people and protect the children of Majipa. Some tellers add that the dance is a punishment from the gods for the forbidden affair. The legend lives on in the Lakhe dance. A dancer wearing a red papier-mâché mask with a dark red wig and a red-and-gold costume whirls through the streets to drum and cymbal music, while a small boy-character, Jhyalincha, teases him and darts away into the crowd. Majipa Lakhey performs during Yenya (Indra Jatra) in Kathmandu, where he is worshipped as a deity and offered food. Each Newar community has its own Lakhe tradition, organised by a guthi that chooses the dancer, and people believe the Lakhe spirit lives in the mask. Lalitpur has its own Lakhe, Mipwa Lakhey.",
+  "history": null,
+  "culturalSignificance": "The Lakhe is one of the most recognisable figures of Newar festival culture and a symbol of protection.",
+  "religiousSignificance": "During Indra Jatra the Majipa Lakhey is worshipped as a deity; the Lakhe spirit is believed to inhabit the mask.",
+  "socialSignificance": "Lakhe dances are organised by local guthis, which select the dancer and collect donations for performances. In Kathmandu the dancers come from the Ranjitkar community.",
+  "traditions": [
+    "Lakhe dance",
+    "Offering food to the Lakhe"
+  ],
+  "geography": [
+    "Kathmandu (Majipa)",
+    "Lalitpur (Patan)",
+    "Newar settlements across the valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar people",
+    "Ranjitkar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Majipa Lakhey dances during Yenya (Indra Jatra) in September; dancers come from the Ranjitkar community."
+    },
+    {
+      "place": "Lalitpur",
+      "note": "Lalitpur has its own Lakhe, called Mipwa Lakhey in one source; local details are not yet documented here."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "A tamed demon as guardian of children",
+    "Red mask as fierce protective power"
+  ],
+  "events": [
+    "Yenya (Indra Jatra)"
+  ],
+  "facts": [
+    "Lakhe masks are made of papier-mâché.",
+    "A female Lakhe is called Lasin.",
+    "In the Majipa legend, a Lakhe was spared on condition that he protect the town's children.",
+    "A boy character called Jhyalincha teases the Lakhe during the dance."
+  ],
+  "audiences": {
+    "child": "The Lakhe looks scary with his red face and big fangs, but in the story he promised to protect the children of the town. Watch out for the little boy who teases him!",
+    "tourist": "The most famous Lakhe dances in Kathmandu during Indra Jatra (September). Smaller Lakhe dances take place year-round in Newar communities around the valley.",
+    "advanced": "The Lakhe embodies the Newar theme of domesticated wild power: forest demons integrated into urban ritual order through a pact with the king. Performance rights are hereditary and guthi-managed."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "lakhe-dance",
+      "relation": "legend behind"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "performed at"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "organised by"
+    },
+    {
+      "id": "dhime",
+      "relation": "danced to"
+    },
+    {
+      "id": "gurumapa-legend",
+      "relation": "another valley demon tale"
+    }
+  ],
+  "sources": [
+    "src-lang-014",
+    "src-lang-019"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#c1121f",
+      "#ffd60a",
+      "#1b1b1b",
+      "#fefae0"
+    ],
+    "features": [
+      "red mask with bulging eyes and fangs",
+      "long dark red wig",
+      "red and gold costume",
+      "small boy teasing the dancer"
+    ],
+    "caption": "Artistic reconstruction of a Lakhe dancer."
+  },
+  "story": {
+    "title": "The Lakhe who fell in love",
+    "scenes": [
+      {
+        "heading": "Demons of the forest",
+        "narration": "Newar stories say that Lakhe demons once lived in the forests around the valley towns, with fierce red faces, fangs and wild manes of hair.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "A secret visitor",
+        "narration": "In Majipa, a Lakhe fell in love with a local girl. He took human form and visited her in secret.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Caught!",
+        "narration": "The townspeople caught him. But the king did not punish him. He offered the Lakhe a life with the girl, if he would stop eating people and protect the children of the town.",
+        "visual": "palace"
+      },
+      {
+        "heading": "Guardian of the streets",
+        "narration": "Today the Lakhe dances through the streets in a red mask, while a little boy named Jhyalincha teases him and runs away. People offer him food and honour him as a protector.",
+        "visual": "masked-dance"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "In the Majipa legend, what did the king ask the Lakhe to do?",
+      "options": [
+        "Protect the town's children",
+        "Leave the valley forever",
+        "Build a temple",
+        "Bring rain"
+      ],
+      "answer": 0,
+      "explain": "He was spared on condition he give up eating people and protect the children."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

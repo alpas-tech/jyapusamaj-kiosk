@@ -1,0 +1,51 @@
+{
+  "id": "story-kumbheshwar-janai-purnima-mela",
+  "entityId": "kumbheshwar-janai-purnima-mela",
+  "title": "Gosainkunda in Patan",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#8d6e63",
+    "#d4af37",
+    "#4fc3f7",
+    "#c62828"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "An old temple",
+      "narration": "Around 1392, King Jayasthiti Malla built the Kumbheshwar temple in Patan, today one of the valley's two free-standing five-storey temples.",
+      "spoken": "Around 1392, King Jayasthiti Malla built the Kumbheshwar temple in Patan, today one of the valley's two free-standing five-storey temples.",
+      "visual": "pagoda-temple",
+      "audioId": "story-kumbheshwar-janai-purnima-mela-1",
+      "hash": "51bb91608cee"
+    },
+    {
+      "n": 2,
+      "heading": "Water from the mountains",
+      "narration": "People believe its pond is fed by Gosainkunda, a sacred Himalayan lake. One local story says Lord Ram shot an arrow here and brought that water to Patan.",
+      "spoken": "People believe its pond is fed by Gosainkunda, a sacred Himalayan lake. One local story says Lord Ram shot an arrow here and brought that water to Patan.",
+      "visual": "water-spout",
+      "audioId": "story-kumbheshwar-janai-purnima-mela-2",
+      "hash": "e1bcf4fa06cc"
+    },
+    {
+      "n": 3,
+      "heading": "The golden snake linga",
+      "narration": "On the evening before the August full moon, a golden linga shaped like a coiled snake is carried in procession and set on a pedestal in the pond.",
+      "spoken": "On the evening before the August full moon, a golden linga shaped like a coiled snake is carried in procession and set on a pedestal in the pond.",
+      "visual": "deity-shrine",
+      "audioId": "story-kumbheshwar-janai-purnima-mela-3",
+      "hash": "9c14742e1f7b"
+    },
+    {
+      "n": 4,
+      "heading": "Threads and bathing",
+      "narration": "All day, Brahmins renew their sacred threads, others tie threads on their wrists, and devotees bathe. After sunset the linga goes back into the temple.",
+      "spoken": "All day, Brahmins renew their sacred threads, others tie threads on their wrists, and devotees bathe. After sunset the linga goes back into the temple.",
+      "visual": "community-gathering",
+      "audioId": "story-kumbheshwar-janai-purnima-mela-4",
+      "hash": "57f0a97aa876"
+    }
+  ]
+}

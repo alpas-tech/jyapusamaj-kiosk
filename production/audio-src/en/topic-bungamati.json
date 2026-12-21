@@ -1,0 +1,18 @@
+{
+ "id": "topic-bungamati",
+ "hash": "67cbe98a33eb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7222,
+ "text": "Bungamati. A historic Newar town on a spur above the Bagmati River, south of Patan, and the second home of the rain deity Rato Machhindranath. It is known for the Karya Binayak temple and is widely described as the valley's centre of woodcarving. Its link to Rato Machhindranath makes it one end of one of the valley's longest festivals, and it is known for its woodcarvers.",
+ "seconds": 23.925,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

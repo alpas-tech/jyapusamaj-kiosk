@@ -1,0 +1,51 @@
+{
+  "id": "story-dyo-pyakhan-bode",
+  "entityId": "dyo-pyakhan-bode",
+  "title": "The dance taught by a goddess",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#1a237e",
+    "#c62828",
+    "#d4a017",
+    "#ffffff"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A farmer in the forest",
+      "narration": "Folklore in Bode says the goddess Nil Barahi took a farmer into the Tigini forest and taught him the dance of the gods.",
+      "spoken": "Folklore in Bode says the goddess Nil Barahi took a farmer into the Tigini forest and taught him the dance of the gods.",
+      "visual": "storyteller",
+      "audioId": "story-dyo-pyakhan-bode-1",
+      "hash": "24ea4f1bd7c5"
+    },
+    {
+      "n": 2,
+      "heading": "Nineteen gods",
+      "narration": "Each August, nineteen dancers in masks of Nil Barahi, Bhairab, Ganesh, Kumari and other deities process from the god-house through Bode's lanes.",
+      "spoken": "Each August, nineteen dancers in masks of Nil Barahi, Bhairab, Ganesh, Kumari and other deities process from the god-house through Bode's lanes.",
+      "visual": "masked-dance",
+      "audioId": "story-dyo-pyakhan-bode-2",
+      "hash": "01054a3e39e9"
+    },
+    {
+      "n": 3,
+      "heading": "Discipline",
+      "narration": "While they perform, the dancers do not eat, speak or sit. Helpers carry them and massage their feet, and a lamp burns throughout.",
+      "spoken": "While they perform, the dancers do not eat, speak or sit. Helpers carry them and massage their feet, and a lamp burns throughout.",
+      "visual": "lamp",
+      "audioId": "story-dyo-pyakhan-bode-3",
+      "hash": "059670243b37"
+    },
+    {
+      "n": 4,
+      "heading": "Royal gifts",
+      "narration": "Records say a Malla king commissioned related dances in 1514, and in 1718 King Bhupatindra Malla gave a sceptre that still survives.",
+      "spoken": "Records say a Malla king commissioned related dances in 1514, and in 1718 King Bhupatindra Malla gave a sceptre that still survives.",
+      "visual": "timeline",
+      "audioId": "story-dyo-pyakhan-bode-4",
+      "hash": "a0e2baf3eb5e"
+    }
+  ]
+}

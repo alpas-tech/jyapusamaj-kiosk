@@ -1,0 +1,158 @@
+{
+  "id": "ghode-jatra",
+  "category": "festivals",
+  "subcategory": "horse-festival",
+  "title": {
+    "en": "Ghode Jatra",
+    "ne": "घोडे जात्रा",
+    "new": null
+  },
+  "altNames": [
+    "Horse Festival"
+  ],
+  "nepalBhasa": [],
+  "summary": "The horse festival of Kathmandu on the new moon of Chaitra, when the Nepal Army holds horse displays at Tundikhel before the head of state, rooted in a legend about driving away the demon Gurumapa.",
+  "description": "Ghode Jatra is held on the new-moon day of Chaitra (Chaitra Krishna Aunsi), in March or April, and is a public holiday in Kathmandu. At Tundikhel, the Nepal Army stages horse races, jumps and other displays in front of the President and senior officials. Kathmandu's Newars mark the day with a feast. It falls on the second day of Pahan Charhe, and that night the Ajima goddesses' palanquins meet at Tundikhel. In Lalitpur the day is marked by racing a single horse, which Onlinekhabar describes as one-eyed, at Bal Kumari.",
+  "history": "The legend says the demon Gurumapa lived in a tree on the Tundikhel meadow and preyed on children. Even after he was driven off, people feared his spirit, so every year horses gallop over the ground to keep it down, and food is left for him at the tree at night. Wikipedia describes the festival growing from such a ritual into a national event.",
+  "culturalSignificance": "A Newar protective rite that became a state ceremony led by the army.",
+  "religiousSignificance": "The trampling of the demon's spirit and the night offering are meant to protect the city's children.",
+  "socialSignificance": "Families feast, and the day is a public holiday in Kathmandu.",
+  "traditions": [
+    "Army horse displays at Tundikhel",
+    "Night food offering at the Gurumapa tree",
+    "Newar family feasts",
+    "Single-horse race in Lalitpur"
+  ],
+  "geography": [
+    "Tundikhel, Kathmandu",
+    "Bal Kumari, Lalitpur"
+  ],
+  "period": null,
+  "communities": [
+    "Newars of Kathmandu",
+    "Nepal Army"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur",
+      "note": "A one-horse race at Bal Kumari, described by Onlinekhabar as racing a one-eyed horse."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "State horse parade at Tundikhel."
+    }
+  ],
+  "practices": [
+    "Horse racing and jumping",
+    "Leaving food for Gurumapa",
+    "Feasting"
+  ],
+  "process": null,
+  "symbolism": [
+    "Horses trampling the demon's spirit"
+  ],
+  "events": [
+    "Pahan Charhe (second day)"
+  ],
+  "facts": [
+    "It is held on Chaitra Krishna Aunsi.",
+    "The head of state attends the Tundikhel ceremony."
+  ],
+  "audiences": {
+    "child": "Long ago, people say, a demon named Gurumapa lived in a tree in Kathmandu and scared children. Every year horses gallop over the field to keep his spirit from coming back.",
+    "tourist": "Held on the new moon of Chaitra (March–April). The army display is at Tundikhel, and the Pahan Charhe goddess processions take place in old Kathmandu the same night.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "pahan-charhe",
+      "relation": "coincides with second day of"
+    },
+    {
+      "id": "gurumapa-legend",
+      "relation": "rooted in"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "celebrated in"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "palanquins meet the same night"
+    }
+  ],
+  "sources": [
+    "src-fest-039",
+    "src-fest-040",
+    "src-fest-037"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#6d4c41",
+      "#2e7d32",
+      "#c62828",
+      "#eceff1"
+    ],
+    "features": [
+      "Galloping horses on a wide grassy field",
+      "Uniformed riders",
+      "Old tree at the edge of the meadow"
+    ],
+    "caption": "Artistic reconstruction of Ghode Jatra at Tundikhel"
+  },
+  "story": {
+    "title": "Horses against the demon",
+    "scenes": [
+      {
+        "heading": "The demon of the meadow",
+        "narration": "The legend says a demon named Gurumapa lived in a tree on the Tundikhel meadow and preyed on the children of Kathmandu.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Keeping him down",
+        "narration": "Even after he was driven away, people feared his spirit would return. So each year on the new moon of Chaitra, horses gallop over the ground to keep it down.",
+        "visual": "procession"
+      },
+      {
+        "heading": "A state festival",
+        "narration": "Today the Nepal Army holds horse displays at Tundikhel in front of the head of state, while Newar families feast at home. In Lalitpur, a single horse is raced at Bal Kumari.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is the demon in the Ghode Jatra legend called?",
+      "options": [
+        "Gathamuga",
+        "Gurumapa",
+        "Lakhe",
+        "Mara"
+      ],
+      "answer": 1,
+      "explain": "Gurumapa is said to have lived at Tundikhel."
+    },
+    {
+      "q": "Who stages the horse displays at Tundikhel?",
+      "options": [
+        "Jyapu Samaj",
+        "Nepal Army",
+        "Guthi Sansthan",
+        "Patan Museum"
+      ],
+      "answer": 1,
+      "explain": "The Nepal Army organises the displays."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

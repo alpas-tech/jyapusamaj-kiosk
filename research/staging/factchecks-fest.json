@@ -1,0 +1,356 @@
+[
+  {
+    "entityId": "rato-machhindranath-jatra",
+    "claim": "The chariot is built without metal nails from wood, rope and rattan",
+    "sources": [
+      "src-fest-003",
+      "src-fest-006"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "rato-machhindranath-jatra",
+    "claim": "Chariot height",
+    "sources": [
+      "src-fest-001",
+      "src-fest-003",
+      "src-fest-004",
+      "src-fest-006"
+    ],
+    "result": "conflicting",
+    "note": "60 ft (Wikipedia, Gnawali), 65 ft (Nepali Times), ~20 m (Kathmandu Post); press photo captions also give 48 ft. Text states a range."
+  },
+  {
+    "entityId": "rato-machhindranath-jatra",
+    "claim": "Jyapu Samaj provides chariot pullers; Barahi build; Yawal bind rattan",
+    "sources": [
+      "src-fest-006",
+      "src-fest-003"
+    ],
+    "result": "corroborated",
+    "note": "Barahi/Yewal roles in both; Jyapu Samaj pulling role from Gnawali only. A Republica search snippet claimed chariot building is a Jyapu responsibility; not opened (site refused) and not used."
+  },
+  {
+    "entityId": "rato-machhindranath-jatra",
+    "claim": "Start date of festival",
+    "sources": [
+      "src-fest-001"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia body: 4th day of bright fortnight of Bachhala; infobox: Baishakh Shukla Pratipada. Both noted."
+  },
+  {
+    "entityId": "rato-machhindranath-jatra",
+    "claim": "Yakah Misaya Bhujya stretch pulled by women",
+    "sources": [
+      "src-fest-006",
+      "src-fest-007",
+      "src-fest-001"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia says only men pull between Iti and Thati in Yakah Misaya Bhujya; Gnawali and Kathmandu Post describe it as the women-only pulling day. Entity follows the two press/academic sources."
+  },
+  {
+    "entityId": "bhoto-jatra",
+    "claim": "Jewelled black vest displayed at Jawalakhel before head of state",
+    "sources": [
+      "src-fest-002",
+      "src-fest-008",
+      "src-fest-006"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "bhoto-jatra",
+    "claim": "Festival began about 1,600 years ago",
+    "sources": [
+      "src-fest-008"
+    ],
+    "result": "single-source",
+    "note": "Presented as belief reported by Kathmandu Post."
+  },
+  {
+    "entityId": "mataya",
+    "claim": "Held the day after Gai Jatra and visits Patan's Buddhist shrines",
+    "sources": [
+      "src-fest-015",
+      "src-fest-016",
+      "src-fest-017"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "mataya",
+    "claim": "Ten localities rotate organisation",
+    "sources": [
+      "src-fest-015",
+      "src-fest-016"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "gai-jatra-saparu",
+    "claim": "Pratap Malla origin",
+    "sources": [
+      "src-fest-012",
+      "src-fest-013"
+    ],
+    "result": "conflicting",
+    "note": "Both sources say historians doubt it; earlier origin suggested."
+  },
+  {
+    "entityId": "gai-jatra-saparu",
+    "claim": "Timing",
+    "sources": [
+      "src-fest-012",
+      "src-fest-014",
+      "src-fest-013"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia and ISTB: day after the full moon (start of dark fortnight); Kathmandu Post article says \"first day of the waxing moon of Gunla\". Entity uses day after full moon."
+  },
+  {
+    "entityId": "krishna-janmashtami-patan",
+    "claim": "Krishna Mandir built 1637 by Siddhi Narasimha Malla",
+    "sources": [
+      "src-fest-024",
+      "src-fest-025",
+      "src-fest-023"
+    ],
+    "result": "conflicting",
+    "note": "1637 in two sources; Tribune/ANI gives 1667."
+  },
+  {
+    "entityId": "krishna-janmashtami-patan",
+    "claim": "Women fast and keep night vigil",
+    "sources": [
+      "src-fest-022",
+      "src-fest-023"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "samyak-mahadan",
+    "claim": "Held every five years at Nag Bahal; first in NS 135 (1015 CE)",
+    "sources": [
+      "src-fest-019",
+      "src-fest-020"
+    ],
+    "result": "corroborated",
+    "note": "A Himalayan Times caption (not opened) reportedly says four years; not used."
+  },
+  {
+    "entityId": "yenya-indra-jatra",
+    "claim": "Eight-day festival opened by raising Yosin pole",
+    "sources": [
+      "src-fest-009",
+      "src-fest-010",
+      "src-fest-011"
+    ],
+    "result": "corroborated",
+    "note": "Pole source: forest near Nala (Wikipedia) vs Suryabinayak (Kathmandu Post); both mentioned."
+  },
+  {
+    "entityId": "yenya-indra-jatra",
+    "claim": "Kumari Jatra started 1756",
+    "sources": [
+      "src-fest-009"
+    ],
+    "result": "single-source",
+    "note": ""
+  },
+  {
+    "entityId": "mohani-dashain",
+    "claim": "Asta Matrika dance performed in Patan during Mohani",
+    "sources": [
+      "src-fest-026",
+      "src-fest-027"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "mohani-dashain",
+    "claim": "Etymology of Mohani",
+    "sources": [
+      "src-fest-026",
+      "src-fest-027"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia: from mahani < Mahanavami; Annapurna Express: from the black mohani tika. Both stated."
+  },
+  {
+    "entityId": "swanti-tihar",
+    "claim": "Number of days",
+    "sources": [
+      "src-fest-028",
+      "src-fest-030"
+    ],
+    "result": "conflicting",
+    "note": "Five days (Wikipedia) vs three days in many Newa households (Kathmandu Post)."
+  },
+  {
+    "entityId": "mha-puja",
+    "claim": "Mha Puja is the first day of Nepal Sambat",
+    "sources": [
+      "src-fest-029",
+      "src-fest-030",
+      "src-fest-032"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "nepal-sambat-new-year",
+    "claim": "Era began 879/880 CE; Sakhwa credited",
+    "sources": [
+      "src-fest-031",
+      "src-fest-032"
+    ],
+    "result": "corroborated",
+    "note": "879 (Wikipedia) vs 880 (Kathmandu Post); both noted as 879/880."
+  },
+  {
+    "entityId": "sithi-nakha",
+    "claim": "Held on Jestha Shukla Shashthi with water-source cleaning",
+    "sources": [
+      "src-fest-033",
+      "src-fest-034"
+    ],
+    "result": "corroborated",
+    "note": "Spotlight also mentions Ashadh for Kumar Shashthi in Hindu calendar; not used."
+  },
+  {
+    "entityId": "sithi-nakha",
+    "claim": "Licchavi-era origin",
+    "sources": [
+      "src-fest-034"
+    ],
+    "result": "single-source",
+    "note": "Attributed in text."
+  },
+  {
+    "entityId": "yomari-punhi",
+    "claim": "Full moon of Thinla marking end of rice harvest; offered to Annapurna",
+    "sources": [
+      "src-fest-035",
+      "src-fest-036"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "gunla",
+    "claim": "Gunla is tenth month of Nepal Sambat, holy Buddhist month",
+    "sources": [
+      "src-fest-017",
+      "src-fest-018",
+      "src-fest-031"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "pahan-charhe",
+    "claim": "Begins on 14th day of dark fortnight; Ajima palanquins meet at Asan",
+    "sources": [
+      "src-fest-037",
+      "src-fest-038"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "pahan-charhe",
+    "claim": "Lalitpur single-horse race",
+    "sources": [
+      "src-fest-037",
+      "src-fest-040"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia: at Bal Kumari; Onlinekhabar: one-eyed horse in Lalitpur."
+  },
+  {
+    "entityId": "ghode-jatra",
+    "claim": "Nepal Army horse displays at Tundikhel; Gurumapa legend",
+    "sources": [
+      "src-fest-039",
+      "src-fest-040"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia gives generic demon story; Onlinekhabar names Gurumapa."
+  },
+  {
+    "entityId": "bisket-jatra",
+    "claim": "Solar new-year festival with Thane/Kwane chariot tug-of-war",
+    "sources": [
+      "src-fest-041",
+      "src-fest-042"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "buddha-jayanti",
+    "claim": "Commemorates birth, enlightenment and death on Vaisakha full moon",
+    "sources": [
+      "src-fest-043"
+    ],
+    "result": "single-source",
+    "note": "Newar name from Wikipedia list only."
+  },
+  {
+    "entityId": "kumbheshwar-janai-purnima-mela",
+    "claim": "Pond linked to Gosainkunda; bathing equals Gosainkunda",
+    "sources": [
+      "src-fest-044",
+      "src-fest-045",
+      "src-fest-046"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kumbheshwar-janai-purnima-mela",
+    "claim": "Golden snake linga placed in water basin for the day",
+    "sources": [
+      "src-fest-044"
+    ],
+    "result": "single-source",
+    "note": "Academic fieldwork (ISTB)."
+  },
+  {
+    "entityId": "gathamuga-charhe",
+    "claim": "Held on Shrawan Krishna Chaturdashi; effigy burned",
+    "sources": [
+      "src-fest-047",
+      "src-fest-048"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "pancha-dan",
+    "claim": "Gunla almsgiving to Vajracharya and Shakya",
+    "sources": [
+      "src-fest-021",
+      "src-fest-017"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "seto-machhindranath-jatra",
+    "claim": "Three-day chariot festival in Kathmandu in Chaula",
+    "sources": [
+      "src-fest-049"
+    ],
+    "result": "single-source",
+    "note": "Wikipedia infobox gives Chaitra Shukla Ashtami; body gives Chaula 8–10; both roughly March–April."
+  }
+]

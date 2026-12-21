@@ -1,0 +1,18 @@
+{
+ "id": "topic-gunla-bajan",
+ "hash": "e48dd2079205",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7199,
+ "text": "Gunla Bajan. Gunla Bajan is the Buddhist devotional music Newars play in processions during Gunla, the holy tenth month of Nepal Sambat. Groups led by dha drums circle Swayambhu and visit stupas and bahals at dawn. The sound of dha drums at dawn defines the Gunla month for Buddhist Newars.",
+ "seconds": 20.825,
+ "charsPerSec": 13.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

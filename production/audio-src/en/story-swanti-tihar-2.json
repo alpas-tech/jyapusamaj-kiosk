@@ -1,0 +1,18 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "5245fad533d9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7402,
+ "text": "On the third day cows are honoured, and at night families install a new painting of Lakshmi, draw a sand mandala and offer coins for prosperity.",
+ "seconds": 9.2,
+ "charsPerSec": 15.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

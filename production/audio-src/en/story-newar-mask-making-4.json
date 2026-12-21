@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-mask-making-4",
+ "hash": "23d8be90ab45",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7074,
+ "text": "When the mask is finished, it is consecrated. Newars use the same word for god and for mask, and when a dancer wears it, the god is believed to dance among the people.",
+ "seconds": 10.125,
+ "charsPerSec": 16.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

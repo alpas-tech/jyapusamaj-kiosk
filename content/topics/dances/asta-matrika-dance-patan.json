@@ -1,0 +1,168 @@
+{
+  "id": "asta-matrika-dance-patan",
+  "category": "dances",
+  "subcategory": "masked dance",
+  "title": {
+    "en": "Asta Matrika Dance of Patan (Gaan Pyakhan)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Asta Matrika Naach",
+    "Gaan: Pyakhan",
+    "Astamatrika dance"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Gaan: Pyakhan",
+      "meaning": "Newar name of the Asta Matrika dance"
+    },
+    {
+      "term": null,
+      "romanized": "Dev Gad",
+      "meaning": "The dancers who represent the deities"
+    }
+  ],
+  "summary": "The Asta Matrika dance (Gaan Pyakhan) of Patan is an 11-day masked dance during Dashain, performed by Shakya and Bajracharya dancers at Mul Chowk and Mangal Bazar. It portrays the eight mother goddesses and other deities to ward off the \"eight great fears\".",
+  "description": "Beginning on Ghatasthapana, the first day of Dashain, and lasting 11 days, the Asta Matrika dance brings the mother goddesses of Patan to life. Thirteen deities appear: eight mother goddesses together with Newar patron deities such as Bhairav, Simhini, Byaghrini, Ganesh and Kumar, each dancer (Dev Gad) identified by a colour, with teachers and traditional musicians also involved. Rituals begin at the Vajrasattva shrine and the temple of Nrityeshwara, the deity of dance, and performances take place at Mul Chowk in Patan Durbar Square and in Mangal Bazar. Dancers solo from the first day to the second-last day and perform together on the final day. To keep purity, dancers shave their heads, fast for a day, avoid intoxicants, follow daily rituals and keep their masks on until the performance ends. Roles are often learned within families. Performers say current financial support is not enough to sustain the tradition.",
+  "history": "The dance is about 350 years old. According to legend, Srinivasa Malla, king of Lalitpur, dreamed of the mother goddesses dancing in his palace courtyard at Mul Chowk; his gurus read it as a bad omen and advised staging the dance to ward off the eight great fears: water, lions, fire, snakes, elephants, thieves, false imprisonment and ghosts. The king is said to have chosen Shakya and Bajracharya performers for their knowledge of tantric ritual.",
+  "culturalSignificance": "One of the principal Malla-era dance traditions of Patan, tied to the royal palace at Mul Chowk.",
+  "religiousSignificance": "A protective tantric ritual dance of the mother goddesses (Ajima) for the welfare of the city.",
+  "socialSignificance": "Kept by Shakya and Bajracharya families of Patan; sustained with difficulty amid economic pressures.",
+  "traditions": [
+    "Begins on Ghatasthapana",
+    "Rituals at the Nrityeshwara temple",
+    "Group dance on the final day"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Mul Chowk, Patan Durbar Square",
+    "Mangal Bazar"
+  ],
+  "period": "Malla period (about 350 years old) to present",
+  "communities": [
+    "Shakya community",
+    "Vajracharya (Bajracharya) community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Head shaving and a day of fasting before performing",
+    "Masks kept on until the performance ends"
+  ],
+  "process": null,
+  "symbolism": [
+    "Protection from the eight great fears"
+  ],
+  "events": [
+    "Mohani (Dashain)"
+  ],
+  "facts": [
+    "The dance lasts 11 days during Dashain.",
+    "It was started after a king of Lalitpur dreamed of goddesses dancing in his palace.",
+    "Thirteen deities appear in the dance."
+  ],
+  "audiences": {
+    "child": "During Dashain, dancers in Patan put on masks of mother goddesses and dance for 11 days to keep the city safe from fears like fire and snakes.",
+    "tourist": "Visit Mul Chowk in Patan Durbar Square and Mangal Bazar during the first 11 days of Dashain (Ghatasthapana onward) to see the masked goddesses.",
+    "advanced": "Sources differ on the list of goddesses (e.g. Bal Kumari, Mahakali vs Chamunda) and spell the founding king as Srinivasa or Shrinivas Malla."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "mul-chowk",
+      "relation": "performed at"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "performed at"
+    },
+    {
+      "id": "mohani-dashain",
+      "relation": "performed during"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "portrays"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "performed by"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "performed by"
+    },
+    {
+      "id": "malla-period",
+      "relation": "originated in"
+    }
+  ],
+  "sources": [
+    "src-music-028",
+    "src-music-027",
+    "src-music-026"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#c0392b",
+      "#f1c40f",
+      "#2980b9",
+      "#27ae60",
+      "#ffffff"
+    ],
+    "features": [
+      "Masked goddess dancers, each identified by a colour",
+      "Palace courtyard of Mul Chowk",
+      "Thirteen deity characters including Ganesh and Bhairav"
+    ],
+    "caption": "Asta Matrika dance: artistic reconstruction"
+  },
+  "story": {
+    "title": "The king's dream of the goddesses",
+    "scenes": [
+      {
+        "heading": "A dream in the palace",
+        "narration": "About 350 years ago, Srinivasa Malla, king of Lalitpur, dreamed that the mother goddesses were dancing in his palace courtyard at Mul Chowk.",
+        "visual": "palace"
+      },
+      {
+        "heading": "The gurus' advice",
+        "narration": "His gurus said the dream was a warning. To protect the city from the eight great fears, such as fire, floods, snakes and thieves, the goddesses' dance had to be performed for the people.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Choosing the dancers",
+        "narration": "The king is said to have chosen Shakya and Bajracharya families for their knowledge of ritual. Before dancing, the performers shave their heads, fast and keep themselves pure.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Eleven days of Dashain",
+        "narration": "Every Dashain, from Ghatasthapana for eleven days, the masked goddesses dance at Mul Chowk and Mangal Bazar. On the final day they all dance together.",
+        "visual": "masked-dance"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "How many days does the Asta Matrika dance last?",
+      "options": [
+        "3",
+        "11",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "It begins on Ghatasthapana and lasts 11 days during Dashain."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

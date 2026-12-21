@@ -1,0 +1,18 @@
+{
+ "id": "story-ihi-bel-bibaha-1",
+ "hash": "d9ce2f0b2452",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7548,
+ "text": "Newar girls traditionally have three marriages. The first is Ihi, held when a girl is about five, seven or nine years old.",
+ "seconds": 8.225,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

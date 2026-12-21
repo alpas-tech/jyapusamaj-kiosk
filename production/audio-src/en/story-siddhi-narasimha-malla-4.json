@@ -1,0 +1,18 @@
+{
+ "id": "story-siddhi-narasimha-malla-4",
+ "hash": "e0efc4450d2b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7549,
+ "text": "In 1657 he handed power to his son Shrinivasa and left for a religious life by the river Ganges. He died in Varanasi in 1661.",
+ "seconds": 12.85,
+ "charsPerSec": 9.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

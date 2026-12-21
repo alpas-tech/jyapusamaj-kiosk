@@ -1,0 +1,18 @@
+{
+ "id": "topic-chwasa",
+ "hash": "98032506e86d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7948,
+ "text": "Chwasa. A chwasa is a stone or hole at a crossroads in old Newar towns where items such as a newborn’s placenta or a deceased person’s clothes are deposited. It is regarded as the seat of the goddess Chhwasha Ajima. Shows how Newar towns built ritual management of life events into their street plan.",
+ "seconds": 21.6,
+ "charsPerSec": 13.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

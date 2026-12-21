@@ -1,0 +1,17 @@
+{
+ "id": "story-araniko-3",
+ "hash": "9cb7ac31dbbf",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7164,
+ "text": "बिग्रिएको काँसको मूर्ति मर्मत गरेर अरनिकोले सम्राटको विश्वास जिते। समयक्रममा उनी साम्राज्यभरका सबै कालिगढहरूका प्रमुख बने, र पछि उनलाई लियाङका ड्युकको उपाधि दिइयो।",
+ "seconds": 12.88,
+ "charsPerSec": 12.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

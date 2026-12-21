@@ -1,0 +1,18 @@
+{
+ "id": "story-mha-puja-3",
+ "hash": "26abd1a7777a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7440,
+ "text": "Sitting from eldest to youngest, each person receives tika, a long burning wick, a sacred thread and a basket of fruit with citron for long life.",
+ "seconds": 9.5,
+ "charsPerSec": 15.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

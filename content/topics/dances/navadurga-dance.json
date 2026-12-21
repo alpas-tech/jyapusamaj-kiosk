@@ -1,0 +1,216 @@
+{
+  "id": "navadurga-dance",
+  "category": "dances",
+  "subcategory": "masked dance",
+  "title": {
+    "en": "Navadurga Dance (Thecho, Lalitpur)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Navadurga Naach",
+    "Navadurga Bhawani dance",
+    "Thecho Navadurga"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "devgan",
+      "meaning": "Performer who embodies a deity in the dance"
+    },
+    {
+      "term": null,
+      "romanized": "mu dya",
+      "meaning": "Main deity carried by the dancers"
+    },
+    {
+      "term": null,
+      "romanized": "Deyh Bhuwey",
+      "meaning": "Great communal feast of the 12-year jatra"
+    }
+  ],
+  "summary": "The masked dance of the goddess Navadurga Bhawani of Thecho, a Newar village in Lalitpur. Dancers embodying the goddesses and their companions perform during Dashain, including at Mul Chowk in Patan Durbar Square, and in a grand jatra held every 12 years.",
+  "description": "Navadurga, nine powerful goddesses worshipped as one, has her temple in Thecho, in Godawari Municipality, Lalitpur. Her dancers, called devgan, wear masks and costumes of the deities; Onlinekhabar lists thirteen deity roles including Bhairav, Kali, Barahi, Kumari, Ganesh, Mahadev, Singhini, Byangini and Shwet Bhairav. Every year at Dashain the group comes to Patan: in 2024 the Kathmandu Post photographed 34 people, including 11 devgan and three naike, dancing at Mul Chowk in Patan Durbar Square on Bijaya Dashami and continuing to Mangalbazar, carrying the main deity, masks, costumes, jewellery and a ritual dagger. Annual dances are also held at Yomari Punhi. Every 12 years Thecho and Sunakothi hold the Barabarse Navadurga Jatra, about eight months and 28 celebrations long, with new masks and costumes made for the next cycle, a great feast, and strict village rules, ending with the Du Khya dance. The Navadurga Guthi manages the tradition.",
+  "history": "The head priest Gopal Mali and the Kathmandu Post trace the dance to the Licchavi period, linking it to the Khadga Jatra honouring Manmaneshwari Devi; these are traditional attributions rather than documented dates.",
+  "culturalSignificance": "One of the masked goddess dances of the Kathmandu Valley still performed in Lalitpur, and part of Patan's Dashain.",
+  "religiousSignificance": "The devgan are believed to embody the deities. Locals believe the deities renew their energy through the 12-year jatra.",
+  "socialSignificance": "Seven guthis of Thecho share the work, and every household of Thecho and Sunakothi sends a member to the feast. Elders worry that fewer young people want to serve as priests or guthi members.",
+  "traditions": [
+    "Annual dances at Dashain and Yomari Punhi",
+    "Dance at Mul Chowk, Patan Durbar Square",
+    "12-year Barabarse Jatra",
+    "Replacing masks and costumes every 12 years"
+  ],
+  "geography": [
+    "Thecho, Lalitpur",
+    "Sunakothi",
+    "Mul Chowk, Patan Durbar Square",
+    "Mangalbazar, Patan"
+  ],
+  "period": "Traditionally attributed to the Licchavi period; living tradition",
+  "communities": [
+    "Navadurga Guthi of Thecho",
+    "Residents of Thecho and Sunakothi"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Bhaktapur has its own Navadurga dance, performed by Gathu (Banmala) men for nine months from Asoj to Asar, with 13 masked deities including Sima and Duma (Onlinekhabar)."
+    }
+  ],
+  "practices": [
+    "Prayers at the deity house before setting out",
+    "Priest must perform the dance five times a year",
+    "During the 12-year jatra: no clapping, bells or whistling, and no weddings or bratabandha"
+  ],
+  "process": null,
+  "symbolism": [
+    "Masked dancers as living forms of the goddesses"
+  ],
+  "events": [
+    "Bijaya Dashami",
+    "Kojagrat Purnima",
+    "Yomari Punhi",
+    "Barabarse Navadurga Jatra (every 12 years)"
+  ],
+  "facts": [
+    "Thirteen deity roles are listed for the Thecho Navadurga dancers.",
+    "The Thecho dancers perform at Mul Chowk in Patan Durbar Square during Dashain.",
+    "New masks and costumes are made every 12 years."
+  ],
+  "audiences": {
+    "child": "Every year, dancers from the village of Thecho put on masks of goddesses and gods and dance in Patan's royal palace courtyard during Dashain. Every twelve years they get brand-new masks.",
+    "tourist": "Look for the Thecho Navadurga dancers at Mul Chowk, Patan Durbar Square, on Bijaya Dashami (September–October). Thecho is in Godawari Municipality, Lalitpur.",
+    "advanced": "Onlinekhabar notes that some rites of the 12-year jatra take place inside a hut representing Brindaban in the presence of guthi members only; these are not described here. Accounts differ on the number of deities (11 devgan vs 13 roles) and on the annual schedule."
+  },
+  "timeline": [
+    {
+      "date": "2022",
+      "sortYear": 2022,
+      "label": "12-year Barabarse Navadurga Jatra held in Thecho; new masks made",
+      "sources": [
+        "src-gapb-005",
+        "src-gapb-006"
+      ]
+    },
+    {
+      "date": "2024",
+      "sortYear": 2024,
+      "label": "Thecho Navadurga dance performed at Mul Chowk, Patan, on Bijaya Dashami",
+      "sources": [
+        "src-gapb-004"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "mul-chowk",
+      "relation": "performed at"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "performed at"
+    },
+    {
+      "id": "mohani-dashain",
+      "relation": "performed during"
+    },
+    {
+      "id": "yomari-punhi",
+      "relation": "performed during"
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "relation": "related goddess dance of Patan"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "managed by the Navadurga Guthi"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "traditionally traced to"
+    }
+  ],
+  "sources": [
+    "src-gapb-004",
+    "src-gapb-005",
+    "src-gapb-006",
+    "src-gapb-007"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#b71c1c",
+      "#1a237e",
+      "#d4a017",
+      "#212121",
+      "#f5f5f5"
+    ],
+    "features": [
+      "Painted deity masks with crowns",
+      "Group of masked goddesses and Bhairav",
+      "Palace courtyard setting",
+      "Musicians beside the dancers"
+    ],
+    "caption": "Artistic reconstruction of the Navadurga dance at Mul Chowk"
+  },
+  "story": {
+    "title": "The goddesses come to Patan",
+    "scenes": [
+      {
+        "heading": "The goddess of Thecho",
+        "narration": "In Thecho, a Newar village in Lalitpur, the temple of Navadurga Bhawani holds nine powerful goddesses worshipped as one.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "Becoming the gods",
+        "narration": "Before the dance, the performers pray at the deity house and put on the masks, costumes and jewellery of the goddesses and their companions.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Dancing in the palace",
+        "narration": "On Bijaya Dashami the masked deities dance in Mul Chowk, the old palace courtyard of Patan Durbar Square, and then move on to Mangalbazar.",
+        "visual": "dancers"
+      },
+      {
+        "heading": "Every twelve years",
+        "narration": "Every twelve years Thecho and Sunakothi hold a great jatra lasting months. New masks are made, everyone shares a huge feast, and the village follows strict rules until the final dance.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Where in Patan do the Thecho Navadurga dancers perform at Dashain?",
+      "options": [
+        "Mul Chowk",
+        "Kumbheshwar",
+        "Jawalakhel",
+        "Pimbahal"
+      ],
+      "answer": 0,
+      "explain": "They dance at Mul Chowk in Patan Durbar Square."
+    },
+    {
+      "q": "How often is the great Navadurga Jatra held?",
+      "options": [
+        "Every year",
+        "Every 5 years",
+        "Every 12 years",
+        "Every 50 years"
+      ],
+      "answer": 2,
+      "explain": "The Barabarse Jatra takes place every 12 years."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

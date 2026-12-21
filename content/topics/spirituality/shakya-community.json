@@ -1,0 +1,134 @@
+{
+  "id": "shakya-community",
+  "category": "spirituality",
+  "subcategory": "community",
+  "title": {
+    "en": "Shakya Community",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Shakya",
+    "Bare",
+    "Shakyabhikshu",
+    "Sakya"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "bare",
+      "meaning": "Shakya (and Vajracharya) monastery members"
+    }
+  ],
+  "summary": "The Shakyas are Buddhist Newars who belong by birth to the monasteries (baha) of Patan and other cities. Initiated as monks in boyhood, they live as married householders and are traditionally known as goldsmiths and craftsmen.",
+  "description": "Shakyas, also known by the old caste name Bare, form with the Vajracharyas the combined Gubhaju-Bare group at the top of the Buddhist Newar hierarchy. Shakya men are hereditary members of a monastery’s sangha: every boy undergoes bare chuyegu, living as a novice monk for about four days, after which he returns to lay life. Scholars such as Gellner describe them as married householder monks. Unlike Vajracharyas, Shakyas may not serve as priests for other families, though they perform rituals within their own families and take turns caring for the main deity of their monastery. Members of the major monasteries carry the title Shakyabhikshu. Shakyas are traditionally associated with goldsmithing and other crafts such as metal and wood work and sculpture, skills that helped make Patan famous for Buddhist art.",
+  "history": null,
+  "culturalSignificance": "Shakya artisans contributed greatly to Patan’s metalwork and Buddhist art.",
+  "religiousSignificance": "Hereditary members of monastic communities who maintain daily worship in their baha.",
+  "socialSignificance": "Monastery membership depends on patrilineal descent; elders (ajus) lead the sangha.",
+  "traditions": [
+    "Boyhood monastic initiation",
+    "Rotating care of monastery shrine",
+    "Group initiations"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Shakya"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Goldsmithing and metal crafts",
+    "Monastery shrine duties"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Shakya men are initiated as monks for about four days as boys.",
+    "Shakyas may not act as priests for other families.",
+    "Shakyas are traditionally known as goldsmiths."
+  ],
+  "audiences": {
+    "child": "Shakya families in Patan belong to Buddhist monasteries from birth. Many Shakyas were skilled goldsmiths who made beautiful jewellery and statues.",
+    "tourist": "Many metalwork shops around Patan’s monasteries belong to Shakya families; Kwa Baha is cared for by Shakya and Vajracharya members.",
+    "advanced": "The status of Shakyas as monks versus laymen is debated; Gellner’s married householder monks remains influential."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "bare-chuyegu",
+      "relation": "initiated through"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "members of"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "share monastery membership with"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "care for main deity at"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "traditional craft"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "traditional craft"
+    }
+  ],
+  "sources": [
+    "src-rit-054",
+    "src-rit-055",
+    "src-rit-058",
+    "src-rit-057",
+    "src-rit-015"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "metal-craft",
+    "palette": [
+      "#D4AF37",
+      "#7B1E1E",
+      "#4A3B2A",
+      "#C0C0C0"
+    ],
+    "features": [
+      "craftsman shaping gold ornament",
+      "small chaitya in workshop courtyard",
+      "maroon robe of initiation",
+      "fine metal tools"
+    ],
+    "caption": "Artistic reconstruction of a Shakya goldsmith’s workshop"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which craft are Shakyas traditionally known for?",
+      "options": [
+        "Goldsmithing",
+        "Fishing",
+        "Weaving baskets",
+        "Pottery"
+      ],
+      "answer": 0,
+      "explain": "Shakyas traditionally work as goldsmiths."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-araniko-1",
+ "hash": "d1dd526f62c5",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7584,
+ "text": "In the year 1260, the Mongol emperor Kublai Khan asked his teacher Phagpa to build a golden stupa in Tibet. Phagpa asked the king of Nepal for skilled Newar artists, and a gifted teenager named Araniko offered to lead them.",
+ "seconds": 13.725,
+ "charsPerSec": 16.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

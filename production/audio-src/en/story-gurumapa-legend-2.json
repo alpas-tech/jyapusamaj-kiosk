@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "c5f990e9e3ce",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7160,
+ "text": "Ashamed, he took the food to the forest and fell asleep. Pigeons ate it, and out of pity left droppings that turned to gold.",
+ "seconds": 9.425,
+ "charsPerSec": 13.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

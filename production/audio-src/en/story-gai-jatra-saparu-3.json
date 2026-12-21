@@ -1,0 +1,18 @@
+{
+ "id": "story-gai-jatra-saparu-3",
+ "hash": "275b50821658",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7714,
+ "text": "A popular story says King Pratap Malla sent such processions past his palace so his grieving queen could see that others had lost loved ones too. Historians say the festival is older than his reign.",
+ "seconds": 12.75,
+ "charsPerSec": 15.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-4",
+ "hash": "28c5b7b833b4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7597,
+ "text": "The fall of Kirtipur opened the way to the rest of the valley. Today the old town still keeps its temples and festivals, and weapons hang on the Bagh Bhairab temple as a reminder of the siege.",
+ "seconds": 14.275,
+ "charsPerSec": 13.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

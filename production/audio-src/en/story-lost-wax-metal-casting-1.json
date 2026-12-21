@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-1",
+ "hash": "9825411222d8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7532,
+ "text": "In a Patan home workshop, an artisan warms beeswax mixed with resin and oil, and slowly shapes a deity in wax.",
+ "seconds": 7.675,
+ "charsPerSec": 14.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

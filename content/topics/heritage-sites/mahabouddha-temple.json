@@ -1,0 +1,188 @@
+{
+  "id": "mahabouddha-temple",
+  "category": "heritage-sites",
+  "subcategory": "Buddhist shikhara temple",
+  "title": {
+    "en": "Mahabouddha Temple",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Mahaboudha",
+    "Temple of a Thousand Buddhas",
+    "Syangtungu (Tibetan name, per one source)"
+  ],
+  "nepalBhasa": [],
+  "summary": "A tall shikhara-style Buddhist temple tucked into a courtyard in Patan, modelled on the Mahabodhi temple at Bodh Gaya in India. Its terracotta bricks are each stamped with an image of the Buddha, which gives it the name 'Temple of a Thousand Buddhas'.",
+  "description": "Mahabouddha rises from a narrow courtyard among Patan's houses, so you see its tower before you see its base. A Newar Buddhist named Abhayaraja returned from a pilgrimage to Bodh Gaya with a Buddha image and built the first shrine to house it. His descendants, beginning with his son Jivaraja, turned it into a monument modelled on the Mahabodhi temple, and they have looked after it ever since. The whole tower is faced with terracotta bricks, each bearing a Buddha image, which is how it got its nickname. Small shrines line the walkways around it, including one to Maya Devi, the Buddha's mother. The 1934 earthquake destroyed the temple, and it was rebuilt soon afterwards.",
+  "history": "According to a Nepalese royal chronicle cited by Tricycle, Abhayaraja founded the shrine in the 16th century. His son Jivaraja expanded it, and it was consecrated in the early 17th century. Other sources give different dates: Wikipedia says 1585, one guide says work ran from 1564 to 1610, and one blog says it was completed under Siddhi Narasimha Malla. The 1934 earthquake destroyed the temple (Tricycle gives the quake as 1933), and it was rebuilt soon after.",
+  "culturalSignificance": "It is a rare Nepalese version of the Bodh Gaya design and an example of terracotta craftsmanship. It also shows the continuing Newar tradition of Sanskrit Vajrayana Buddhism.",
+  "religiousSignificance": "The temple is dedicated to the Buddha. Tibetan Buddhists also regard it as a sacred site, according to one source.",
+  "socialSignificance": "The family descended from the founder has kept the temple for more than 400 years. Today the lanes around it are a centre of Patan's metal curio trade.",
+  "traditions": [
+    "Family custodianship by the founder's descendants"
+  ],
+  "geography": [
+    "Mahabouddha courtyard, near Uku Bahal, Patan"
+  ],
+  "period": "Late 16th to early 17th century; rebuilt after 1934",
+  "communities": [
+    "Newar Buddhists",
+    "Shakya"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "Construction dates vary between sources: 1585 (Wikipedia), 1564–1610 (travel guide), or begun in the 16th century and consecrated in the early 17th century (Tricycle)."
+    }
+  ],
+  "practices": [
+    "Circumambulation along the inner and outer walkways"
+  ],
+  "process": null,
+  "symbolism": [
+    "Buddha images repeated across the whole surface",
+    "Link to Bodh Gaya, where the Buddha attained enlightenment"
+  ],
+  "events": [
+    "1934 earthquake and rebuilding"
+  ],
+  "facts": [
+    "Counts of Buddha images on its bricks vary widely between sources, so the \"thousand\" is a nickname rather than an exact number.",
+    "A small shrine to Maya Devi, the Buddha's mother, stands nearby.",
+    "It is modelled on the Mahabodhi temple at Bodh Gaya."
+  ],
+  "audiences": {
+    "child": "Every brick on this tall tower has a tiny Buddha on it. Can you guess how many there are? People call it the Temple of a Thousand Buddhas!",
+    "tourist": "Mahabouddha is a few minutes south-east of Patan Durbar Square, near Uku Bahal; one guide notes that a single ticket covers both. The tower rises out of a narrow courtyard, so step back to see the top.",
+    "advanced": "Sources disagree on the construction sequence. Tricycle, citing a royal chronicle, credits Abhayaraja with the first shrine and his son Jivaraja with the large monument, consecrated in the early 17th century."
+  },
+  "timeline": [
+    {
+      "date": "16th century",
+      "sortYear": 1570,
+      "label": "Abhayaraja founds the first shrine after his pilgrimage to Bodh Gaya",
+      "sources": [
+        "src-arch-009"
+      ]
+    },
+    {
+      "date": "Early 17th century",
+      "sortYear": 1610,
+      "label": "Consecrated after Jivaraja's expansion",
+      "sources": [
+        "src-arch-009"
+      ]
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Destroyed in the earthquake and rebuilt",
+      "sources": [
+        "src-arch-008",
+        "src-arch-009"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "newar-buddhism",
+      "relation": "monument of"
+    },
+    {
+      "id": "uku-bahal",
+      "relation": "neighbour of"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "founded by a member of"
+    },
+    {
+      "id": "chaitya",
+      "relation": "related Buddhist monument"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "surrounded by workshops of"
+    }
+  ],
+  "sources": [
+    "src-arch-008",
+    "src-arch-009",
+    "src-arch-010",
+    "src-arch-037",
+    "src-arch-057"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "shikhara-temple",
+    "palette": [
+      "#b5562e",
+      "#8a3b1d",
+      "#d9a066",
+      "#4a2e1f"
+    ],
+    "features": [
+      "Tall shikhara tower modelled on Bodh Gaya",
+      "Terracotta bricks each stamped with a Buddha",
+      "Tower rising out of a narrow courtyard",
+      "Small subsidiary shrines along the walkways"
+    ],
+    "caption": "Artistic reconstruction of Mahabouddha Temple"
+  },
+  "story": {
+    "title": "A pilgrim brings home Bodh Gaya",
+    "scenes": [
+      {
+        "heading": "The pilgrimage",
+        "narration": "In the 16th century a Newar Buddhist from Patan named Abhayaraja travelled to Bodh Gaya in India, where the Buddha attained enlightenment.",
+        "visual": "map"
+      },
+      {
+        "heading": "A shrine at home",
+        "narration": "He came home with a Buddha image and built a small shrine for it in Patan.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "A son's tower",
+        "narration": "His son Jivaraja turned the shrine into a tall tower modelled on the great temple at Bodh Gaya, covered with bricks showing the Buddha.",
+        "visual": "shikhara-temple"
+      },
+      {
+        "heading": "Kept by the family",
+        "narration": "After the earthquake of 1934 destroyed it, the temple was rebuilt. The founder's descendants have cared for it for more than four hundred years.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which famous temple was Mahabouddha modelled on?",
+      "options": [
+        "Mahabodhi temple at Bodh Gaya",
+        "Swayambhunath",
+        "Nyatapola"
+      ],
+      "answer": 0,
+      "explain": "It was modelled on the Mahabodhi temple at Bodh Gaya, India."
+    },
+    {
+      "q": "Why is it called the Temple of a Thousand Buddhas?",
+      "options": [
+        "It has a thousand statues inside",
+        "Its bricks are stamped with Buddha images",
+        "A thousand monks built it"
+      ],
+      "answer": 1,
+      "explain": "Its terracotta bricks each bear an image of the Buddha."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

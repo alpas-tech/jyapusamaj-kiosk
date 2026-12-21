@@ -1,0 +1,18 @@
+{
+ "id": "story-swanti-tihar-4",
+ "hash": "f9106499af21",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7548,
+ "text": "On the fifth day, Kija Puja, sisters worship their brothers with long wicks, sacred threads and fruit, and brothers give gifts in return.",
+ "seconds": 8.675,
+ "charsPerSec": 15.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

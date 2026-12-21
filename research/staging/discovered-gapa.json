@@ -1,0 +1,341 @@
+[
+  {
+    "topic": "Araniko, Newar artist",
+    "proposedId": "araniko",
+    "category": "arts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapa-001",
+      "src-gapa-002",
+      "src-gapa-003"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Newar mask making",
+    "proposedId": "newar-mask-making",
+    "category": "arts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapa-033",
+      "src-gapa-034",
+      "src-gapa-035",
+      "src-gapa-036"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Newar mural / wall painting",
+    "proposedId": "newar-mural-painting",
+    "category": "arts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapa-037",
+      "src-gapa-038",
+      "src-gapa-039"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Thecho village",
+    "proposedId": "thecho-village",
+    "category": "jyapu-community",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapa-019",
+      "src-gapa-020",
+      "src-gapa-021"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Harisiddhi (Jala) and Jala Pyakhan",
+    "proposedId": "harisiddhi",
+    "category": "jyapu-community",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Jala Pyakhan dance covered inside this entity; could later become its own dances entity",
+    "sources": [
+      "src-gapa-026",
+      "src-gapa-027"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Jyapu occupations and livelihoods today",
+    "proposedId": "jyapu-livelihoods-today",
+    "category": "jyapu-community",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapa-029",
+      "src-gapa-030",
+      "src-gapa-031",
+      "src-gapa-014"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Kirtipur",
+    "proposedId": "kirtipur",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Placed under heritage-sites as a historic town; Jyapu land change covered",
+    "sources": [
+      "src-gapa-010",
+      "src-gapa-013",
+      "src-gapa-014"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Rana period and the Newars",
+    "proposedId": "rana-period",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Language suppression summarised briefly; detailed account remains in nepal-bhasa-revival",
+    "sources": [
+      "src-gapa-004",
+      "src-gapa-005",
+      "src-gapa-007"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Battle of Kirtipur (1757–1767)",
+    "proposedId": "battle-of-kirtipur",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "kirtipur",
+    "reason": "Covered in the kirtipur entity history, timeline and story",
+    "sources": [
+      "src-gapa-011",
+      "src-gapa-012"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Jala Pyakhan (Harisiddhi dance-drama)",
+    "proposedId": "jala-pyakhan",
+    "category": "dances",
+    "status": "merged",
+    "mergedInto": "harisiddhi",
+    "reason": "Covered within harisiddhi; parts of the ritual are restricted",
+    "sources": [
+      "src-gapa-027",
+      "src-gapa-026"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Thecho Navadurga twelve-year jatra",
+    "proposedId": "thecho-navadurga-jatra",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "thecho-village",
+    "reason": "Covered within thecho-village; tantric rites restricted to guthi members not described",
+    "sources": [
+      "src-gapa-022",
+      "src-gapa-023"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Sunakothi",
+    "proposedId": "sunakothi",
+    "category": "jyapu-community",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only mentioned as sharing Thecho's twelve-year jatra; no dedicated source found that describes the settlement",
+    "sources": [
+      "src-gapa-022"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Chapagaun and Bajrabarahi jatra",
+    "proposedId": "chapagaun",
+    "category": "jyapu-community",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Search found only a Ratopati article and Wikipedia with conflicting jatra dates; not opened in time, no Jyapu-specific source",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Lubhu (weaving town, Mahalaxmi temple)",
+    "proposedId": "lubhu",
+    "category": "jyapu-community",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Search results were municipal and Wikipedia mirror pages; none opened; no Jyapu-specific source found",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Jyapu surnames (Maharjan, Dangol, Awale, Suwal, etc.)",
+    "proposedId": "jyapu-surnames",
+    "category": "jyapu-community",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": "Already listed in jyapu-community; sources conflict on groupings and meanings (e.g. Dangol as land measurers vs other glosses), so a separate entity would risk misrepresentation",
+    "sources": [
+      "src-gapa-029",
+      "src-gapa-030"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Jyapu women's roles",
+    "proposedId": "jyapu-women",
+    "category": "jyapu-community",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "The main academic study (Hiroshima University) could not be opened (bot verification); other sources mention women only in passing (thread spinning, Thecho volunteers)",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Jyapu neighbourhoods (tols) of Patan",
+    "proposedId": "patan-jyapu-tols",
+    "category": "jyapu-community",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "No source found that identifies Jyapu tols of Patan",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Rana-era neoclassical palaces",
+    "proposedId": "rana-palaces",
+    "category": "architecture",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Only KP 2017 opened; claims about Newar architects/craftsmen building them were seen only in search snippets and not verified",
+    "sources": [
+      "src-gapa-009"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Newar merchants in Lhasa",
+    "proposedId": "lhasa-newar-merchants",
+    "category": "history",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Touched on in rana-period via KP 2018; deserves its own entity with more sources",
+    "sources": [
+      "src-gapa-008"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Chittadhar Hridaya",
+    "proposedId": "chittadhar-hridaya",
+    "category": "language",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Mentioned in rana-period; sources differ on prison sentence (five vs six years)",
+    "sources": [
+      "src-gapa-005",
+      "src-gapa-008"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Chitrakar painter caste",
+    "proposedId": "chitrakar-community",
+    "category": "arts",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Referenced in mask and mural entities; could become a community entity",
+    "sources": [
+      "src-gapa-034",
+      "src-gapa-041",
+      "src-gapa-039"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Newar sculpture and bronze art",
+    "proposedId": "newar-sculpture",
+    "category": "arts",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Not researched this round; casting already covered by lost-wax-metal-casting",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Newar manuscript illumination",
+    "proposedId": "newar-manuscript-illumination",
+    "category": "arts",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Only a one-line mention in Wikipedia Nepalese painting found",
+    "sources": [
+      "src-gapa-040"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Sand mandala (Newar)",
+    "proposedId": "newar-sand-mandala",
+    "category": "arts",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Only a one-line mention in Wikipedia Newar art",
+    "sources": [
+      "src-gapa-039"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Newar contributions to Tibetan art (Beri style)",
+    "proposedId": "newar-influence-tibetan-art",
+    "category": "arts",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Wikipedia notes Beri style adopted in Tibet in the 14th century; needs scholarly sources",
+    "sources": [
+      "src-gapa-040"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Sat Gaunle Jatra (Kirtipur)",
+    "proposedId": "sat-gaunle-jatra",
+    "category": "festivals",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Single academic source (Gautam et al. 2025); mentioned in kirtipur",
+    "sources": [
+      "src-gapa-015"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Bagh Bhairab temple, Kirtipur",
+    "proposedId": "bagh-bhairab-kirtipur",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "kirtipur",
+    "reason": "Covered within kirtipur",
+    "sources": [
+      "src-gapa-010",
+      "src-gapa-013"
+    ],
+    "round": 2
+  }
+]

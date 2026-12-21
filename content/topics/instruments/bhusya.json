@@ -1,0 +1,170 @@
+{
+  "id": "bhusya",
+  "category": "instruments",
+  "subcategory": "idiophone (cymbals)",
+  "title": {
+    "en": "Bhusya cymbals",
+    "ne": null,
+    "new": "भूस्याः"
+  },
+  "altNames": [
+    "Bhusyah",
+    "Bhusyāḥ",
+    "Bhuchyāḥ",
+    "Bhushya",
+    "Bhushyaha"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "भूस्याः",
+      "romanized": "bhusyāḥ",
+      "meaning": "Pair of large cymbals accompanying the dhime and dha"
+    }
+  ],
+  "summary": "Bhusya are a pair of large metal cymbals that keep the rhythmic cycle for dhime and dha drum groups. In Kathmandu the two plates are deliberately unequal and held in different ways.",
+  "description": "Bhusya are large cymbals, larger and thinner than the ta, that accompany the dhime, dha and other drums. Their size is given as roughly 23 to 53 centimetres across in different sources; a pair studied in Kathmandu measured about 30 centimetres. Bernède describes the two plates as dissimilar: the left, heavier plate lies flat in the hand and is held by a cord passed through the fingers in a V shape, while the right plate is held by a bamboo twig set in a twisted cord. Because the cymbals regulate the tāla (rhythmic cycle), playing them is considered an honour and is often given to elders, and in some groups the bhusya master holds the status of a principal teacher. Bhusya are heard at Bisket Jatra, Indra Jatra, and the Bunga Dyah and Jana Baha Dyah chariot festivals, and they also accompany Lakhe and Devi dances.",
+  "history": "A paubha painting dated 1853 shows a pair of bhusya cymbals with two dhimay drums, indicating their long-standing place in drum ensembles.",
+  "culturalSignificance": "The cymbal player sets the tempo for the whole dhime baja; the role is a mark of seniority.",
+  "religiousSignificance": "In Kathmandu the left plate is linked to the feminine principle and the right plate to the linga.",
+  "socialSignificance": "Playing the time-keeping idiophones is often reserved for elders (Thākulī).",
+  "traditions": [
+    "Accompany dhime baja",
+    "Accompany dha in Gunla Bajan",
+    "Accompany Lakhe and Devi dances"
+  ],
+  "geography": [
+    "Kathmandu",
+    "Lalitpur (Patan)",
+    "Bhaktapur",
+    "Lubhu (Lalitpur)"
+  ],
+  "period": "Documented since at least the 19th century; living tradition",
+  "communities": [
+    "Jyapu dhime groups",
+    "Newar Buddhist Gunla groups"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "In theory not used to accompany the ritual mū dhimay in the lower part of the city, but required by yalepvaḥ dhimay groups and dhime groups elsewhere in the valley."
+    }
+  ],
+  "practices": [
+    "Left plate held flat by a cord looped through the fingers",
+    "Right plate held by a bamboo twig in a twisted cord",
+    "Keeps the tāla for the drums"
+  ],
+  "process": [
+    {
+      "step": "Left plate",
+      "detail": "The heavier left cymbal lies flat in the hand, held by a cord passed between the fingers in a V shape."
+    },
+    {
+      "step": "Right plate",
+      "detail": "The right cymbal is held by a bamboo twig inserted in a twisted cord."
+    },
+    {
+      "step": "Playing",
+      "detail": "The plates are clashed to mark the rhythmic cycle for the drummers."
+    }
+  ],
+  "symbolism": [
+    "Left plate: feminine; right plate: masculine (linga), in Kathmandu tradition"
+  ],
+  "events": [
+    "Bisket Jatra",
+    "Indra Jatra (Yenya)",
+    "Rato Machhindranath (Bunga Dyah) Jatra",
+    "Seto Machhindranath (Jana Baha Dyah) Jatra",
+    "Gunla"
+  ],
+  "facts": [
+    "The two bhusya plates in Kathmandu are deliberately different in weight.",
+    "Keeping time on the cymbals is an honour often given to elders."
+  ],
+  "audiences": {
+    "child": "Bhusya are big round brass cymbals. When they crash together, they tell the drummers how fast to play.",
+    "tourist": "Watch the cymbal players beside dhime drummers in any Newar procession; they are often the senior members of the group.",
+    "advanced": "Bernède (2016) records gendered symbolism of the paired plates and differing rules for their use with the mū dhimay in Kathmandu."
+  },
+  "timeline": [
+    {
+      "date": "1853 CE",
+      "sortYear": 1853,
+      "label": "Bhusya depicted with dhimay drums in a dated paubha painting",
+      "sources": [
+        "src-music-009"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "dhime",
+      "relation": "accompanies"
+    },
+    {
+      "id": "dha",
+      "relation": "accompanies"
+    },
+    {
+      "id": "dhime-baja-groups",
+      "relation": "played in"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "played in"
+    },
+    {
+      "id": "lakhe-dance",
+      "relation": "accompanies"
+    },
+    {
+      "id": "ta",
+      "relation": "larger relative of"
+    }
+  ],
+  "sources": [
+    "src-music-009",
+    "src-music-020",
+    "src-music-024",
+    "src-music-030",
+    "src-music-031"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "cymbals",
+    "palette": [
+      "#c9a227",
+      "#8b6914",
+      "#f5e6a8"
+    ],
+    "features": [
+      "Pair of large brass cymbals",
+      "Unequal plates: heavier left, lighter right",
+      "Left plate held by a cord looped through the fingers",
+      "Right plate held by a bamboo twig in a twisted cord"
+    ],
+    "caption": "Bhusya cymbals: artistic reconstruction based on documented descriptions"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is the main job of the bhusya cymbals in a drum group?",
+      "options": [
+        "Keeping the rhythmic cycle",
+        "Playing the melody",
+        "Announcing news"
+      ],
+      "answer": 0,
+      "explain": "The cymbals regulate the tāla, the rhythmic cycle."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

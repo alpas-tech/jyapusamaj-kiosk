@@ -1,0 +1,51 @@
+{
+  "id": "story-theravada-revival",
+  "entityId": "theravada-revival",
+  "title": "Monks Who Came Home",
+  "category": "spirituality",
+  "status": "published",
+  "palette": [
+    "#D9822B",
+    "#F2C14E",
+    "#FFFFFF",
+    "#6B4226"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A new path",
+      "narration": "In the early twentieth century, a few young Newars wanted to live as celibate Buddhist monks. They travelled to India and Burma to be ordained in the Theravada tradition.",
+      "spoken": "In the early twentieth century, a few young Newars wanted to live as celibate Buddhist monks. They travelled to India and Burma to be ordained in the Theravada tradition.",
+      "visual": "storyteller",
+      "audioId": "story-theravada-revival-1",
+      "hash": "879c304ac78e"
+    },
+    {
+      "n": 2,
+      "heading": "Trouble at home",
+      "narration": "Back in the Kathmandu Valley they preached, collected alms and wrote books in Nepal Bhasa. The Rana rulers saw this as a threat.",
+      "spoken": "Back in the Kathmandu Valley they preached, collected alms and wrote books in Nepal Bhasa. The Rana rulers saw this as a threat.",
+      "visual": "community-gathering",
+      "audioId": "story-theravada-revival-2",
+      "hash": "766fbf5baff1"
+    },
+    {
+      "n": 3,
+      "heading": "Exile",
+      "narration": "In 1944 eight monks refused to promise to stop, and were ordered to leave Nepal. In Sarnath, in India, they founded a society called the Dharmodaya Sabha.",
+      "spoken": "In 1944 eight monks refused to promise to stop, and were ordered to leave Nepal. In Sarnath, in India, they founded a society called the Dharmodaya Sabha.",
+      "visual": "map",
+      "audioId": "story-theravada-revival-3",
+      "hash": "6c3a01d075a2"
+    },
+    {
+      "n": 4,
+      "heading": "Return",
+      "narration": "After a goodwill mission from Sri Lanka spoke up for them, the monks returned in 1946. When Rana rule ended in 1951, they could teach freely, and monasteries grew in Kathmandu and Patan.",
+      "spoken": "After a goodwill mission from Sri Lanka spoke up for them, the monks returned in 1946. When Rana rule ended in 1951, they could teach freely, and monasteries grew in Kathmandu and Patan.",
+      "visual": "stupa",
+      "audioId": "story-theravada-revival-4",
+      "hash": "53fc66e65e2a"
+    }
+  ]
+}

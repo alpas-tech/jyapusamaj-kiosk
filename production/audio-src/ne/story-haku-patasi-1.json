@@ -1,0 +1,17 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "6e8e2c00ff27",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7273,
+ "text": "ललितपुरका किसान गाउँहरूमा परिवारहरूले पहिल्यै नीलो रङ लगाइएको सेतो कपासको धागो किन्थे। कालो सारी बनाउने पहिलो चरण यही थियो।",
+ "seconds": 12.24,
+ "charsPerSec": 10.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

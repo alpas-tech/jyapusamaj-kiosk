@@ -1,0 +1,18 @@
+{
+ "id": "story-sithi-nakha-1",
+ "hash": "efe3535d6f25",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7281,
+ "text": "On the sixth day of the bright fortnight of Jestha, just before the monsoon, Newar neighbourhoods wake early for Sithi Nakha.",
+ "seconds": 7.625,
+ "charsPerSec": 16.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

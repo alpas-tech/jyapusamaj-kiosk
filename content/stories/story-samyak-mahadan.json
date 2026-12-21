@@ -1,0 +1,51 @@
+{
+  "id": "story-samyak-mahadan",
+  "entityId": "samyak-mahadan",
+  "title": "The great giving",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#d4a017",
+    "#8b0000",
+    "#f5f0e1",
+    "#2f4f4f"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A thousand years of giving",
+      "narration": "Tradition says the first Samyak Mahadan was held in Nepal Sambat 135, or 1015 CE. A legend tells of a prince whose faith turned cow dung into gold, which he then shared with everyone.",
+      "spoken": "Tradition says the first Samyak Mahadan was held in Nepal Sambat 135, or 1015 CE. A legend tells of a prince whose faith turned cow dung into gold, which he then shared with everyone.",
+      "visual": "storyteller",
+      "audioId": "story-samyak-mahadan-1",
+      "hash": "f1a7b1dcd0b9"
+    },
+    {
+      "n": 2,
+      "heading": "The invitation",
+      "narration": "Two days before the festival, elders carrying umbrellas walk through the monasteries of Patan, Kathmandu, Kirtipur and Bhaktapur, reading invitations to the sound of drums.",
+      "spoken": "Two days before the festival, elders carrying umbrellas walk through the monasteries of Patan, Kathmandu, Kirtipur and Bhaktapur, reading invitations to the sound of drums.",
+      "visual": "procession",
+      "audioId": "story-samyak-mahadan-2",
+      "hash": "829e7f868215"
+    },
+    {
+      "n": 3,
+      "heading": "Buddhas gather",
+      "narration": "Images of Dipankara Buddha are carried from across Patan to the courtyard of Nag Bahal, where they sit in rows, dressed in rich cloth.",
+      "spoken": "Images of Dipankara Buddha are carried from across Patan to the courtyard of Nag Bahal, where they sit in rows, dressed in rich cloth.",
+      "visual": "courtyard",
+      "audioId": "story-samyak-mahadan-3",
+      "hash": "bb581ab601e6"
+    },
+    {
+      "n": 4,
+      "heading": "Every five years",
+      "narration": "Devotees give rice, sweets and money. The festival was held every year until 1805, and today Patan holds it every five years.",
+      "spoken": "Devotees give rice, sweets and money. The festival was held every year until 1805, and today Patan holds it every five years.",
+      "visual": "ritual-offering",
+      "audioId": "story-samyak-mahadan-4",
+      "hash": "54bef3ded1de"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "patan-rajkulo",
+  "category": "agriculture",
+  "subcategory": "irrigation",
+  "title": {
+    "en": "Patan Rajkulo (royal canal)",
+    "ne": "राजकुलो",
+    "new": null
+  },
+  "altNames": [
+    "Rajkulo",
+    "Royal canal of Patan",
+    "Tikabhairav canal"
+  ],
+  "nepalBhasa": [],
+  "summary": "The Rajkulo or \"royal canal\" of Patan carried water from the Lele river at Tika Bhairab about 11 km to Patan Durbar Square, irrigating rice fields, filling ponds and feeding stone spouts along the way. Long neglected, parts of it have been restored.",
+  "description": "Rajkulo means \"royal canal\". In the 17th century the kings of Kathmandu, Patan and Bhaktapur built long canals to bring water from the foothills to their cities. Patan's canal drew water from the Lele river at Tika Bhairab, on the southern edge of the valley, and ran about 11.2 kilometres, partly through underground channels, to the sunken stone spouts at Patan Durbar Square. Its builders are not known for certain: the Malla kings of Patan commissioned it, and stories credit different kings. Along its route the canal irrigated rice fields, filled ponds and wells, and recharged groundwater, and it was still irrigating farms into the 1970s. State maintenance ended in the 1950s, and roads and houses later cut through the channels, so the spouts in Durbar Square ran dry and the canal came to reach only as far as Thecho, about 5.6 km from its source. From the 2000s, conservation groups and local bodies began restoring the upper stretch through Chapagaon and Thecho, and Lalitpur Metropolitan City has linked the old canal system to the revival of Patan's historic ponds.",
+  "history": "Commissioned by the Malla kings of Patan (described in 2005 as about 300 years old); maintenance lapsed from the 1950s; damaged by a flash flood on the Lele river in 1982; restoration of the upper section began in the 2000s.",
+  "culturalSignificance": "The canal fed the water spouts (hiti) and ponds at the heart of Patan's ritual and daily life.",
+  "religiousSignificance": null,
+  "socialSignificance": "Local water-user committees in villages such as Chapagaon take part in its care and restoration.",
+  "traditions": [],
+  "geography": [
+    "Tika Bhairab (Lele)",
+    "Chapagaon",
+    "Thecho",
+    "Sunakothi",
+    "Patan Durbar Square",
+    "Lalitpur district"
+  ],
+  "period": "Malla period (17th century) – present",
+  "communities": [
+    "Farmers of southern Lalitpur",
+    "Residents of Patan"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Irrigating rice fields",
+    "Filling ponds and recharging wells",
+    "Feeding stone spouts"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "The Patan Rajkulo was about 11.2 km long, from Tika Bhairab to Patan Durbar Square.",
+    "It was still irrigating farms into the 1970s.",
+    "The canal is about 1.5 m wide and 1.3 m deep.",
+    "Rajkulo literally means \"royal canal\"."
+  ],
+  "audiences": {
+    "child": "Long ago, the kings of Patan built a canal that carried water from the hills all the way to the city's stone water spouts, watering rice fields on the way.",
+    "tourist": "The sunken stone spouts in Patan Durbar Square were once fed by the Rajkulo. Sections of the restored canal can be seen in southern Lalitpur around Chapagaon and Thecho.",
+    "advanced": "Royal canals linked rural irrigation, urban ponds, aquifer recharge and hiti spouts into one system. Sources differ on the builder (Siddhi Narasimha Malla, Jitamitra Malla or unknown) and on dating."
+  },
+  "timeline": [
+    {
+      "date": "17th century",
+      "sortYear": 1650,
+      "label": "Valley kings build long-distance royal canals",
+      "sources": [
+        "src-lang-035"
+      ]
+    },
+    {
+      "date": "1950s",
+      "sortYear": 1955,
+      "label": "State maintenance of Patan's canal ends",
+      "sources": [
+        "src-lang-034"
+      ]
+    },
+    {
+      "date": "1982",
+      "sortYear": 1982,
+      "label": "Lele river flash flood damages the canal",
+      "sources": [
+        "src-lang-034"
+      ]
+    },
+    {
+      "date": "2005",
+      "sortYear": 2005,
+      "label": "Restoration of the upper canal under way",
+      "sources": [
+        "src-lang-034"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "hiti-water-system",
+      "relation": "fed"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "ended at"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "irrigated"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "watered fields of"
+    },
+    {
+      "id": "sithi-nakha",
+      "relation": "canals cleaned at"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "restored as part of"
+    }
+  ],
+  "sources": [
+    "src-lang-034",
+    "src-lang-035"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "water-spout",
+    "palette": [
+      "#4682b4",
+      "#8b7d6b",
+      "#6b8e23",
+      "#d2b48c"
+    ],
+    "features": [
+      "narrow stone-lined canal through rice fields",
+      "underground channel opening",
+      "sunken stone spout basin",
+      "hills of the valley rim"
+    ],
+    "caption": "Artistic reconstruction of Patan's royal canal feeding fields and spouts."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Where did Patan's royal canal take its water from?",
+      "options": [
+        "The Lele river at Tika Bhairab",
+        "The Bagmati at Pashupati",
+        "Phewa Lake",
+        "The Bishnumati"
+      ],
+      "answer": 0,
+      "explain": "It drew water from the Lele river at Tika Bhairab on the valley's southern edge."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

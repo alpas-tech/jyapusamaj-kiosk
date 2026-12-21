@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-shiva-2",
+ "hash": "9add2b6af5fd",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7249,
+ "text": "People believe the temple pond is fed by Gosainkunda, a holy lake far away in the mountains. So bathing here is like making that long pilgrimage.",
+ "seconds": 9.9,
+ "charsPerSec": 14.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,183 @@
+{
+  "id": "mul-chowk",
+  "category": "heritage-sites",
+  "subcategory": "palace courtyard",
+  "title": {
+    "en": "Mul Chowk",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Mulchowk",
+    "Mul Chok"
+  ],
+  "nepalBhasa": [],
+  "summary": "The largest and most sacred courtyard of the Patan royal palace, established by King Srinivasa Malla in 1666. It holds a small gilded shrine to Yantaju, the Malla kings' personal goddess, and a gilt copper Golden Doorway flanked by the river goddesses Ganga and Yamuna.",
+  "description": "Mul Chowk is the ritual heart of the Patan palace. It is almost twice the size of neighbouring Sundari Chowk and slightly larger than the equivalent courtyards in Kathmandu and Bhaktapur. In its centre stands a small gilded shrine to Yantaju, a form of Durga and the personal deity of the Malla kings, made of gilt copper repoussé at the command of Srinivasa Malla. Temples to Taleju rise from the palace wings. The Taleju temple on the north side, consecrated in 1671, has three octagonal roof tiers. The entrance to the Taleju shrine in the south wing is the Golden Doorway, a gilt copper door with an ornate torana and life-size figures of Ganga on a tortoise and Yamuna on a makara. Twelve figurines were stolen from the torana in the 1970s, and replicas were later cast by Patan metal artisans using the lost-wax method.",
+  "history": "Srinivasa Malla established Mul Chowk in 1666. It was renovated in the 1730s and 1850s, and its large gate was set into the older façade in 1854. After the 1934 earthquake the roof was rebuilt with flat machine-made tiles and widely spaced rafters. KVPT restored the courtyard between 2010 and 2012, rebuilding the east and north wings, relaying the paving to match the excavated Malla-period design, and removing later paint from the carvings.",
+  "culturalSignificance": "It is a showcase of palace architecture, gilt copper repoussé and Newar carved timber.",
+  "religiousSignificance": "The palace's main royal rituals took place here, centred on the goddesses Taleju and Yantaju.",
+  "socialSignificance": null,
+  "traditions": [
+    "Royal rituals to Taleju and Yantaju"
+  ],
+  "geography": [
+    "Centre of the Patan palace, Patan Durbar Square"
+  ],
+  "period": "17th century (1666), with renovations in the 1730s and 1850s",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "Lonely Planet says the original buildings burned in 1662 and were rebuilt three years later. KVPT gives 1666 for the founding."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Ganga and Yamuna as guardians of the sacred doorway",
+    "Royal patron goddesses Taleju and Yantaju"
+  ],
+  "events": [
+    "1970s theft of torana figurines",
+    "2010–2012 KVPT restoration"
+  ],
+  "facts": [
+    "The large gate of Mul Chowk was inserted into the older façade in 1854.",
+    "Doors and windows were painted from the Rana period onward, mainly for coronations.",
+    "The north Taleju temple has three octagonal roof tiers."
+  ],
+  "audiences": {
+    "child": "Mul Chowk was the most important courtyard in the palace. A golden door here is guarded by two river goddesses, one riding a turtle and one riding a sea creature!",
+    "tourist": "Mul Chowk is reached from Patan Durbar Square next to the Patan Museum. The Golden Doorway to the Taleju shrine is in the south wing. Some shrines are not open to visitors.",
+    "advanced": "The Golden Doorway ensemble has been renewed many times and is hard to date. KVPT lists it as 17th century but describes the gilding as 18th century."
+  },
+  "timeline": [
+    {
+      "date": "1666 CE",
+      "sortYear": 1666,
+      "label": "Established by Srinivasa Malla",
+      "sources": [
+        "src-arch-028"
+      ]
+    },
+    {
+      "date": "1671 CE",
+      "sortYear": 1671,
+      "label": "North Taleju temple consecrated",
+      "sources": [
+        "src-arch-030"
+      ]
+    },
+    {
+      "date": "1854 CE",
+      "sortYear": 1854,
+      "label": "Large gate set into the façade",
+      "sources": [
+        "src-arch-028"
+      ]
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Earthquake damages the roof; Taleju's top tiers collapse",
+      "sources": [
+        "src-arch-028",
+        "src-arch-030"
+      ]
+    },
+    {
+      "date": "2010–2012 CE",
+      "sortYear": 2011,
+      "label": "KVPT restoration",
+      "sources": [
+        "src-arch-028",
+        "src-arch-029"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "patan-durbar-square",
+      "relation": "heart of the palace at"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "Golden Doorway made in"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "replica figurines cast by"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "neighbouring courtyard"
+    },
+    {
+      "id": "malla-period",
+      "relation": "built in"
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "relation": "neighbouring courtyard"
+    }
+  ],
+  "sources": [
+    "src-arch-028",
+    "src-arch-029",
+    "src-arch-030",
+    "src-arch-001",
+    "src-arch-026"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#8b2e1f",
+      "#c9a227",
+      "#5a3a22",
+      "#b0a89a"
+    ],
+    "features": [
+      "Large square courtyard with paving",
+      "Small gilded Yantaju shrine in the centre",
+      "Golden Doorway with torana and Ganga and Yamuna figures",
+      "Taleju temple with three octagonal roof tiers above the wing",
+      "Carved windows and doors in the palace wings"
+    ],
+    "caption": "Artistic reconstruction of Mul Chowk"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Who established Mul Chowk in 1666?",
+      "options": [
+        "Srinivasa Malla",
+        "Jayasthiti Malla",
+        "Prithvi Narayan Shah"
+      ],
+      "answer": 0,
+      "explain": "KVPT records that Srinivasa Malla established Mul Chowk in 1666."
+    },
+    {
+      "q": "Which river goddesses flank the Golden Doorway?",
+      "options": [
+        "Ganga and Yamuna",
+        "Saraswati and Lakshmi",
+        "Kali and Durga"
+      ],
+      "answer": 0,
+      "explain": "Life-size gilt figures of Ganga and Yamuna flank the doorway."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

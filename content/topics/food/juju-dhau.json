@@ -1,0 +1,163 @@
+{
+  "id": "juju-dhau",
+  "category": "food",
+  "subcategory": "dairy",
+  "title": {
+    "en": "Juju Dhau (Bhaktapur)",
+    "ne": null,
+    "new": "जुजु धौ"
+  },
+  "altNames": [
+    "King curd",
+    "King of yogurts"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "धौ",
+      "romanized": "dhau",
+      "meaning": "curd, yogurt"
+    },
+    {
+      "term": null,
+      "romanized": "juju",
+      "meaning": "king"
+    },
+    {
+      "term": null,
+      "romanized": "kataaro",
+      "meaning": "red clay pot in which juju dhau is set"
+    }
+  ],
+  "summary": "Juju Dhau, \"king of curds\", is a thick, sweet, custard-like yogurt from Bhaktapur, set in unglazed clay pots. It is a speciality of Bhaktapur, not Lalitpur, and is served at feasts and celebrations across the Kathmandu Valley.",
+  "description": "Juju Dhau is made from buffalo milk, which is naturally rich in fat. The milk is boiled and sweetened, then poured into unglazed red clay pots called kataaro and left to ferment with a culture. The clay absorbs excess moisture, giving the curd its dense, creamy texture. About three litres of milk are needed for one litre of curd. Juju Dhau is a speciality of Bhaktapur, where Sukuldhoka has several traditional shops, and it is sold across Nepal. Dhau in general is required at auspicious ceremonies and festivals, and it is served near the end of Newar feasts.",
+  "history": "A popular story says that a Malla king, comparing curd from Kathmandu, Lalitpur and Bhaktapur, preferred Bhaktapur's, which became known as Juju Dhau. Nepali Times dates its origin to the 13th century in the Malla era, but other sources note there is no written history of the name.",
+  "culturalSignificance": "Juju Dhau is central to Bhaktapur's identity and a staple dessert at Newar events.",
+  "religiousSignificance": "Dhau is offered in the sagan ceremony, and Wikipedia notes that dhau denotes purity.",
+  "socialSignificance": "Multi-generation family businesses make it; in 2014 the Kathmandu Post reported more than 55 Juju Dhau shops in Bhaktapur district, facing milk and clay-pot shortages.",
+  "traditions": [
+    "Served at the end of Newar feasts",
+    "Eaten with beaten rice on Asar 15 (paddy day)"
+  ],
+  "geography": [
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Newar of Bhaktapur"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Juju Dhau is specifically a Bhaktapur product; other Newar towns make ordinary dhau."
+    }
+  ],
+  "practices": [
+    "Set in unglazed clay pots (kataaro)",
+    "Made from buffalo milk"
+  ],
+  "process": [
+    {
+      "step": "Boil and sweeten",
+      "detail": "Fresh buffalo milk is boiled down and sweetened with sugar."
+    },
+    {
+      "step": "Pour into clay",
+      "detail": "The milk is poured into warm, damp, unglazed clay pots (kataaro)."
+    },
+    {
+      "step": "Culture",
+      "detail": "A starter culture is added and the milk is left to ferment."
+    },
+    {
+      "step": "Set",
+      "detail": "The porous clay absorbs excess moisture, giving the curd its thick texture."
+    }
+  ],
+  "symbolism": [
+    "Purity (dhau)"
+  ],
+  "events": [],
+  "facts": [
+    "\"Juju\" means king, so Juju Dhau is the \"king of curds\".",
+    "It is set in unglazed red clay pots called kataaro.",
+    "It is a Bhaktapur speciality."
+  ],
+  "audiences": {
+    "child": "Juju Dhau is a thick, sweet yogurt from Bhaktapur, made in little clay pots. Its name means \"king of curds\"!",
+    "tourist": "Buy Juju Dhau in clay pots from shops in Bhaktapur, especially around Sukuldhoka. It is also sold across the valley.",
+    "advanced": "The 13th-century origin given by Nepali Times is not backed by documentary evidence; the Malla-king competition story is oral tradition."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dhau-baji",
+      "relation": "eaten with beaten rice as"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served near the end of"
+    },
+    {
+      "id": "newar-pottery",
+      "relation": "set in clay pots made by potters"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "paired with"
+    }
+  ],
+  "sources": [
+    "src-food-014",
+    "src-food-034",
+    "src-food-037",
+    "src-food-008",
+    "src-food-001"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#F7F1E1",
+      "#E9D8A6",
+      "#A0522D",
+      "#7A3B1E"
+    ],
+    "features": [
+      "round unglazed red clay pot (kataaro)",
+      "thick creamy pale-yellow curd",
+      "smooth set surface"
+    ],
+    "caption": "Juju Dhau in a clay kataaro (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which town is Juju Dhau a speciality of?",
+      "options": [
+        "Lalitpur",
+        "Bhaktapur",
+        "Pokhara"
+      ],
+      "answer": 1,
+      "explain": "Juju Dhau is a speciality of Bhaktapur."
+    },
+    {
+      "q": "What is Juju Dhau set in?",
+      "options": [
+        "Plastic cups",
+        "Unglazed clay pots",
+        "Glass jars"
+      ],
+      "answer": 1,
+      "explain": "It is set in unglazed red clay pots called kataaro."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

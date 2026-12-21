@@ -1,0 +1,215 @@
+{
+  "id": "newar-wood-carving",
+  "category": "craftsmanship",
+  "subcategory": "woodwork",
+  "title": {
+    "en": "Newar Wood Carving",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Shilpakar woodcarving",
+    "Tunala carving",
+    "Torana carving"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "tunala",
+      "meaning": "carved roof strut"
+    },
+    {
+      "term": null,
+      "romanized": "torana",
+      "meaning": "carved panel over a doorway or window"
+    }
+  ],
+  "summary": "Newar carvers have filled the Kathmandu Valley with carved roof struts, toranas over doors, windows and pillars. The oldest known wooden torana is radiocarbon-dated to 900–1030 CE. The Shilpakar (\"woodworker\") families of Bhaktapur and Patan and the workshops of Bungamati keep the craft alive.",
+  "description": "Woodcarving is part of almost every Newar building. The best-known examples are roof struts, which often show graceful tree goddesses (shalabhanjika) or deities connected to the temple. Others include the torana, a carved panel over a door or window, and the lattice windows of houses and palaces. Carvers work to fixed traditional rules. Each figure or creature on a torana has a set meaning and its place cannot be changed. A design is drawn in pencil first, then carved by hand; today an electric saw, plane or drill may help with rough work. A carved window or torana skeleton alone can take 15–20 days. Traditional carvers came from groups such as the Sthapit builders and the Shilpakar families, whose name means \"woodworker\". Bungamati, south of Patan, is often described as the valley's long-established centre of woodcarving. After the 2015 earthquake, rebuilding temples brought new work to carvers.",
+  "history": "Struts at Yetakha Baha in Kathmandu are dated to the 7th–9th and 11th–13th centuries. Its torana, radiocarbon-dated to 900–1030 CE, is the oldest known wooden torana in the valley. Sthapit carvers probably travelled north to carve at the Jokhang in Lhasa. At Uku Bahal in Patan, some struts and the main-door torana date to the early 14th century. Window carving reached its peak in the mid-18th century. The 2015 earthquake crushed many carved struts and windows, and rebuilding created demand for carvers again.",
+  "culturalSignificance": "Carved wood gives Newar architecture much of its character, and carved windows are seen as a symbol of Newar identity.",
+  "religiousSignificance": "Struts and toranas carry deities and protective beings, such as makaras and the kirtimukha face, linked to each shrine.",
+  "socialSignificance": "The craft is passed down within families. Masters worry that young people are drawn to other careers.",
+  "traditions": [
+    "Fixed iconographic rules",
+    "Family transmission of skills"
+  ],
+  "geography": [
+    "Bungamati",
+    "Patan",
+    "Bhaktapur",
+    "Kathmandu"
+  ],
+  "period": "7th century to today",
+  "communities": [
+    "Shilpakar",
+    "Sthapit",
+    "Newar carvers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bungamati",
+      "note": "Widely described as the valley's centre of woodcarving."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Shilpakar families have carved replicas of masterpieces in Bhaktapur and Patan Durbar Squares."
+    }
+  ],
+  "practices": [
+    "Drawing the design",
+    "Hand carving",
+    "Restoration of temple struts and windows"
+  ],
+  "process": [
+    {
+      "step": "Draw",
+      "detail": "The figure or pattern is drawn in pencil, following traditional rules for each motif."
+    },
+    {
+      "step": "Rough out",
+      "detail": "The outline and skeleton of the piece are cut; carvers may use a saw, plane or drill for this."
+    },
+    {
+      "step": "Carve by hand",
+      "detail": "Details of deities, animals and ornaments are carved by hand, which takes the most time and skill."
+    },
+    {
+      "step": "Assemble and install",
+      "detail": "Struts, toranas and window parts are fitted into the building."
+    }
+  ],
+  "symbolism": [
+    "Shalabhanjika tree goddess",
+    "Makara and kirtimukha guardians",
+    "Deities matched to the temple's dedication"
+  ],
+  "events": [
+    "Post-2015 reconstruction"
+  ],
+  "facts": [
+    "The oldest known wooden torana in the valley, at Yetakha Baha, is radiocarbon-dated to 900–1030 CE.",
+    "The Shilpakar surname means \"woodworker\".",
+    "Each object on a torana has a set meaning that may not be changed."
+  ],
+  "audiences": {
+    "child": "Newar woodcarvers can turn a block of wood into dancing goddesses, dragons and peacocks. Look up under temple roofs to find them!",
+    "tourist": "Look for carved struts at Uku Bahal and Patan Durbar Square, and visit Bungamati's workshops south of Patan to watch carvers at work.",
+    "advanced": "A Rubin Museum study links the Yetakha Baha torana to Sthapit carvers of the Udas community and notes its unusual horizontal form compared with the semicircular toranas typical of the valley."
+  },
+  "timeline": [
+    {
+      "date": "7th–9th century",
+      "sortYear": 800,
+      "label": "Earliest dated struts at Yetakha Baha",
+      "sources": [
+        "src-arch-041"
+      ]
+    },
+    {
+      "date": "900–1030 CE",
+      "sortYear": 965,
+      "label": "Yetakha Baha torana, oldest known wooden torana",
+      "sources": [
+        "src-arch-041"
+      ]
+    },
+    {
+      "date": "Early 14th century",
+      "sortYear": 1310,
+      "label": "Struts and torana at Uku Bahal, Patan",
+      "sources": [
+        "src-arch-056"
+      ]
+    },
+    {
+      "date": "Mid-18th century",
+      "sortYear": 1750,
+      "label": "Peak of Newar window carving",
+      "sources": [
+        "src-arch-034"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "tiki-jhya-window",
+      "relation": "produces"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "relation": "carves struts for"
+    },
+    {
+      "id": "bungamati",
+      "relation": "centred in"
+    },
+    {
+      "id": "uku-bahal",
+      "relation": "early carvings at"
+    },
+    {
+      "id": "stone-carving",
+      "relation": "sister craft"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "relation": "revived by rebuilding after"
+    }
+  ],
+  "sources": [
+    "src-arch-041",
+    "src-arch-042",
+    "src-arch-034",
+    "src-arch-056",
+    "src-arch-014"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "wood-craft",
+    "palette": [
+      "#5a3a22",
+      "#8b5a2b",
+      "#3d2817",
+      "#c9a227"
+    ],
+    "features": [
+      "Slanting roof strut with a tree goddess",
+      "Semicircular torana with makaras and kirtimukha",
+      "Pencil-drawn design on a timber block",
+      "Hand chisels and mallet"
+    ],
+    "caption": "Artistic reconstruction of Newar woodcarving"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does the surname Shilpakar mean?",
+      "options": [
+        "Woodworker",
+        "Farmer",
+        "Priest"
+      ],
+      "answer": 0,
+      "explain": "The Shilpakar surname literally means \"woodworker\"."
+    },
+    {
+      "q": "Which village south of Patan is known as a woodcarving centre?",
+      "options": [
+        "Bungamati",
+        "Pokhara",
+        "Lumbini"
+      ],
+      "answer": 0,
+      "explain": "Bungamati is widely described as the valley's woodcarving centre."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

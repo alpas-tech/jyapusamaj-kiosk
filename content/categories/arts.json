@@ -1,0 +1,15 @@
+{
+  "id": "arts",
+  "order": 8,
+  "title": {
+    "en": "Arts",
+    "ne": "कला",
+    "new": null
+  },
+  "blurb": "Painting and visual arts of the Newa tradition.",
+  "icon": "painting",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

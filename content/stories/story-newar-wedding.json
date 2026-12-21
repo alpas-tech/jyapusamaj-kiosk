@@ -1,0 +1,60 @@
+{
+  "id": "story-newar-wedding",
+  "entityId": "newar-wedding",
+  "title": "From betel nuts to the house key",
+  "category": "rituals",
+  "status": "published",
+  "palette": [
+    "#C8102E",
+    "#D4AF37",
+    "#2E5E4E",
+    "#F5E6C8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The matchmaker",
+      "narration": "A traditional Newar marriage begins with a matchmaker called lami, who carries the proposal between two families.",
+      "spoken": "A traditional Newar marriage begins with a matchmaker called lami, who carries the proposal between two families.",
+      "visual": "storyteller",
+      "audioId": "story-newar-wedding-1",
+      "hash": "4a4e04041303"
+    },
+    {
+      "n": 2,
+      "heading": "Sealed with betel nuts",
+      "narration": "The engagement is sealed with betel nuts. In Jyapu families, twelve nuts are given to the bride’s father, who keeps ten and gives two back.",
+      "spoken": "The engagement is sealed with betel nuts. In Jyapu families, twelve nuts are given to the bride’s father, who keeps ten and gives two back.",
+      "visual": "ritual-offering",
+      "audioId": "story-newar-wedding-2",
+      "hash": "42a2c9d7664d"
+    },
+    {
+      "n": 3,
+      "heading": "A tearful farewell",
+      "narration": "On the wedding day the bride gives betel nuts to her relatives. Her maternal uncle or brother carries her to the car and circles it three times.",
+      "spoken": "On the wedding day the bride gives betel nuts to her relatives. Her maternal uncle or brother carries her to the car and circles it three times.",
+      "visual": "procession",
+      "audioId": "story-newar-wedding-3",
+      "hash": "d544c173f69a"
+    },
+    {
+      "n": 4,
+      "heading": "Welcome home",
+      "narration": "At the groom’s house the senior woman washes her feet with red rice beer. The bride walks in holding one end of a big key, a sign that this is now her home.",
+      "spoken": "At the groom’s house the senior woman washes her feet with red rice beer. The bride walks in holding one end of a big key, a sign that this is now her home.",
+      "visual": "courtyard",
+      "audioId": "story-newar-wedding-4",
+      "hash": "f66266b5ce03"
+    },
+    {
+      "n": 5,
+      "heading": "Seeing her face",
+      "narration": "A few days later her family visits to see her face and bring gifts, and the couple go together to a goddess temple.",
+      "spoken": "A few days later her family visits to see her face and bring gifts, and the couple go together to a goddess temple.",
+      "visual": "community-gathering",
+      "audioId": "story-newar-wedding-5",
+      "hash": "74942f9e672e"
+    }
+  ]
+}

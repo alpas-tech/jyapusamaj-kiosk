@@ -1,0 +1,18 @@
+{
+ "id": "story-2015-earthquake-and-recovery-3",
+ "hash": "b5dbcb721082",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7192,
+ "text": "Carvers, metalworkers and masons repaired thousands of parts. For the Harishankar temple, about ninety percent of the original recovered material was used again.",
+ "seconds": 12.625,
+ "charsPerSec": 12.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

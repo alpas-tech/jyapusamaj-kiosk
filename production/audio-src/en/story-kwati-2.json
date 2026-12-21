@@ -1,0 +1,18 @@
+{
+ "id": "story-kwati-2",
+ "hash": "469e21384093",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7604,
+ "text": "One explanation, told by a Patan lecturer, is that rain dripped through straw roofs into baskets of stored beans. The beans sprouted, and families cooked them so nothing was wasted.",
+ "seconds": 11.9,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

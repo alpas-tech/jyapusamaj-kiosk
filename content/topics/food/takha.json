@@ -1,0 +1,216 @@
+{
+  "id": "takha",
+  "category": "food",
+  "subcategory": "winter meat jelly",
+  "title": {
+    "en": "Takha and Sanyakhuna (jellied meat broths)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Ma takha",
+    "Takha la",
+    "Sanyakhuna",
+    "Sanya khuna",
+    "Palu takha"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "ma takha",
+      "meaning": "non-spicy jellied buffalo broth"
+    },
+    {
+      "term": null,
+      "romanized": "sanyakhuna",
+      "meaning": "spicy jellied broth made with dried fish (sanya); also called palu takha"
+    },
+    {
+      "term": null,
+      "romanized": "sanya",
+      "meaning": "dried small fish (anchovy)"
+    },
+    {
+      "term": null,
+      "romanized": "mu bhalin",
+      "meaning": "head cook of a guthi feast"
+    }
+  ],
+  "summary": "Takha is a Newar winter dish of buffalo meat, skin and cartilage boiled for many hours and left overnight to set into a jelly. Its spicy sister, sanyakhuna, adds fried dried fish. Guthis still cook it in huge batches for festivals.",
+  "description": "Takha is made by boiling buffalo meat, skin and cartilage, mainly from the head, neck and other parts not used in other dishes, until the broth is rich in gelatin. Rock salt, mustard oil, cumin and a pinch of turmeric are added, and the broth is poured into bowls and left overnight to set into a jelly (ma takha). For sanyakhuna, part of the broth is mixed with fried dried anchovy (sanya), herbs, rough lemon juice, ginger-garlic paste, asafoetida, black salt and chilli, boiled again and set. Both are eaten from about November to March, often cut into pieces with beaten rice. A guthi described by the Kathmandu Post boils its broth for 12 to 14 hours in a pot of about 300 litres for Thecho Jatra, starting the day before Yomari Punhi.",
+  "history": "Guthis once slaughtered a whole buffalo to make takha; today they buy the meat (Kathmandu Post, 2025).",
+  "culturalSignificance": "Takha and sanyakhuna are classic Newar winter dishes and are served on special occasions. Patan eateries such as Kwacha serve sanyakhuna with beaten rice and rice beer.",
+  "religiousSignificance": "Before serving, the thakali (eldest member) of the guthi performs a small puja to bless the dish.",
+  "socialSignificance": "In the Punhi Guthi described by the Kathmandu Post, the head cook (mu bhalin) is chosen from the household that organised the previous year's festival, and the role rotates; all cooks are men from member families, and each of 28 members receives a bowl of each broth.",
+  "traditions": [
+    "Cooked by guthis for festivals",
+    "Blessed by the thakali before serving",
+    "Eaten in the cold months, November to March"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan",
+    "Thecho"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Guthi members"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Guthi kitchens",
+      "note": "Guthi broths boil for 12-14 hours; home and eatery versions are boiled for less time and are less rich (Kathmandu Post)."
+    },
+    {
+      "place": "Patan",
+      "note": "Sanyakhuna is cut into pieces and eaten with beaten rice at Kwacha near Chyasal (Kathmandu Post)."
+    }
+  ],
+  "practices": [
+    "Overnight setting into jelly",
+    "Communal cooking in guthis"
+  ],
+  "process": [
+    {
+      "step": "Boil the water",
+      "detail": "A large pot of water is brought to the boil before any meat is added."
+    },
+    {
+      "step": "Cook the meat",
+      "detail": "Buffalo meat, skin and cartilage are boiled for many hours; bones are boiled in a sack and removed."
+    },
+    {
+      "step": "Season",
+      "detail": "Mustard oil, rock salt, cumin and a little turmeric are added to make ma takha."
+    },
+    {
+      "step": "Make sanyakhuna",
+      "detail": "Part of the broth is boiled again with fried dried anchovy, herbs, citrus juice, ginger-garlic paste, asafoetida and chilli."
+    },
+    {
+      "step": "Set overnight",
+      "detail": "The broths are poured into bowls and left overnight to set into jelly."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "yomari-punhi"
+  ],
+  "facts": [
+    "Guthi takha can boil for 12 to 14 hours.",
+    "Sanyakhuna is the spicy version, made with dried fish.",
+    "Takha is eaten in winter, from about November to March."
+  ],
+  "audiences": {
+    "child": "Takha is a meat soup that is cooked for a very long time and then left overnight until it wobbles like jelly. It is a winter treat.",
+    "tourist": "Look for takha or sanyakhuna on winter menus in Newar eateries in Patan and Kathmandu; it is served cold in cubes with beaten rice.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "guthi-system",
+      "relation": "cooked by"
+    },
+    {
+      "id": "yomari-punhi",
+      "relation": "cooked for Thecho Jatra around"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "eaten with"
+    },
+    {
+      "id": "thwon",
+      "relation": "served with"
+    },
+    {
+      "id": "sapu-mhicha",
+      "relation": "related buffalo dish"
+    }
+  ],
+  "sources": [
+    "src-food-018",
+    "src-food-001",
+    "src-food-019",
+    "src-food-020"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#C9A26B",
+      "#8A5A2B",
+      "#B03A2E",
+      "#F2E2B8"
+    ],
+    "features": [
+      "set amber-brown meat jelly in a bowl",
+      "cut into wobbly cubes",
+      "red spicy sanyakhuna beside it",
+      "pieces of meat inside the jelly"
+    ],
+    "caption": "Takha and sanyakhuna, jellied broths (artistic reconstruction)"
+  },
+  "story": {
+    "title": "A guthi cooks takha",
+    "scenes": [
+      {
+        "heading": "Before dawn",
+        "narration": "For Thecho Jatra, a Newar guthi lights its fire early in the morning under a pot of about 300 litres of water.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "A long boil",
+        "narration": "Only when the water boils is the buffalo meat added. It simmers for twelve to fourteen hours until the broth becomes rich.",
+        "visual": "food-item"
+      },
+      {
+        "heading": "A blessing",
+        "narration": "Oil and spices turn the broth into ma takha. The thakali, the eldest member, performs a small puja to bless it.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "The spicy sister",
+        "narration": "Part of the broth is boiled again with fried dried fish, citrus and spices. This becomes sanyakhuna.",
+        "visual": "food-item"
+      },
+      {
+        "heading": "Jelly by morning",
+        "narration": "The broths are poured into bowls and left overnight. By morning they have set into jelly, shared among the guthi members.",
+        "visual": "harvest"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What happens to takha overnight?",
+      "options": [
+        "It sets into a jelly",
+        "It turns into bread",
+        "It ferments into beer"
+      ],
+      "answer": 0,
+      "explain": "The broth is left overnight to set into a jelly."
+    },
+    {
+      "q": "What is added to make sanyakhuna spicy and distinct?",
+      "options": [
+        "Fried dried fish and spices",
+        "Sugar and milk",
+        "Rice flour"
+      ],
+      "answer": 0,
+      "explain": "Sanyakhuna adds fried dried anchovy (sanya), herbs and spices."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

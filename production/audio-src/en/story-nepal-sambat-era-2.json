@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-era-2",
+ "hash": "e50ffb9176cb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7011,
+ "text": "A merchant named Sankhadhar Sakhwa collected the sand. When it turned to gold, he did not keep it for himself but used it to pay off the debts of the people.",
+ "seconds": 10.95,
+ "charsPerSec": 14.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

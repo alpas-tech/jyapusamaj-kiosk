@@ -1,0 +1,196 @@
+{
+  "id": "choila",
+  "category": "food",
+  "subcategory": "meat dish",
+  "title": {
+    "en": "Choila (Chhoyala)",
+    "ne": "छोयला",
+    "new": null
+  },
+  "altNames": [
+    "Chhoila",
+    "Chhwela",
+    "Chhoyela",
+    "Haku chhoila",
+    "Mana chhoila"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "haku",
+      "meaning": "black"
+    },
+    {
+      "term": null,
+      "romanized": "chhoyala",
+      "meaning": "roasted meat"
+    },
+    {
+      "term": null,
+      "romanized": "haku chhoyala",
+      "meaning": "buffalo meat blackened over a straw fire, then spiced"
+    },
+    {
+      "term": null,
+      "romanized": "mana chhoyala",
+      "meaning": "meat boiled before being spiced"
+    }
+  ],
+  "summary": "Choila is spiced buffalo meat, eaten with beaten rice. Its best-known form, haku chhoyala (\"black roasted meat\"), is charred over a rice- and wheat-straw fire, then tossed with ginger, garlic, chilli and mustard oil. It is essential at Newar festivals and feasts.",
+  "description": "Choila is a Newar dish of buffalo meat that is cooked and then marinated with spices. In haku chhoyala, the meat is roasted over burning rice and wheat straw until the outside is black, chopped into bite-sized pieces and tossed with ginger paste, rice beer, salt, red chilli powder, garlic leaves and mustard oil. In mana chhoyala the meat is boiled first. Only muscle meat is used; skin and fat go into other dishes. Covering the meat in mustard oil is described as an old way of preserving it before refrigeration. Choila is served with beaten rice, is a central part of samay baji, and at feasts comes right after the rice course and before the vegetable dishes. Today chicken, duck, mutton and mushroom versions are also made, though buffalo is traditional.",
+  "history": null,
+  "culturalSignificance": "Choila is considered a necessary part of Newar festival food and an important element of samay baji.",
+  "religiousSignificance": "During Mataya (the \"light walk\" festival), haku chhoyala is offered to the deceased on a large plate of sal leaves, placed first among the offerings with beaten rice and potato (Langscape).",
+  "socialSignificance": "Roasting is often done by several families together, and sons-in-law take part, which is said to strengthen relations between families. Meat dishes such as haku chhoyala signal prosperity and prestige.",
+  "traditions": [
+    "Served with baji at feasts and festivals",
+    "Offered to the deceased during Mataya",
+    "Roasted communally by several families, with sons-in-law helping"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu",
+    "Lalitpur",
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Contemporary restaurants",
+      "note": "Duck, chicken, mutton and mushroom versions are now common; buffalo is the traditional meat."
+    },
+    {
+      "place": "Patan",
+      "note": "Honacha near Patan Durbar Square serves charred buff choila cold in a sauce of chilli, oil, garlic, ginger and spring onion."
+    }
+  ],
+  "practices": [
+    "Straw-fire roasting (haku)",
+    "Boiling before spicing (mana)",
+    "Dressing with mustard oil"
+  ],
+  "process": [
+    {
+      "step": "Roast over straw",
+      "detail": "Pieces of buffalo muscle meat are roasted over burning rice and wheat straw until the outside is blackened."
+    },
+    {
+      "step": "Chop",
+      "detail": "The meat is cut into bite-sized pieces."
+    },
+    {
+      "step": "Season",
+      "detail": "It is tossed with ginger paste, rice beer, salt, red chilli, garlic leaves and coriander."
+    },
+    {
+      "step": "Dress with oil",
+      "detail": "Mustard oil is mixed in, which flavours and helps preserve the meat."
+    }
+  ],
+  "symbolism": [
+    "Prosperity and well-being",
+    "Prestige of the host family"
+  ],
+  "events": [
+    "mataya",
+    "yenya-indra-jatra"
+  ],
+  "facts": [
+    "\"Haku\" means black in Nepal Bhasa, describing the straw-charred meat.",
+    "Only muscle meat is used for haku chhoyala.",
+    "At Newar feasts, choila is served right after the beaten rice and before the vegetables."
+  ],
+  "audiences": {
+    "child": "Choila is spicy buffalo meat roasted over a straw fire until it turns dark, then mixed with ginger and garlic. People eat it with crunchy beaten rice.",
+    "tourist": "Buff choila is on almost every Newar menu in Patan and Kathmandu; it is spicy and usually eaten with beaten rice. Chicken, duck and mushroom versions are also offered.",
+    "advanced": "The Langscape account (Vaidya, Maharjan and Khadgi 2019) describes the use of straw ash as believed to aid digestion and the role of sons-in-law in communal roasting."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "samay-baji",
+      "relation": "key component of"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "eaten with"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "mataya",
+      "relation": "offered to the deceased during"
+    },
+    {
+      "id": "kachila",
+      "relation": "related buffalo dish"
+    },
+    {
+      "id": "aila",
+      "relation": "served with"
+    }
+  ],
+  "sources": [
+    "src-food-007",
+    "src-food-016",
+    "src-food-008",
+    "src-food-005",
+    "src-food-021",
+    "src-food-001",
+    "src-food-019"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#3A2216",
+      "#7A3B1E",
+      "#C0392B",
+      "#6B8E3A",
+      "#D4A017"
+    ],
+    "features": [
+      "bite-sized pieces of blackened buffalo meat",
+      "glossy with mustard oil",
+      "red chilli and green garlic leaves",
+      "served beside beaten rice"
+    ],
+    "caption": "Haku chhoyala: straw-roasted spiced buffalo meat (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does \"haku\" mean in haku chhoyala?",
+      "options": [
+        "Hot",
+        "Black",
+        "Sweet"
+      ],
+      "answer": 1,
+      "explain": "Haku means black, from the meat being charred over a straw fire."
+    },
+    {
+      "q": "What is traditionally used as fuel to roast haku chhoyala?",
+      "options": [
+        "Rice and wheat straw",
+        "Coal",
+        "Gas"
+      ],
+      "answer": 0,
+      "explain": "The meat is roasted over burning rice and wheat straw."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

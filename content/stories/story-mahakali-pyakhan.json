@@ -1,0 +1,52 @@
+{
+  "id": "story-mahakali-pyakhan",
+  "entityId": "mahakali-pyakhan",
+  "title": "The goddesses' battle",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#c0392b",
+    "#f1c40f",
+    "#111111",
+    "#27ae60",
+    "#ffffff"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A king's dream",
+      "narration": "Legend says a Malla king dreamed that the goddess asked him to show the people her battle with the demons, so that peace would return to the land.",
+      "spoken": "Legend says a Malla king dreamed that the goddess asked him to show the people her battle with the demons, so that peace would return to the land.",
+      "visual": "palace",
+      "audioId": "story-mahakali-pyakhan-1",
+      "hash": "bf503f018cbb"
+    },
+    {
+      "n": 2,
+      "heading": "Demons celebrate",
+      "narration": "The demon brothers Shumbha and Nishumbha have defeated Indra, king of the gods, and are celebrating their victory.",
+      "spoken": "The demon brothers Shumbha and Nishumbha have defeated Indra, king of the gods, and are celebrating their victory.",
+      "visual": "masked-dance",
+      "audioId": "story-mahakali-pyakhan-2",
+      "hash": "a26f01e3b663"
+    },
+    {
+      "n": 3,
+      "heading": "Three goddesses",
+      "narration": "Mahakali, Kumari and Mahalakshmi, with their attendants, plan their attack. One by one they fight the demons, and between the battles their attendants dance.",
+      "spoken": "Mahakali, Kumari and Mahalakshmi, with their attendants, plan their attack. One by one they fight the demons, and between the battles their attendants dance.",
+      "visual": "masked-dance",
+      "audioId": "story-mahakali-pyakhan-3",
+      "hash": "4a6cd8203a95"
+    },
+    {
+      "n": 4,
+      "heading": "Peace returns",
+      "narration": "When the demons are defeated, the hairy night spirits Khyak and Khyakini dance for joy, showing that peace has been restored.",
+      "spoken": "When the demons are defeated, the hairy night spirits Khyak and Khyakini dance for joy, showing that peace has been restored.",
+      "visual": "dancers",
+      "audioId": "story-mahakali-pyakhan-4",
+      "hash": "c046b163eb1f"
+    }
+  ]
+}

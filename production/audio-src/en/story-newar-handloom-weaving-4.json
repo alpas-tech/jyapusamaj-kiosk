@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-handloom-weaving-4",
+ "hash": "40be5c41ca38",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7557,
+ "text": "In their spare hours, Jyapu men and women sat at hand looms and wove the black sari with its red border.",
+ "seconds": 6.75,
+ "charsPerSec": 15.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

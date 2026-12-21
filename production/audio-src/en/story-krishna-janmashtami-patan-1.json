@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-1",
+ "hash": "cdab3cae8790",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7238,
+ "text": "In 1637 King Siddhi Narasimha Malla completed a temple to Krishna in Patan, built of carved stone rather than brick and wood.",
+ "seconds": 9.65,
+ "charsPerSec": 12.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

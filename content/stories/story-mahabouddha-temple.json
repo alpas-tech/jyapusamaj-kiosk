@@ -1,0 +1,51 @@
+{
+  "id": "story-mahabouddha-temple",
+  "entityId": "mahabouddha-temple",
+  "title": "A pilgrim brings home Bodh Gaya",
+  "category": "heritage-sites",
+  "status": "published",
+  "palette": [
+    "#b5562e",
+    "#8a3b1d",
+    "#d9a066",
+    "#4a2e1f"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The pilgrimage",
+      "narration": "In the 16th century a Newar Buddhist from Patan named Abhayaraja travelled to Bodh Gaya in India, where the Buddha attained enlightenment.",
+      "spoken": "In the 16th century a Newar Buddhist from Patan named Abhayaraja travelled to Bodh Gaya in India, where the Buddha attained enlightenment.",
+      "visual": "map",
+      "audioId": "story-mahabouddha-temple-1",
+      "hash": "2fd18ac8d37e"
+    },
+    {
+      "n": 2,
+      "heading": "A shrine at home",
+      "narration": "He came home with a Buddha image and built a small shrine for it in Patan.",
+      "spoken": "He came home with a Buddha image and built a small shrine for it in Patan.",
+      "visual": "deity-shrine",
+      "audioId": "story-mahabouddha-temple-2",
+      "hash": "233587f2fbc4"
+    },
+    {
+      "n": 3,
+      "heading": "A son's tower",
+      "narration": "His son Jivaraja turned the shrine into a tall tower modelled on the great temple at Bodh Gaya, covered with bricks showing the Buddha.",
+      "spoken": "His son Jivaraja turned the shrine into a tall tower modelled on the great temple at Bodh Gaya, covered with bricks showing the Buddha.",
+      "visual": "shikhara-temple",
+      "audioId": "story-mahabouddha-temple-3",
+      "hash": "4f90666af3b7"
+    },
+    {
+      "n": 4,
+      "heading": "Kept by the family",
+      "narration": "After the earthquake of 1934 destroyed it, the temple was rebuilt. The founder's descendants have cared for it for more than four hundred years.",
+      "spoken": "After the earthquake of 1934 destroyed it, the temple was rebuilt. The founder's descendants have cared for it for more than four hundred years.",
+      "visual": "community-gathering",
+      "audioId": "story-mahabouddha-temple-4",
+      "hash": "b11a01739fd8"
+    }
+  ]
+}

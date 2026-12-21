@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The order of a Newar feast: Drinks from the anti (generated artistic reconstruction)">
+<title>The order of a Newar feast: Drinks from the anti — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#1b240f" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#62583f" opacity=".12"/>
+<path d="M210 260 Q190 440 270 470 L350 470 Q430 440 410 260Z" fill="#D9C38C"/><ellipse cx="310" cy="260" rx="100" ry="24" fill="#ffeaa8"/><path d="M470 400 Q460 470 520 480 L600 480 Q660 470 650 400Z" fill="#D9C38C"/><ellipse cx="560" cy="400" rx="90" ry="20" fill="#6B8E3A"/><path d="M380 290 Q470 300 540 392" stroke="#6B8E3A" stroke-width="10" fill="none" opacity=".85"/>
+<rect x="0" y="594" width="800" height="6" fill="#6B8E3A"/>
+</svg>

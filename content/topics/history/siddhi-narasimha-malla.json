@@ -1,0 +1,77 @@
+{
+  "id": "siddhi-narasimha-malla",
+  "category": "history",
+  "subcategory": "rulers",
+  "title": { "en": "Siddhi Narasimha Malla", "ne": null, "new": null },
+  "altNames": ["Siddhinarasimha Malla", "Siddhi Narsingh Malla", "Siddhi Nar Singh Malla"],
+  "nepalBhasa": [],
+  "summary": "King of Patan from 1619 to 1661 who made Lalitpur independent of Kathmandu, built the stone Krishna Mandir, wrote the first known drama in Nepal Bhasa and began the Kartik Nach still performed in Patan. He later renounced the throne for a religious life.",
+  "description": "Siddhi Narasimha Malla was born in Lalitpur on 27 July 1606. His father, Harihara Simha, had been installed as governor of Patan by Sivasimha Malla of Kathmandu. When Sivasimha died in 1619, Siddhi Narasimha declared Patan independent of Kantipur (Kathmandu), then ruled by his brother Lakshmi Narasimha Malla, and became king. He is remembered as a deeply religious ruler. He built the Krishna Mandir in Patan Durbar Square, a stone temple in the shikhara style, and renovated many older temples. He performed the Koti Hom fire sacrifice and wrote devotional songs in Newar and Maithili. His play Ekadashivrata Pyakhan (1633) is described as the first drama in the Newar language, and from 1641 he began the Kartik Pyakhan (Kartik Nach), a dance-drama still performed every year in Patan. He also wrote Gopinathya Gita, a collection of 31 Newar poems. He trained his son Shrinivasa to rule, sharing duties with him from 1641. In 1652 he made a two-year pilgrimage to India, and in 1657 he gave up the throne and went into religious exile; he died in Varanasi in 1661.",
+  "history": "Sources differ on the year Krishna Mandir was built: Wikipedia's biography gives 1636, while the Lalitpur city article and others give 1637. One source's date of 1667 conflicts with his death in 1661 and is likely an error.",
+  "culturalSignificance": "Siddhi Narasimha is a founder figure of Newar-language drama, and the Kartik Nach he started remains one of Patan's major annual performances.",
+  "religiousSignificance": "His devotion to Krishna is expressed in the Krishna Mandir; he also made purification customary for people returning from Lhasa.",
+  "socialSignificance": null,
+  "traditions": ["Kartik Nach (Kartik Pyakhan)", "Krishna worship at Krishna Mandir"],
+  "geography": ["Lalitpur (Patan)", "Patan Durbar Square", "Varanasi, India"],
+  "period": "1606–1661 CE (reigned 1619–1661)",
+  "communities": ["Newar"],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": ["Declared Patan independent 1619", "Ekadashivrata Pyakhan 1633", "Krishna Mandir built 1636/1637", "Kartik Pyakhan begun 1641", "Pilgrimage to India 1652", "Renounced throne 1657"],
+  "facts": [
+    "Siddhi Narasimha Malla ruled Patan from 1619 to 1661.",
+    "He built the stone Krishna Mandir in Patan Durbar Square in 1636–37.",
+    "His Ekadashivrata Pyakhan (1633) is described as the first drama in the Newar language.",
+    "He began the Kartik Nach dance-drama, still performed every year in Patan."
+  ],
+  "audiences": {
+    "child": "King Siddhi Narasimha loved the god Krishna so much that he built him a beautiful stone temple. He also wrote plays, and one of them is still performed in Patan every year.",
+    "tourist": "His Krishna Mandir is the stone temple with many small pavilions in Patan Durbar Square. In the autumn month of Kartik, look out for the Kartik Nach performances he founded.",
+    "advanced": "Siddhi Narasimha's literary output in Newar and Maithili illustrates the multilingual court culture of 17th-century Patan. His co-rule with Shrinivasa from 1641 and abdication in 1657 complicate precise reign dating."
+  },
+  "timeline": [
+    { "date": "27 July 1606", "sortYear": 1606, "label": "Birth of Siddhi Narasimha Malla in Lalitpur", "sources": ["src-hist-023"] },
+    { "date": "1619 CE", "sortYear": 1619, "label": "Siddhi Narasimha Malla declares Patan independent and becomes king", "sources": ["src-hist-023", "src-hist-024"] },
+    { "date": "1633 CE", "sortYear": 1633, "label": "Ekadashivrata Pyakhan, the first known Newar-language drama", "sources": ["src-hist-023"] },
+    { "date": "1636–1637 CE", "sortYear": 1636, "label": "Krishna Mandir built in Patan Durbar Square", "sources": ["src-hist-023", "src-hist-002"] },
+    { "date": "1641 CE", "sortYear": 1641, "label": "Kartik Pyakhan (Kartik Nach) begun in Patan", "sources": ["src-hist-023"] },
+    { "date": "1657 CE", "sortYear": 1657, "label": "Siddhi Narasimha renounces the throne for religious exile", "sources": ["src-hist-023", "src-hist-025"] }
+  ],
+  "related": [
+    { "id": "krishna-mandir", "relation": "built" },
+    { "id": "kartik-nach", "relation": "founded" },
+    { "id": "srinivasa-malla", "relation": "father of" },
+    { "id": "history-of-lalitpur", "relation": "king in" },
+    { "id": "malla-period", "relation": "ruler of" },
+    { "id": "patan-durbar-square", "relation": "built in" },
+    { "id": "newar-literature", "relation": "contributed to" }
+  ],
+  "sources": ["src-hist-023", "src-hist-024", "src-hist-025", "src-hist-002"],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "shikhara-temple",
+    "palette": ["#b7a68a", "#6b5b45", "#c9a227", "#efe3c8"],
+    "features": ["Stone shikhara temple with tiers of small pavilions", "Garuda statue on a pillar facing the temple", "King in Malla court dress", "Brick-paved square"],
+    "caption": "Artistic reconstruction of King Siddhi Narasimha Malla and his Krishna Mandir"
+  },
+  "story": {
+    "title": "The king who gave up his crown",
+    "scenes": [
+      { "heading": "A young king", "narration": "Siddhi Narasimha Malla was born in Patan in 1606. In 1619, when the king of Kathmandu died, he declared Patan independent and became its king.", "visual": "palace" },
+      { "heading": "A temple for Krishna", "narration": "A devoted follower of Krishna, he built a stone temple in the shikhara style in Patan Durbar Square in the 1630s. Today it is known as Krishna Mandir.", "visual": "shikhara-temple" },
+      { "heading": "Plays in Nepal Bhasa", "narration": "He wrote plays and songs. His drama of 1633 is described as the first in the Newar language, and the Kartik dance-drama he began in 1641 is still performed every year.", "visual": "masked-dance" },
+      { "heading": "Leaving the throne", "narration": "In 1657 he handed power to his son Shrinivasa and left for a religious life by the river Ganges. He died in Varanasi in 1661.", "visual": "storyteller" }
+    ]
+  },
+  "quiz": [
+    { "q": "Which famous stone temple did Siddhi Narasimha Malla build?", "options": ["Golden Temple", "Krishna Mandir", "Kumbheshwar", "Swayambhunath"], "answer": 1, "explain": "He built the Krishna Mandir in Patan Durbar Square." },
+    { "q": "Which dance-drama did he start in Patan?", "options": ["Kartik Nach", "Lakhe dance", "Gai Jatra", "Bisket Jatra"], "answer": 0, "explain": "He began the Kartik Pyakhan (Kartik Nach) in 1641." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

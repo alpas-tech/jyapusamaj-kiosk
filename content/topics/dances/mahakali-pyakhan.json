@@ -1,0 +1,172 @@
+{
+  "id": "mahakali-pyakhan",
+  "category": "dances",
+  "subcategory": "masked dance",
+  "title": {
+    "en": "Mahakali Pyakhan",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Mahakali dance",
+    "Di Pyakhan (Bhaktapur)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "pyākhaṃ",
+      "meaning": "Dance"
+    }
+  ],
+  "summary": "Mahakali Pyakhan is a masked dance from Bhaktapur in which the goddesses Mahakali, Mahalakshmi and Kumari battle the demons Shumbha and Nishumbha. It is performed in Kathmandu during Indra Jatra and in Bhaktapur during Gai Jatra.",
+  "description": "In Mahakali Pyakhan, three goddesses, Mahakali, Kumari and Mahalakshmi, with their attendants plan and fight a battle against the demons Shumbha and Nishumbha, who are celebrating their victory over Indra. Battles alternate with dances by attendants such as the yellow-masked Beta (Vetala), skeletal Kawancha, and the black, hairy, kindly night spirits Khyak and Khyakini, whose joyful dance signals the return of peace. Mahakali's mask is red with tusk-like teeth, Kumari's red and Mahalakshmi's yellow; masks are made of clay, paper and cloth, decorated with umbrella, lotus and moon designs, and are worshipped before each performance. The goddesses' skirts match their masks, with five coloured lines at the hem. The groups are all male, and actors are sometimes believed to be possessed by the beings they portray. The music uses the mwali pipe, the pashchima drum and cymbals. Because its main characters are goddesses, the dance is also called Di Pyakhan (Devi dance) in Bhaktapur.",
+  "history": "The dance is believed to have been performed in temples since the 13th century. Legend says a Malla king dreamed the goddess asked him to show the people her battle with the demons to restore peace; King Jayasthiti Malla (1382–1395) is believed to have created dance-dramas based on the Durga Saptashati and danced Mahakali himself. Kathmandu performances during Indra Jatra are said to have begun when kings invited the Bhaktapur groups to add to the festival.",
+  "culturalSignificance": "A major Bhaktapur masked-dance tradition that also enriches Kathmandu's Indra Jatra.",
+  "religiousSignificance": "Enacts the goddess's victory over demons from the Durga Saptashati.",
+  "socialSignificance": "Masks are made and repainted by Chitrakar painters of Bhaktapur.",
+  "traditions": [
+    "Battle of goddesses and demons",
+    "Masks worshipped before performance"
+  ],
+  "geography": [
+    "Bhaktapur",
+    "Kathmandu (Hanuman Dhoka)"
+  ],
+  "period": "Believed since the 13th century; Malla period; living tradition",
+  "communities": [
+    "Newar people of Bhaktapur",
+    "Chitrakar mask makers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Performed as an \"unofficial\" dance of Indra Jatra, watched at Hanuman Dhoka during the Kumari chariot procession."
+    }
+  ],
+  "practices": [
+    "All-male performers",
+    "Masks worshipped before every show"
+  ],
+  "process": null,
+  "symbolism": [
+    "Restoration of peace after the defeat of demons",
+    "Mask colours identify each goddess"
+  ],
+  "events": [
+    "Indra Jatra (Yenya)",
+    "Gai Jatra (Bhaktapur)"
+  ],
+  "facts": [
+    "Mahakali's mask is red with tusk-like teeth.",
+    "The dance music uses the mwali pipe, pashchima drum and cymbals.",
+    "In Bhaktapur it is also called Di Pyakhan."
+  ],
+  "audiences": {
+    "child": "In this dance, three brave goddesses in bright masks fight two demon brothers and win, bringing back peace.",
+    "tourist": "Watch for Mahakali dancers near Hanuman Dhoka in Kathmandu during Indra Jatra (September), or in Bhaktapur during Gai Jatra.",
+    "advanced": "Origin claims vary between sacred (a royal dream, Jayasthiti Malla) and courtly invitation to Indra Jatra; IGNCA's description is the most detailed accessible."
+  },
+  "timeline": [
+    {
+      "date": "1382–1395 CE",
+      "sortYear": 1382,
+      "label": "Reign of Jayasthiti Malla, believed to have created Durga Saptashati dance-dramas",
+      "sources": [
+        "src-music-033"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "performed during"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "performed during (Bhaktapur)"
+    },
+    {
+      "id": "pashchima",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "malla-period",
+      "relation": "linked to"
+    },
+    {
+      "id": "devi-pyakhan",
+      "relation": "related goddess dance"
+    },
+    {
+      "id": "lakhe-dance",
+      "relation": "shares Lakhe figure"
+    }
+  ],
+  "sources": [
+    "src-music-033",
+    "src-music-032"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#c0392b",
+      "#f1c40f",
+      "#111111",
+      "#27ae60",
+      "#ffffff"
+    ],
+    "features": [
+      "Red Mahakali mask with tusk-like teeth",
+      "Red Kumari and yellow Mahalakshmi masks",
+      "Masks of clay, paper and cloth with umbrella, lotus and moon motifs",
+      "Skirts with five coloured hem lines"
+    ],
+    "caption": "Mahakali Pyakhan: artistic reconstruction"
+  },
+  "story": {
+    "title": "The goddesses' battle",
+    "scenes": [
+      {
+        "heading": "A king's dream",
+        "narration": "Legend says a Malla king dreamed that the goddess asked him to show the people her battle with the demons, so that peace would return to the land.",
+        "visual": "palace"
+      },
+      {
+        "heading": "Demons celebrate",
+        "narration": "The demon brothers Shumbha and Nishumbha have defeated Indra, king of the gods, and are celebrating their victory.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Three goddesses",
+        "narration": "Mahakali, Kumari and Mahalakshmi, with their attendants, plan their attack. One by one they fight the demons, and between the battles their attendants dance.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Peace returns",
+        "narration": "When the demons are defeated, the hairy night spirits Khyak and Khyakini dance for joy, showing that peace has been restored.",
+        "visual": "dancers"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which demons do the goddesses fight in Mahakali Pyakhan?",
+      "options": [
+        "Shumbha and Nishumbha",
+        "Ravana and Kumbhakarna",
+        "Hiranyakashipu"
+      ],
+      "answer": 0,
+      "explain": "The goddesses battle Shumbha and Nishumbha."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-calendar-3",
+ "hash": "a6537e513bf8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7950,
+ "text": "The calendar follows the moon. Its twelve months run from Kachhala to Kaula, and an extra month is added in some years so that festivals stay in their seasons.",
+ "seconds": 10.45,
+ "charsPerSec": 15.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

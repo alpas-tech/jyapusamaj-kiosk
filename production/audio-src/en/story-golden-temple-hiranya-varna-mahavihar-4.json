@@ -1,0 +1,18 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "c97ca4090224",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7009,
+ "text": "Today a boy under twelve serves as the main priest for one month. Twice a day he walks round the area ringing a bell, and he stays silent the rest of the time.",
+ "seconds": 11.575,
+ "charsPerSec": 13.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

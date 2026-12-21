@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-handloom-weaving-1",
+ "hash": "ff29e79f161f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7704,
+ "text": "In old Newa families, a bride received a spinning wheel and a seed separator. Making cloth was part of running a home.",
+ "seconds": 7.75,
+ "charsPerSec": 15.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

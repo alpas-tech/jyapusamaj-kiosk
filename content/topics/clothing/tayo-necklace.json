@@ -1,0 +1,196 @@
+{
+  "id": "tayo-necklace",
+  "category": "clothing",
+  "subcategory": "jewellery",
+  "title": {
+    "en": "Tayo (Newa ritual necklace)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Tayo-bizakani",
+    "Taayo",
+    "Ta-yo"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "tayo",
+      "meaning": "hollow hexagonal or octagonal pendant"
+    },
+    {
+      "term": null,
+      "romanized": "biza",
+      "meaning": "necklace support of repoussé panels"
+    },
+    {
+      "term": null,
+      "romanized": "paka",
+      "meaning": "circular clasp"
+    },
+    {
+      "term": null,
+      "romanized": "nagpa",
+      "meaning": "snake heads guarding the pendant"
+    }
+  ],
+  "summary": "The tayo is a gilded ritual necklace unique to the Newa people. Its hollow pendant, crowned by naga heads, is worn by girls at Ihi and Bahra, by brides, by elders at the Janku rite, by the Kumari and even by deity images.",
+  "description": "The tayo-bizakani is a ritual necklace found only among the Newa of the Kathmandu Valley. Its parts have Newa names: the tayo, a hollow hexagonal or sometimes octagonal pendant; the biza, a support of repoussé panels, often showing peacocks; and the paka, a round clasp whose double ring lets the same necklace fit a small child or a large statue. An odd number of snake heads (nagpa), usually five to thirteen, rise above the pendant to guard its riches, and a central gem stands for the Five Buddhas. Museum examples are usually fire-gilded copper set with turquoise and coral and backed with padded cloth. The hollow pendant may hold five rice grains or nine gems. Scholars link its form to the Svayambhu Purana story of the valley's origin and stress that several Hindu and Buddhist readings are equally valid. Across the valley it is worn at life-cycle rites, by brides, by boys in Gai Jatra and Krishna Janmashtami processions, and by deity images during festivals.",
+  "history": "A well-known example in the Los Angeles County Museum of Art dates to about the 19th century. The Kumari's ornaments, which include a small golden tayo under an eight-headed naga, are believed to date from near the end of Malla rule.",
+  "culturalSignificance": "Wearing the tayo marks a temporary elevation of the wearer during rites of passage and festivals.",
+  "religiousSignificance": "Associated with the Five Tathagata Buddhas, Swayambhu and the valley's origin legend; donors gain merit by commissioning one for a deity, and viewers gain darshan when deities are adorned with it.",
+  "socialSignificance": "Families lend and inherit tayo for weddings and rites; at the Janku rite only elder women wear it.",
+  "traditions": [
+    "Ihi",
+    "Bahra",
+    "Weddings",
+    "Janku old-age rite",
+    "Gai Jatra and Krishna Janmashtami processions",
+    "Adorning deity images at Samyak and other festivals"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Sankhu"
+  ],
+  "period": "Examples documented from about the 19th century; Kumari set believed late Malla",
+  "communities": [
+    "Newa people",
+    "Kumari of Kathmandu and Patan"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Interpretations",
+      "note": "Onlinekhabar says it symbolises the Kathmandu Valley, the Five Buddhas and the universe; the Rubin Museum essay stresses that conflicting Hindu and Buddhist readings all coexist."
+    }
+  ],
+  "practices": [
+    "Worn by people and by deity statues",
+    "Fire-gilded with mercury over base metal",
+    "Pendant may contain rice grains or nine gems"
+  ],
+  "process": null,
+  "symbolism": [
+    "Nagas guarding treasure",
+    "Five Buddhas",
+    "Lotus of the Svayambhu Purana",
+    "Peacocks linked to Kumari, Amitabha and Kartikeya"
+  ],
+  "events": [
+    "ihi-bel-bibaha",
+    "bahra-chuyegu",
+    "janku-ceremony",
+    "gai-jatra-saparu",
+    "krishna-janmashtami-patan",
+    "samyak-mahadan"
+  ],
+  "facts": [
+    "The double-ringed clasp lets the same tayo fit a child or a large statue.",
+    "The number of naga heads is always odd, usually between five and thirteen.",
+    "Fire-gilding with mercury was poisonous for the gilders.",
+    "The hollow pendant may hold five grains of rice or nine gems."
+  ],
+  "audiences": {
+    "child": "The tayo is a shiny golden necklace with a big pendant guarded by little snake heads. Girls, brides, grandmothers and even statues of gods wear it on special days.",
+    "tourist": "Look for the tayo on girls at Ihi ceremonies, on brides, and on deity images carried in festivals. Museum examples can be seen in collections such as LACMA.",
+    "advanced": "Katherine Anne Paul's Rubin Museum essay (2023) details the tayo-biza-paka structure and its multiple valid readings; note that the same object is worn by humans and gods alike."
+  },
+  "timeline": [
+    {
+      "date": "c. 19th century",
+      "sortYear": 1850,
+      "label": "Date of the tayo-bizakani now in the Los Angeles County Museum of Art",
+      "sources": [
+        "src-cloth-006"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "newar-jewellery",
+      "relation": "part of"
+    },
+    {
+      "id": "ihi-attire",
+      "relation": "worn at"
+    },
+    {
+      "id": "kumari-attire",
+      "relation": "worn by Kumari"
+    },
+    {
+      "id": "newar-bridal-attire",
+      "relation": "worn by brides"
+    },
+    {
+      "id": "janku-attire",
+      "relation": "worn at"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "made with"
+    },
+    {
+      "id": "samyak-mahadan",
+      "relation": "adorns deities at"
+    }
+  ],
+  "sources": [
+    "src-cloth-006",
+    "src-cloth-004",
+    "src-cloth-002",
+    "src-cloth-012",
+    "src-cloth-007"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ornament",
+    "palette": [
+      "#d4a537",
+      "#2a9d8f",
+      "#d9503c",
+      "#b3202a"
+    ],
+    "features": [
+      "Hollow hexagonal pendant",
+      "Fan of odd-numbered naga heads above",
+      "Repoussé panels with peacocks",
+      "Turquoise and coral insets",
+      "Round flower clasp"
+    ],
+    "caption": "Tayo-bizakani ritual necklace. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What guards the top of the tayo pendant?",
+      "options": [
+        "Elephants",
+        "Snake (naga) heads",
+        "Lions",
+        "Bells"
+      ],
+      "answer": 1,
+      "explain": "An odd number of naga heads guards the pendant's riches."
+    },
+    {
+      "q": "Who can wear the tayo?",
+      "options": [
+        "Only kings",
+        "Girls, brides, elders, the Kumari and deity images",
+        "Only priests",
+        "Only boys"
+      ],
+      "answer": 1,
+      "explain": "It is worn at many rites by people and also by statues of deities."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

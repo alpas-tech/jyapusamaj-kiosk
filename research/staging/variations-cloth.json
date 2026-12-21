@@ -1,0 +1,117 @@
+[
+  {
+    "entityId": "haku-patasi",
+    "topic": "Border colours by village",
+    "variants": [
+      {
+        "place": "Lalitpur villages",
+        "practice": "Red kinara with orange stripe, sometimes yellow or green; subtle differences identify villages",
+        "sources": [
+          "src-cloth-003"
+        ]
+      },
+      {
+        "place": "Thecho, Lalitpur",
+        "practice": "Haku patasi combined with guniyo cholo, silver chains and pauju in Mataya",
+        "sources": [
+          "src-cloth-018"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "ihi-attire",
+    "topic": "Ihi garment",
+    "variants": [
+      {
+        "place": "Kathmandu Jyapu community",
+        "practice": "Ihi parsi in black, yellow and red with red stripe; ka wayekegu thread making",
+        "sources": [
+          "src-cloth-009"
+        ]
+      },
+      {
+        "place": "General Newa accounts",
+        "practice": "Bridal red brocade or gold cloth",
+        "sources": [
+          "src-cloth-010",
+          "src-cloth-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "janku-attire",
+    "topic": "Meaning of janku and later milestones",
+    "variants": [
+      {
+        "place": "Wikipedia usage",
+        "practice": "Janku = baby's first rice feeding (brocade vest and cap)",
+        "sources": [
+          "src-cloth-001"
+        ]
+      },
+      {
+        "place": "Kathmandu Valley news usage",
+        "practice": "Janku = old-age chariot rites; second at 82y 4m 4d (Nepali Times) vs 83y 4m 4d elsewhere",
+        "sources": [
+          "src-cloth-011"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumari-attire",
+    "topic": "Kumari lineage and ornaments",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Chosen from Buddhist lineage of Hakha Bahal; lives with family",
+        "sources": [
+          "src-cloth-013"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Shakya caste; golden naga chain and tayo from late Malla period",
+        "sources": [
+          "src-cloth-008",
+          "src-cloth-012"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "jyapu-attire-male",
+    "topic": "Jyapu cap colours",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Red (Kankeshori devotees), yellow (Bhadra Kali), green (Wotu area) at Ghode Jatra",
+        "sources": [
+          "src-cloth-014"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-jewellery",
+    "topic": "Traditional jewellery-making castes",
+    "variants": [
+      {
+        "place": "Historic (Gabriel 1999 via Hejzlarová)",
+        "practice": "Buddhist Bajracharya",
+        "sources": [
+          "src-cloth-008"
+        ]
+      },
+      {
+        "place": "Contemporary (Annapurna Express)",
+        "practice": "Shakya and Sunar artisans",
+        "sources": [
+          "src-cloth-005"
+        ]
+      }
+    ]
+  }
+]

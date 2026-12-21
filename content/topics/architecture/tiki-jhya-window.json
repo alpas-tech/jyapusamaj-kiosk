@@ -1,0 +1,182 @@
+{
+  "id": "tiki-jhya-window",
+  "category": "architecture",
+  "subcategory": "carved windows",
+  "title": {
+    "en": "Tiki Jhya and Newar Carved Windows",
+    "ne": null,
+    "new": "तिकिझ्या:"
+  },
+  "altNames": [
+    "Tikijhya",
+    "Newar window",
+    "Lattice window",
+    "Newār jhyāl"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "तिकिझ्या:",
+      "romanized": "tikijhya",
+      "meaning": "lattice window, the most common type, usually on the second floor"
+    },
+    {
+      "term": "सँझ्या:",
+      "romanized": "sanjhya",
+      "meaning": "projecting bay window of three units, usually on the third floor"
+    },
+    {
+      "term": "गा:झ्या:",
+      "romanized": "gajhya",
+      "meaning": "projecting window under the roof"
+    },
+    {
+      "term": "पासुखा झ्या:",
+      "romanized": "pasukha jhya",
+      "meaning": "five-unit window symbolising the five Buddhas, found on monastery shrines"
+    },
+    {
+      "term": "लुँझ्याः",
+      "romanized": "lunjhya",
+      "meaning": "golden window, e.g. at Patan Durbar"
+    }
+  ],
+  "summary": "Elaborately carved wooden windows are the signature of Newar buildings. The tiki jhya is a fine lattice window that lets in light and air while hiding the people inside. Other types have their own Nepal Bhasa names, including the projecting sanjhya and the gilded lunjhya of Patan Durbar.",
+  "description": "In a traditional Newar house or palace, each floor has a different kind of window depending on how the room is used. The tiki jhya, a lattice window, is the most common type and is usually found on the second floor. Its fine wooden grid admits light and air but keeps the room private from people in the street. The sanjhya, the classic Newar bay window, projects from the centre of the façade, usually on the third floor, in three units with a lattice shutter that opens upward. The gajhya projects just below the roof, and the five-unit pasukha jhya, representing the five Buddhas, appears mostly on monastery shrines. Frames are densely carved: lintels, sills and jambs carry deities, mythical beings, dragons, peacocks and auspicious jars, and ritual parasols often crown the window. Patan Durbar has the gilded Lunjhya, or \"golden window\". Bhimsen temple on the square is known for three interconnected golden windows. Window design and carving reached their peak in the mid-18th century.",
+  "history": "Newar window carving reached its height in the mid-18th century. Chinese visitors from the 7th century onward praised the valley's ornate wooden windows, according to a later summary. Today Newar windows and bare-brick façades are returning to new buildings, encouraged by tourism and heritage awareness.",
+  "culturalSignificance": "The carved window is widely seen as a symbol of Newar culture and artistry.",
+  "religiousSignificance": "Deities and auspicious symbols carved on the frame protect and bless the house. The five-unit pasukha jhya represents the Pancha Buddha.",
+  "socialSignificance": null,
+  "traditions": [
+    "Different window types for different floors",
+    "Fixed iconographic rules for carved motifs"
+  ],
+  "geography": [
+    "Kathmandu Valley: Patan, Kathmandu, Bhaktapur"
+  ],
+  "period": "Peak in the mid-18th century",
+  "communities": [
+    "Newar woodcarvers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Desay Madu Jhya, \"the only window of its kind in the country\"."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Mhaykha Jhya, the peacock window."
+    },
+    {
+      "place": "Patan",
+      "note": "Lunjhya, the golden window at Patan Durbar."
+    }
+  ],
+  "practices": [
+    "Lattice carving",
+    "Placing window types by floor"
+  ],
+  "process": null,
+  "symbolism": [
+    "Peacocks and auspicious jars",
+    "Ritual parasols",
+    "Five Buddhas (pasukha jhya)"
+  ],
+  "events": [],
+  "facts": [
+    "The tiki jhya lets in light and air while hiding the interior from passers-by.",
+    "The sanjhya has three units with a lattice shutter that opens upward.",
+    "Traditional Newar houses are usually four storeys of brick."
+  ],
+  "audiences": {
+    "child": "A tiki jhya is a wooden window with tiny holes in a pattern, so you can peek out at the street but nobody can see you inside!",
+    "tourist": "Walk Patan's lanes and look up. Lattice tiki jhya on the second floor and projecting sanjhya on the third are common. At Patan Durbar Square, find the golden windows of the palace and Bhimsen temple.",
+    "advanced": "This classification follows the Wikipedia summary of Lehrman and Slusser. Terminology and spellings vary between sources."
+  },
+  "timeline": [
+    {
+      "date": "Mid-18th century",
+      "sortYear": 1750,
+      "label": "Peak of Newar window design and carving",
+      "sources": [
+        "src-arch-034"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "newar-wood-carving",
+      "relation": "carved by"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "relation": "part of"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "golden windows at"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "pasukha jhya on shrines of"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "revived through"
+    }
+  ],
+  "sources": [
+    "src-arch-034",
+    "src-arch-031",
+    "src-arch-001",
+    "src-arch-050"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "carved-window",
+    "palette": [
+      "#4a2e1f",
+      "#7a4b2a",
+      "#8b2e1f",
+      "#c9a227"
+    ],
+    "features": [
+      "Fine wooden lattice grid (tiki)",
+      "Carved lintel with deities and mythical beings",
+      "Carved sill and jambs with peacocks and jars",
+      "Set in a bare red-brick wall",
+      "Ritual parasol motif crowning the window"
+    ],
+    "caption": "Artistic reconstruction of a Newar lattice window"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does a tiki jhya let in while hiding the people inside?",
+      "options": [
+        "Light and air",
+        "Rain",
+        "Animals"
+      ],
+      "answer": 0,
+      "explain": "The lattice admits light and air but hides the interior from passers-by."
+    },
+    {
+      "q": "What is the gilded \"golden window\" at Patan Durbar called?",
+      "options": [
+        "Lunjhya",
+        "Gajhya",
+        "Hiti"
+      ],
+      "answer": 0,
+      "explain": "Lunjhya means golden window."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

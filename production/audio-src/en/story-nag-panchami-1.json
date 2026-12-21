@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-1",
+ "hash": "cb79a5f4fe81",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7980,
+ "text": "Legend says the Kathmandu Valley was once a lake full of serpents, until Manjushree cut the Chobhar ridge and the water drained away.",
+ "seconds": 8.25,
+ "charsPerSec": 16.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

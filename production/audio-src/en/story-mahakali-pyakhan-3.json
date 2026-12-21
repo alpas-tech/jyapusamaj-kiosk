@@ -1,0 +1,18 @@
+{
+ "id": "story-mahakali-pyakhan-3",
+ "hash": "2e82f5eca517",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7506,
+ "text": "Mahakali, Kumari and Mahalakshmi, with their attendants, plan their attack. One by one they fight the demons, and between the battles their attendants dance.",
+ "seconds": 11.175,
+ "charsPerSec": 14.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

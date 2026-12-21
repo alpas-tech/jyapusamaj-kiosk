@@ -1,0 +1,18 @@
+{
+ "id": "story-rice-cultivation-4",
+ "hash": "10127b80371f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7074,
+ "text": "From late June to early October the rice grows in flooded paddies. The water also keeps insects down, which will help the vegetables that follow.",
+ "seconds": 9.925,
+ "charsPerSec": 14.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

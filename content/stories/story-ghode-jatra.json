@@ -1,0 +1,42 @@
+{
+  "id": "story-ghode-jatra",
+  "entityId": "ghode-jatra",
+  "title": "Horses against the demon",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#6d4c41",
+    "#2e7d32",
+    "#c62828",
+    "#eceff1"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The demon of the meadow",
+      "narration": "The legend says a demon named Gurumapa lived in a tree on the Tundikhel meadow and preyed on the children of Kathmandu.",
+      "spoken": "The legend says a demon named Gurumapa lived in a tree on the Tundikhel meadow and preyed on the children of Kathmandu.",
+      "visual": "storyteller",
+      "audioId": "story-ghode-jatra-1",
+      "hash": "3b1aa8d58d1f"
+    },
+    {
+      "n": 2,
+      "heading": "Keeping him down",
+      "narration": "Even after he was driven away, people feared his spirit would return. So each year on the new moon of Chaitra, horses gallop over the ground to keep it down.",
+      "spoken": "Even after he was driven away, people feared his spirit would return. So each year on the new moon of Chaitra, horses gallop over the ground to keep it down.",
+      "visual": "procession",
+      "audioId": "story-ghode-jatra-2",
+      "hash": "078e78e865d6"
+    },
+    {
+      "n": 3,
+      "heading": "A state festival",
+      "narration": "Today the Nepal Army holds horse displays at Tundikhel in front of the head of state, while Newar families feast at home. In Lalitpur, a single horse is raced at Bal Kumari.",
+      "spoken": "Today the Nepal Army holds horse displays at Tundikhel in front of the head of state, while Newar families feast at home. In Lalitpur, a single horse is raced at Bal Kumari.",
+      "visual": "community-gathering",
+      "audioId": "story-ghode-jatra-3",
+      "hash": "134bd5a1fe82"
+    }
+  ]
+}

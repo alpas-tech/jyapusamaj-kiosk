@@ -1,0 +1,18 @@
+{
+ "id": "topic-rice-cultivation",
+ "hash": "f79cd6f329fc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7612,
+ "text": "The rice year in the Kathmandu Valley. For Newar farmers, the rice year is tied to festivals: water sources are cleaned at Sithi Nakha, Rato Machhindranath is honoured as the bringer of rain, seedlings are transplanted around Asar 15, and the flooded fields later give way to winter vegetables. Several major Newar festivals mark stages of the rice year, linking farming with worship of water, rain and fertility.",
+ "seconds": 26.675,
+ "charsPerSec": 15.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

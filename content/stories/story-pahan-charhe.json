@@ -1,0 +1,51 @@
+{
+  "id": "story-pahan-charhe",
+  "entityId": "pahan-charhe",
+  "title": "When the goddess sisters meet",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#c62828",
+    "#1565c0",
+    "#f9a825",
+    "#4e342e"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A hidden Shiva",
+      "narration": "On the fourteenth day of the dark fortnight of Chilla, families worship Luku Mahadyah, a form of Shiva kept in a pit, and feast with friends and guests.",
+      "spoken": "On the fourteenth day of the dark fortnight of Chilla, families worship Luku Mahadyah, a form of Shiva kept in a pit, and feast with friends and guests.",
+      "visual": "ritual-offering",
+      "audioId": "story-pahan-charhe-1",
+      "hash": "ec54b6cfad55"
+    },
+    {
+      "n": 2,
+      "heading": "Dancing all night",
+      "narration": "At Nyata in Kathmandu, masked dancers of the goddess Ajima perform through the night.",
+      "spoken": "At Nyata in Kathmandu, masked dancers of the goddess Ajima perform through the night.",
+      "visual": "masked-dance",
+      "audioId": "story-pahan-charhe-2",
+      "hash": "f5e9f0916dc1"
+    },
+    {
+      "n": 3,
+      "heading": "Torches at Tundikhel",
+      "narration": "On the second day, the palanquins of the mother goddesses gather at Tundikhel late at night, and their followers exchange flaming torches.",
+      "spoken": "On the second day, the palanquins of the mother goddesses gather at Tundikhel late at night, and their followers exchange flaming torches.",
+      "visual": "procession",
+      "audioId": "story-pahan-charhe-3",
+      "hash": "3e12f2bbdb64"
+    },
+    {
+      "n": 4,
+      "heading": "The sisters at Asan",
+      "narration": "On the third day, three sister goddesses meet in the old market square of Asan while people throw rice breads from the rooftops.",
+      "spoken": "On the third day, three sister goddesses meet in the old market square of Asan while people throw rice breads from the rooftops.",
+      "visual": "community-gathering",
+      "audioId": "story-pahan-charhe-4",
+      "hash": "1d341f228d3c"
+    }
+  ]
+}

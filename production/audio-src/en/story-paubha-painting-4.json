@@ -1,0 +1,18 @@
+{
+ "id": "story-paubha-painting-4",
+ "hash": "d72f3f675320",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7071,
+ "text": "At the very end the deity's eyes are painted in a ritual called mikha chayekegu. Now the painting can be worshipped.",
+ "seconds": 7.15,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

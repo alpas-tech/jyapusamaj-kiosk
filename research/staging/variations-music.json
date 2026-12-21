@@ -1,0 +1,213 @@
+[
+  {
+    "entityId": "dhime",
+    "topic": "Dhime types, symbolism and teaching by city",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Two types (mū and yalepvaḥ dhimay); right head identified with Nasa Dyah; teaching every 12 years in summer; pole acrobatics in northern quarters.",
+        "sources": [
+          "src-music-009"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Heads linked to tāṇḍava and lāsya aspects of Shiva's dance; liberal teaching not tied to ritual calendar; stick called tāḥkutsa; kṣamā pūjā optional.",
+        "sources": [
+          "src-music-009"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Left head called haima, associated with Haimādyaḥ.",
+        "sources": [
+          "src-music-001",
+          "src-music-009"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "dhime-baja-groups",
+    "topic": "Idiophones used with dhime",
+    "variants": [
+      {
+        "place": "Kathmandu upper quarters",
+        "practice": "kẽpuī discs",
+        "sources": [
+          "src-music-009"
+        ]
+      },
+      {
+        "place": "Kathmandu lower quarters, Patan, Bhaktapur",
+        "practice": "ghau plates (higher pitched)",
+        "sources": [
+          "src-music-009"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-music-tradition",
+    "topic": "Signature instrument by city",
+    "variants": [
+      {
+        "place": "Bhaktapur",
+        "practice": "Pashchima drum renowned",
+        "sources": [
+          "src-music-009"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Dapha khin appreciated above all",
+        "sources": [
+          "src-music-009"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Dhimay acrobatics (dhunyā)",
+        "sources": [
+          "src-music-009"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "monsoon-music-rest",
+    "topic": "End of instrument rest",
+    "variants": [
+      {
+        "place": "Kathmandu Valley generally",
+        "practice": "Rest from Sithi Nakha until Gathemangal (Gathamuga).",
+        "sources": [
+          "src-music-014"
+        ]
+      },
+      {
+        "place": "Lalitpur",
+        "practice": "Depends on Rato Machhindranath chariot: stops if deity reaches Bungamati before Gathemangal, otherwise played only for the festival.",
+        "sources": [
+          "src-music-014"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kartik-nach",
+    "topic": "Founding details and duration",
+    "variants": [
+      {
+        "place": "Wikipedia",
+        "practice": "Began as two-day show; Srinivas Malla added 7 days, Yog Narendra Malla 15.",
+        "sources": [
+          "src-music-003"
+        ]
+      },
+      {
+        "place": "Nepali Times",
+        "practice": "Originally five days; grandson Yog Narendra Malla extended to a month.",
+        "sources": [
+          "src-music-006"
+        ]
+      },
+      {
+        "place": "OnlineKhabar",
+        "practice": "Began with eight days; Srinivasa added seven; Yog Narendra added Ushaharan (5 days) and Madhavanal (7 days).",
+        "sources": [
+          "src-music-005"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "lakhe-dance",
+    "topic": "Lakhe traditions by place",
+    "variants": [
+      {
+        "place": "Kathmandu (Majipa)",
+        "practice": "Indra Jatra; Jyapu once cared for the mask, later the Ranjitkar clan.",
+        "sources": [
+          "src-music-004",
+          "src-music-030"
+        ]
+      },
+      {
+        "place": "Patan (Mi Pwa)",
+        "practice": "Fire-blowing protective ritual at Gathemangal, Saugal to Mangal Bazar, with Teenpakucha.",
+        "sources": [
+          "src-music-023"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "gunla-bajan",
+    "topic": "Gunla processional music",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Dawn processions around Swayambhu by locality/caste khalas.",
+        "sources": [
+          "src-music-011"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Shakya artisans and Saymi oil-pressers have distinct instruments, repertoire and routes.",
+        "sources": [
+          "src-music-008"
+        ]
+      },
+      {
+        "place": "Lubhu (Lalitpur)",
+        "practice": "Lubhoo Dhaa Khala, formerly Shrestha men only, now mixed.",
+        "sources": [
+          "src-music-037"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "asta-matrika-dance-patan",
+    "topic": "Lists of deities",
+    "variants": [
+      {
+        "place": "Kathmandu Post 2024",
+        "practice": "Brahmani, Mahesvari, Bal Kumari, Vaishnavi, Varahi, Indrayani, Mahakali, Mahalaxmi plus Bhairav, Simhini, Byangrini, Ganesh, Kumar.",
+        "sources": [
+          "src-music-028"
+        ]
+      },
+      {
+        "place": "Himalayan Times 2016 / Wikipedia",
+        "practice": "Kumari, Indirayeni, Bhramayani, Maheswor, Barahi, Ganesh, Chamunda, Mahalaxmi (and originally Bhairav, Kumar, Simhini, Vhyagrihi, Vaishnavi).",
+        "sources": [
+          "src-music-027",
+          "src-music-026"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "mahakali-pyakhan",
+    "topic": "Origin account",
+    "variants": [
+      {
+        "place": "IGNCA",
+        "practice": "Royal dream; Jayasthiti Malla created Durga Saptashati dramas; temples since 13th century.",
+        "sources": [
+          "src-music-033"
+        ]
+      },
+      {
+        "place": "Himalayan Times",
+        "practice": "Groups invited to Indra Jatra by kings to add fun; an unofficial dance.",
+        "sources": [
+          "src-music-032"
+        ]
+      }
+    ]
+  }
+]

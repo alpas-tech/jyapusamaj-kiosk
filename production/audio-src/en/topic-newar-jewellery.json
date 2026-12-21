@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-jewellery",
+ "hash": "619693e115be",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7546,
+ "text": "Newa traditional jewellery. Newa jewellery is a rich family of gold, silver and coral ornaments for the head, ears, neck, hands and feet, many tied to life-cycle rites. Newa jewellers were once renowned across the Himalaya for repoussé, filigree and stone setting. Ornaments mark life stages and occasions: tikmaa and pyaakhan angu at Ihi and Bahra, lunswan and tayo for brides, tuki after the Janku old-age rite.",
+ "seconds": 27.05,
+ "charsPerSec": 15.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

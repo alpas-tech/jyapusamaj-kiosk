@@ -1,0 +1,156 @@
+{
+  "id": "newar-pottery",
+  "category": "craftsmanship",
+  "subcategory": "ceramics",
+  "title": {
+    "en": "Newar Pottery",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Prajapati pottery",
+    "Thimi pottery"
+  ],
+  "nepalBhasa": [],
+  "summary": "Newar pottery is the hereditary craft of the Prajapati community, most famously in Thimi and Bhaktapur. Potters dig clay from beneath the rice fields, knead it with their feet, throw it on a heavy hand-spun wheel and fire it in open straw-and-ash kilns. The craft is declining as materials grow scarce.",
+  "description": "Pottery in the Kathmandu Valley is the hereditary trade of the Newar Prajapati community. Potters dig red terracotta clay from under the topsoil of rice fields; in Bhaktapur they also use local black clay (kalo mato). They knead the clay with their feet, then throw it on a heavy wheel spun by hand with a pole. In Thimi these wheels are often made from old tyres filled with concrete and weigh over 300 kg. Large pots are built from clay coils and beaten smooth with a paddle. The pots dry in the sun, then are stacked in the open, covered with straw and ash, and smoke-fired in kilns built and taken down every few days. Products include water and storage vessels, such as large pots for brewing, as well as tableware and decorative pieces. Glazing was introduced in 1980. Work is divided by task: men traditionally handled the heavy jobs, and women helped with shaping and colouring. Since the Covid lockdowns, more women have taken up throwing as well.",
+  "history": "The craft has been handed down through Prajapati families for as long as anyone remembers. American potter Jim Danish introduced glazing in Thimi in 1980, a ceramics project began in 1984, and Thimi Ceramics was founded in 1985. Numbers have fallen. In 2002, only about 2,000 of some 8,000 Prajapatis around Thimi still worked as potters, and in 2025 artisans warned that scarce materials could end the craft within a few years.",
+  "culturalSignificance": "Clay vessels have traditionally been part of everyday and ritual life in Newar towns, and Bhaktapur's Pottery Square is a heritage attraction.",
+  "religiousSignificance": null,
+  "socialSignificance": "For families, pottery is a livelihood and an identity passed down the generations.",
+  "traditions": [
+    "Hereditary transmission within Prajapati families"
+  ],
+  "geography": [
+    "Thimi (Madhyapur)",
+    "Bhaktapur Pottery Square",
+    "Kathmandu Valley"
+  ],
+  "period": "Traditional; documented in modern reporting",
+  "communities": [
+    "Prajapati"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Thimi and Bhaktapur",
+      "note": "The main pottery centres. The sources reviewed give no Lalitpur-specific pottery tradition."
+    }
+  ],
+  "practices": [
+    "Foot-kneading of clay",
+    "Wheel throwing",
+    "Open smoke-firing"
+  ],
+  "process": [
+    {
+      "step": "Dig the clay",
+      "detail": "Red terracotta clay is dug from under the topsoil of rice fields; black clay is also used in Bhaktapur."
+    },
+    {
+      "step": "Knead",
+      "detail": "Potters knead the clay with their feet."
+    },
+    {
+      "step": "Throw or coil",
+      "detail": "Pots are thrown on a heavy wheel spun with a pole, or large pots are built from coils and beaten smooth with a paddle."
+    },
+    {
+      "step": "Dry",
+      "detail": "The pots are dried in the sun."
+    },
+    {
+      "step": "Fire",
+      "detail": "Pots are stacked in the open, covered with straw and ash and smoke-fired in a temporary kiln."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Thimi wheels made from concrete-filled tyres can weigh over 300 kg.",
+    "Glazing was introduced in Thimi in 1980.",
+    "Temporary communal kilns were built and taken down every four days, according to a 2002 report."
+  ],
+  "audiences": {
+    "child": "Potters squish the clay with their feet like dough, spin it on a giant heavy wheel, and bake the pots under a big pile of straw!",
+    "tourist": "Visit Bhaktapur's Pottery Square or Thimi to watch potters throwing and firing; many sell small pieces. This craft is centred in Bhaktapur and Thimi rather than Patan.",
+    "advanced": "Sources disagree on caste terms. Some name the potters as Prajapati, others as Kumal or Kumale. Present usage should be confirmed with the community."
+  },
+  "timeline": [
+    {
+      "date": "1980 CE",
+      "sortYear": 1980,
+      "label": "Glazing introduced in Thimi",
+      "sources": [
+        "src-arch-047"
+      ]
+    },
+    {
+      "date": "1985 CE",
+      "sortYear": 1985,
+      "label": "Thimi Ceramics founded",
+      "sources": [
+        "src-arch-047"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "newar-people",
+      "relation": "craft of"
+    },
+    {
+      "id": "newar-caste-structure",
+      "relation": "hereditary occupation within"
+    },
+    {
+      "id": "thwon",
+      "relation": "clay vessels used for"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "clay moulds also used in"
+    }
+  ],
+  "sources": [
+    "src-arch-047",
+    "src-arch-048"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pottery",
+    "palette": [
+      "#a0522d",
+      "#6b3e26",
+      "#d2a679",
+      "#2f2f2f"
+    ],
+    "features": [
+      "Heavy wheel spun with a pole",
+      "Red terracotta water pots",
+      "Pots drying in the sun",
+      "Open kiln covered in straw and ash"
+    ],
+    "caption": "Artistic reconstruction of Newar pottery making"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How do Thimi potters knead their clay?",
+      "options": [
+        "With their feet",
+        "With a machine",
+        "With sticks"
+      ],
+      "answer": 0,
+      "explain": "Potters knead the clay with their feet."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

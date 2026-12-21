@@ -1,0 +1,18 @@
+{
+ "id": "story-theravada-revival-4",
+ "hash": "623581dc8a63",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7304,
+ "text": "After a goodwill mission from Sri Lanka spoke up for them, the monks returned in 1946. When Rana rule ended in 1951, they could teach freely, and monasteries grew in Kathmandu and Patan.",
+ "seconds": 13.75,
+ "charsPerSec": 13.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

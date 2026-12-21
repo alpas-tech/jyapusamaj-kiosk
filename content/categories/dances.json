@@ -1,0 +1,15 @@
+{
+  "id": "dances",
+  "order": 12,
+  "title": {
+    "en": "Dances",
+    "ne": "नृत्य",
+    "new": null
+  },
+  "blurb": "Masked dances and sacred dance traditions.",
+  "icon": "masked-dance",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

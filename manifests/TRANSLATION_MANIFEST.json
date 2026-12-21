@@ -1,0 +1,2273 @@
+{
+  "policy": "English is the reviewed source language. Nepali UI strings and category labels are drafts pending native review. Entity titles in Nepali / Nepal Bhasa appear only where found in sources. Body text is not machine-translated: no translation is published without fluent-speaker review.",
+  "languages": {
+    "en": "complete",
+    "ne": "ui-draft + sourced titles",
+    "new": "sourced titles and terminology only"
+  },
+  "ui": {
+    "keys": 83,
+    "neCoverage": 1,
+    "neStatus": "draft-needs-review"
+  },
+  "categories": [
+    {
+      "id": "history",
+      "ne": "इतिहास",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-community",
+      "ne": "ज्यापु समुदाय",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "community-institutions",
+      "ne": "सामुदायिक संस्था",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "festivals",
+      "ne": "चाडपर्व र जात्रा",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "food",
+      "ne": "खाना र भोज",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "clothing",
+      "ne": "पहिरन र गहना",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "architecture",
+      "ne": "वास्तुकला",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "heritage-sites",
+      "ne": "सम्पदा स्थल",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "arts",
+      "ne": "कला",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "craftsmanship",
+      "ne": "शिल्पकला",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "music",
+      "ne": "सङ्गीत",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "instruments",
+      "ne": "बाजा",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "dances",
+      "ne": "नृत्य",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rituals",
+      "ne": "संस्कार",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "spirituality",
+      "ne": "आध्यात्मिकता",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "language",
+      "ne": "भाषा",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "scripts",
+      "ne": "लिपि",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "agriculture",
+      "ne": "कृषि",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "folklore",
+      "ne": "लोककथा",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "cultural-preservation",
+      "ne": "सांस्कृतिक संरक्षण",
+      "status": {
+        "ne": "draft-needs-review",
+        "new": "not-started"
+      }
+    }
+  ],
+  "entities": {
+    "total": 197,
+    "withNeTitle": 44,
+    "withNewTitle": 47,
+    "withTerms": 151
+  },
+  "missing": [
+    "jyapu-agriculture",
+    "rice-cultivation",
+    "rice-planting-rituals",
+    "ropain-transplanting",
+    "bahal-courtyard",
+    "chaitya",
+    "newar-pagoda-architecture",
+    "newar-mask-making",
+    "newar-mural-painting",
+    "ihi-attire",
+    "janku-attire",
+    "jyapu-attire-female",
+    "kalli-anklets",
+    "kumari-attire",
+    "newar-bridal-attire",
+    "newar-jewellery",
+    "tayo-necklace",
+    "jyapu-museum-lalitpur",
+    "kuber-singh",
+    "lost-wax-metal-casting",
+    "newar-handloom-weaving",
+    "newar-pottery",
+    "newar-wood-carving",
+    "repousse-metalwork",
+    "stone-carving",
+    "guthi-bill-movement-2019",
+    "jyapu-identity-movement",
+    "khokana-fast-track",
+    "nepal-bhasa-revival",
+    "newar-heritage-preservation",
+    "saptapatal-pond",
+    "asta-matrika-dance-patan",
+    "devi-pyakhan",
+    "dyo-pyakhan-bode",
+    "halchowk-bhairab-dance",
+    "mahakali-pyakhan",
+    "navadurga-dance",
+    "bhoto-jatra",
+    "buddha-jayanti",
+    "gathamuga-charhe",
+    "holi-in-newar-tradition",
+    "krishna-janmashtami-patan",
+    "kumbheshwar-janai-purnima-mela",
+    "mataya",
+    "mohani-dashain",
+    "nag-panchami",
+    "pancha-dan",
+    "samyak-mahadan",
+    "sithi-nakha",
+    "yenya-indra-jatra",
+    "newar-seasonal-folk-songs",
+    "rato-machhindranath-legend",
+    "alu-tama",
+    "beaten-rice-baji",
+    "dhau-baji",
+    "ghya-chaku",
+    "gwaramari",
+    "lapte-leaf-plate",
+    "newar-buffalo-dishes",
+    "newari-bhoj",
+    "paun-kwa",
+    "takha",
+    "yomari",
+    "khokana",
+    "mahabouddha-temple",
+    "manga-hiti",
+    "mul-chowk",
+    "nag-bahal",
+    "rato-machhindranath-temple",
+    "sundari-chowk",
+    "uku-bahal",
+    "2015-earthquake-and-recovery",
+    "ashoka-stupas-of-patan",
+    "guthi-bill-2019",
+    "licchavi-period",
+    "malla-period",
+    "newar-caste-structure",
+    "rana-period",
+    "shah-unification",
+    "siddhi-narasimha-malla",
+    "srinivasa-malla",
+    "khin",
+    "pashchima",
+    "ponga",
+    "ta",
+    "jyapu-day",
+    "jyapu-livelihoods-today",
+    "nepal-bhasa-basic-vocabulary",
+    "nepal-sambat-calendar",
+    "newar-literature",
+    "dhime-baja-groups",
+    "gunla-bajan",
+    "monsoon-music-rest",
+    "nasa-dyah-music-guild",
+    "bare-chuyegu",
+    "digu-dyah",
+    "janku-ceremony",
+    "kayta-puja",
+    "macha-janko",
+    "newar-death-rites",
+    "newar-wedding",
+    "bhujimol-script",
+    "nepal-scripts-revival",
+    "prachalit-script",
+    "agam-dyah",
+    "bhairav-worship",
+    "chwasa",
+    "dyah-chhen",
+    "ganesh-worship",
+    "hindu-buddhist-syncretism",
+    "kumbheshwar-shiva",
+    "nasa-dyah",
+    "newar-buddhism",
+    "rato-machhindranath-bunga-dyah",
+    "shakya-community",
+    "taleju",
+    "theravada-revival",
+    "vajracharya-priests"
+  ],
+  "perEntity": [
+    {
+      "id": "jyapu-agriculture",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "patan-rajkulo",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rice-cultivation",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rice-planting-rituals",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ropain-transplanting",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bahal-courtyard",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "chaitya",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "hiti-water-system",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "pati-rest-house",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "tiki-jhya-window",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "araniko",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-mask-making",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-mural-painting",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "paubha-painting",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "bhadgaule-topi",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ga-shawl",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "haku-patasi",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "ihi-attire",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "janku-attire",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-attire-female",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-attire-male",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "kalli-anklets",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kumari-attire",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-bridal-attire",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-jewellery",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 8,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "tayo-necklace",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "guthi-system",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 5,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "jyapu-museum-lalitpur",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-samaj-lalitpur",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "kuber-singh",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-handloom-weaving",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-pottery",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-wood-carving",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "repousse-metalwork",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "stone-carving",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "guthi-bill-movement-2019",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "khokana-fast-track",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "saptapatal-pond",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "charya-nritya",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "devi-pyakhan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "dyo-pyakhan-bode",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "halchowk-bhairab-dance",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kartik-nach",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "kumha-pyakhan",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "lakhe-dance",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "navadurga-dance",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "pulukisi",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "bhoto-jatra",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bisket-jatra",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "buddha-jayanti",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "gathamuga-charhe",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ghode-jatra",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "gunla",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "holi-in-newar-tradition",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "mataya",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "mha-puja",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "mohani-dashain",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 7,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nag-panchami",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "pahan-charhe",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "pancha-dan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 4,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "sakimila-punhi",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "samyak-mahadan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "seto-machhindranath-jatra",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "sikali-jatra",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "sithi-nakha",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "swanti-tihar",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 8,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "yomari-punhi",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 4,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "gurumapa-legend",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "kumari-legend",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "lakhe-legend",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "lalitpur-name-legend",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "aila",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "alu-tama",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bara-wo",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "beaten-rice-baji",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "chatamari",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "choila",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "dhau-baji",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ghya-chaku",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "gwaramari",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "juju-dhau",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "kachila",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "kwati",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "lakhamari",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "lapte-leaf-plate",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-buffalo-dishes",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 7,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newari-bhoj",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "paun-kwa",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "samay-baji",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 6,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "sapu-mhicha",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "swan-puka",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "takha",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "thwon",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "yomari",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bungamati",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 5,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "khokana",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kirtipur",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "krishna-mandir",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "mahabouddha-temple",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "manga-hiti",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "mul-chowk",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nag-bahal",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "patan-durbar-square",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "sundari-chowk",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "uku-bahal",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "guthi-bill-2019",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "history-of-lalitpur",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kathmandu-valley",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "lalitpur-city",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "licchavi-period",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "malla-period",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nepal-sambat-era",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-caste-structure",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-people",
+      "titleNe": true,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "title-only",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "rana-period",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "shah-unification",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "srinivasa-malla",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bansuri",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bhusya",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "dha",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "dhime",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 5,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "jhyali",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "khin",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "mwali",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "naykhin",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "pashchima",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ponga",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ta",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "harisiddhi",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-community",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "jyapu-day",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "jyapu-livelihoods-today",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "thecho-village",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 24,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nepal-bhasa",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 14,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-literature",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "dapha-bhajan",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 7,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "dhime-baja-groups",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "gunla-bajan",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "gyanmala-bhajan",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "monsoon-music-rest",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-music-tradition",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bahra-chuyegu",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "bare-chuyegu",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "digu-dyah",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "janku-ceremony",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kayta-puja",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "macha-janko",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-death-rites",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-wedding",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 6,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "bhujimol-script",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "prachalit-script",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ranjana-script",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "agam-dyah",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "titleNe": false,
+      "titleNew": true,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "title-only"
+      }
+    },
+    {
+      "id": "bhairav-worship",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "chwasa",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "dyah-chhen",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "ganesh-worship",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kumari-of-patan",
+      "titleNe": true,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "title-only",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "nasa-dyah",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 3,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "newar-buddhism",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 4,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 2,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "shakya-community",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "taleju",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "theravada-revival",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 0,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    },
+    {
+      "id": "vajracharya-priests",
+      "titleNe": false,
+      "titleNew": false,
+      "terms": 1,
+      "status": {
+        "ne": "not-started",
+        "new": "not-started"
+      }
+    }
+  ]
+}

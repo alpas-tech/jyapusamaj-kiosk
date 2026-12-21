@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-wedding-2",
+ "hash": "e24f6da6d611",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7488,
+ "text": "The engagement is sealed with betel nuts. In Jyapu families, twelve nuts are given to the bride’s father, who keeps ten and gives two back.",
+ "seconds": 9.375,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

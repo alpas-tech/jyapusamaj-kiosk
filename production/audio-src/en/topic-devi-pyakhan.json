@@ -1,0 +1,18 @@
+{
+ "id": "topic-devi-pyakhan",
+ "hash": "5958e1e56244",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7265,
+ "text": "Devi Pyakhan. Devi Pyakhan is the masked goddess dance of Kilagal in Kathmandu, one of the official dances of Indra Jatra. Dancers in metal masks perform at five sites as the Kumari's chariot passes, and in it the demon escapes rather than being killed. One of the official dances of Kathmandu's Indra Jatra and distinct from the others in attire and performance.",
+ "seconds": 24.925,
+ "charsPerSec": 14.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

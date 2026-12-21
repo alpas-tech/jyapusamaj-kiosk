@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-heritage-preservation-1",
+ "hash": "2f46f8882376",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7903,
+ "text": "From 2006, conservators spent ten years restoring Sundari Chowk in Patan's palace, strengthening its walls while keeping its traditional look.",
+ "seconds": 11.55,
+ "charsPerSec": 12.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

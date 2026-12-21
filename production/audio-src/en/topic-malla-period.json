@@ -1,0 +1,18 @@
+{
+ "id": "topic-malla-period",
+ "hash": "6a995aca3de4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7411,
+ "text": "The Malla Period. The Malla kings ruled the Kathmandu Valley from about 1200 until 1769. After 1482 the valley split into the rival kingdoms of Kathmandu, Lalitpur and Bhaktapur, whose competition produced the palace squares, temples and festivals that define Newar culture. Most of the valley's famous monuments, including Patan Durbar Square and Krishna Mandir, date from the Malla period, as do many festivals and dance-dramas still performed today.",
+ "seconds": 29.5,
+ "charsPerSec": 15.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

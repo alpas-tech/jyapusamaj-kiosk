@@ -1,0 +1,17 @@
+{
+ "id": "topic-mha-puja",
+ "hash": "d8b6f1c21c0e",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7931,
+ "text": "म्हः पूजा। म्हः पूजा नेपाल संवत कथंया न्हू दँया न्हापांगु दिं कछलाथ्व पारू (कार्तिक शुक्लपक्ष प्रतिपदा) कुन्हु नेवाःतय्सँ हनिगु छगू नखः खः ।",
+ "seconds": 11.728,
+ "charsPerSec": 11.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

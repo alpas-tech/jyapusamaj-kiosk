@@ -1,0 +1,17 @@
+{
+ "id": "topic-gwaramari",
+ "hash": "8c5d7fe0bec4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7728,
+ "text": "ग्वारामरि। ग्वारामरि, गोलो रोटी, सानो, फुलेको, तेलमा तारिएको पिठोको डल्लो हो, जुन बाहिर कुरकुरे र भित्र नरम हुन्छ। यो पाटन र काठमाडौँको बिहानको खाना हो, तातै दूध चियासँग खाइन्छ, र चाँडै बिक्छ।",
+ "seconds": 14.72,
+ "charsPerSec": 13.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

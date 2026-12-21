@@ -1,0 +1,17 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "d6b2d4641123",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7977,
+ "text": "उपत्यकामा मनसुन भित्रिएपछि ब्याडमा हुर्केका धानका बेर्ना तयार हुन्छन्। अब तिनलाई छिटोभन्दा छिटो पानी जमेका खेतमा सार्नुपर्छ।",
+ "seconds": 10.16,
+ "charsPerSec": 12.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

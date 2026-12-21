@@ -1,0 +1,220 @@
+{
+  "id": "newar-handloom-weaving",
+  "category": "craftsmanship",
+  "subcategory": "textiles",
+  "title": {
+    "en": "Newa handloom weaving and dyeing",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newar textile weaving",
+    "Household handloom weaving"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "ka wayekegu",
+      "meaning": "thread making, performed by Jyapu girls at Ihi"
+    },
+    {
+      "term": null,
+      "romanized": "phosi",
+      "meaning": "copper vessel used to boil black dye"
+    }
+  ],
+  "summary": "Weaving was once a major household industry of the Kathmandu Valley. Many Newa homes had hand looms, Jyapu families wove their own black patasi, and Chhipa (Ranjitkar) dyers coloured the cloth.",
+  "description": "Weaving was a major industry in the Kathmandu Valley, and many Newa households owned hand looms to make cloth for their own use and for sale. A spinning wheel and a seed separator were once required gifts for a bride, and women warping yarn in the streets was a common sight. Finished cloth was sent to the Chhipa caste of dyers, now known as Ranjit or Ranjitkar. In Lalitpur, Jyapu men and women wove the haku patasi on hand-operated looms in their leisure hours, while Ranjitkars were known for dyeing thread black; farmers also dyed yarn at home with boiled kafal bark. The link between girls and cloth begins early: among Kathmandu Jyapus, a girl performs thread making on the first day of her Ihi rite so that she can make garments later in life. Household weaving continued until about the 1960s, and traditional dyes have since given way to potash, papado root and copper sulphate.",
+  "history": "In 1836 A. Campbell published notes on cotton spinning and weaving in Nepal; home weaving in the valley continued until the 1960s.",
+  "culturalSignificance": "Handloom cloth such as the haku patasi carries village and community identity.",
+  "religiousSignificance": null,
+  "socialSignificance": "Spinning and weaving tools were part of a bride's dowry, and thread making is part of the Jyapu Ihi rite.",
+  "traditions": [
+    "Spinning wheel as a bridal gift",
+    "Ka wayekegu thread making at Ihi (Jyapu)"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)"
+  ],
+  "period": "Documented from the early 19th century until the 1960s as a household industry",
+  "communities": [
+    "Jyapu (Maharjan) community",
+    "Chhipa / Ranjitkar dyers",
+    "Newa households"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur",
+      "note": "Jyapu weavers and Ranjitkar dyers made the black patasi locally (Global InCH)."
+    }
+  ],
+  "practices": [
+    "Hand-operated looms in the home",
+    "Warping yarn in the street",
+    "Dyeing by specialist Ranjitkars or at home"
+  ],
+  "process": [
+    {
+      "step": "Spin",
+      "detail": "Cotton was spun at home; a spinning wheel was a customary bridal gift."
+    },
+    {
+      "step": "Warp",
+      "detail": "Women laid out the warp threads, often in the street."
+    },
+    {
+      "step": "Dye",
+      "detail": "Yarn or cloth was dyed by Chhipa (Ranjitkar) dyers, or black-dyed at home with boiled kafal bark in a copper phosi."
+    },
+    {
+      "step": "Weave",
+      "detail": "Cloth such as the haku patasi was woven on hand-operated looms in spare hours."
+    }
+  ],
+  "symbolism": [
+    "Self-sufficiency and skill passed between generations"
+  ],
+  "events": [
+    "ihi-bel-bibaha"
+  ],
+  "facts": [
+    "A spinning wheel and seed separator were once required bridal gifts.",
+    "The Chhipa dyer caste is today known as Ranjit or Ranjitkar.",
+    "Household weaving in the Kathmandu Valley continued until about the 1960s."
+  ],
+  "audiences": {
+    "child": "Long ago, many Newa homes had a loom. Families spun cotton, dyed it black with tree bark and wove their own saris.",
+    "tourist": "Household looms are now rare, but the handwoven look of the haku patasi can still be seen at Newa festivals, and young designers are reusing the fabric.",
+    "advanced": "Wikipedia's account draws on Campbell (1836) and Chattopadhyay (1923); Global InCH supplies Lalitpur-specific dye chemistry. No source consulted documents current active looms in Lalitpur villages."
+  },
+  "timeline": [
+    {
+      "date": "1836 CE",
+      "sortYear": 1836,
+      "label": "A. Campbell publishes notes on cotton spinning and weaving in Nepal",
+      "sources": [
+        "src-cloth-001"
+      ]
+    },
+    {
+      "date": "c. 1960s",
+      "sortYear": 1965,
+      "label": "Household weaving in the valley declines",
+      "sources": [
+        "src-cloth-001"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "haku-patasi",
+      "relation": "produces"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "practised by"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "thread making at"
+    },
+    {
+      "id": "ga-shawl",
+      "relation": "produces"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "practised in"
+    },
+    {
+      "id": "newar-caste-structure",
+      "relation": "dyer caste"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-002",
+    "src-cloth-003",
+    "src-cloth-009"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "textile",
+    "palette": [
+      "#1c1a1a",
+      "#b3202a",
+      "#2f3e7a",
+      "#c8a77a"
+    ],
+    "features": [
+      "Hand-operated wooden loom",
+      "Black warp with red border threads",
+      "Copper dye vessel (phosi)",
+      "Spinning wheel"
+    ],
+    "caption": "Household weaving in a Newa home. Artistic reconstruction."
+  },
+  "story": {
+    "title": "A loom in every home",
+    "scenes": [
+      {
+        "heading": "A gift for the bride",
+        "narration": "In old Newa families, a bride received a spinning wheel and a seed separator. Making cloth was part of running a home.",
+        "visual": "textile"
+      },
+      {
+        "heading": "Threads in the street",
+        "narration": "Women stretched long warp threads along the street, a common sight in valley towns until the middle of the twentieth century.",
+        "visual": "textile"
+      },
+      {
+        "heading": "The dyers",
+        "narration": "Finished cloth went to the Chhipa dyers, now called Ranjitkar. In Lalitpur, farmers also dyed yarn black at home with boiled kafal bark.",
+        "visual": "textile"
+      },
+      {
+        "heading": "Weaving the patasi",
+        "narration": "In their spare hours, Jyapu men and women sat at hand looms and wove the black sari with its red border.",
+        "visual": "textile"
+      },
+      {
+        "heading": "A fading sound",
+        "narration": "Home weaving continued until about the 1960s. Today factory cloth is common, but the patterns of the patasi still carry the memory of the looms.",
+        "visual": "textile"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What was a customary gift for a Newa bride?",
+      "options": [
+        "A spinning wheel",
+        "A bicycle",
+        "A drum",
+        "A clay lamp"
+      ],
+      "answer": 0,
+      "explain": "A spinning wheel and seed separator were once required bridal gifts."
+    },
+    {
+      "q": "What is the Chhipa dyer caste known as today?",
+      "options": [
+        "Shakya",
+        "Ranjitkar",
+        "Maharjan",
+        "Bajracharya"
+      ],
+      "answer": 1,
+      "explain": "The Chhipa are now known as Ranjit or Ranjitkar."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

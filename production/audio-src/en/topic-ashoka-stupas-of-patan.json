@@ -1,0 +1,18 @@
+{
+ "id": "topic-ashoka-stupas-of-patan",
+ "hash": "c975a52cd1a6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7867,
+ "text": "The Four Ashoka Stupas of Patan. Four ancient earthen mound stupas stand around the edges of old Patan: Lagan in the south, Pucho at Pulchowk in the west, Teta in the east and Ibahi or Yampi in the north. Tradition credits Emperor Ashoka, but historians are cautious about their date. The stupas are among the oldest monuments in the Kathmandu Valley and anchor Patan's identity as an ancient Buddhist city.",
+ "seconds": 26.2,
+ "charsPerSec": 15.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,127 @@
+{
+  "id": "charya-nritya",
+  "category": "dances",
+  "subcategory": "Buddhist ritual dance",
+  "title": {
+    "en": "Charya Nritya (Charya dance)",
+    "ne": "चर्या नृत्य",
+    "new": null
+  },
+  "altNames": [
+    "Charya dance",
+    "Charya Nritya",
+    "Cārya nṛtya"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Charya Giti",
+      "meaning": "Devotional songs that accompany the dance"
+    }
+  ],
+  "summary": "Charya Nritya is the meditative ritual dance of Newar Vajrayana Buddhism, traditionally performed by Vajracharya and Shakya priests, in which the dancer embodies a deity such as Manjushri, Avalokiteshvara or Vajrayogini, accompanied by Charya Giti songs.",
+  "description": "In Charya dance the performer does not simply portray a deity but aims to become its vessel, in the Vajrayana practice known as deity yoga. Poses are inspired by Buddhist images and are held for different lengths of time; each style reflects the deity's appearance, ornaments and inner qualities, and dancers wear elaborate costumes and six kinds of ornaments. The Charya Giti songs that accompany it praise and describe the deity and are accompanied by small ta cymbals and the hourglass damaru drum. Dances include the slow-moving Manjushri, which tells how Manjushri created the Kathmandu Valley, the fast and fierce Bhairav, and the gentle, steady Lokeshvara. Lessons begin with a prayer and with worship of a dharmadhatu mandala drawn by the students. Today Charya exists in two forms: a sacred form performed in esoteric shrines, which is not described here, and a form presented in public.",
+  "history": "Charya is linked by practitioners to the Buddhist Mahasiddhas of roughly the 8th to 10th centuries, and is said to have begun as sung philosophy (Charya geet) before gestures and dance were added. The lineage has been kept mainly by Newar Vajracharya priests, often within families, and was performed in secret. It was nearly lost when young people turned away in the 1960s; in recent decades teachers have trained students from outside the Vajracharya community, and it is taught at Padma Kanya Multiple Campus and elsewhere.",
+  "culturalSignificance": "One of the most refined classical arts of the Newar Buddhist community.",
+  "religiousSignificance": "A meditation and devotional practice: dancing as a deity supports visualisation in Vajrayana ritual.",
+  "socialSignificance": "Once confined to one priestly lineage, now cautiously opened to wider learners while debating how to protect its sanctity.",
+  "traditions": [
+    "Charya Giti songs",
+    "Deity yoga",
+    "Mandala worship before practice"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu (Jamal, Jamo Baha)"
+  ],
+  "period": "Traced by practitioners to the 8th–10th centuries; living tradition",
+  "communities": [
+    "Vajracharya priests",
+    "Shakya community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Performer visualises themself as the deity",
+    "Poses held like Buddhist statues"
+  ],
+  "process": null,
+  "symbolism": [
+    "The dancer as vessel of the deity"
+  ],
+  "events": [],
+  "facts": [
+    "Charya dancers aim to become the vessel of the deity they portray.",
+    "The songs are accompanied by small ta cymbals and a damaru drum.",
+    "The Manjushri dance tells how Manjushri created the Kathmandu Valley."
+  ],
+  "audiences": {
+    "child": "Charya is a slow, graceful Buddhist dance. The dancer moves like a statue of a Buddhist god come to life, while singers and small cymbals play.",
+    "tourist": "Public Charya performances are held at cultural programmes and some monasteries; the sacred form is performed privately and should not be expected.",
+    "advanced": "Practitioners link Charya to the Mahasiddhas and to the Hevajra and Chakrasambhara tantras; deities named in sources include Manjushri, Avalokiteshvara, Vajrayogini, Vajravarahi and Nairatmya. No UNESCO listing was found."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "vajracharya-priests",
+      "relation": "performed by"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "performed by"
+    },
+    {
+      "id": "vajrayana",
+      "relation": "practice of"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "part of"
+    },
+    {
+      "id": "ta",
+      "relation": "accompanied by"
+    }
+  ],
+  "sources": [
+    "src-music-012",
+    "src-music-029",
+    "src-music-038"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "dancers",
+    "palette": [
+      "#f4d03f",
+      "#c0392b",
+      "#ffffff",
+      "#1f618d"
+    ],
+    "features": [
+      "Single dancer holding a statue-like pose",
+      "Elaborate costume with crown and six kinds of ornaments",
+      "Graceful hand gestures (mudras)"
+    ],
+    "caption": "Charya dance: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which priests traditionally perform Charya dance?",
+      "options": [
+        "Vajracharya and Shakya",
+        "Jyapu farmers",
+        "Khadgi"
+      ],
+      "answer": 0,
+      "explain": "Charya was traditionally performed by Vajracharya and Shakya priests."
+    }
+  ],
+  "status": "published",
+  "statusReason": "Only the publicly presented form is described; the esoteric shrine form is intentionally excluded.",
+  "version": 1
+}

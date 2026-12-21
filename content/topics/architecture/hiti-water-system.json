@@ -1,0 +1,245 @@
+{
+  "id": "hiti-water-system",
+  "category": "architecture",
+  "subcategory": "water engineering",
+  "title": {
+    "en": "Hiti: Stone Water Spouts",
+    "ne": "ढुङ्गे धारा",
+    "new": null
+  },
+  "altNames": [
+    "Dhunge dhara",
+    "Hiti",
+    "Pranali (Licchavi term)",
+    "Hiti pranali"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "hiti",
+      "meaning": "stone water spout (term used since the early Malla period)"
+    },
+    {
+      "term": null,
+      "romanized": "hitimanga",
+      "meaning": "makara-shaped spout head"
+    },
+    {
+      "term": null,
+      "romanized": "hitigah",
+      "meaning": "sunken basin of a hiti"
+    },
+    {
+      "term": null,
+      "romanized": "hiti du",
+      "meaning": "terracotta pipe feeding the spout"
+    },
+    {
+      "term": null,
+      "romanized": "pukhu",
+      "meaning": "pond"
+    }
+  ],
+  "summary": "Hitis are sunken stone water spouts that have supplied drinking water to Kathmandu Valley towns since the Licchavi period. Ponds, royal canals (rajkulo), underground channels and simple filters feed them. Patan's Manga Hiti, built in 570 CE, is the oldest working one on record.",
+  "description": "A hiti is a basin set below street level, lined with stone and waterproofed with black clay, and reached by stone steps. Water pours from carved spouts, most shaped as makaras with a crocodile's snout, an elephant's trunk and a peacock's tail. Some spouts are made of brass, copper or gilded metal. Behind the spout is a hidden system. Water collects in an underground infiltration chamber, then runs through terracotta pipes and a filter of gravel, sand and charcoal before reaching the spout. Ponds on higher ground store monsoon rain and recharge the aquifers, and royal canals (rajkulo) bring water from the foothills. Drains carry the overflow to the fields. A shrine above the spout usually honours a deity, and Hindu and Buddhist motifs often appear side by side. Guthis traditionally managed the spouts. Many now run dry because of construction, groundwater extraction and paving.",
+  "history": "Licchavi inscriptions call water spouts pranali, and the Newar word hiti has been used since the early Malla period. The earliest record names King Vrishadeva (c. 400–425 CE); a spout at Hadigaon dates to about 550 CE, and Patan's Manga Hiti to 570 CE. Many more were built under the Mallas. In Patan, a daughter of Siddhi Narasimha Malla commissioned Sundhara in 1642. The Sundhara spout in Kathmandu, built in 1829, is considered the last. Piped water arrived in 1891, and the 1934 earthquake damaged the royal canals. A 2019 survey recorded 573 hitis in the valley, of which 94 had been lost and 224 still produced water.",
+  "culturalSignificance": "It is one of the great technical achievements of the Kathmandu Valley, and the spouts are still community gathering places.",
+  "religiousSignificance": "A shrine above the spout usually honours a deity, Bhagiratha is often carved below it, and Hindu and Buddhist motifs are frequently combined, for example a chaitya beside a linga.",
+  "socialSignificance": "Guthis looked after the spouts, and communities still restore and share them. In Nagbahal, for example, residents have installed a deep well and purification system.",
+  "traditions": [
+    "Guthi management of spouts",
+    "Spout cleaning and worship"
+  ],
+  "geography": [
+    "Kathmandu Valley; Patan examples include Manga Hiti, Tusha Hiti, Sundhara, Nagbahal Hiti"
+  ],
+  "period": "Licchavi period to 1829",
+  "communities": [
+    "Newar",
+    "Guthi members"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu, Bhaktapur, Patan",
+      "note": "Three canals, Budhikanta, Bageswori and Tikabhairav, served the three cities, according to Wikipedia. Pond counts differ by city."
+    }
+  ],
+  "practices": [
+    "Collecting drinking water",
+    "Washing and bathing",
+    "Community restoration"
+  ],
+  "process": [
+    {
+      "step": "Catch the rain",
+      "detail": "Ponds on higher ground collect monsoon rain and slowly recharge the groundwater."
+    },
+    {
+      "step": "Bring water by canal",
+      "detail": "Royal canals (rajkulo) carry water from foothill streams to ponds and aquifers near the city."
+    },
+    {
+      "step": "Collect underground",
+      "detail": "Water gathers in an infiltration chamber below the hiti."
+    },
+    {
+      "step": "Filter",
+      "detail": "It passes through layers of gravel, sand and charcoal that remove sediment."
+    },
+    {
+      "step": "Deliver to the spout",
+      "detail": "Terracotta or stone conduits carry the water by gravity to the carved spout in the sunken basin."
+    },
+    {
+      "step": "Drain to the fields",
+      "detail": "Overflow runs through drains to irrigation canals and back into the ground."
+    }
+  ],
+  "symbolism": [
+    "Makara as guardian of water",
+    "Bhagiratha, who brought the Ganga to earth, often carved below the spout"
+  ],
+  "events": [],
+  "facts": [
+    "A 2019 survey recorded 573 hitis in the valley, 224 still producing water.",
+    "Patan once had 39 ponds, according to Wikipedia.",
+    "Sundhara in Patan was commissioned in 1642 by a daughter of Siddhi Narasimha Malla."
+  ],
+  "audiences": {
+    "child": "Long before taps, people in Patan got water from stone spouts shaped like magical sea creatures. Hidden pipes underground brought clean water to them!",
+    "tourist": "Visit Manga Hiti beside Patan Durbar Square, the royal Tusha Hiti in the Patan Museum, and neighbourhood spouts such as Nagbahal. Locals still use them, so be respectful when taking photos.",
+    "advanced": "Survey figures vary a lot (389, 479 and 573 spouts in different years) because they define and count spouts differently. Treat totals as approximate."
+  },
+  "timeline": [
+    {
+      "date": "c. 400–425 CE",
+      "sortYear": 412,
+      "label": "Earliest recorded water system, attributed to King Vrishadeva",
+      "sources": [
+        "src-arch-020"
+      ]
+    },
+    {
+      "date": "c. 550 CE",
+      "sortYear": 550,
+      "label": "First known hiti at Hadigaon, Kathmandu",
+      "sources": [
+        "src-arch-020"
+      ]
+    },
+    {
+      "date": "570 CE",
+      "sortYear": 570,
+      "label": "Manga Hiti built in Patan",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021"
+      ]
+    },
+    {
+      "date": "1642 CE",
+      "sortYear": 1642,
+      "label": "Sundhara in Patan commissioned by a daughter of Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-021"
+      ]
+    },
+    {
+      "date": "1829 CE",
+      "sortYear": 1829,
+      "label": "Sundhara in Kathmandu, considered the last hiti built",
+      "sources": [
+        "src-arch-020"
+      ]
+    },
+    {
+      "date": "1891 CE",
+      "sortYear": 1891,
+      "label": "Piped water introduced under Rana rule",
+      "sources": [
+        "src-arch-020"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "manga-hiti",
+      "relation": "oldest working example"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "royal example (Tusha Hiti)"
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "relation": "pond in the network"
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "relation": "spring-fed ponds"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "managed by"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "began in"
+    }
+  ],
+  "sources": [
+    "src-arch-020",
+    "src-arch-021",
+    "src-arch-022"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "water-spout",
+    "palette": [
+      "#6f6a5e",
+      "#3f3d38",
+      "#5f7f7a",
+      "#8b2e1f",
+      "#c9a227"
+    ],
+    "features": [
+      "Sunken stone-lined basin below street level",
+      "Makara-shaped carved spout",
+      "Stone steps leading down",
+      "Shrine niche above the spout",
+      "Hidden terracotta channel behind the wall"
+    ],
+    "caption": "Artistic reconstruction of a Newar hiti"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What are the royal canals that fed hitis called?",
+      "options": [
+        "Rajkulo",
+        "Pati",
+        "Torana"
+      ],
+      "answer": 0,
+      "explain": "Rajkulos carried water from the foothills."
+    },
+    {
+      "q": "What did Licchavi inscriptions call water spouts?",
+      "options": [
+        "Pranali",
+        "Bahal",
+        "Jhya"
+      ],
+      "answer": 0,
+      "explain": "Licchavi inscriptions used the term pranali."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

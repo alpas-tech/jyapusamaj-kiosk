@@ -1,0 +1,70 @@
+{
+  "id": "jyapu-samaj-lalitpur",
+  "category": "community-institutions",
+  "subcategory": "community-organisation",
+  "title": { "en": "Jyapu Samaj, Lalitpur (Yala)", "ne": null, "new": "ज्यापु समाज यल" },
+  "altNames": ["Jyapu Samaj Yala", "Jyapu Society", "Jhyapu Samaj"],
+  "nepalBhasa": [
+    { "term": "ज्यापु समाज यल", "romanized": "Jyapu Samaj Yala", "meaning": "Jyapu Society of Yala (Lalitpur), the organisation's own name" },
+    { "term": "शैक्षिक व आर्थिक उन्नतिया प्रवर्धन, प्रविधियुक्त कृषि हस्तकला व पर्यटन", "romanized": "Shaikshik va arthik unnatiya pravardhan, pravidhiyukta krishi hastakala va paryatan", "meaning": "The organisation's motto: promoting educational and economic progress, technology-based agriculture, handicrafts and tourism" }
+  ],
+  "summary": "Jyapu Samaj is the social organisation of the Jyapu community of Lalitpur, founded on 10 September 1994 (25 Bhadra 2051 BS, Nepal Sambat 1114). It works to preserve Newar language and culture, uplift the Jyapu community, and runs the Jyapu Academy and community museum near Patan Durbar Square.",
+  "description": "Jyapu Samaj Yala is a community organisation of the Jyapu, the Newar farming community, in Lalitpur (Patan). According to its own website it was established on 25 Bhadra 2051 BS, Nepal Sambat 1114, which is 10 September 1994. Its mission is to preserve and develop the language and culture of the Newar community, to protect the social, economic and political rights of the Jyapu population, and to improve quality of life by adopting positive changes. Its motto calls for educational and economic progress, technology-based agriculture, handicrafts and tourism. The organisation works through four departments: social affairs and reconciliation; education and technology; intellectual and cultural affairs; and economic and physical infrastructure. Members volunteer to organise cultural events, rituals and festivals. Jyapu Samaj runs the Jyapu Academy hall in Bhola Ganesh, Lalitpur, which houses the community's ethnic museum, opened in October 2012, and rents space for seminars and functions to support its central fund. It also publishes material such as E-Dhimay Pau and Dhimay Naguma.",
+  "history": "Jyapu began organising for their rights from 1951, and a farmers' body was formed in 1988, before Jyapu Samaj was founded in Lalitpur in 1994. A 2022 academic study reports that the Samaj covers 40 neighbourhoods (toles) of Lalitpur. In October 2021 a new committee was formed under the leadership of Tirtha Lal Maharjan.",
+  "culturalSignificance": "The Samaj is one of the main bodies keeping Jyapu festivals, music and crafts alive in Patan, and its museum preserves everyday tools, clothing, instruments and festival objects of the community.",
+  "religiousSignificance": null,
+  "socialSignificance": "A 2022 study by Sushil Awale found that most Jyapu respondents (71 percent) saw economic benefits from the Samaj's work, while some non-Jyapu respondents were sceptical; the author advised the organisation to work carefully with other communities. Through Jyapu Samaj and Jyapu Maha Guthi, Jyapu increasingly speak on behalf of the wider Newar community.",
+  "traditions": ["Organising cultural events, rituals and festivals through volunteers", "Promoting dhime music", "Supporting Jyapu Day celebrations"],
+  "geography": ["Lalitpur (Patan)", "Bhola Ganesh, Lalitpur (Jyapu Academy)", "About five minutes' walk north-east of Patan Durbar Square (museum)"],
+  "period": "Founded 1994; active today",
+  "communities": ["Jyapu", "Maharjan", "Dangol"],
+  "regionalVariations": [
+    { "place": "Kathmandu", "note": "In Kathmandu the comparable body is Jyapu Maha Guthi, which coordinates around 60 guthis; Jyapu Day in Kathmandu is organised by the Jyapu Culture Development Trust." }
+  ],
+  "practices": ["Running the Jyapu Academy hall and museum", "Education and technology programmes", "Cultural programmes and festival organisation", "Publishing community periodicals"],
+  "process": null,
+  "symbolism": [],
+  "events": ["Founded 10 September 1994", "Ethnic Community Museum opened October 2012", "New committee formed October 2021"],
+  "facts": [
+    "Jyapu Samaj was founded on 10 September 1994 (25 Bhadra 2051 BS, Nepal Sambat 1114).",
+    "Its own website puts the Jyapu population it serves at more than thirty thousand; a 2022 study reports about 70,000 members across 40 toles.",
+    "It has four departments: social and reconciliation, education and technology, intellectual and cultural, and economic and physical infrastructure.",
+    "The Samaj opened an ethnic community museum in the Jyapu Academy building in October 2012."
+  ],
+  "audiences": {
+    "child": "Jyapu Samaj is a big club for the Jyapu people of Patan. Its members work together to keep their music, festivals and traditions alive, and they even made their own museum.",
+    "tourist": "Jyapu Samaj runs the Jyapu Academy and community museum at Bhola Ganesh, about a five-minute walk north-east of Patan Durbar Square, with displays of farming tools, clothes, instruments and festival objects.",
+    "advanced": "Jyapu Samaj is an example of caste- or community-based civil society organisation in post-1990 Nepal, combining cultural preservation with welfare and rights advocacy. Membership figures vary widely between sources (30,000 on its website; about 70,000 in Awale 2022), likely reflecting different ways of counting."
+  },
+  "timeline": [
+    { "date": "10 September 1994", "sortYear": 1994, "label": "Jyapu Samaj founded in Lalitpur (25 Bhadra 2051 BS, NS 1114)", "sources": ["src-hist-004", "src-hist-010"] },
+    { "date": "October 2012", "sortYear": 2012, "label": "Jyapu Samaj opens the Ethnic Community Museum in Lalitpur", "sources": ["src-hist-007"] }
+  ],
+  "related": [
+    { "id": "jyapu-community", "relation": "represents" },
+    { "id": "jyapu-museum-lalitpur", "relation": "runs" },
+    { "id": "jyapu-day", "relation": "takes part in" },
+    { "id": "lalitpur-city", "relation": "based in" },
+    { "id": "guthi-system", "relation": "works alongside" },
+    { "id": "dhime", "relation": "promotes" },
+    { "id": "jyapu-identity-movement", "relation": "part of" }
+  ],
+  "sources": ["src-hist-004", "src-hist-005", "src-hist-006", "src-hist-007", "src-hist-010", "src-hist-008"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "title-only" },
+  "visual": {
+    "template": "community-gathering",
+    "palette": ["#8b1e1e", "#1f1f1f", "#d9b44a", "#f2e6cc"],
+    "features": ["Members gathered in a Patan courtyard", "Dhime drummers leading a cultural programme", "Banner with the organisation's name", "Traditional black and red Jyapu dress"],
+    "caption": "Artistic reconstruction of a Jyapu Samaj cultural programme"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "In which year was Jyapu Samaj founded in Lalitpur?", "options": ["1951", "1979", "1994", "2015"], "answer": 2, "explain": "It was founded on 10 September 1994." },
+    { "q": "What does Jyapu Samaj run near Patan Durbar Square?", "options": ["A bank", "A community museum", "A hospital", "A stadium"], "answer": 1, "explain": "It runs the Jyapu Academy and an ethnic community museum." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

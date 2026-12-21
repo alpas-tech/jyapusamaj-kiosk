@@ -1,0 +1,17 @@
+{
+ "id": "story-haku-patasi-3",
+ "hash": "8f18c8e79350",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7005,
+ "text": "धागोलाई रङमा भिजाइन्थ्यो, निचोरिन्थ्यो र काठका मुङ्ग्राले कुटिन्थ्यो। यसो तीन चार पटक गरेपछि धागो सुकाइन्थ्यो।",
+ "seconds": 8.8,
+ "charsPerSec": 12.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

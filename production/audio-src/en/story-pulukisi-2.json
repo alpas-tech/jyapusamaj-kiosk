@@ -1,0 +1,18 @@
+{
+ "id": "story-pulukisi-2",
+ "hash": "dcc8b9830641",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7594,
+ "text": "His white elephant, Pulukisi, was left alone and began to roam the streets, searching for his master.",
+ "seconds": 7.825,
+ "charsPerSec": 12.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

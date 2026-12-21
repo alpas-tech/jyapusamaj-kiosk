@@ -1,0 +1,18 @@
+{
+ "id": "story-bhoto-jatra-2",
+ "hash": "b663c288ee0a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7683,
+ "text": "To thank him, the serpent king gave the farmer a black vest covered with jewels. But one day the vest went missing.",
+ "seconds": 7.225,
+ "charsPerSec": 15.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-system-5",
+ "hash": "1f81aa6f4364",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7766,
+ "text": "Even so, guthis still run many of the valley's great processions, including Patan's Rato Machhindranath chariot festival. In 2019, thousands rallied in Kathmandu to defend them.",
+ "seconds": 13.525,
+ "charsPerSec": 13.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

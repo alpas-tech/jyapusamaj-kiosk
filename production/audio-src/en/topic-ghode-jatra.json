@@ -1,0 +1,18 @@
+{
+ "id": "topic-ghode-jatra",
+ "hash": "9c1d553ddb30",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7784,
+ "text": "Ghode Jatra. The horse festival of Kathmandu on the new moon of Chaitra, when the Nepal Army holds horse displays at Tundikhel before the head of state, rooted in a legend about driving away the demon Gurumapa. A Newar protective rite that became a state ceremony led by the army.",
+ "seconds": 19.05,
+ "charsPerSec": 14.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

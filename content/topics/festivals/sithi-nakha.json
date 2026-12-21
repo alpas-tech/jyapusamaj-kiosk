@@ -1,0 +1,175 @@
+{
+  "id": "sithi-nakha",
+  "category": "festivals",
+  "subcategory": "seasonal-water-festival",
+  "title": {
+    "en": "Sithi Nakha (Kumar Shashthi)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Sithi Nakhah",
+    "Kumar Shashthi",
+    "Kumar Sasthi"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Sithi",
+      "meaning": "From Sanskrit shashthi, sixth (lunar day)"
+    },
+    {
+      "term": null,
+      "romanized": "Nakha",
+      "meaning": "Festival"
+    },
+    {
+      "term": null,
+      "romanized": "Pikhalakhu",
+      "meaning": "Mark or stone outside each house regarded as Kumar's place"
+    }
+  ],
+  "summary": "A Newar festival on the sixth day of the bright fortnight of Jestha (May–June), when communities clean wells, ponds and stone spouts before the monsoon and honour Kumar (Kartikeya), the son of Shiva and Parvati.",
+  "description": "Sithi Nakha falls on the sixth day of the waxing moon in Jestha, around May or June, at the start of the monsoon. Newar communities across the Kathmandu Valley clean their traditional water sources, such as wells, ponds and centuries-old stone spouts (hiti), so that monsoon rains can refill them cleanly. In Lalitpur, residents clean old stone spouts as a tradition passed down through generations. The day is also the birthday of Kumar (Kartikeya), son of Shiva and Parvati, called the \"rain baby\". Families honour their ancestral deity, make offerings of pancakes made from particular grains, and hold feasts. Sithi Nakha also marks the end of the festival season until the monsoon is over. Onlinekhabar notes that musical instruments are not played for about seven weeks, from Sithi Nakha until Gathamuga.",
+  "history": "Spotlight Nepal reports that historians date the festival to the Licchavi era (400–750 CE). This is not independently confirmed here.",
+  "culturalSignificance": "Sithi Nakha is often described as a Newar environmental festival because it keeps the valley's historic water system working.",
+  "religiousSignificance": "It honours Kumar (Kartikeya, Skanda). Hindu legend says he appeared on this day to defeat a demon.",
+  "socialSignificance": "Cleaning shared wells and spouts is collective neighbourhood work, followed by communal feasts.",
+  "traditions": [
+    "Cleaning wells, ponds and stone spouts",
+    "Worship of Kumar",
+    "Worship of the ancestral deity",
+    "Family and neighbourhood feasts"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (stone spouts)"
+  ],
+  "period": "Licchavi era according to Spotlight Nepal (unconfirmed)",
+  "communities": [
+    "Newar communities of the Kathmandu Valley"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Draining and cleaning wells and spouts",
+    "Displaying pinwheels to watch the wind before the rains",
+    "Offering grain pancakes"
+  ],
+  "process": null,
+  "symbolism": [
+    "Readiness for the monsoon",
+    "Kumar as the rain baby"
+  ],
+  "events": [
+    "Start of the monsoon",
+    "Beginning of the musical pause that ends at Gathamuga"
+  ],
+  "facts": [
+    "Sithi comes from the Sanskrit shashthi, sixth.",
+    "Cleaning water sources helped control water-borne diseases, according to Spotlight Nepal.",
+    "In June 2026, Lalitpur residents cleaned centuries-old stone spouts, according to The Kathmandu Post."
+  ],
+  "audiences": {
+    "child": "Before the big rains come, Newar neighbours work together to clean their old wells and stone water spouts so the rain can fill them with clean water. It is also the birthday of the god Kumar.",
+    "tourist": "Held around late May to June. Early in the day, look for neighbours cleaning the stone spouts (hiti) of Patan and other old towns.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "hiti-water-system",
+      "relation": "water sources cleaned"
+    },
+    {
+      "id": "manga-hiti",
+      "relation": "example of a stone spout"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "marks start of the planting season"
+    },
+    {
+      "id": "gathamuga-charhe",
+      "relation": "musical pause ends at"
+    }
+  ],
+  "sources": [
+    "src-fest-033",
+    "src-fest-034",
+    "src-fest-047"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "water-spout",
+    "palette": [
+      "#4a6b5d",
+      "#8d6e63",
+      "#90caf9",
+      "#c62828"
+    ],
+    "features": [
+      "Sunken stone spout with carved makara head",
+      "Neighbours scooping out mud and leaves",
+      "Small shrine to Kumar",
+      "Pinwheel on a rooftop"
+    ],
+    "caption": "Artistic reconstruction of cleaning a stone spout on Sithi Nakha"
+  },
+  "story": {
+    "title": "Getting ready for the rains",
+    "scenes": [
+      {
+        "heading": "The sixth day",
+        "narration": "On the sixth day of the bright fortnight of Jestha, just before the monsoon, Newar neighbourhoods wake early for Sithi Nakha.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "Cleaning the spouts",
+        "narration": "Together they clean wells, ponds and old stone spouts, removing mud and leaves so that the coming rains will fill them with clean water.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "The rain baby",
+        "narration": "The day is also the birthday of Kumar, son of Shiva and Parvati, honoured as the rain baby. Families worship him and their ancestral deity.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "A quiet season",
+        "narration": "After the feast, a quiet season begins. For about seven weeks, until Gathamuga, musical instruments are put away.",
+        "visual": "musicians"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What do communities clean on Sithi Nakha?",
+      "options": [
+        "Temples",
+        "Water sources such as wells and spouts",
+        "Chariots",
+        "Roads"
+      ],
+      "answer": 1,
+      "explain": "Wells, ponds and stone spouts are cleaned before the monsoon."
+    },
+    {
+      "q": "Whose birthday is celebrated on Sithi Nakha?",
+      "options": [
+        "Krishna",
+        "Kumar",
+        "Indra",
+        "Buddha"
+      ],
+      "answer": 1,
+      "explain": "Sithi Nakha is also Kumar Shashthi, Kumar's birthday."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

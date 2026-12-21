@@ -1,0 +1,61 @@
+{
+  "id": "jyapu-museum-lalitpur",
+  "category": "community-institutions",
+  "subcategory": "community-museum",
+  "title": { "en": "Jyapu Museum (Ethnic Community Museum), Lalitpur", "ne": null, "new": null },
+  "altNames": ["Ethnic Community Museum", "Jyapu Museum", "Jyapu Academy museum"],
+  "nepalBhasa": [],
+  "summary": "A community museum opened by Jyapu Samaj in October 2012 in the Jyapu Academy building at Bhola Ganesh, Lalitpur. It displays everyday farming and cooking tools, musical instruments, clothing and festival objects of the Jyapu and wider Newar community.",
+  "description": "The Jyapu Museum, also called the Ethnic Community Museum, was opened by Jyapu Samaj in October 2012 without waiting for government support. It is housed in the Jyapu Academy building at Bhola Ganesh, Lalitpur, about a five-minute walk north-east of Patan Durbar Square. The collection, gathered partly from community donations and from objects families had discarded, is arranged in three sections: agricultural and cooking tools; musical instruments and traditional clothes; and items used in festivals. Displays include clay utensils, wooden and metal household objects, hand looms, a mari khasi vessel used to carry sweets at weddings, a bhusi used for draining dishes, drums including rare instruments, objects from rites such as Janku and Mha Puja, and miniature clay figures of the Rato Machhindranath chariot. Some instruments shown, such as the yaakwa baja, are no longer played by anyone.",
+  "history": "Jyapu Samaj General Secretary Santa Man Maharjan explained the museum's purpose in 2014: if the younger generation is not taught, the community's history will be forgotten. Press reports in 2014 noted fewer than 20 visitors a day and a lack of funds for planned interactive screens and live craft demonstrations; the Samaj's website describes the first phase as complete, with further upgrades planned.",
+  "culturalSignificance": "The museum is an example of a community documenting its own heritage, preserving objects of everyday farm and household life that larger museums rarely collect.",
+  "religiousSignificance": null,
+  "socialSignificance": "Rental of the Jyapu Academy hall for seminars and functions helps fund Jyapu Samaj.",
+  "traditions": [],
+  "geography": ["Bhola Ganesh, Lalitpur", "Near Patan Durbar Square"],
+  "period": "Opened October 2012",
+  "communities": ["Jyapu", "Newar"],
+  "regionalVariations": [],
+  "practices": ["Collecting donated household and farm objects", "Displaying festival and ritual objects"],
+  "process": null,
+  "symbolism": [],
+  "events": ["Opened October 2012"],
+  "facts": [
+    "The museum opened in October 2012 in the Jyapu Academy building in Bhola Ganesh, Lalitpur.",
+    "It has three sections: farm and kitchen tools; instruments and clothes; and festival items.",
+    "It displays miniature clay figures of the Rato Machhindranath chariot."
+  ],
+  "audiences": {
+    "child": "This museum was made by Jyapu families themselves. You can see old farming tools, pots, drums and clothes that their grandparents used.",
+    "tourist": "A small community museum at Bhola Ganesh, about five minutes' walk north-east of Patan Durbar Square, showing Jyapu farm tools, kitchenware, instruments, clothing and festival objects.",
+    "advanced": null
+  },
+  "timeline": [
+    { "date": "October 2012", "sortYear": 2012, "label": "Jyapu Samaj opens the Ethnic Community Museum", "sources": ["src-hist-007"] }
+  ],
+  "related": [
+    { "id": "jyapu-samaj-lalitpur", "relation": "run by" },
+    { "id": "jyapu-community", "relation": "documents" },
+    { "id": "newar-farming-tools", "relation": "displays" },
+    { "id": "rato-machhindranath-jatra", "relation": "chariot model displayed" },
+    { "id": "janku-ceremony", "relation": "ritual objects displayed" },
+    { "id": "patan-durbar-square", "relation": "near" }
+  ],
+  "sources": ["src-hist-004", "src-hist-007", "src-hist-042"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "farming-tools",
+    "palette": ["#6b4423", "#a0522d", "#1f1f1f", "#e6d5b8"],
+    "features": ["Wooden hand loom", "Clay pots and utensils", "Traditional drums on a shelf", "Small clay model of a festival chariot"],
+    "caption": "Artistic reconstruction of displays in the Jyapu community museum"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "Who opened the Jyapu Museum in Lalitpur?", "options": ["The Department of Archaeology", "Jyapu Samaj", "UNESCO", "A foreign embassy"], "answer": 1, "explain": "Jyapu Samaj opened the museum in October 2012." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

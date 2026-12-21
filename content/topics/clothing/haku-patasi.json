@@ -1,0 +1,272 @@
+{
+  "id": "haku-patasi",
+  "category": "clothing",
+  "subcategory": "women's garment",
+  "title": {
+    "en": "Haku Patasi (black sari with red border)",
+    "ne": null,
+    "new": "हाकु पतासि"
+  },
+  "altNames": [
+    "Haku parsi",
+    "Hāku patāsi",
+    "Patasi",
+    "Black sari"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "हाकु पतासि",
+      "romanized": "hāku patāsi",
+      "meaning": "black sari; the black cotton sari with a red border worn by Newa women"
+    },
+    {
+      "term": "हाकु पर्सि",
+      "romanized": "hāku parsi",
+      "meaning": "alternative name for the same garment"
+    },
+    {
+      "term": null,
+      "romanized": "kinara",
+      "meaning": "the coloured border of the patasi"
+    }
+  ],
+  "summary": "Haku patasi, literally \"black sari\", is a black cotton sari with a broad red border. It is the best-known dress of Newa women and is especially associated with Jyapu farming women of Lalitpur and the Kathmandu Valley.",
+  "description": "The haku patasi is a long black cloth with a coloured border, about four metres long, wrapped around the lower body with pleats. Unlike a conventional sari it needs no petticoat and is worn high, falling just past the knee, which leaves the legs free for field and house work and saves the cloth from wear. A journal of living heritage describes the patasi as the distinctive dress of the jyapunis, the women farmers of Lalitpur, recognised by its black body and broad border. The border (kinara) is usually red with an orange stripe, but can be yellow or occasionally green, and small differences of colour and pattern once identified a woman's village while letting her show individual taste. Traditionally the cloth was homespun, hand-woven cotton made by Jyapu men and women on hand looms in their spare hours. Today it is worn above all at festivals such as the Nepal Sambat new year and Mha Puja, and in processions such as Mataya in Thecho.",
+  "history": "Weaving was a major household industry of the Kathmandu Valley, and many Newa homes owned hand looms to make cloth for their own use and for sale. Home weaving continued until about the 1960s. The black dye for the patasi was traditionally made at home from boiled kafal tree bark; newer methods using potash, a root called papado and copper sulphate have largely replaced it.",
+  "culturalSignificance": "Wearing haku patasi signals identification with Newa culture and traditions. It identifies the wearer's community, and its border colours once distinguished one village from another.",
+  "religiousSignificance": null,
+  "socialSignificance": "Once the everyday dress of Jyapu farming women, it is now mostly worn on festive days and at cultural events, and young designers are reusing the fabric in modern, gender-neutral clothing.",
+  "traditions": [
+    "Worn by women in the Nepal Sambat New Year (Nhu Dan) parade",
+    "Worn on Mha Puja, the fourth day of Tihar",
+    "Worn in wedding processions",
+    "Worn by women in the Mataya procession of Thecho, Lalitpur"
+  ],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Kathmandu Valley",
+    "Thecho, Godawari Municipality"
+  ],
+  "period": "Traditional; documented as everyday wear into the 20th century, now mainly festive dress",
+  "communities": [
+    "Jyapu (Maharjan) community",
+    "Newa women of the Kathmandu Valley",
+    "Ranjitkar dyers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur villages",
+      "note": "Subtle differences in border colour and pattern distinguished one village from another (Global InCH)."
+    },
+    {
+      "place": "Thecho, Lalitpur",
+      "note": "In the Mataya procession women wear haku patasi alongside guniyo cholo, with silver chains and pauju anklets (Kathmandu Post, 2025)."
+    }
+  ],
+  "practices": [
+    "Wrapped around the lower body with pleats, without a petticoat",
+    "Held at the waist by a white cloth belt (jani or patuka)",
+    "Worn with a tie-fastened blouse and a gaa shawl"
+  ],
+  "process": [
+    {
+      "step": "Prepare the yarn",
+      "detail": "Traditionally white cotton yarn, pre-dyed blue with washi, was bought ready-made in the market."
+    },
+    {
+      "step": "Make the black dye",
+      "detail": "Kafal tree bark was boiled with water in a copper vessel called a phosi to give a deep black extract."
+    },
+    {
+      "step": "Dye the threads",
+      "detail": "Threads were soaked, squeezed and pounded with wooden hammers, three to four times, then dried before weaving."
+    },
+    {
+      "step": "Weave the cloth",
+      "detail": "Jyapu men and women wove the black body and coloured border (kinara) on hand-operated looms in their leisure hours."
+    },
+    {
+      "step": "Wear it",
+      "detail": "The finished patasi is pleated at front and back and worn higher than an ordinary sari."
+    }
+  ],
+  "symbolism": [
+    "Identification with Newa community, culture and tradition",
+    "Border colour and pattern as a marker of village and personal style"
+  ],
+  "events": [
+    "nepal-sambat-new-year",
+    "mha-puja",
+    "mataya"
+  ],
+  "facts": [
+    "The name haku patasi literally means \"black sari\".",
+    "The most dramatic patasi described by Global InCH measures about 700 by 75 cm, with a border 3 to 10 cm wide.",
+    "It needs no petticoat and ends just past the knee, which is why silver anklets (kalli) are such a visible part of the outfit.",
+    "The black dye was once made at home by boiling kafal tree bark in a copper pot."
+  ],
+  "audiences": {
+    "child": "Haku patasi is a black sari with a bright red border. Jyapu farming women wore it short, just below the knee, so they could work in the rice fields easily.",
+    "tourist": "Look for haku patasi in Patan during festivals such as the Nepal Sambat new year and Mha Puja in Tihar, and in village processions in Lalitpur such as Mataya in Thecho.",
+    "advanced": "Global InCH notes that border colour and pattern once encoded village identity within the Jyapu community, and documents a shift from bark-based home dyeing to potash, papado root and copper sulphate. Sources disagree slightly on naming (patasi, parsi) and none gives a firm date of origin."
+  },
+  "timeline": [
+    {
+      "date": "c. 1960s",
+      "sortYear": 1965,
+      "label": "Household hand-weaving in the Kathmandu Valley declines",
+      "sources": [
+        "src-cloth-001"
+      ]
+    },
+    {
+      "date": "2025",
+      "sortYear": 2025,
+      "label": "Women in haku patasi lead part of the Mataya procession in Thecho, Lalitpur",
+      "sources": [
+        "src-cloth-018"
+      ]
+    },
+    {
+      "date": "2026",
+      "sortYear": 2026,
+      "label": "Young designers turn haku patasi fabric into everyday, gender-neutral clothing",
+      "sources": [
+        "src-cloth-019"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "jyapu-attire-female",
+      "relation": "main garment of"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "traditional dress of"
+    },
+    {
+      "id": "newar-handloom-weaving",
+      "relation": "woven by"
+    },
+    {
+      "id": "ga-shawl",
+      "relation": "worn with"
+    },
+    {
+      "id": "kalli-anklets",
+      "relation": "worn with"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "relation": "worn during"
+    },
+    {
+      "id": "mha-puja",
+      "relation": "worn during"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "associated with"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-002",
+    "src-cloth-003",
+    "src-cloth-018",
+    "src-cloth-019",
+    "src-cloth-020"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "garment-female",
+    "palette": [
+      "#1c1a1a",
+      "#b3202a",
+      "#e07b24",
+      "#f2efe6"
+    ],
+    "features": [
+      "Black cotton body",
+      "Broad red border (kinara) with an orange stripe",
+      "Pleated at front and back",
+      "Hem just past the knee",
+      "White waist cloth (jani) holding the pleats"
+    ],
+    "caption": "Haku patasi: black hand-woven sari with a red border, worn high for field work. Artistic reconstruction."
+  },
+  "story": {
+    "title": "From kafal bark to black sari",
+    "scenes": [
+      {
+        "heading": "Yarn from the market",
+        "narration": "In the farming villages of Lalitpur, families bought white cotton yarn that had already been dyed blue. It was the first step towards a black sari.",
+        "visual": "textile"
+      },
+      {
+        "heading": "A pot of bark",
+        "narration": "At home, bark from the kafal tree was boiled with water in a copper pot called a phosi. Slowly the water turned a deep black.",
+        "visual": "textile"
+      },
+      {
+        "heading": "Pounding the colour in",
+        "narration": "The threads were soaked in the dye, squeezed and pounded with wooden hammers. This was done three or four times, and then the yarn was dried.",
+        "visual": "textile"
+      },
+      {
+        "heading": "At the loom",
+        "narration": "In their spare hours, Jyapu men and women wove the black cloth on hand looms, adding a red border, often with an orange stripe.",
+        "visual": "textile"
+      },
+      {
+        "heading": "Ready for the fields and festivals",
+        "narration": "The finished patasi was pleated and worn just below the knee, leaving the legs free for work. Today it shines at festivals like the Nepal Sambat new year.",
+        "visual": "garment-female"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"haku patasi\" literally mean?",
+      "options": [
+        "Red shawl",
+        "Black sari",
+        "Silver anklet",
+        "Festival cap"
+      ],
+      "answer": 1,
+      "explain": "Haku means black, and patasi is the sari: a black sari with a red border."
+    },
+    {
+      "q": "Why is the haku patasi worn higher than an ordinary sari?",
+      "options": [
+        "To show off shoes",
+        "To leave the legs free for field work",
+        "Because it is too short to wear lower",
+        "Because of a royal rule"
+      ],
+      "answer": 1,
+      "explain": "Worn high, it allows movement for farm and house work and reduces wear on the fabric."
+    },
+    {
+      "q": "What was traditionally boiled to make the black dye?",
+      "options": [
+        "Kafal tree bark",
+        "Rice husk",
+        "Marigold petals",
+        "Walnut shells"
+      ],
+      "answer": 0,
+      "explain": "Kafal bark was boiled in a copper pot to make a deep black dye."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

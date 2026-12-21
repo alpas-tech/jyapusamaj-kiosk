@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-3",
+ "hash": "29024eda0980",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7388,
+ "text": "In 1767, after a long siege and a betrayal from inside, Kirtipur surrendered on a promise of mercy. Instead, the king ordered the noses of many people cut off. Writers ever since have recorded this cruel punishment.",
+ "seconds": 17.5,
+ "charsPerSec": 12.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

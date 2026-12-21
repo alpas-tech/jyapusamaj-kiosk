@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The goddess and the game of dice: Living goddesses today (generated artistic reconstruction)">
+<title>The goddess and the game of dice: Living goddesses today — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#2d0000" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#735c00" opacity=".12"/>
+<rect x="220" y="522" width="360" height="18" fill="#9b9283" stroke="#6d665c" stroke-width="1"/><rect x="242" y="504" width="316" height="18" fill="#92897b" stroke="#6d665c" stroke-width="1"/><rect x="264" y="486" width="272" height="18" fill="#888073" stroke="#6d665c" stroke-width="1"/><rect x="270" y="250" width="260" height="236" fill="#ffcc00"/><path d="M250 250 Q400 120 550 250Z" fill="#d4a536"/><path d="M280 250 Q400 160 520 250Z" fill="#aa842b"/><rect x="330" y="300" width="140" height="186" fill="#2a1a12"/><ellipse cx="400" cy="420" rx="40" ry="56" fill="#b30000"/><circle cx="400" cy="352" r="22" fill="#b30000"/><circle cx="290" cy="236" r="6" fill="#f2c94c"/><circle cx="327" cy="236" r="6" fill="#f2c94c"/><circle cx="364" cy="236" r="6" fill="#f2c94c"/><circle cx="401" cy="236" r="6" fill="#f2c94c"/><circle cx="438" cy="236" r="6" fill="#f2c94c"/><circle cx="475" cy="236" r="6" fill="#f2c94c"/><circle cx="512" cy="236" r="6" fill="#f2c94c"/>
+<rect x="0" y="594" width="800" height="6" fill="#b30000"/>
+</svg>

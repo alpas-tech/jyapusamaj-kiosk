@@ -1,0 +1,18 @@
+{
+ "id": "topic-lakhe-dance",
+ "hash": "4dca45e7d907",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7141,
+ "text": "Lakhe dance. The Lakhe is a fierce red-faced demon with fangs and a mane of yak hair who dances through the streets to protect the town. Kathmandu's Majipa Lakhe dances at Indra Jatra; Patan has its own fire-blowing Mi Pwa Lakhe. One of the most recognisable figures of Newar festivals and a popular symbol of Newar identity.",
+ "seconds": 22.75,
+ "charsPerSec": 14.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

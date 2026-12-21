@@ -1,0 +1,18 @@
+{
+ "id": "story-pancha-dan-1",
+ "hash": "e7f9ca462d5a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7710,
+ "text": "Buddhist stories tell of gifts offered to Dipankara, the first of the twenty-four Buddhas before Shakyamuni. Pancha Dan recalls that giving.",
+ "seconds": 9.25,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

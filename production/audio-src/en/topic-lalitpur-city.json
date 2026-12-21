@@ -1,0 +1,18 @@
+{
+ "id": "topic-lalitpur-city",
+ "hash": "5111d7510f34",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7319,
+ "text": "Lalitpur. Lalitpur, also called Patan and in Nepal Bhasa Yala, is one of the three historic royal cities of the Kathmandu Valley, just south of Kathmandu across the Bagmati River. It is renowned for its Buddhist monasteries, Durbar Square and metal, stone and wood crafts. Patan is known as a city of monasteries where Buddhist and Hindu forms blend, and as home to the Rato Machhindranath chariot festival, one of the longest festivals in the valley. Its historic water supply system of stone spouts still functions.",
+ "seconds": 32.85,
+ "charsPerSec": 15.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

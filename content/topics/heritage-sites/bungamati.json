@@ -1,0 +1,149 @@
+{
+  "id": "bungamati",
+  "category": "heritage-sites",
+  "subcategory": "historic Newar town",
+  "title": {
+    "en": "Bungamati",
+    "ne": "बुङ्गमती",
+    "new": "बुंगमती"
+  },
+  "altNames": [
+    "Bugayumigrama (Licchavi name)",
+    "Bungapattan (Malla name)",
+    "Amarapur"
+  ],
+  "nepalBhasa": [],
+  "summary": "A historic Newar town on a spur above the Bagmati River, south of Patan, and the second home of the rain deity Rato Machhindranath. It is known for the Karya Binayak temple and is widely described as the valley's centre of woodcarving.",
+  "description": "Bungamati is now Ward 22 of Lalitpur Metropolitan City, about 6 km south of the old city. Its Licchavi-era name was Bugayumigrama, and a stele of King Amshuverma dated 605 was found here. Tradition says the town moved from an uphill site near Chunikhel to its present location after the Rato Machhindranath temple was built. The deity, called Bungadyah locally, lives in the shikhara temple in the town square for part of each year. On a hillside nearby stands Karya Binayak, one of the four famous Ganesh shrines of the valley, built in 1661 around a naturally formed Ganesh stone. Bungamati is often called the Kathmandu Valley's long-established centre of woodcarving. Most of its traditional mud-and-brick houses were badly damaged in the 2015 earthquake.",
+  "history": "The 605 CE stele of Amshuverma is the earliest mention of the Kailashkut Bhawan palace. The Karya Binayak temple was built in Nepal Sambat 781 (1661 CE) under the leadership of Purna Singh. The 2015 earthquake caused massive destruction, and almost three years later many residents reported that restoration had not begun.",
+  "culturalSignificance": "Its link to Rato Machhindranath makes it one end of one of the valley's longest festivals, and it is known for its woodcarvers.",
+  "religiousSignificance": "Home of Rato Machhindranath (Bungadyah), identified with Avalokiteshvara and called Karunamaya by Newars elsewhere. It also has Karya Binayak and a shrine of Hayagriva Bhairava.",
+  "socialSignificance": null,
+  "traditions": [
+    "Rato Machhindranath festival",
+    "Tuesday and Saturday worship at Karya Binayak"
+  ],
+  "geography": [
+    "Spur above the Bagmati River, Ward 22, Lalitpur Metropolitan City"
+  ],
+  "period": "Settlement attested from the Licchavi period (605 CE inscription)",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Woodcarving workshops"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "2015 earthquake"
+  ],
+  "facts": [
+    "Its 2011 population was 5,720.",
+    "Karya Binayak is one of the four famous Vinayakas of the Kathmandu Valley.",
+    "A Licchavi stele of King Amshuverma dated 605 was found here."
+  ],
+  "audiences": {
+    "child": "Bungamati is a village on a hill where the rain god Bunga Dyah has one of his homes. Many people there are skilled at carving wood.",
+    "tourist": "Bungamati is about 6 km south of Patan. Walk the old square, visit woodcarving workshops, and continue to Karya Binayak and the neighbouring village of Khokana.",
+    "advanced": "The town's Licchavi name Bugayumi is said by some to come from a Kirati dialect, suggesting very early settlement, but this is speculative."
+  },
+  "timeline": [
+    {
+      "date": "605 CE",
+      "sortYear": 605,
+      "label": "Stele of Licchavi king Amshuverma",
+      "sources": [
+        "src-arch-014"
+      ]
+    },
+    {
+      "date": "1661 CE (NS 781)",
+      "sortYear": 1661,
+      "label": "Karya Binayak temple built",
+      "sources": [
+        "src-arch-014"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake devastates the town and its temple",
+      "sources": [
+        "src-arch-014",
+        "src-arch-016"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "rato-machhindranath-temple",
+      "relation": "home of"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "festival linked to"
+    },
+    {
+      "id": "newar-wood-carving",
+      "relation": "centre of"
+    },
+    {
+      "id": "khokana",
+      "relation": "neighbouring village"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "settled since"
+    },
+    {
+      "id": "ganesh-worship",
+      "relation": "Karya Binayak shrine"
+    }
+  ],
+  "sources": [
+    "src-arch-014",
+    "src-arch-016",
+    "src-arch-015",
+    "src-arch-042"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "mountain-valley",
+    "palette": [
+      "#8b2e1f",
+      "#6b8e23",
+      "#5a3a22",
+      "#d9c9a3"
+    ],
+    "features": [
+      "Hilltop town on a spur above the Bagmati River",
+      "Shikhara temple in the town square",
+      "Brick-and-timber Newar houses",
+      "Terraced fields around the settlement"
+    ],
+    "caption": "Artistic reconstruction of Bungamati"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which deity spends part of each year in Bungamati?",
+      "options": [
+        "Rato Machhindranath",
+        "Kumari",
+        "Bhimsen"
+      ],
+      "answer": 0,
+      "explain": "Rato Machhindranath (Bungadyah) lives in Bungamati for part of the year."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

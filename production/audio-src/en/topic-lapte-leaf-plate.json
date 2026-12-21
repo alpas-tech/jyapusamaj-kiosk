@@ -1,0 +1,18 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "96d4ccab00a0",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7578,
+ "text": "Lapte. Lapte is the leaf plate on which a Newar feast is served, made by stitching together leaves of the sal tree. It gives the traditional feast its name, lapte bhwey, and is a plastic-free, compostable tableware. The lapte is so central to the feast that the meal is named after it.",
+ "seconds": 18.65,
+ "charsPerSec": 15.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-ihi-bel-bibaha-3",
+ "hash": "38ea917d4d91",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7904,
+ "text": "Over two days the priest leads the rites. Each father holds his daughter on his lap and gives her to the god, and the girl takes seven symbolic steps.",
+ "seconds": 9.45,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

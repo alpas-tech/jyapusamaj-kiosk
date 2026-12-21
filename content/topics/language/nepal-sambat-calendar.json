@@ -1,0 +1,276 @@
+{
+  "id": "nepal-sambat-calendar",
+  "category": "language",
+  "subcategory": "calendar",
+  "title": {
+    "en": "Nepal Sambat calendar",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nepal Samvat",
+    "NS"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "कछला",
+      "romanized": "Kachhalā",
+      "meaning": "first month (about October–November)"
+    },
+    {
+      "term": "थिंला",
+      "romanized": "Thinlā",
+      "meaning": "second month (about November–December)"
+    },
+    {
+      "term": "प्वँहेला",
+      "romanized": "Pwanhelā",
+      "meaning": "third month (about December–January)"
+    },
+    {
+      "term": "सिला",
+      "romanized": "Silā",
+      "meaning": "fourth month (about January–February)"
+    },
+    {
+      "term": "चिला",
+      "romanized": "Chilā",
+      "meaning": "fifth month (about February–March)"
+    },
+    {
+      "term": "चौला",
+      "romanized": "Chaulā",
+      "meaning": "sixth month (about March–April)"
+    },
+    {
+      "term": "बछला",
+      "romanized": "Bachhalā",
+      "meaning": "seventh month (about April–May)"
+    },
+    {
+      "term": "तछला",
+      "romanized": "Tachhalā",
+      "meaning": "eighth month (about May–June)"
+    },
+    {
+      "term": "दिला",
+      "romanized": "Dilā",
+      "meaning": "ninth month (about June–July)"
+    },
+    {
+      "term": "गुंला",
+      "romanized": "Gunlā",
+      "meaning": "tenth month (about July–August), the holy month of Gunla"
+    },
+    {
+      "term": "ञंला",
+      "romanized": "Yanlā",
+      "meaning": "eleventh month (about August–September)"
+    },
+    {
+      "term": "कौला",
+      "romanized": "Kaulā",
+      "meaning": "twelfth month (about September–October)"
+    },
+    {
+      "term": "अनला",
+      "romanized": "Analā",
+      "meaning": "intercalary (extra) month"
+    },
+    {
+      "term": "म्हपुजा",
+      "romanized": "Mha Puja",
+      "meaning": "worship of one's own body, performed on Nepal Sambat New Year"
+    }
+  ],
+  "summary": "Nepal Sambat is the lunar calendar of the Newar people, counted from 879 CE. It was the official calendar of the Malla kingdoms, and since 2023 Nepal's government documents carry it alongside Vikram Sambat. Its New Year falls during Swanti (Tihar) with Mha Puja.",
+  "description": "Nepal Sambat (NS) is a lunar calendar whose era begins on 20 October 879 CE, during the reign of King Raghavadeva. Its twelve months, from Kachhala to Kaula, run from roughly October to October, with an extra month (Anala) added when needed to keep it in step with the seasons and a reduced month in some years. Newar festivals such as Gunla, Mohani and the Rato Machhindranath chariot festival are fixed by this calendar, so the year in Patan is still counted by its lunar days. Nepal Sambat was the official calendar of the valley until the end of the Malla dynasty in 1769, after which the Vikram Sambat and other systems took over. Its New Year falls on the first day of the waxing moon during the Swanti festival, when Newars perform Mha Puja, a ritual worship of one's own body for purification and long life, and hold processions and rallies. Tradition links the founding of the era to Sankhadhar Sakhwa, a merchant said to have cleared the debts of the people of the valley; historians debate whether he was a real person. The government declared him a national hero in 1999, decided to bring Nepal Sambat into use as a national calendar in 2011, and has printed it on official documents since 2023.",
+  "history": "Era begins 20 October 879 CE. Official calendar of the valley kingdoms until 1769. Sankhadhar Sakhwa declared a national hero on 18 November 1999; the government decided on 25 October 2011 to bring Nepal Sambat into national use; included in official documents alongside Vikram Sambat from 11 November 2023.",
+  "culturalSignificance": "The calendar governs the timing of Newar festivals and rituals and has become a symbol of Newar identity, celebrated with New Year rallies.",
+  "religiousSignificance": "New Year coincides with Mha Puja, the worship of one's own body and soul.",
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)"
+  ],
+  "period": "879 CE – present",
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Mha Puja on New Year",
+    "Fixing festival dates by lunar days",
+    "New Year processions and rallies"
+  ],
+  "process": null,
+  "symbolism": [
+    "Sankhadhar Sakhwa, who cleared the people's debts, symbolises a fresh start for everyone"
+  ],
+  "events": [
+    "Nepal Sambat New Year",
+    "Mha Puja"
+  ],
+  "facts": [
+    "Nepal Sambat counts years from 879 CE.",
+    "It was the official calendar of the valley until 1769.",
+    "Since November 2023 Nepal's official documents include Nepal Sambat dates.",
+    "Its tenth month, Gunla, gives its name to the holy month of Gunla."
+  ],
+  "audiences": {
+    "child": "Newar families count years with their own calendar that started in 879. On New Year's day they do Mha Puja – a special worship of themselves to wish for a long, happy life!",
+    "tourist": "Nepal Sambat New Year falls during Tihar (October–November). In the valley you can see processions and rallies, and families perform Mha Puja at home.",
+    "advanced": "Nepal Sambat is lunisolar in practice, with intercalary (Anala) and suppressed (Nhanla) months. The historicity of Sankhadhar Sakhwa is debated; the era's epoch is dated to 20 October 879 CE."
+  },
+  "timeline": [
+    {
+      "date": "20 October 879 CE",
+      "sortYear": 879,
+      "label": "Nepal Sambat era begins",
+      "sources": [
+        "src-lang-003"
+      ]
+    },
+    {
+      "date": "1769",
+      "sortYear": 1769,
+      "label": "End of Malla rule; Nepal Sambat ceases to be the official calendar",
+      "sources": [
+        "src-lang-003"
+      ]
+    },
+    {
+      "date": "18 November 1999",
+      "sortYear": 1999,
+      "label": "Sankhadhar Sakhwa declared a national hero",
+      "sources": [
+        "src-lang-003"
+      ]
+    },
+    {
+      "date": "25 October 2011",
+      "sortYear": 2011,
+      "label": "Government decides to bring Nepal Sambat into use as a national calendar",
+      "sources": [
+        "src-lang-003"
+      ]
+    },
+    {
+      "date": "11 November 2023",
+      "sortYear": 2023,
+      "label": "Official documents begin carrying Nepal Sambat alongside Vikram Sambat",
+      "sources": [
+        "src-lang-003"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "nepal-sambat-era",
+      "relation": "era counted by"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "relation": "new year of"
+    },
+    {
+      "id": "mha-puja",
+      "relation": "performed on new year of"
+    },
+    {
+      "id": "gunla",
+      "relation": "named after the month of"
+    },
+    {
+      "id": "swanti-tihar",
+      "relation": "new year falls during"
+    },
+    {
+      "id": "nepal-bhasa",
+      "relation": "month names in"
+    }
+  ],
+  "sources": [
+    "src-lang-003",
+    "src-lang-001"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "calendar",
+    "palette": [
+      "#b5651d",
+      "#f5e1b8",
+      "#5a2d0c",
+      "#e2b13c"
+    ],
+    "features": [
+      "twelve lunar months in a circle",
+      "waxing and waning moon phases",
+      "Mha Puja mandala at the year's start"
+    ],
+    "caption": "Artistic reconstruction of the twelve-month Nepal Sambat lunar year."
+  },
+  "story": {
+    "title": "The year that began with paying everyone's debts",
+    "scenes": [
+      {
+        "heading": "A new count of years",
+        "narration": "In the year 879, in the Kathmandu Valley, a new way of counting years began. It came to be called Nepal Sambat, the era of Nepal.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "The legend of Sankhadhar",
+        "narration": "Newar tradition tells of a merchant named Sankhadhar Sakhwa. He is said to have found that sand he bought had turned to gold, and to have used it to pay off the debts of all the people of the valley. Historians still debate whether he was a real person.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Months of the moon",
+        "narration": "The calendar follows the moon. Its twelve months run from Kachhala to Kaula, and an extra month is added in some years so that festivals stay in their seasons.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "New Year and Mha Puja",
+        "narration": "On the first day of the waxing moon during Swanti, Newars celebrate New Year with Mha Puja, a worship of one's own body and soul, praying for long life.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Back on official papers",
+        "narration": "Nepal Sambat was the official calendar until 1769. After long campaigns, Nepal's government documents began carrying Nepal Sambat dates again in November 2023.",
+        "visual": "timeline"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "From which year does Nepal Sambat count?",
+      "options": [
+        "57 BCE",
+        "879 CE",
+        "1769 CE",
+        "1951 CE"
+      ],
+      "answer": 1,
+      "explain": "The Nepal Sambat era begins on 20 October 879 CE."
+    },
+    {
+      "q": "Which ritual is performed on Nepal Sambat New Year?",
+      "options": [
+        "Mha Puja",
+        "Ihi",
+        "Bhoto Jatra",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "Newars perform Mha Puja, worship of one's own body, on New Year."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

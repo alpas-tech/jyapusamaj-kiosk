@@ -1,0 +1,17 @@
+{
+ "id": "story-paubha-painting-1",
+ "hash": "aadf8c619b33",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7729,
+ "text": "कपडामा रंग लाग्नुअघि चित्रकारले एउटा देवता छान्छन् र पुराना संस्कृत ग्रन्थमा त्यसको अध्ययन गर्छन्, ताकि हरेक हात, रंग र प्रतीक ठीक होस्।",
+ "seconds": 10.64,
+ "charsPerSec": 12.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

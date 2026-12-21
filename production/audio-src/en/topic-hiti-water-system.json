@@ -1,0 +1,18 @@
+{
+ "id": "topic-hiti-water-system",
+ "hash": "8ada9124ba80",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7409,
+ "text": "Hiti: Stone Water Spouts. Hitis are sunken stone water spouts that have supplied drinking water to Kathmandu Valley towns since the Licchavi period. Ponds, royal canals, underground channels and simple filters feed them. Patan's Manga Hiti, built in 570 CE, is the oldest working one on record. It is one of the great technical achievements of the Kathmandu Valley, and the spouts are still community gathering places.",
+ "seconds": 27.95,
+ "charsPerSec": 14.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

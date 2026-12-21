@@ -1,0 +1,18 @@
+{
+ "id": "story-pulukisi-4",
+ "hash": "bbc22741cebc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7475,
+ "text": "With drums, cymbals and a torch carrier, Pulukisi dances before the chariot of the Living Goddess Kumari and helps clear the way.",
+ "seconds": 9.8,
+ "charsPerSec": 13.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

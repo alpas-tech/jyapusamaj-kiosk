@@ -1,0 +1,18 @@
+{
+ "id": "story-shah-unification-2",
+ "hash": "9ea53b6c797b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7831,
+ "text": "On the night of 26 September 1768 his forces entered Kathmandu. King Jaya Prakash Malla, betrayed by his nobles, fled to Patan.",
+ "seconds": 11.825,
+ "charsPerSec": 10.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

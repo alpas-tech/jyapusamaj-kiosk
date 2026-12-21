@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-5",
+ "hash": "4c2bae3fde63",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7647,
+ "text": "Today, some yomari are shaped as Lakshmi, Ganesh or Kubera and placed in the grain store as thanks for the harvest, while children go door to door singing for a share.",
+ "seconds": 10.325,
+ "charsPerSec": 16.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

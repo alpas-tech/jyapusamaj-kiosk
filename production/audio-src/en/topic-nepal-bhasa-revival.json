@@ -1,0 +1,18 @@
+{
+ "id": "topic-nepal-bhasa-revival",
+ "hash": "9cf46e213541",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7441,
+ "text": "The Nepal Bhasa movement. For more than a century Newar writers, monks and activists struggled to keep Nepal Bhasa alive against bans under the Rana regime and a one-language policy under the Panchayat system. Writers were jailed, monks exiled and protests held, before the language slowly regained official space. The movement produced much of modern Newar literature, journalism and music, and inspired script revival and mother-tongue schooling.",
+ "seconds": 27.575,
+ "charsPerSec": 16.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

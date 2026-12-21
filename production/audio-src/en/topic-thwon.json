@@ -1,0 +1,18 @@
+{
+ "id": "topic-thwon",
+ "hash": "dbb2523c91f4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7046,
+ "text": "Thwon. Thwon is a home-brewed rice beer, milky and sweet-sour, prepared by Newars for festivals and special occasions. It is served at feasts alongside aila and is known in Nepali as chhyang or jaad. Presented here as cultural information, not encouragement to drink. Thwon is described as an indispensable part of Newar rituals and festivals, and homemade thwon is essential at Jyapu occasions.",
+ "seconds": 27.05,
+ "charsPerSec": 14.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

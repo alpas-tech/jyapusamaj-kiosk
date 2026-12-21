@@ -1,0 +1,194 @@
+{
+  "id": "repousse-metalwork",
+  "category": "craftsmanship",
+  "subcategory": "metalwork",
+  "title": {
+    "en": "Repoussé Metalwork",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Thojya",
+    "Hammered copper work",
+    "Gilt copper repoussé"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "thojya",
+      "meaning": "repoussé, literally \"hammering work\""
+    },
+    {
+      "term": null,
+      "romanized": "khalu",
+      "meaning": "floor-mounted anvil"
+    },
+    {
+      "term": null,
+      "romanized": "thoyagu mugah",
+      "meaning": "rectangular-headed hammer"
+    },
+    {
+      "term": null,
+      "romanized": "jhau",
+      "meaning": "pitch-like backing of mustard oil, resin and brick dust"
+    }
+  ],
+  "summary": "In repoussé (thojya, \"hammering work\"), Newar artisans beat sheet copper from both sides over a backing of resin, oil and brick dust to raise images in relief. The method produced gilded doorways, toranas and shrine covers in Patan, such as the Golden Doorway of Mul Chowk.",
+  "description": "Repoussé starts with a drawing. The design is drawn in full detail on handmade lokta paper and then transferred onto a thick copper sheet. Working on a floor anvil (khalu) with a rectangular-headed hammer, the artist first follows the outline from the front, then turns the sheet and beats the image out from behind. That is the meaning of the French word repoussé, \"pushed again\"; the Newari term is thojya. Front and back are worked in turn. To stop the metal denting, the piece is set into jhau, a taffy-like mix of mustard oil, resin and brick dust spread on a board, which hardens behind the metal. Details are roughed in with hammers, dies and punches, then refined with finer tools, and gentle warming softens the backing so the piece can be lifted out. A separate specialist usually fire-gilds the finished work, using gold mixed with mercury that is driven off by heat. In Patan, repoussé makes doorways, toranas, water spouts and shrine covers for the palace and monasteries.",
+  "history": "In Patan, repoussé is found on monuments such as the gilt Golden Doorway of Mul Chowk, the gilt water spout of the Tusha Hiti in Sundari Chowk and the covers that dress the main Buddha of the Golden Temple. Gilt copper repoussé and cast bronzes make up most of the Patan Museum collection. In 2012 KVPT repaired and re-gilded the Golden Doorway, following the local custom of periodically renewing shrines.",
+  "culturalSignificance": "Together with casting, repoussé is one of the two pillars of Newar metal art, and it gives Patan's monuments many of their golden doorways, toranas and shrine covers.",
+  "religiousSignificance": "Repoussé makes toranas, shrine covers and images for both Hindu and Buddhist temples. The Golden Temple's main Buddha is often dressed with repoussé covers.",
+  "socialSignificance": null,
+  "traditions": [
+    "Separate workshops for hammering and for gilding"
+  ],
+  "geography": [
+    "Patan",
+    "Kathmandu Valley"
+  ],
+  "period": "Long-standing; seen on Malla-period monuments and practised today",
+  "communities": [
+    "Newar metalworkers"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Hammering sheet copper",
+    "Fire-gilding"
+  ],
+  "process": [
+    {
+      "step": "Draw the design",
+      "detail": "The image is drawn in full detail on handmade lokta paper as a working model."
+    },
+    {
+      "step": "Prepare the sheet",
+      "detail": "A thick copper sheet is cut to size and the design is transferred onto it."
+    },
+    {
+      "step": "Outline from the front",
+      "detail": "On a floor anvil (khalu), the artist follows the outline with a rectangular-headed hammer to set the basic form."
+    },
+    {
+      "step": "Raise from the back",
+      "detail": "The sheet is turned over and the image is beaten out from behind. Front and back are alternated."
+    },
+    {
+      "step": "Set in jhau",
+      "detail": "The piece is embedded in a hardening mix of mustard oil, resin and brick dust that supports the metal and prevents denting."
+    },
+    {
+      "step": "Detail and release",
+      "detail": "Hammers, dies and punches rough in and then refine the detail. Gentle warming softens the backing so the piece can be removed."
+    },
+    {
+      "step": "Fire-gild",
+      "detail": "A specialist applies gold mixed with mercury and heats it to drive off the mercury, then burnishes the gold."
+    }
+  ],
+  "symbolism": [
+    "Gold as divine radiance"
+  ],
+  "events": [
+    "2012 Golden Doorway restoration"
+  ],
+  "facts": [
+    "Repoussé means \"pushed again\".",
+    "Mercury used in fire-gilding is highly toxic, which makes gilding dangerous work.",
+    "Some images are dipped in a red bark dye after gilding, a finish especially liked in Tibet."
+  ],
+  "audiences": {
+    "child": "Artists hammer flat copper sheets from the front and the back, again and again, until a god's face pops out of the metal. Then they cover it in gold!",
+    "tourist": "Look at the golden doorway in Mul Chowk and the shrine ornaments at the Golden Temple; much of this is repoussé. The Patan Museum shows the tools and stages.",
+    "advanced": "The Patan Museum notes that gilding is done by a separate specialist in a different workshop, and that it is dangerous because it uses toxic mercury."
+  },
+  "timeline": [
+    {
+      "date": "2012 CE",
+      "sortYear": 2012,
+      "label": "Golden Doorway of Mul Chowk repaired and re-gilded",
+      "sources": [
+        "src-arch-029"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "sister metal craft"
+    },
+    {
+      "id": "mul-chowk",
+      "relation": "Golden Doorway made in"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "repoussé covers at"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "relation": "metal ornament for"
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "relation": "explained at"
+    }
+  ],
+  "sources": [
+    "src-arch-039",
+    "src-arch-040",
+    "src-arch-029",
+    "src-arch-025",
+    "src-arch-023",
+    "src-arch-007"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "metal-craft",
+    "palette": [
+      "#b87333",
+      "#d4a017",
+      "#5a3a22",
+      "#2f2f2f"
+    ],
+    "features": [
+      "Copper sheet with a raised deity face",
+      "Floor-mounted anvil (khalu)",
+      "Rectangular-headed hammer and punches",
+      "Dark jhau backing on a board",
+      "Half-gilded finished panel"
+    ],
+    "caption": "Artistic reconstruction of repoussé work"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does the Newari word thojya mean?",
+      "options": [
+        "Hammering work",
+        "Painting",
+        "Weaving"
+      ],
+      "answer": 0,
+      "explain": "Thojya means \"hammering work\"."
+    },
+    {
+      "q": "What is the jhau backing made of?",
+      "options": [
+        "Mustard oil, resin and brick dust",
+        "Rice and water",
+        "Wax and honey"
+      ],
+      "answer": 0,
+      "explain": "Jhau is a mix of mustard oil, resin and brick dust."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

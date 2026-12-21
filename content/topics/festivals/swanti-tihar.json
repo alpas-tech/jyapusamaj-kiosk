@@ -1,0 +1,201 @@
+{
+  "id": "swanti-tihar",
+  "category": "festivals",
+  "subcategory": "festival-of-lights",
+  "title": {
+    "en": "Swanti (Newar Tihar)",
+    "ne": null,
+    "new": "स्वन्ति"
+  },
+  "altNames": [
+    "Swonti",
+    "Tihar (Newar observance)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Kwah Puja",
+      "meaning": "Worship of crows"
+    },
+    {
+      "term": null,
+      "romanized": "Khicha Puja",
+      "meaning": "Worship of dogs"
+    },
+    {
+      "term": null,
+      "romanized": "Sa Puja",
+      "meaning": "Worship of cows"
+    },
+    {
+      "term": "लक्ष्मी द्य:",
+      "romanized": "Lakshmi Dyah",
+      "meaning": "Goddess of prosperity"
+    },
+    {
+      "term": "खेलु इता:",
+      "romanized": "khelu itah",
+      "meaning": "Long-burning wick"
+    },
+    {
+      "term": "क्वखा",
+      "romanized": "kwakha",
+      "meaning": "Sacred thread"
+    },
+    {
+      "term": "त:सिब्व",
+      "romanized": "tahsibwa",
+      "meaning": "Citron fruit, symbol of long life"
+    },
+    {
+      "term": null,
+      "romanized": "Kija Puja",
+      "meaning": "Worship of brothers; kija means brother"
+    }
+  ],
+  "summary": "The Newar festival of lights, the counterpart of Tihar, honouring crows, dogs, cows, the goddess Lakshmi, the self (Mha Puja, which opens the Nepal Sambat New Year) and brothers (Kija Puja).",
+  "description": "Swanti is the Newar version of Tihar, observed by both Hindu and Buddhist Newars. Wikipedia describes five days. On Kwah Puja, food is left on rooftops for crows, believed to be messengers of death. On Khicha Puja, dogs are garlanded and fed. On the third day cows are honoured, and in the evening Lakshmi Puja welcomes the goddess of prosperity with a new painting, a sand mandala and coins. The fourth day is Mha Puja, worship of one's own body and self, held on the first day of the Nepal Sambat year. The fifth is Kija Puja, when sisters worship their brothers with a mandala, a long wick, sacred thread and a basket of fruit, and give the sagan blessing. The Kathmandu Post describes Swanti as a three-day observance for many Newa families, made up of Laxmi Puja, Mha Puja and Kija Puja. Dates follow the lunar calendar and fall in October or November.",
+  "history": null,
+  "culturalSignificance": "Swanti contains the Newar New Year (Mha Puja), so it marks the turn of the Nepal Sambat calendar.",
+  "religiousSignificance": "Rituals seek good fortune and long life by placating the god of death and honouring Lakshmi.",
+  "socialSignificance": "The festival highlights women's central role in household ritual. Sisters and brothers renew their bond at Kija Puja, and married daughters are invited home to share the Lakshmi feast.",
+  "traditions": [
+    "Kwah Puja",
+    "Khicha Puja",
+    "Sa Puja and Lakshmi Puja",
+    "Mha Puja",
+    "Kija Puja"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Hindu and Buddhist Newars"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Feeding crows and dogs",
+    "Installing a new Lakshmi painting",
+    "Drawing mandalas",
+    "Giving sagan (egg, fish, meat, lentil cake and rice wine)",
+    "Exchanging gifts between brothers and sisters"
+  ],
+  "process": null,
+  "symbolism": [
+    "In the Lakshmi painting, a mirror ringed by flames (Jwala Nhaykan) and a vermilion container (Sinhamu) stand for good fortune",
+    "The five sagan items are said to stand for light, earth, water, air and sky"
+  ],
+  "events": [
+    "Mha Puja",
+    "Nepal Sambat New Year",
+    "Kija Puja"
+  ],
+  "facts": [
+    "Kwah (crows) are seen as messengers of death.",
+    "Mha Puja, the fourth day, starts the Nepal Sambat year.",
+    "Kija means brother in Nepal Bhasa."
+  ],
+  "audiences": {
+    "child": "During Swanti, Newar families give treats to crows and dogs, light lamps for the goddess Lakshmi, and sisters bless their brothers with colourful mandalas and fruit.",
+    "tourist": "Held in October–November. Homes and streets are lit with lamps, and on Mha Puja evening Newar families perform the self-worship ritual at home. Bhintuna rallies for the Nepal Sambat New Year are held on the same day.",
+    "advanced": "Sources differ on how long the festival is: five days in the encyclopedic description, three days in many Newa households according to The Kathmandu Post. This reflects a household focus on Lakshmi, Mha and Kija Puja."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "mha-puja",
+      "relation": "fourth day"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "relation": "contains"
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "relation": "year turns during"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "observed by Hindu and Buddhist Newars alike"
+    }
+  ],
+  "sources": [
+    "src-fest-028",
+    "src-fest-030"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "lamp",
+    "palette": [
+      "#f39c12",
+      "#c0392b",
+      "#f7dc6f",
+      "#1c2833"
+    ],
+    "features": [
+      "Rows of oil lamps",
+      "Painting of Lakshmi holding a flame-ringed mirror",
+      "Floor mandalas with long wicks",
+      "Basket of fruit with citron"
+    ],
+    "caption": "Artistic reconstruction of Swanti household rites"
+  },
+  "story": {
+    "title": "Five days of Swanti",
+    "scenes": [
+      {
+        "heading": "Crows and dogs",
+        "narration": "Swanti begins by honouring animals linked with death. Food is left on the roof for crows, and the next day dogs are garlanded and fed.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Welcoming Lakshmi",
+        "narration": "On the third day cows are honoured, and at night families install a new painting of Lakshmi, draw a sand mandala and offer coins for prosperity.",
+        "visual": "lamp"
+      },
+      {
+        "heading": "Worship of the self",
+        "narration": "On the fourth day, Mha Puja, each person sits before their own mandala and is honoured as sacred. It is also the first day of the Nepal Sambat New Year.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Brothers and sisters",
+        "narration": "On the fifth day, Kija Puja, sisters worship their brothers with long wicks, sacred threads and fruit, and brothers give gifts in return.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which animal is honoured on the first day of Swanti?",
+      "options": [
+        "Cow",
+        "Crow",
+        "Dog",
+        "Elephant"
+      ],
+      "answer": 1,
+      "explain": "Kwah Puja honours crows, seen as messengers of death."
+    },
+    {
+      "q": "What does \"kija\" mean?",
+      "options": [
+        "Sister",
+        "Brother",
+        "Self",
+        "Light"
+      ],
+      "answer": 1,
+      "explain": "Kija means brother; Kija Puja honours brothers."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

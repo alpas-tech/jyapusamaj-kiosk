@@ -1,0 +1,26 @@
+{
+  "words": [
+    [
+      "ती",
+      0.303,
+      0.485
+    ]
+  ],
+  "visemes": [
+    [
+      0.303,
+      "L"
+    ],
+    [
+      0.364,
+      "E"
+    ],
+    [
+      0.485,
+      "X"
+    ]
+  ],
+  "duration": 0.768,
+  "aligner": "torchaudio MMS_FA + uroman",
+  "meanScore": 0.301
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-people",
+ "hash": "8b98c0c1a7c1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7657,
+ "text": "The Newar People. The Newar are the indigenous people of the Kathmandu Valley and its surroundings. Their towns, temples, crafts, festivals and language, Nepal Bhasa, form much of the historic heritage of Nepal, including the city of Lalitpur. Newar builders, artisans and patrons created the palace squares, pagoda temples, monasteries, water spouts and crafts that make up much of the Kathmandu Valley World Heritage Site. The Newar calendar, Nepal Sambat, and a dense cycle of festivals and life-cycle rites remain central to community life.",
+ "seconds": 35.325,
+ "charsPerSec": 15.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

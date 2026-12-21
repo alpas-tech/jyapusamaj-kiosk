@@ -1,0 +1,219 @@
+{
+  "id": "newar-mask-making",
+  "category": "arts",
+  "subcategory": "ritual mask art",
+  "title": {
+    "en": "Newar Mask Making",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newar masks",
+    "Khvāhpāh",
+    "Dance masks of the Kathmandu Valley"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "khvāhpāh",
+      "meaning": "Mask; ba khvāhpāh is a half mask that leaves the mouth free, used in comic plays (Toffin)"
+    },
+    {
+      "term": null,
+      "romanized": "dya / dyo",
+      "meaning": "God; the same word is used for a dance mask, because the mask is regarded as the deity itself (Alsop)"
+    },
+    {
+      "term": null,
+      "romanized": "pyākhã",
+      "meaning": "Dance or dance-drama, in which masks are worn"
+    },
+    {
+      "term": null,
+      "romanized": "thāsā",
+      "meaning": "Clay mould used to shape masks"
+    },
+    {
+      "term": null,
+      "romanized": "Pum",
+      "meaning": "Nepal Bhasa name for the Chitrakar painter caste, the usual mask makers"
+    }
+  ],
+  "summary": "Newar masks bring gods, demons and animals to life in the masked dances of the Kathmandu Valley. Usually made and painted by Chitrakar painters from clay, paper and jute, or in Patan often from metal, they are consecrated, repainted each year and treated as the deity itself.",
+  "description": "Masks are an essential part of Newar dance and theatre (pyākhã). They mostly show deities, both male and female, including animal-headed gods such as Ganesh, along with their vehicles, demons, animals and human characters such as priests, clowns and Jyapu women. According to anthropologist Gérard Toffin, they are normally made by the Chitrakar painter caste, called Pum in Nepal Bhasa, but in Patan Shakyas used to make and paint their own masks for their annual Gana pyākhã, and in Bhaktapur potter and farmer castes have long made masks too. Most masks combine clay, handmade Nepali paper, jute and cotton, pressed in clay moulds; some workshops use papier-mâché and boiled wheat flour. The oldest Newar masks seem to be of copper and brass, which are common in Patan with its strong metalworking tradition, while metal masks are almost unknown in Bhaktapur. Colour carries meaning: white for calm, pure figures, black for demons, red and dark tones for fierce power, and each deity has its own colour. Most god masks have a third eye on the forehead, a yak-tail fringe at the back and a metal crown. Each dance troupe traditionally works with its own Chitrakar family, who paint from model books kept at home.",
+  "history": "Ian Alsop notes a wooden mask that may date to the 17th century and observes that Lakhe demon faces resemble demons in 17th–18th century Mughal and Rajasthani miniatures. Toffin's 2014 study used photographs taken in 1931 of a Bhaktapur goddess-dance troupe performing in Kathmandu. In the 20th and 21st centuries the craft has narrowed: Purna Chitrakar of Bhaktapur, who learned from his uncle as a boy and has worked since the 1960s, was described in 2022 as perhaps the only traditional mask maker who also knows the associated rituals.",
+  "culturalSignificance": "Toffin describes Newar masks as having a distinct style, different from both Tibetan and Indian folk masks, shaped by centuries of canons passed down among Newar craftsmen. Masked dances are central to festivals such as Gai Jatra, Indra Jatra and Dashain.",
+  "religiousSignificance": "Newars regard a ritual mask as the god itself. After a mask is made it is consecrated, and it must be ritually recharged at intervals so that it can embody the deity; dancers wearing it may become possessed. Worn-out ritual masks are cremated or placed in a river, and each dancer acts as chief mourner for his mask. Initiation-only rites connected with mask deities are not described here.",
+  "socialSignificance": "Masks link many castes: Chitrakar painters make and repaint them, while dancers come from Shakya, Vajracharya, Shrestha, Jyapu, Prajapati, Malakar and other groups, most of them farmers, potters and gardeners. Funding is a growing problem; in 2022 Purna Chitrakar said the support he received was a small fraction of what the work needs, and no one in his family planned to continue it.",
+  "traditions": [
+    "Annual repainting of masks before the first performance of the dance season",
+    "Consecration of new masks",
+    "Cremation or river immersion of discarded ritual masks",
+    "Display of masks in temples on fixed lunar dates"
+  ],
+  "geography": [
+    "Bhaktapur",
+    "Lalitpur (Patan)",
+    "Thimi",
+    "Thecho",
+    "Kirtipur",
+    "Kathmandu"
+  ],
+  "period": "At least 17th century to present",
+  "communities": [
+    "Chitrakar (Pum)",
+    "Shakya (Patan)",
+    "Prajapati and Jyapu (Bhaktapur)",
+    "Malakar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur (Patan)",
+      "note": "Copper and brass masks are common, reflecting Patan's metalworking tradition; Shakyas traditionally made and painted their own masks for the Gana pyākhã."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Metal masks are extremely rare; Navadurga masks are of clay. Potter and farmer castes have also made masks."
+    },
+    {
+      "place": "Thecho (Lalitpur)",
+      "note": "The Navadurga masks are repainted every year by artists from Tangal, Patan, and the full set of masks and costumes is replaced for each twelve-year jatra."
+    },
+    {
+      "place": "Kirtipur",
+      "note": "Each Navadurga dancer carries his discarded mask to a pyre outside the town, where it is burned."
+    }
+  ],
+  "practices": [
+    "Moulding clay, paper and jute",
+    "Repoussé metal masks",
+    "Painting from model books",
+    "Varnishing",
+    "Consecration"
+  ],
+  "process": [
+    { "step": "Prepare the material", "detail": "Clay is mixed with handmade Nepali paper, jute and cotton; some workshops use papier-mâché with boiled wheat flour." },
+    { "step": "Mould the face", "detail": "The mixture is pressed into a clay mould (thāsā) to shape the face." },
+    { "step": "Dry and paint", "detail": "The mask is dried and painted in the colours and features set for each deity, following model drawings kept by the painter family." },
+    { "step": "Varnish", "detail": "The paint is sealed with varnish; in the past Chitrakars used egg white as a binder." },
+    { "step": "Finish and fit", "detail": "Ritual masks receive a crown, a yak-tail fringe at the back, eye holes and a cloth pad, and are tied on with white fabric strips." },
+    { "step": "Consecrate", "detail": "The finished mask is consecrated so that it can embody the deity." }
+  ],
+  "symbolism": [
+    "White masks: calm, pure figures",
+    "Black masks: demons",
+    "Red and dark masks: fierce strength",
+    "Green masks: noble characters",
+    "Third eye painted on the forehead of most gods"
+  ],
+  "events": [
+    "Navadurga dances",
+    "Indra Jatra (Lakhe)",
+    "Gai Jatra",
+    "Dashain"
+  ],
+  "facts": [
+    "Newars use the word for 'god' to mean a dance mask.",
+    "In Patan the oldest masks are often of copper or brass.",
+    "Bhaktapur's Navadurga masks are made for thirteen deities.",
+    "Each mask for the Bhaktapur Navadurga dance weighs about 5 to 6 kg, according to The Kathmandu Post."
+  ],
+  "audiences": {
+    "child": "Newar painters make colourful masks of gods, demons and animals for special dances. When a dancer puts on the mask, people believe the god has come to dance with them.",
+    "tourist": "Watch for masked dances at Indra Jatra, Dashain and Gai Jatra, and look for painted masks hung in temples and homes. Patan's masks are often metal; Bhaktapur's are clay.",
+    "advanced": "Toffin contrasts ritual possession troupes (Navadurga) with more recreational Devi pyākhã, noting that both rely on Chitrakar-painted masks that are consecrated, ritually recharged and finally cremated with the dancer as chief mourner. Alsop stresses that the mask, not the dancer, is the god."
+  },
+  "timeline": [
+    {
+      "date": "1931 CE",
+      "sortYear": 1931,
+      "label": "Photographs of a Bhaktapur masked goddess-dance troupe taken in Kathmandu, later studied by Toffin",
+      "sources": ["src-gapa-034"]
+    },
+    {
+      "date": "2022 CE",
+      "sortYear": 2022,
+      "label": "Thecho replaces its Navadurga masks and costumes for the twelve-year jatra",
+      "sources": ["src-gapa-023"]
+    }
+  ],
+  "related": [
+    { "id": "lakhe-dance", "relation": "masks worn in" },
+    { "id": "devi-pyakhan", "relation": "masks worn in" },
+    { "id": "mahakali-pyakhan", "relation": "masks worn in" },
+    { "id": "kartik-nach", "relation": "Patan masked dance" },
+    { "id": "paubha-painting", "relation": "also painted by Chitrakars" },
+    { "id": "repousse-metalwork", "relation": "technique used for metal masks" },
+    { "id": "thecho-village", "relation": "Navadurga masks kept at" },
+    { "id": "gai-jatra-saparu", "relation": "masks worn during" }
+  ],
+  "sources": ["src-gapa-033", "src-gapa-034", "src-gapa-035", "src-gapa-036", "src-gapa-020", "src-gapa-023"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "masked-dance",
+    "palette": ["#b3261e", "#1d3f8a", "#f2efe6", "#d4a017", "#1a1a1a"],
+    "features": [
+      "Painted clay mask with a vertical third eye",
+      "Metal crown with gilded lotus petals",
+      "Yak-tail fringe at the back of the mask",
+      "Painter working from a model book",
+      "Row of masks of different colours"
+    ],
+    "caption": "Artistic reconstruction of a Newar mask workshop"
+  },
+  "story": {
+    "title": "How a god's face is made",
+    "scenes": [
+      {
+        "heading": "The painter family",
+        "narration": "Each Newar dance troupe traditionally works with its own family of Chitrakar painters. They keep folded model books at home that show exactly how every god's face must look.",
+        "visual": "painting"
+      },
+      {
+        "heading": "Clay, paper and jute",
+        "narration": "The mask maker mixes clay with handmade paper, jute and cotton, and presses it into a clay mould to shape the face. In Patan, many old masks were made of copper or brass instead.",
+        "visual": "pottery"
+      },
+      {
+        "heading": "Colours with meaning",
+        "narration": "Each deity has its own colour. White shows a calm god, black a demon, and red a fierce and powerful one. Most gods receive a third eye painted on the forehead.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "The mask becomes the god",
+        "narration": "When the mask is finished, it is consecrated. Newars use the same word for god and for mask, and when a dancer wears it, the god is believed to dance among the people.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "A farewell",
+        "narration": "When a ritual mask is worn out, it is not simply thrown away. It is cremated or placed in a river, and its dancer mourns it like a family member.",
+        "visual": "fire-ritual"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which Newar group traditionally makes and paints masks?",
+      "options": ["Chitrakar painters", "Vajracharya priests", "Tuladhar merchants", "Rajopadhyaya Brahmins"],
+      "answer": 0,
+      "explain": "Masks are normally made by the Chitrakar painter caste, called Pum in Nepal Bhasa."
+    },
+    {
+      "q": "What material are many old masks in Patan made from?",
+      "options": ["Stone", "Copper or brass", "Glass", "Bamboo"],
+      "answer": 1,
+      "explain": "Metal masks are common in Patan, which has a strong metalworking tradition."
+    },
+    {
+      "q": "What happens to a worn-out ritual mask?",
+      "options": ["It is sold", "It is cremated or put in a river", "It is buried in a field", "It is hung on a tree"],
+      "answer": 1,
+      "explain": "Discarded ritual masks are cremated or immersed in a river."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

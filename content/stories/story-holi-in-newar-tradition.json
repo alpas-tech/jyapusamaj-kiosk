@@ -1,0 +1,52 @@
+{
+  "id": "story-holi-in-newar-tradition",
+  "entityId": "holi-in-newar-tradition",
+  "title": "The pole that opens Holi",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#f9a825",
+    "#c62828",
+    "#1565c0",
+    "#2e7d32",
+    "#ffffff"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A family duty",
+      "narration": "The Dhaalasikwo Manandhars of Ason in Kathmandu have the duty of making the Chir, the pole that opens Holi. They say the duty goes back to the time of the Malla kings.",
+      "spoken": "The Dhaalasikwo Manandhars of Ason in Kathmandu have the duty of making the Chir, the pole that opens Holi. They say the duty goes back to the time of the Malla kings.",
+      "visual": "community-gathering",
+      "audioId": "story-holi-in-newar-tradition-1",
+      "hash": "e22535cdcf7d"
+    },
+    {
+      "n": 2,
+      "heading": "Building the Chir",
+      "narration": "A long bamboo is wrapped in yellow cloth and topped with a three-tier umbrella of coloured cloth and a branch of the pomegranate tree.",
+      "spoken": "A long bamboo is wrapped in yellow cloth and topped with a three-tier umbrella of coloured cloth and a branch of the pomegranate tree.",
+      "visual": "textile",
+      "audioId": "story-holi-in-newar-tradition-2",
+      "hash": "ff23820486ce"
+    },
+    {
+      "n": 3,
+      "heading": "Raising day",
+      "narration": "On the eighth day of the bright half of Falgun, the Chir is raised at Basantapur, and coloured cloth is hung at the Krishna Temple in Patan.",
+      "spoken": "On the eighth day of the bright half of Falgun, the Chir is raised at Basantapur, and coloured cloth is hung at the Krishna Temple in Patan.",
+      "visual": "procession",
+      "audioId": "story-holi-in-newar-tradition-3",
+      "hash": "2229b830fc7f"
+    },
+    {
+      "n": 4,
+      "heading": "The full moon",
+      "narration": "A week later, on Holi Punhi, people play with colours. That evening the Chir is taken down and burned, a sign of good overcoming cruelty.",
+      "spoken": "A week later, on Holi Punhi, people play with colours. That evening the Chir is taken down and burned, a sign of good overcoming cruelty.",
+      "visual": "fire-ritual",
+      "audioId": "story-holi-in-newar-tradition-4",
+      "hash": "9b25c509eab8"
+    }
+  ]
+}

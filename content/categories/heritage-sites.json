@@ -1,0 +1,15 @@
+{
+  "id": "heritage-sites",
+  "order": 7,
+  "title": {
+    "en": "Heritage Sites",
+    "ne": "सम्पदा स्थल",
+    "new": null
+  },
+  "blurb": "Squares, temples, monasteries and settlements to visit.",
+  "icon": "palace",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

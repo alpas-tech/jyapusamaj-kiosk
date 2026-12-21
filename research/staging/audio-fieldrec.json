@@ -1,0 +1,29 @@
+[
+  {
+    "id": "rec-patan-thunderstorm-2014",
+    "entityIds": ["lalitpur-city"],
+    "title": "Patan at the start of a thunderstorm",
+    "description": "Recorded from an open window in Patan: the first thunder of a storm, an aeroplane passing overhead and dogs barking.",
+    "kind": "field-recording",
+    "authenticity": "authentic-field-recording",
+    "place": "Patan (Lalitpur), Kathmandu Valley",
+    "recorded": "2014-03-22",
+    "recordist": "remyg1 (radio aporee ::: maps contributor)",
+    "equipment": "Zoom H1, 128 kb/s MP3 (as uploaded)",
+    "source": "Internet Archive — radio aporee ::: maps collection",
+    "sourceUrl": "https://archive.org/details/aporee_22200_25772",
+    "originalUrl": "https://archive.org/download/aporee_22200_25772/AirplaneandstorminPatan.MP3",
+    "aporeeUrl": "https://aporee.org/maps/?loc=22200",
+    "licence": "Public Domain Mark 1.0 (as published by the recordist on radio aporee ::: maps)",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "permissions": { "commercial": true, "modification": true, "redistribution": true, "attributionRequired": false },
+    "attribution": "“Patan, Kathmandu, Nepal – Beginning of a thunderstorm in Kathmandu” by remyg1, radio aporee ::: maps, via Internet Archive (Public Domain Mark).",
+    "downloaded": "2026-12-21",
+    "originalFile": "production/audio-src/recordings/aporee-22200-25772.mp3",
+    "originalSha256": "33afbe5addd6556b5c62d8a5066de315e2b9356066a10619ee24f1ce6ed659fa",
+    "consent": "Public environmental sound; no identifiable speech or persons.",
+    "culturalContext": "Everyday urban soundscape; no sacred or ceremonial content.",
+    "curatedBy": "research agent (directive 3 audio survey)",
+    "curationNote": "Licence is the recordist's own designation on radio aporee; the uploader account is radio@aporee.org (the project's official Internet Archive account). Recorded in March, so this is a pre-monsoon storm — not presented as monsoon or as agricultural sound."
+  }
+]

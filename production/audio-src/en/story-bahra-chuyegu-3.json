@@ -1,0 +1,18 @@
+{
+ "id": "story-bahra-chuyegu-3",
+ "hash": "bb516a67fcd5",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7526,
+ "text": "After a few days her aunts, cousins and friends visit, bringing tasty foods, playing games and helping her with beauty treatments.",
+ "seconds": 8.275,
+ "charsPerSec": 15.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

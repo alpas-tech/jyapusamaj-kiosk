@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="A square built by kings: A crossroads city (generated artistic reconstruction)">
+<title>A square built by kings: A crossroads city — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#230c08" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#5a4912" opacity=".12"/>
+<path d="M120 150 Q400 60 680 150 Q760 320 680 470 Q400 560 120 470 Q40 320 120 150Z" fill="#cfe0b4" stroke="#7c866c" stroke-width="4"/><path d="M150 280 Q400 330 650 260" stroke="#7fb8d8" stroke-width="6" fill="none"/><circle cx="330" cy="250" r="10" fill="#2a1a12"/><text x="330" y="288" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" fill="#2a1a12">Kathmandu</text><circle cx="360" cy="360" r="16" fill="#c9a227"/><text x="360" y="398" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" fill="#2a1a12">Lalitpur</text><circle cx="560" cy="290" r="10" fill="#2a1a12"/><text x="560" y="328" text-anchor="middle" font-family="Noto Sans, sans-serif" font-size="22" fill="#2a1a12">Bhaktapur</text>
+<rect x="0" y="594" width="800" height="6" fill="#8b2e1f"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+ "id": "story-guthi-system-5",
+ "hash": "d241e958b800",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7061,
+ "text": "तैपनि उपत्यकाका धेरै ठूला जात्राहरू, पाटनको रातो मच्छिन्द्रनाथ रथयात्रासमेत, आज पनि गुठीहरूले नै चलाउँछन्। सन् दुई हजार उन्नाइसमा तिनको रक्षाका लागि हजारौं मानिस काठमाडौंमा प्रदर्शनमा उत्रिए।",
+ "seconds": 14.8,
+ "charsPerSec": 12.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-yomari-punhi",
+ "hash": "6c3fee376085",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7866,
+ "text": "Yomari Punhi. The Newar rice-harvest festival on the full moon of Thinla, when families make yomari dumplings from new rice, offer them to Annapurna and store them in the grain basket. Yomari is one of the most distinctive Newar foods, and the festival celebrates the end of the agricultural year's main harvest.",
+ "seconds": 20.075,
+ "charsPerSec": 15.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

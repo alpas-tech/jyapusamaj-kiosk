@@ -1,0 +1,60 @@
+{
+  "id": "story-gurumapa-legend",
+  "entityId": "gurumapa-legend",
+  "title": "The gambler and the ogre",
+  "category": "folklore",
+  "status": "published",
+  "palette": [
+    "#6b4226",
+    "#2f4f2f",
+    "#d4a373",
+    "#8b0000"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A gambler's fall",
+      "narration": "In Itum Bahal in old Kathmandu lived a gambler named Kesh Chandra. He lost everything, even his plate, so his sister served his rice on the floor.",
+      "spoken": "In Itum Bahal in old Kathmandu lived a gambler named Kesh Chandra. He lost everything, even his plate, so his sister served his rice on the floor.",
+      "visual": "courtyard",
+      "audioId": "story-gurumapa-legend-1",
+      "hash": "b8c60d0d2461"
+    },
+    {
+      "n": 2,
+      "heading": "Gold from the pigeons",
+      "narration": "Ashamed, he took the food to the forest and fell asleep. Pigeons ate it, and out of pity left droppings that turned to gold.",
+      "spoken": "Ashamed, he took the food to the forest and fell asleep. Pigeons ate it, and out of pity left droppings that turned to gold.",
+      "visual": "storyteller",
+      "audioId": "story-gurumapa-legend-2",
+      "hash": "c3df8ce53f1d"
+    },
+    {
+      "n": 3,
+      "heading": "Uncle Gurumapa",
+      "narration": "A man-eating ogre called Gurumapa came near. Kesh Chandra called him uncle and asked him to carry the gold home, promising him a feast and any child whose parents called his name.",
+      "spoken": "A man-eating ogre called Gurumapa came near. Kesh Chandra called him uncle and asked him to carry the gold home, promising him a feast and any child whose parents called his name.",
+      "visual": "storyteller",
+      "audioId": "story-gurumapa-legend-3",
+      "hash": "bd4c488d107a"
+    },
+    {
+      "n": 4,
+      "heading": "Trouble in the courtyard",
+      "narration": "Gurumapa lived in the attic at Itum Bahal, and children began to disappear. The worried neighbours had to find a solution.",
+      "spoken": "Gurumapa lived in the attic at Itum Bahal, and children began to disappear. The worried neighbours had to find a solution.",
+      "visual": "courtyard",
+      "audioId": "story-gurumapa-legend-4",
+      "hash": "046127640e7f"
+    },
+    {
+      "n": 5,
+      "heading": "A feast in the field",
+      "narration": "They persuaded Gurumapa to move to the open field of Tundikhel. In return, every year they carry him a great feast of rice and buffalo meat.",
+      "spoken": "They persuaded Gurumapa to move to the open field of Tundikhel. In return, every year they carry him a great feast of rice and buffalo meat.",
+      "visual": "community-gathering",
+      "audioId": "story-gurumapa-legend-5",
+      "hash": "b18bdf55c027"
+    }
+  ]
+}

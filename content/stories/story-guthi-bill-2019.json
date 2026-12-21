@@ -1,0 +1,51 @@
+{
+  "id": "story-guthi-bill-2019",
+  "entityId": "guthi-bill-2019",
+  "title": "When the valley marched for its guthis",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#c8102e",
+    "#003893",
+    "#1f1f1f",
+    "#f2e6cc"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A new bill",
+      "narration": "On 29 April 2019, a bill was tabled in Nepal's National Assembly. It proposed a new commission that could take over both public and private guthis, the trusts that run temples and festivals.",
+      "spoken": "On 29 April 2019, a bill was tabled in Nepal's National Assembly. It proposed a new commission that could take over both public and private guthis, the trusts that run temples and festivals.",
+      "visual": "timeline",
+      "audioId": "story-guthi-bill-2019-1",
+      "hash": "c13eaadcff2f"
+    },
+    {
+      "n": 2,
+      "heading": "Fear for the festivals",
+      "narration": "Guthi members feared the state would control chariots, sacred images and ritual jewellery, and that small guthis would disappear. Protests began in early June.",
+      "spoken": "Guthi members feared the state would control chariots, sacred images and ritual jewellery, and that small guthis would disappear. Protests began in early June.",
+      "visual": "chariot",
+      "audioId": "story-guthi-bill-2019-2",
+      "hash": "943a059fb172"
+    },
+    {
+      "n": 3,
+      "heading": "The government steps back",
+      "narration": "On 18 June 2019, after widespread criticism, the government announced that it would withdraw the bill from the National Assembly.",
+      "spoken": "On 18 June 2019, after widespread criticism, the government announced that it would withdraw the bill from the National Assembly.",
+      "visual": "community-gathering",
+      "audioId": "story-guthi-bill-2019-3",
+      "hash": "04e165c252ed"
+    },
+    {
+      "n": 4,
+      "heading": "Maitighar fills with drums",
+      "narration": "The next day, thousands of people gathered around Maitighar Mandala in Kathmandu with flags, placards and traditional drums, asking that the bill be scrapped for good.",
+      "spoken": "The next day, thousands of people gathered around Maitighar Mandala in Kathmandu with flags, placards and traditional drums, asking that the bill be scrapped for good.",
+      "visual": "procession",
+      "audioId": "story-guthi-bill-2019-4",
+      "hash": "3dac1521b23b"
+    }
+  ]
+}

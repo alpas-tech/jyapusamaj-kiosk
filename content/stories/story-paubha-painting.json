@@ -1,0 +1,52 @@
+{
+  "id": "story-paubha-painting",
+  "entityId": "paubha-painting",
+  "title": "Opening the eyes",
+  "category": "arts",
+  "status": "published",
+  "palette": [
+    "#8b1a1a",
+    "#1f4e79",
+    "#d4a017",
+    "#2e5e3e",
+    "#f2e8cf"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Study first",
+      "narration": "Before any paint touches cloth, the painter chooses a deity and studies it in old Sanskrit texts, so every hand, colour and symbol is right.",
+      "spoken": "Before any paint touches cloth, the painter chooses a deity and studies it in old Sanskrit texts, so every hand, colour and symbol is right.",
+      "visual": "manuscript",
+      "audioId": "story-paubha-painting-1",
+      "hash": "55ec8ad6f336"
+    },
+    {
+      "n": 2,
+      "heading": "A white canvas",
+      "narration": "Cloth is coated with buffalo glue and white clay, then rubbed smooth with a stone until the surface is ready for paint.",
+      "spoken": "Cloth is coated with buffalo glue and white clay, then rubbed smooth with a stone until the surface is ready for paint.",
+      "visual": "textile",
+      "audioId": "story-paubha-painting-2",
+      "hash": "73974c34460b"
+    },
+    {
+      "n": 3,
+      "heading": "Colours from the earth",
+      "narration": "Colours are ground from stones and plants, and gold is used for the brightest details. The painter follows strict rules of proportion.",
+      "spoken": "Colours are ground from stones and plants, and gold is used for the brightest details. The painter follows strict rules of proportion.",
+      "visual": "painting",
+      "audioId": "story-paubha-painting-3",
+      "hash": "25c75c6d9c41"
+    },
+    {
+      "n": 4,
+      "heading": "The eyes come last",
+      "narration": "At the very end the deity's eyes are painted in a ritual called mikha chayekegu. Now the painting can be worshipped.",
+      "spoken": "At the very end the deity's eyes are painted in a ritual called mikha chayekegu. Now the painting can be worshipped.",
+      "visual": "painting",
+      "audioId": "story-paubha-painting-4",
+      "hash": "1308afd4502a"
+    }
+  ]
+}

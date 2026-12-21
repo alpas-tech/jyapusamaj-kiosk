@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bhusya cymbals: artistic reconstruction based on documented descriptions (generated artistic reconstruction)">
+<title>Bhusya cymbals — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#32290a" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#3f2f09" opacity=".12"/>
+<ellipse cx="290" cy="330" rx="150" ry="150" fill="#c9a227"/><ellipse cx="290" cy="330" rx="40" ry="40" fill="#a1821f"/><ellipse cx="520" cy="330" rx="150" ry="150" fill="#b99524"/><ellipse cx="520" cy="330" rx="40" ry="40" fill="#977a1d"/><circle cx="290" cy="330" r="70" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="290" cy="330" r="88" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="290" cy="330" r="106" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="290" cy="330" r="124" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="290" cy="330" r="142" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="520" cy="330" r="70" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="520" cy="330" r="88" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="520" cy="330" r="106" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="520" cy="330" r="124" fill="none" stroke="#e1b52c" stroke-width="1.5"/><circle cx="520" cy="330" r="142" fill="none" stroke="#e1b52c" stroke-width="1.5"/><path d="M290 330 Q405 200 520 330" stroke="#8b6914" stroke-width="6" fill="none"/>
+<rect x="0" y="594" width="800" height="6" fill="#c9a227"/>
+</svg>

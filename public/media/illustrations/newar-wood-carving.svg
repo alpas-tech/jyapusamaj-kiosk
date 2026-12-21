@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artistic reconstruction of Newar woodcarving (generated artistic reconstruction)">
+<title>Newar Wood Carving — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#170f09" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#3f2913" opacity=".12"/>
+<rect x="300" y="80" width="200" height="440" fill="#5a3a22"/><path d="M320 110 q80 -40 160 0 q-80 40 -160 0" fill="none" stroke="#905d36" stroke-width="4"/><path d="M320 180 q80 -40 160 0 q-80 40 -160 0" fill="none" stroke="#905d36" stroke-width="4"/><path d="M320 250 q80 -40 160 0 q-80 40 -160 0" fill="none" stroke="#905d36" stroke-width="4"/><path d="M320 320 q80 -40 160 0 q-80 40 -160 0" fill="none" stroke="#905d36" stroke-width="4"/><path d="M320 390 q80 -40 160 0 q-80 40 -160 0" fill="none" stroke="#905d36" stroke-width="4"/><path d="M320 460 q80 -40 160 0 q-80 40 -160 0" fill="none" stroke="#905d36" stroke-width="4"/><ellipse cx="400" cy="300" rx="40" ry="70" fill="#754b2c"/><circle cx="400" cy="220" r="26" fill="#754b2c"/><line x1="560" y1="380" x2="640" y2="300" stroke="#888" stroke-width="8"/><rect x="620" y="270" width="40" height="40" fill="#5a3520"/>
+<rect x="0" y="594" width="800" height="6" fill="#5a3a22"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+ "id": "topic-manga-hiti",
+ "hash": "8ce199c7c231",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7351,
+ "text": "Manga Hiti. A sunken stone water spout beside Patan Durbar Square, built in 570 CE according to its foundation inscription. It is the oldest working hiti on record in the Kathmandu Valley, and water still flows from its makara-shaped spouts. It is a working example of the Licchavi water engineering that the hiti system grew from, and it remains a lively public space in central Patan.",
+ "seconds": 26.275,
+ "charsPerSec": 14.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-navadurga-dance-4",
+ "hash": "f22eeda6b9fb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7429,
+ "text": "Every twelve years Thecho and Sunakothi hold a great jatra lasting months. New masks are made, everyone shares a huge feast, and the village follows strict rules until the final dance.",
+ "seconds": 13.725,
+ "charsPerSec": 13.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

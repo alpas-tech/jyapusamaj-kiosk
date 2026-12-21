@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "df87c6fa72eb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7975,
+ "text": "An elder offers the first bite of rice pudding. Then relatives take turns feeding the baby, and give small tastes from a brass plate of many foods.",
+ "seconds": 9.45,
+ "charsPerSec": 15.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

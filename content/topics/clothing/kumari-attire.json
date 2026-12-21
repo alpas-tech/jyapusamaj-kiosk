@@ -1,0 +1,183 @@
+{
+  "id": "kumari-attire",
+  "category": "clothing",
+  "subcategory": "ritual attire",
+  "title": {
+    "en": "Attire of the Kumari (living goddess)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Kumari dress",
+    "Kumari ornaments"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "agni chakchuu",
+      "meaning": "\"fire eye\": the silver third eye set in the Kumari's forehead tika"
+    }
+  ],
+  "summary": "In public the Kumari, the living goddess of Kathmandu, Patan and Bhaktapur, wears only red, with a topknot, kohl-lined eyes, a painted third eye and silver and gold ornaments including a tayo and naga chains.",
+  "description": "The Kumari wears only red, the colour of creative energy usually reserved for married women. For festivals and formal appearances she wears a long red robe reaching the feet, a red blouse and, in some accounts, a red turban; her hair is bound into a topknot decorated with flowers. Thick kohl lines extend from her eyes to her temples, and on festival days a red tika is painted on her forehead with a silver agni chakchuu, the \"fire eye\" or third eye, at its centre. She wears silver and gold ornaments: National Geographic describes a silver necklace believed to give her divine power, a silver amulet and silver bell anklets, with her feet stained vermilion. In Kathmandu her set includes a golden naga chain and a small golden tayo under an eight-headed naga, believed to date from near the end of Malla rule. Families must have new festival dresses made at least twice a year. In Patan the Kumari is chosen from the Buddhist lineage of Hakha Bahal and, unlike the Kathmandu Kumari, lives with her family. Only what is publicly visible is described here.",
+  "history": "The Kathmandu Kumari's ornaments are believed to date from near the end of the Malla period and are passed from one Kumari to the next.",
+  "culturalSignificance": "The red dress and ornaments transform a young girl into the visible form of the goddess during festivals.",
+  "religiousSignificance": "Red is linked to divinity, power and creative energy; the third eye is believed to destroy evil.",
+  "socialSignificance": "Families bear the cost of new festival dresses each year; on ordinary days the Kumari may wear clothes offered by worshippers.",
+  "traditions": [
+    "Kumari Jatra and Indra Jatra (Kathmandu)",
+    "Festival appearances of the Patan Kumari"
+  ],
+  "geography": [
+    "Lalitpur (Patan), Hakha Bahal",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Ornament set believed late Malla period; tradition continues today",
+  "communities": [
+    "Vajracharya lineage of Hakha Bahal (Patan Kumari)",
+    "Shakya (Kathmandu Kumari)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "The Kumari comes from the Buddhist lineage of Hakha Bahal and lives with her family (National Geographic, 2015)."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "The Royal Kumari lives in the Kumari Chhen at Basantapur and wears a golden naga chain and tayo dated to late Malla rule (ECS Nepal, 2010)."
+    }
+  ],
+  "practices": [
+    "Only red clothing",
+    "Hair in a topknot",
+    "Kohl lines to the temples",
+    "Red tika with silver fire eye on festival days"
+  ],
+  "process": [
+    {
+      "step": "Red robe",
+      "detail": "A long red robe and red blouse are put on for festival appearances."
+    },
+    {
+      "step": "Hair",
+      "detail": "The hair is gathered into a topknot and decorated with flowers."
+    },
+    {
+      "step": "Eyes",
+      "detail": "Thick kohl lines are drawn from the eyes to the temples."
+    },
+    {
+      "step": "Fire eye",
+      "detail": "A red tika is painted on the forehead with a silver agni chakchuu at its centre."
+    },
+    {
+      "step": "Ornaments",
+      "detail": "Silver and gold necklaces, an amulet, bell anklets and, in Kathmandu, a naga chain and tayo are added."
+    }
+  ],
+  "symbolism": [
+    "Red: creative energy, divinity and power",
+    "Third eye: destruction of evil",
+    "Naga: guardianship and protection"
+  ],
+  "events": [
+    "kumari-jatra",
+    "yenya-indra-jatra"
+  ],
+  "facts": [
+    "A Kumari wears only red.",
+    "The silver \"fire eye\" is called agni chakchuu.",
+    "The Patan Kumari is chosen from the Buddhist lineage of Hakha Bahal.",
+    "New festival dresses must be made at least twice a year."
+  ],
+  "audiences": {
+    "child": "The Kumari is a young girl honoured as a living goddess. She wears all red, has her hair in a topknot and has a special third eye painted on her forehead.",
+    "tourist": "The Patan Kumari lives with her family in Patan and is dressed in her full red attire, kohl and fire eye for festival days.",
+    "advanced": "Sources differ on caste: Kathmandu's Kumari is drawn from Shakya families, while Patan's comes from the Vajracharya lineage of Hakha Bahal. Restricted rites of selection and private worship are intentionally not described."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "kumari-of-patan",
+      "relation": "worn by"
+    },
+    {
+      "id": "kumari-jatra",
+      "relation": "worn at"
+    },
+    {
+      "id": "tayo-necklace",
+      "relation": "includes"
+    },
+    {
+      "id": "newar-jewellery",
+      "relation": "includes"
+    },
+    {
+      "id": "kumari-legend",
+      "relation": "related to"
+    },
+    {
+      "id": "malla-period",
+      "relation": "ornaments date from"
+    }
+  ],
+  "sources": [
+    "src-cloth-013",
+    "src-cloth-012",
+    "src-cloth-006",
+    "src-cloth-008"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "garment-female",
+    "palette": [
+      "#b3202a",
+      "#d4a537",
+      "#c4c4cc",
+      "#1c1a1a"
+    ],
+    "features": [
+      "All-red robe and blouse",
+      "Topknot with flowers",
+      "Kohl lines to the temples",
+      "Red tika with silver fire eye",
+      "Silver bell anklets"
+    ],
+    "caption": "The publicly seen dress of a Kumari. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What colour does the Kumari wear?",
+      "options": [
+        "Only white",
+        "Only red",
+        "Black and red",
+        "Yellow"
+      ],
+      "answer": 1,
+      "explain": "A living goddess wears only red."
+    },
+    {
+      "q": "What is the agni chakchuu?",
+      "options": [
+        "A drum",
+        "The silver \"fire eye\" on her forehead",
+        "Her throne",
+        "A shawl"
+      ],
+      "answer": 1,
+      "explain": "It is the silver third eye set in her festival tika."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

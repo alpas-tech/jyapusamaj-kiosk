@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-5",
+ "hash": "790ec41c8a62",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7503,
+ "text": "The ban on writing in Nepal Bhasa was lifted in 1946, and in 1951 Rana rule came to an end. The writers who had kept their language alive became heroes of Newar culture.",
+ "seconds": 15.525,
+ "charsPerSec": 10.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

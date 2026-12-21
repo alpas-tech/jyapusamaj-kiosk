@@ -1,0 +1,156 @@
+{
+  "id": "manga-hiti",
+  "category": "heritage-sites",
+  "subcategory": "stone water spout",
+  "title": {
+    "en": "Manga Hiti",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "hiti",
+      "meaning": "stone water spout"
+    },
+    {
+      "term": null,
+      "romanized": "hitimanga",
+      "meaning": "makara-shaped spout"
+    }
+  ],
+  "summary": "A sunken stone water spout beside Patan Durbar Square, built in 570 CE according to its foundation inscription. It is the oldest working hiti on record in the Kathmandu Valley, and water still flows from its makara-shaped spouts.",
+  "description": "Manga Hiti sits below street level at Mangal Bazar, next to the palace square. Stone steps lead down to a cruciform pool where water pours from three carved stone spouts shaped like makaras. A makara is a mythical beast with a crocodile's snout, an elephant's trunk and a peacock's tail. Beside it stand the Mani Mandapa, wooden pillared pavilions that King Yoganarendra Malla had renovated in 1701. Manga Hiti is still one of Patan's most used spouts, but its flow has dropped sharply in recent years because nearby construction has blocked its water channel.",
+  "history": "Its foundation inscription dates it to 570 CE, in the Licchavi period, which makes it the oldest working hiti on record. The neighbouring Mani Mandapa council hall existed before 1701, when King Yoganarendra Malla had it renovated.",
+  "culturalSignificance": "It is a working example of the Licchavi water engineering that the hiti system grew from, and it remains a lively public space in central Patan.",
+  "religiousSignificance": "Like other hitis, its spouts and carvings combine water supply with sacred imagery.",
+  "socialSignificance": "For centuries it has been a place to collect water, wash and meet neighbours.",
+  "traditions": [],
+  "geography": [
+    "Mangal Bazar, beside Patan Durbar Square, Lalitpur"
+  ],
+  "period": "Licchavi period (570 CE)",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Hadigaon, Kathmandu",
+      "note": "A spout at Hadigaon is recorded around 550 CE, but Manga Hiti is the oldest still working on record."
+    }
+  ],
+  "practices": [
+    "Collecting drinking water",
+    "Washing and bathing"
+  ],
+  "process": null,
+  "symbolism": [
+    "Makara as a guardian of water"
+  ],
+  "events": [],
+  "facts": [
+    "It has three makara-shaped stone spouts.",
+    "Its flow has decreased because development blocked its canal.",
+    "The Mani Mandapa pavilions beside it were renovated in 1701."
+  ],
+  "audiences": {
+    "child": "Water has been pouring out of these stone dragon-like spouts for about 1,450 years! People still come here to collect water today.",
+    "tourist": "Manga Hiti is right at the north-west corner of Patan Durbar Square, below street level. Step down quietly; locals still use it for water and washing.",
+    "advanced": "The 570 CE date comes from its foundation inscription. Licchavi inscriptions call such spouts pranali; the term hiti appears in the Malla period."
+  },
+  "timeline": [
+    {
+      "date": "570 CE",
+      "sortYear": 570,
+      "label": "Built, according to its foundation inscription",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021"
+      ]
+    },
+    {
+      "date": "1701 CE",
+      "sortYear": 1701,
+      "label": "Yoganarendra Malla renovates the adjacent Mani Mandapa",
+      "sources": [
+        "src-arch-033"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "hiti-water-system",
+      "relation": "oldest working example of"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "beside"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "built in"
+    },
+    {
+      "id": "pati-rest-house",
+      "relation": "next to the Mani Mandapa"
+    },
+    {
+      "id": "stone-carving",
+      "relation": "carved spouts"
+    }
+  ],
+  "sources": [
+    "src-arch-020",
+    "src-arch-021",
+    "src-arch-033"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "water-spout",
+    "palette": [
+      "#6f6a5e",
+      "#3f3d38",
+      "#5f7f7a",
+      "#8b2e1f"
+    ],
+    "features": [
+      "Sunken cruciform stone basin",
+      "Three makara-shaped stone spouts",
+      "Stone steps descending from street level",
+      "Wooden pillared Mani Mandapa pavilion alongside"
+    ],
+    "caption": "Artistic reconstruction of Manga Hiti"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "According to its inscription, when was Manga Hiti built?",
+      "options": [
+        "570 CE",
+        "1637 CE",
+        "1934 CE"
+      ],
+      "answer": 0,
+      "explain": "Its foundation inscription is dated 570 CE."
+    },
+    {
+      "q": "What creature are its spouts shaped like?",
+      "options": [
+        "Makara",
+        "Tiger",
+        "Peacock only"
+      ],
+      "answer": 0,
+      "explain": "The three spouts are carved as makaras."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

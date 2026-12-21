@@ -1,0 +1,51 @@
+{
+  "id": "story-yomari-punhi",
+  "entityId": "yomari-punhi",
+  "title": "The sweet of the harvest moon",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#f5f0e6",
+    "#6d4c41",
+    "#d7a86e",
+    "#2e7d32"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The harvest is in",
+      "narration": "When the rice harvest ends, Newar families mark the full moon of Thinla with Yomari Punhi.",
+      "spoken": "When the rice harvest ends, Newar families mark the full moon of Thinla with Yomari Punhi.",
+      "visual": "harvest",
+      "audioId": "story-yomari-punhi-1",
+      "hash": "2c711780ff26"
+    },
+    {
+      "n": 2,
+      "heading": "A couple and a beggar",
+      "narration": "A local legend says a couple in Panchal, today's Panauti, first made yomari. Kubera, god of wealth, came disguised as a beggar, ate their yomari and blessed them with riches.",
+      "spoken": "A local legend says a couple in Panchal, today's Panauti, first made yomari. Kubera, god of wealth, came disguised as a beggar, ate their yomari and blessed them with riches.",
+      "visual": "storyteller",
+      "audioId": "story-yomari-punhi-2",
+      "hash": "cab3aed1a3b2"
+    },
+    {
+      "n": 3,
+      "heading": "Making yomari",
+      "narration": "Families shape flour from the new rice into fish-like dumplings and little gods, fill them with molasses and sesame, and steam them.",
+      "spoken": "Families shape flour from the new rice into fish-like dumplings and little gods, fill them with molasses and sesame, and steam them.",
+      "visual": "food-item",
+      "audioId": "story-yomari-punhi-3",
+      "hash": "3714a75155d7"
+    },
+    {
+      "n": 4,
+      "heading": "Thanks to Annapurna",
+      "narration": "The yomari are offered to Annapurna, goddess of grain, and placed in the grain basket. In the evening children go door to door asking for yomari.",
+      "spoken": "The yomari are offered to Annapurna, goddess of grain, and placed in the grain basket. In the evening children go door to door asking for yomari.",
+      "visual": "ritual-offering",
+      "audioId": "story-yomari-punhi-4",
+      "hash": "251794e3f632"
+    }
+  ]
+}

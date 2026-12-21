@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-5",
+ "hash": "b61f12398931",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7938,
+ "text": "Finally a relative, often the maternal uncle, carries the baby to the neighbourhood Ganesh shrine for blessings.",
+ "seconds": 7.025,
+ "charsPerSec": 15.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

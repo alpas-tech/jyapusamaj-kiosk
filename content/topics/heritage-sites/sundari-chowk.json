@@ -1,0 +1,177 @@
+{
+  "id": "sundari-chowk",
+  "category": "heritage-sites",
+  "subcategory": "palace courtyard",
+  "title": {
+    "en": "Sundari Chowk and Tusha Hiti",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Sundari Chok",
+    "Tusha Hiti",
+    "Tusa Hiti"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "hiti",
+      "meaning": "water spout / stepwell"
+    }
+  ],
+  "summary": "A royal courtyard of the Patan palace, built under King Siddhi Narasimha Malla, around a sunken stepwell called the Tusha Hiti. The stepwell is lined with 72 carved stone deities and crowned by a miniature stone temple thought to be the model for Krishna Mandir.",
+  "description": "Sundari Chowk lies south of Mul Chowk in the Patan palace. In its centre is the Tusha Hiti, a sunken stepwell with a cusped, rounded plan. Its walls carry three rows of carved stone sculptures, 72 in all, and a miniature stone temple stands on the main axis. Spring water once flowed from a gilt repoussé spout guarded by figures of Lakshmi-Narayan and Garuda. Thieves stole the spout figures in 2010; a replica was installed in 2011, and police later recovered the original. The stepwell is usually called a royal bath. Some scholars question that, because neither its name nor its use is recorded in historical sources, and one writer argues it would be sacrilege to bathe in a shrine so crowded with deities. Since 2017 the restored courtyard has been part of the Patan Museum.",
+  "history": "King Siddhi Narasimha Malla commissioned the Tusha Hiti, most likely for ritual ablutions. KVPT gives 1647, Nepali Times gives 1642 for the courtyard, and Wikipedia notes that scholars also cite 1626 and 1627. Poor drainage let water seep into the carvings over time. KVPT restored the stepwell from 2008 to 2010 and continued work on the courtyard after the 2015 earthquake. In 2017 Sundari Chowk was added to the Patan Museum.",
+  "culturalSignificance": "Nepali Times called it the crown jewel of Malla-period stone art in the Kathmandu Valley. Its miniature temple is older than Krishna Mandir and is thought to have been the model for it.",
+  "religiousSignificance": "The carved deities make the stepwell a shrine as much as a water source. The spout is guarded by Lakshmi-Narayan and Garuda.",
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "South of Mul Chowk, Patan palace, Patan Durbar Square"
+  ],
+  "period": "17th century (Malla period)",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "The construction year is given as 1647 (KVPT), 1642 (Nepali Times), or 1626/1627 (other scholars cited by Wikipedia)."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Water as sacred, flowing through a shrine of deities"
+  ],
+  "events": [
+    "2010 theft of the spout figures",
+    "2017 opening as part of the Patan Museum"
+  ],
+  "facts": [
+    "Three rows of 72 carved stone sculptures line the stepwell.",
+    "Water reached the hiti through a spring channel from Lagankhel.",
+    "Restorers used photos from 1968 by Mary Slusser to check details."
+  ],
+  "audiences": {
+    "child": "Deep in the palace is a stone pool with 72 gods carved around its walls, all watching the water. A tiny stone temple sits on top like a crown.",
+    "tourist": "Sundari Chowk is entered through the Patan Museum. Look for the miniature temple above the stepwell and compare it with Krishna Mandir out on the square.",
+    "advanced": "Scholars debate whether the Tusha Hiti was a bath, since its function is not recorded in historical sources. Its dating ranges from 1626 to 1647."
+  },
+  "timeline": [
+    {
+      "date": "1647 CE",
+      "sortYear": 1647,
+      "label": "Tusha Hiti commissioned by Siddhi Narasimha Malla (KVPT date)",
+      "sources": [
+        "src-arch-023"
+      ]
+    },
+    {
+      "date": "2008–2010 CE",
+      "sortYear": 2009,
+      "label": "KVPT restoration of the stepwell",
+      "sources": [
+        "src-arch-023",
+        "src-arch-024"
+      ]
+    },
+    {
+      "date": "March 2011",
+      "sortYear": 2011,
+      "label": "Replica of the stolen spout installed",
+      "sources": [
+        "src-arch-023"
+      ]
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Restored courtyard added to the Patan Museum",
+      "sources": [
+        "src-arch-025"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "patan-durbar-square",
+      "relation": "part of the palace at"
+    },
+    {
+      "id": "krishna-mandir",
+      "relation": "miniature model of"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "royal example of"
+    },
+    {
+      "id": "stone-carving",
+      "relation": "showcase of"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "relation": "commissioned by"
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "relation": "now part of"
+    }
+  ],
+  "sources": [
+    "src-arch-023",
+    "src-arch-024",
+    "src-arch-025",
+    "src-arch-001"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "water-spout",
+    "palette": [
+      "#7d7a70",
+      "#4b4a44",
+      "#c9a227",
+      "#8b2e1f"
+    ],
+    "features": [
+      "Sunken stepwell with a cusped plan",
+      "Three rows of 72 carved stone deities",
+      "Miniature stone temple on the main axis",
+      "Gilt repoussé water spout",
+      "Palace wings with carved windows around the courtyard"
+    ],
+    "caption": "Artistic reconstruction of the Tusha Hiti in Sundari Chowk"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How many carved stone sculptures line the Tusha Hiti?",
+      "options": [
+        "12",
+        "72",
+        "108"
+      ],
+      "answer": 1,
+      "explain": "Three rows of 72 carved stone sculptures line its walls."
+    },
+    {
+      "q": "Which temple is the miniature on the Tusha Hiti thought to be a model for?",
+      "options": [
+        "Krishna Mandir",
+        "Kumbheshwar",
+        "Golden Temple"
+      ],
+      "answer": 0,
+      "explain": "The miniature stone temple predates Krishna Mandir and is thought to be its model."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

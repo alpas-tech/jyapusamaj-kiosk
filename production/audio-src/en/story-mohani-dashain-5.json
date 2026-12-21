@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-5",
+ "hash": "ef8978350974",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7506,
+ "text": "In the palace courtyard of Patan, masked dancers perform the dance of the eight mother goddesses, a tradition said to date back to the 17th century.",
+ "seconds": 9.8,
+ "charsPerSec": 15.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

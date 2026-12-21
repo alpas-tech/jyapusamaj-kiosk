@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-wood-carving",
+ "hash": "bc410a49a844",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7241,
+ "text": "Newar Wood Carving. Newar carvers have filled the Kathmandu Valley with carved roof struts, toranas over doors, windows and pillars. The oldest known wooden torana is radiocarbon-dated to 900–1030 CE. The Shilpakar families of Bhaktapur and Patan and the workshops of Bungamati keep the craft alive. Carved wood gives Newar architecture much of its character, and carved windows are seen as a symbol of Newar identity.",
+ "seconds": 28.25,
+ "charsPerSec": 14.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

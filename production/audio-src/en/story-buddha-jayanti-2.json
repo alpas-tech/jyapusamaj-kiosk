@@ -1,0 +1,18 @@
+{
+ "id": "story-buddha-jayanti-2",
+ "hash": "bec7c2427577",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7611,
+ "text": "Tradition holds that his enlightenment and his passing away also fell on this same full-moon day.",
+ "seconds": 6.575,
+ "charsPerSec": 14.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

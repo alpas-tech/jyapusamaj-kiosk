@@ -1,0 +1,18 @@
+{
+ "id": "topic-mahabouddha-temple",
+ "hash": "72b6cdc75dbf",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7207,
+ "text": "Mahabouddha Temple. A tall shikhara-style Buddhist temple tucked into a courtyard in Patan, modelled on the Mahabodhi temple at Bodh Gaya in India. Its terracotta bricks are each stamped with an image of the Buddha, which gives it the name 'Temple of a Thousand Buddhas'. It is a rare Nepalese version of the Bodh Gaya design and an example of terracotta craftsmanship. It also shows the continuing Newar tradition of Sanskrit Vajrayana Buddhism.",
+ "seconds": 28.0,
+ "charsPerSec": 15.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

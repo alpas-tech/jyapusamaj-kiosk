@@ -1,0 +1,21 @@
+{
+  "_note": "Narrator voice profiles. All voices are stock synthetic speakers shipped with the open-licensed models; no identifiable person's voice is cloned. Nepal Bhasa narration uses the single MMS speaker and is labelled unverified until native review.",
+  "characters": {
+    "guide":       { "role": "Museum guide (default narrator)", "en": {"voice": "af_heart",  "speed": 0.95}, "ne": {"voice": "nepal_female"}, "new": {"voice": "mms-new-0"} },
+    "grandfather": { "role": "Hajurba / Aju — elder storyteller", "en": {"voice": "bm_george", "speed": 0.9},  "ne": {"voice": "nepal_male"},   "new": {"voice": "mms-new-0"} },
+    "grandmother": { "role": "Hajurama / Aji — keeper of festivals and food", "en": {"voice": "bf_emma", "speed": 0.92}, "ne": {"voice": "nepal_female"}, "new": {"voice": "mms-new-0"} },
+    "musician":    { "role": "Dhime and dhaa player", "en": {"voice": "am_michael", "speed": 0.95}, "ne": {"voice": "nepal_male"},   "new": {"voice": "mms-new-0"} },
+    "farmer":      { "role": "Jyapu farmer", "en": {"voice": "am_fenrir", "speed": 0.93}, "ne": {"voice": "nepal_male"},   "new": {"voice": "mms-new-0"} },
+    "artisan":     { "role": "Patan metal and wood artisan", "en": {"voice": "bm_fable", "speed": 0.95}, "ne": {"voice": "nepal_female"}, "new": {"voice": "mms-new-0"} },
+    "explorerF":   { "role": "Young female explorer (asks questions in quizzes)", "en": {"voice": "af_bella", "speed": 1.0}, "ne": {"voice": "nepal_female"}, "new": {"voice": "mms-new-0"} },
+    "explorerM":   { "role": "Young male explorer", "en": {"voice": "bf_isabella", "speed": 1.0, "_note": "placeholder until a suitable young male Kokoro voice is evaluated"}, "ne": {"voice": "nepal_male"}, "new": {"voice": "mms-new-0"} }
+  },
+  "storyNarratorByCategory": {
+    "folklore": "grandfather", "history": "grandfather", "heritage-sites": "grandfather", "cultural-preservation": "grandfather",
+    "festivals": "grandmother", "rituals": "grandmother", "food": "grandmother", "clothing": "grandmother", "spirituality": "grandmother",
+    "music": "musician", "instruments": "musician", "dances": "musician",
+    "agriculture": "farmer", "jyapu-community": "farmer", "community-institutions": "farmer",
+    "craftsmanship": "artisan", "architecture": "artisan", "arts": "artisan",
+    "language": "guide", "scripts": "guide"
+  }
+}

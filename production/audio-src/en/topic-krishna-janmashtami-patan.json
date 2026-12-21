@@ -1,0 +1,18 @@
+{
+ "id": "topic-krishna-janmashtami-patan",
+ "hash": "9e8077dcc303",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7926,
+ "text": "Krishna Janmashtami at Krishna Mandir, Patan. Krishna's birthday, celebrated on the eighth day of the dark fortnight of Bhadra, when thousands queue at the 17th-century stone Krishna Mandir in Patan Durbar Square and a Krishna procession passes through the city. The festival brings people from across the valley to one of Patan's best-known monuments, whose carvings show scenes from the Mahabharata and Ramayana.",
+ "seconds": 26.225,
+ "charsPerSec": 15.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

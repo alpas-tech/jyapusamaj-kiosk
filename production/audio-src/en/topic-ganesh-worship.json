@@ -1,0 +1,18 @@
+{
+ "id": "topic-ganesh-worship",
+ "hash": "eb592eb5b299",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7386,
+ "text": "Ganesh Worship among Newars. Ganesh, the elephant-headed remover of obstacles, is worshipped first in every Newar ritual by Hindus and Buddhists alike. Every Newar neighbourhood has its own Ganesh shrine, and four great Binayak temples guard the valley. Ganesh shrines anchor every Newar neighbourhood and every ritual sequence.",
+ "seconds": 21.675,
+ "charsPerSec": 15.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

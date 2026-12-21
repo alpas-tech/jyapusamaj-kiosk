@@ -1,0 +1,142 @@
+{
+  "id": "nepal-scripts-revival",
+  "category": "scripts",
+  "subcategory": "script revival",
+  "title": {
+    "en": "Reviving Ranjana and Nepal Lipi",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nepal Lipi revival",
+    "Ranjana revival"
+  ],
+  "nepalBhasa": [],
+  "summary": "After decades of decline, the Newar scripts Ranjana and Prachalit (Nepal Lipi) are returning through workshops, school lessons, digital fonts, apps and municipal signboards in Kathmandu, Lalitpur and Bhaktapur.",
+  "description": "Under the Rana regime (1846–1951), learning and writing the Nepal scripts were discouraged and penalised, and Devanagari replaced them in everyday use; families hid manuscripts in grain stores and shrine rooms. Revival efforts gathered pace in the late 20th century. Nepal Lipi Guthi, founded in 1980 in Kathmandu's Asan neighbourhood, teaches the scripts, and the group Callijatra, founded in 2017 by font designer Ananda K Maharjan with Sunita Dangol, works to preserve Ranjana and Nepal Lipi; together they run over fifty workshops a year. Basic Ranjana is taught in Kathmandu's government schools, and wards run community courses, such as a 20-day evening course in Thahiti in 2026 for learners aged 7 to 60. Since 2016 Prachalit has been typeable through the Unicode Newa block, new Ranjana fonts such as Nithya Ranjana have been designed, and a smartphone app for learning the scripts has more than 100,000 downloads. Municipalities including Kathmandu, Lalitpur and Bhaktapur have put Ranjana on signboards and letterheads, and the script appears on stupas, monasteries, temples and prayer wheels.",
+  "history": "Suppressed under the Ranas; Nepal Lipi Guthi founded 1980; Unicode Newa block 2016; Callijatra founded 2017; municipal signage and school lessons in the 2010s–2020s.",
+  "culturalSignificance": "Script revival is part of a wider Newar movement to keep their language and identity visible in public life.",
+  "religiousSignificance": null,
+  "socialSignificance": "Classes attract learners of all ages and are run largely by volunteers and community groups.",
+  "traditions": [],
+  "geography": [
+    "Kathmandu",
+    "Lalitpur (Patan)",
+    "Bhaktapur",
+    "Dhulikhel"
+  ],
+  "period": "Late 20th century – present",
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Script workshops and calligraphy demonstrations",
+    "Ranjana signboards",
+    "Digital fonts and learning apps"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Nepal Lipi Guthi, a script-teaching institute, was created in 1980.",
+    "Callijatra and Nepal Lipi Guthi run more than 50 script workshops a year.",
+    "Basic Ranjana is taught in Kathmandu's government schools.",
+    "Under the Ranas, people hid manuscripts in grain containers and worship rooms."
+  ],
+  "audiences": {
+    "child": "Children and grandparents are learning to write the old Newar alphabets together in evening classes. Some street signs now use these beautiful letters again!",
+    "tourist": "Watch for Ranjana lettering on municipal signs and temple gateways around the valley. Calligraphy demonstrations are held at cultural events.",
+    "advanced": "The revival combines grassroots pedagogy with digital infrastructure (Unicode Newa, 2016; new OpenType Ranjana fonts). Ranjana itself is not yet encoded in Unicode."
+  },
+  "timeline": [
+    {
+      "date": "1980",
+      "sortYear": 1980,
+      "label": "Nepal Lipi Guthi founded in Kathmandu",
+      "sources": [
+        "src-lang-024"
+      ]
+    },
+    {
+      "date": "2016",
+      "sortYear": 2016,
+      "label": "Nepal Lipi becomes typeable through Unicode",
+      "sources": [
+        "src-lang-004",
+        "src-lang-026"
+      ]
+    },
+    {
+      "date": "2017",
+      "sortYear": 2017,
+      "label": "Callijatra founded to preserve Ranjana and Nepal Lipi",
+      "sources": [
+        "src-lang-024"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "ranjana-script",
+      "relation": "revives"
+    },
+    {
+      "id": "prachalit-script",
+      "relation": "revives"
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "relation": "part of"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "part of"
+    }
+  ],
+  "sources": [
+    "src-lang-024",
+    "src-lang-026",
+    "src-lang-002",
+    "src-lang-004"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "script",
+    "palette": [
+      "#a52a2a",
+      "#fff4dc",
+      "#2f4f4f",
+      "#daa520"
+    ],
+    "features": [
+      "calligraphy brush and ink",
+      "learners of different ages at desks",
+      "signboard with Ranjana lettering",
+      "phone showing a script app"
+    ],
+    "caption": "Artistic impression of a community script class."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which group, founded in 2017, works to preserve Ranjana and Nepal Lipi?",
+      "options": [
+        "Callijatra",
+        "KVPT",
+        "Guthi Sansthan",
+        "Jyapu Samaj"
+      ],
+      "answer": 0,
+      "explain": "Callijatra was founded in 2017 by font designer Ananda K Maharjan with Sunita Dangol."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

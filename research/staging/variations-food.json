@@ -1,0 +1,220 @@
+[
+  {
+    "entityId": "kwati",
+    "topic": "Kwati ingredients and the number of beans",
+    "variants": [
+      {
+        "place": "Lalitpur District",
+        "practice": "Lalichha (Allium wallichii) leaves added.",
+        "sources": [
+          "src-food-017"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Priest links nine to eating kwati nine times and visiting nine bahis.",
+        "sources": [
+          "src-food-004"
+        ]
+      },
+      {
+        "place": "Kathmandu Valley (general)",
+        "practice": "Nine legumes listed (lists differ); elders say no fixed count.",
+        "sources": [
+          "src-food-025",
+          "src-food-004"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "bara-wo",
+    "topic": "Wo versus bara",
+    "variants": [
+      {
+        "place": "Bhaktapur",
+        "practice": "Dense lentil patty with egg cracked into the centre.",
+        "sources": [
+          "src-food-002"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Crisp fermented black-lentil bara, plain or with egg/buff mince (Honacha).",
+        "sources": [
+          "src-food-021"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Onlinekhabar distinguishes flat wo from doughnut-shaped bara.",
+        "sources": [
+          "src-food-033",
+          "src-food-008"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "yomari",
+    "topic": "Fillings and ritual uses of yomari",
+    "variants": [
+      {
+        "place": "General",
+        "practice": "Chaku and sesame, or khuwa and coconut; mayo (black lentil) and bayo (chaku) forms.",
+        "sources": [
+          "src-food-003"
+        ]
+      },
+      {
+        "place": "Machhindranath Jatra and birthdays",
+        "practice": "Rice is filled instead of molasses paste.",
+        "sources": [
+          "src-food-017"
+        ]
+      },
+      {
+        "place": "Sankhu / Harisiddhi",
+        "practice": "Ganesh procession and masked dance on Yomari Punhi.",
+        "sources": [
+          "src-food-003"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "choila",
+    "topic": "Meat and cooking styles of choila",
+    "variants": [
+      {
+        "place": "Traditional",
+        "practice": "Buffalo; haku (straw-charred) or mana (boiled).",
+        "sources": [
+          "src-food-016",
+          "src-food-007"
+        ]
+      },
+      {
+        "place": "Contemporary restaurants",
+        "practice": "Chicken, duck, mutton and mushroom versions.",
+        "sources": [
+          "src-food-016"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "lakhamari",
+    "topic": "Lakhamari ingredients and distribution",
+    "variants": [
+      {
+        "place": "Source A",
+        "practice": "Wheat flour, sugar and ghee; marriage sweet.",
+        "sources": [
+          "src-food-017"
+        ]
+      },
+      {
+        "place": "Source B",
+        "practice": "Gram flour, sugar and butter; only close relatives receive it in some subcultures.",
+        "sources": [
+          "src-food-015"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "swan-puka",
+    "topic": "Animal used for swan puka",
+    "variants": [
+      {
+        "place": "Kathmandu Valley (Wikipedia)",
+        "practice": "Goat lungs.",
+        "sources": [
+          "src-food-023",
+          "src-food-001"
+        ]
+      },
+      {
+        "place": "Annapurna Express list",
+        "practice": "Buffalo lungs.",
+        "sources": [
+          "src-food-019"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "juju-dhau",
+    "topic": "Origin of Juju Dhau",
+    "variants": [
+      {
+        "place": "Bhaktapur (Nepali Times)",
+        "practice": "Originated in the 13th century, Malla era.",
+        "sources": [
+          "src-food-014"
+        ]
+      },
+      {
+        "place": "Bhaktapur (Wikipedia, oral tradition)",
+        "practice": "Malla king preferred Bhaktapur curd in a comparison or competition; no written record.",
+        "sources": [
+          "src-food-037"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newari-bhoj",
+    "topic": "Feast serving sequence",
+    "variants": [
+      {
+        "place": "Kathmandu Valley (Kathmandu Post 2015)",
+        "practice": "Meat stew first round, appetisers incl. samay baji, mains, dahubaji, sisapusa.",
+        "sources": [
+          "src-food-012"
+        ]
+      },
+      {
+        "place": "Kirtipur",
+        "practice": "Baji, greens/salads, choila and bhuttan, pickles, gravy and alu tama, drinks, paun kwa, yogurt, fruit; women in haku patasi serve.",
+        "sources": [
+          "src-food-038"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "takha",
+    "topic": "Takha cooking duration",
+    "variants": [
+      {
+        "place": "Guthi kitchens",
+        "practice": "12-14 hours boiling in large batches.",
+        "sources": [
+          "src-food-018"
+        ]
+      },
+      {
+        "place": "Homes and eateries",
+        "practice": "Shorter boiling, less rich.",
+        "sources": [
+          "src-food-018"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "thwon",
+    "topic": "Thwon varieties",
+    "variants": [
+      {
+        "place": "Kathmandu Valley",
+        "practice": "White, red and brown (taku) thwon; taku made from maize and drunk in winter.",
+        "sources": [
+          "src-food-013"
+        ]
+      }
+    ]
+  }
+]

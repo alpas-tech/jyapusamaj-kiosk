@@ -1,0 +1,18 @@
+{
+ "id": "story-sikali-jatra-3",
+ "hash": "d6a70ea9eb55",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7516,
+ "text": "Priests in white robes lead the procession as the goddess is carried through the village in a wooden chariot and rested in front of the Sikali temple.",
+ "seconds": 9.25,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

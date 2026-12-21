@@ -1,0 +1,18 @@
+{
+ "id": "story-bhoto-jatra-1",
+ "hash": "ab7ab09827d7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7782,
+ "text": "In the legend, the wife of Karkotaka Naga, the serpent king, fell ill. A Jyapu farmer cured her. Some say he used healing herbs, and others say he used only the dirt rubbed from his own skin.",
+ "seconds": 12.2,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

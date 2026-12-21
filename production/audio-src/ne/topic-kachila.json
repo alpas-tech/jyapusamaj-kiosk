@@ -1,0 +1,17 @@
+{
+ "id": "topic-kachila",
+ "hash": "c2df59219b50",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7144,
+ "text": "कचिला। कचिला काँचो भैँसीको मासुको किमालाई मसला, लसुन र मेथी हालेर तताइएको तोरीको तेलमा मुछेर बनाइने नेवार स्वादिलो परिकार हो। यसलाई बजि, चिउरा, सँग खाइन्छ, वा वः, बरा र चतांमरिमाथि राखेर खाइन्छ।",
+ "seconds": 20.36,
+ "charsPerSec": 9.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

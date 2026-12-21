@@ -1,0 +1,51 @@
+{
+  "id": "story-swasthani-shree-panchami-sila-chahre",
+  "entityId": "swasthani-shree-panchami-sila-chahre",
+  "title": "A month of stories, letters and lamps",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#f9a825",
+    "#ffffff",
+    "#1565c0",
+    "#6a1b9a"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The month of Sila",
+      "narration": "Sila is the fourth month of the Nepal Sambat calendar, falling around February. Three important observances take place in it.",
+      "spoken": "Sila is the fourth month of the Nepal Sambat calendar, falling around February. Three important observances take place in it.",
+      "visual": "calendar",
+      "audioId": "story-swasthani-shree-panchami-sila-chahre-1",
+      "hash": "3f0336d22c86"
+    },
+    {
+      "n": 2,
+      "heading": "Swasthani stories",
+      "narration": "Every evening of the month, devotees fast and read the Swasthani stories. In Sankhu they bathe in the Sali Nadi and gather for a fair.",
+      "spoken": "Every evening of the month, devotees fast and read the Swasthani stories. In Sankhu they bathe in the Sali Nadi and gather for a fair.",
+      "visual": "manuscript",
+      "audioId": "story-swasthani-shree-panchami-sila-chahre-2",
+      "hash": "be6f35816b60"
+    },
+    {
+      "n": 3,
+      "heading": "First letters",
+      "narration": "On Shree Panchami, the fifth day of the bright fortnight, children write their first letters at shrines of Saraswati, and people gather at the Manjushree shrine at Swayambhu.",
+      "spoken": "On Shree Panchami, the fifth day of the bright fortnight, children write their first letters at shrines of Saraswati, and people gather at the Manjushree shrine at Swayambhu.",
+      "visual": "script",
+      "audioId": "story-swasthani-shree-panchami-sila-chahre-3",
+      "hash": "cab89be19bbe"
+    },
+    {
+      "n": 4,
+      "heading": "A night for Shiva",
+      "narration": "On Sila Chahre, the fourteenth night of the dark fortnight, devotees fast, stay awake and visit Pashupatinath in honour of Shiva.",
+      "spoken": "On Sila Chahre, the fourteenth night of the dark fortnight, devotees fast, stay awake and visit Pashupatinath in honour of Shiva.",
+      "visual": "lamp",
+      "audioId": "story-swasthani-shree-panchami-sila-chahre-4",
+      "hash": "b40c87da8d55"
+    }
+  ]
+}

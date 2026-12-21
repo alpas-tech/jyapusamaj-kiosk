@@ -1,0 +1,15 @@
+{
+  "id": "folklore",
+  "order": 18,
+  "title": {
+    "en": "Folklore & Legends",
+    "ne": "लोककथा",
+    "new": null
+  },
+  "blurb": "Legends told in the streets and courtyards.",
+  "icon": "storyteller",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

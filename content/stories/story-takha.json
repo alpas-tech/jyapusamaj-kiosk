@@ -1,0 +1,60 @@
+{
+  "id": "story-takha",
+  "entityId": "takha",
+  "title": "A guthi cooks takha",
+  "category": "food",
+  "status": "published",
+  "palette": [
+    "#C9A26B",
+    "#8A5A2B",
+    "#B03A2E",
+    "#F2E2B8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Before dawn",
+      "narration": "For Thecho Jatra, a Newar guthi lights its fire early in the morning under a pot of about 300 litres of water.",
+      "spoken": "For Thecho Jatra, a Newar guthi lights its fire early in the morning under a pot of about 300 litres of water.",
+      "visual": "community-gathering",
+      "audioId": "story-takha-1",
+      "hash": "3eb369a166e4"
+    },
+    {
+      "n": 2,
+      "heading": "A long boil",
+      "narration": "Only when the water boils is the buffalo meat added. It simmers for twelve to fourteen hours until the broth becomes rich.",
+      "spoken": "Only when the water boils is the buffalo meat added. It simmers for twelve to fourteen hours until the broth becomes rich.",
+      "visual": "food-item",
+      "audioId": "story-takha-2",
+      "hash": "58388d21d8b7"
+    },
+    {
+      "n": 3,
+      "heading": "A blessing",
+      "narration": "Oil and spices turn the broth into ma takha. The thakali, the eldest member, performs a small puja to bless it.",
+      "spoken": "Oil and spices turn the broth into ma takha. The thakali, the eldest member, performs a small puja to bless it.",
+      "visual": "ritual-offering",
+      "audioId": "story-takha-3",
+      "hash": "ba5c8505d950"
+    },
+    {
+      "n": 4,
+      "heading": "The spicy sister",
+      "narration": "Part of the broth is boiled again with fried dried fish, citrus and spices. This becomes sanyakhuna.",
+      "spoken": "Part of the broth is boiled again with fried dried fish, citrus and spices. This becomes sanyakhuna.",
+      "visual": "food-item",
+      "audioId": "story-takha-4",
+      "hash": "32289436b29f"
+    },
+    {
+      "n": 5,
+      "heading": "Jelly by morning",
+      "narration": "The broths are poured into bowls and left overnight. By morning they have set into jelly, shared among the guthi members.",
+      "spoken": "The broths are poured into bowls and left overnight. By morning they have set into jelly, shared among the guthi members.",
+      "visual": "harvest",
+      "audioId": "story-takha-5",
+      "hash": "5639c9d9ee29"
+    }
+  ]
+}

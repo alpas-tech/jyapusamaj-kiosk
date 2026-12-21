@@ -1,0 +1,18 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-2",
+ "hash": "ce90eb3b26e0",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7315,
+ "text": "Every evening of the month, devotees fast and read the Swasthani stories. In Sankhu they bathe in the Sali Nadi and gather for a fair.",
+ "seconds": 8.925,
+ "charsPerSec": 15.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "food",
+  "order": 4,
+  "title": {
+    "en": "Food & Feasts",
+    "ne": "खाना र भोज",
+    "new": null
+  },
+  "blurb": "Dishes, drinks and feasts with meaning in Newa life.",
+  "icon": "food-plate",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-yenya-indra-jatra-3",
+ "hash": "d01c2584aec0",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7991,
+ "text": "Each year the festival begins when a tall pole bearing Indra's banner is raised in front of Hanuman Dhoka in Kathmandu.",
+ "seconds": 8.075,
+ "charsPerSec": 14.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

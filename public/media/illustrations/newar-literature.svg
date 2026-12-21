@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artistic reconstruction of Newar manuscripts and an early printed book. (generated artistic reconstruction)">
+<title>Newar literature — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#1b100a" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#685f48" opacity=".12"/>
+<rect x="110" y="230" width="580" height="90" rx="10" fill="#6b3e26" stroke="#5a3520" stroke-width="2"/><rect x="116" y="244" width="580" height="90" rx="10" fill="#653a24" stroke="#5a3520" stroke-width="2"/><rect x="122" y="258" width="580" height="90" rx="10" fill="#5e3721" stroke="#5a3520" stroke-width="2"/><rect x="128" y="272" width="580" height="90" rx="10" fill="#58331f" stroke="#5a3520" stroke-width="2"/><path d="M160 290 q40 -10 80 0 t80 0 t80 0 t80 0 t80 0 t60 0" stroke="#2a1a12" stroke-width="3" fill="none"/><path d="M160 312 q40 -10 80 0 t80 0 t80 0 t80 0 t80 0 t60 0" stroke="#2a1a12" stroke-width="3" fill="none"/><path d="M160 334 q40 -10 80 0 t80 0 t80 0 t80 0 t80 0 t60 0" stroke="#2a1a12" stroke-width="3" fill="none"/><circle cx="260" cy="320" r="8" fill="#5a3520"/><circle cx="540" cy="320" r="8" fill="#5a3520"/><rect x="100" y="380" width="600" height="26" fill="#e8d3a0"/>
+<rect x="0" y="594" width="800" height="6" fill="#6b3e26"/>
+</svg>

@@ -1,0 +1,61 @@
+{
+  "id": "story-samay-baji",
+  "entityId": "samay-baji",
+  "title": "A platter for the gods at Indra Jatra",
+  "category": "food",
+  "status": "published",
+  "palette": [
+    "#EDE3C8",
+    "#2B2420",
+    "#E8C77A",
+    "#7A3B1E",
+    "#4F7A2E"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A sacred base",
+      "narration": "Every samay baji begins with baji, beaten rice. Newars treat this simple food as sacred, and it forms the base of the whole platter.",
+      "spoken": "Every samay baji begins with baji, beaten rice. Newars treat this simple food as sacred, and it forms the base of the whole platter.",
+      "visual": "food-plate",
+      "audioId": "story-samay-baji-1",
+      "hash": "6f2cbe908350"
+    },
+    {
+      "n": 2,
+      "heading": "Five foods, five Buddhas",
+      "narration": "Around the rice go ginger, roasted black soybeans, lentil cakes and greens. A Kathmandu Post report links each of these core foods with one of the five Buddhas.",
+      "spoken": "Around the rice go ginger, roasted black soybeans, lentil cakes and greens. A Kathmandu Post report links each of these core foods with one of the five Buddhas.",
+      "visual": "ritual-offering",
+      "audioId": "story-samay-baji-2",
+      "hash": "c73fa3a124bb"
+    },
+    {
+      "n": 3,
+      "heading": "Later additions",
+      "narration": "Over time, many families added spiced buffalo meat and a little aila. Sweets such as lakhamari are said to have joined the platter only in the 1970s.",
+      "spoken": "Over time, many families added spiced buffalo meat and a little aila. Sweets such as lakhamari are said to have joined the platter only in the 1970s.",
+      "visual": "food-item",
+      "audioId": "story-samay-baji-3",
+      "hash": "35e93e8443f4"
+    },
+    {
+      "n": 4,
+      "heading": "Mounds in the street",
+      "narration": "During Yenya, the Indra Jatra festival in Kathmandu, neighbourhoods build great mounds of samay baji called samay dwoh and offer them to the gods.",
+      "spoken": "During Yenya, the Indra Jatra festival in Kathmandu, neighbourhoods build great mounds of samay baji called samay dwoh and offer them to the gods.",
+      "visual": "procession",
+      "audioId": "story-samay-baji-4",
+      "hash": "d648cf5afe8f"
+    },
+    {
+      "n": 5,
+      "heading": "Shared with all",
+      "narration": "After the offering, the food is shared with the crowds who follow the processions, and a good, full plate is a sign of a strong community.",
+      "spoken": "After the offering, the food is shared with the crowds who follow the processions, and a good, full plate is a sign of a strong community.",
+      "visual": "community-gathering",
+      "audioId": "story-samay-baji-5",
+      "hash": "6b85cc97b723"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-mahakali-pyakhan-4",
+ "hash": "d182a0d7e81d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7435,
+ "text": "When the demons are defeated, the hairy night spirits Khyak and Khyakini dance for joy, showing that peace has been restored.",
+ "seconds": 8.85,
+ "charsPerSec": 14.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

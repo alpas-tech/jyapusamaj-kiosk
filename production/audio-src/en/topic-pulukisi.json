@@ -1,0 +1,18 @@
+{
+ "id": "topic-pulukisi",
+ "hash": "2a04fdf2268d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7763,
+ "text": "Pulukisi. Pulukisi is the white elephant of the god Indra, brought to life by two dancers during Kathmandu's Indra Jatra. Performed by residents of Kilagal, it charges through the crowds as if searching for its captured master. One of the most popular figures of Indra Jatra in Kathmandu.",
+ "seconds": 19.7,
+ "charsPerSec": 14.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

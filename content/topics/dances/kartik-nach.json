@@ -1,0 +1,254 @@
+{
+  "id": "kartik-nach",
+  "category": "dances",
+  "subcategory": "dance-drama",
+  "title": {
+    "en": "Kartik Nach (Kartik Naach)",
+    "ne": null,
+    "new": "कात्तिक प्याखं"
+  },
+  "altNames": [
+    "Kartik Naach",
+    "Kārtik Pyākhan",
+    "Kattik Naach"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "कात्तिक प्याखं",
+      "romanized": "kāttik pyākhaṃ",
+      "meaning": "The dance-drama of the month of Kartik"
+    },
+    {
+      "term": null,
+      "romanized": "pyākhaṃ",
+      "meaning": "Dance or dance-drama"
+    },
+    {
+      "term": null,
+      "romanized": "Batha Pyakha",
+      "meaning": "Satirical acts added to Kartik Nach"
+    }
+  ],
+  "summary": "Kartik Nach is a Newar dance-drama staged every year in the month of Kartik (October–November) on the Kartik Dabali stage in Patan Durbar Square. Begun by King Siddhi Narasimha Malla in 1641, it ends with the Narasimha avatar of Vishnu slaying the demon Hiranyakashipu.",
+  "description": "Kartik Nach is Patan's great open-air theatre. Each night during the month of Kartik, performers in colourful costumes and garlands act out episodes of Hindu legend on the Kartik Dabali, a stone platform in Patan Durbar Square near the Krishna Mandir, lit traditionally by torches. The plays draw on the stories of Vishnu and on texts such as the Swasthani; dancers portray deities including Barahi, Ganesh, Shiva and Krishna. The best-known night is the Narasimha episode, a chase in which the lion-headed avatar of Vishnu kills the demon king Hiranyakashipu, followed in recent years by a finale such as the Vastraharan Leela. The music is played by a large group of musicians; one report names the dholak drum and small cymbals, and the khin drum is played too. Once performed in Sanskrit, the dialogue is now largely in Nepal Bhasa. Performers come from many Newar sub-groups, roles are often inherited, and most dancers today are teenagers and young adults. The Kartik Nach Preservation Committee has organised it since 2013, with support from Lalitpur Metropolitan City and donors.",
+  "history": "King Siddhi Narasimha Malla of Lalitpur began Kartik Nach in 1641 CE (Nepal Sambat 761 by cultural historians' reckoning); a well-known account says he staged the dance instead of a human sacrifice advised by his gurus to avert a bad omen. His son Srinivasa Malla added satirical acts and more days, and Yog Narendra Malla added episodes such as Usha Haran and Madhavanal, extending it towards a month. Until about 1951 it filled the month of Kartik; after 1951 it shrank to two days for about three decades. A management committee formed in 1981 to restore it, and the Kartik Nach Preservation Committee took over in 2013. In 2015, seven months after the earthquake damaged Patan Durbar Square, it was still performed for ten nights.",
+  "culturalSignificance": "One of the oldest continuous theatre traditions of the Kathmandu Valley and a defining event of Patan Durbar Square.",
+  "religiousSignificance": "A devotional drama on the triumph of good over evil, rooted in Vaishnava legend; some reports also describe it as honouring Kartikeya.",
+  "socialSignificance": "Involves musicians, dancers and organisers from across Newar society; roles pass through families, and funding has been a constant challenge.",
+  "traditions": [
+    "Nightly episodes during Kartik",
+    "Narasimha slaying Hiranyakashipu",
+    "Satirical Batha Pyakha acts"
+  ],
+  "geography": [
+    "Patan Durbar Square",
+    "Kartik Dabali",
+    "Lalitpur"
+  ],
+  "period": "Malla period (from 1641 CE) to present",
+  "communities": [
+    "Newar people of Patan",
+    "Kartik Nach Preservation Committee"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Unique to Patan Durbar Square; duration has varied from two days to nearly a month across its history."
+    }
+  ],
+  "practices": [
+    "Performed at night on the Kartik Dabali",
+    "Episode-by-episode storytelling",
+    "Roles inherited within families"
+  ],
+  "process": null,
+  "symbolism": [
+    "Victory of good over evil",
+    "The Narasimha avatar protecting the devotee"
+  ],
+  "events": [
+    "Month of Kartik (October–November)"
+  ],
+  "facts": [
+    "Kartik Nach was started by King Siddhi Narasimha Malla in 1641.",
+    "After 1951 it was reduced to just two days for about 31 years.",
+    "It was still performed in 2015 despite earthquake damage to Patan Durbar Square."
+  ],
+  "audiences": {
+    "child": "Every autumn in Patan, young actors dress up as gods and demons and act out old stories on a stone stage. On the most exciting night, the lion-headed god Narasimha defeats a demon king.",
+    "tourist": "Come to Patan Durbar Square in the evenings during the month of Kartik (October–November) and look for crowds around the Kartik Dabali near the Krishna Mandir. The Narasimha night near the end is the highlight.",
+    "advanced": "Sources disagree on the original length (two, five or eight days), on which king extended it, and on its dedication (Vishnu narratives vs Kartikeya). Hari Man Shrestha of the KNPC has written a book on the play."
+  },
+  "timeline": [
+    {
+      "date": "1641 CE (NS 761)",
+      "sortYear": 1641,
+      "label": "King Siddhi Narasimha Malla begins Kartik Nach in Patan",
+      "sources": [
+        "src-music-003",
+        "src-music-007",
+        "src-music-036"
+      ]
+    },
+    {
+      "date": "1951 CE",
+      "sortYear": 1951,
+      "label": "After democracy, the performance is reduced to two days for about 31 years",
+      "sources": [
+        "src-music-005"
+      ]
+    },
+    {
+      "date": "1981 CE",
+      "sortYear": 1981,
+      "label": "Kartik Naach Management Committee formed to restore the tradition",
+      "sources": [
+        "src-music-006"
+      ]
+    },
+    {
+      "date": "2013 CE",
+      "sortYear": 2013,
+      "label": "Kartik Nach Preservation Committee takes over; US Ambassadors Fund supports the event",
+      "sources": [
+        "src-music-003",
+        "src-music-006"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Performed for 10 nights in the earthquake-damaged square",
+      "sources": [
+        "src-music-003"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "patan-durbar-square",
+      "relation": "performed at"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "relation": "founded by"
+    },
+    {
+      "id": "krishna-mandir",
+      "relation": "performed beside"
+    },
+    {
+      "id": "malla-period",
+      "relation": "originated in"
+    },
+    {
+      "id": "khin",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "relation": "continued after"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "tradition of"
+    }
+  ],
+  "sources": [
+    "src-music-003",
+    "src-music-005",
+    "src-music-006",
+    "src-music-007",
+    "src-music-036",
+    "src-music-017"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "dancers",
+    "palette": [
+      "#c0392b",
+      "#f1c40f",
+      "#2c3e50",
+      "#e67e22",
+      "#ecf0f1"
+    ],
+    "features": [
+      "Stone platform stage (Kartik Dabali) in Patan Durbar Square",
+      "Dancers in colourful costumes with garlands",
+      "Lion-headed Narasimha and demon Hiranyakashipu",
+      "Torches marking the stage",
+      "Pagoda temples behind"
+    ],
+    "caption": "Kartik Nach: artistic reconstruction"
+  },
+  "story": {
+    "title": "The King's Dance: Kartik Nach",
+    "scenes": [
+      {
+        "heading": "A bad omen",
+        "narration": "In the seventeenth century, King Siddhi Narasimha Malla ruled Patan. According to a well-known account, his gurus warned of a bad omen threatening the kingdom and advised a terrible sacrifice. The king, a devotee of Vishnu, chose another path.",
+        "visual": "palace"
+      },
+      {
+        "heading": "A dance instead",
+        "narration": "In 1641 the king began a dance-drama in the month of Kartik. Actors would tell the stories of the gods on a stone stage in Patan Durbar Square, and the performance itself would protect the kingdom.",
+        "visual": "dancers"
+      },
+      {
+        "heading": "The kings add more",
+        "narration": "His son Srinivasa Malla added funny satirical scenes and more days. Later King Yog Narendra Malla added new stories, and the festival grew to fill almost the whole month.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The night of Narasimha",
+        "narration": "Near the end comes the most famous night. The demon king Hiranyakashipu challenges the power of Vishnu. Vishnu appears as Narasimha, half man and half lion, chases the demon around the stage and defeats him, as the crowd watches in excitement.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Keeping it alive",
+        "narration": "Over the centuries the play shrank and grew again. Even after the 2015 earthquake damaged the square, the dancers performed for ten nights. Today a preservation committee and young performers from Patan keep the tradition going.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which king started Kartik Nach?",
+      "options": [
+        "Siddhi Narasimha Malla",
+        "Prithvi Narayan Shah",
+        "Jayasthiti Malla"
+      ],
+      "answer": 0,
+      "explain": "King Siddhi Narasimha Malla began it in 1641."
+    },
+    {
+      "q": "Which avatar of Vishnu defeats Hiranyakashipu in Kartik Nach?",
+      "options": [
+        "Narasimha",
+        "Rama",
+        "Krishna"
+      ],
+      "answer": 0,
+      "explain": "The Narasimha episode depicts the slaying of Hiranyakashipu."
+    },
+    {
+      "q": "Where is Kartik Nach performed?",
+      "options": [
+        "Bhaktapur Durbar Square",
+        "Kartik Dabali in Patan Durbar Square",
+        "Swayambhu"
+      ],
+      "answer": 1,
+      "explain": "It is staged at the Kartik Dabali in Patan Durbar Square."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

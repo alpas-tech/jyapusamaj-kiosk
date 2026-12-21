@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-wedding",
+ "hash": "5462166baecd",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7039,
+ "text": "Newar Wedding. A Newar wedding is a long sequence of rites, from the matchmaker and betel-nut engagement to the bride’s tearful departure, her welcome at the groom’s house with a key and red beer, and the later face-viewing visit by her family. Marriage makes a person a full adult in Newar society. A Newar girl’s wedding is her third “marriage” after Ihi and Bahra.",
+ "seconds": 23.625,
+ "charsPerSec": 15.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

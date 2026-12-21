@@ -1,0 +1,18 @@
+{
+ "id": "topic-kumha-pyakhan",
+ "hash": "551239dc2a22",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7819,
+ "text": "Kumha Pyakhan. Kumha Pyakhan was a sacred dance of Kathmandu in which a boy from the Tuladhar or Kansakar community, living as a god for five years, protected the goddess Taleju during Dashain. It has not been performed since 1997–98 for lack of a successor. A rare example of a child dancer treated as a living god in Kathmandu's Dashain, and a case study of an intangible tradition lost for want of performers.",
+ "seconds": 28.375,
+ "charsPerSec": 14.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

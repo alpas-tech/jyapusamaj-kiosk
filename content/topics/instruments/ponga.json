@@ -1,0 +1,136 @@
+{
+  "id": "ponga",
+  "category": "instruments",
+  "subcategory": "aerophone (natural trumpet)",
+  "title": {
+    "en": "Ponga trumpet",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Pongā",
+    "Poṅgā"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "पोंगा",
+      "romanized": "pongā",
+      "meaning": "Long natural trumpet"
+    }
+  ],
+  "summary": "The ponga is a long, straight natural trumpet of copper tubing, about a metre long and resting on a bamboo support. It plays with dhime groups, in dapha devotional songs and in Kathmandu masked dances.",
+  "description": "The ponga is a natural trumpet, meaning it has no valves or finger-holes. It is described as a long, straight tube of copper about 100 centimetres long that widens from mouthpiece to bell and rests on a bamboo support while played. In Kathmandu, ponga trumpets play with the dhime baja in the southern part of the city and in the repertoire of dapha devotional songs (dāphā mye); a particular drum invocation associated with the ponga is specific to the Gai Jatra (Sāyāḥ) festival. Ponga players also accompanied the Kumha Pyakhan, the Kumari dance of the Tuladhar and Kansakar communities. Composition handbooks for the ponga repertoire are known. Along with the large ritual dhimay and the kāhā funerary trumpet, the ponga has remained an instrument played only by men.",
+  "history": "Composition handbooks (mantra boli saphu) dedicated to the ponga repertoire are recorded by Bernède (2016).",
+  "culturalSignificance": "Adds a long sustained tone to drum processions and devotional singing.",
+  "religiousSignificance": "Played in devotional dapha songs and in sacred dances such as the Kumha Pyakhan.",
+  "socialSignificance": "One of the few Newar instruments still reserved for men, according to Bernède (2016).",
+  "traditions": [
+    "Dapha devotional songs",
+    "Dhime baja in southern Kathmandu",
+    "Kumha Pyakhan accompaniment",
+    "Goddess dance in Kathmandu"
+  ],
+  "geography": [
+    "Kathmandu"
+  ],
+  "period": "Living tradition",
+  "communities": [
+    "Newar people",
+    "Jyapu dhime groups (Kathmandu)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Played with dhime groups in the southern neighbourhoods; the mā dhimay is associated with ponga in northern neighbourhoods according to one informant."
+    }
+  ],
+  "practices": [
+    "Played resting on a bamboo support",
+    "Natural trumpet with no valves"
+  ],
+  "process": [
+    {
+      "step": "Tube",
+      "detail": "A long straight copper tube, about 100 cm, widening from mouthpiece to bell."
+    },
+    {
+      "step": "Support",
+      "detail": "The instrument rests on a bamboo support while being played."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "Gai Jatra",
+    "Mohani (Dashain) – Kumha Pyakhan"
+  ],
+  "facts": [
+    "The ponga is about one metre long and made of copper tubing.",
+    "It is a natural trumpet, so it has no valves or holes."
+  ],
+  "audiences": {
+    "child": "The ponga is a very long copper trumpet, almost as tall as a child, held up on a bamboo stick.",
+    "tourist": "Listen for long trumpet notes alongside dhime drums in Kathmandu processions, especially around Gai Jatra.",
+    "advanced": "Bernède (2016) links a specific twāḥdyaḥ dyaḥlhāyegu (tābhunāntātā) to the ponga and Gai Jatra."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dhime-baja-groups",
+      "relation": "plays with"
+    },
+    {
+      "id": "dapha-bhajan",
+      "relation": "played in"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "played at"
+    },
+    {
+      "id": "dhime",
+      "relation": "accompanies"
+    }
+  ],
+  "sources": [
+    "src-music-009",
+    "src-music-024",
+    "src-music-034"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "wind-instrument",
+    "palette": [
+      "#b87333",
+      "#8b5a2b",
+      "#e9d8a6"
+    ],
+    "features": [
+      "Long straight copper tube about 100 cm",
+      "Bore widens from mouthpiece to bell",
+      "Rests on a bamboo support",
+      "No valves or finger-holes"
+    ],
+    "caption": "Ponga trumpet: artistic reconstruction based on documented descriptions"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is the ponga made of?",
+      "options": [
+        "Copper tubing",
+        "Bamboo",
+        "Clay"
+      ],
+      "answer": 0,
+      "explain": "The ponga is described as a long straight copper tube."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

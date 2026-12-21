@@ -1,0 +1,17 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "91834888fe8a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7152,
+ "text": "थाकेका रोपाहारलाई पाका मानिसहरू चिउरामा दही मुछेर बाँड्छन्। खेतमा लामो दिन बिताएपछि यसले शक्ति फर्काउँछ भन्ने विश्वास छ।",
+ "seconds": 10.0,
+ "charsPerSec": 12.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

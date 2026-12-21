@@ -1,0 +1,18 @@
+{
+ "id": "story-patan-durbar-square-3",
+ "hash": "6985b78b20d8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7359,
+ "text": "The palace was built around courtyards called chowks. Mul Chowk was the ritual heart, Sundari Chowk held a carved royal stepwell, and Keshav Narayan Chowk now holds the Patan Museum.",
+ "seconds": 13.7,
+ "charsPerSec": 13.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

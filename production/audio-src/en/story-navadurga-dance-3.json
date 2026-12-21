@@ -1,0 +1,18 @@
+{
+ "id": "story-navadurga-dance-3",
+ "hash": "d5f4c4055066",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7291,
+ "text": "On Bijaya Dashami the masked deities dance in Mul Chowk, the old palace courtyard of Patan Durbar Square, and then move on to Mangalbazar.",
+ "seconds": 11.175,
+ "charsPerSec": 12.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

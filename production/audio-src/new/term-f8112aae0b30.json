@@ -1,0 +1,17 @@
+{
+ "id": "term-f8112aae0b30",
+ "hash": "887f45e1f878",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7513,
+ "text": "भूस्याः",
+ "seconds": 1.328,
+ "charsPerSec": 5.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

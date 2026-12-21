@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-shiva-4",
+ "hash": "5d3ba1efd64d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7710,
+ "text": "Next day crowds bathe, tie sacred threads, and watch jhankri shamans dance to their drums. Newar families go home to eat kwati, a soup of sprouted beans.",
+ "seconds": 10.75,
+ "charsPerSec": 14.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

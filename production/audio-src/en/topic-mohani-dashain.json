@@ -1,0 +1,18 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "92ecbe2eead5",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7372,
+ "text": "Mohani. The Newar celebration of Dashain, held in the bright fortnight of Kaula, with barley sowing, family feasts in age order, worship of tools, blessings with barley shoots and a black tika, and Patan's masked dance of the eight mother goddesses. The Malshree dhun, one of six seasonal tunes of Newar music, is played in this season, and kite flying is a favourite pastime.",
+ "seconds": 23.75,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "story-bare-chuyegu",
+  "entityId": "bare-chuyegu",
+  "title": "Four days as a monk",
+  "category": "rituals",
+  "status": "published",
+  "palette": [
+    "#7B1E1E",
+    "#D4AF37",
+    "#F5E6C8",
+    "#4A3B2A"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Born into the monastery",
+      "narration": "In Patan and other Newar cities, Shakya and Vajracharya families belong to Buddhist monasteries called baha. Their sons join through a rite called bare chuyegu.",
+      "spoken": "In Patan and other Newar cities, Shakya and Vajracharya families belong to Buddhist monasteries called baha. Their sons join through a rite called bare chuyegu.",
+      "visual": "courtyard",
+      "audioId": "story-bare-chuyegu-1",
+      "hash": "8795f92af7c3"
+    },
+    {
+      "n": 2,
+      "heading": "The topknot falls",
+      "narration": "A priest cuts the boy’s topknot while chanting, sprinkles him with water from a conch shell and gives him a new monastic name.",
+      "spoken": "A priest cuts the boy’s topknot while chanting, sprinkles him with water from a conch shell and gives him a new monastic name.",
+      "visual": "ritual-offering",
+      "audioId": "story-bare-chuyegu-2",
+      "hash": "7921f5d5a3d8"
+    },
+    {
+      "n": 3,
+      "heading": "Robes, bowl and staff",
+      "narration": "The boy puts on robes and receives a begging bowl and a staff topped with a small stupa. He bows before the main deity of the monastery.",
+      "spoken": "The boy puts on robes and receives a begging bowl and a staff topped with a small stupa. He bows before the main deity of the monastery.",
+      "visual": "deity-shrine",
+      "audioId": "story-bare-chuyegu-3",
+      "hash": "6b57c990ffc9"
+    },
+    {
+      "n": 4,
+      "heading": "Begging for food",
+      "narration": "For about four days he lives as a monk, collecting alms and keeping the precepts, though he still sleeps at home.",
+      "spoken": "For about four days he lives as a monk, collecting alms and keeping the precepts, though he still sleeps at home.",
+      "visual": "procession",
+      "audioId": "story-bare-chuyegu-4",
+      "hash": "0bae6c97b4c9"
+    },
+    {
+      "n": 5,
+      "heading": "Back to everyday life",
+      "narration": "At the end he hands back his robes, bowl and staff. He is now a full member of his monastery for life.",
+      "spoken": "At the end he hands back his robes, bowl and staff. He is now a full member of his monastery for life.",
+      "visual": "community-gathering",
+      "audioId": "story-bare-chuyegu-5",
+      "hash": "53c05c5ff546"
+    }
+  ]
+}

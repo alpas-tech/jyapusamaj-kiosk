@@ -1,0 +1,18 @@
+{
+ "id": "topic-kwati",
+ "hash": "64fdd4f7df1d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7741,
+ "text": "Kwati. Kwati is a thick soup of mixed sprouted beans eaten on Gunhu Punhi, the Gunla full moon that coincides with Janai Purnima. A warming food for farmers in the rice-planting season, it is often said to need nine beans, though elders dispute any fixed number. Kwati is a food of the monsoon planting season: it warmed and energised farmers working in muddy paddy fields during the lean months before harvest.",
+ "seconds": 26.075,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

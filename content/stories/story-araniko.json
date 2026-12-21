@@ -1,0 +1,60 @@
+{
+  "id": "story-araniko",
+  "entityId": "araniko",
+  "title": "Araniko's journey",
+  "category": "arts",
+  "status": "published",
+  "palette": [
+    "#f4f1ea",
+    "#c9a227",
+    "#8b1e1e",
+    "#3a3a3a"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A call from Tibet",
+      "narration": "In the year 1260, the Mongol emperor Kublai Khan asked his teacher Phagpa to build a golden stupa in Tibet. Phagpa asked the king of Nepal for skilled Newar artists, and a gifted teenager named Araniko offered to lead them.",
+      "spoken": "In the year 1260, the Mongol emperor Kublai Khan asked his teacher Phagpa to build a golden stupa in Tibet. Phagpa asked the king of Nepal for skilled Newar artists, and a gifted teenager named Araniko offered to lead them.",
+      "visual": "mountain-valley",
+      "audioId": "story-araniko-1",
+      "hash": "7335d071cc20"
+    },
+    {
+      "n": 2,
+      "heading": "The golden stupa",
+      "narration": "In Tibet, Araniko supervised the building of the stupa. Phagpa was so impressed that he made Araniko his disciple and sent him on to the emperor's court in China.",
+      "spoken": "In Tibet, Araniko supervised the building of the stupa. Phagpa was so impressed that he made Araniko his disciple and sent him on to the emperor's court in China.",
+      "visual": "stupa",
+      "audioId": "story-araniko-2",
+      "hash": "4451e6599a4e"
+    },
+    {
+      "n": 3,
+      "heading": "At the court of Kublai Khan",
+      "narration": "Araniko won the emperor's trust by repairing a damaged bronze statue. In time he became director of all the empire's artisans and was later given the title Duke of Liang.",
+      "spoken": "Araniko won the emperor's trust by repairing a damaged bronze statue. In time he became director of all the empire's artisans and was later given the title Duke of Liang.",
+      "visual": "metal-craft",
+      "audioId": "story-araniko-3",
+      "hash": "208768c9881f"
+    },
+    {
+      "n": 4,
+      "heading": "The White Stupa",
+      "narration": "Kublai Khan ordered a great white stupa for his capital, today's Beijing. Araniko helped design it, and it was consecrated in 1279. About fifty-one metres tall, it still stands at the Miaoying Temple.",
+      "spoken": "Kublai Khan ordered a great white stupa for his capital, today's Beijing. Araniko helped design it, and it was consecrated in 1279. About fifty-one metres tall, it still stands at the Miaoying Temple.",
+      "visual": "stupa",
+      "audioId": "story-araniko-4",
+      "hash": "575676e21e78"
+    },
+    {
+      "n": 5,
+      "heading": "A lasting name",
+      "narration": "Araniko died in China in 1306. Nepal remembers him with stamps and with the Araniko Highway, and he is honoured as one of the country's national icons.",
+      "spoken": "Araniko died in China in 1306. Nepal remembers him with stamps and with the Araniko Highway, and he is honoured as one of the country's national icons.",
+      "visual": "storyteller",
+      "audioId": "story-araniko-5",
+      "hash": "f51975259fd7"
+    }
+  ]
+}

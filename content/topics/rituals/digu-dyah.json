@@ -1,0 +1,181 @@
+{
+  "id": "digu-dyah",
+  "category": "rituals",
+  "subcategory": "lineage deity worship",
+  "title": {
+    "en": "Digu Dyah (Lineage Deity Worship)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Digu Puja",
+    "Dugu Puja",
+    "Digu Dyo",
+    "Dewali (non-Newar equivalent)",
+    "kuldevata"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "digu dyah",
+      "meaning": "lineage deity"
+    },
+    {
+      "term": null,
+      "romanized": "phuki",
+      "meaning": "members of the same patrilineage"
+    },
+    {
+      "term": null,
+      "romanized": "swan chayegu",
+      "meaning": "offering of flowers at Digu Puja"
+    }
+  ],
+  "summary": "Digu Puja is the yearly worship of the lineage deity (digu dyah) by all households descended from a common ancestor. It reunites scattered branches of a family under the leadership of the lineage head.",
+  "description": "Digu Puja is a ritual in which families descended from one ancestor, often over four or five generations, gather to worship their lineage god together, followed by a feast. Newars observe it every year, and some castes two or three times a year, unlike the non-Newar Dewali, which may be held only every three, five or twelve years. The arrangements are handled by a Digu Puja Guthi whose members are the male-line relatives (phuki); membership is hereditary, and a married woman joins her husband’s guthi. Each year one household takes its turn to organise. The head of the lineage performs the worship under a priest’s guidance, representing the whole family before the deity; the presence of all members is required at the flower offering (swan chayegu), with fines for absence. Helpers from other Newar groups take part in specific roles, for example the Nau (barber) purifying participants and Jugi musicians playing on the way to the shrine. The puja may also include shraddha for lineage ancestors. Families have shortened the traditional four- or five-day observance, many have given up animal sacrifice, and some seek the return of guthi lands confiscated in the 1960s.",
+  "history": null,
+  "culturalSignificance": "Acts as a binding link between relatives who now live in separate nuclear families.",
+  "religiousSignificance": "Worship of the lineage god, through whom blessings are believed to pass to the family via its head. In Buddhist monasteries the lineage deity can be a stupa; at Kwa Baha in Patan it is Svayambhu Mahachaitya.",
+  "socialSignificance": "Strict seniority order teaches respect for elders; rotation of responsibility shares the burden among households.",
+  "traditions": [
+    "Annual lineage gathering",
+    "Rotation of host household",
+    "Feast after worship"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar lineages (all castes)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Newar vs non-Newar",
+      "note": "Newars hold Digu Puja yearly; non-Newar Dewali puja is held once in three, five or twelve years."
+    }
+  ],
+  "practices": [
+    "Purification by the Nau the day before",
+    "Flute music on the way to the shrine",
+    "Flower offering (swan chayegu)",
+    "Feast"
+  ],
+  "process": [
+    {
+      "step": "Purification",
+      "detail": "The day before, a Nau (barber) purifies participants, for example by cutting toenails."
+    },
+    {
+      "step": "Procession",
+      "detail": "Family members go to the lineage shrine accompanied by traditional flute music."
+    },
+    {
+      "step": "Worship",
+      "detail": "The head of the lineage performs the puja under the priest’s guidance."
+    },
+    {
+      "step": "Flower offering",
+      "detail": "All members must be present for swan chayegu."
+    },
+    {
+      "step": "Feast",
+      "detail": "The household whose turn it is organises a feast for the whole lineage."
+    }
+  ],
+  "symbolism": [
+    "The lineage head as the link between deity and family"
+  ],
+  "events": [],
+  "facts": [
+    "Absence from the flower offering can be punished with a fine.",
+    "Each year a different household in the lineage takes its turn to host.",
+    "Some Newar castes hold Digu Puja two or three times a year."
+  ],
+  "audiences": {
+    "child": "Once a year, a big Newar family with the same great-great-grandparents meets to worship their family god together and share a feast.",
+    "tourist": "Digu Puja is a private family ritual held at lineage shrines, often on the outskirts of old towns.",
+    "advanced": "Manandhar (2019) emphasises its role in maintaining joint-family ties; younger generations push for shorter observance and an end to animal sacrifice."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "guthi-system",
+      "relation": "organised through"
+    },
+    {
+      "id": "sithi-nakha",
+      "relation": "season associated with lineage worship"
+    },
+    {
+      "id": "newar-death-rites",
+      "relation": "ancestral shraddha included"
+    },
+    {
+      "id": "dyah-chhen",
+      "relation": "related to lineage shrines"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "initiated members join lineage"
+    },
+    {
+      "id": "kayta-puja",
+      "relation": "initiated members join lineage"
+    }
+  ],
+  "sources": [
+    "src-rit-005",
+    "src-rit-015"
+  ],
+  "confidence": "high",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#C8102E",
+      "#F2A900",
+      "#6B3E26",
+      "#7A9A3B"
+    ],
+    "features": [
+      "open-air stone shrine",
+      "family members gathered in seniority order",
+      "flower offerings",
+      "flute player"
+    ],
+    "caption": "Artistic reconstruction of a Digu Puja gathering"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Who leads the worship at Digu Puja?",
+      "options": [
+        "The head of the lineage",
+        "The youngest child",
+        "A tourist guide",
+        "The mayor"
+      ],
+      "answer": 0,
+      "explain": "The head of the lineage performs the puja."
+    },
+    {
+      "q": "What is the non-Newar equivalent called?",
+      "options": [
+        "Dewali",
+        "Dashain",
+        "Holi",
+        "Teej"
+      ],
+      "answer": 0,
+      "explain": "Non-Newars call lineage worship Dewali."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

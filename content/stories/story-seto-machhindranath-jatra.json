@@ -1,0 +1,42 @@
+{
+  "id": "story-seto-machhindranath-jatra",
+  "entityId": "seto-machhindranath-jatra",
+  "title": "The white Karunamaya rides",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#fafafa",
+    "#8b5a2b",
+    "#2e7d32",
+    "#c62828"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Found in a field",
+      "narration": "A legend says a Jyapu farmer found the image of the white Karunamaya in the fields at Jamal in Kathmandu.",
+      "spoken": "A legend says a Jyapu farmer found the image of the white Karunamaya in the fields at Jamal in Kathmandu.",
+      "visual": "rice-field",
+      "audioId": "story-seto-machhindranath-jatra-1",
+      "hash": "8435193bbfcf"
+    },
+    {
+      "n": 2,
+      "heading": "Into the chariot",
+      "narration": "Each spring, the image is taken from Jana Baha to Durbar Marg and placed in a tall chariot, with a fanfare and a musket salute.",
+      "spoken": "Each spring, the image is taken from Jana Baha to Durbar Marg and placed in a tall chariot, with a fanfare and a musket salute.",
+      "visual": "chariot",
+      "audioId": "story-seto-machhindranath-jatra-2",
+      "hash": "a16b4600c443"
+    },
+    {
+      "n": 3,
+      "heading": "Three days through Kathmandu",
+      "narration": "Over three days crowds pull the chariot through Asan, Durbar Square and on to Lagan, offering lamps and sweet marjoram flowers.",
+      "spoken": "Over three days crowds pull the chariot through Asan, Durbar Square and on to Lagan, offering lamps and sweet marjoram flowers.",
+      "visual": "procession",
+      "audioId": "story-seto-machhindranath-jatra-3",
+      "hash": "84dfc141bec1"
+    }
+  ]
+}

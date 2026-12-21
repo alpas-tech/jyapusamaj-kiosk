@@ -1,0 +1,60 @@
+{
+  "id": "story-mataya",
+  "entityId": "mataya",
+  "title": "A day of a thousand lamps",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#f5c542",
+    "#e8e2d0",
+    "#7a1f1f",
+    "#3b3b3b"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The holy month",
+      "narration": "In Gunla, the holiest Buddhist month for the Newars, the day after Gai Jatra is special in Patan. It is the day of Mataya, the procession of lights.",
+      "spoken": "In Gunla, the holiest Buddhist month for the Newars, the day after Gai Jatra is special in Patan. It is the day of Mataya, the procession of lights.",
+      "visual": "calendar",
+      "audioId": "story-mataya-1",
+      "hash": "9f1dcf192327"
+    },
+    {
+      "n": 2,
+      "heading": "Before dawn",
+      "narration": "Volunteers have already walked the lanes on earlier nights, marking each shrine with vermilion and rice. At dawn, horn players and drummers lead the walkers out.",
+      "spoken": "Volunteers have already walked the lanes on earlier nights, marking each shrine with vermilion and rice. At dawn, horn players and drummers lead the walkers out.",
+      "visual": "musicians",
+      "audioId": "story-mataya-2",
+      "hash": "982aa4322513"
+    },
+    {
+      "n": 3,
+      "heading": "Lamp after lamp",
+      "narration": "All day, people go from courtyard to courtyard and leave lamps, rice and coins at each small chaitya. Many walk barefoot and fast. A priest invites the Buddha to be present at every stop.",
+      "spoken": "All day, people go from courtyard to courtyard and leave lamps, rice and coins at each small chaitya. Many walk barefoot and fast. A priest invites the Buddha to be present at every stop.",
+      "visual": "lamp",
+      "audioId": "story-mataya-3",
+      "hash": "f910b5e657fd"
+    },
+    {
+      "n": 4,
+      "heading": "Remembering the dead",
+      "narration": "Families who lost someone this year walk for them, and some leave notes with names and photos on the shrines. People dressed as Mara's army recall the Buddha overcoming temptation.",
+      "spoken": "Families who lost someone this year walk for them, and some leave notes with names and photos on the shrines. People dressed as Mara's army recall the Buddha overcoming temptation.",
+      "visual": "stupa",
+      "audioId": "story-mataya-4",
+      "hash": "9eb20f3114fa"
+    },
+    {
+      "n": 5,
+      "heading": "Home after dark",
+      "narration": "After circling the old city and its four Ashoka stupas, the walkers return late at night, tired, their offerings left at about 1,400 shrines along the way.",
+      "spoken": "After circling the old city and its four Ashoka stupas, the walkers return late at night, tired, their offerings left at about 1,400 shrines along the way.",
+      "visual": "procession",
+      "audioId": "story-mataya-5",
+      "hash": "52ba56f44e2a"
+    }
+  ]
+}

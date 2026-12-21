@@ -1,0 +1,185 @@
+{
+  "id": "ropain-transplanting",
+  "category": "agriculture",
+  "subcategory": "rice planting",
+  "title": {
+    "en": "Rice transplanting and Sinajya",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Ropain",
+    "Asar 15",
+    "Dhan Diwas",
+    "National Paddy Day",
+    "Sinajya"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Sinajya",
+      "meaning": "the rice-planting season; commonly understood as hard work in a do-or-die situation"
+    },
+    {
+      "term": null,
+      "romanized": "Sinājyā (song)",
+      "meaning": "a seasonal song type associated with rice transplanting"
+    }
+  ],
+  "summary": "Transplanting rice seedlings at the start of the monsoon is the most demanding moment of the farming year. Jyapu farmers call it sinajya, and Asar 15, now National Paddy Day, is celebrated with mud play, songs and curd with beaten rice.",
+  "description": "Rice seedlings are moved by hand from nursery beds into flooded fields once the monsoon rains begin. Asar 15, the fifteenth day of the third Nepali month (around 29–30 June), is the customary start of the planting season, and since 2004 it has been observed as National Paddy Day (Dhan Diwas or Ropain Diwas). Because rainfall varies, it works as a default date rather than a fixed rule, and irrigated farms may plant earlier or later. For Jyapu farmers this is the period of sinajya, commonly understood as hard work in a do-or-die situation: according to Onlinekhabar, they take fieldwork so seriously at this time that they set aside festivals and even mourning. On Asar 15 people plant seedlings, play in the mud, play music and sing planting songs, and eat curd with beaten rice (dahi-chiura), traditionally handed out by elders as an energy-giving food; Newars connect it with their own curd-and-baji custom. In Khokana, Lalitpur, farmers marked National Paddy Day in 2025 by planting their fields together. Newar seasonal music includes a song type called sinajya, and rice transplanting is listed among the traditional subjects of Newar songs.",
+  "history": null,
+  "culturalSignificance": "Planting day turns hard labour into a community celebration, with music, songs and shared food.",
+  "religiousSignificance": null,
+  "socialSignificance": "Families and neighbours pool labour; elders distribute dahi-chiura to workers.",
+  "traditions": [
+    "Playing in the mud",
+    "Singing planting songs",
+    "Eating dahi-chiura (curd and beaten rice)"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Khokana"
+  ],
+  "period": null,
+  "communities": [
+    "Jyapu community",
+    "Newar people",
+    "Farmers across Nepal"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Nepal generally",
+      "note": "Asar 15 is celebrated nationwide with dahi-chiura and Asare songs; the Newar Jyapu term for the planting season is sinajya."
+    }
+  ],
+  "practices": [
+    "Transplanting seedlings by hand into flooded fields",
+    "Music and songs in the fields",
+    "Sharing dahi-chiura"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "Asar 15 / National Paddy Day"
+  ],
+  "facts": [
+    "Asar 15 falls around 29–30 June and marks the customary start of rice planting.",
+    "Jyapu farmers call the planting season sinajya.",
+    "During sinajya, Jyapu farmers are said to set aside festivals and even mourning.",
+    "Curd with beaten rice (dahi-chiura) is the traditional food of planting day."
+  ],
+  "audiences": {
+    "child": "On planting day, farmers splash in the mud, sing songs and plant baby rice plants one by one. Then everyone eats yummy curd with beaten rice!",
+    "tourist": "Around 29–30 June (Asar 15), visit Khokana or other villages near Patan to watch rice planting. Dress for mud!",
+    "advanced": "The government designation of Asar 15 as National Paddy Day overlays a national framing onto older community practices; the Newar term sinajya and its associated ethic of uninterrupted labour are distinct from the Nepali \"Asare geet\" tradition."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "rice-cultivation",
+      "relation": "key stage of"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "part of"
+    },
+    {
+      "id": "juju-dhau",
+      "relation": "curd eaten at"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "eaten at"
+    },
+    {
+      "id": "khokana",
+      "relation": "celebrated at"
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "relation": "songs sung at"
+    }
+  ],
+  "sources": [
+    "src-lang-011",
+    "src-lang-012",
+    "src-lang-043",
+    "src-lang-045"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "rice-field",
+    "palette": [
+      "#7aa83b",
+      "#4e3b2a",
+      "#dfe9c3",
+      "#ffffff"
+    ],
+    "features": [
+      "farmers in a row transplanting seedlings",
+      "bundles of green seedlings",
+      "muddy flooded field",
+      "bowl of curd with beaten rice"
+    ],
+    "caption": "Artistic reconstruction of a rice-transplanting day."
+  },
+  "story": {
+    "title": "Sinajya: the work that cannot wait",
+    "scenes": [
+      {
+        "heading": "The rains arrive",
+        "narration": "When the monsoon reaches the valley, the young rice seedlings in the nursery beds are ready. Now they must be moved quickly into the flooded fields.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Do-or-die work",
+        "narration": "Jyapu farmers call this season sinajya, which people understand as hard work in a do-or-die situation. It is said that during sinajya they set aside even festivals and mourning to finish the planting.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Asar fifteen",
+        "narration": "Around the fifteenth day of Asar, at the end of June, people plant seedlings, play in the mud and sing. The day is now celebrated as National Paddy Day.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "A strengthening meal",
+        "narration": "Elders hand out curd mixed with beaten rice to the tired planters. It is believed to restore their strength after a long day in the fields.",
+        "visual": "food-plate"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What do Jyapu farmers call the rice-planting season?",
+      "options": [
+        "Sinajya",
+        "Gunla",
+        "Mohani",
+        "Pahan Charhe"
+      ],
+      "answer": 0,
+      "explain": "Sinajya is the Jyapu name for the intense planting period."
+    },
+    {
+      "q": "What food is eaten on Asar 15?",
+      "options": [
+        "Curd with beaten rice",
+        "Yomari",
+        "Momo",
+        "Sel roti"
+      ],
+      "answer": 0,
+      "explain": "Dahi-chiura, curd with beaten rice, is the traditional food of planting day."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

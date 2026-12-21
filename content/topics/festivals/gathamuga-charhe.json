@@ -1,0 +1,183 @@
+{
+  "id": "gathamuga-charhe",
+  "category": "festivals",
+  "subcategory": "exorcism-festival",
+  "title": {
+    "en": "Gathamuga Charhe (Ghantakarna)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Gathamuga",
+    "Gathemangal",
+    "Ghantakarna Chaturdashi",
+    "Gathamuga Chahre"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Jagat",
+      "meaning": "Children stretching ropes across roads to collect coins from passers-by"
+    },
+    {
+      "term": null,
+      "romanized": "Bau wayegu",
+      "meaning": "Household offering to keep spirits outside"
+    }
+  ],
+  "summary": "A Newar festival on the fourteenth day of the dark fortnight of Shrawan, when straw effigies of the demon Ghantakarna (Gathamuga) are raised at crossroads, dragged through the streets and burned to drive away evil.",
+  "description": "Gathamuga falls on Shrawan Krishna Chaturdashi, the fourteenth day of the waning moon of Shrawan (July–August). In the morning, people bathe and clean their homes. Effigies of the demon, made of green reeds, bamboo or straw, are set up at crossroads. Children stretch ropes across the road to ask passers-by for coins. Inside homes, a lit clay vessel with coals and herbs is carried through the rooms, and charms are nailed above doors. In the evening, a man painted as the demon goes round begging for food, followed by torch bearers. The effigy is then dragged through the streets, burned, and thrown into a river. People wear iron rings to keep evil away and eat samay baji. According to Onlinekhabar, the day ends the seven-week period without music that begins at Sithi Nakha, and it opens the festival season of Gunla, Pancha Dan and Indra Jatra.",
+  "history": "Onlinekhabar notes that its start date is unknown, but that the Gopal Raj Vamshavali places it as early as the Licchavi era. Many legends exist. In one, a bell-eared demon terrorised the city. In another, from Itumbahal, the demon Gurumapa was lured into a swamp by frogs. Historian Hari Ram Joshi links the name to tying strong knots at pillar joints, including those of the Rato Machhindranath chariot.",
+  "culturalSignificance": "It marks the return of music and the start of the Newar festival season after the planting months.",
+  "religiousSignificance": "It protects households and children from evil spirits and disease. Ghantakarna is also linked with Bhairav.",
+  "socialSignificance": "Newly married Newar couples traditionally pay homage to Ghantakarna, and neighbourhoods build and burn the effigies together.",
+  "traditions": [
+    "Raising effigies at crossroads",
+    "Jagat rope toll by children",
+    "Household purification",
+    "Dragging and burning the effigy",
+    "Wearing iron rings"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": "Licchavi era according to the Gopal Raj Vamshavali (as cited by Onlinekhabar)",
+  "communities": [
+    "Newar communities of the Kathmandu Valley"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "A local legend recalls Gathamuga as a man who took money from the rich for the poor and was killed, after which people collected funds for his cremation."
+    },
+    {
+      "place": "Itumbahal, Kathmandu",
+      "note": "The demon is called Gurumapa, lured into a swamp by frogs; frogs are fed rice at the next full moon."
+    }
+  ],
+  "practices": [
+    "Nailing charms above doors",
+    "Offering rice, husk and flowers",
+    "Children passing over the fire for protection"
+  ],
+  "process": null,
+  "symbolism": [
+    "Burning the effigy as the banishing of evil",
+    "Iron as protection against spirits"
+  ],
+  "events": [
+    "End of the musical pause begun at Sithi Nakha",
+    "Start of Gunla festivities"
+  ],
+  "facts": [
+    "It falls on Shrawan Krishna Chaturdashi.",
+    "Effigies are made from reeds, bamboo or straw.",
+    "Ghantakarna is described as three-legged in The Himalayan Times."
+  ],
+  "audiences": {
+    "child": "On Gathamuga day, neighbours build a big straw demon at the crossroads. In the evening they drag it away and burn it so that bad luck and sickness go away too. Children wear iron rings for protection.",
+    "tourist": "Held in July–August at crossroads across the old towns of the valley. Evening is the best time to see the effigies dragged and burned. Keep a safe distance from the fire.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "sithi-nakha",
+      "relation": "ends the musical pause begun at"
+    },
+    {
+      "id": "gunla",
+      "relation": "opens the season of"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "eaten on the day"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "name linked by one historian to chariot knots"
+    },
+    {
+      "id": "gurumapa-legend",
+      "relation": "one version of the demon"
+    }
+  ],
+  "sources": [
+    "src-fest-047",
+    "src-fest-048"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "fire-ritual",
+    "palette": [
+      "#7cb342",
+      "#ff7043",
+      "#3e2723",
+      "#fdd835"
+    ],
+    "features": [
+      "Tall straw-and-reed demon effigy at a crossroads",
+      "Torches carried at dusk",
+      "Iron rings on fingers",
+      "Children holding a rope across the lane"
+    ],
+    "caption": "Artistic reconstruction of a Gathamuga effigy"
+  },
+  "story": {
+    "title": "Chasing away Ghantakarna",
+    "scenes": [
+      {
+        "heading": "A demon at the crossroads",
+        "narration": "On the fourteenth day of the dark fortnight of Shrawan, neighbours build a straw and reed demon called Gathamuga, or Ghantakarna, and stand it at the crossroads.",
+        "visual": "fire-ritual"
+      },
+      {
+        "heading": "Coins and charms",
+        "narration": "Children stretch ropes across the road and ask passers-by for coins. At home, families carry smoking herbs through the rooms and nail charms above the doors.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "The demon begs",
+        "narration": "At dusk a man painted as the demon goes round begging for food, followed by torch bearers, and circles the effigy three times.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Into the fire",
+        "narration": "The effigy is dragged away, burned and thrown into the river. After weeks of silence since Sithi Nakha, music returns and the festival season begins.",
+        "visual": "fire-ritual"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What do people wear on Gathamuga to keep evil away?",
+      "options": [
+        "Gold necklaces",
+        "Iron rings",
+        "Flower garlands",
+        "Red caps"
+      ],
+      "answer": 1,
+      "explain": "People wear iron rings, believing iron keeps spirits away."
+    },
+    {
+      "q": "What happens to the effigy in the evening?",
+      "options": [
+        "It is kept in a temple",
+        "It is burned",
+        "It is buried",
+        "It is sold"
+      ],
+      "answer": 1,
+      "explain": "The effigy is dragged through the streets and burned."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

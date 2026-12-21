@@ -1,0 +1,51 @@
+{
+  "id": "story-krishna-mandir",
+  "entityId": "krishna-mandir",
+  "title": "The king's dream",
+  "category": "heritage-sites",
+  "status": "published",
+  "palette": [
+    "#9e9a8f",
+    "#6b6458",
+    "#c9a227",
+    "#3d3a33"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A vision at the palace",
+      "narration": "Legend says King Siddhi Narasimha Malla of Patan dreamed that the god Krishna and Radha stood right in front of his palace.",
+      "spoken": "Legend says King Siddhi Narasimha Malla of Patan dreamed that the god Krishna and Radha stood right in front of his palace.",
+      "visual": "storyteller",
+      "audioId": "story-krishna-mandir-1",
+      "hash": "178df2e51e3b"
+    },
+    {
+      "n": 2,
+      "heading": "A temple of stone",
+      "narration": "The king ordered a temple on that very spot. Instead of brick and wood, it was built from carved stone, and it was completed in 1637.",
+      "spoken": "The king ordered a temple on that very spot. Instead of brick and wood, it was built from carved stone, and it was completed in 1637.",
+      "visual": "shikhara-temple",
+      "audioId": "story-krishna-mandir-2",
+      "hash": "4d7d6615993d"
+    },
+    {
+      "n": 3,
+      "heading": "Stories in stone",
+      "narration": "Carvers filled the beams with scenes from two great epics, the Mahabharata and the Ramayana. Facing the temple, Garuda kneels on a column.",
+      "spoken": "Carvers filled the beams with scenes from two great epics, the Mahabharata and the Ramayana. Facing the temple, Garuda kneels on a column.",
+      "visual": "shikhara-temple",
+      "audioId": "story-krishna-mandir-3",
+      "hash": "0d6bec534345"
+    },
+    {
+      "n": 4,
+      "heading": "Saved stone by stone",
+      "narration": "The 2015 earthquake cracked its pillars and cornerstones. Patan and Bhaktapur artisans reset each cornerstone in lime mortar, and in 2018 pilgrims returned.",
+      "spoken": "The 2015 earthquake cracked its pillars and cornerstones. Patan and Bhaktapur artisans reset each cornerstone in lime mortar, and in 2018 pilgrims returned.",
+      "visual": "shikhara-temple",
+      "audioId": "story-krishna-mandir-4",
+      "hash": "729c45c1099f"
+    }
+  ]
+}

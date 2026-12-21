@@ -1,0 +1,18 @@
+{
+ "id": "topic-mahakali-pyakhan",
+ "hash": "cc716750e252",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7445,
+ "text": "Mahakali Pyakhan. Mahakali Pyakhan is a masked dance from Bhaktapur in which the goddesses Mahakali, Mahalakshmi and Kumari battle the demons Shumbha and Nishumbha. It is performed in Kathmandu during Indra Jatra and in Bhaktapur during Gai Jatra. A major Bhaktapur masked-dance tradition that also enriches Kathmandu's Indra Jatra.",
+ "seconds": 23.45,
+ "charsPerSec": 14.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

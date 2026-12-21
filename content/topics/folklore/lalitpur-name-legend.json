@@ -1,0 +1,168 @@
+{
+  "id": "lalitpur-name-legend",
+  "category": "folklore",
+  "subcategory": "place-name legend",
+  "title": {
+    "en": "How Lalitpur got its name",
+    "ne": "ललितपुर",
+    "new": null
+  },
+  "altNames": [
+    "Lalit legend",
+    "Patan",
+    "Yala"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Yala",
+      "meaning": "the Nepal Bhasa name of Patan / Lalitpur"
+    },
+    {
+      "term": "ललित",
+      "romanized": "Lalit",
+      "meaning": "\"handsome\", the name given to the farmer in the legend"
+    }
+  ],
+  "summary": "A Patan legend says a farmer suffering from leprosy found a spring near Kumbheshwar and was miraculously cured. A passing king, struck by his looks, named him Lalit, \"handsome\", and the place became Lalitpur. Its Nepal Bhasa name is Yala.",
+  "description": "Lalitpur, also called Patan and, in Nepal Bhasa, Yala, has several stories about its name. One legend, told in connection with the Kumbheshwar temple, describes a farmer from Kathmandu who suffered from leprosy and came to the area because the grass was better for his cow. He drove a wooden pole into the ground and uncovered a spring. That evening a king passed by; the man stepped aside as custom required, but the king saw no sign of disease and found him so handsome that he named him Lalit. Learning of the miracle, the king ordered a water spout (hiti) to be built at the spring, and the place came to be called Lalitpur, \"Lalit's town\". Another tale links Kumbheshwar (\"lord of the water pot\") with a pilgrim who lost his water vessel and found it again there. Sources treat these stories as legend rather than history and suggest the city's names may combine several traditions. In Nepal Bhasa the dialect of Kathmandu and Lalitpur is called Yeṃ-Yala Bhāy after the two cities' names, Yen and Yala.",
+  "history": null,
+  "culturalSignificance": "The legend ties the city's identity to water, healing and an ordinary farmer.",
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Kumbheshwar"
+  ],
+  "period": null,
+  "communities": [
+    "People of Lalitpur"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur",
+      "note": "Several naming stories exist; another links Kumbheshwar (\"lord of the water pot\") to a pilgrim who recovered his lost vessel there."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Healing spring",
+    "The farmer as founder figure"
+  ],
+  "events": [],
+  "facts": [
+    "In the legend, \"Lalit\" means handsome.",
+    "Patan is called Yala in Nepal Bhasa.",
+    "The legend is connected with the Kumbheshwar temple and a spring."
+  ],
+  "audiences": {
+    "child": "A story says a sick farmer found a magic spring in Patan and was healed. The king thought he looked so handsome that he named him Lalit, and the city became Lalitpur!",
+    "tourist": "Visit the Kumbheshwar temple area in Patan, the setting of the legend, with its sacred water source.",
+    "advanced": "The legend is one of several aetiological traditions for the city's names (Lalitpur, Patan, Yala); none is historically established."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "lalitpur-city",
+      "relation": "name legend of"
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "relation": "set at"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "spout built in legend"
+    },
+    {
+      "id": "history-of-lalitpur",
+      "relation": "folklore of"
+    },
+    {
+      "id": "nepal-bhasa",
+      "relation": "Yala is the Nepal Bhasa name"
+    }
+  ],
+  "sources": [
+    "src-lang-042",
+    "src-lang-040",
+    "src-lang-001",
+    "src-lang-032"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "storyteller",
+    "palette": [
+      "#4a7c59",
+      "#a0c4ff",
+      "#8b5e3c",
+      "#f1e3c6"
+    ],
+    "features": [
+      "farmer with a cow and wooden pole",
+      "spring bubbling from the ground",
+      "king on horseback",
+      "stone water spout"
+    ],
+    "caption": "Artistic reconstruction of the legend of Lalit."
+  },
+  "story": {
+    "title": "The farmer named Lalit",
+    "scenes": [
+      {
+        "heading": "Better grass",
+        "narration": "Long ago, a farmer from Kathmandu who suffered from leprosy brought his cow to graze where the grass was better, near today's Kumbheshwar in Patan.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "A hidden spring",
+        "narration": "He drove a wooden pole into the ground, and water sprang up. That evening, a king passed by.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "A new name",
+        "narration": "The king saw no sign of disease. He found the farmer so handsome that he named him Lalit, which means handsome, and ordered a water spout built at the spring.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Lalitpur",
+        "narration": "The place became known as Lalitpur, the town of Lalit. Storytellers admit this is a legend, and the city has other names too, such as Patan and, in Nepal Bhasa, Yala.",
+        "visual": "map"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"Lalit\" mean in the legend?",
+      "options": [
+        "Handsome",
+        "Farmer",
+        "Water",
+        "King"
+      ],
+      "answer": 0,
+      "explain": "The king named the farmer Lalit, meaning handsome."
+    },
+    {
+      "q": "What is Patan called in Nepal Bhasa?",
+      "options": [
+        "Yala",
+        "Khwopa",
+        "Yen",
+        "Kirtipur"
+      ],
+      "answer": 0,
+      "explain": "Patan's Nepal Bhasa name is Yala."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

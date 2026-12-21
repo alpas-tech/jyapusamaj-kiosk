@@ -1,0 +1,18 @@
+{
+ "id": "topic-khin",
+ "hash": "5d5e27b31da1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7921,
+ "text": "Khin drum. The khin is a double-headed barrel drum played with the palms. As the lala khin it is the central drum of dapha devotional singing, and in Patan the dapha khin is especially prized. In Patan the dapha khin is the most esteemed drum, marking the city's musical identity much as the pashchima marks Bhaktapur.",
+ "seconds": 21.125,
+ "charsPerSec": 15.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

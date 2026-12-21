@@ -1,0 +1,307 @@
+[
+  {
+    "entityId": "rato-machhindranath-jatra",
+    "topic": "Chariot building location and route",
+    "variants": [
+      {
+        "place": "Pulchowk, Patan (normal years)",
+        "practice": "Chariot built at Pulchowk, pulled Gabahal–Sundhara–Lagankhel–Jawalakhel",
+        "sources": [
+          "src-fest-001"
+        ]
+      },
+      {
+        "place": "Bungamati (every 12 years)",
+        "practice": "Chariot built at Bungamati and pulled via Bhaisepati, Nakhu, Jhamsikhel to Pulchowk",
+        "sources": [
+          "src-fest-001",
+          "src-fest-003"
+        ]
+      },
+      {
+        "place": "Kirtipur link",
+        "practice": "Kirtipur people pull from Lagankhel to Jawalakhel",
+        "sources": [
+          "src-fest-006"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "gai-jatra-saparu",
+    "topic": "City practices",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Largest procession through Hanuman Dhoka",
+        "sources": [
+          "src-fest-012",
+          "src-fest-013"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Quieter; Mataya next day gets more participation",
+        "sources": [
+          "src-fest-012",
+          "src-fest-013"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Taha-macha chariots and week-long Ghintang Ghisi dance",
+        "sources": [
+          "src-fest-012",
+          "src-fest-013"
+        ]
+      },
+      {
+        "place": "Kirtipur",
+        "practice": "Participants dress as gods rather than cows",
+        "sources": [
+          "src-fest-012"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "samyak-mahadan",
+    "topic": "Frequency by city",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Every five years at Nag Bahal",
+        "sources": [
+          "src-fest-019",
+          "src-fest-020"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Every 12 years",
+        "sources": [
+          "src-fest-019",
+          "src-fest-020"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Every year",
+        "sources": [
+          "src-fest-019",
+          "src-fest-020"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "mohani-dashain",
+    "topic": "Town-specific Mohani events",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Astamatrika (Ga Pyakhan) masked dance at Mul Chowk",
+        "sources": [
+          "src-fest-026",
+          "src-fest-027"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Pachali Bhairav Jatra organised by Jyapu community; Asan Paya",
+        "sources": [
+          "src-fest-026",
+          "src-fest-027"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Nava Durga dance; Khadga Jatra",
+        "sources": [
+          "src-fest-026",
+          "src-fest-027"
+        ]
+      },
+      {
+        "place": "Khokana",
+        "practice": "Sikali masked dance",
+        "sources": [
+          "src-fest-026"
+        ]
+      },
+      {
+        "place": "Bungamati",
+        "practice": "Manakamana procession with hobby-horse dance",
+        "sources": [
+          "src-fest-026"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "yenya-indra-jatra",
+    "topic": "Indra Jatra outside Kathmandu",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Yosin pole, Kumari Jatra, Lakhey and Pulu Kisi",
+        "sources": [
+          "src-fest-009",
+          "src-fest-010"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Yama Dyah poles, Yamata sky lamp, Indrayani Jatra, Mupatra",
+        "sources": [
+          "src-fest-009"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Observed with different traditions; details not documented in sources consulted",
+        "sources": [
+          "src-fest-009"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "gunla",
+    "topic": "Gunla observances",
+    "variants": [
+      {
+        "place": "Lalitpur",
+        "practice": "Bwo-gi four-stupa pre-dawn circuit; Mataya",
+        "sources": [
+          "src-fest-017"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Daily pilgrimage to Swayambhu",
+        "sources": [
+          "src-fest-017",
+          "src-fest-018"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "pahan-charhe",
+    "topic": "Second-day observances",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Dyah Lwakegu at Tundikhel; Ghode Jatra",
+        "sources": [
+          "src-fest-037"
+        ]
+      },
+      {
+        "place": "Lalitpur",
+        "practice": "Single-horse race at Bal Kumari",
+        "sources": [
+          "src-fest-037",
+          "src-fest-040"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "swanti-tihar",
+    "topic": "Length of Swanti",
+    "variants": [
+      {
+        "place": "Encyclopedic description",
+        "practice": "Five days from Kwah Puja to Kija Puja",
+        "sources": [
+          "src-fest-028"
+        ]
+      },
+      {
+        "place": "Many Newa households",
+        "practice": "Three days: Laxmi, Mha and Kija Puja",
+        "sources": [
+          "src-fest-030"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "gathamuga-charhe",
+    "topic": "Legends of the demon",
+    "variants": [
+      {
+        "place": "Kathmandu city",
+        "practice": "Bell-eared demon Gathamuga",
+        "sources": [
+          "src-fest-047"
+        ]
+      },
+      {
+        "place": "Itumbahal",
+        "practice": "Gurumapa drowned in swamp by frogs",
+        "sources": [
+          "src-fest-047"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Gathamuga as a Robin-Hood-like man",
+        "sources": [
+          "src-fest-047"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "bisket-jatra",
+    "topic": "Bhaktapur and satellite towns",
+    "variants": [
+      {
+        "place": "Bhaktapur",
+        "practice": "Bhairav chariot tug-of-war; pole felling",
+        "sources": [
+          "src-fest-041",
+          "src-fest-042"
+        ]
+      },
+      {
+        "place": "Thimi",
+        "practice": "Sindoor jatra; Balkumari palanquins",
+        "sources": [
+          "src-fest-041",
+          "src-fest-042"
+        ]
+      },
+      {
+        "place": "Bode",
+        "practice": "Tongue piercing",
+        "sources": [
+          "src-fest-041"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "seto-machhindranath-jatra",
+    "topic": "Karunamaya chariot festivals",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Jana Baha Dyah, three days in Chaula",
+        "sources": [
+          "src-fest-049"
+        ]
+      },
+      {
+        "place": "Lalitpur",
+        "practice": "Bunga Dyah, about a month from Bachhala",
+        "sources": [
+          "src-fest-001"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+ "id": "topic-lakhe-dance",
+ "hash": "a08879e3f43b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7926,
+ "text": "लाखे नाच। लाखे दाह्रा र चौँरीगाईको रौँको जुँगा केश भएको, रातो अनुहारको डरलाग्दो राक्षस हो, जसले सहरको रक्षा गर्न सडकभरि नाच्छ। काठमाडौँको मजिपा लाखे इन्द्रजात्रामा नाच्छ, पाटनको आफ्नै आगो फुक्ने मि प्वाः लाखे छ।",
+ "seconds": 15.44,
+ "charsPerSec": 13.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

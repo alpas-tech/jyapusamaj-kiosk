@@ -1,0 +1,18 @@
+{
+ "id": "story-kumha-pyakhan-3",
+ "hash": "53b172e8fa14",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7836,
+ "text": "On the seventh day of Dashain, when the goddess Taleju came out of her temple, the Kumha danced with his bow and arrow to protect her, and again when she returned.",
+ "seconds": 11.15,
+ "charsPerSec": 14.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

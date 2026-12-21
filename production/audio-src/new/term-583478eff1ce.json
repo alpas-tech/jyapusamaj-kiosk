@@ -1,0 +1,17 @@
+{
+ "id": "term-583478eff1ce",
+ "hash": "337e2df103cd",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7264,
+ "text": "भवान सरन",
+ "seconds": 1.6,
+ "charsPerSec": 5.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

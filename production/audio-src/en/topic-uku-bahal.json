@@ -1,0 +1,18 @@
+{
+ "id": "topic-uku-bahal",
+ "hash": "27cfe182cfb2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7071,
+ "text": "Uku Bahal. An old and richly decorated Buddhist monastery courtyard in Patan. Tradition says it was founded by the Licchavi king Shivadeva and later renewed by Rudradeva. Its courtyard is crowded with metal guardian animals and Garudas, and its neighbourhood is one of Patan's main lost-wax casting centres. It is a living museum of Patan woodcarving, stone sculpture and metalwork, and it remains at the centre of a working casting community.",
+ "seconds": 28.225,
+ "charsPerSec": 15.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

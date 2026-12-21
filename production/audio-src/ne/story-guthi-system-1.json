@@ -1,0 +1,17 @@
+{
+ "id": "story-guthi-system-1",
+ "hash": "ec6c8a59a718",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7743,
+ "text": "धेरै पहिले राजा र धनी परिवारहरूले गुठी भनिने सामुदायिक ट्रस्टहरूलाई जग्गा दान दिए। जग्गा दान गर्नु पुण्यको काम मानिन्थ्यो, र गुठीको जग्गा हडप्नु ठूलो अपराध मानिन्थ्यो।",
+ "seconds": 12.72,
+ "charsPerSec": 13.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

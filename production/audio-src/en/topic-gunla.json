@@ -1,0 +1,18 @@
+{
+ "id": "topic-gunla",
+ "hash": "e8c6bf1fd2d3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7540,
+ "text": "Gunla. The holiest month for Newar Buddhists, the tenth month of Nepal Sambat, filled with devotional music, pilgrimages to Swayambhu, fasting, Buddha displays and, in Patan, Bwo-gi and Mataya. Gunla Bajan bands keep a distinctive Newar devotional music tradition alive.",
+ "seconds": 19.1,
+ "charsPerSec": 14.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

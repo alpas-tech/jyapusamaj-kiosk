@@ -1,0 +1,60 @@
+{
+  "id": "story-newar-handloom-weaving",
+  "entityId": "newar-handloom-weaving",
+  "title": "A loom in every home",
+  "category": "craftsmanship",
+  "status": "published",
+  "palette": [
+    "#1c1a1a",
+    "#b3202a",
+    "#2f3e7a",
+    "#c8a77a"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A gift for the bride",
+      "narration": "In old Newa families, a bride received a spinning wheel and a seed separator. Making cloth was part of running a home.",
+      "spoken": "In old Newa families, a bride received a spinning wheel and a seed separator. Making cloth was part of running a home.",
+      "visual": "textile",
+      "audioId": "story-newar-handloom-weaving-1",
+      "hash": "1b25f67f3d13"
+    },
+    {
+      "n": 2,
+      "heading": "Threads in the street",
+      "narration": "Women stretched long warp threads along the street, a common sight in valley towns until the middle of the twentieth century.",
+      "spoken": "Women stretched long warp threads along the street, a common sight in valley towns until the middle of the twentieth century.",
+      "visual": "textile",
+      "audioId": "story-newar-handloom-weaving-2",
+      "hash": "fa0d220558be"
+    },
+    {
+      "n": 3,
+      "heading": "The dyers",
+      "narration": "Finished cloth went to the Chhipa dyers, now called Ranjitkar. In Lalitpur, farmers also dyed yarn black at home with boiled kafal bark.",
+      "spoken": "Finished cloth went to the Chhipa dyers, now called Ranjitkar. In Lalitpur, farmers also dyed yarn black at home with boiled kafal bark.",
+      "visual": "textile",
+      "audioId": "story-newar-handloom-weaving-3",
+      "hash": "c24a5015e690"
+    },
+    {
+      "n": 4,
+      "heading": "Weaving the patasi",
+      "narration": "In their spare hours, Jyapu men and women sat at hand looms and wove the black sari with its red border.",
+      "spoken": "In their spare hours, Jyapu men and women sat at hand looms and wove the black sari with its red border.",
+      "visual": "textile",
+      "audioId": "story-newar-handloom-weaving-4",
+      "hash": "f44e3f7c9dd5"
+    },
+    {
+      "n": 5,
+      "heading": "A fading sound",
+      "narration": "Home weaving continued until about the 1960s. Today factory cloth is common, but the patterns of the patasi still carry the memory of the looms.",
+      "spoken": "Home weaving continued until about the 1960s. Today factory cloth is common, but the patterns of the patasi still carry the memory of the looms.",
+      "visual": "textile",
+      "audioId": "story-newar-handloom-weaving-5",
+      "hash": "82fe94bb1a06"
+    }
+  ]
+}

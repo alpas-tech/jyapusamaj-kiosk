@@ -1,0 +1,18 @@
+{
+ "id": "story-patan-durbar-square-4",
+ "hash": "239165ae8147",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7275,
+ "text": "Earthquakes in 1934 and 2015 brought down roofs and whole temples. Local craftspeople and preservation groups rebuilt them with traditional brick, timber and stone.",
+ "seconds": 13.625,
+ "charsPerSec": 12.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

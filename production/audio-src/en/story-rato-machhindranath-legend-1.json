@@ -1,0 +1,18 @@
+{
+ "id": "story-rato-machhindranath-legend-1",
+ "hash": "321cf21213c7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7591,
+ "text": "Long ago the Kathmandu Valley grew dry. Rivers shrank and fields cracked. The drought went on for years, and people did not know why.",
+ "seconds": 9.875,
+ "charsPerSec": 13.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

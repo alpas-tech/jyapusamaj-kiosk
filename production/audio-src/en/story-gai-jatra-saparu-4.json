@@ -1,0 +1,18 @@
+{
+ "id": "story-gai-jatra-saparu-4",
+ "hash": "3ce02b616a0b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7850,
+ "text": "Musicians and stick dancers join in, and in the evening comedians make fun of leaders and society. In Patan the procession is quieter, and the next day belongs to Mataya.",
+ "seconds": 11.5,
+ "charsPerSec": 14.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

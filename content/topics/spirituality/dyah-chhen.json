@@ -1,0 +1,137 @@
+{
+  "id": "dyah-chhen",
+  "category": "spirituality",
+  "subcategory": "sacred building",
+  "title": {
+    "en": "Dyah Chhen (God House)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Dyo chhen",
+    "Dyochhen",
+    "Aagam Dyo Chhen",
+    "god house"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "dyo chhen",
+      "meaning": "god’s house"
+    },
+    {
+      "term": null,
+      "romanized": "agam",
+      "meaning": "secret tantric shrine"
+    }
+  ],
+  "summary": "A dyah chhen, or god house, is a building that houses a deity, often looking like an ordinary Newar house. Many are associated with tantric deities, and their inner shrines and rites are open only to initiates.",
+  "description": "Dyo chhen (dyah chhen) means god’s house in Newari. Such buildings often look like ordinary houses from the street, but they shelter deities kept by a community, lineage or guthi. Many are associated with tantric goddesses, Ganesh or Bhairav. A well-documented example is the Aagam Dyo Chhen at Tachapal in Bhaktapur, also known as the Salan Ganesh god-house, studied by architectural historian Niels Gutschow; its rituals are performed only by initiates and its interior is closed to the public. Newar Buddhist monasteries follow a related pattern: each baha has a public shrine deity that anyone can see, and a secret shrine (agam), as at Kwa Baha in Patan, where the agam lies above the public shrine and only initiated senior members may enter. Visitors can admire the exteriors of god houses, but what happens inside is deliberately kept private.",
+  "history": null,
+  "culturalSignificance": "God houses show how Newar towns integrate sacred spaces into ordinary streetscapes.",
+  "religiousSignificance": "House deities and tantric shrines whose worship is reserved for initiated members.",
+  "socialSignificance": "Maintained by lineages, guthis or monastery communities.",
+  "traditions": [],
+  "geography": [
+    "Tachapal, Bhaktapur",
+    "Kwa Baha, Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar lineages and guthis",
+    "Vajracharya and Shakya initiates"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "The Tachapal Aagam Dyo Chhen is linked with the Salan Ganesh."
+    },
+    {
+      "place": "Patan",
+      "note": "At Kwa Baha the secret shrine is located directly above the public shrine."
+    }
+  ],
+  "practices": [
+    "Worship by initiated members only (interior)",
+    "Public viewing of exteriors"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "A god house can look like an ordinary house from outside.",
+    "The interior of Bhaktapur’s Aagam Dyo Chhen is closed to the public.",
+    "At Kwa Baha in Patan the secret shrine sits above the public shrine."
+  ],
+  "audiences": {
+    "child": "Some Newar houses are not homes for people but for gods! From outside they look like normal houses, but only special priests may go inside.",
+    "tourist": "You can view god houses from the street, but do not try to enter or photograph interiors.",
+    "advanced": "The terminology and functions of dyah chhen and agam chhen vary by town and community; detailed descriptions are deliberately limited here."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "agam-dyah",
+      "relation": "secret shrine within"
+    },
+    {
+      "id": "digu-dyah",
+      "relation": "lineage worship"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "has an agam above its shrine"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "maintained by"
+    },
+    {
+      "id": "ganesh-worship",
+      "relation": "some house Ganesh"
+    }
+  ],
+  "sources": [
+    "src-rit-024",
+    "src-rit-015"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#8B3A1E",
+      "#4A3B2A",
+      "#D4AF37",
+      "#C8102E"
+    ],
+    "features": [
+      "ordinary-looking brick house front",
+      "carved wooden window",
+      "closed doorway",
+      "small offering at the threshold"
+    ],
+    "caption": "Artistic reconstruction of a Newar god house exterior"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does dyo chhen mean?",
+      "options": [
+        "God’s house",
+        "Rice field",
+        "Music school",
+        "Market"
+      ],
+      "answer": 0,
+      "explain": "Dyo chhen means god’s house."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

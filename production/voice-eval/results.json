@@ -1,0 +1,677 @@
+{
+  "engines": {
+    "kokoro-bf_emma": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-bf_emma_en_0.wav",
+          "rtf": 0.23,
+          "seconds": 6.45,
+          "peak": 0.524,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-bf_emma_en_1.wav",
+          "rtf": 0.14,
+          "seconds": 5.5,
+          "peak": 0.453,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.041,
+          "wer": 0.143,
+          "asr": "Every spring, the chariot of Rato Machindranath is pulled through the streets of Patton.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-bf_emma_en_2.wav",
+          "rtf": 0.17,
+          "seconds": 6.78,
+          "peak": 0.421,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": "The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.018,
+      "meanRTF": 0.18,
+      "defects": 0
+    },
+    "kokoro-bm_george": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-bm_george_en_0.wav",
+          "rtf": 0.19,
+          "seconds": 7.53,
+          "peak": 0.357,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-bm_george_en_1.wav",
+          "rtf": 0.13,
+          "seconds": 6.55,
+          "peak": 0.334,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.041,
+          "wer": 0.143,
+          "asr": "Every spring, the chariot of Rato Machindranath is pulled through the streets of Patton.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-bm_george_en_2.wav",
+          "rtf": 0.14,
+          "seconds": 7.95,
+          "peak": 0.361,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": "The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.018,
+      "meanRTF": 0.15,
+      "defects": 0
+    },
+    "kokoro-bf_isabella": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-bf_isabella_en_0.wav",
+          "rtf": 0.18,
+          "seconds": 6.58,
+          "peak": 0.658,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-bf_isabella_en_1.wav",
+          "rtf": 0.13,
+          "seconds": 5.65,
+          "peak": 0.55,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.041,
+          "wer": 0.143,
+          "asr": "Every spring, the chariot of Rato Machindranath is pulled through the streets of Patton,",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-bf_isabella_en_2.wav",
+          "rtf": 0.11,
+          "seconds": 6.88,
+          "peak": 0.568,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": "The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.018,
+      "meanRTF": 0.14,
+      "defects": 0
+    },
+    "kokoro-bm_fable": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-bm_fable_en_0.wav",
+          "rtf": 0.18,
+          "seconds": 6.53,
+          "peak": 0.698,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": "Lalitpur also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-bm_fable_en_1.wav",
+          "rtf": 0.11,
+          "seconds": 5.97,
+          "peak": 0.457,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.041,
+          "wer": 0.143,
+          "asr": "Every spring, the chariot of Rato Machindranath is pulled through the streets of Patton.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-bm_fable_en_2.wav",
+          "rtf": 0.12,
+          "seconds": 6.85,
+          "peak": 0.44,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": "The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.018,
+      "meanRTF": 0.14,
+      "defects": 0
+    },
+    "macos-say-Rishi": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/macos-say-Rishi_en_0.wav",
+          "rtf": 0.15,
+          "seconds": 6.58,
+          "peak": 0.884,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.027,
+          "wer": 0.059,
+          "asr": "Lalithpu, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/macos-say-Rishi_en_1.wav",
+          "rtf": 0.17,
+          "seconds": 5.36,
+          "peak": 0.855,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.027,
+          "wer": 0.143,
+          "asr": "Every spring, the chariot of Rathomachindranath is pulled through the streets of Patan.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/macos-say-Rishi_en_2.wav",
+          "rtf": 0.14,
+          "seconds": 6.72,
+          "peak": 0.857,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.05,
+          "wer": 0.133,
+          "asr": "The Jayapu farmers of Lalithapu have kept their festivals, music and fields alive for generations.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.035,
+      "meanRTF": 0.15,
+      "defects": 0
+    },
+    "mms-tts-new": {
+      "lang": "new",
+      "samples": [
+        {
+          "text": "ज्वजलपा",
+          "file": "production/voice-eval/mms-tts-new_new_0.wav",
+          "rtf": 0.18,
+          "seconds": 1.65,
+          "peak": 0.793,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "unknownChars": [],
+          "proxyAsrNe": " जो जब ता",
+          "proxyCER": 0.5
+        },
+        {
+          "text": "लसकुस",
+          "file": "production/voice-eval/mms-tts-new_new_1.wav",
+          "rtf": 0.18,
+          "seconds": 1.28,
+          "peak": 0.555,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "unknownChars": [],
+          "proxyAsrNe": " कश सब बूस",
+          "proxyCER": 1.0
+        },
+        {
+          "text": "सुभाय्",
+          "file": "production/voice-eval/mms-tts-new_new_2.wav",
+          "rtf": 0.16,
+          "seconds": 1.36,
+          "peak": 0.764,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "unknownChars": [],
+          "proxyAsrNe": " सुबे",
+          "proxyCER": 0.6
+        },
+        {
+          "text": "म्हं फु ला?",
+          "file": "production/voice-eval/mms-tts-new_new_3.wav",
+          "rtf": 0.17,
+          "seconds": 1.47,
+          "peak": 0.793,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "unknownChars": [
+            "?"
+          ],
+          "proxyAsrNe": " मफला",
+          "proxyCER": 0.333
+        },
+        {
+          "text": "तारेमाम",
+          "file": "production/voice-eval/mms-tts-new_new_4.wav",
+          "rtf": 0.19,
+          "seconds": 1.06,
+          "peak": 0.624,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "unknownChars": [],
+          "proxyAsrNe": " ता ना ना ना",
+          "proxyCER": 0.714
+        },
+        {
+          "text": "भवान सरन",
+          "file": "production/voice-eval/mms-tts-new_new_5.wav",
+          "rtf": 0.14,
+          "seconds": 1.6,
+          "peak": 0.844,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "unknownChars": [],
+          "proxyAsrNe": " तावानसाँ",
+          "proxyCER": 0.571
+        }
+      ],
+      "meanCER": null,
+      "meanRTF": 0.17,
+      "defects": 0,
+      "proxyCER_nepaliASR": 0.62
+    },
+    "ngo-nepal_female": {
+      "lang": "ne",
+      "samples": [
+        {
+          "text": "ललितपुर काठमाडौँ उपत्यकाका तीन पुराना सहरमध्ये एक हो।",
+          "file": "production/voice-eval/ngo-nepal_female_ne_0.wav",
+          "rtf": 6.78,
+          "seconds": 4.96,
+          "peak": 0.299,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.103,
+          "wer": 0.5,
+          "asr": "ललित्पुर काठ माडउं उपत्यकाका तीन पुराना सहर्मद्य एको.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "हरेक वर्ष रातो मछिन्द्रनाथको रथ पाटनका गल्लीहरूमा तानिन्छ।",
+          "file": "production/voice-eval/ngo-nepal_female_ne_1.wav",
+          "rtf": 5.16,
+          "seconds": 4.56,
+          "peak": 0.3,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.156,
+          "wer": 1.0,
+          "asr": "प्यदेगी वर्ष रातो मचिन्द्रनाथको रथ पाटन का गल्ली हरुमा तानिन छ",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "ज्यापु किसानहरूले पुस्तौँदेखि आफ्ना चाडपर्व, बाजा र खेतबारी जोगाउँदै आएका छन्।",
+          "file": "production/voice-eval/ngo-nepal_female_ne_2.wav",
+          "rtf": 5.01,
+          "seconds": 5.92,
+          "peak": 0.431,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.132,
+          "wer": 0.818,
+          "asr": "ज्यापु किसान अरुले पुस्ताँ देखि आफना चाड पर्व बाज आरक खेदबारी जोगम्दै आएका छन।",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.13,
+      "meanRTF": 5.65,
+      "defects": 0
+    },
+    "ngo-nepal_male": {
+      "lang": "ne",
+      "samples": [
+        {
+          "text": "ललितपुर काठमाडौँ उपत्यकाका तीन पुराना सहरमध्ये एक हो।",
+          "file": "production/voice-eval/ngo-nepal_male_ne_0.wav",
+          "rtf": 5.01,
+          "seconds": 4.08,
+          "peak": 0.394,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.207,
+          "wer": 0.5,
+          "asr": "सुन्दललित्पुर काटमाडों उपत्यकाका तिन पुराना सहर मद्धे एक हो।",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "हरेक वर्ष रातो मछिन्द्रनाथको रथ पाटनका गल्लीहरूमा तानिन्छ।",
+          "file": "production/voice-eval/ngo-nepal_male_ne_1.wav",
+          "rtf": 4.92,
+          "seconds": 5.36,
+          "peak": 0.392,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.188,
+          "wer": 1.0,
+          "asr": "रेक वर्ष रहातो मचिन्द्रना थको रद पाठन का गल्लियरुमा तानिन्छ.",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        },
+        {
+          "text": "ज्यापु किसानहरूले पुस्तौँदेखि आफ्ना चाडपर्व, बाजा र खेतबारी जोगाउँदै आएका छन्।",
+          "file": "production/voice-eval/ngo-nepal_male_ne_2.wav",
+          "rtf": 4.87,
+          "seconds": 8.08,
+          "peak": 0.29,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.132,
+          "wer": 1.0,
+          "asr": "जापु किसान हरुले पुस्तों देखी, आपना चाट पर्व, बाजा रखेदबारी जोगाउदे आयेका छन।",
+          "asrModel": "whisper-large-v3-turbo (cpu)"
+        }
+      ],
+      "meanCER": 0.176,
+      "meanRTF": 4.93,
+      "defects": 0
+    },
+    "ngo-nepal_female-on-newar": {
+      "lang": "new",
+      "samples": [
+        {
+          "text": "ज्वजलपा",
+          "file": "production/voice-eval/ngo-nepal_female-on-newar_new_0.wav",
+          "rtf": 7.56,
+          "seconds": 1.04,
+          "peak": 0.143,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "proxyAsrNe": " विश्व जल्पा.",
+          "proxyCER": 0.5
+        },
+        {
+          "text": "लसकुस",
+          "file": "production/voice-eval/ngo-nepal_female-on-newar_new_1.wav",
+          "rtf": 7.59,
+          "seconds": 0.88,
+          "peak": 0.256,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "proxyAsrNe": " वा साकूस.",
+          "proxyCER": 0.8
+        },
+        {
+          "text": "सुभाय्",
+          "file": "production/voice-eval/ngo-nepal_female-on-newar_new_2.wav",
+          "rtf": 5.36,
+          "seconds": 1.04,
+          "peak": 0.225,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "proxyAsrNe": " कान पे सुभाई",
+          "proxyCER": 1.2
+        }
+      ],
+      "meanCER": null,
+      "meanRTF": 6.84,
+      "defects": 0,
+      "proxyCER_nepaliASR": 0.833
+    },
+    "kokoro-af_heart": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-af_heart_en_0.wav",
+          "rtf": 0.66,
+          "seconds": 6.62,
+          "peak": 0.424,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": " Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley."
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-af_heart_en_1.wav",
+          "rtf": 0.12,
+          "seconds": 5.72,
+          "peak": 0.331,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.055,
+          "wer": 0.214,
+          "asr": " Every spring, the chariot of Rado Machindranath is pulled through the streets of Patton."
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-af_heart_en_2.wav",
+          "rtf": 0.12,
+          "seconds": 6.88,
+          "peak": 0.369,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": " The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations."
+        }
+      ],
+      "meanCER": 0.023,
+      "meanRTF": 0.3,
+      "defects": 0
+    },
+    "kokoro-af_bella": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-af_bella_en_0.wav",
+          "rtf": 0.33,
+          "seconds": 7.17,
+          "peak": 0.508,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": " Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley."
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-af_bella_en_1.wav",
+          "rtf": 0.12,
+          "seconds": 5.9,
+          "peak": 0.525,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.055,
+          "wer": 0.214,
+          "asr": " Every spring, the chariot of Rado Machindranath is pulled through the streets of Patton."
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-af_bella_en_2.wav",
+          "rtf": 0.12,
+          "seconds": 7.25,
+          "peak": 0.494,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": " The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations."
+        }
+      ],
+      "meanCER": 0.023,
+      "meanRTF": 0.19,
+      "defects": 0
+    },
+    "kokoro-am_michael": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-am_michael_en_0.wav",
+          "rtf": 0.33,
+          "seconds": 7.5,
+          "peak": 0.426,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": " Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley."
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-am_michael_en_1.wav",
+          "rtf": 0.12,
+          "seconds": 6.53,
+          "peak": 0.385,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.055,
+          "wer": 0.214,
+          "asr": " Every spring, the chariot of Rado Machindranath is pulled through the streets of Patton."
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-am_michael_en_2.wav",
+          "rtf": 0.12,
+          "seconds": 7.67,
+          "peak": 0.464,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": " The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations."
+        }
+      ],
+      "meanCER": 0.023,
+      "meanRTF": 0.19,
+      "defects": 0
+    },
+    "kokoro-am_fenrir": {
+      "lang": "en",
+      "samples": [
+        {
+          "text": "Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley.",
+          "file": "production/voice-eval/kokoro-am_fenrir_en_0.wav",
+          "rtf": 0.32,
+          "seconds": 6.9,
+          "peak": 0.714,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.0,
+          "wer": 0.0,
+          "asr": " Lalitpur, also called Patan or Yala, is one of the three royal cities of the Kathmandu Valley."
+        },
+        {
+          "text": "Every spring, the chariot of Rato Machhindranath is pulled through the streets of Patan.",
+          "file": "production/voice-eval/kokoro-am_fenrir_en_1.wav",
+          "rtf": 0.11,
+          "seconds": 5.62,
+          "peak": 0.724,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.055,
+          "wer": 0.214,
+          "asr": " Every spring, the chariot of Rado Machindranath is pulled through the streets of Patton."
+        },
+        {
+          "text": "The Jyapu farmers of Lalitpur have kept their festivals, music and fields alive for generations.",
+          "file": "production/voice-eval/kokoro-am_fenrir_en_2.wav",
+          "rtf": 0.12,
+          "seconds": 7.1,
+          "peak": 0.621,
+          "clipped": false,
+          "silent": false,
+          "finite": true,
+          "cer": 0.013,
+          "wer": 0.067,
+          "asr": " The Jayapu farmers of Lalitpur have kept their festivals, music and fields alive for generations."
+        }
+      ],
+      "meanCER": 0.023,
+      "meanRTF": 0.18,
+      "defects": 0
+    }
+  },
+  "device": "mps"
+}

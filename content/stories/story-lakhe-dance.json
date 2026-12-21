@@ -1,0 +1,60 @@
+{
+  "id": "story-lakhe-dance",
+  "entityId": "lakhe-dance",
+  "title": "The Lakhe: the demon who protects the town",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#c0392b",
+    "#f5f5f5",
+    "#111111",
+    "#f1c40f"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Demons of the forest",
+      "narration": "Long ago, people say, the Lakhes were demons who lived in the forests around the valley. Over time they became protectors of the townspeople instead of their enemies.",
+      "spoken": "Long ago, people say, the Lakhes were demons who lived in the forests around the valley. Over time they became protectors of the townspeople instead of their enemies.",
+      "visual": "mountain-valley",
+      "audioId": "story-lakhe-dance-1",
+      "hash": "61f9f87d07be"
+    },
+    {
+      "n": 2,
+      "heading": "Following the goddess",
+      "narration": "One legend tells that a Lakhe followed the footprints of the first Malla king to find the goddess Taleju. When Taleju appeared as the living goddess Kumari, the Lakhe stayed to walk beside her chariot.",
+      "spoken": "One legend tells that a Lakhe followed the footprints of the first Malla king to find the goddess Taleju. When Taleju appeared as the living goddess Kumari, the Lakhe stayed to walk beside her chariot.",
+      "visual": "chariot",
+      "audioId": "story-lakhe-dance-2",
+      "hash": "00f04ec98130"
+    },
+    {
+      "n": 3,
+      "heading": "The dance begins",
+      "narration": "At festival time the Lakhe mask is repainted, its yak-hair mane is brushed, and it is worshipped. Then, to thundering dhime drums and crashing cymbals, the Lakhe leaps through the streets.",
+      "spoken": "At festival time the Lakhe mask is repainted, its yak-hair mane is brushed, and it is worshipped. Then, to thundering dhime drums and crashing cymbals, the Lakhe leaps through the streets.",
+      "visual": "masked-dance",
+      "audioId": "story-lakhe-dance-3",
+      "hash": "92c4517aa066"
+    },
+    {
+      "n": 4,
+      "heading": "Jhyalincha the tease",
+      "narration": "A small boy called Jhyalincha teases the Lakhe and runs. The Lakhe chases him, but the boy always escapes into the crowd. People say the boy stands for the diseases the Lakhe chases out of town.",
+      "spoken": "A small boy called Jhyalincha teases the Lakhe and runs. The Lakhe chases him, but the boy always escapes into the crowd. People say the boy stands for the diseases the Lakhe chases out of town.",
+      "visual": "dancers",
+      "audioId": "story-lakhe-dance-4",
+      "hash": "d4aba1175395"
+    },
+    {
+      "n": 5,
+      "heading": "Patan's fire Lakhe",
+      "narration": "In Patan, the Mi Pwa Lakhe blows real fire as it moves from Saugal to Mangal Bazar at Gathemangal, a ritual to shield the town. After decades of silence, it was revived in 2017.",
+      "spoken": "In Patan, the Mi Pwa Lakhe blows real fire as it moves from Saugal to Mangal Bazar at Gathemangal, a ritual to shield the town. After decades of silence, it was revived in 2017.",
+      "visual": "fire-ritual",
+      "audioId": "story-lakhe-dance-5",
+      "hash": "932db8c3eb7a"
+    }
+  ]
+}

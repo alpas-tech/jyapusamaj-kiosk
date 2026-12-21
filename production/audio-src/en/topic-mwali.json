@@ -1,0 +1,18 @@
+{
+ "id": "topic-mwali",
+ "hash": "506f111364fb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7501,
+ "text": "Mwali. The mwali or muhali is a reed wind instrument with a metal bell, associated in the Kathmandu Valley with the Kapali musicians, who play it at Newar festivals and in worship. A melodic voice in Newar processions and folk singing, played by a hereditary musician caste.",
+ "seconds": 19.35,
+ "charsPerSec": 14.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

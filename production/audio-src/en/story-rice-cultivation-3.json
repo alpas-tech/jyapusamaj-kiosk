@@ -1,0 +1,18 @@
+{
+ "id": "story-rice-cultivation-3",
+ "hash": "dee627c9d298",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7466,
+ "text": "When the rains come, families rush to the fields. Around Asar fifteen, seedlings are transplanted into the mud. Jyapu farmers call this busy season sinajya, work that cannot wait.",
+ "seconds": 13.0,
+ "charsPerSec": 13.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

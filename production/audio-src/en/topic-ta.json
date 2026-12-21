@@ -1,0 +1,18 @@
+{
+ "id": "topic-ta",
+ "hash": "2dd6dd9d2d52",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7400,
+ "text": "Ta cymbals. The ta is a small pair of cymbals joined by a cord. It keeps time in dapha singing and Gunla music, and small ta accompany the sacred Charya dance songs. A basic time-keeping instrument shared across Newar devotional music.",
+ "seconds": 16.575,
+ "charsPerSec": 14.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

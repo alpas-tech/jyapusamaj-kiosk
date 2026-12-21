@@ -1,0 +1,18 @@
+{
+ "id": "topic-nepal-bhasa",
+ "hash": "4260114ac8f6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7404,
+ "text": "Nepal Bhasa. Nepal Bhasa is the mother tongue of the Newar people of the Kathmandu Valley. A Sino-Tibetan language with written records going back to 1114 CE, it was the court language of the Malla kingdoms and is now an official language of Bagmati Province and of Lalitpur Metropolitan City. Nepal Bhasa carries the ritual, festival, musical and literary life of Newar society; the names of festivals, foods, rites and neighbourhoods in Lalitpur are Nepal Bhasa words.",
+ "seconds": 30.3,
+ "charsPerSec": 15.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

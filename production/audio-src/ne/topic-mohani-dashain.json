@@ -1,0 +1,17 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "4c36be2388a8",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7947,
+ "text": "मोहनी, नेवार दशैँ। कौलाको शुक्ल पक्षमा मनाइने नेवारहरूको दशैँ, जसमा जौ छरिन्छ, उमेरको क्रममा बसेर पारिवारिक भोज खाइन्छ, औजारको पूजा गरिन्छ, जमरा र कालो टीकाले आशीर्वाद दिइन्छ, र पाटनमा अष्टमातृकाको मुकुण्डो नाच देखाइन्छ।",
+ "seconds": 17.04,
+ "charsPerSec": 12.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

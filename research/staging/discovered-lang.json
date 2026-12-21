@@ -1,0 +1,582 @@
+[
+  {
+    "topic": "Nepal Bhasa",
+    "proposedId": "nepal-bhasa",
+    "category": "language",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-001",
+      "src-lang-006"
+    ]
+  },
+  {
+    "topic": "Everyday Nepal Bhasa vocabulary",
+    "proposedId": "nepal-bhasa-basic-vocabulary",
+    "category": "language",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-027",
+      "src-lang-028",
+      "src-lang-029"
+    ]
+  },
+  {
+    "topic": "Nepal Bhasa kinship and food vocabulary",
+    "proposedId": "nepal-bhasa-kinship-food-words",
+    "category": "language",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "No accessible source with verified Devanagari spellings for kinship and food terms was found; not added to avoid fabrication",
+    "sources": []
+  },
+  {
+    "topic": "Nepal Bhasa dialects (Yen-Yala, Khwapa, Dolakha)",
+    "proposedId": "nepal-bhasa-dialects",
+    "category": "language",
+    "status": "merged",
+    "mergedInto": "nepal-bhasa",
+    "reason": "Covered as regionalVariations of nepal-bhasa",
+    "sources": [
+      "src-lang-001"
+    ]
+  },
+  {
+    "topic": "Khwapa / Yala / Yen city names",
+    "proposedId": "khwapa-lalitpur-yala-names",
+    "category": "language",
+    "status": "merged",
+    "mergedInto": "lalitpur-name-legend",
+    "reason": "Too little sourced content (no Devanagari found) for a standalone entity; Yala/Yen/Khwapa names covered in lalitpur-name-legend and nepal-bhasa",
+    "sources": [
+      "src-lang-001",
+      "src-lang-031",
+      "src-lang-032"
+    ]
+  },
+  {
+    "topic": "Jwajalapa greeting history",
+    "proposedId": "jwajalapa-greeting",
+    "category": "language",
+    "status": "merged",
+    "mergedInto": "nepal-bhasa-basic-vocabulary",
+    "reason": null,
+    "sources": [
+      "src-lang-029"
+    ]
+  },
+  {
+    "topic": "Ranjana script",
+    "proposedId": "ranjana-script",
+    "category": "scripts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-002"
+    ]
+  },
+  {
+    "topic": "Prachalit script",
+    "proposedId": "prachalit-script",
+    "category": "scripts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-004"
+    ]
+  },
+  {
+    "topic": "Bhujimol script",
+    "proposedId": "bhujimol-script",
+    "category": "scripts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-005"
+    ]
+  },
+  {
+    "topic": "Kutakshar monogram",
+    "proposedId": "kutakshar",
+    "category": "scripts",
+    "status": "merged",
+    "mergedInto": "ranjana-script",
+    "reason": null,
+    "sources": [
+      "src-lang-002",
+      "src-lang-024"
+    ]
+  },
+  {
+    "topic": "Script revival (Callijatra, Nepal Lipi Guthi, signage)",
+    "proposedId": "nepal-scripts-revival",
+    "category": "scripts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-024",
+      "src-lang-026"
+    ]
+  },
+  {
+    "topic": "Nepal Sambat calendar",
+    "proposedId": "nepal-sambat-calendar",
+    "category": "language",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-003"
+    ]
+  },
+  {
+    "topic": "Sankhadhar Sakhwa",
+    "proposedId": "sankhadhar-sakhwa",
+    "category": "folklore",
+    "status": "merged",
+    "mergedInto": "nepal-sambat-calendar",
+    "reason": "Legend covered within calendar entity; historicity debated",
+    "sources": [
+      "src-lang-003"
+    ]
+  },
+  {
+    "topic": "Newar literature",
+    "proposedId": "newar-literature",
+    "category": "language",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-007"
+    ]
+  },
+  {
+    "topic": "Four Pillars of Nepal Bhasa",
+    "proposedId": "four-pillars-of-nepal-bhasa",
+    "category": "language",
+    "status": "merged",
+    "mergedInto": "nepal-bhasa-revival",
+    "reason": null,
+    "sources": [
+      "src-lang-006",
+      "src-lang-007"
+    ]
+  },
+  {
+    "topic": "Chittadhar Hridaya / Sugata Saurabha",
+    "proposedId": "chittadhar-hridaya",
+    "category": "language",
+    "status": "merged",
+    "mergedInto": "newar-literature",
+    "reason": null,
+    "sources": [
+      "src-lang-007"
+    ]
+  },
+  {
+    "topic": "Nepal Bhasa movement / revival",
+    "proposedId": "nepal-bhasa-revival",
+    "category": "cultural-preservation",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-006"
+    ]
+  },
+  {
+    "topic": "Jyapu agriculture",
+    "proposedId": "jyapu-agriculture",
+    "category": "agriculture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-008",
+      "src-lang-009"
+    ]
+  },
+  {
+    "topic": "Newar farming tools (ku)",
+    "proposedId": "newar-farming-tools",
+    "category": "agriculture",
+    "status": "merged",
+    "mergedInto": "jyapu-agriculture",
+    "reason": "Only the ku hoe is documented in sources found; merged rather than creating a thin entity. Other tool names (e.g. from Jyapu museum) need sourcing",
+    "sources": [
+      "src-lang-008",
+      "src-lang-009"
+    ]
+  },
+  {
+    "topic": "Rice cultivation cycle",
+    "proposedId": "rice-cultivation",
+    "category": "agriculture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-009",
+      "src-lang-033"
+    ]
+  },
+  {
+    "topic": "Ropain / Sinajya / Asar 15",
+    "proposedId": "ropain-transplanting",
+    "category": "agriculture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-011",
+      "src-lang-045"
+    ]
+  },
+  {
+    "topic": "Sinajya mourning-delay custom (body kept on south side of house)",
+    "proposedId": "sinajya-mourning-custom",
+    "category": "agriculture",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Seen only in a search-result snippet from an unopened source; sources disagree; only the general 'abstain from mourning' claim from Onlinekhabar was used",
+    "sources": []
+  },
+  {
+    "topic": "Land-worship before planting and feasts for helpers",
+    "proposedId": "rice-planting-rituals",
+    "category": "agriculture",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned in a search snippet only; source (CUHK Quest paper) could not be fetched",
+    "sources": []
+  },
+  {
+    "topic": "Patan Rajkulo royal canal",
+    "proposedId": "patan-rajkulo",
+    "category": "agriculture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-034",
+      "src-lang-035"
+    ]
+  },
+  {
+    "topic": "Dyah lwahan",
+    "proposedId": "dyah-lwahan",
+    "category": "agriculture",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "No source found defining this as a distinct topic in this domain",
+    "sources": []
+  },
+  {
+    "topic": "Kalimati compost",
+    "proposedId": "kalimati-compost",
+    "category": "agriculture",
+    "status": "merged",
+    "mergedInto": "jyapu-agriculture",
+    "reason": null,
+    "sources": [
+      "src-lang-008",
+      "src-lang-009"
+    ]
+  },
+  {
+    "topic": "Jyapu folk songs",
+    "proposedId": "jyapu-folk-songs",
+    "category": "folklore",
+    "status": "merged",
+    "mergedInto": "newar-seasonal-folk-songs",
+    "reason": "No Jyapu-specific song sources accessible (Heidelberg volume blocked); merged into general Newar seasonal songs entity",
+    "sources": [
+      "src-lang-043"
+    ]
+  },
+  {
+    "topic": "Newar seasonal folk songs",
+    "proposedId": "newar-seasonal-folk-songs",
+    "category": "folklore",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-043",
+      "src-lang-044"
+    ]
+  },
+  {
+    "topic": "Rajamati ballad",
+    "proposedId": "rajamati-song",
+    "category": "folklore",
+    "status": "merged",
+    "mergedInto": "newar-seasonal-folk-songs",
+    "reason": "Origin disputed (1908 vs early 19th c.)",
+    "sources": [
+      "src-lang-043"
+    ]
+  },
+  {
+    "topic": "Sitala Maju lament",
+    "proposedId": "sitala-maju",
+    "category": "folklore",
+    "status": "merged",
+    "mergedInto": "newar-seasonal-folk-songs",
+    "reason": null,
+    "sources": [
+      "src-lang-044"
+    ]
+  },
+  {
+    "topic": "Rato Machhindranath legend",
+    "proposedId": "rato-machhindranath-legend",
+    "category": "folklore",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-013",
+      "src-lang-017",
+      "src-lang-041"
+    ]
+  },
+  {
+    "topic": "Bhoto legend (Jyapu and Karkotaka naga)",
+    "proposedId": "bhoto-legend",
+    "category": "folklore",
+    "status": "merged",
+    "mergedInto": "rato-machhindranath-legend",
+    "reason": null,
+    "sources": [
+      "src-lang-041"
+    ]
+  },
+  {
+    "topic": "Lakhe legend",
+    "proposedId": "lakhe-legend",
+    "category": "folklore",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-014",
+      "src-lang-019"
+    ]
+  },
+  {
+    "topic": "Mipwa Lakhey of Lalitpur",
+    "proposedId": "mipwa-lakhey",
+    "category": "folklore",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only an image caption mention found; noted as regional variation in lakhe-legend",
+    "sources": [
+      "src-lang-014"
+    ]
+  },
+  {
+    "topic": "Gurumapa legend",
+    "proposedId": "gurumapa-legend",
+    "category": "folklore",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-015",
+      "src-lang-018"
+    ]
+  },
+  {
+    "topic": "Kumari legend",
+    "proposedId": "kumari-legend",
+    "category": "folklore",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Restricted/secret rites deliberately excluded",
+    "sources": [
+      "src-lang-016",
+      "src-lang-038",
+      "src-lang-039"
+    ]
+  },
+  {
+    "topic": "Kumari secret rituals (e.g. night rituals)",
+    "proposedId": "kumari-restricted-rites",
+    "category": "folklore",
+    "status": "restricted",
+    "mergedInto": null,
+    "reason": "Sacred/restricted material, not published per protocol",
+    "sources": []
+  },
+  {
+    "topic": "Lalitpur name legend (farmer Lalit)",
+    "proposedId": "lalitpur-name-legend",
+    "category": "folklore",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-042"
+    ]
+  },
+  {
+    "topic": "Newar heritage preservation (KVPT, Patan Museum, post-2015)",
+    "proposedId": "newar-heritage-preservation",
+    "category": "cultural-preservation",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-020",
+      "src-lang-022",
+      "src-lang-023",
+      "src-lang-036"
+    ]
+  },
+  {
+    "topic": "Sundari Chowk restoration",
+    "proposedId": "sundari-chowk-restoration",
+    "category": "cultural-preservation",
+    "status": "merged",
+    "mergedInto": "newar-heritage-preservation",
+    "reason": null,
+    "sources": [
+      "src-lang-023"
+    ]
+  },
+  {
+    "topic": "Char Narayan and Hari Shankar rebuilding",
+    "proposedId": "char-narayan-rebuilding",
+    "category": "cultural-preservation",
+    "status": "merged",
+    "mergedInto": "newar-heritage-preservation",
+    "reason": "Completion date of Hari Shankar not found",
+    "sources": [
+      "src-lang-022"
+    ]
+  },
+  {
+    "topic": "Guthi Bill 2019 movement",
+    "proposedId": "guthi-bill-movement-2019",
+    "category": "cultural-preservation",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-037"
+    ]
+  },
+  {
+    "topic": "Jyapu identity movement / National Jyapu Day",
+    "proposedId": "jyapu-identity-movement",
+    "category": "cultural-preservation",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-lang-046",
+      "src-lang-010",
+      "src-lang-031"
+    ]
+  },
+  {
+    "topic": "Jyapu museum",
+    "proposedId": "jyapu-museum",
+    "category": "cultural-preservation",
+    "status": "merged",
+    "mergedInto": "jyapu-identity-movement",
+    "reason": "Location and founding date not given in source",
+    "sources": [
+      "src-lang-010"
+    ]
+  },
+  {
+    "topic": "Jyapu Samaj Lalitpur founding history",
+    "proposedId": "jyapu-samaj-lalitpur",
+    "category": "community-institutions",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Owned by hist domain; founding date not found in sources searched",
+    "sources": []
+  },
+  {
+    "topic": "Dhimay drum apprenticeship among Jyapus",
+    "proposedId": "dhimay-apprenticeship",
+    "category": "music",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Music domain; Bernède 2016 used only for Patan group counts",
+    "sources": [
+      "src-lang-032"
+    ]
+  },
+  {
+    "topic": "Sithi Nakha",
+    "proposedId": "sithi-nakha",
+    "category": "festivals",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Owned by fest domain; agricultural link integrated into rice-cultivation",
+    "sources": [
+      "src-lang-033"
+    ]
+  },
+  {
+    "topic": "Ropain Jatra of Boudha (Tamang)",
+    "proposedId": "ropain-jatra-boudha",
+    "category": "agriculture",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Tamang, not Newar; noted to avoid conflation",
+    "sources": []
+  },
+  {
+    "topic": "Rajamati / Itum Bahal Rajamati legend",
+    "proposedId": "itum-bahal-rajamati",
+    "category": "folklore",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned in Ratopati article title; not researched further",
+    "sources": [
+      "src-lang-018"
+    ]
+  },
+  {
+    "topic": "Lalitpur Saptapatal pond revival",
+    "proposedId": "saptapatal-pond",
+    "category": "cultural-preservation",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Seen in search results only",
+    "sources": []
+  },
+  {
+    "topic": "Thecho Jyapu village life",
+    "proposedId": "thecho-village",
+    "category": "jyapu-community",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Smithsonian film record seen in search results; not opened",
+    "sources": []
+  },
+  {
+    "topic": "Thyasaphu court diaries",
+    "proposedId": "thyasaphu",
+    "category": "language",
+    "status": "merged",
+    "mergedInto": "newar-literature",
+    "reason": null,
+    "sources": [
+      "src-lang-007"
+    ]
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "id": "rice-planting-rituals",
+  "category": "agriculture",
+  "subcategory": "agricultural ritual",
+  "title": {
+    "en": "Rice-Planting Rituals and the Feeding of Frogs",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Byanja Nakegu",
+    "Byan: jaa nakegu",
+    "Byanja Naka: Banegu",
+    "Feeding the frogs"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "byan: jaa nakegu",
+      "meaning": "To feed rice to frogs"
+    },
+    {
+      "term": null,
+      "romanized": "dyo chaye",
+      "meaning": "The god's share of a feast, set aside before people eat"
+    }
+  ],
+  "summary": "For Newar farmers, rice planting is framed by ritual. Before the monsoon, fields and water sources are worshipped and sons-in-law are invited to help with transplanting. After planting, on the full moon of Gunla, farmers go to the fields to feed rice and beans to the frogs, thanking them for eating pests and bringing rain.",
+  "description": "Rice transplanting in the Kathmandu Valley is surrounded by festivals that mark each stage of the work. At Sithi Nakha, before the rains, the farmland is worshipped for a good crop, water sources are cleaned, and married daughters and their husbands are invited to the coming transplanting, a sign that extra hands will soon be needed. Six kinds of bean cakes eaten that day are said to prepare farmers for the hard labour ahead. Once the seedlings are in, farmers turn to the creatures of the wet fields. On the full moon of Shrawan (Gunhu Punhi, also Janai Purnima), many Newar farmers go out early to their paddies to worship frogs and feed them. Today the offering is often rice, though frogs do not naturally eat it; a 1689 inscription in Bhaktapur records offerings of panchamrit, flowers, kwati and beans. The reasons people give vary: frogs eat insects that harm the crop; their croaking is linked with rain; the rite atones for frogs and insects killed by spades during planting; or a frog is remembered for killing the demon Ghantakarna. During the following days, a warm soup of sprouted beans (kwati) is eaten to recover from long days in the cold, wet fields.",
+  "history": "An inscription at Malati Chowk in Bhaktapur dated Nepal Sambat 818 (1689 CE) records offerings to frogs, according to Onlinekhabar. Scholars such as Rukmani Shrestha have questioned how old the frog-worship explanation is, because written evidence is scarce.",
+  "culturalSignificance": "Pandey (2018) reads these rites as an expression of the Newar farming ecology: cleaning water before the monsoon, honouring frogs as part of a healthy paddy, and timing feasts to the gaps in farm work.",
+  "religiousSignificance": "Frogs are described as gods of nature and messengers of the rain god. In one tradition, a frog killed the demon Ghantakarna, whose effigy is burnt at Gathamuga after transplanting.",
+  "socialSignificance": "Transplanting relied on extra labour from relatives, including sons-in-law invited at Sithi Nakha. Between the third and eighth days of Gunhu Punhi, relatives are invited to family feasts.",
+  "traditions": [
+    "Worship of farmland and cleaning of water sources at Sithi Nakha",
+    "Inviting sons-in-law to the transplanting",
+    "Feeding frogs in the fields on the Gunla full moon",
+    "Eating kwati soup after the planting season"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur fields (documented 2016)"
+  ],
+  "period": "Recorded from at least 1689 CE (frog offerings)",
+  "communities": [
+    "Newar farmers",
+    "Jyapu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Farmers go to the fields early on Janai Purnima to worship and feed frogs; one activist explains it as atonement for creatures killed during planting."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "The custom is linked to a local legend in which a frog killed the demon Ghantakarna; another version names the demon Sambar Bhairav."
+    }
+  ],
+  "practices": [
+    "Offering rice, beans and kwati to frogs in the paddies",
+    "Setting aside the god's share (dyo chaye) at feasts"
+  ],
+  "process": [
+    {
+      "step": "Prepare",
+      "detail": "At Sithi Nakha, before the monsoon, fields are worshipped, water sources cleaned and relatives invited to help with transplanting."
+    },
+    {
+      "step": "Plant",
+      "detail": "Seedlings are transplanted into flooded fields as the monsoon rains arrive."
+    },
+    {
+      "step": "Feed the frogs",
+      "detail": "On the Gunla full moon, farmers go to the fields to worship frogs and leave rice and other food for them."
+    },
+    {
+      "step": "Drive out harm",
+      "detail": "At Gathamuga, after transplanting, the demon Ghantakarna is driven out of the settlement so he cannot harm the crop."
+    }
+  ],
+  "symbolism": [
+    "Frogs as rain messengers and protectors of the paddy",
+    "Feeding frogs as thanks and atonement"
+  ],
+  "events": [
+    "Sithi Nakha",
+    "Gunhu Punhi / Janai Purnima",
+    "Gathamuga"
+  ],
+  "facts": [
+    "Frogs are fed rice even though they do not naturally eat it.",
+    "A Bhaktapur inscription from 1689 records offerings to frogs.",
+    "At Sithi Nakha, sons-in-law are invited to help with transplanting."
+  ],
+  "audiences": {
+    "child": "After planting rice, Newar farmers go out to the muddy fields and give the frogs a special meal, to say thank you for eating the bugs and calling the rain.",
+    "tourist": "On the full moon of the month of Shrawan (usually August), farmers in places such as Bhaktapur leave offerings for frogs in the rice fields early in the morning. Kwati bean soup is eaten in Newar homes the same day.",
+    "advanced": "The ecological readings come from Pandey (2018); journalists note that the origin of frog worship is poorly documented and that some scholars doubt the standard explanations."
+  },
+  "timeline": [
+    {
+      "date": "1689 CE (Nepal Sambat 818)",
+      "sortYear": 1689,
+      "label": "Inscription at Malati Chowk, Bhaktapur, records offerings to frogs",
+      "sources": [
+        "src-gapc-035"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "ropain-transplanting",
+      "relation": "rituals surround"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "part of the ritual year of"
+    },
+    {
+      "id": "sithi-nakha",
+      "relation": "fields worshipped at"
+    },
+    {
+      "id": "gathamuga-charhe",
+      "relation": "follows transplanting"
+    },
+    {
+      "id": "kwati",
+      "relation": "offered to frogs and eaten"
+    },
+    {
+      "id": "gunla",
+      "relation": "frogs fed on the full moon of"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "practice of"
+    }
+  ],
+  "sources": [
+    "src-gapc-012",
+    "src-gapc-035",
+    "src-gapc-036"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "rice-field",
+    "palette": [
+      "#5C8A3A",
+      "#8FB35A",
+      "#6B4E2E",
+      "#F2E8C9"
+    ],
+    "features": [
+      "flooded terraces of young rice seedlings",
+      "farmer placing rice on a leaf at the field edge",
+      "frog sitting on a field bund",
+      "small offering of beans and flowers"
+    ],
+    "caption": "Feeding the frogs after rice planting (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Why do farmers say they feed the frogs?",
+      "options": [
+        "Frogs eat pests and are linked with rain",
+        "Frogs pull the plough",
+        "Frogs guard the granary"
+      ],
+      "answer": 0,
+      "explain": "Frogs are thanked for eating crop pests and are seen as messengers of the rain god."
+    },
+    {
+      "q": "Who is invited at Sithi Nakha to help with transplanting?",
+      "options": [
+        "Sons-in-law",
+        "Priests from India",
+        "Kings"
+      ],
+      "answer": 0,
+      "explain": "At Sithi Nakha, married daughters and sons-in-law are invited to the coming rice transplanting."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

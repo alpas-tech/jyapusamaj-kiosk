@@ -1,0 +1,223 @@
+{
+  "id": "gai-jatra-saparu",
+  "category": "festivals",
+  "subcategory": "memorial-procession",
+  "title": {
+    "en": "Gai Jatra (Sa Paru)",
+    "ne": "गाईजात्रा",
+    "new": null
+  },
+  "altNames": [
+    "Sa Paru",
+    "Saparu",
+    "Sa Ya",
+    "Festival of Cows"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Sa",
+      "meaning": "Cow"
+    },
+    {
+      "term": null,
+      "romanized": "Paru",
+      "meaning": "First day of a lunar fortnight"
+    },
+    {
+      "term": null,
+      "romanized": "Taha-macha / tahasa",
+      "meaning": "Tall bamboo cow frame or chariot carried in the procession"
+    },
+    {
+      "term": null,
+      "romanized": "Sa La",
+      "meaning": "Path of the cow, the procession route"
+    }
+  ],
+  "summary": "A Newar festival held the day after the full moon of Gunla in which families who lost someone during the year join a cow procession through the city, known for its costumes, humour and satire.",
+  "description": "Gai Jatra, called Sa Paru in Nepal Bhasa, honours people who died during the past year. It is held on the day after the full moon of Gunla, the first day of the dark fortnight, which usually falls in August or September. Each bereaved family sends a \"cow\" on a set route around the city. This can be a child dressed as a cow, or a tall bamboo frame decorated as one. The belief is that the cow helps the dead person cross the river of the underworld by holding its tail. Musicians and stick dancers go with the procession, and onlookers give food and gifts. Kathmandu has the biggest procession. In Patan the festival is similar but quieter, because Lalitpur gives more attention to Mataya the next day. Over the past century, comedy and political satire have become a well-known part of Gai Jatra.",
+  "history": "A popular story credits King Pratap Malla of Kantipur (reigned 1641–1671). He is said to have started or expanded the procession to console his queen after their son died. Historians question this. Wikipedia notes that the Gopal Raj Vamshavali from the 1380s already refers to the festival. The Kathmandu Post reports the view that it predates Pratap Malla and was observed across the valley, and that Bhaktapur credits Jayasthiti Malla.",
+  "culturalSignificance": "Gai Jatra lets a community share grief openly and is also a carnival that makes fun of the powerful.",
+  "religiousSignificance": "The cow is believed to guide the souls of the recently dead to the afterlife.",
+  "socialSignificance": "Historians quoted by The Kathmandu Post say the procession also worked as a yearly count of deaths, and that families could see they were not alone in their loss.",
+  "traditions": [
+    "Cow procession for the recently dead",
+    "Children dressed as cows",
+    "Stick dances and music",
+    "Evening satire and comedy"
+  ],
+  "geography": [
+    "Kathmandu",
+    "Lalitpur (Patan)",
+    "Bhaktapur",
+    "Kirtipur"
+  ],
+  "period": "Documented by the 14th century (Gopal Raj Vamshavali); popularly linked to Pratap Malla (17th century)",
+  "communities": [
+    "Newar families of the Kathmandu Valley"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "Similar to Kathmandu but quieter; Lalitpur puts more effort into Mataya the following day."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Families build bamboo Taha-macha chariots wrapped in cloth with the photo of the dead person. The Ghintang Ghisi stick dance continues for about a week, until Krishna Janmashtami."
+    },
+    {
+      "place": "Kirtipur",
+      "note": "Participants dress as gods and goddesses rather than cows."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "The largest procession, which must pass Hanuman Dhoka."
+    }
+  ],
+  "practices": [
+    "Families of the recently dead send a costumed cow on the route",
+    "Onlookers give fruit, food and cash to participants",
+    "Music by lalakhin drum and jhyali cymbals",
+    "Comedy and satire in the evening"
+  ],
+  "process": null,
+  "symbolism": [
+    "The cow leads the dead across the underworld river",
+    "Laughter as a way through grief"
+  ],
+  "events": [
+    "Gunla month",
+    "Followed in Patan by Mataya"
+  ],
+  "facts": [
+    "Sa means cow in Nepal Bhasa.",
+    "In 2023 Bhaktapur held Gai Jatra on 31 August, and Kathmandu and Lalitpur on 1 September, because of different calendar readings.",
+    "Since 2002 a pride parade has been part of Gai Jatra in Kathmandu."
+  ],
+  "audiences": {
+    "child": "On Gai Jatra, families who have lost someone dress children up as cows and walk through the city. People believe the cow helps the person who died find their way, and the day is full of music and jokes.",
+    "tourist": "Held the day after the Gunla full moon (August–September). Kathmandu Durbar Square has the largest procession. In Patan it is smaller, and Mataya follows the next day. Photography is generally welcomed, but remember that families are mourning.",
+    "advanced": "The festival brings together commemoration of the dead, a city procession (pradakshina) and satire. The Pratap Malla origin story is contested in favour of an earlier, valley-wide origin."
+  },
+  "timeline": [
+    {
+      "date": "1380s CE",
+      "sortYear": 1385,
+      "label": "The Gopal Raj Vamshavali is cited as an early reference to the festival",
+      "sources": [
+        "src-fest-012"
+      ]
+    },
+    {
+      "date": "1641–1671 CE",
+      "sortYear": 1641,
+      "label": "Reign of Pratap Malla, whom popular tradition credits with the festival",
+      "sources": [
+        "src-fest-012",
+        "src-fest-013"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "mataya",
+      "relation": "followed next day in Patan by"
+    },
+    {
+      "id": "gunla",
+      "relation": "held during"
+    },
+    {
+      "id": "newar-death-rites",
+      "relation": "part of mourning year"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "celebrated across"
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "relation": "Bhaktapur dances continue until"
+    }
+  ],
+  "sources": [
+    "src-fest-012",
+    "src-fest-013",
+    "src-fest-014"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#c0392b",
+      "#f1c40f",
+      "#ecf0f1",
+      "#27ae60"
+    ],
+    "features": [
+      "Child in cow headdress with painted moustache",
+      "Tall bamboo cow frame decorated with cloth",
+      "Stick dancers",
+      "Lalakhin drum players"
+    ],
+    "caption": "Artistic reconstruction of a Gai Jatra procession"
+  },
+  "story": {
+    "title": "Walking with the cows",
+    "scenes": [
+      {
+        "heading": "A year of loss",
+        "narration": "When someone in a Newar family dies, the family prepares for Sa Paru, held on the day after the full moon of Gunla.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "The cow leads the way",
+        "narration": "A child dresses as a cow, or the family builds a tall bamboo cow. People believe the dead will hold the cow's tail to cross the river of the underworld.",
+        "visual": "garment-male"
+      },
+      {
+        "heading": "A grieving queen",
+        "narration": "A popular story says King Pratap Malla sent such processions past his palace so his grieving queen could see that others had lost loved ones too. Historians say the festival is older than his reign.",
+        "visual": "palace"
+      },
+      {
+        "heading": "Laughter in the streets",
+        "narration": "Musicians and stick dancers join in, and in the evening comedians make fun of leaders and society. In Patan the procession is quieter, and the next day belongs to Mataya.",
+        "visual": "dancers"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"sa\" mean in Nepal Bhasa?",
+      "options": [
+        "Cow",
+        "Light",
+        "Rain",
+        "King"
+      ],
+      "answer": 0,
+      "explain": "Sa means cow, which is why the festival is called Gai (cow) Jatra."
+    },
+    {
+      "q": "Which king is popularly credited with Gai Jatra?",
+      "options": [
+        "Siddhi Narasimha Malla",
+        "Pratap Malla",
+        "Narendra Deva",
+        "Gunakamadeva"
+      ],
+      "answer": 1,
+      "explain": "Popular tradition credits Pratap Malla, though historians question it."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

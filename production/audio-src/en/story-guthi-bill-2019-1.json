@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-bill-2019-1",
+ "hash": "f34d7d4bb2dc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7656,
+ "text": "On 29 April 2019, a bill was tabled in Nepal's National Assembly. It proposed a new commission that could take over both public and private guthis, the trusts that run temples and festivals.",
+ "seconds": 15.95,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

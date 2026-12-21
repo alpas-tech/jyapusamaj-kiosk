@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-2",
+ "hash": "92b8133c855b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7651,
+ "text": "On the day, an image of Ganesh, the remover of obstacles, is worshipped. The baby is dressed in bright new clothes and little ornaments.",
+ "seconds": 8.725,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

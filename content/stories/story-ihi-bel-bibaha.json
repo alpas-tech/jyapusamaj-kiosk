@@ -1,0 +1,51 @@
+{
+  "id": "story-ihi-bel-bibaha",
+  "entityId": "ihi-bel-bibaha",
+  "title": "The bel fruit wedding",
+  "category": "rituals",
+  "status": "published",
+  "palette": [
+    "#C8102E",
+    "#D4AF37",
+    "#7A9A3B",
+    "#F5E6C8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A girl’s first marriage",
+      "narration": "Newar girls traditionally have three marriages. The first is Ihi, held when a girl is about five, seven or nine years old.",
+      "spoken": "Newar girls traditionally have three marriages. The first is Ihi, held when a girl is about five, seven or nine years old.",
+      "visual": "community-gathering",
+      "audioId": "story-ihi-bel-bibaha-1",
+      "hash": "89eb7e8140c6"
+    },
+    {
+      "n": 2,
+      "heading": "A divine groom",
+      "narration": "In Ihi the girl is married to a god. A round bel fruit, also called wood apple, stands for the divine groom or witnesses the marriage.",
+      "spoken": "In Ihi the girl is married to a god. A round bel fruit, also called wood apple, stands for the divine groom or witnesses the marriage.",
+      "visual": "ritual-offering",
+      "audioId": "story-ihi-bel-bibaha-2",
+      "hash": "9892241db1be"
+    },
+    {
+      "n": 3,
+      "heading": "The father’s gift",
+      "narration": "Over two days the priest leads the rites. Each father holds his daughter on his lap and gives her to the god, and the girl takes seven symbolic steps.",
+      "spoken": "Over two days the priest leads the rites. Each father holds his daughter on his lap and gives her to the god, and the girl takes seven symbolic steps.",
+      "visual": "fire-ritual",
+      "audioId": "story-ihi-bel-bibaha-3",
+      "hash": "c1415ea41726"
+    },
+    {
+      "n": 4,
+      "heading": "Never a widow",
+      "narration": "Because her first husband is an immortal god, many people say a Newar woman is never truly a widow. After Ihi she is a full member of her family and caste.",
+      "spoken": "Because her first husband is an immortal god, many people say a Newar woman is never truly a widow. After Ihi she is a full member of her family and caste.",
+      "visual": "storyteller",
+      "audioId": "story-ihi-bel-bibaha-4",
+      "hash": "623d323faa46"
+    }
+  ]
+}

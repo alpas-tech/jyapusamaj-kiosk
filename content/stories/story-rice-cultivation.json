@@ -1,0 +1,60 @@
+{
+  "id": "story-rice-cultivation",
+  "entityId": "rice-cultivation",
+  "title": "A year in the rice fields",
+  "category": "agriculture",
+  "status": "published",
+  "palette": [
+    "#6a8f3a",
+    "#a7c957",
+    "#5c4033",
+    "#87ceeb"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Cleaning the water",
+      "narration": "Late in spring, just before the monsoon, Newar neighbours gather at wells, ponds and stone spouts for Sithi Nakha. They clean them so the water stays pure when the monsoon arrives.",
+      "spoken": "Late in spring, just before the monsoon, Newar neighbours gather at wells, ponds and stone spouts for Sithi Nakha. They clean them so the water stays pure when the monsoon arrives.",
+      "visual": "water-spout",
+      "audioId": "story-rice-cultivation-1",
+      "hash": "a6c268144b1d"
+    },
+    {
+      "n": 2,
+      "heading": "Calling the rain",
+      "narration": "In Patan, a towering chariot carries Rato Machhindranath through the streets for weeks before the monsoon. People pray to this god of rain for a good harvest.",
+      "spoken": "In Patan, a towering chariot carries Rato Machhindranath through the streets for weeks before the monsoon. People pray to this god of rain for a good harvest.",
+      "visual": "chariot",
+      "audioId": "story-rice-cultivation-2",
+      "hash": "e3e002cf554c"
+    },
+    {
+      "n": 3,
+      "heading": "Planting time",
+      "narration": "When the rains come, families rush to the fields. Around Asar fifteen, seedlings are transplanted into the mud. Jyapu farmers call this busy season sinajya, work that cannot wait.",
+      "spoken": "When the rains come, families rush to the fields. Around Asar fifteen, seedlings are transplanted into the mud. Jyapu farmers call this busy season sinajya, work that cannot wait.",
+      "visual": "rice-field",
+      "audioId": "story-rice-cultivation-3",
+      "hash": "4e00daa51a4b"
+    },
+    {
+      "n": 4,
+      "heading": "Growing season",
+      "narration": "From late June to early October the rice grows in flooded paddies. The water also keeps insects down, which will help the vegetables that follow.",
+      "spoken": "From late June to early October the rice grows in flooded paddies. The water also keeps insects down, which will help the vegetables that follow.",
+      "visual": "rice-field",
+      "audioId": "story-rice-cultivation-4",
+      "hash": "aeb50354da24"
+    },
+    {
+      "n": 5,
+      "heading": "Never idle",
+      "narration": "After the rice harvest, Jyapu farmers dig their fields with the ku hoe and plant winter vegetables, so the land is never left empty.",
+      "spoken": "After the rice harvest, Jyapu farmers dig their fields with the ku hoe and plant winter vegetables, so the land is never left empty.",
+      "visual": "harvest",
+      "audioId": "story-rice-cultivation-5",
+      "hash": "ce2c4fce396e"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "story-guthi-system",
+  "entityId": "guthi-system",
+  "title": "How a guthi keeps a festival alive",
+  "category": "community-institutions",
+  "status": "published",
+  "palette": [
+    "#7a1f1f",
+    "#c9a227",
+    "#3b3b3b",
+    "#efe3c8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A gift of land",
+      "narration": "Long ago, kings and wealthy families gave land to community trusts called guthis. Giving land was a meritorious act, and taking guthi land was considered a great crime.",
+      "spoken": "Long ago, kings and wealthy families gave land to community trusts called guthis. Giving land was a meritorious act, and taking guthi land was considered a great crime.",
+      "visual": "rice-field",
+      "audioId": "story-guthi-system-1",
+      "hash": "3e40aee2a151"
+    },
+    {
+      "n": 2,
+      "heading": "The harvest pays for the festival",
+      "narration": "The rice and rent from guthi land paid for temple repairs, water spouts, rest houses, feasts and festivals. Each guthi was led by its eldest member, called the thakali.",
+      "spoken": "The rice and rent from guthi land paid for temple repairs, water spouts, rest houses, feasts and festivals. Each guthi was led by its eldest member, called the thakali.",
+      "visual": "harvest",
+      "audioId": "story-guthi-system-2",
+      "hash": "d822991bb195"
+    },
+    {
+      "n": 3,
+      "heading": "Neighbours help in hard times",
+      "narration": "When a member died, fellow guthi members came to help the family organise the funeral and the rites that followed. Funeral guthis are found in every Newar caste.",
+      "spoken": "When a member died, fellow guthi members came to help the family organise the funeral and the rites that followed. Funeral guthis are found in every Newar caste.",
+      "visual": "community-gathering",
+      "audioId": "story-guthi-system-3",
+      "hash": "cf2fe6d1b6b2"
+    },
+    {
+      "n": 4,
+      "heading": "Changing times",
+      "narration": "In 1964 the government created the Guthi Sansthan to manage guthi land. Land reform, land swaps and migration left many guthis poorer, and some disappeared altogether.",
+      "spoken": "In 1964 the government created the Guthi Sansthan to manage guthi land. Land reform, land swaps and migration left many guthis poorer, and some disappeared altogether.",
+      "visual": "timeline",
+      "audioId": "story-guthi-system-4",
+      "hash": "8e484e109c9c"
+    },
+    {
+      "n": 5,
+      "heading": "Still at work today",
+      "narration": "Even so, guthis still run many of the valley's great processions, including Patan's Rato Machhindranath chariot festival. In 2019, thousands rallied in Kathmandu to defend them.",
+      "spoken": "Even so, guthis still run many of the valley's great processions, including Patan's Rato Machhindranath chariot festival. In 2019, thousands rallied in Kathmandu to defend them.",
+      "visual": "chariot",
+      "audioId": "story-guthi-system-5",
+      "hash": "3ea1d48c98d0"
+    }
+  ]
+}

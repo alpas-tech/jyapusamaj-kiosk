@@ -1,0 +1,18 @@
+{
+ "id": "story-kumari-legend-3",
+ "hash": "61ddff54551e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7732,
+ "text": "Later the goddess came to the king in a dream. She told him to look for a young girl, in whom she would dwell, and to worship her.",
+ "seconds": 8.975,
+ "charsPerSec": 14.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

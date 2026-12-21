@@ -1,0 +1,17 @@
+{
+ "id": "story-guthi-system-4",
+ "hash": "652368b7f8e8",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7755,
+ "text": "सन् उन्नाइस सय चौसट्ठीमा सरकारले गुठीको जग्गा व्यवस्थापन गर्न गुठी संस्थान स्थापना गर्यो। भूमिसुधार, जग्गा साटफेर र बसाइँसराइले धेरै गुठी कमजोर भए, र कतिपय त पूरै लोप भए।",
+ "seconds": 14.24,
+ "charsPerSec": 11.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

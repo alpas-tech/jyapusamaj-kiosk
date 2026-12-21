@@ -1,0 +1,60 @@
+{
+  "id": "story-rato-machhindranath-bunga-dyah",
+  "entityId": "rato-machhindranath-bunga-dyah",
+  "title": "The god with two homes",
+  "category": "spirituality",
+  "status": "published",
+  "palette": [
+    "#C8102E",
+    "#D4AF37",
+    "#2E5E4E",
+    "#F5E6C8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The red god",
+      "narration": "In Patan the most loved god is Bunga Dyah, a red-faced deity. Buddhists call him Karunamaya, the compassionate one, and Hindus call him Rato Machhindranath.",
+      "spoken": "In Patan the most loved god is Bunga Dyah, a red-faced deity. Buddhists call him Karunamaya, the compassionate one, and Hindus call him Rato Machhindranath.",
+      "visual": "deity-shrine",
+      "audioId": "story-rato-machhindranath-bunga-dyah-1",
+      "hash": "b2301a060383"
+    },
+    {
+      "n": 2,
+      "heading": "A rain god",
+      "narration": "Scholars think he began as an ancient rain god of the valley’s farmers. Rice needs the monsoon, so his blessing is very important.",
+      "spoken": "Scholars think he began as an ancient rain god of the valley’s farmers. Rice needs the monsoon, so his blessing is very important.",
+      "visual": "rice-field",
+      "audioId": "story-rato-machhindranath-bunga-dyah-2",
+      "hash": "01a7051084cd"
+    },
+    {
+      "n": 3,
+      "heading": "Two homes",
+      "narration": "He has two temples, one in the village of Bungamati and one at Ta Baha in Patan, and spends part of each year in each.",
+      "spoken": "He has two temples, one in the village of Bungamati and one at Ta Baha in Patan, and spends part of each year in each.",
+      "visual": "pagoda-temple",
+      "audioId": "story-rato-machhindranath-bunga-dyah-3",
+      "hash": "5cbfe03ee618"
+    },
+    {
+      "n": 4,
+      "heading": "The great chariot",
+      "narration": "Each year his image rides a tall chariot through Patan for about two months, ending at Jawalakhel where his sacred vest is shown to the crowd.",
+      "spoken": "Each year his image rides a tall chariot through Patan for about two months, ending at Jawalakhel where his sacred vest is shown to the crowd.",
+      "visual": "chariot",
+      "audioId": "story-rato-machhindranath-bunga-dyah-4",
+      "hash": "b9f405a8f351"
+    },
+    {
+      "n": 5,
+      "heading": "Carried home",
+      "narration": "Then he is carried in a palanquin back to Bungamati, as people throw petals and barley along the road.",
+      "spoken": "Then he is carried in a palanquin back to Bungamati, as people throw petals and barley along the road.",
+      "visual": "procession",
+      "audioId": "story-rato-machhindranath-bunga-dyah-5",
+      "hash": "17b79baf00fb"
+    }
+  ]
+}

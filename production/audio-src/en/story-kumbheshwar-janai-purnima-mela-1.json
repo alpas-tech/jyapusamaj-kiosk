@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-1",
+ "hash": "ae1d7e941018",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7809,
+ "text": "Around 1392, King Jayasthiti Malla built the Kumbheshwar temple in Patan, today one of the valley's two free-standing five-storey temples.",
+ "seconds": 10.0,
+ "charsPerSec": 13.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

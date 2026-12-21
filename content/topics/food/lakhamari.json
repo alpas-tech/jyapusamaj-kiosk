@@ -1,0 +1,138 @@
+{
+  "id": "lakhamari",
+  "category": "food",
+  "subcategory": "ceremonial sweet",
+  "title": {
+    "en": "Lakhamari",
+    "ne": null,
+    "new": "लाखामरि"
+  },
+  "altNames": [
+    "Laakhamari",
+    "Lakhamaari"
+  ],
+  "nepalBhasa": [],
+  "summary": "Lakhamari is a large, crisp Newar sweet of fried dough coated in sugar, made in many shapes. It is best known as a wedding sweet: the groom's family sends it to the bride's family with the wedding invitation.",
+  "description": "Lakhamari is a fried, sugar-glazed sweet bread. Recorded ingredients vary between sources: an ethnobotanical study lists wheat flour, sugar and ghee, Wikipedia lists gram flour, sugar and butter, and other sources mention rice flour and black lentils. The dough is shaped, often into large decorative forms whose names change with the shape, fried in hot ghee or oil and coated with sugar syrup. Because it is dry it keeps for many days. It is served at weddings and festivals, sold in Newar sweet shops and in Patan, and is also a tea-time snack.",
+  "history": null,
+  "culturalSignificance": "Lakhamari is the sweet of the Newar marriage ceremony (Joshi 2022).",
+  "religiousSignificance": null,
+  "socialSignificance": "Before a wedding, the groom's family sends lakhamari to the bride's family together with the wedding invitation; in some Newar subcultures only close relatives receive it.",
+  "traditions": [
+    "Sent by the groom's family with the wedding invitation",
+    "Served at weddings and festivals"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Valley",
+      "note": "Ingredient lists differ (wheat flour, gram flour, or rice flour with black lentils), and customs differ on whether all guests or only close relatives receive it."
+    }
+  ],
+  "practices": [
+    "Made in many decorative shapes",
+    "Stored dry for many days"
+  ],
+  "process": [
+    {
+      "step": "Make the dough",
+      "detail": "Flour is mixed with ghee into a stiff dough."
+    },
+    {
+      "step": "Shape",
+      "detail": "The dough is rolled and shaped; the name of the sweet changes with the shape."
+    },
+    {
+      "step": "Fry",
+      "detail": "The shapes are fried in hot ghee or oil until crisp."
+    },
+    {
+      "step": "Glaze",
+      "detail": "The fried pieces are coated with sugar syrup and left to dry."
+    }
+  ],
+  "symbolism": [
+    "The groom's family's approval of the coming marriage"
+  ],
+  "events": [
+    "newar-wedding"
+  ],
+  "facts": [
+    "Lakhamari is sent by the groom's family with the wedding invitation.",
+    "Its name changes with the shape it is made in.",
+    "It can be stored dry for many days."
+  ],
+  "audiences": {
+    "child": "Lakhamari is a big, crunchy, sugary biscuit made in fancy shapes. Newar families send it when a wedding is coming.",
+    "tourist": "Look for lakhamari in Newar sweet shops and some eateries in Patan and Kathmandu; it travels well.",
+    "advanced": "Ingredient lists in available sources conflict (Joshi 2022: wheat flour, ghee, sugar; Wikipedia: gram flour); this likely reflects household and caste variation, which is unresolved here."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newar-wedding",
+      "relation": "sent before"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "later addition to"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    }
+  ],
+  "sources": [
+    "src-food-015",
+    "src-food-017",
+    "src-food-008",
+    "src-food-020",
+    "src-food-002",
+    "src-food-001"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#E8C27A",
+      "#C98B3A",
+      "#FFF5E1",
+      "#8A5A2B"
+    ],
+    "features": [
+      "large flat fried dough piece",
+      "decorative lattice-like shape",
+      "white sugar coating",
+      "crisp golden colour"
+    ],
+    "caption": "Lakhamari, the wedding sweet (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "When is lakhamari sent to the bride's family?",
+      "options": [
+        "With the wedding invitation",
+        "At Dashain only",
+        "At a child's first rice feeding"
+      ],
+      "answer": 0,
+      "explain": "The groom's family sends lakhamari together with the wedding invitation."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

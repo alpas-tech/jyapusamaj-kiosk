@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-mandir-2",
+ "hash": "e22f0a2915bb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7237,
+ "text": "The king ordered a temple on that very spot. Instead of brick and wood, it was built from carved stone, and it was completed in 1637.",
+ "seconds": 11.3,
+ "charsPerSec": 11.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

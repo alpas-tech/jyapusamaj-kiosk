@@ -1,0 +1,18 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-3",
+ "hash": "cb8a90140e2f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7827,
+ "text": "On Shree Panchami, the fifth day of the bright fortnight, children write their first letters at shrines of Saraswati, and people gather at the Manjushree shrine at Swayambhu.",
+ "seconds": 10.875,
+ "charsPerSec": 16.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

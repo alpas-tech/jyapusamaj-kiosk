@@ -1,0 +1,17 @@
+{
+ "id": "topic-gai-jatra-saparu",
+ "hash": "872945a36bbd",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7553,
+ "text": "गाईजात्रा, सा पारु। गुंला पूर्णिमाको भोलिपल्ट मनाइने नेवार चाड, जसमा वर्षभरिमा कोही गुमाएका परिवारहरू सहरभरि गाईको जात्रामा सामेल हुन्छन्। यो चाड भेषभूषा, हाँसोठट्टा र व्यङ्ग्यका लागि चिनिन्छ।",
+ "seconds": 13.2,
+ "charsPerSec": 14.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

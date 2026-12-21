@@ -1,0 +1,18 @@
+{
+ "id": "story-araniko-2",
+ "hash": "edcce57ef8ae",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7494,
+ "text": "In Tibet, Araniko supervised the building of the stupa. Phagpa was so impressed that he made Araniko his disciple and sent him on to the emperor's court in China.",
+ "seconds": 9.775,
+ "charsPerSec": 16.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

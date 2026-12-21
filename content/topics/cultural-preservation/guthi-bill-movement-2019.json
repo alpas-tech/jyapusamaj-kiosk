@@ -1,0 +1,145 @@
+{
+  "id": "guthi-bill-movement-2019",
+  "category": "cultural-preservation",
+  "subcategory": "community movement",
+  "title": {
+    "en": "The 2019 movement against the Guthi Bill",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Guthi Bill protests",
+    "Guthi Bill 2019"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "guthi",
+      "meaning": "a traditional Newar community trust that funds and runs rituals, festivals and temples"
+    }
+  ],
+  "summary": "In 2019 a government bill that would have brought guthis, the community trusts behind Newar festivals and temples, under state control triggered huge protests in Kathmandu. The bill was withdrawn, showing how central guthis are to cultural survival.",
+  "description": "Guthis are traditional community trusts, many endowed with land, that pay for and organise Newar rituals, festivals and temple upkeep. Around 2,335 public guthis operate under the Guthi Sansthan, holding about 1.4 million ropanis of land across Nepal, and guthis largely manage the valley's great processions, including the Bunga Dyah (Rato Machhindranath) Jatra of Patan, the Seto Machhindranath Jatra and Yenya (Indra Jatra). In April 2019 the Guthi Bill was tabled in the National Assembly. Critics said it would let the government take control of guthis and open guthi land to privatisation and sale. Protests grew through June; on 10 June police used batons and water cannon on demonstrators. The government withdrew the bill on 18 June 2019, but on 19 June tens of thousands of people, mostly Newars but joined by other communities including Muslim representatives whose own trusts hold guthi land, filled Maitighar Mandala demanding it be scrapped entirely. The Kathmandu Post described it as possibly the largest non-party mass protest since 2006. The protest itself featured cultural performances such as a Lakhe dance.",
+  "history": "Tabled 29 April 2019; protesters attacked 10 June; withdrawn 18 June; mass protest at Maitighar 19 June 2019. One advocacy source gives a later withdrawal date (26 June).",
+  "culturalSignificance": "The movement demonstrated that guthis are seen as the backbone of living Newar heritage, from chariot festivals to temple maintenance.",
+  "religiousSignificance": null,
+  "socialSignificance": "It united Newars across caste and brought in other religious communities with guthi land.",
+  "traditions": [],
+  "geography": [
+    "Kathmandu",
+    "Maitighar Mandala",
+    "Kathmandu Valley"
+  ],
+  "period": "2019",
+  "communities": [
+    "Newar people",
+    "Guthi members",
+    "Other religious communities with guthi land"
+  ],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "Maitighar protest, 19 June 2019"
+  ],
+  "facts": [
+    "About 2,335 public guthis operate under the Guthi Sansthan.",
+    "Guthis largely manage the Rato Machhindranath Jatra and Indra Jatra processions.",
+    "The Guthi Bill was withdrawn on 18 June 2019, a day before a huge protest at Maitighar."
+  ],
+  "audiences": {
+    "child": "Guthis are groups of neighbours who look after temples and festivals. When a new law threatened them in 2019, thousands of people marched to protect them.",
+    "tourist": "Guthis are behind many festivals you can see in Patan, such as the Rato Machhindranath chariot procession.",
+    "advanced": "The episode highlighted tensions between state land-management reform and customary Newar institutions; sources disagree on the exact withdrawal date."
+  },
+  "timeline": [
+    {
+      "date": "29 April 2019",
+      "sortYear": 2019,
+      "label": "Guthi Bill tabled in the National Assembly",
+      "sources": [
+        "src-lang-037"
+      ]
+    },
+    {
+      "date": "18 June 2019",
+      "sortYear": 2019,
+      "label": "Government withdraws the bill",
+      "sources": [
+        "src-lang-037"
+      ]
+    },
+    {
+      "date": "19 June 2019",
+      "sortYear": 2019,
+      "label": "Mass protest at Maitighar Mandala",
+      "sources": [
+        "src-lang-037"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "guthi-system",
+      "relation": "defended"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "festival run by guthis"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "festival run by guthis"
+    },
+    {
+      "id": "lakhe-legend",
+      "relation": "Lakhe danced at protest"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "part of"
+    }
+  ],
+  "sources": [
+    "src-lang-037"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "community-gathering",
+    "palette": [
+      "#8b0000",
+      "#ffffff",
+      "#228b22",
+      "#ffd700"
+    ],
+    "features": [
+      "large crowd with banners",
+      "people in traditional Newar dress",
+      "masked Lakhe dancer among protesters"
+    ],
+    "caption": "Artistic impression of the 2019 Guthi Bill protest."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is a guthi?",
+      "options": [
+        "A community trust that runs rituals and festivals",
+        "A kind of drum",
+        "A rice dish",
+        "A royal palace"
+      ],
+      "answer": 0,
+      "explain": "Guthis are traditional community trusts that fund and organise rituals, festivals and temple upkeep."
+    }
+  ],
+  "status": "excluded",
+  "statusReason": "Duplicate finding: same event as history/guthi-bill-2019, which has broader sourcing (5 sources) and a story. Merged there; this file kept for traceability.",
+  "version": 2
+}

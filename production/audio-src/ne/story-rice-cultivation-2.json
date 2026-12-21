@@ -1,0 +1,17 @@
+{
+ "id": "story-rice-cultivation-2",
+ "hash": "98a774598336",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7944,
+ "text": "पाटनमा मनसुनअघि हप्तौंसम्म एउटा विशाल रथले रातो मच्छिन्द्रनाथलाई सडकहरूमा घुमाउँछ। मानिसहरू राम्रो बालीका लागि यी वर्षाका देवतासँग प्रार्थना गर्छन्।",
+ "seconds": 12.72,
+ "charsPerSec": 11.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

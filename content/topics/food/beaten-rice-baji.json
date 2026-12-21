@@ -1,0 +1,205 @@
+{
+  "id": "beaten-rice-baji",
+  "category": "food",
+  "subcategory": "staple",
+  "title": {
+    "en": "Baji (beaten rice)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Chiura",
+    "Flattened rice",
+    "Beaten rice"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "baji",
+      "meaning": "beaten rice (chiura in Nepali)"
+    },
+    {
+      "term": null,
+      "romanized": "taichin baji",
+      "meaning": "a sleek, fine variety"
+    },
+    {
+      "term": null,
+      "romanized": "sya baji",
+      "meaning": "soaked and fried beaten rice"
+    },
+    {
+      "term": null,
+      "romanized": "siya baji",
+      "meaning": "roasted, slightly red beaten rice"
+    },
+    {
+      "term": null,
+      "romanized": "pasa baji",
+      "meaning": "two palmfuls of beaten rice offered to elders"
+    },
+    {
+      "term": null,
+      "romanized": "Baji nye dhuna laa?",
+      "meaning": "greeting literally \"have you eaten beaten rice?\", meaning \"have you had your snack?\""
+    }
+  ],
+  "summary": "Baji, beaten or flattened rice, is the most important staple of Newar ritual life. It is the base of samay baji and every feast, and it is used in rites from birth to death.",
+  "description": "Baji (chiura in Nepali) is made by pounding rice grains into flat flakes. In the Kathmandu Valley, leftover paddy was traditionally beaten with a mortar and pestle (okhal) or a foot-operated rice beater (dhiki). Varieties include taichin baji (sleek), pyaa baji (stacked), lhuya baji (thick), siya baji (roasted and slightly red) and sya baji (soaked and fried). Baji is eaten in place of cooked rice because it needs no reheating, which made it convenient for farmers in the fields. It forms the base of samay baji and is the first food served at a feast. A study of Bhaktapur describes it as absolutely necessary in Newar rituals from birth to death and as a marker of Newar identity.",
+  "history": "Cultural expert Om Dhaubhadel, quoted by Onlinekhabar, says beaten rice is mentioned in Licchavi-era records and in the 14th-century Gopal Raj Vamshavali, which describes a feast held by King Jayasthiti Malla for building a royal canal.",
+  "culturalSignificance": "Baji is a symbol of unity and a marker of Newar cultural identity, and it is so basic to daily life that a common greeting asks whether one has eaten baji.",
+  "religiousSignificance": "Beaten rice is sacred to Newars and essential in pujas and offerings; in one account of samay baji it is linked with the Buddha Mahavairocana.",
+  "socialSignificance": "In Ihi (Bel Bibaha) a girl receives a pathi measure full of baji, signifying responsibility; at Bahra a girl offers two palmfuls (pasa baji) to elders; at weddings the groom ceremonially asks the bride for baji. At Dashain the eldest woman passes vessels of chiura and rice to younger women to teach measuring.",
+  "traditions": [
+    "Base of samay baji and feasts",
+    "Ihi: girls receive a pathi of baji",
+    "Bahra: pasa baji offered to elders",
+    "Eaten with curd on Asar 15 (paddy-planting day)"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Madhyapur Thimi (Tigani)"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Jyapu farmers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Madhyapur Thimi",
+      "note": "Om Dhaubhadel names beaten rice from Tigani in Madhyapur Thimi as the best, especially with Bhaktapur's Juju Dhau."
+    }
+  ],
+  "practices": [
+    "Pounding with okhal or dhiki",
+    "Eaten without reheating"
+  ],
+  "process": [
+    {
+      "step": "Prepare the grain",
+      "detail": "Rice or paddy is prepared, sometimes soaked or parboiled."
+    },
+    {
+      "step": "Pound",
+      "detail": "The grains are beaten flat in a mortar and pestle (okhal) or a foot-operated rice beater (dhiki)."
+    },
+    {
+      "step": "Roast or dry",
+      "detail": "The flakes may be roasted or fried to give varieties such as siya baji and sya baji."
+    }
+  ],
+  "symbolism": [
+    "Sacred, balancing food",
+    "Unity and Newar identity",
+    "Responsibility (pathi of baji at Ihi)"
+  ],
+  "events": [
+    "mohani-dashain"
+  ],
+  "facts": [
+    "A Newar greeting, \"Baji nye dhuna laa?\", literally asks whether you have eaten beaten rice.",
+    "Every Newar feast starts with beaten rice.",
+    "Beaten rice is used in rituals from birth to death."
+  ],
+  "audiences": {
+    "child": "Baji is rice that has been pounded flat into crunchy flakes. Newar people eat it at almost every festival and even greet each other by asking if they have had their baji!",
+    "tourist": "Baji is served with almost every Newar meal set; it is light and crunchy and is eaten with spicy side dishes.",
+    "advanced": "The Licchavi and Gopal Raj Vamshavali references are reported second-hand through an interview with Om Dhaubhadel and have not been checked against the primary texts."
+  },
+  "timeline": [
+    {
+      "date": "14th century",
+      "sortYear": 1380,
+      "label": "Gopal Raj Vamshavali describes beaten rice at a feast held by Jayasthiti Malla for building a royal canal (as reported by Om Dhaubhadel)",
+      "sources": [
+        "src-food-029"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "samay-baji",
+      "relation": "base of"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "first food of"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "given to girls during"
+    },
+    {
+      "id": "bahra-chuyegu",
+      "relation": "offered to elders during"
+    },
+    {
+      "id": "dhau-baji",
+      "relation": "eaten with curd as"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "made from"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "exchanged during"
+    }
+  ],
+  "sources": [
+    "src-food-029",
+    "src-food-030",
+    "src-food-002",
+    "src-food-017",
+    "src-food-012"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#EFE4C8",
+      "#D8C59A",
+      "#B08850",
+      "#8A5A2B"
+    ],
+    "features": [
+      "heap of pale flat rice flakes",
+      "irregular thin flakes",
+      "wooden mortar and pestle (okhal) nearby"
+    ],
+    "caption": "Baji, beaten rice (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is baji called in Nepali?",
+      "options": [
+        "Chiura",
+        "Dal",
+        "Roti"
+      ],
+      "answer": 0,
+      "explain": "Baji is called chiura in Nepali."
+    },
+    {
+      "q": "Which tool was traditionally used to beat rice into baji?",
+      "options": [
+        "A dhiki or okhal",
+        "A spinning wheel",
+        "A loom"
+      ],
+      "answer": 0,
+      "explain": "Rice was beaten with an okhal (mortar and pestle) or a dhiki (rice beater)."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

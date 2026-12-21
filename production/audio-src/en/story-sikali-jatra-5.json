@@ -1,0 +1,18 @@
+{
+ "id": "story-sikali-jatra-5",
+ "hash": "a5f9dcd7626b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7586,
+ "text": "The festival ends with communal feasts, keeping alive a tradition the town says it has celebrated for centuries.",
+ "seconds": 7.45,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

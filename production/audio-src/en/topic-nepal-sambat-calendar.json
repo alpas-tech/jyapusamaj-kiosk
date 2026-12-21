@@ -1,0 +1,18 @@
+{
+ "id": "topic-nepal-sambat-calendar",
+ "hash": "70270a1270f2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7469,
+ "text": "Nepal Sambat calendar. Nepal Sambat is the lunar calendar of the Newar people, counted from 879 CE. It was the official calendar of the Malla kingdoms, and since 2023 Nepal's government documents carry it alongside Vikram Sambat. Its New Year falls during Swanti with Mha Puja. The calendar governs the timing of Newar festivals and rituals and has become a symbol of Newar identity, celebrated with New Year rallies.",
+ "seconds": 29.125,
+ "charsPerSec": 14.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

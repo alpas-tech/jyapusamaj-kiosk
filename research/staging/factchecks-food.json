@@ -1,0 +1,355 @@
+[
+  {
+    "entityId": "samay-baji",
+    "claim": "Samay baji is built on beaten rice with black soybeans and ginger.",
+    "sources": [
+      "src-food-002",
+      "src-food-005",
+      "src-food-024",
+      "src-food-017"
+    ],
+    "result": "corroborated",
+    "note": "Consistent across news, encyclopedia and academic sources."
+  },
+  {
+    "entityId": "samay-baji",
+    "claim": "Core items are linked to the five Buddhas.",
+    "sources": [
+      "src-food-002"
+    ],
+    "result": "single-source",
+    "note": "Presented as attributed to the Kathmandu Post; a five-elements reading appears in the same article."
+  },
+  {
+    "entityId": "samay-baji",
+    "claim": "Large samay displays are offered and shared during Indra Jatra.",
+    "sources": [
+      "src-food-002",
+      "src-food-017",
+      "src-food-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bara-wo",
+    "claim": "Wo is the special food of Sithi Nakha.",
+    "sources": [
+      "src-food-017",
+      "src-food-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bara-wo",
+    "claim": "Wo and bara are the same dish.",
+    "sources": [
+      "src-food-033",
+      "src-food-008",
+      "src-food-001"
+    ],
+    "result": "conflicting",
+    "note": "Onlinekhabar says they differ (bara doughnut-shaped); others use the names interchangeably. Both views presented."
+  },
+  {
+    "entityId": "chatamari",
+    "claim": "Chatamari is a rice-flour crepe eaten at festivals.",
+    "sources": [
+      "src-food-022",
+      "src-food-008",
+      "src-food-017"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "yomari",
+    "claim": "Yomari is made on Yomari Punhi, the Thinla full moon, to give thanks for the rice harvest.",
+    "sources": [
+      "src-food-003",
+      "src-food-006",
+      "src-food-017",
+      "src-food-032"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "yomari",
+    "claim": "Children receive yomari garlands on even-numbered birthdays up to 12.",
+    "sources": [
+      "src-food-003",
+      "src-food-006",
+      "src-food-017"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "yomari",
+    "claim": "Yomari dates to the reign of Amshuverma (6th century).",
+    "sources": [
+      "src-food-003",
+      "src-food-006"
+    ],
+    "result": "single-source",
+    "note": "Both trace back to the Bhasa Vamsavali chronicle; labelled as a chronicle claim."
+  },
+  {
+    "entityId": "yomari",
+    "claim": "Legend: a Panauti couple first made yomari and was blessed by Kubera.",
+    "sources": [
+      "src-food-003",
+      "src-food-006",
+      "src-food-032"
+    ],
+    "result": "corroborated",
+    "note": "Presented as legend."
+  },
+  {
+    "entityId": "kwati",
+    "claim": "Kwati is eaten on Gunhu Punhi, coinciding with Janai Purnima.",
+    "sources": [
+      "src-food-004",
+      "src-food-025",
+      "src-food-017",
+      "src-food-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "kwati",
+    "claim": "Kwati must contain nine beans.",
+    "sources": [
+      "src-food-004",
+      "src-food-025",
+      "src-food-017"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia and Joshi list nine legumes; Kathmandu Post elders say there was never a fixed number. Presented as disputed."
+  },
+  {
+    "entityId": "kwati",
+    "claim": "In Lalitpur District lalichha (Allium wallichii) is added.",
+    "sources": [
+      "src-food-017"
+    ],
+    "result": "single-source",
+    "note": "Academic source; attributed in text."
+  },
+  {
+    "entityId": "choila",
+    "claim": "Haku chhoyala is buffalo meat charred over straw then spiced.",
+    "sources": [
+      "src-food-007",
+      "src-food-016",
+      "src-food-008"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "aila",
+    "claim": "Aila is distilled from fermented rice/millet and offered to deities.",
+    "sources": [
+      "src-food-011",
+      "src-food-010",
+      "src-food-035"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "thwon",
+    "claim": "Thwon is a Newar rice beer essential at rituals and festivals.",
+    "sources": [
+      "src-food-013",
+      "src-food-031",
+      "src-food-012"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "lakhamari",
+    "claim": "Lakhamari is sent by the groom's family with the wedding invitation / is the marriage sweet.",
+    "sources": [
+      "src-food-015",
+      "src-food-017"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "lakhamari",
+    "claim": "Main flour used in lakhamari.",
+    "sources": [
+      "src-food-015",
+      "src-food-017"
+    ],
+    "result": "conflicting",
+    "note": "Gram flour (Wikipedia) vs wheat flour (Joshi); rice flour and black lentil also reported in search results."
+  },
+  {
+    "entityId": "sapu-mhicha",
+    "claim": "Sapu mhicha is leaf tripe stuffed with bone marrow, tied, boiled and fried.",
+    "sources": [
+      "src-food-028",
+      "src-food-008",
+      "src-food-021"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "juju-dhau",
+    "claim": "Juju Dhau is a Bhaktapur speciality set in clay pots.",
+    "sources": [
+      "src-food-014",
+      "src-food-034",
+      "src-food-037",
+      "src-food-008"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "juju-dhau",
+    "claim": "Juju Dhau originated in the 13th century.",
+    "sources": [
+      "src-food-014"
+    ],
+    "result": "single-source",
+    "note": "Other sources say no written history exists; kept as reported claim."
+  },
+  {
+    "entityId": "newari-bhoj",
+    "claim": "Guests sit by seniority, eldest served first; feast begins with beaten rice and ends with fruit slices.",
+    "sources": [
+      "src-food-012",
+      "src-food-038",
+      "src-food-009"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "lapte-leaf-plate",
+    "claim": "Lapte are stitched sal-leaf plates.",
+    "sources": [
+      "src-food-009",
+      "src-food-036"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "beaten-rice-baji",
+    "claim": "Baji is essential in Newar rituals from birth to death.",
+    "sources": [
+      "src-food-029",
+      "src-food-030"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "beaten-rice-baji",
+    "claim": "Gopal Raj Vamshavali mentions beaten rice at Jayasthiti Malla's canal feast.",
+    "sources": [
+      "src-food-029"
+    ],
+    "result": "single-source",
+    "note": "Second-hand via interview; attributed in text."
+  },
+  {
+    "entityId": "takha",
+    "claim": "Takha is jellied buffalo broth eaten in winter; sanyakhuna is its spicy fish version.",
+    "sources": [
+      "src-food-018",
+      "src-food-001",
+      "src-food-019",
+      "src-food-020"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "swan-puka",
+    "claim": "Swan puka is lung filled with batter, boiled, sliced and fried.",
+    "sources": [
+      "src-food-023",
+      "src-food-001",
+      "src-food-019"
+    ],
+    "result": "corroborated",
+    "note": "Animal (goat vs buffalo) conflicts; noted."
+  },
+  {
+    "entityId": "gwaramari",
+    "claim": "Gwaramari is a fried round bread eaten in the morning in Patan.",
+    "sources": [
+      "src-food-020",
+      "src-food-027"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "kachila",
+    "claim": "Kachila is raw minced buffalo meat with spices and fenugreek oil.",
+    "sources": [
+      "src-food-026",
+      "src-food-008",
+      "src-food-021"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "alu-tama",
+    "claim": "Potato and bamboo shoot curry (chho) is part of samay baji / feasts.",
+    "sources": [
+      "src-food-005",
+      "src-food-001",
+      "src-food-038"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "ghya-chaku",
+    "claim": "Ghee and chaku are eaten on the first day of Magh (Ghya Chaku Sanhu).",
+    "sources": [
+      "src-food-003",
+      "src-food-017",
+      "src-food-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "dhau-baji",
+    "claim": "Curd with beaten rice is eaten on Asar 15 paddy day.",
+    "sources": [
+      "src-food-014",
+      "src-food-029"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "paun-kwa",
+    "claim": "Paun kwa is a hog-plum sour soup served at feasts.",
+    "sources": [
+      "src-food-017",
+      "src-food-001",
+      "src-food-005",
+      "src-food-038"
+    ],
+    "result": "corroborated",
+    "note": null
+  }
+]

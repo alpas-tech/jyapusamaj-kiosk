@@ -1,0 +1,18 @@
+{
+ "id": "story-kayta-puja-1",
+ "hash": "b16e8bd1a48c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7344,
+ "text": "When a Newar boy is somewhere between four and thirteen, his family holds Kayta Puja, a ceremony that makes him a full member of his family line.",
+ "seconds": 9.55,
+ "charsPerSec": 15.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

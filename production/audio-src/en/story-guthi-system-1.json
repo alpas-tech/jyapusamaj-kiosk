@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-system-1",
+ "hash": "c780a9516bbf",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7206,
+ "text": "Long ago, kings and wealthy families gave land to community trusts called guthis. Giving land was a meritorious act, and taking guthi land was considered a great crime.",
+ "seconds": 12.2,
+ "charsPerSec": 13.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

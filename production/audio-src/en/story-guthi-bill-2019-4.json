@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-bill-2019-4",
+ "hash": "e65aaea60742",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7645,
+ "text": "The next day, thousands of people gathered around Maitighar Mandala in Kathmandu with flags, placards and traditional drums, asking that the bill be scrapped for good.",
+ "seconds": 12.15,
+ "charsPerSec": 13.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

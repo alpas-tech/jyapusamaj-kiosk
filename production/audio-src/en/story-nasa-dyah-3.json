@@ -1,0 +1,18 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "4030e1ccec7c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7665,
+ "text": "When young drummers begin to learn, their teacher brings the god’s blessing from his shrine to the house of learning, and the students worship a small clay saucer every day.",
+ "seconds": 10.225,
+ "charsPerSec": 16.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

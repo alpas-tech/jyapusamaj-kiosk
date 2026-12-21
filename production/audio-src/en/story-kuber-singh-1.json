@@ -1,0 +1,18 @@
+{
+ "id": "story-kuber-singh-1",
+ "hash": "f8b0ce841755",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7264,
+ "text": "Around 1881 a boy named Kuber Singh was born near the Mahabouddha temple in Patan. His family had made sacred metal images for generations.",
+ "seconds": 9.65,
+ "charsPerSec": 14.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

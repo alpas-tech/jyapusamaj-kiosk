@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "39e723c5c3c4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7279,
+ "text": "After the offering, the food is shared with the crowds who follow the processions, and a good, full plate is a sign of a strong community.",
+ "seconds": 8.3,
+ "charsPerSec": 16.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

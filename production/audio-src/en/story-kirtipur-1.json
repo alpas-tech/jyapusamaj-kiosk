@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-1",
+ "hash": "d2dcdc259bf7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7560,
+ "text": "Kirtipur stood on a ridge at the edge of the valley and belonged to the kingdom of Lalitpur. In the 1750s, the Gorkhali king Prithvi Narayan Shah set out to conquer the valley, and Kirtipur blocked his way.",
+ "seconds": 15.375,
+ "charsPerSec": 13.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

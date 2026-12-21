@@ -1,0 +1,17 @@
+{
+ "id": "topic-buddha-jayanti",
+ "hash": "3ad01cc1e3bb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7415,
+ "text": "बुद्ध जयन्ती, स्वाँया पुन्हि। वैशाख पूर्णिमा, प्रायः मे महिना, जुन दिन नेपालका बौद्धहरूले, यसलाई स्वाँया पुन्हि भन्ने नेवार बौद्धहरूसहित, बुद्धको जन्म, बुद्धत्व प्राप्ति र महापरिनिर्वाणको सम्झना गर्छन्।",
+ "seconds": 14.0,
+ "charsPerSec": 14.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

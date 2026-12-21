@@ -1,0 +1,17 @@
+{
+ "id": "story-kuber-singh-1",
+ "hash": "172099f4cbaa",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7085,
+ "text": "करिब सन् अठार सय एकासीमा पाटनको महाबौद्ध मन्दिरनजिकै कुबेर सिंह नाम गरेका एक बालकको जन्म भयो। उनको परिवारले पुस्तौंदेखि धातुका पवित्र मूर्ति बनाउँदै आएको थियो।",
+ "seconds": 15.12,
+ "charsPerSec": 10.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

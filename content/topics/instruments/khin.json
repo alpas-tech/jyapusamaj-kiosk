@@ -1,0 +1,166 @@
+{
+  "id": "khin",
+  "category": "instruments",
+  "subcategory": "membranophone (drum)",
+  "title": {
+    "en": "Khin drum (Dapha khin / Lala khin)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Khi",
+    "Khĩ",
+    "Dapha khin",
+    "Dāphā-khiṃ",
+    "Lala khin",
+    "Lālākhĩ"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "पस्ता खिं",
+      "romanized": "pastā khin",
+      "meaning": "Name used when the dapha khin and naya khin play together"
+    }
+  ],
+  "summary": "The khin is a double-headed barrel drum played with the palms. As the lala khin it is the central drum of dapha devotional singing, and in Patan the dapha khin is especially prized.",
+  "description": "Khin is a family name for Newar double-headed drums whose two heads differ in size and are tuned with paste. The best known is the lala khin or dapha khin, a barrel drum struck with the palms that forms the rhythmic core of dapha bhajan ensembles, where it leads eight other percussion instruments. The khin is regarded as a complex instrument usually played by experienced musicians. Scholars note that each of the three old royal cities favours a different drum, and in Patan the dapha khin is appreciated above all. In Lalitpur the khin is heard in Kartik Nach at Patan Durbar Square and in major bhajan performances, and the Lubhoo Dhaa Khala of Lubhu plays it alongside the dha. Related drums include the yaaka khin, a soft-wood double-headed drum with cowhide heads hung from the neck and played by hand, and the naykhin of the Khadgi community.",
+  "history": "Dapha, with the khin at its centre, began in Malla court settings and was later taken up by farmers, who now form most of its practitioners. Early 18th-century royal patronage standardised sets of nine drums. In Lubhu the khin is still mostly taught to men.",
+  "culturalSignificance": "In Patan the dapha khin is the most esteemed drum, marking the city's musical identity much as the pashchima marks Bhaktapur.",
+  "religiousSignificance": "As the core of dapha devotional music, the khin accompanies hymns to deities beginning with the invocation of Nasa Dyah.",
+  "socialSignificance": "Because it is complex, the khin is usually left to experienced players, who also observe the monsoon rest from instruments most strictly.",
+  "traditions": [
+    "Central drum of dapha bhajan",
+    "Played in Kartik Nach, Patan",
+    "Played with the naykhin as pasta khin"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Lubhu (Lalitpur)",
+    "Bhaktapur",
+    "Kirtipur"
+  ],
+  "period": "Malla period to present",
+  "communities": [
+    "Newar people",
+    "Jyapu farmers (dapha groups)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "The dapha khin is appreciated above all other drums."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Bhaktapur is better known for the pashchima drum; the lala khin is central to its dapha groups."
+    }
+  ],
+  "practices": [
+    "Struck with the palms",
+    "Played only by experienced players",
+    "Not played during the monsoon rest period by strict practitioners"
+  ],
+  "process": [
+    {
+      "step": "Body",
+      "detail": "A barrel-shaped, double-headed drum whose two heads have different diameters."
+    },
+    {
+      "step": "Tuning",
+      "detail": "Heads are tuned with paste."
+    },
+    {
+      "step": "Playing",
+      "detail": "Both heads are struck with the palms of the hands."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "Kartik Nach",
+    "Gunla",
+    "Dapha bhajan sessions"
+  ],
+  "facts": [
+    "The lala khin leads the nine percussion instruments of a dapha ensemble.",
+    "In Patan, the dapha khin is the most appreciated drum.",
+    "The khin is played in Kartik Nach at Patan Durbar Square."
+  ],
+  "audiences": {
+    "child": "The khin is a barrel-shaped drum played with the hands. It keeps the beat when people sing old temple songs called dapha.",
+    "tourist": "Hear the khin at dapha bhajan sessions in rest-house shelters and at Kartik Nach in Patan Durbar Square in October–November.",
+    "advanced": "The generic term khin covers several drums (lala/dapha khin, yaaka khin, naykhin). Bernède (2016) notes city-specific preferences: pacimā in Bhaktapur, dāphā-khiṃ in Patan, dhimay acrobatics in Kathmandu."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "central drum of"
+    },
+    {
+      "id": "kartik-nach",
+      "relation": "played in"
+    },
+    {
+      "id": "naykhin",
+      "relation": "combined with as pasta khin"
+    },
+    {
+      "id": "pashchima",
+      "relation": "played alongside"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "especially prized in"
+    },
+    {
+      "id": "sithi-nakha",
+      "relation": "rested from around"
+    }
+  ],
+  "sources": [
+    "src-music-018",
+    "src-music-009",
+    "src-music-014",
+    "src-music-017",
+    "src-music-037",
+    "src-music-024",
+    "src-music-016"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "drum",
+    "palette": [
+      "#8b4513",
+      "#f0e0c0",
+      "#2f2f2f",
+      "#c0392b"
+    ],
+    "features": [
+      "Barrel-shaped double-headed drum",
+      "Two heads of different diameters",
+      "Heads tuned with paste",
+      "Struck with the palms"
+    ],
+    "caption": "Khin drum: artistic reconstruction based on documented descriptions"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which drum is appreciated above all in Patan?",
+      "options": [
+        "Dapha khin",
+        "Pashchima",
+        "Naykhin"
+      ],
+      "answer": 0,
+      "explain": "Scholars note that Patan particularly prizes the dapha khin."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

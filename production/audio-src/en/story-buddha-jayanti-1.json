@@ -1,0 +1,18 @@
+{
+ "id": "story-buddha-jayanti-1",
+ "hash": "2cb8270b31e9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7189,
+ "text": "The Buddha was born at Lumbini, which lies in present-day Nepal. Buddhists remember his birth on the full moon of Vaisakha.",
+ "seconds": 8.125,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

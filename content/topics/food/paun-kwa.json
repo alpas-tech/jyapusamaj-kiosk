@@ -1,0 +1,125 @@
+{
+  "id": "paun-kwa",
+  "category": "food",
+  "subcategory": "sour soup",
+  "title": {
+    "en": "Paun Kwa (hog plum sour soup)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Pau kwaa",
+    "Pauqua",
+    "Lapsi achar"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "paun kwa",
+      "meaning": "sour soup made with Himalayan hog plum (lapsi)"
+    },
+    {
+      "term": null,
+      "romanized": "amali",
+      "meaning": "hog plum (lapsi in Nepali)"
+    }
+  ],
+  "summary": "Paun kwa is a sweet-sour soup or relish made from the pulp of lapsi, the Nepalese hog plum. It is served late in a Newar feast to aid digestion.",
+  "description": "Paun kwa is made by boiling hog plums (lapsi, Choerospondias axillaris) and turning the pulp into a liquid with spices; sweeter, pickle-like versions with chilli and asafoetida are also made. The hog plum grows near Newar settlements and is widely used in Newar cooking. At a feast it is served in the leaf bowl after the main dishes, before yogurt, and is believed to help digestion.",
+  "history": null,
+  "culturalSignificance": "A regular course of Newar feasts.",
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": [
+    "Served late in a feast to aid digestion"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [],
+  "process": [
+    {
+      "step": "Boil",
+      "detail": "Hog plums are boiled until soft."
+    },
+    {
+      "step": "Pulp",
+      "detail": "The pulp is separated and thinned into a liquid."
+    },
+    {
+      "step": "Season",
+      "detail": "Spices are added; sweet-sour versions may include sugar, chilli and asafoetida."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Paun kwa is made from lapsi, the Nepalese hog plum.",
+    "It is served near the end of a feast to aid digestion."
+  ],
+  "audiences": {
+    "child": "Paun kwa is a sour-sweet soup made from a little fruit called lapsi. It comes near the end of a Newar feast to help your tummy.",
+    "tourist": "Look for lapsi pickles and paun kwa in Newar feast sets in Patan, Kathmandu and Bhaktapur.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newari-bhoj",
+      "relation": "served near the end of"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "optional accompaniment to"
+    }
+  ],
+  "sources": [
+    "src-food-017",
+    "src-food-001",
+    "src-food-005",
+    "src-food-038",
+    "src-food-009"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#B5651D",
+      "#E3A857",
+      "#6B8E3A",
+      "#7A3B1E"
+    ],
+    "features": [
+      "brownish sour soup in a leaf bowl",
+      "small hog plum fruits",
+      "spices on top"
+    ],
+    "caption": "Paun kwa, hog plum sour soup (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which fruit is paun kwa made from?",
+      "options": [
+        "Lapsi (hog plum)",
+        "Mango",
+        "Banana"
+      ],
+      "answer": 0,
+      "explain": "Paun kwa is made from the pulp of lapsi, the hog plum."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

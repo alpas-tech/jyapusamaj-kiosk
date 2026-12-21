@@ -1,0 +1,143 @@
+{
+  "id": "bhadgaule-topi",
+  "category": "clothing",
+  "subcategory": "headwear",
+  "title": {
+    "en": "Bhadgaule Topi (black Newa cap)",
+    "ne": "भादगाउँले टोपी",
+    "new": null
+  },
+  "altNames": [
+    "Bhadgaunle topi",
+    "Kalo topi",
+    "Black cap"
+  ],
+  "nepalBhasa": [],
+  "summary": "The Bhadgaule topi is a black cap named after Bhadgaon, the old name of Bhaktapur, where it is made. Worn by many Nepali men, it is especially associated with Newa men, who wear it with traditional dress at festivals.",
+  "description": "The Bhadgaule topi, also called kalo topi (black cap), is a black cap sewn from black silk cloth and muslin, sometimes with a small brass badge of crossed khukuri knives. Its shape is very close to the colourful Dhaka topi; the difference lies in fabric and colour. It is named after Bhadgaon, the old name of Bhaktapur, where milliners in Choche still sew it by hand. Historians cited on Wikipedia trace its use to the Malla era in the Kathmandu Valley. During the Panchayat era all Nepali men had to wear one to enter government offices, and in Kathmandu going bare-headed once signified mourning. After 1990 the requirement ended and the trade nearly collapsed, but by 2015 young Newa men were again wearing it with traditional dress at festivals.",
+  "history": "Said to date from the Malla era; it became nationally famous when King Tribhuvan and King Mahendra wore it. The Dhaka topi from Palpa entered the Kathmandu market about fifty years before 2015, and the end of the Panchayat system in 1990 removed the official requirement to wear the black cap.",
+  "culturalSignificance": "A must with traditional dress for many Newa men at festivals, and a symbol of reclaimed Newa and Nepali identity.",
+  "religiousSignificance": null,
+  "socialSignificance": "Once compulsory for men entering government offices; going bare-headed in Kathmandu was associated with mourning.",
+  "traditions": [
+    "Worn with tapālan and suruwā or daura suruwal at festivals and weddings"
+  ],
+  "geography": [
+    "Bhaktapur (Choche)",
+    "Kathmandu Valley"
+  ],
+  "period": "Malla era (according to historians cited on Wikipedia) to present",
+  "communities": [
+    "Newa men",
+    "Bhaktapur milliners"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Sewn by hand from black silk and muslin",
+    "Worn at festivals, weddings and formal events"
+  ],
+  "process": null,
+  "symbolism": [
+    "Newa and Nepali identity"
+  ],
+  "events": [],
+  "facts": [
+    "Bhadgaon is the old name of Bhaktapur, which gives the cap its name.",
+    "In 2015 one Bhaktapur milliner and six helpers sewed about 600 caps a week.",
+    "During the Panchayat era, men had to wear the cap to enter government offices such as Singha Durbar."
+  ],
+  "audiences": {
+    "child": "The Bhadgaule topi is a soft black cap. Newa men love to wear it at festivals with their traditional clothes.",
+    "tourist": "Black topis are sold in Bhaktapur and Kathmandu Valley markets. You will see them on Newa men at festivals and weddings.",
+    "advanced": "The claim of Malla-era origin rests on unnamed historians cited by Wikipedia; contemporary reporting (Kathmandu Post, 2015) documents its Panchayat-era compulsory use, post-1990 decline and identity-driven revival."
+  },
+  "timeline": [
+    {
+      "date": "1990",
+      "sortYear": 1990,
+      "label": "End of the Panchayat era ends the requirement to wear the cap in government offices",
+      "sources": [
+        "src-cloth-015"
+      ]
+    },
+    {
+      "date": "2015",
+      "sortYear": 2015,
+      "label": "Kathmandu Post reports young Newa men reviving the cap",
+      "sources": [
+        "src-cloth-015"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "jyapu-attire-male",
+      "relation": "worn with"
+    },
+    {
+      "id": "newar-people",
+      "relation": "associated with"
+    },
+    {
+      "id": "malla-period",
+      "relation": "said to date from"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "made in"
+    }
+  ],
+  "sources": [
+    "src-cloth-015",
+    "src-cloth-016",
+    "src-cloth-017"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ornament",
+    "palette": [
+      "#1c1a1a",
+      "#3a3a3a",
+      "#b08d3c"
+    ],
+    "features": [
+      "Black silk and muslin",
+      "Brimless cap, same shape as the Dhaka topi",
+      "Small brass crossed-khukuri badge"
+    ],
+    "caption": "Bhadgaule topi, the black cap of Bhaktapur. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Where does the Bhadgaule topi get its name?",
+      "options": [
+        "From Bhadgaon, the old name of Bhaktapur",
+        "From a king named Bhadra",
+        "From a mountain",
+        "From the colour of rice"
+      ],
+      "answer": 0,
+      "explain": "Bhadgaon is the old name of Bhaktapur, where the cap is made."
+    },
+    {
+      "q": "What colour is the Bhadgaule topi?",
+      "options": [
+        "Red",
+        "Black",
+        "Many colours",
+        "White"
+      ],
+      "answer": 1,
+      "explain": "It is the black cap, also called kalo topi."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

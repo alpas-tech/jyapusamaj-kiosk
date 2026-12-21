@@ -1,0 +1,18 @@
+{
+ "id": "story-halchowk-bhairab-dance-3",
+ "hash": "576a558367db",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7333,
+ "text": "As a reward, the Kumari gave the three gods the front place in her procession, ahead even of Ganesh.",
+ "seconds": 7.8,
+ "charsPerSec": 12.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

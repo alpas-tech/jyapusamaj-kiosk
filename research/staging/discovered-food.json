@@ -1,0 +1,597 @@
+[
+  {
+    "topic": "Samay Baji",
+    "proposedId": "samay-baji",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-002",
+      "src-food-005",
+      "src-food-024"
+    ]
+  },
+  {
+    "topic": "Wo / Bara",
+    "proposedId": "bara-wo",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-017",
+      "src-food-033",
+      "src-food-008"
+    ]
+  },
+  {
+    "topic": "Chatamari",
+    "proposedId": "chatamari",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-022",
+      "src-food-008",
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Yomari",
+    "proposedId": "yomari",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-003",
+      "src-food-006",
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Kwati",
+    "proposedId": "kwati",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-004",
+      "src-food-025",
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Choila",
+    "proposedId": "choila",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-007",
+      "src-food-016"
+    ]
+  },
+  {
+    "topic": "Haku Chhoila",
+    "proposedId": "haku-chhoila",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "choila",
+    "reason": "Haku chhoyala is the straw-roasted style of choila; covered fully inside the choila entity to avoid duplication.",
+    "sources": [
+      "src-food-007",
+      "src-food-016"
+    ]
+  },
+  {
+    "topic": "Aila",
+    "proposedId": "aila",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-011",
+      "src-food-010",
+      "src-food-035"
+    ]
+  },
+  {
+    "topic": "Thwon",
+    "proposedId": "thwon",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-013",
+      "src-food-012",
+      "src-food-031"
+    ]
+  },
+  {
+    "topic": "Lakhamari",
+    "proposedId": "lakhamari",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-015",
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Sapu Mhicha",
+    "proposedId": "sapu-mhicha",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-028",
+      "src-food-008",
+      "src-food-021"
+    ]
+  },
+  {
+    "topic": "Juju Dhau (Bhaktapur)",
+    "proposedId": "juju-dhau",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-014",
+      "src-food-034",
+      "src-food-037"
+    ]
+  },
+  {
+    "topic": "Newar feast (bhwey / bhoj) and serving order",
+    "proposedId": "newari-bhoj",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-012",
+      "src-food-038",
+      "src-food-009"
+    ]
+  },
+  {
+    "topic": "Lapte leaf plate",
+    "proposedId": "lapte-leaf-plate",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-009",
+      "src-food-036"
+    ]
+  },
+  {
+    "topic": "Baji (beaten rice)",
+    "proposedId": "beaten-rice-baji",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-029",
+      "src-food-030"
+    ]
+  },
+  {
+    "topic": "Takha",
+    "proposedId": "takha",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-018",
+      "src-food-001"
+    ]
+  },
+  {
+    "topic": "Sanyakhuna (spicy jellied fish/meat broth)",
+    "proposedId": "sanyakhuna",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "takha",
+    "reason": "Prepared from the same broth as takha; covered in the takha entity.",
+    "sources": [
+      "src-food-018",
+      "src-food-020"
+    ]
+  },
+  {
+    "topic": "Swan Puka",
+    "proposedId": "swan-puka",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-023",
+      "src-food-019"
+    ]
+  },
+  {
+    "topic": "Gwaramari",
+    "proposedId": "gwaramari",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-020",
+      "src-food-027"
+    ]
+  },
+  {
+    "topic": "Kachila",
+    "proposedId": "kachila",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-026",
+      "src-food-021"
+    ]
+  },
+  {
+    "topic": "Alu Tama / Chho / Chhon kwa",
+    "proposedId": "alu-tama",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-005",
+      "src-food-001",
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Ghya Chaku / Chaku (Ghya Chaku Sanhu)",
+    "proposedId": "ghya-chaku",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-003",
+      "src-food-017",
+      "src-food-033"
+    ]
+  },
+  {
+    "topic": "Dhau Baji (curd and beaten rice; Asar 15)",
+    "proposedId": "dhau-baji",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-014",
+      "src-food-017",
+      "src-food-029"
+    ]
+  },
+  {
+    "topic": "Paun Kwa (hog plum sour soup)",
+    "proposedId": "paun-kwa",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-food-017",
+      "src-food-005",
+      "src-food-038"
+    ]
+  },
+  {
+    "topic": "Sisapusa (fruit/vegetable slices ending a feast)",
+    "proposedId": "sisapusa",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "newari-bhoj",
+    "reason": "Only described as the closing course of the feast; covered there.",
+    "sources": [
+      "src-food-012",
+      "src-food-038"
+    ]
+  },
+  {
+    "topic": "Anti (liquor-serving vessel)",
+    "proposedId": "anti-vessel",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "newari-bhoj",
+    "reason": "Mentioned only as the serving vessel for aila/thwon; covered in newari-bhoj and aila. Could become a craft/object entity with dedicated sources.",
+    "sources": [
+      "src-food-012",
+      "src-food-038"
+    ]
+  },
+  {
+    "topic": "Sanacha (fermented taro-stem pickle eaten at Indra Jatra)",
+    "proposedId": "sanacha",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "samay-baji",
+    "reason": "Single academic source; mentioned in samay-baji practices.",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Halimali (roasted maize/soybean/pea mix for Chatha, Sakimana Punhi, Bahra)",
+    "proposedId": "halimali",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only one source (Joshi 2022) found; needs corroboration before a standalone entity.",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Hisakimana (boiled taro and sweet potato, Sakimana Punhi)",
+    "proposedId": "hisakimana",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022).",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Khaeequati / Ghemoquati (bitter soup of Nepal New Year, 1 Baisakh)",
+    "proposedId": "khae-kwati",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022); names inconsistent within the source.",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Sakhati (spiced jaggery water distributed in April)",
+    "proposedId": "sakhati",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022).",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Mayebuja / Khichari on 1 Magh",
+    "proposedId": "mayebuja",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022).",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Jugaquati (Jugachahre soup)",
+    "proposedId": "juga-kwati",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022).",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Imuquati / post-delivery foods (Puwakhuna, Khichavwath quati)",
+    "proposedId": "newar-postpartum-foods",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source; life-cycle food topic worth future research with medical-claim caution.",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Achhetamari (Swasthani Purnima sweet)",
+    "proposedId": "achhetamari",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022).",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Chakusala / Taula (sesame-molasses balls)",
+    "proposedId": "chakusala",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "ghya-chaku",
+    "reason": "Mentioned within ghya-chaku; single source.",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Senla (liver dish)",
+    "proposedId": "senla",
+    "category": "food",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Only one popular article found; not researched further.",
+    "sources": [
+      "src-food-008"
+    ]
+  },
+  {
+    "topic": "Bhuttan (stir-fried buffalo offal)",
+    "proposedId": "bhuttan",
+    "category": "food",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned in Onlinekhabar and Honacha review; not developed for lack of time.",
+    "sources": [
+      "src-food-008",
+      "src-food-021"
+    ]
+  },
+  {
+    "topic": "Nhyapu, Mye, Bosyanndra and other buffalo offal dishes",
+    "proposedId": "newar-buffalo-dishes",
+    "category": "food",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Listed in a single list article (Annapurna Express); could become a \"whole buffalo\" overview entity.",
+    "sources": [
+      "src-food-019"
+    ]
+  },
+  {
+    "topic": "Bulla / Ka kwa (rice-beer dregs soup)",
+    "proposedId": "bulla",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only in the Wikipedia overview, flagged as needing citations.",
+    "sources": [
+      "src-food-001"
+    ]
+  },
+  {
+    "topic": "Kunyā (smoked fish) and sanya (dried fish)",
+    "proposedId": "newar-dried-fish",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only passing mentions.",
+    "sources": [
+      "src-food-001",
+      "src-food-018"
+    ]
+  },
+  {
+    "topic": "Sagan (auspicious offering of egg, fish, meat, bara, aila, dhau)",
+    "proposedId": "sagan-ceremony",
+    "category": "rituals",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "A ritual rather than a dish; belongs to the rituals domain. Sources seen only in search results and the Dhau article.",
+    "sources": [
+      "src-food-037"
+    ]
+  },
+  {
+    "topic": "Mha Puja food offerings (Dhalemu salad)",
+    "proposedId": "mha-puja-foods",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single source (Joshi 2022); festival owned by festivals domain.",
+    "sources": [
+      "src-food-017"
+    ]
+  },
+  {
+    "topic": "Chhinnapatta Maiju folktale linked to yomari shape",
+    "proposedId": "chhinnapatta-maiju",
+    "category": "folklore",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Single popular source (Onlinekhabar); folklore domain may wish to research.",
+    "sources": [
+      "src-food-032"
+    ]
+  },
+  {
+    "topic": "Thecho Jatra guthi feast (Punhi Guthi)",
+    "proposedId": "thecho-jatra",
+    "category": "festivals",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Mentioned in Kathmandu Post takha article; festival not researched by food domain and its locality was not stated in the source.",
+    "sources": [
+      "src-food-018"
+    ]
+  },
+  {
+    "topic": "Kija Puja use of yomari among Lalitpur Jyapus",
+    "proposedId": "kija-puja-yomari",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Seen only in a search-result snippet from an unidentified page; not verified.",
+    "sources": []
+  },
+  {
+    "topic": "Jyapu Museum Fiesta food showcase (Patan)",
+    "proposedId": "jyapu-museum-fiesta",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Seen only in a search snippet (Nepali Times \"My City\") without a date; page not opened.",
+    "sources": []
+  },
+  {
+    "topic": "Per Löwdin, Food, Ritual and Society among the Newars (1985)",
+    "proposedId": "lowdin-food-ritual-society",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Key academic monograph; not available online, so not consulted directly.",
+    "sources": []
+  },
+  {
+    "topic": "Magar et al. 2023, Traditional cereal-based dishes of the Newari community (EUREKA: Life Sciences)",
+    "proposedId": "magar-2023-cereal-dishes",
+    "category": "food",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only the catalogue abstract was found; full text not accessed.",
+    "sources": []
+  },
+  {
+    "topic": "Sel roti",
+    "proposedId": "sel-roti",
+    "category": "food",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Pan-Nepali Hindu festival bread; sources do not tie it specifically to Newar tradition.",
+    "sources": [
+      "src-food-033"
+    ]
+  },
+  {
+    "topic": "Rajkarnikar (Newar confectioner clan) and Samyak Mahadan sweets",
+    "proposedId": "rajkarnikar-confectioners",
+    "category": "community-institutions",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Wikipedia article thinly sourced; mention of 1970s sweets kept in samay-baji history only. Community/history domain could research.",
+    "sources": [
+      "src-food-002"
+    ]
+  }
+]

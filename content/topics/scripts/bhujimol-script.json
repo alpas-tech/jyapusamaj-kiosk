@@ -1,0 +1,136 @@
+{
+  "id": "bhujimol-script",
+  "category": "scripts",
+  "subcategory": "Nepalese scripts",
+  "title": {
+    "en": "Bhujimol script",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bhujinmol",
+    "Housefly-headed script"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "bhujin / bhojini",
+      "meaning": "housefly"
+    },
+    {
+      "term": null,
+      "romanized": "mol",
+      "meaning": "head"
+    }
+  ],
+  "summary": "Bhujimol, the \"housefly-headed\" script, is described as the most ancient form of Nepal script. Its head-marks look like a fly's wing, and its earliest dated inscription, at Taumadhi in Bhaktapur, is from 1005 CE.",
+  "description": "Bhujimol takes its name from Nepal Bhasa words for housefly (bhujin or bhojini) and head (mol): instead of a straight line across the top of each letter, it has a curved head-mark that resembles a fly's forewing. It is regarded as the most ancient form of the Nepal scripts and was used for Nepal Bhasa and Sanskrit. The earliest securely dated example is King Nirbhayadeva's inscription at Taumadhi, Bhaktapur, from 1005 CE. Important early texts written in it include the medical manual Haramekhala (1374), the law book Manava Nyayashastra (1380) and the chronicle Gopalaraja Vamshavali (1389). A brick found at Chabahil in 2003 carries a Bhujimol inscription interpreted as naming Charumati, said to be a daughter of the emperor Ashoka; a date as early as the 3rd century BCE has been suggested for it, but this dating is tentative and not established.",
+  "history": "Earliest dated inscription 1005 CE (Taumadhi, Bhaktapur); manuscripts of 1374, 1380, 1389 and 1407; a 16th-century book of charms. The Chabahil brick (found 2003) has a disputed early date.",
+  "culturalSignificance": null,
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Chabahil (Kathmandu)"
+  ],
+  "period": "Dated examples from 1005 CE",
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Bhujimol means \"housefly-headed\".",
+    "Its earliest dated inscription is from 1005 CE, at Taumadhi in Bhaktapur.",
+    "The 14th-century chronicle Gopalaraja Vamshavali was written in Bhujimol."
+  ],
+  "audiences": {
+    "child": "Bhujimol is called the \"housefly-headed\" alphabet because the tops of its letters look like a fly's wing!",
+    "tourist": "Bhujimol is mostly seen in museum manuscripts and old inscriptions rather than on modern signs.",
+    "advanced": "The proposed 3rd-century BCE date for the Chabahil brick is tentative; the 1005 CE Taumadhi inscription is the earliest securely dated Bhujimol record cited."
+  },
+  "timeline": [
+    {
+      "date": "1005 CE",
+      "sortYear": 1005,
+      "label": "King Nirbhayadeva's inscription at Taumadhi, Bhaktapur",
+      "sources": [
+        "src-lang-005"
+      ]
+    },
+    {
+      "date": "1389",
+      "sortYear": 1389,
+      "label": "Gopalaraja Vamshavali written in Bhujimol",
+      "sources": [
+        "src-lang-005",
+        "src-lang-007"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "prachalit-script",
+      "relation": "sister script of"
+    },
+    {
+      "id": "ranjana-script",
+      "relation": "sister script of"
+    },
+    {
+      "id": "newar-literature",
+      "relation": "early books written in"
+    },
+    {
+      "id": "nepal-bhasa",
+      "relation": "used to write"
+    }
+  ],
+  "sources": [
+    "src-lang-005",
+    "src-lang-007"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "script",
+    "palette": [
+      "#4a3728",
+      "#f1e4c8",
+      "#7f5539",
+      "#1c1c1c"
+    ],
+    "features": [
+      "curved fly-wing head-marks on each letter",
+      "stone inscription surface",
+      "palm-leaf chronicle page"
+    ],
+    "caption": "Artistic reconstruction of Bhujimol letters with their fly-wing heads."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Why is Bhujimol called \"housefly-headed\"?",
+      "options": [
+        "It was written with fly wings",
+        "Its head-marks look like a fly's wing",
+        "It was invented by a man named Bhuji",
+        "It is very small"
+      ],
+      "answer": 1,
+      "explain": "The curved head-mark of each letter resembles a housefly's forewing."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

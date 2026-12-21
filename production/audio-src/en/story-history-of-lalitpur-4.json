@@ -1,0 +1,18 @@
+{
+ "id": "story-history-of-lalitpur-4",
+ "hash": "14d3fd0cf36c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7414,
+ "text": "In the eighteenth century, powerful noble families called the Pradhans controlled the throne and often replaced kings, weakening the kingdom.",
+ "seconds": 10.15,
+ "charsPerSec": 13.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

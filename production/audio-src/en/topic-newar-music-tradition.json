@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-music-tradition",
+ "hash": "d810ceadbce9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7531,
+ "text": "Newar music tradition. Newar music is the traditional music of the Newars of the Kathmandu Valley, rooted in Hindu and Buddhist classical music and local folk song. Drums and wind instruments dominate, and music is woven into rituals, festivals, seasons and the god of music, Nasa Dyah. Music marks the Newar year, accompanies almost every festival and life-cycle ritual, and expresses neighbourhood and community identity.",
+ "seconds": 27.95,
+ "charsPerSec": 15.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

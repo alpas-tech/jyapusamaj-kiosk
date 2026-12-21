@@ -1,0 +1,17 @@
+{
+ "id": "story-guthi-system-3",
+ "hash": "b23b50af9393",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7436,
+ "text": "कुनै सदस्यको मृत्यु हुँदा अरू गुठियारहरू आएर परिवारलाई दाहसंस्कार र त्यसपछिका कर्महरू मिलाउन सघाउँथे। मृत्यु संस्कारका गुठीहरू हरेक नेवार जातमा पाइन्छन्।",
+ "seconds": 13.12,
+ "charsPerSec": 11.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

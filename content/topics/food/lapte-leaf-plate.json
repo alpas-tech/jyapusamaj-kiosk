@@ -1,0 +1,128 @@
+{
+  "id": "lapte-leaf-plate",
+  "category": "food",
+  "subcategory": "serving ware",
+  "title": {
+    "en": "Lapte (leaf plate)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Lapti",
+    "Tapari",
+    "Leaf plate"
+  ],
+  "nepalBhasa": [],
+  "summary": "Lapte is the leaf plate on which a Newar feast is served, made by stitching together leaves of the sal tree. It gives the traditional feast its name, lapte bhwey, and is a plastic-free, compostable tableware.",
+  "description": "A lapte is a plate made by stitching sal leaves (Shorea robusta) together; smaller leaf bowls hold liquid dishes. At a Newar feast each guest receives a lapte with food placed on it in a set order, and the feast itself is sometimes called lapte bhwey. Across Nepal, sal-leaf plates and bowls (tapari and duna in Nepali) are used at fairs, festivals and religious ceremonies. Women traditionally gather green leaves and stitch them by hand, though moulding machines are now used by some producer groups. With planned bans on single-use plastics, leaf plates are being promoted as an eco-friendly alternative.",
+  "history": null,
+  "culturalSignificance": "The lapte is so central to the feast that the meal is named after it (lapte bhwey).",
+  "religiousSignificance": "During Mataya, haku chhoyala is offered to the deceased on a large plate of sal leaves (Langscape).",
+  "socialSignificance": "Leaf plates are being revived as plastic-free tableware; making them provides income for rural women's groups.",
+  "traditions": [
+    "Used for feasts, festivals and offerings"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Nepal"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Across Nepal"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Hand-stitched sal leaves",
+    "Leaf bowls for liquids"
+  ],
+  "process": [
+    {
+      "step": "Gather leaves",
+      "detail": "Green sal leaves are picked, best between March and April, and dried for about a day."
+    },
+    {
+      "step": "Stitch",
+      "detail": "The leaves are stitched together into a round plate or a bowl."
+    },
+    {
+      "step": "Use",
+      "detail": "At a feast, food is placed on the plate in a set order."
+    }
+  ],
+  "symbolism": [
+    "Sustainability: no plastic, no excess"
+  ],
+  "events": [
+    "mataya"
+  ],
+  "facts": [
+    "Lapte are made from sal leaves stitched together.",
+    "The Newar feast is sometimes called lapte bhwey after the leaf plate."
+  ],
+  "audiences": {
+    "child": "A lapte is a plate made of big green leaves sewn together. After the feast it can go back to the earth, with no plastic at all!",
+    "tourist": "Some Newar restaurants still serve feast sets on leaf plates; you can also see them at festivals and religious ceremonies.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newari-bhoj",
+      "relation": "used to serve"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "used to serve"
+    },
+    {
+      "id": "mataya",
+      "relation": "used for offerings during"
+    }
+  ],
+  "sources": [
+    "src-food-009",
+    "src-food-036",
+    "src-food-012",
+    "src-food-038",
+    "src-food-039",
+    "src-food-007"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#5E8C31",
+      "#3E6B2F",
+      "#A3B86C",
+      "#8A6A3A"
+    ],
+    "features": [
+      "round plate of overlapping sal leaves",
+      "leaves joined by small stitches",
+      "small leaf bowl beside it"
+    ],
+    "caption": "Lapte, a stitched sal-leaf plate (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What are lapte made from?",
+      "options": [
+        "Clay",
+        "Stitched sal leaves",
+        "Brass"
+      ],
+      "answer": 1,
+      "explain": "A lapte is made by stitching sal leaves together."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

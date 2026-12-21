@@ -1,0 +1,15 @@
+{
+  "id": "cultural-preservation",
+  "order": 19,
+  "title": {
+    "en": "Cultural Preservation",
+    "ne": "सांस्कृतिक संरक्षण",
+    "new": null
+  },
+  "blurb": "Efforts to protect and revive Newa heritage.",
+  "icon": "wood-craft",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

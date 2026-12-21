@@ -1,0 +1,51 @@
+{
+  "id": "story-kumbheshwar-shiva",
+  "entityId": "kumbheshwar-shiva",
+  "title": "The lake that flows to Patan",
+  "category": "spirituality",
+  "status": "published",
+  "palette": [
+    "#8B3A1E",
+    "#D4AF37",
+    "#2E5E4E",
+    "#C8102E"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Patan’s oldest temple",
+      "narration": "Around 1392, King Jayasthiti Malla founded a temple to Shiva as Kumbheshwar in Patan. Later it grew to five roofs.",
+      "spoken": "Around 1392, King Jayasthiti Malla founded a temple to Shiva as Kumbheshwar in Patan. Later it grew to five roofs.",
+      "visual": "pagoda-temple",
+      "audioId": "story-kumbheshwar-shiva-1",
+      "hash": "c8a685412638"
+    },
+    {
+      "n": 2,
+      "heading": "A hidden spring",
+      "narration": "People believe the temple pond is fed by Gosainkunda, a holy lake far away in the mountains. So bathing here is like making that long pilgrimage.",
+      "spoken": "People believe the temple pond is fed by Gosainkunda, a holy lake far away in the mountains. So bathing here is like making that long pilgrimage.",
+      "visual": "water-spout",
+      "audioId": "story-kumbheshwar-shiva-2",
+      "hash": "a0a1813b76f1"
+    },
+    {
+      "n": 3,
+      "heading": "Gold in the water",
+      "narration": "On the eve of the full moon of Janai Purnima, a golden linga is carried out and placed on a pedestal in the middle of the pond.",
+      "spoken": "On the eve of the full moon of Janai Purnima, a golden linga is carried out and placed on a pedestal in the middle of the pond.",
+      "visual": "deity-shrine",
+      "audioId": "story-kumbheshwar-shiva-3",
+      "hash": "699b0f38caac"
+    },
+    {
+      "n": 4,
+      "heading": "Threads and drums",
+      "narration": "Next day crowds bathe, tie sacred threads, and watch jhankri shamans dance to their drums. Newar families go home to eat kwati, a soup of sprouted beans.",
+      "spoken": "Next day crowds bathe, tie sacred threads, and watch jhankri shamans dance to their drums. Newar families go home to eat kwati, a soup of sprouted beans.",
+      "visual": "dancers",
+      "audioId": "story-kumbheshwar-shiva-4",
+      "hash": "ce52c1bdc800"
+    }
+  ]
+}

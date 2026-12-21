@@ -1,0 +1,204 @@
+{
+  "id": "jyapu-attire-male",
+  "category": "clothing",
+  "subcategory": "men's ensemble",
+  "title": {
+    "en": "Newa men's traditional attire: tapālan and suruwā",
+    "ne": null,
+    "new": "तपालं"
+  },
+  "altNames": [
+    "Tapalan suruwal",
+    "Tapālan and suruwā",
+    "Newar men's dress"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "तपालं",
+      "romanized": "tapālan",
+      "meaning": "long shirt, the basic men's garment"
+    },
+    {
+      "term": "सुरुवा:",
+      "romanized": "suruwā",
+      "meaning": "tight-fitting trousers"
+    },
+    {
+      "term": "सँय कयता",
+      "romanized": "sayn kaytā",
+      "meaning": "baggy raw-silk trousers gathered at the knee, worn mostly by merchants and courtiers until the 1930s"
+    }
+  ],
+  "summary": "Newa men's traditional dress is a long shirt called tapālan with tight trousers called suruwā, often with a waistcoat or coat and a cap. It is worn by Jyapu and other Newa men for festivals, parades and weddings.",
+  "description": "The common traditional costume of Newa men consists of a long shirt called tapālan and tight-fitting trousers called suruwā; a waistcoat and coat may be worn over the shirt, and a cap completes the outfit. Many older men still wear it every day, but it is now mostly seen on special occasions such as official functions, festivals, wedding processions and the Nepal Sambat New Year parade, where men in tapālan walk beside women in haku patasi. The black Bhadgaule topi is the cap most associated with Newa men at festivals. Among the Jyapu of the Kathmandu Valley, a 2010 magazine feature records caps in three colours, red, yellow and green, worn at many festivals, especially Ghode Jatra in Kathmandu, to tell neighbourhood groups apart in a crowd. The sources available describe men's dress for the Newa community as a whole; no source consulted described a distinct Jyapu-only men's costume in Lalitpur.",
+  "history": "An early 18th-century account by the Jesuit traveller Ippolito Desideri describes ordinary Newars wearing a knee-length woollen or cotton jacket, long trousers, slippers and a red cap. A richer baggy silk trouser, sayn kaytā, worn with a long tie-fastened shirt and a cotton cummerbund, was mainly worn by merchants and courtiers until the 1930s.",
+  "culturalSignificance": "Wearing tapālan and suruwā at festivals and parades is a visible statement of Newa identity.",
+  "religiousSignificance": null,
+  "socialSignificance": "Cap colours among Kathmandu Jyapus marked neighbourhood groups; historic garments such as sayn kaytā marked merchant and courtier classes.",
+  "traditions": [
+    "Nepal Sambat New Year parade",
+    "Wedding processions",
+    "Festivals and official functions",
+    "Ghode Jatra (coloured Jyapu caps, Kathmandu)"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu",
+    "Lalitpur (Patan)"
+  ],
+  "period": "Documented from the early 18th century to the present",
+  "communities": [
+    "Newa men",
+    "Jyapu (Maharjan) community"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu (Jyapu neighbourhoods)",
+      "note": "Red caps for those who worship Kankeshori, yellow for those who worship Bhadra Kali and green for people from the Wotu area, worn mainly at Ghode Jatra (ECS Nepal, 2010)."
+    }
+  ],
+  "practices": [
+    "Long shirt worn over tight trousers",
+    "Waistcoat or coat worn over the shirt",
+    "Black cap worn at festivals"
+  ],
+  "process": [
+    {
+      "step": "Trousers",
+      "detail": "Put on the suruwā, tight-fitting trousers."
+    },
+    {
+      "step": "Long shirt",
+      "detail": "Put on the tapālan, a long shirt fastened with cloth ties."
+    },
+    {
+      "step": "Waistcoat or coat",
+      "detail": "A waistcoat and, if wished, a coat are worn over the shirt."
+    },
+    {
+      "step": "Cap",
+      "detail": "Finish with a cap, usually the black Bhadgaule topi for festivals."
+    }
+  ],
+  "symbolism": [
+    "Newa identity",
+    "Neighbourhood identity through cap colour (Kathmandu Jyapus)"
+  ],
+  "events": [
+    "nepal-sambat-new-year",
+    "ghode-jatra",
+    "newar-wedding"
+  ],
+  "facts": [
+    "In 1721 Ippolito Desideri described Newar men wearing a red cap, a knee-length jacket and long trousers.",
+    "Kathmandu Jyapus wear red, yellow or green caps at Ghode Jatra to identify their neighbourhood groups."
+  ],
+  "audiences": {
+    "child": "Newa men dress up in a long shirt called tapālan, tight trousers called suruwā and a cap. Some Jyapu groups wear caps in red, yellow or green so friends can find each other in big crowds.",
+    "tourist": "See men in tapālan and suruwā at the Nepal Sambat New Year parade, held on Mha Puja during Tihar, and in Newa wedding processions. Look for the black Bhadgaule topi.",
+    "advanced": "Wikipedia's tapālan description partly relies on a self-published citation; the garment names are consistent across sources, but detailed Jyapu-specific men's dress in Lalitpur remains undocumented in the sources consulted."
+  },
+  "timeline": [
+    {
+      "date": "1721 CE",
+      "sortYear": 1721,
+      "label": "Ippolito Desideri describes the dress of ordinary Newars",
+      "sources": [
+        "src-cloth-001"
+      ]
+    },
+    {
+      "date": "1930s",
+      "sortYear": 1935,
+      "label": "Silk sayn kaytā trousers fall out of use among merchants and courtiers",
+      "sources": [
+        "src-cloth-001"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "bhadgaule-topi",
+      "relation": "worn with"
+    },
+    {
+      "id": "jyapu-attire-female",
+      "relation": "counterpart of"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "worn by"
+    },
+    {
+      "id": "newar-people",
+      "relation": "traditional dress of"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "relation": "worn during"
+    },
+    {
+      "id": "ghode-jatra",
+      "relation": "coloured caps worn at"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "worn during"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-014",
+    "src-cloth-015"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "garment-male",
+    "palette": [
+      "#f2efe6",
+      "#1c1a1a",
+      "#6b5a45",
+      "#b3202a"
+    ],
+    "features": [
+      "Long tie-fastened shirt (tapālan)",
+      "Tight trousers (suruwā)",
+      "Waistcoat over the shirt",
+      "Black brimless cap"
+    ],
+    "caption": "Newa men's festival dress of tapālan, suruwā, waistcoat and cap. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is the tapālan?",
+      "options": [
+        "A cap",
+        "A long shirt",
+        "A drum",
+        "A shawl"
+      ],
+      "answer": 1,
+      "explain": "Tapālan is the long shirt of Newa men, worn with tight suruwā trousers."
+    },
+    {
+      "q": "Why did Kathmandu Jyapus wear red, yellow and green caps?",
+      "options": [
+        "To show their age",
+        "To tell neighbourhood groups apart in crowds",
+        "To mark the seasons",
+        "For school uniforms"
+      ],
+      "answer": 1,
+      "explain": "The colours identified neighbourhood groups at festivals such as Ghode Jatra."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-monsoon-music-rest",
+ "hash": "ed1057f0f5a9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7876,
+ "text": "Monsoon rest from instruments. For about seven weeks from Sithi Nakha to Gathamuga, Newar musicians traditionally put away their instruments because Nasa Dyah, the god of music, is believed to rest. The period coincides with rice planting. Shows how Newar music follows the agricultural and ritual calendar.",
+ "seconds": 20.775,
+ "charsPerSec": 14.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

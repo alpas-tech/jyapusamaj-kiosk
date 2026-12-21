@@ -1,0 +1,18 @@
+{
+ "id": "story-kumha-pyakhan-2",
+ "hash": "72f3d09ea2c3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7068,
+ "text": "Every day he worshipped Nasadyah, the god of dance. He could not eat onions or chicken, sleep away from home or leave the valley.",
+ "seconds": 9.5,
+ "charsPerSec": 13.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

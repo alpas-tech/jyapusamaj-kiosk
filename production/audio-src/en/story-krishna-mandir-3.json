@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "47c7f7b9a63f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7665,
+ "text": "Carvers filled the beams with scenes from two great epics, the Mahabharata and the Ramayana. Facing the temple, Garuda kneels on a column.",
+ "seconds": 10.75,
+ "charsPerSec": 12.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

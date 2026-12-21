@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-new-year-3",
+ "hash": "900e6ad84b3b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7134,
+ "text": "Each year the New Year falls during Swanti. In the evening, families sit before their mandalas for Mha Puja, the worship of the self.",
+ "seconds": 9.25,
+ "charsPerSec": 14.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

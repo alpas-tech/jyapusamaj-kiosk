@@ -1,0 +1,18 @@
+{
+ "id": "story-rato-machhindranath-legend-4",
+ "hash": "aca7523b0114",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7568,
+ "text": "When Machhindranath arrived, Gorakhnath stood up to honour his teacher. The serpents slipped free, and rain poured down on the valley once more.",
+ "seconds": 9.75,
+ "charsPerSec": 14.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

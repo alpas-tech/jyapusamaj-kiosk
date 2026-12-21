@@ -1,0 +1,60 @@
+{
+  "id": "story-haku-patasi",
+  "entityId": "haku-patasi",
+  "title": "From kafal bark to black sari",
+  "category": "clothing",
+  "status": "published",
+  "palette": [
+    "#1c1a1a",
+    "#b3202a",
+    "#e07b24",
+    "#f2efe6"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Yarn from the market",
+      "narration": "In the farming villages of Lalitpur, families bought white cotton yarn that had already been dyed blue. It was the first step towards a black sari.",
+      "spoken": "In the farming villages of Lalitpur, families bought white cotton yarn that had already been dyed blue. It was the first step towards a black sari.",
+      "visual": "textile",
+      "audioId": "story-haku-patasi-1",
+      "hash": "e93a75d75a84"
+    },
+    {
+      "n": 2,
+      "heading": "A pot of bark",
+      "narration": "At home, bark from the kafal tree was boiled with water in a copper pot called a phosi. Slowly the water turned a deep black.",
+      "spoken": "At home, bark from the kafal tree was boiled with water in a copper pot called a phosi. Slowly the water turned a deep black.",
+      "visual": "textile",
+      "audioId": "story-haku-patasi-2",
+      "hash": "f04c2152b99a"
+    },
+    {
+      "n": 3,
+      "heading": "Pounding the colour in",
+      "narration": "The threads were soaked in the dye, squeezed and pounded with wooden hammers. This was done three or four times, and then the yarn was dried.",
+      "spoken": "The threads were soaked in the dye, squeezed and pounded with wooden hammers. This was done three or four times, and then the yarn was dried.",
+      "visual": "textile",
+      "audioId": "story-haku-patasi-3",
+      "hash": "5c494f091292"
+    },
+    {
+      "n": 4,
+      "heading": "At the loom",
+      "narration": "In their spare hours, Jyapu men and women wove the black cloth on hand looms, adding a red border, often with an orange stripe.",
+      "spoken": "In their spare hours, Jyapu men and women wove the black cloth on hand looms, adding a red border, often with an orange stripe.",
+      "visual": "textile",
+      "audioId": "story-haku-patasi-4",
+      "hash": "cdeddc24e0c1"
+    },
+    {
+      "n": 5,
+      "heading": "Ready for the fields and festivals",
+      "narration": "The finished patasi was pleated and worn just below the knee, leaving the legs free for work. Today it shines at festivals like the Nepal Sambat new year.",
+      "spoken": "The finished patasi was pleated and worn just below the knee, leaving the legs free for work. Today it shines at festivals like the Nepal Sambat new year.",
+      "visual": "garment-female",
+      "audioId": "story-haku-patasi-5",
+      "hash": "9ba4b67f73c6"
+    }
+  ]
+}

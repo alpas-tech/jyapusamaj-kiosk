@@ -1,0 +1,164 @@
+{
+  "id": "mwali",
+  "category": "instruments",
+  "subcategory": "reed wind instrument",
+  "title": {
+    "en": "Mwali (Muhali)",
+    "ne": "मुहाल",
+    "new": null
+  },
+  "altNames": [
+    "Muhali",
+    "Muhaali",
+    "Myali",
+    "Mohali"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "कोकिल मुहाली",
+      "romanized": "Kokil Muhaali",
+      "meaning": "Curved muhali named after the cuckoo for its sweet sound"
+    },
+    {
+      "term": "भमरा मुहाल",
+      "romanized": "Bhamara muhali",
+      "meaning": "Straight muhali with seven holes"
+    },
+    {
+      "term": "रोशमुहाली",
+      "romanized": "Rosh muhaali",
+      "meaning": "Straight muhali with eight holes"
+    }
+  ],
+  "summary": "The mwali or muhali is a reed wind instrument with a metal bell, associated in the Kathmandu Valley with the Kapali (Jogi) musicians, who play it at Newar festivals and in worship.",
+  "description": "Wikipedia groups the muhali among Nepal's reed instruments in two styles: straight-tubed kinds resembling the Indian shehnai (Bhamara muhali with seven holes, Gujarati and Rosh muhali with eight) and curved kinds resembling the Nepali sahanai (Kokil and Puja muhali with eight holes). The Music Museum of Nepal describes its Kokil Muhaali, one of seven muhali belonging to the Kapali caste, as a thin bent instrument about 45 cm long, made of satisal wood carved in two halves joined lengthwise, with eight finger holes, a reed in the mouthpiece and a metal bell; it accompanies Newari folk singing. Wikipedia's article on the Kapali caste says a Kapali is called to play the instrument at Newar festivals to perform worship and, it is believed, call the deity into the image, though it describes the instrument as flute-like.",
+  "history": null,
+  "culturalSignificance": "A melodic voice in Newar processions and folk singing, played by a hereditary musician caste.",
+  "religiousSignificance": "Kapali players are called to play it during pujas at Newar festivals, where its sound is believed to invite the deity into the image (Wikipedia, Kapali).",
+  "socialSignificance": "Its playing is a hereditary role of the Kapali (Darshandhari) caste.",
+  "traditions": [
+    "Played by Kapali musicians at festivals and pujas",
+    "Accompanies Newari folk singing",
+    "Plays with drums such as the dholak"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Kapali (Darshandhari) musicians"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Instrument type (sources differ)",
+      "note": "The Music Museum of Nepal and Wikipedia's instrument list describe a reed instrument with a metal bell; Wikipedia's Kapali article calls the \"Myali\" flute-like."
+    }
+  ],
+  "practices": [
+    "Played with a reed mouthpiece"
+  ],
+  "process": [
+    {
+      "step": "Body",
+      "detail": "Satisal wood is carved in two halves and joined lengthwise (Kokil Muhaali, Music Museum of Nepal)."
+    },
+    {
+      "step": "Holes",
+      "detail": "Eight finger holes are made along the body."
+    },
+    {
+      "step": "Bell and reed",
+      "detail": "A metal bell is fitted at the end and a reed at the mouthpiece."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "The Kokil Muhaali is named after the cuckoo for its sweet sound.",
+    "Muhali come in straight and curved styles.",
+    "The instrument is played by Kapali musicians at Newar festivals."
+  ],
+  "audiences": {
+    "child": "The mwali is a wooden pipe with a shiny metal bell at the end. When Kapali musicians blow into its reed, it sings like a cuckoo bird.",
+    "tourist": "Listen for its piercing reed sound in festival processions; examples are displayed at the Music Museum of Nepal.",
+    "advanced": "Spellings (mwali, muhali, myali) and classification vary between sources; detailed organological study of the Newar instrument was not available from sources opened for this entry."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newar-music-tradition",
+      "relation": "part of"
+    },
+    {
+      "id": "ponga",
+      "relation": "fellow Newar wind instrument"
+    },
+    {
+      "id": "bansuri",
+      "relation": "fellow Newar wind instrument"
+    },
+    {
+      "id": "newar-caste-structure",
+      "relation": "played by the Kapali caste"
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "relation": "accompanies folk singing"
+    }
+  ],
+  "sources": [
+    "src-gapb-035",
+    "src-gapb-036",
+    "src-gapb-037"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "wind-instrument",
+    "palette": [
+      "#8d6e63",
+      "#d4a017",
+      "#5d4037",
+      "#f5f5f5"
+    ],
+    "features": [
+      "Thin curved wooden body",
+      "Metal bell at the end",
+      "Eight finger holes",
+      "Reed mouthpiece"
+    ],
+    "caption": "Artistic reconstruction of a Kokil Muhaali"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which community traditionally plays the mwali?",
+      "options": [
+        "Kapali",
+        "Chitrakar",
+        "Manandhar",
+        "Shakya"
+      ],
+      "answer": 0,
+      "explain": "The muhali is associated with Kapali musicians."
+    },
+    {
+      "q": "What is the Kokil Muhaali named after?",
+      "options": [
+        "A river",
+        "The cuckoo bird",
+        "A king",
+        "A temple"
+      ],
+      "answer": 1,
+      "explain": "Its sweet sound is compared to the song of the cuckoo."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

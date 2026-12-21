@@ -1,0 +1,406 @@
+[
+  {
+    "entityId": "macha-janko",
+    "claim": "Girls are fed about five months, boys about six to seven months.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-042",
+      "src-rit-049",
+      "src-rit-051"
+    ],
+    "result": "conflicting",
+    "note": "Boys 6 (ECS, Oregon) vs 7 (Hinduism Today); girls 5, one blog says 5 or 7."
+  },
+  {
+    "entityId": "macha-janko",
+    "claim": "Object-choosing game predicts the child’s future.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-042",
+      "src-rit-049"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ihi-bel-bibaha",
+    "claim": "Girls aged about 5–9 are symbolically married using a bel fruit.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-003",
+      "src-rit-040",
+      "src-rit-041"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ihi-bel-bibaha",
+    "claim": "Identity of the divine groom (Vishnu, Suvarna Kumar, Shiva, Sudhana Kumara).",
+    "sources": [
+      "src-rit-001",
+      "src-rit-040",
+      "src-rit-041",
+      "src-rit-035"
+    ],
+    "result": "conflicting",
+    "note": "Presented as variation."
+  },
+  {
+    "entityId": "ihi-bel-bibaha",
+    "claim": "Ihi is a two-day rite.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-036"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "bahra-chuyegu",
+    "claim": "Seclusion from sun and men before menarche, ending with sun viewing.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-002",
+      "src-rit-036",
+      "src-rit-035"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "bahra-chuyegu",
+    "claim": "Duration 11 vs 12 days.",
+    "sources": [
+      "src-rit-036",
+      "src-rit-035",
+      "src-rit-002",
+      "src-rit-042"
+    ],
+    "result": "conflicting",
+    "note": "Allen/Shrestha 11 days + emergence on 12th; others 12 days."
+  },
+  {
+    "entityId": "kayta-puja",
+    "claim": "Maternal uncles shave the boy’s head and he wears a loincloth.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-045",
+      "src-rit-053"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kayta-puja",
+    "claim": "Symbolic going forth, maternal uncle coaxes him back.",
+    "sources": [
+      "src-rit-001"
+    ],
+    "result": "single-source",
+    "note": "Heidelberg snippets suggest the same but book could not be opened."
+  },
+  {
+    "entityId": "bare-chuyegu",
+    "claim": "Shakya and Vajracharya boys live as monks for about four days.",
+    "sources": [
+      "src-rit-057",
+      "src-rit-058",
+      "src-rit-059"
+    ],
+    "result": "corroborated",
+    "note": "Locke (snippet only) reports five days over eight."
+  },
+  {
+    "entityId": "bare-chuyegu",
+    "claim": "Only sons of initiated men may be initiated.",
+    "sources": [
+      "src-rit-057",
+      "src-rit-054"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-wedding",
+    "claim": "Bride is welcomed at groom’s house holding a key, feet washed with red beer (lasakus).",
+    "sources": [
+      "src-rit-001",
+      "src-rit-035"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-wedding",
+    "claim": "Jyapu betel-nut exchange of 12 nuts with 2 returned.",
+    "sources": [
+      "src-rit-035"
+    ],
+    "result": "single-source",
+    "note": "Academic, interview-based."
+  },
+  {
+    "entityId": "janku-ceremony",
+    "claim": "First Janku at 77 years 7 months 7 days with chariot ride.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-004",
+      "src-rit-039",
+      "src-rit-050"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "janku-ceremony",
+    "claim": "Ages of second and fifth Janku.",
+    "sources": [
+      "src-rit-004",
+      "src-rit-039",
+      "src-rit-050",
+      "src-rit-001"
+    ],
+    "result": "conflicting",
+    "note": "82y4m4d vs 83y4m4d vs 1000 months; fifth 105 vs 110."
+  },
+  {
+    "entityId": "newar-death-rites",
+    "claim": "Sanah and si guthis organise funerals; membership compulsory for men.",
+    "sources": [
+      "src-rit-037",
+      "src-rit-038"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-death-rites",
+    "claim": "Eldest son performs father’s rites, youngest son mother’s.",
+    "sources": [
+      "src-rit-005"
+    ],
+    "result": "single-source",
+    "note": "Academic."
+  },
+  {
+    "entityId": "digu-dyah",
+    "claim": "Newars observe Digu Puja yearly, organised by a Digu Puja Guthi of phuki.",
+    "sources": [
+      "src-rit-005"
+    ],
+    "result": "single-source",
+    "note": "Academic (Manandhar 2019, based on PhD)."
+  },
+  {
+    "entityId": "chwasa",
+    "claim": "Chwasa are crossroads disposal places for placenta and deceased’s cloth.",
+    "sources": [
+      "src-rit-019"
+    ],
+    "result": "single-source",
+    "note": "Republica citing Nepal Bhasa Academy dictionary."
+  },
+  {
+    "entityId": "rato-machhindranath-bunga-dyah",
+    "claim": "Deity alternates between Bungamati and Ta Baha, Patan.",
+    "sources": [
+      "src-rit-062",
+      "src-rit-007"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "rato-machhindranath-bunga-dyah",
+    "claim": "Association with Matsyendranath from the 17th century.",
+    "sources": [
+      "src-rit-062"
+    ],
+    "result": "single-source",
+    "note": "Alsop, museum essay."
+  },
+  {
+    "entityId": "kumari-of-patan",
+    "claim": "Patan Kumari chosen from Bajracharya lineage of Hakha Bahal.",
+    "sources": [
+      "src-rit-010",
+      "src-rit-009"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kumari-of-patan",
+    "claim": "Nihira Bajracharya selected February 2018.",
+    "sources": [
+      "src-rit-011",
+      "src-rit-009"
+    ],
+    "result": "corroborated",
+    "note": "Current status in 2026 not verified."
+  },
+  {
+    "entityId": "newar-buddhism",
+    "claim": "Non-celibate clergy of Vajracharyas and Shakyas; Sanskrit liturgy.",
+    "sources": [
+      "src-rit-008",
+      "src-rit-054",
+      "src-rit-057"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "newar-buddhism",
+    "claim": "Every baha has chaitya, public shrine and agam.",
+    "sources": [
+      "src-rit-015"
+    ],
+    "result": "single-source",
+    "note": "Museum source (Rubin)."
+  },
+  {
+    "entityId": "vajracharya-priests",
+    "claim": "Jyapus in Kathmandu and Patan invite Vajracharya priests, in Bhaktapur Brahmans.",
+    "sources": [
+      "src-rit-055"
+    ],
+    "result": "single-source",
+    "note": "Wikipedia, citing Gellner."
+  },
+  {
+    "entityId": "shakya-community",
+    "claim": "Shakyas traditionally work as goldsmiths.",
+    "sources": [
+      "src-rit-055",
+      "src-rit-058"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "hindu-buddhist-syncretism",
+    "claim": "Bunga Dyah worshipped by Buddhists as Karunamaya and Hindus as Rato Machhindranath.",
+    "sources": [
+      "src-rit-062",
+      "src-rit-007"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "hindu-buddhist-syncretism",
+    "claim": "Kumari is Taleju for Hindus and Vajradevi for Buddhists.",
+    "sources": [
+      "src-rit-010",
+      "src-rit-009"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ajima-mother-goddesses",
+    "claim": "Harati is protector of children and was worshipped against smallpox.",
+    "sources": [
+      "src-rit-020",
+      "src-rit-025"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ajima-mother-goddesses",
+    "claim": "Ajima = aji (grandmother) + ma (mother).",
+    "sources": [
+      "src-rit-013",
+      "src-rit-025"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "nasa-dyah",
+    "claim": "Shrines are aniconic triangular wall openings.",
+    "sources": [
+      "src-rit-006",
+      "src-rit-014"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "nasa-dyah",
+    "claim": "Worship precedes music lessons.",
+    "sources": [
+      "src-rit-014",
+      "src-rit-032"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ganesh-worship",
+    "claim": "Ganesh is worshipped first in every ritual by Hindu and Buddhist Newars.",
+    "sources": [
+      "src-rit-023",
+      "src-rit-056"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "ganesh-worship",
+    "claim": "Membership of the four Binayaks.",
+    "sources": [
+      "src-rit-023",
+      "src-rit-027",
+      "src-rit-028",
+      "src-rit-029"
+    ],
+    "result": "conflicting",
+    "note": "Chandra vs Karya Binayak."
+  },
+  {
+    "entityId": "kumbheshwar-shiva",
+    "claim": "Built c.1392 by Jayasthiti Malla; pond believed fed from Gosainkunda.",
+    "sources": [
+      "src-rit-012",
+      "src-rit-026",
+      "src-rit-021"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "kumbheshwar-shiva",
+    "claim": "Linga placed in the pond for Janai Purnima.",
+    "sources": [
+      "src-rit-016",
+      "src-rit-026",
+      "src-rit-022"
+    ],
+    "result": "corroborated",
+    "note": "Metal described differently."
+  },
+  {
+    "entityId": "dyah-chhen",
+    "claim": "Dyo chhen means god’s house; interiors restricted to initiates.",
+    "sources": [
+      "src-rit-024",
+      "src-rit-015"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "agam-dyah",
+    "claim": "Agam access limited to initiated senior members.",
+    "sources": [
+      "src-rit-015",
+      "src-rit-059"
+    ],
+    "result": "corroborated",
+    "note": ""
+  }
+]

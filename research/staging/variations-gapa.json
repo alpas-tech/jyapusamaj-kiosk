@@ -1,0 +1,229 @@
+[
+  {
+    "entityId": "araniko",
+    "topic": "Birthplace",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Historian Baburam Acharya suggested Patan",
+        "sources": [
+          "src-gapa-003"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Nepali Times says he came from Kathmandu",
+        "sources": [
+          "src-gapa-002"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "araniko",
+    "topic": "Size of group travelling to Tibet/Yuan court",
+    "variants": [
+      {
+        "place": "Nepal (1260)",
+        "practice": "80 artists sent by King Jayabhimadeva",
+        "sources": [
+          "src-gapa-002",
+          "src-gapa-003"
+        ]
+      },
+      {
+        "place": "Yuan court (1261)",
+        "practice": "Invited with 24 other Himalayan artisans",
+        "sources": [
+          "src-gapa-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-mask-making",
+    "topic": "Materials and makers",
+    "variants": [
+      {
+        "place": "Lalitpur (Patan)",
+        "practice": "Copper/brass masks common; Shakyas made their own Gana pyakhan masks",
+        "sources": [
+          "src-gapa-034"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Clay masks; metal masks almost unknown; potter and farmer castes also make masks",
+        "sources": [
+          "src-gapa-034",
+          "src-gapa-035"
+        ]
+      },
+      {
+        "place": "Thecho",
+        "practice": "Masks repainted yearly by artists from Tangal, Patan; full set replaced each twelve-year jatra",
+        "sources": [
+          "src-gapa-020",
+          "src-gapa-023"
+        ]
+      },
+      {
+        "place": "Kirtipur",
+        "practice": "Navadurga dancers burn their discarded masks on a pyre outside town",
+        "sources": [
+          "src-gapa-034"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-mural-painting",
+    "topic": "State of surviving palace murals",
+    "variants": [
+      {
+        "place": "Lalitpur (Patan)",
+        "practice": "Fragmentary after repeated whitewashing",
+        "sources": [
+          "src-gapa-037"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Largely intact, faded",
+        "sources": [
+          "src-gapa-037"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Badly abraded, rediscovered after 2015",
+        "sources": [
+          "src-gapa-037",
+          "src-gapa-038"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "thecho-village",
+    "topic": "Date of Balkumari temple",
+    "variants": [
+      {
+        "place": "Thecho",
+        "practice": "NS 790 (c. 1670 CE)",
+        "sources": [
+          "src-gapa-020"
+        ]
+      },
+      {
+        "place": "Thecho",
+        "practice": "1793 CE",
+        "sources": [
+          "src-gapa-019"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "harisiddhi",
+    "topic": "Jala Pyakhan performance calendar",
+    "variants": [
+      {
+        "place": "Harisiddhi",
+        "practice": "Two full performances, Mangsir and Phagun full moons",
+        "sources": [
+          "src-gapa-027"
+        ]
+      },
+      {
+        "place": "Harisiddhi",
+        "practice": "Three times: Yomari Punhi, Fagu Purnima, Dashain Navami",
+        "sources": [
+          "src-gapa-026"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "harisiddhi",
+    "topic": "Distance from Patan",
+    "variants": [
+      {
+        "place": "Harisiddhi",
+        "practice": "About one mile south of Patan",
+        "sources": [
+          "src-gapa-027"
+        ]
+      },
+      {
+        "place": "Harisiddhi",
+        "practice": "About five km from Patan Durbar Square",
+        "sources": [
+          "src-gapa-026"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kirtipur",
+    "topic": "Founding date",
+    "variants": [
+      {
+        "place": "Kirtipur",
+        "practice": "History dated from 1099",
+        "sources": [
+          "src-gapa-010"
+        ]
+      },
+      {
+        "place": "Kirtipur",
+        "practice": "Founded in the 12th century as an outpost of Patan",
+        "sources": [
+          "src-gapa-013",
+          "src-gapa-015"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "jyapu-livelihoods-today",
+    "topic": "Land tenure in the 1960s–70s",
+    "variants": [
+      {
+        "place": "Urban Kathmandu",
+        "practice": "Jyapu mostly tenants of higher castes/guthi",
+        "sources": [
+          "src-gapa-030",
+          "src-gapa-031"
+        ]
+      },
+      {
+        "place": "Villages",
+        "practice": "Jyapu often landowners and locally dominant",
+        "sources": [
+          "src-gapa-030"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "rana-period",
+    "topic": "Nepal Bhasa ban year",
+    "variants": [
+      {
+        "place": "Kathmandu Valley",
+        "practice": "1906: documents inadmissible in court",
+        "sources": [
+          "src-gapa-005"
+        ]
+      },
+      {
+        "place": "Kathmandu Valley",
+        "practice": "1905: printing of literary works banned",
+        "sources": [
+          "src-gapa-008"
+        ]
+      }
+    ]
+  }
+]

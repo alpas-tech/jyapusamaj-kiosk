@@ -1,0 +1,155 @@
+{
+  "id": "rato-machhindranath-temple",
+  "category": "heritage-sites",
+  "subcategory": "temple",
+  "title": {
+    "en": "Rato Machhindranath Temples (Ta Bahal, Patan and Bungamati)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Matsyendranath temple",
+    "Ta Bahal (Taha Bahal) temple"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Bunga Dya",
+      "meaning": "local name of Rato Machhindranath"
+    }
+  ],
+  "summary": "Rato Machhindranath, the rain-bringing deity also called Bunga Dyah and Karunamaya, divides the year between two temples: one at Ta Bahal in Patan and one in Bungamati. The Bungamati temple, a 16th-century shikhara, was nearly destroyed in 2015 and has been rebuilt.",
+  "description": "Rato Machhindranath is the patron deity of many Newar communities. Hindus regard him as a form of Shiva, and Buddhists as Avalokiteshvara (Karunamaya). He is associated with rain and protection. His image spends part of the year in Bungamati and part in Patan, and moving him between the two is one of the valley's great festivals. In Patan the temple stands in the middle of a large paved courtyard called Ta Bahal. A student architectural survey describes it as a three-roofed temple, with the two upper roofs gilded and the lower roof tiled, standing on a low stone platform. It has four doors guarded by stone lions, and around it stand metal animals on pillars donated by devotees. In Bungamati the temple stands in the village square and is a shikhara, a design that uses more stone and fewer bricks than the valley's pagodas. The 2015 earthquake nearly levelled it, and its reconstruction became controversial.",
+  "history": "The Patan temple is said to date from 1408, attributed by legend to Narendra Dev, but these details rest on a single student report and travel sources that disagree. The Bungamati temple is described as 16th century. It was badly damaged in the April 2015 earthquake. Reconstruction, overseen by the Department of Archaeology and funded by Sri Lanka, began in 2016 and faced delays and community criticism.",
+  "culturalSignificance": "The two temples anchor the long chariot festival of Rato Machhindranath, which ties Patan and Bungamati together.",
+  "religiousSignificance": "The deity is worshipped by both Hindus and Buddhists as a bringer of rain and a protector.",
+  "socialSignificance": "Bungamati residents say the village's religious and economic life centres on the temple.",
+  "traditions": [
+    "Rato Machhindranath Jatra",
+    "Seasonal movement of the deity between Bungamati and Patan"
+  ],
+  "geography": [
+    "Ta Bahal, southern Patan",
+    "Bungamati village square, Lalitpur"
+  ],
+  "period": "Patan temple traditionally 15th century; Bungamati temple 16th century",
+  "communities": [
+    "Newar Buddhists and Hindus of Lalitpur and Bungamati"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan vs Bungamati",
+      "note": "The deity lives in a tiered temple in Patan's Ta Bahal for part of the year and in a shikhara temple in Bungamati for the rest."
+    }
+  ],
+  "practices": [
+    "Offerings by devotees of metal animal figures and vessels"
+  ],
+  "process": null,
+  "symbolism": [
+    "Rain and agricultural prosperity",
+    "Compassion (Karunamaya)"
+  ],
+  "events": [
+    "Rato Machhindranath Jatra",
+    "2015 earthquake"
+  ],
+  "facts": [
+    "The Bungamati temple was one of 178 valley monuments damaged or destroyed in 2015.",
+    "Its reconstruction budget was revised to Rs 52.2 million."
+  ],
+  "audiences": {
+    "child": "The rain god Bunga Dyah has two homes! He lives part of the year in Patan and part in the village of Bungamati, and a giant chariot carries him through the streets.",
+    "tourist": "The Patan temple is in Ta Bahal, a short walk south of Patan Durbar Square. Bungamati is about 6 km south of Lalitpur. Both are busiest around the chariot festival in spring.",
+    "advanced": null
+  },
+  "timeline": [
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Bungamati temple nearly destroyed in the earthquake",
+      "sources": [
+        "src-arch-015",
+        "src-arch-016"
+      ]
+    },
+    {
+      "date": "2016 CE",
+      "sortYear": 2016,
+      "label": "Reconstruction contract signed for the Bungamati temple",
+      "sources": [
+        "src-arch-016"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "home of the deity of"
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "relation": "temple of"
+    },
+    {
+      "id": "bungamati",
+      "relation": "located in"
+    },
+    {
+      "id": "karunamaya",
+      "relation": "temple of"
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "relation": "legend of"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "Ta Bahal courtyard"
+    }
+  ],
+  "sources": [
+    "src-arch-016",
+    "src-arch-015",
+    "src-arch-014",
+    "src-arch-017"
+  ],
+  "confidence": "low",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#b22222",
+      "#c9a227",
+      "#5a3a22",
+      "#7d7a70"
+    ],
+    "features": [
+      "Three roofs, upper two gilded and lower tiled (Patan)",
+      "Low stone platform about a metre high",
+      "Four doors each guarded by stone lions",
+      "Metal animal figures on pillars around the courtyard"
+    ],
+    "caption": "Artistic reconstruction of the Ta Bahal temple, Patan"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Between which two places does Rato Machhindranath divide the year?",
+      "options": [
+        "Patan and Bungamati",
+        "Kathmandu and Bhaktapur",
+        "Khokana and Kirtipur"
+      ],
+      "answer": 0,
+      "explain": "The deity lives part of the year in Bungamati and part in Patan."
+    }
+  ],
+  "status": "pending-review",
+  "statusReason": "The Patan (Ta Bahal) temple's construction date, patron and roof description rest on a single student architecture report, and travel sources disagree with it. The Bungamati facts are well sourced, but the Patan temple details need verification against Department of Archaeology, DANAM or scholarly sources before publication.",
+  "version": 1
+}

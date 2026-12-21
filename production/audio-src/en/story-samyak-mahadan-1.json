@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-1",
+ "hash": "7ec9ab51be66",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7627,
+ "text": "Tradition says the first Samyak Mahadan was held in Nepal Sambat 135, or 1015 CE. A legend tells of a prince whose faith turned cow dung into gold, which he then shared with everyone.",
+ "seconds": 13.85,
+ "charsPerSec": 13.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

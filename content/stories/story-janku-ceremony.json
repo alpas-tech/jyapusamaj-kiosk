@@ -1,0 +1,60 @@
+{
+  "id": "story-janku-ceremony",
+  "entityId": "janku-ceremony",
+  "title": "A chariot for grandmother",
+  "category": "rituals",
+  "status": "published",
+  "palette": [
+    "#E87722",
+    "#C8102E",
+    "#D4AF37",
+    "#2E5E4E"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A special birthday",
+      "narration": "When a Newar elder reaches 77 years, 7 months and 7 days, the family prepares the first Janku, called Bhimaratha.",
+      "spoken": "When a Newar elder reaches 77 years, 7 months and 7 days, the family prepares the first Janku, called Bhimaratha.",
+      "visual": "calendar",
+      "audioId": "story-janku-ceremony-1",
+      "hash": "b55de13c1683"
+    },
+    {
+      "n": 2,
+      "heading": "Artists at work",
+      "narration": "A ritual master, Chitrakar painters and potters prepare painted pots, a little clay stupa and a special painting for the ceremony.",
+      "spoken": "A ritual master, Chitrakar painters and potters prepare painted pots, a little clay stupa and a special painting for the ceremony.",
+      "visual": "painting",
+      "audioId": "story-janku-ceremony-2",
+      "hash": "0b73e065b5f0"
+    },
+    {
+      "n": 3,
+      "heading": "Mounting the chariot",
+      "narration": "On the main day the elder climbs into a decorated wooden chariot with protective eyes on its wheels.",
+      "spoken": "On the main day the elder climbs into a decorated wooden chariot with protective eyes on its wheels.",
+      "visual": "chariot",
+      "audioId": "story-janku-ceremony-3",
+      "hash": "d26388b44a65"
+    },
+    {
+      "n": 4,
+      "heading": "Through the streets",
+      "narration": "Grandchildren pull or carry the chariot through town, with music and a sweeper clearing the path, just like a festival for a god.",
+      "spoken": "Grandchildren pull or carry the chariot through town, with music and a sweeper clearing the path, just like a festival for a god.",
+      "visual": "procession",
+      "audioId": "story-janku-ceremony-4",
+      "hash": "893d3705d9e6"
+    },
+    {
+      "n": 5,
+      "heading": "Blessings for all",
+      "narration": "In the evening the elder blesses the whole family and receives gifts. More Janku may follow at older ages.",
+      "spoken": "In the evening the elder blesses the whole family and receives gifts. More Janku may follow at older ages.",
+      "visual": "community-gathering",
+      "audioId": "story-janku-ceremony-5",
+      "hash": "b787e2428b65"
+    }
+  ]
+}

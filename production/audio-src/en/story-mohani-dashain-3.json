@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-3",
+ "hash": "05efae9a28d3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7805,
+ "text": "On the ninth day, people honour the tools that feed them: scales, looms, machines and vehicles. The Taleju temple in Kathmandu Durbar Square opens to the public that day only; sources disagree about the Patan temple.",
+ "seconds": 14.225,
+ "charsPerSec": 15.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

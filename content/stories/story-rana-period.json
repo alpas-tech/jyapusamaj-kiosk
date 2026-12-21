@@ -1,0 +1,60 @@
+{
+  "id": "story-rana-period",
+  "entityId": "rana-period",
+  "title": "Writing in the dark",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#f2efe6",
+    "#7a1f1f",
+    "#2b2b2b",
+    "#c9a227"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A new kind of rule",
+      "narration": "In 1846, after a bloody night remembered as the Kot massacre, Jang Bahadur Rana took power. For more than a hundred years his family ruled Nepal as prime ministers, while the kings had little say.",
+      "spoken": "In 1846, after a bloody night remembered as the Kot massacre, Jang Bahadur Rana took power. For more than a hundred years his family ruled Nepal as prime ministers, while the kings had little say.",
+      "visual": "palace",
+      "audioId": "story-rana-period-1",
+      "hash": "5cd470663dc3"
+    },
+    {
+      "n": 2,
+      "heading": "One label for all",
+      "narration": "In 1854 a new law code placed all Newars in a single caste category. Some Newar families served the rulers as officials, but Newars were not allowed to join the army until 1951.",
+      "spoken": "In 1854 a new law code placed all Newars in a single caste category. Some Newar families served the rulers as officials, but Newars were not allowed to join the army until 1951.",
+      "visual": "manuscript",
+      "audioId": "story-rana-period-2",
+      "hash": "5551de86a6e6"
+    },
+    {
+      "n": 3,
+      "heading": "A language under pressure",
+      "narration": "In the early twentieth century, Nepal Bhasa documents were no longer accepted in court. When Newar writers began printing books and magazines in their language, the rulers grew suspicious.",
+      "spoken": "In the early twentieth century, Nepal Bhasa documents were no longer accepted in court. When Newar writers began printing books and magazines in their language, the rulers grew suspicious.",
+      "visual": "script",
+      "audioId": "story-rana-period-3",
+      "hash": "4df55c3550c6"
+    },
+    {
+      "n": 4,
+      "heading": "Poems from prison",
+      "narration": "In 1940 the government jailed many writers. The poet Chittadhar Hridaya, imprisoned for writing a poem in Nepal Bhasa, composed a long epic on the life of the Buddha while in jail.",
+      "spoken": "In 1940 the government jailed many writers. The poet Chittadhar Hridaya, imprisoned for writing a poem in Nepal Bhasa, composed a long epic on the life of the Buddha while in jail.",
+      "visual": "storyteller",
+      "audioId": "story-rana-period-4",
+      "hash": "e52a4b2ffc35"
+    },
+    {
+      "n": 5,
+      "heading": "The end of an era",
+      "narration": "The ban on writing in Nepal Bhasa was lifted in 1946, and in 1951 Rana rule came to an end. The writers who had kept their language alive became heroes of Newar culture.",
+      "spoken": "The ban on writing in Nepal Bhasa was lifted in 1946, and in 1951 Rana rule came to an end. The writers who had kept their language alive became heroes of Newar culture.",
+      "visual": "timeline",
+      "audioId": "story-rana-period-5",
+      "hash": "0382ef9766d6"
+    }
+  ]
+}

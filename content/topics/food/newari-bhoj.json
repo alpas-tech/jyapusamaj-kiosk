@@ -1,0 +1,262 @@
+{
+  "id": "newari-bhoj",
+  "category": "food",
+  "subcategory": "feast",
+  "title": {
+    "en": "Newar Feast (Bhwey)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bhoj",
+    "Bhwe",
+    "Voye",
+    "Suku bhwey",
+    "Lapte bhwey",
+    "Lapti bhwey"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "suku",
+      "meaning": "straw mat on which guests sit"
+    },
+    {
+      "term": null,
+      "romanized": "lapte",
+      "meaning": "leaf plate on which the feast is served"
+    },
+    {
+      "term": null,
+      "romanized": "anti",
+      "meaning": "vessel from which aila and thwon are poured"
+    },
+    {
+      "term": null,
+      "romanized": "sisapusa",
+      "meaning": "fruit and vegetable slices that close the feast"
+    },
+    {
+      "term": null,
+      "romanized": "dhau baji",
+      "meaning": "yogurt with beaten rice, served as dessert"
+    }
+  ],
+  "summary": "The Newar feast (bhwey or bhoj) is a long, ordered meal served on leaf plates to guests seated in a line on straw mats, eldest first. Dishes arrive in a set sequence, beginning with beaten rice and ending with yogurt and fresh fruit.",
+  "description": "At a traditional Newar feast, also called suku bhwey (after the straw mat) or lapte bhwey (after the leaf plate), guests sit cross-legged in a line on straw mats, arranged by seniority so the eldest is served first. Hosts serve each guest on a leaf plate (lapte) and keep offering second helpings. Accounts agree on the overall order: the meal opens with two handfuls of beaten rice, followed by meat dishes such as choila, vegetables, beans, potato dishes and pickles, then meat gravy poured over the rice and potato with bamboo shoot (alu tama). Aila and thwon are poured from an anti into earthen bowls. A sour hog-plum soup (paun kwa) aids digestion, yogurt (dhau, often with beaten rice) is the dessert, and slices of fruit and vegetables with a pinch of salt (sisapusa) formally end the feast. Depending on the occasion and the family, a feast may have anywhere from a few to dozens of dishes.",
+  "history": null,
+  "culturalSignificance": "The feast is the main way Newar families and guthis mark festivals and life-cycle rites, and its order of service is part of Newar dining etiquette.",
+  "religiousSignificance": "Buffalo meat at feasts is often prasad from a sacrifice, and offerings are made before eating.",
+  "socialSignificance": "Seating by seniority honours elders, and nobody leaves until all, especially the eldest, have finished. Seating was once separated by gender, but sources note this is no longer always so. The Annapurna Express observes that buffets now seem easier to many hosts and that keeping the tradition alive takes effort.",
+  "traditions": [
+    "Guests sit by seniority on straw mats; eldest served first",
+    "Close relatives and guthi members offered samay baji and vermilion beforehand",
+    "Fruit slices (sisapusa) mark the formal end"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kirtipur",
+    "Lalitpur",
+    "Bhaktapur",
+    "Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Guthi members"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kirtipur",
+      "note": "A local account describes women in haku patasi serving, and the sequence beaten rice, greens and salads, choila, pickles, gravy and alu tama, drinks, paun kwa, yogurt, then fruit."
+    },
+    {
+      "place": "Kathmandu Valley",
+      "note": "The number and order of dishes vary with occasion, caste group and family."
+    }
+  ],
+  "practices": [
+    "Served on leaf plates (lapte) with leaf bowls",
+    "Aila and thwon poured from an anti",
+    "Repeated offers of second servings; refusing is considered impolite"
+  ],
+  "process": [
+    {
+      "step": "Seating",
+      "detail": "Guests sit cross-legged in a line on straw mats, ordered by seniority."
+    },
+    {
+      "step": "Beaten rice",
+      "detail": "Each leaf plate receives two handfuls of baji (beaten rice)."
+    },
+    {
+      "step": "Meat and side dishes",
+      "detail": "Choila and other meat dishes, vegetables, beans, potato dishes, pickles and soybeans are added in turn."
+    },
+    {
+      "step": "Gravy and alu tama",
+      "detail": "Meat gravy is poured over the rice and potato with bamboo shoot is served in a leaf bowl."
+    },
+    {
+      "step": "Drinks",
+      "detail": "Aila or thwon is poured from an anti into earthen bowls."
+    },
+    {
+      "step": "Sour soup and dessert",
+      "detail": "A sour hog-plum soup (paun kwa) is followed by yogurt, often with beaten rice."
+    },
+    {
+      "step": "Closing",
+      "detail": "Fruit and vegetable slices with a pinch of salt (sisapusa) formally end the feast."
+    }
+  ],
+  "symbolism": [
+    "Respect for elders through seating order",
+    "Hospitality through repeated servings"
+  ],
+  "events": [
+    "mohani-dashain",
+    "yomari-punhi",
+    "pahan-charhe"
+  ],
+  "facts": [
+    "The eldest guest is served first.",
+    "A feast begins with beaten rice and ends with fruit slices called sisapusa.",
+    "Aila and thwon are poured from a vessel called the anti."
+  ],
+  "audiences": {
+    "child": "At a Newar feast, everyone sits in a long line on straw mats and eats from leaf plates. The oldest person is served first, and the food comes one dish after another.",
+    "tourist": "Many Newar restaurants offer a feast set inspired by the bhwey. If you are vegetarian, tell your host in advance; feasts are long, so pace yourself.",
+    "advanced": "The serving sequence here is reconstructed from a Kathmandu Post feature (Gaurav Pote, 2015, read via a repost), a Kirtipur community account and the Annapurna Express; Per Löwdin's Food, Ritual and Society (1985) is the standard academic study and was not consulted directly."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "lapte-leaf-plate",
+      "relation": "served on"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "begins with"
+    },
+    {
+      "id": "choila",
+      "relation": "includes"
+    },
+    {
+      "id": "aila",
+      "relation": "served with"
+    },
+    {
+      "id": "juju-dhau",
+      "relation": "dessert"
+    },
+    {
+      "id": "paun-kwa",
+      "relation": "includes"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "organised by guthis"
+    },
+    {
+      "id": "alu-tama",
+      "relation": "includes"
+    }
+  ],
+  "sources": [
+    "src-food-012",
+    "src-food-038",
+    "src-food-009",
+    "src-food-007",
+    "src-food-039"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "community-gathering",
+    "palette": [
+      "#6B8E3A",
+      "#D9C38C",
+      "#EDE3C8",
+      "#7A3B1E",
+      "#B5651D"
+    ],
+    "features": [
+      "guests seated in a line on straw mats",
+      "green leaf plates on the floor",
+      "mounds of beaten rice",
+      "server pouring from a spouted anti"
+    ],
+    "caption": "A Newar feast on straw mats and leaf plates (artistic reconstruction)"
+  },
+  "story": {
+    "title": "The order of a Newar feast",
+    "scenes": [
+      {
+        "heading": "Taking seats",
+        "narration": "Guests sit cross-legged in a long line on straw mats. The line follows seniority, so the eldest sits first and is served first.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Beaten rice first",
+        "narration": "A leaf plate is set before each guest, and the feast begins with two handfuls of beaten rice.",
+        "visual": "food-plate"
+      },
+      {
+        "heading": "Dish after dish",
+        "narration": "Spiced meat, vegetables, beans, potatoes and pickles arrive in turn. Meat gravy is poured over the rice, and potato with bamboo shoot comes in a leaf bowl.",
+        "visual": "food-plate"
+      },
+      {
+        "heading": "Drinks from the anti",
+        "narration": "Aila and rice beer are poured from a spouted vessel called the anti into small earthen bowls for the adults at the feast.",
+        "visual": "drink"
+      },
+      {
+        "heading": "Sweet and sour finish",
+        "narration": "A sour hog-plum soup helps digestion, yogurt follows, and finally slices of fruit with a pinch of salt formally end the feast.",
+        "visual": "food-item"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Who is served first at a Newar feast?",
+      "options": [
+        "The youngest child",
+        "The eldest guest",
+        "The host"
+      ],
+      "answer": 1,
+      "explain": "Guests sit by seniority and the eldest is served first."
+    },
+    {
+      "q": "What is the first food placed on the leaf plate?",
+      "options": [
+        "Yogurt",
+        "Beaten rice",
+        "Fruit"
+      ],
+      "answer": 1,
+      "explain": "The feast opens with two handfuls of beaten rice."
+    },
+    {
+      "q": "What formally ends the feast?",
+      "options": [
+        "Fruit slices with salt (sisapusa)",
+        "Rice beer",
+        "Kwati"
+      ],
+      "answer": 0,
+      "explain": "Sisapusa, fruit and vegetable slices with a pinch of salt, closes the feast."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

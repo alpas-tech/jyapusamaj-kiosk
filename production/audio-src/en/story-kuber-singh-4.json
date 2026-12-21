@@ -1,0 +1,18 @@
+{
+ "id": "story-kuber-singh-4",
+ "hash": "d800ff418cdf",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7763,
+ "text": "His final work was a golden Shakyamuni Buddha more than three metres tall near Swayambhu. He died in 1957, and his sons finished it.",
+ "seconds": 9.2,
+ "charsPerSec": 14.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

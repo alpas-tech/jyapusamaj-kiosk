@@ -1,0 +1,18 @@
+{
+ "id": "story-dyo-pyakhan-bode-2",
+ "hash": "00353739c47d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7047,
+ "text": "Each August, nineteen dancers in masks of Nil Barahi, Bhairab, Ganesh, Kumari and other deities process from the god-house through Bode's lanes.",
+ "seconds": 11.15,
+ "charsPerSec": 12.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

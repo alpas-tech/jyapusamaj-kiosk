@@ -1,0 +1,18 @@
+{
+ "id": "story-seto-machhindranath-jatra-3",
+ "hash": "3151bb8d5e2d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7739,
+ "text": "Over three days crowds pull the chariot through Asan, Durbar Square and on to Lagan, offering lamps and sweet marjoram flowers.",
+ "seconds": 8.45,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

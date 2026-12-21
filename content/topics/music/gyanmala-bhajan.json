@@ -1,0 +1,204 @@
+{
+  "id": "gyanmala-bhajan",
+  "category": "music",
+  "subcategory": "Buddhist hymn singing",
+  "title": {
+    "en": "Gyanmala Bhajan",
+    "ne": null,
+    "new": "ज्ञानमाला भजन खल"
+  },
+  "altNames": [
+    "Gyanmala Bhajan Khala",
+    "Jnanamala Bhajan Khalah"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Gyanmala",
+      "meaning": "\"Garland of wisdom\", name used for the hymns and hymn groups from 1943"
+    }
+  ],
+  "summary": "Gyanmala Bhajan is a Buddhist hymn-singing movement founded at Swayambhu, Kathmandu, in 1937. Its members sang Buddhist hymns in Nepal Bhasa despite arrests under the Rana regime, and it now has chapters across Nepal and abroad.",
+  "description": "The Gyanmala Bhajan Khala was formed in Kathmandu in 1937 (1994 BS) and is based at a rest house at Swayambhu, where its members hold morning recitals on holidays and every day during the Buddhist month of Gunla. From 1943 its hymns and groups were called Gyanmala, \"garland of wisdom\", as they moved towards teaching as well as devotion. Under the Rana regime singing Buddhist hymns in Nepal Bhasa was treated as dangerous: members were arrested and hymn books confiscated, in 1944 police stopped a procession from Swayambhu to Jana Baha, and in 1945 police broke up a session at the Swayambhu rest house. The group was formally organised after the fall of the Ranas in 1951 and became a national organisation in 1990, with about 70 chapters reported in 2008 and branches in Kalimpong and London. Wikipedia credits it with popularising harmonium-accompanied bhajan in Nepal. Its rest house, damaged in the 2015 earthquake, was rebuilt and reopened in 2021.",
+  "history": "Founded 1937; renamed Gyanmala from 1943; suppressed 1944–45; formally organised after 1951; national organisation from 1990 (Wikipedia). Rebuilt after the 2015 earthquake and inaugurated by President Bidya Devi Bhandari in 2021 (Khabarhub).",
+  "culturalSignificance": "Wikipedia describes it as a symbol of the movement for religious freedom in Nepal; it was part of the 20th-century revival of Buddhism and of writing in Nepal Bhasa.",
+  "religiousSignificance": "Its hymns spread the teachings of the Buddha among lay people.",
+  "socialSignificance": "Khabarhub reports its aims as fostering harmony, tolerance and social awareness and promoting literacy; it also does humanitarian work.",
+  "traditions": [
+    "Morning recitals at Swayambhu",
+    "Daily singing during Gunla",
+    "Harmonium-accompanied hymns in Nepal Bhasa"
+  ],
+  "geography": [
+    "Swayambhu, Kathmandu",
+    "Chapters across Nepal",
+    "Kalimpong (India)",
+    "London (UK)"
+  ],
+  "period": "1937 to present",
+  "communities": [
+    "Newar Buddhists",
+    "Gyanmala Bhajan Khala members"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Singing hymns in Nepal Bhasa with harmonium"
+  ],
+  "process": null,
+  "symbolism": [
+    "\"Garland of wisdom\""
+  ],
+  "events": [
+    "Gunla",
+    "Buddhist holidays"
+  ],
+  "facts": [
+    "Gyanmala means \"garland of wisdom\".",
+    "Police confiscated the group's hymn books in 1944 and 1945.",
+    "It is based at Swayambhu in Kathmandu."
+  ],
+  "audiences": {
+    "child": "Gyanmala is a group that sings songs about the Buddha in the Newar language. Long ago, rulers tried to stop them and took away their song books, but they kept singing.",
+    "tourist": "Gyanmala groups sing in the mornings at their rest house at Swayambhu, especially during the Buddhist month of Gunla.",
+    "advanced": "Wikipedia cites Bhuwan Lal Pradhan's \"Jnanamala Bhajan Khalah\" (Newah Vijnana, 1997) and LeVine and Gellner, Rebuilding Buddhism (2005). The founding date is given as 1937 but formal organisation as after 1951, reflecting the shift from informal singing to a registered body."
+  },
+  "timeline": [
+    {
+      "date": "1937 (1994 BS)",
+      "sortYear": 1937,
+      "label": "Gyanmala Bhajan Khala formed in Kathmandu",
+      "sources": [
+        "src-gapb-038",
+        "src-gapb-039"
+      ]
+    },
+    {
+      "date": "1943",
+      "sortYear": 1943,
+      "label": "Hymns and groups begin to be called Gyanmala",
+      "sources": [
+        "src-gapb-038"
+      ]
+    },
+    {
+      "date": "1944",
+      "sortYear": 1944,
+      "label": "Police stop a hymn procession from Swayambhu to Jana Baha",
+      "sources": [
+        "src-gapb-038"
+      ]
+    },
+    {
+      "date": "1945",
+      "sortYear": 1945,
+      "label": "Police break up a session at the Swayambhu rest house",
+      "sources": [
+        "src-gapb-038"
+      ]
+    },
+    {
+      "date": "1951",
+      "sortYear": 1951,
+      "label": "Formally organised after the fall of the Ranas",
+      "sources": [
+        "src-gapb-038"
+      ]
+    },
+    {
+      "date": "1990",
+      "sortYear": 1990,
+      "label": "Restructured as a national organisation",
+      "sources": [
+        "src-gapb-038"
+      ]
+    },
+    {
+      "date": "2021",
+      "sortYear": 2021,
+      "label": "Rebuilt rest house at Swayambhu reopened after earthquake damage",
+      "sources": [
+        "src-gapb-039"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "newar-buddhism",
+      "relation": "part of the revival of"
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "relation": "hymns in Nepal Bhasa"
+    },
+    {
+      "id": "gunla",
+      "relation": "sung daily during"
+    },
+    {
+      "id": "dapha-bhajan",
+      "relation": "related devotional singing"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "related Buddhist music"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "relation": "rest house damaged in"
+    }
+  ],
+  "sources": [
+    "src-gapb-038",
+    "src-gapb-039"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "musicians",
+    "palette": [
+      "#8d1c1c",
+      "#f9a825",
+      "#ffffff",
+      "#5d4037"
+    ],
+    "features": [
+      "Singers seated in a rest house",
+      "Harmonium",
+      "Hymn books",
+      "Swayambhu stupa in background"
+    ],
+    "caption": "Artistic reconstruction of a Gyanmala hymn session at Swayambhu"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does \"Gyanmala\" mean?",
+      "options": [
+        "Garland of wisdom",
+        "Song of rain",
+        "House of music",
+        "Golden drum"
+      ],
+      "answer": 0,
+      "explain": "Gyanmala means garland of wisdom."
+    },
+    {
+      "q": "Where is the Gyanmala Bhajan Khala based?",
+      "options": [
+        "Patan Durbar Square",
+        "Swayambhu",
+        "Bhaktapur",
+        "Pokhara"
+      ],
+      "answer": 1,
+      "explain": "It is based at a rest house at Swayambhu, Kathmandu."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

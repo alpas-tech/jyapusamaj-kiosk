@@ -1,0 +1,18 @@
+{
+ "id": "story-halchowk-bhairab-dance-1",
+ "hash": "17c2960da415",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7417,
+ "text": "A legend says that when plague struck old Kathmandu, Akash Bhairab came down from the sky, sheltered in the Halchok hills and saved the people.",
+ "seconds": 10.475,
+ "charsPerSec": 13.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

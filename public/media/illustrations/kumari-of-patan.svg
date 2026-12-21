@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artistic reconstruction of the Kumari of Patan (generated artistic reconstruction)">
+<title>Kumari of Patan — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#32040c" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#5f4f19" opacity=".12"/>
+<g transform="translate(400,330) scale(2.4)"><path d="M-26 0 L26 0 L34 96 L-34 96Z" fill="#C8102E"/><path d="M-34 88 L34 88 L34 96 L-34 96Z" fill="#D4AF37"/><path d="M-20 -46 Q0 -54 20 -46 L24 6 L-24 6Z" fill="#000000"/><rect x="-24" y="-2" width="48" height="9" fill="#D4AF37"/><path d="M-22 -46 L18 -46 L-6 20 L-24 10Z" fill="#F5E6C8" opacity=".9"/><rect x="-5" y="-60" width="10" height="12" fill="#b07a55"/><circle cx="0" cy="-74" r="16" fill="#b07a55"/><path d="M-16 -78 Q0 -96 16 -78 Q10 -88 0 -88 Q-10 -88 -16 -78Z" fill="#1e1410"/><path d="M-22 -40 L-34 10" stroke="#000000" stroke-width="9" stroke-linecap="round"/><path d="M22 -40 L34 10" stroke="#000000" stroke-width="9" stroke-linecap="round"/></g>
+<rect x="0" y="594" width="800" height="6" fill="#C8102E"/>
+</svg>

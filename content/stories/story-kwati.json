@@ -1,0 +1,60 @@
+{
+  "id": "story-kwati",
+  "entityId": "kwati",
+  "title": "Why kwati? A soup for the rainy season",
+  "category": "food",
+  "status": "published",
+  "palette": [
+    "#8A5A2B",
+    "#C9A24A",
+    "#3E6B2F",
+    "#5B3A1E"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Rain on the roof",
+      "narration": "In the monsoon, farmers spent long days planting rice in muddy fields. The rice store ran low before the next harvest.",
+      "spoken": "In the monsoon, farmers spent long days planting rice in muddy fields. The rice store ran low before the next harvest.",
+      "visual": "rice-field",
+      "audioId": "story-kwati-1",
+      "hash": "cdeabcb9c850"
+    },
+    {
+      "n": 2,
+      "heading": "Beans that sprouted",
+      "narration": "One explanation, told by a Patan lecturer, is that rain dripped through straw roofs into baskets of stored beans. The beans sprouted, and families cooked them so nothing was wasted.",
+      "spoken": "One explanation, told by a Patan lecturer, is that rain dripped through straw roofs into baskets of stored beans. The beans sprouted, and families cooked them so nothing was wasted.",
+      "visual": "storyteller",
+      "audioId": "story-kwati-2",
+      "hash": "15c12353123e"
+    },
+    {
+      "n": 3,
+      "heading": "Hot soup",
+      "narration": "The sprouted beans became kwati, which means hot soup. It gave warmth and strength to people working in the fields.",
+      "spoken": "The sprouted beans became kwati, which means hot soup. It gave warmth and strength to people working in the fields.",
+      "visual": "food-plate",
+      "audioId": "story-kwati-3",
+      "hash": "ef7eb78dc2eb"
+    },
+    {
+      "n": 4,
+      "heading": "How many beans?",
+      "narration": "Many people say kwati needs nine beans. But Newar elders told the Kathmandu Post that there was never a fixed rule, and some count more than a dozen.",
+      "spoken": "Many people say kwati needs nine beans. But Newar elders told the Kathmandu Post that there was never a fixed rule, and some count more than a dozen.",
+      "visual": "community-gathering",
+      "audioId": "story-kwati-4",
+      "hash": "a77dc4ef8267"
+    },
+    {
+      "n": 5,
+      "heading": "A share for the frogs",
+      "narration": "On Gunhu Punhi, the full moon of Gunla, families eat kwati together, and some first offer a little to the frogs of the rainy-season fields.",
+      "spoken": "On Gunhu Punhi, the full moon of Gunla, families eat kwati together, and some first offer a little to the frogs of the rainy-season fields.",
+      "visual": "ritual-offering",
+      "audioId": "story-kwati-5",
+      "hash": "a86053b463f4"
+    }
+  ]
+}

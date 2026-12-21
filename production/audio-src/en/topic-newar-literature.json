@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-literature",
+ "hash": "8e6469df1825",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7694,
+ "text": "Newar literature. Newar literature stretches from 14th-century medical and legal books through Malla-era royal poetry and dance-dramas to the 20th-century Renaissance and modern writing, much of it produced under censorship and even in prison. Malla-era songs and dance-dramas such as Kartika Pyakhan are still performed in Patan, linking literature, music and festival life.",
+ "seconds": 25.2,
+ "charsPerSec": 14.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

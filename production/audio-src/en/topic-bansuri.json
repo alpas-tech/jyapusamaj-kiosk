@@ -1,0 +1,18 @@
+{
+ "id": "topic-bansuri",
+ "hash": "75b8af8d63b2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7294,
+ "text": "Bansuri. The bansuri is a side-blown bamboo flute with six holes. In Newar music it carries the melody in dapha singing and has its own flute ensembles, and it is one of the few instruments played during the monsoon rest. The main melodic voice in Newar devotional ensembles.",
+ "seconds": 18.95,
+ "charsPerSec": 14.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

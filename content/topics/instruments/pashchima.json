@@ -1,0 +1,118 @@
+{
+  "id": "pashchima",
+  "category": "instruments",
+  "subcategory": "membranophone (drum)",
+  "title": {
+    "en": "Pashchima drum",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Paschima",
+    "Pachimā",
+    "Pacimā"
+  ],
+  "nepalBhasa": [],
+  "summary": "The pashchima is a Newar drum said in legend to have been handed down by Krishna. It is one of the drums of dapha ensembles, accompanies flute groups, and is especially associated with Bhaktapur.",
+  "description": "The pashchima (also paschima) is listed among the membranophones of Newar music and is one of the percussion instruments of the dapha devotional ensemble, alongside the dhime, khin, naykhin, nagara and damaru. Newar tradition says the pashchima was handed down by Krishna, just as the dhime is attributed to Mahadev. Scholars note that Bhaktapur is renowned for its pashchima playing, and the instrument also accompanies bansuri flute groups. It is played in the Mahakali Pyakhan of Bhaktapur together with the mwali pipe and cymbals. Its physical construction and exact playing technique are not described in the sources available to this project, so details are not given here.",
+  "history": null,
+  "culturalSignificance": "Bhaktapur is particularly renowned for the pashchima.",
+  "religiousSignificance": "Its legendary origin with Krishna links it to Vaishnava devotion.",
+  "socialSignificance": null,
+  "traditions": [
+    "Played in dapha ensembles",
+    "Accompanies bansuri flute groups",
+    "Accompanies Mahakali Pyakhan"
+  ],
+  "geography": [
+    "Bhaktapur",
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Bhaktapur is renowned for pashchima playing."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Said to have been handed down by Krishna"
+  ],
+  "events": [
+    "Indra Jatra (Mahakali Pyakhan)"
+  ],
+  "facts": [
+    "Legend says the pashchima was handed down by Krishna.",
+    "It is one of the drums of the dapha devotional ensemble."
+  ],
+  "audiences": {
+    "child": "The pashchima is a drum that, according to an old story, was given to people by the god Krishna.",
+    "tourist": "The pashchima is most associated with Bhaktapur; it can be heard with Mahakali dancers during Indra Jatra in Kathmandu.",
+    "advanced": "Construction and technique are not documented in sources accessible here; Wegner's Drumming in Bhaktapur (2023) is the likely authority."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "played in"
+    },
+    {
+      "id": "bansuri",
+      "relation": "accompanies"
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "relation": "accompanies"
+    },
+    {
+      "id": "khin",
+      "relation": "played alongside"
+    }
+  ],
+  "sources": [
+    "src-music-002",
+    "src-music-016",
+    "src-music-018",
+    "src-music-009",
+    "src-music-033"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "drum",
+    "palette": [
+      "#7b4b2a",
+      "#eadbb8",
+      "#a0522d"
+    ],
+    "features": [
+      "Newar membranophone (drum); exact shape not documented in available sources"
+    ],
+    "caption": "Pashchima drum: generic illustration; construction details not yet documented"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which god is said to have handed down the pashchima?",
+      "options": [
+        "Krishna",
+        "Indra",
+        "Ganesh"
+      ],
+      "answer": 0,
+      "explain": "Newar tradition attributes the pashchima to Krishna."
+    }
+  ],
+  "status": "pending-review",
+  "statusReason": "Ensemble role and legend are sourced, but the drum's physical construction and playing technique could not be verified from accessible sources (the main scholarly source, Wegner 2023, was not reachable). Needs construction details before publication with an illustration.",
+  "version": 1
+}

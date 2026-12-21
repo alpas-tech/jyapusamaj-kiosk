@@ -1,0 +1,3213 @@
+{
+  "count": 461,
+  "terms": [
+    {
+      "term": "ज्यापू",
+      "romanized": "Jyapu",
+      "meaning": "Newar farmer; explained by a Patan scholar as from jya (work), \"one who can work\"",
+      "entityId": "jyapu-agriculture",
+      "entityTitle": "Jyapu farming",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "ku",
+      "meaning": "crooked hoe used to dig and till fields (kodali in Nepali)",
+      "entityId": "jyapu-agriculture",
+      "entityTitle": "Jyapu farming",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "kalimati",
+      "meaning": "black clay formerly mixed into compost",
+      "entityId": "jyapu-agriculture",
+      "entityTitle": "Jyapu farming",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "Sithi Nakha",
+      "meaning": "festival of the sixth day, when wells and water sources are cleaned before the monsoon",
+      "entityId": "rice-cultivation",
+      "entityTitle": "The rice year in the Kathmandu Valley",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "Sinajya",
+      "meaning": "the intense rice-planting season; understood as hard, do-or-die work",
+      "entityId": "rice-cultivation",
+      "entityTitle": "The rice year in the Kathmandu Valley",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "byan: jaa nakegu",
+      "meaning": "To feed rice to frogs",
+      "entityId": "rice-planting-rituals",
+      "entityTitle": "Rice-Planting Rituals and the Feeding of Frogs",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "dyo chaye",
+      "meaning": "The god's share of a feast, set aside before people eat",
+      "entityId": "rice-planting-rituals",
+      "entityTitle": "Rice-Planting Rituals and the Feeding of Frogs",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "Sinājyā (song)",
+      "meaning": "a seasonal song type associated with rice transplanting",
+      "entityId": "ropain-transplanting",
+      "entityTitle": "Rice transplanting and Sinajya",
+      "category": "agriculture"
+    },
+    {
+      "term": null,
+      "romanized": "baha",
+      "meaning": "Newar Buddhist monastic courtyard (Sanskrit vihara)",
+      "entityId": "bahal-courtyard",
+      "entityTitle": "Baha and Bahi: Newar Monastic Courtyards",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "bahi",
+      "meaning": "another type of Newar monastic courtyard",
+      "entityId": "bahal-courtyard",
+      "entityTitle": "Baha and Bahi: Newar Monastic Courtyards",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "kvahpah dyah",
+      "meaning": "main public shrine deity of a baha",
+      "entityId": "bahal-courtyard",
+      "entityTitle": "Baha and Bahi: Newar Monastic Courtyards",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "agam",
+      "meaning": "secret esoteric shrine",
+      "entityId": "bahal-courtyard",
+      "entityTitle": "Baha and Bahi: Newar Monastic Courtyards",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "digu dyah",
+      "meaning": "lineage deity",
+      "entityId": "bahal-courtyard",
+      "entityTitle": "Baha and Bahi: Newar Monastic Courtyards",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "hiti",
+      "meaning": "stone water spout (term used since the early Malla period)",
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "hitimanga",
+      "meaning": "makara-shaped spout head",
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "hitigah",
+      "meaning": "sunken basin of a hiti",
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "hiti du",
+      "meaning": "terracotta pipe feeding the spout",
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "pukhu",
+      "meaning": "pond",
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "tunala",
+      "meaning": "carved wooden roof strut",
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "dhalin",
+      "meaning": "closely spaced floor joists",
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "phale / phalacha",
+      "meaning": "platform; Newar name for a pati",
+      "entityId": "pati-rest-house",
+      "entityTitle": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "madu",
+      "meaning": "mandapa, a columned pavilion",
+      "entityId": "pati-rest-house",
+      "entityTitle": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "category": "architecture"
+    },
+    {
+      "term": "तिकिझ्या:",
+      "romanized": "tikijhya",
+      "meaning": "lattice window, the most common type, usually on the second floor",
+      "entityId": "tiki-jhya-window",
+      "entityTitle": "Tiki Jhya and Newar Carved Windows",
+      "category": "architecture"
+    },
+    {
+      "term": "सँझ्या:",
+      "romanized": "sanjhya",
+      "meaning": "projecting bay window of three units, usually on the third floor",
+      "entityId": "tiki-jhya-window",
+      "entityTitle": "Tiki Jhya and Newar Carved Windows",
+      "category": "architecture"
+    },
+    {
+      "term": "गा:झ्या:",
+      "romanized": "gajhya",
+      "meaning": "projecting window under the roof",
+      "entityId": "tiki-jhya-window",
+      "entityTitle": "Tiki Jhya and Newar Carved Windows",
+      "category": "architecture"
+    },
+    {
+      "term": "पासुखा झ्या:",
+      "romanized": "pasukha jhya",
+      "meaning": "five-unit window symbolising the five Buddhas, found on monastery shrines",
+      "entityId": "tiki-jhya-window",
+      "entityTitle": "Tiki Jhya and Newar Carved Windows",
+      "category": "architecture"
+    },
+    {
+      "term": "लुँझ्याः",
+      "romanized": "lunjhya",
+      "meaning": "golden window, e.g. at Patan Durbar",
+      "entityId": "tiki-jhya-window",
+      "entityTitle": "Tiki Jhya and Newar Carved Windows",
+      "category": "architecture"
+    },
+    {
+      "term": null,
+      "romanized": "khvāhpāh",
+      "meaning": "Mask; ba khvāhpāh is a half mask that leaves the mouth free, used in comic plays (Toffin)",
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts"
+    },
+    {
+      "term": null,
+      "romanized": "dya / dyo",
+      "meaning": "God; the same word is used for a dance mask, because the mask is regarded as the deity itself (Alsop)",
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts"
+    },
+    {
+      "term": null,
+      "romanized": "pyākhã",
+      "meaning": "Dance or dance-drama, in which masks are worn",
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts"
+    },
+    {
+      "term": null,
+      "romanized": "thāsā",
+      "meaning": "Clay mould used to shape masks",
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts"
+    },
+    {
+      "term": null,
+      "romanized": "Pum",
+      "meaning": "Nepal Bhasa name for the Chitrakar painter caste, the usual mask makers",
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts"
+    },
+    {
+      "term": "पौभा",
+      "romanized": "paubha",
+      "meaning": "Newar religious painting on cloth",
+      "entityId": "paubha-painting",
+      "entityTitle": "Paubha Painting",
+      "category": "arts"
+    },
+    {
+      "term": "पुं",
+      "romanized": "Pun",
+      "meaning": "Nepal Bhasa name for the Chitrakar painter caste",
+      "entityId": "paubha-painting",
+      "entityTitle": "Paubha Painting",
+      "category": "arts"
+    },
+    {
+      "term": null,
+      "romanized": "mikha chayekegu",
+      "meaning": "ritual \"opening of the eyes\", when the deity's eyes are painted last",
+      "entityId": "paubha-painting",
+      "entityTitle": "Paubha Painting",
+      "category": "arts"
+    },
+    {
+      "term": "गा",
+      "romanized": "gā",
+      "meaning": "shawl wrapped around the upper body",
+      "entityId": "ga-shawl",
+      "entityTitle": "Gā (Newa shawl)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "bhulaya ga",
+      "meaning": "a type of shawl worn by the patriarch of the groom's family in Jyapu weddings, once a sign of wealth",
+      "entityId": "ga-shawl",
+      "entityTitle": "Gā (Newa shawl)",
+      "category": "clothing"
+    },
+    {
+      "term": "हाकु पतासि",
+      "romanized": "hāku patāsi",
+      "meaning": "black sari; the black cotton sari with a red border worn by Newa women",
+      "entityId": "haku-patasi",
+      "entityTitle": "Haku Patasi (black sari with red border)",
+      "category": "clothing"
+    },
+    {
+      "term": "हाकु पर्सि",
+      "romanized": "hāku parsi",
+      "meaning": "alternative name for the same garment",
+      "entityId": "haku-patasi",
+      "entityTitle": "Haku Patasi (black sari with red border)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "kinara",
+      "meaning": "the coloured border of the patasi",
+      "entityId": "haku-patasi",
+      "entityTitle": "Haku Patasi (black sari with red border)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "ihi parsi",
+      "meaning": "sari given to a girl at Ihi, marking the change from childhood attire",
+      "entityId": "ihi-attire",
+      "entityTitle": "Ihi and Bahra attire (girls' rite-of-passage dress)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "ka wayekegu",
+      "meaning": "thread making performed by Jyapu girls on the first day of Ihi",
+      "entityId": "ihi-attire",
+      "entityTitle": "Ihi and Bahra attire (girls' rite-of-passage dress)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "tikmaa",
+      "meaning": "ornament worn by girls at Ihi and Bahra",
+      "entityId": "ihi-attire",
+      "entityTitle": "Ihi and Bahra attire (girls' rite-of-passage dress)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "pyaakhan angu",
+      "meaning": "silver dance ring worn at Ihi, Bahra and weddings",
+      "entityId": "ihi-attire",
+      "entityTitle": "Ihi and Bahra attire (girls' rite-of-passage dress)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "tuki",
+      "meaning": "ear studs worn by women after the Janku old-age procession",
+      "entityId": "janku-attire",
+      "entityTitle": "Janku attire (dress for rice-feeding and old-age rites)",
+      "category": "clothing"
+    },
+    {
+      "term": "मिसालं",
+      "romanized": "misālan",
+      "meaning": "blouse fastened with cloth ties, worn with the patasi",
+      "entityId": "jyapu-attire-female",
+      "entityTitle": "Jyapu and Newa women's traditional attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "jani / patuka",
+      "meaning": "long white cloth tied around the waist like a belt",
+      "entityId": "jyapu-attire-female",
+      "entityTitle": "Jyapu and Newa women's traditional attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "sachika",
+      "meaning": "three-part red thread braided into the hair",
+      "entityId": "jyapu-attire-female",
+      "entityTitle": "Jyapu and Newa women's traditional attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "chakti laakan",
+      "meaning": "red velvet slippers",
+      "entityId": "jyapu-attire-female",
+      "entityTitle": "Jyapu and Newa women's traditional attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "bhamcha laakan",
+      "meaning": "more decorated slippers worn by brides",
+      "entityId": "jyapu-attire-female",
+      "entityTitle": "Jyapu and Newa women's traditional attire",
+      "category": "clothing"
+    },
+    {
+      "term": "तपालं",
+      "romanized": "tapālan",
+      "meaning": "long shirt, the basic men's garment",
+      "entityId": "jyapu-attire-male",
+      "entityTitle": "Newa men's traditional attire: tapālan and suruwā",
+      "category": "clothing"
+    },
+    {
+      "term": "सुरुवा:",
+      "romanized": "suruwā",
+      "meaning": "tight-fitting trousers",
+      "entityId": "jyapu-attire-male",
+      "entityTitle": "Newa men's traditional attire: tapālan and suruwā",
+      "category": "clothing"
+    },
+    {
+      "term": "सँय कयता",
+      "romanized": "sayn kaytā",
+      "meaning": "baggy raw-silk trousers gathered at the knee, worn mostly by merchants and courtiers until the 1930s",
+      "entityId": "jyapu-attire-male",
+      "entityTitle": "Newa men's traditional attire: tapālan and suruwā",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "kalli",
+      "meaning": "thick silver anklets",
+      "entityId": "kalli-anklets",
+      "entityTitle": "Kalli (silver anklets)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "sinhakhwa kalli",
+      "meaning": "thick anklet carved with a lion's face",
+      "entityId": "kalli-anklets",
+      "entityTitle": "Kalli (silver anklets)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "tutibaggi",
+      "meaning": "pair of anklets placed on a new bride by her father-in-law",
+      "entityId": "kalli-anklets",
+      "entityTitle": "Kalli (silver anklets)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "agni chakchuu",
+      "meaning": "\"fire eye\": the silver third eye set in the Kumari's forehead tika",
+      "entityId": "kumari-attire",
+      "entityTitle": "Attire of the Kumari (living goddess)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "lunswan",
+      "meaning": "gold head ornament worn by brides",
+      "entityId": "newar-bridal-attire",
+      "entityTitle": "Newa bridal attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "nyapu sikha",
+      "meaning": "five-chain side head ornament",
+      "entityId": "newar-bridal-attire",
+      "entityTitle": "Newa bridal attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "dufanga",
+      "meaning": "red decorative cloth covering the bride's vehicle in Jyapu weddings",
+      "entityId": "newar-bridal-attire",
+      "entityTitle": "Newa bridal attire",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "makashi",
+      "meaning": "U-shaped gold or silver earrings worn with haku patasi",
+      "entityId": "newar-jewellery",
+      "entityTitle": "Newa traditional jewellery",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "bhimpumaa",
+      "meaning": "necklace of red coral beads",
+      "entityId": "newar-jewellery",
+      "entityTitle": "Newa traditional jewellery",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "sinkhwa chura",
+      "meaning": "open-ended bracelet with animal-head terminals",
+      "entityId": "newar-jewellery",
+      "entityTitle": "Newa traditional jewellery",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "tayo",
+      "meaning": "hollow hexagonal or octagonal pendant",
+      "entityId": "tayo-necklace",
+      "entityTitle": "Tayo (Newa ritual necklace)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "biza",
+      "meaning": "necklace support of repoussé panels",
+      "entityId": "tayo-necklace",
+      "entityTitle": "Tayo (Newa ritual necklace)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "paka",
+      "meaning": "circular clasp",
+      "entityId": "tayo-necklace",
+      "entityTitle": "Tayo (Newa ritual necklace)",
+      "category": "clothing"
+    },
+    {
+      "term": null,
+      "romanized": "nagpa",
+      "meaning": "snake heads guarding the pendant",
+      "entityId": "tayo-necklace",
+      "entityTitle": "Tayo (Newa ritual necklace)",
+      "category": "clothing"
+    },
+    {
+      "term": "गुथि",
+      "romanized": "guthi",
+      "meaning": "Community trust or association, usually endowed with land",
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions"
+    },
+    {
+      "term": null,
+      "romanized": "guthiyar",
+      "meaning": "A member of a guthi",
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions"
+    },
+    {
+      "term": null,
+      "romanized": "thakali",
+      "meaning": "The eldest member and head of a guthi, whose consent is needed for most decisions",
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions"
+    },
+    {
+      "term": null,
+      "romanized": "sana guthi",
+      "meaning": "Association whose members help a bereaved family carry out funeral and death rites",
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions"
+    },
+    {
+      "term": null,
+      "romanized": "si guthi",
+      "meaning": "Death-rite association; members pool funds to cover funerals of member families",
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions"
+    },
+    {
+      "term": "ज्यापु समाज यल",
+      "romanized": "Jyapu Samaj Yala",
+      "meaning": "Jyapu Society of Yala (Lalitpur), the organisation's own name",
+      "entityId": "jyapu-samaj-lalitpur",
+      "entityTitle": "Jyapu Samaj, Lalitpur (Yala)",
+      "category": "community-institutions"
+    },
+    {
+      "term": "शैक्षिक व आर्थिक उन्नतिया प्रवर्धन, प्रविधियुक्त कृषि हस्तकला व पर्यटन",
+      "romanized": "Shaikshik va arthik unnatiya pravardhan, pravidhiyukta krishi hastakala va paryatan",
+      "meaning": "The organisation's motto: promoting educational and economic progress, technology-based agriculture, handicrafts and tourism",
+      "entityId": "jyapu-samaj-lalitpur",
+      "entityTitle": "Jyapu Samaj, Lalitpur (Yala)",
+      "category": "community-institutions"
+    },
+    {
+      "term": null,
+      "romanized": "thajya",
+      "meaning": "the lost-wax casting method (Newari term given by the Patan Museum)",
+      "entityId": "lost-wax-metal-casting",
+      "entityTitle": "Lost-Wax Metal Casting",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "phosi",
+      "meaning": "copper vessel used to boil black dye",
+      "entityId": "newar-handloom-weaving",
+      "entityTitle": "Newa handloom weaving and dyeing",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "torana",
+      "meaning": "carved panel over a doorway or window",
+      "entityId": "newar-wood-carving",
+      "entityTitle": "Newar Wood Carving",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "thojya",
+      "meaning": "repoussé, literally \"hammering work\"",
+      "entityId": "repousse-metalwork",
+      "entityTitle": "Repoussé Metalwork",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "khalu",
+      "meaning": "floor-mounted anvil",
+      "entityId": "repousse-metalwork",
+      "entityTitle": "Repoussé Metalwork",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "thoyagu mugah",
+      "meaning": "rectangular-headed hammer",
+      "entityId": "repousse-metalwork",
+      "entityTitle": "Repoussé Metalwork",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "jhau",
+      "meaning": "pitch-like backing of mustard oil, resin and brick dust",
+      "entityId": "repousse-metalwork",
+      "entityTitle": "Repoussé Metalwork",
+      "category": "craftsmanship"
+    },
+    {
+      "term": null,
+      "romanized": "Dhimey Baja",
+      "meaning": "traditional ensemble of drums, cymbals and flute historically played by Jyapus",
+      "entityId": "jyapu-identity-movement",
+      "entityTitle": "Jyapu identity and cultural pride",
+      "category": "cultural-preservation"
+    },
+    {
+      "term": null,
+      "romanized": "Jay Ma Bhaye",
+      "meaning": "\"long live the mother tongue\", a greeting-slogan popular in the 1970s during years of suppression",
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation"
+    },
+    {
+      "term": null,
+      "romanized": "Nepal Bhasa Manka Khala",
+      "meaning": "a Nepal Bhasa organisation founded in 1979",
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation"
+    },
+    {
+      "term": null,
+      "romanized": "Gaan: Pyakhan",
+      "meaning": "Newar name of the Asta Matrika dance",
+      "entityId": "asta-matrika-dance-patan",
+      "entityTitle": "Asta Matrika Dance of Patan (Gaan Pyakhan)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Dev Gad",
+      "meaning": "The dancers who represent the deities",
+      "entityId": "asta-matrika-dance-patan",
+      "entityTitle": "Asta Matrika Dance of Patan (Gaan Pyakhan)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Charya Giti",
+      "meaning": "Devotional songs that accompany the dance",
+      "entityId": "charya-nritya",
+      "entityTitle": "Charya Nritya (Charya dance)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Dyo Pyakhan",
+      "meaning": "Dance of the gods",
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "jwokalu",
+      "meaning": "Helpers who massage the dancers' feet",
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "kisli",
+      "meaning": "Earthenware vessel of rice, betel nut and a coin offered to the deities",
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Dyo Gan Hilegu",
+      "meaning": "Ceremony handing responsibility to a new group of dancers",
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Dya Chhen",
+      "meaning": "Common god-house in Halchok where the deities are kept",
+      "entityId": "halchowk-bhairab-dance",
+      "entityTitle": "Halchowk Akash Bhairab Dance (Sawa Bhakku)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "naike",
+      "meaning": "Head of the guthi",
+      "entityId": "halchowk-bhairab-dance",
+      "entityTitle": "Halchowk Akash Bhairab Dance (Sawa Bhakku)",
+      "category": "dances"
+    },
+    {
+      "term": "कात्तिक प्याखं",
+      "romanized": "kāttik pyākhaṃ",
+      "meaning": "The dance-drama of the month of Kartik",
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "pyākhaṃ",
+      "meaning": "Dance or dance-drama",
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Batha Pyakha",
+      "meaning": "Satirical acts added to Kartik Nach",
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances"
+    },
+    {
+      "term": "लाखे",
+      "romanized": "lākhe",
+      "meaning": "Demon figure who became a protector",
+      "entityId": "lakhe-dance",
+      "entityTitle": "Lakhe dance",
+      "category": "dances"
+    },
+    {
+      "term": "झ्यालिंचा",
+      "romanized": "jhyālinchā",
+      "meaning": "The small boy who teases the Lakhe",
+      "entityId": "lakhe-dance",
+      "entityTitle": "Lakhe dance",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Mi Pwa Lakhe",
+      "meaning": "Patan's fire-blowing Lakhe",
+      "entityId": "lakhe-dance",
+      "entityTitle": "Lakhe dance",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "devgan",
+      "meaning": "Performer who embodies a deity in the dance",
+      "entityId": "navadurga-dance",
+      "entityTitle": "Navadurga Dance (Thecho, Lalitpur)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "mu dya",
+      "meaning": "Main deity carried by the dancers",
+      "entityId": "navadurga-dance",
+      "entityTitle": "Navadurga Dance (Thecho, Lalitpur)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Deyh Bhuwey",
+      "meaning": "Great communal feast of the 12-year jatra",
+      "entityId": "navadurga-dance",
+      "entityTitle": "Navadurga Dance (Thecho, Lalitpur)",
+      "category": "dances"
+    },
+    {
+      "term": "पुलुकिसि",
+      "romanized": "Pulukisi",
+      "meaning": "Spelling used for the Bhaktapur elephant figure (Wikipedia)",
+      "entityId": "pulukisi",
+      "entityTitle": "Pulukisi (Indra's elephant dance)",
+      "category": "dances"
+    },
+    {
+      "term": null,
+      "romanized": "Pwaklo",
+      "meaning": "A sleeveless vest; the Nepal Bhasa word behind the name Pwaklo Jatra",
+      "entityId": "bhoto-jatra",
+      "entityTitle": "Bhoto Jatra",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yoh si Dyo / Yosin Dya",
+      "meaning": "Tall ceremonial pole raised and pulled down at the new year",
+      "entityId": "bisket-jatra",
+      "entityTitle": "Bisket Jatra (Bhaktapur)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Thane and Kwane",
+      "meaning": "Upper and lower halves of Bhaktapur that compete to pull the chariot",
+      "entityId": "bisket-jatra",
+      "entityTitle": "Bisket Jatra (Bhaktapur)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Sa",
+      "meaning": "Cow",
+      "entityId": "gai-jatra-saparu",
+      "entityTitle": "Gai Jatra (Sa Paru)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Paru",
+      "meaning": "First day of a lunar fortnight",
+      "entityId": "gai-jatra-saparu",
+      "entityTitle": "Gai Jatra (Sa Paru)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Taha-macha / tahasa",
+      "meaning": "Tall bamboo cow frame or chariot carried in the procession",
+      "entityId": "gai-jatra-saparu",
+      "entityTitle": "Gai Jatra (Sa Paru)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Sa La",
+      "meaning": "Path of the cow, the procession route",
+      "entityId": "gai-jatra-saparu",
+      "entityTitle": "Gai Jatra (Sa Paru)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Jagat",
+      "meaning": "Children stretching ropes across roads to collect coins from passers-by",
+      "entityId": "gathamuga-charhe",
+      "entityTitle": "Gathamuga Charhe (Ghantakarna)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Bau wayegu",
+      "meaning": "Household offering to keep spirits outside",
+      "entityId": "gathamuga-charhe",
+      "entityTitle": "Gathamuga Charhe (Ghantakarna)",
+      "category": "festivals"
+    },
+    {
+      "term": "गुंला",
+      "romanized": "Gunla",
+      "meaning": "Tenth month of Nepal Sambat; from gum (virtue, merit) and la (month)",
+      "entityId": "gunla",
+      "entityTitle": "Gunla (Holy Buddhist Month)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Gunla Bajan",
+      "meaning": "Devotional music played on pilgrimages during the month",
+      "entityId": "gunla",
+      "entityTitle": "Gunla (Holy Buddhist Month)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Dyah Thayegu",
+      "meaning": "Making small clay stupas from moulds",
+      "entityId": "gunla",
+      "entityTitle": "Gunla (Holy Buddhist Month)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Bahidyah Bwayegu",
+      "meaning": "Display of Buddha images and paubha paintings in courtyards",
+      "entityId": "gunla",
+      "entityTitle": "Gunla (Holy Buddhist Month)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Bwo-gi",
+      "meaning": "Pre-dawn circuit of Patan's four stupas",
+      "entityId": "gunla",
+      "entityTitle": "Gunla (Holy Buddhist Month)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Dhaalasikwo Manandhar Sana:gu Khala",
+      "meaning": "Registered committee of the Dhaalasikwo Manandhars who raise the Chir",
+      "entityId": "holi-in-newar-tradition",
+      "entityTitle": "Holi in Newar tradition (Holi Punhi and the Chir)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Gun Punhi",
+      "meaning": "Full moon of Gunla, the Newar name for the Janai Purnima full moon",
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "entityTitle": "Janai Purnima at Kumbheshwar, Patan (Gun Punhi)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Mata",
+      "meaning": "Light or lamp",
+      "entityId": "mataya",
+      "entityTitle": "Mataya (Festival of Lights of Patan)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Ya",
+      "meaning": "Procession, from yatra/jatra",
+      "entityId": "mataya",
+      "entityTitle": "Mataya (Festival of Lights of Patan)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Neku",
+      "meaning": "Buffalo horn, blown at the head of the procession",
+      "entityId": "mataya",
+      "entityTitle": "Mataya (Festival of Lights of Patan)",
+      "category": "festivals"
+    },
+    {
+      "term": "म्हपुजा",
+      "romanized": "Mha Puja",
+      "meaning": "Worship of the self or body",
+      "entityId": "mha-puja",
+      "entityTitle": "Mha Puja",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Sagan Biyegu",
+      "meaning": "Giving the auspicious sagan offering",
+      "entityId": "mha-puja",
+      "entityTitle": "Mha Puja",
+      "category": "festivals"
+    },
+    {
+      "term": "खेलु इता:",
+      "romanized": "khelu itah",
+      "meaning": "Long burning wick",
+      "entityId": "mha-puja",
+      "entityTitle": "Mha Puja",
+      "category": "festivals"
+    },
+    {
+      "term": "क्वखा",
+      "romanized": "kwakha",
+      "meaning": "Sacred thread",
+      "entityId": "mha-puja",
+      "entityTitle": "Mha Puja",
+      "category": "festivals"
+    },
+    {
+      "term": "त:सिब्व",
+      "romanized": "tahsibwa",
+      "meaning": "Citron, symbol of long life",
+      "entityId": "mha-puja",
+      "entityTitle": "Mha Puja",
+      "category": "festivals"
+    },
+    {
+      "term": "नःलास्वने",
+      "romanized": "Nalaswane",
+      "meaning": "Sowing barley on the first day",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Kuchhi Bhoy",
+      "meaning": "Family feast on the eighth day",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": "स्याक्व त्याक्व",
+      "romanized": "Syakwa Tyakwa",
+      "meaning": "Rites of the ninth day",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": "चालं",
+      "romanized": "Chalan",
+      "meaning": "Tenth-day rites with barley shoots and tika",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": "पाया",
+      "romanized": "Paya",
+      "meaning": "Sword procession",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Nakhtya",
+      "meaning": "Feasts with relatives in the following days",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Agam Chhen",
+      "meaning": "House of the family's tutelary deity",
+      "entityId": "mohani-dashain",
+      "entityTitle": "Mohani (Newar Dashain)",
+      "category": "festivals"
+    },
+    {
+      "term": "कछला",
+      "romanized": "Kachhala",
+      "meaning": "First month of the Nepal Sambat calendar",
+      "entityId": "nepal-sambat-new-year",
+      "entityTitle": "Nepal Sambat New Year",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Bhintuna",
+      "meaning": "Name of the Nepal Sambat New Year rallies",
+      "entityId": "nepal-sambat-new-year",
+      "entityTitle": "Nepal Sambat New Year",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Pahan",
+      "meaning": "Guest",
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Pasa",
+      "meaning": "Friend",
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Charhe",
+      "meaning": "Fourteenth day of the lunar fortnight",
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals"
+    },
+    {
+      "term": "लुकु महाद्यः",
+      "romanized": "Luku Mahadyah",
+      "meaning": "Hidden Shiva, worshipped in a hole in the ground",
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals"
+    },
+    {
+      "term": "द्यः ल्वाकेगु",
+      "romanized": "Dyah Lwakegu",
+      "meaning": "Meeting of the deities (palanquins)",
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals"
+    },
+    {
+      "term": "चतांमरि",
+      "romanized": "chatanmari",
+      "meaning": "Rice flatbread thrown onto the palanquins",
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Panjaran",
+      "meaning": "Newar name for the almsgiving festival, interpreted as \"offering of five gifts\"",
+      "entityId": "pancha-dan",
+      "entityTitle": "Pancha Dan (Panjaran)",
+      "category": "festivals"
+    },
+    {
+      "term": "बुंग द्यः",
+      "romanized": "Bunga Dyah",
+      "meaning": "The deity of Bungamati, the Newar name for Rato Machhindranath",
+      "entityId": "rato-machhindranath-jatra",
+      "entityTitle": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Karunamaya",
+      "meaning": "The compassionate one, a name of the deity",
+      "entityId": "rato-machhindranath-jatra",
+      "entityTitle": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yakah Misaya Bhujya",
+      "meaning": "The day on which women pull the chariot at Iti Tole, Lagankhel",
+      "entityId": "rato-machhindranath-jatra",
+      "entityTitle": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Chakuwa Dyah",
+      "meaning": "The smaller companion chariot deity, also called Minnath",
+      "entityId": "rato-machhindranath-jatra",
+      "entityTitle": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": "सकि मना पुन्हि",
+      "romanized": "Saki Mana Punhi",
+      "meaning": "Alternative form of the festival name (Wikipedia)",
+      "entityId": "sakimila-punhi",
+      "entityTitle": "Sakimila Punhi (Sakimana Punhi)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "saki",
+      "meaning": "Taro (Nepal News)",
+      "entityId": "sakimila-punhi",
+      "entityTitle": "Sakimila Punhi (Sakimana Punhi)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Halimali",
+      "meaning": "Pictures of deities and temples made from roasted grains and boiled roots",
+      "entityId": "sakimila-punhi",
+      "entityTitle": "Sakimila Punhi (Sakimana Punhi)",
+      "category": "festivals"
+    },
+    {
+      "term": "मूस्वां",
+      "romanized": "muswan",
+      "meaning": "Sweet marjoram flowers, a special offering",
+      "entityId": "seto-machhindranath-jatra",
+      "entityTitle": "Seto Machhindranath Jatra (Jana Baha Dyah Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Sithi",
+      "meaning": "From Sanskrit shashthi, sixth (lunar day)",
+      "entityId": "sithi-nakha",
+      "entityTitle": "Sithi Nakha (Kumar Shashthi)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Nakha",
+      "meaning": "Festival",
+      "entityId": "sithi-nakha",
+      "entityTitle": "Sithi Nakha (Kumar Shashthi)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Pikhalakhu",
+      "meaning": "Mark or stone outside each house regarded as Kumar's place",
+      "entityId": "sithi-nakha",
+      "entityTitle": "Sithi Nakha (Kumar Shashthi)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Kwah Puja",
+      "meaning": "Worship of crows",
+      "entityId": "swanti-tihar",
+      "entityTitle": "Swanti (Newar Tihar)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Khicha Puja",
+      "meaning": "Worship of dogs",
+      "entityId": "swanti-tihar",
+      "entityTitle": "Swanti (Newar Tihar)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Sa Puja",
+      "meaning": "Worship of cows",
+      "entityId": "swanti-tihar",
+      "entityTitle": "Swanti (Newar Tihar)",
+      "category": "festivals"
+    },
+    {
+      "term": "लक्ष्मी द्य:",
+      "romanized": "Lakshmi Dyah",
+      "meaning": "Goddess of prosperity",
+      "entityId": "swanti-tihar",
+      "entityTitle": "Swanti (Newar Tihar)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Kija Puja",
+      "meaning": "Worship of brothers; kija means brother",
+      "entityId": "swanti-tihar",
+      "entityTitle": "Swanti (Newar Tihar)",
+      "category": "festivals"
+    },
+    {
+      "term": "सिला",
+      "romanized": "Sila",
+      "meaning": "Fourth month of the Nepal Sambat calendar, roughly Magh (February)",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "entityTitle": "Swasthani, Shree Panchami and Sila Chahre (festivals of Sila)",
+      "category": "festivals"
+    },
+    {
+      "term": "सिला चह्रे",
+      "romanized": "Sila Charhe",
+      "meaning": "Maha Shivaratri, the fourteenth day of the dark fortnight of Sila",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "entityTitle": "Swasthani, Shree Panchami and Sila Chahre (festivals of Sila)",
+      "category": "festivals"
+    },
+    {
+      "term": "सिला थ्व",
+      "romanized": "Sila Thwa",
+      "meaning": "Bright fortnight of Sila",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "entityTitle": "Swasthani, Shree Panchami and Sila Chahre (festivals of Sila)",
+      "category": "festivals"
+    },
+    {
+      "term": "सिला गा",
+      "romanized": "Sila Ga",
+      "meaning": "Dark fortnight of Sila",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "entityTitle": "Swasthani, Shree Panchami and Sila Chahre (festivals of Sila)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yenya",
+      "meaning": "The festival of Ye (Kathmandu)",
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yosin / Ya Sin",
+      "meaning": "The tall wooden pole carrying Indra's banner",
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yosin Thanegu",
+      "meaning": "Raising of the pole, which opens the festival",
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Upaku Wanegu",
+      "meaning": "Walking a route with lamps and incense in memory of relatives who died during the year",
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Pulu Kisi",
+      "meaning": "Indra's elephant, a masked figure searching for its master",
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Majipa Lakhey",
+      "meaning": "Demon dancer of Majipat, seen only at this time of year",
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yomari",
+      "meaning": "Steamed rice-flour dumpling with a sweet filling",
+      "entityId": "yomari-punhi",
+      "entityTitle": "Yomari Punhi",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Punhi",
+      "meaning": "Full-moon day",
+      "entityId": "yomari-punhi",
+      "entityTitle": "Yomari Punhi",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Yomari phonegu",
+      "meaning": "Going door to door asking for yomari",
+      "entityId": "yomari-punhi",
+      "entityTitle": "Yomari Punhi",
+      "category": "festivals"
+    },
+    {
+      "term": null,
+      "romanized": "Bayo and Mayo",
+      "meaning": "Two yomari shapes and fillings, said to symbolise the two sexes",
+      "entityId": "yomari-punhi",
+      "entityTitle": "Yomari Punhi",
+      "category": "festivals"
+    },
+    {
+      "term": "गुरुमापा",
+      "romanized": "Gurumāpā",
+      "meaning": "a giant ogre of Kathmandu folklore said to carry off naughty children",
+      "entityId": "gurumapa-legend",
+      "entityTitle": "Gurumapa, the ogre of Itum Bahal",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "kumhaḥ",
+      "meaning": "Newar rendering of Kumari, \"young girl / unmarried girl\"",
+      "entityId": "kumari-legend",
+      "entityTitle": "Legend of the Kumari, the living goddess",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Lasin",
+      "meaning": "a female Lakhe",
+      "entityId": "lakhe-legend",
+      "entityTitle": "Lakhe, the demon protector",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Jhyalincha",
+      "meaning": "the small boy-character who teases the Lakhe during the dance",
+      "entityId": "lakhe-legend",
+      "entityTitle": "Lakhe, the demon protector",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "khawpa",
+      "meaning": "the Lakhe mask",
+      "entityId": "lakhe-legend",
+      "entityTitle": "Lakhe, the demon protector",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Yala",
+      "meaning": "the Nepal Bhasa name of Patan / Lalitpur",
+      "entityId": "lalitpur-name-legend",
+      "entityTitle": "How Lalitpur got its name",
+      "category": "folklore"
+    },
+    {
+      "term": "ललित",
+      "romanized": "Lalit",
+      "meaning": "\"handsome\", the name given to the farmer in the legend",
+      "entityId": "lalitpur-name-legend",
+      "entityTitle": "How Lalitpur got its name",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Sinājyā",
+      "meaning": "summer song type, associated with rice transplanting",
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Tukājyā",
+      "meaning": "monsoon song type",
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Silu mye",
+      "meaning": "autumn song type",
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Holi mye",
+      "meaning": "late-winter (Shishir) song type",
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Dāphā",
+      "meaning": "devotional songs based on classical ragas, sung by dapha groups",
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "Sitalā Māju",
+      "meaning": "early-19th-century winter lament, one of the six seasonal songs",
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore"
+    },
+    {
+      "term": null,
+      "romanized": "anti",
+      "meaning": "the traditional vessel from which aila is poured",
+      "entityId": "aila",
+      "entityTitle": "Aila (Newar distilled spirit)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "shaga",
+      "meaning": "good luck; aila is offered for shaga on special occasions",
+      "entityId": "aila",
+      "entityTitle": "Aila (Newar distilled spirit)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "chho / chhon kwa",
+      "meaning": "curry of bamboo shoots and potato",
+      "entityId": "alu-tama",
+      "entityTitle": "Alu Tama (potato and bamboo shoot curry)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "chwahon",
+      "meaning": "bamboo shoot (tama in Nepali)",
+      "entityId": "alu-tama",
+      "entityTitle": "Alu Tama (potato and bamboo shoot curry)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "wo",
+      "meaning": "flat lentil cake",
+      "entityId": "bara-wo",
+      "entityTitle": "Wo and Bara (Newar lentil cakes)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "maye wo",
+      "meaning": "wo made from black gram paste",
+      "entityId": "bara-wo",
+      "entityTitle": "Wo and Bara (Newar lentil cakes)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "moo wo",
+      "meaning": "wo made from green gram paste",
+      "entityId": "bara-wo",
+      "entityTitle": "Wo and Bara (Newar lentil cakes)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "kasoo wo",
+      "meaning": "wo made from field pea paste",
+      "entityId": "bara-wo",
+      "entityTitle": "Wo and Bara (Newar lentil cakes)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "baji",
+      "meaning": "beaten rice (chiura in Nepali)",
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "taichin baji",
+      "meaning": "a sleek, fine variety",
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "sya baji",
+      "meaning": "soaked and fried beaten rice",
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "siya baji",
+      "meaning": "roasted, slightly red beaten rice",
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "pasa baji",
+      "meaning": "two palmfuls of beaten rice offered to elders",
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Baji nye dhuna laa?",
+      "meaning": "greeting literally \"have you eaten beaten rice?\", meaning \"have you had your snack?\"",
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "haku",
+      "meaning": "black",
+      "entityId": "choila",
+      "entityTitle": "Choila (Chhoyala)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "chhoyala",
+      "meaning": "roasted meat",
+      "entityId": "choila",
+      "entityTitle": "Choila (Chhoyala)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "haku chhoyala",
+      "meaning": "buffalo meat blackened over a straw fire, then spiced",
+      "entityId": "choila",
+      "entityTitle": "Choila (Chhoyala)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "mana chhoyala",
+      "meaning": "meat boiled before being spiced",
+      "entityId": "choila",
+      "entityTitle": "Choila (Chhoyala)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "dhau baji",
+      "meaning": "curd with beaten rice",
+      "entityId": "dhau-baji",
+      "entityTitle": "Dhau Baji (curd with beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "dhaubaji nakegu",
+      "meaning": "feeding curd and beaten rice to a pregnant woman",
+      "entityId": "dhau-baji",
+      "entityTitle": "Dhau Baji (curd with beaten rice)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "ghya / ghyo",
+      "meaning": "ghee (clarified butter)",
+      "entityId": "ghya-chaku",
+      "entityTitle": "Ghya Chaku (ghee and molasses)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "chaku",
+      "meaning": "jaggery taffy, cane molasses",
+      "entityId": "ghya-chaku",
+      "entityTitle": "Ghya Chaku (ghee and molasses)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Ghya Chaku Sanhu",
+      "meaning": "the first day of Magh (Maghe Sankranti), when ghee and chaku are eaten",
+      "entityId": "ghya-chaku",
+      "entityTitle": "Ghya Chaku (ghee and molasses)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "gwara",
+      "meaning": "round",
+      "entityId": "gwaramari",
+      "entityTitle": "Gwaramari",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "mari",
+      "meaning": "bread",
+      "entityId": "gwaramari",
+      "entityTitle": "Gwaramari",
+      "category": "food"
+    },
+    {
+      "term": "धौ",
+      "romanized": "dhau",
+      "meaning": "curd, yogurt",
+      "entityId": "juju-dhau",
+      "entityTitle": "Juju Dhau (Bhaktapur)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "juju",
+      "meaning": "king",
+      "entityId": "juju-dhau",
+      "entityTitle": "Juju Dhau (Bhaktapur)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "kataaro",
+      "meaning": "red clay pot in which juju dhau is set",
+      "entityId": "juju-dhau",
+      "entityTitle": "Juju Dhau (Bhaktapur)",
+      "category": "food"
+    },
+    {
+      "term": "क्वा",
+      "romanized": "kwa",
+      "meaning": "hot",
+      "entityId": "kwati",
+      "entityTitle": "Kwati (mixed sprouted bean soup)",
+      "category": "food"
+    },
+    {
+      "term": "ती",
+      "romanized": "ti",
+      "meaning": "soup",
+      "entityId": "kwati",
+      "entityTitle": "Kwati (mixed sprouted bean soup)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Gunhu Punhi (Gum Punhi, Kwati Punhi)",
+      "meaning": "the full moon of Gunla, when kwati is eaten",
+      "entityId": "kwati",
+      "entityTitle": "Kwati (mixed sprouted bean soup)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Nhyapu",
+      "meaning": "Buffalo brain, cooked with spices or boiled, sliced and fried",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Mye / Me",
+      "meaning": "Buffalo tongue",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Swan",
+      "meaning": "Lungs, often stuffed and fried",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Sen / Senla / Senlamu",
+      "meaning": "Buffalo liver dish",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Bhuttan (Bhutan)",
+      "meaning": "Stir-fried intestines and other digestive organs",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Bosyanndra",
+      "meaning": "Sausage-like intestine filled with seasoned blood",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "Hi / Chwahi",
+      "meaning": "Blood dishes",
+      "entityId": "newar-buffalo-dishes",
+      "entityTitle": "Newar Buffalo Dishes: Using the Whole Animal",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "suku",
+      "meaning": "straw mat on which guests sit",
+      "entityId": "newari-bhoj",
+      "entityTitle": "Newar Feast (Bhwey)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "lapte",
+      "meaning": "leaf plate on which the feast is served",
+      "entityId": "newari-bhoj",
+      "entityTitle": "Newar Feast (Bhwey)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "sisapusa",
+      "meaning": "fruit and vegetable slices that close the feast",
+      "entityId": "newari-bhoj",
+      "entityTitle": "Newar Feast (Bhwey)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "paun kwa",
+      "meaning": "sour soup made with Himalayan hog plum (lapsi)",
+      "entityId": "paun-kwa",
+      "entityTitle": "Paun Kwa (hog plum sour soup)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "amali",
+      "meaning": "hog plum (lapsi in Nepali)",
+      "entityId": "paun-kwa",
+      "entityTitle": "Paun Kwa (hog plum sour soup)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "musya-palu",
+      "meaning": "black soybeans with ginger",
+      "entityId": "samay-baji",
+      "entityTitle": "Samay Baji",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "waucha",
+      "meaning": "spiced greens (spinach)",
+      "entityId": "samay-baji",
+      "entityTitle": "Samay Baji",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "samay dwoh",
+      "meaning": "large displays of samay baji offered to deities during Yenya (Indra Jatra)",
+      "entityId": "samay-baji",
+      "entityTitle": "Samay Baji",
+      "category": "food"
+    },
+    {
+      "term": "खेन",
+      "romanized": "khen",
+      "meaning": "boiled and fried egg",
+      "entityId": "samay-baji",
+      "entityTitle": "Samay Baji",
+      "category": "food"
+    },
+    {
+      "term": "पालु",
+      "romanized": "palu",
+      "meaning": "finely chopped ginger",
+      "entityId": "samay-baji",
+      "entityTitle": "Samay Baji",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "sapu",
+      "meaning": "buffalo leaf tripe (also glossed as bone marrow in some sources)",
+      "entityId": "sapu-mhicha",
+      "entityTitle": "Sapu Mhicha",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "mhicha",
+      "meaning": "bag or pocket",
+      "entityId": "sapu-mhicha",
+      "entityTitle": "Sapu Mhicha",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "swan puka",
+      "meaning": "glossed as \"lung fried\"",
+      "entityId": "swan-puka",
+      "entityTitle": "Swan Puka",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "ma takha",
+      "meaning": "non-spicy jellied buffalo broth",
+      "entityId": "takha",
+      "entityTitle": "Takha and Sanyakhuna (jellied meat broths)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "sanyakhuna",
+      "meaning": "spicy jellied broth made with dried fish (sanya); also called palu takha",
+      "entityId": "takha",
+      "entityTitle": "Takha and Sanyakhuna (jellied meat broths)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "sanya",
+      "meaning": "dried small fish (anchovy)",
+      "entityId": "takha",
+      "entityTitle": "Takha and Sanyakhuna (jellied meat broths)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "mu bhalin",
+      "meaning": "head cook of a guthi feast",
+      "entityId": "takha",
+      "entityTitle": "Takha and Sanyakhuna (jellied meat broths)",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "taku thwon",
+      "meaning": "brown thwon, generally made from maize and drunk in winter",
+      "entityId": "thwon",
+      "entityTitle": "Thwon (Newar rice beer)",
+      "category": "food"
+    },
+    {
+      "term": "इर्हमधे",
+      "romanized": "irhamadhe",
+      "meaning": "name of the dish in a 1440 stone inscription at Pashupati (Classical Newar), per Wikipedia citing A Dictionary of Classical Newar",
+      "entityId": "yomari",
+      "entityTitle": "Yomari",
+      "category": "food"
+    },
+    {
+      "term": "एलमाधे",
+      "romanized": "elamadhe",
+      "meaning": "name of the dish by the end of the 17th century",
+      "entityId": "yomari",
+      "entityTitle": "Yomari",
+      "category": "food"
+    },
+    {
+      "term": "थिंला",
+      "romanized": "Thinla",
+      "meaning": "the Nepal Sambat month whose full moon is Yomari Punhi",
+      "entityId": "yomari",
+      "entityTitle": "Yomari",
+      "category": "food"
+    },
+    {
+      "term": null,
+      "romanized": "mayo / bayo",
+      "meaning": "two yomari forms: mayo filled with black lentils, bayo with chaku and sesame (Kathmandu Post)",
+      "entityId": "yomari",
+      "entityTitle": "Yomari",
+      "category": "food"
+    },
+    {
+      "term": "क्वबहा:",
+      "romanized": "Kwa Baha",
+      "meaning": "local Newar name of the monastery",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "Kwabaju",
+      "meaning": "affectionate local name for the main Buddha image",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "Bapacha",
+      "meaning": "boy priest who serves the main shrine",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites"
+    },
+    {
+      "term": "किपू",
+      "romanized": "Kipu",
+      "meaning": "Nepal Bhasa name of Kirtipur",
+      "entityId": "kirtipur",
+      "entityTitle": "Kirtipur",
+      "category": "heritage-sites"
+    },
+    {
+      "term": "यल लायकु",
+      "romanized": "Yala Layaku",
+      "meaning": "Patan (Yala) royal palace square",
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "chowk",
+      "meaning": "palace courtyard (Mul Chowk, Sundari Chowk, Keshav Narayan Chowk)",
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "phalcha",
+      "meaning": "rest platform / pavilion",
+      "entityId": "pimbahal-pokhari",
+      "entityTitle": "Pimbahal Pokhari",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "Bunga Dya",
+      "meaning": "local name of Rato Machhindranath",
+      "entityId": "rato-machhindranath-temple",
+      "entityTitle": "Rato Machhindranath Temples (Ta Bahal, Patan and Bungamati)",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "Kwa Pa Aju",
+      "meaning": "Newar name for the Buddha of the main shrine (as given by one source)",
+      "entityId": "uku-bahal",
+      "entityTitle": "Uku Bahal (Rudravarna Mahavihar)",
+      "category": "heritage-sites"
+    },
+    {
+      "term": null,
+      "romanized": "thura",
+      "meaning": "Local name for these mound stupas",
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Lagan Thura",
+      "meaning": "Southern stupa, at Lagankhel",
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Pucho (Phucho) Thura",
+      "meaning": "Western stupa, at Pulchowk",
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Teta Thura",
+      "meaning": "Eastern stupa, near Imadol",
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Ibahi (Yampi) Thura",
+      "meaning": "Northern stupa, near the Bagmati river",
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Swaniga",
+      "meaning": "Collective Newar name for the valley's three historic cities",
+      "entityId": "kathmandu-valley",
+      "entityTitle": "The Kathmandu Valley",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Nagahrada",
+      "meaning": "Name of the lake that, in the Swayambhu Purana, once filled the valley",
+      "entityId": "kathmandu-valley",
+      "entityTitle": "The Kathmandu Valley",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "thwa",
+      "meaning": "Waxing (bright) half of a lunar month",
+      "entityId": "nepal-sambat-era",
+      "entityTitle": "Nepal Sambat Era",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "ga",
+      "meaning": "Waning (dark) half of a lunar month",
+      "entityId": "nepal-sambat-era",
+      "entityTitle": "Nepal Sambat Era",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Gubhaju",
+      "meaning": "Name used for Vajracharya Buddhist priests",
+      "entityId": "newar-caste-structure",
+      "entityTitle": "Newar Social Structure",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Bare",
+      "meaning": "Name used for the Shakya community",
+      "entityId": "newar-caste-structure",
+      "entityTitle": "Newar Social Structure",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "Uray",
+      "meaning": "Buddhist merchant and artisan groups such as Tuladhar and Kansakar",
+      "entityId": "newar-caste-structure",
+      "entityTitle": "Newar Social Structure",
+      "category": "history"
+    },
+    {
+      "term": "नेवाः",
+      "romanized": "Newa",
+      "meaning": "The community's own name for itself (endonym)",
+      "entityId": "newar-people",
+      "entityTitle": "The Newar (Newa) People",
+      "category": "history"
+    },
+    {
+      "term": null,
+      "romanized": "bāṃsurī khalaḥ",
+      "meaning": "Flute ensemble",
+      "entityId": "bansuri",
+      "entityTitle": "Bansuri (bamboo flute)",
+      "category": "instruments"
+    },
+    {
+      "term": "भूस्याः",
+      "romanized": "bhusyāḥ",
+      "meaning": "Pair of large cymbals accompanying the dhime and dha",
+      "entityId": "bhusya",
+      "entityTitle": "Bhusya cymbals",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "dhāḥcā",
+      "meaning": "Diminutive name linked to the dhāḥ drum; also used for the small yalepvaḥ dhimay in Kathmandu",
+      "entityId": "dha",
+      "entityTitle": "Dha (Dhaa) drum",
+      "category": "instruments"
+    },
+    {
+      "term": "धिमय्",
+      "romanized": "dhimay",
+      "meaning": "The large double-headed processional drum of the Newars",
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments"
+    },
+    {
+      "term": "मा धिमे",
+      "romanized": "mā dhime",
+      "meaning": "The larger dhimay, made from a hollowed log",
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "mankhah / mankah",
+      "meaning": "The left, hand-played drum head",
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "nasah",
+      "meaning": "The right drum head, struck with a stick",
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "tāḥkutsa",
+      "meaning": "Name used in Patan for the dhimay stick; said to mean \"snake\"",
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments"
+    },
+    {
+      "term": "पस्ता खिं",
+      "romanized": "pastā khin",
+      "meaning": "Name used when the dapha khin and naya khin play together",
+      "entityId": "khin",
+      "entityTitle": "Khin drum (Dapha khin / Lala khin)",
+      "category": "instruments"
+    },
+    {
+      "term": "कोकिल मुहाली",
+      "romanized": "Kokil Muhaali",
+      "meaning": "Curved muhali named after the cuckoo for its sweet sound",
+      "entityId": "mwali",
+      "entityTitle": "Mwali (Muhali)",
+      "category": "instruments"
+    },
+    {
+      "term": "भमरा मुहाल",
+      "romanized": "Bhamara muhali",
+      "meaning": "Straight muhali with seven holes",
+      "entityId": "mwali",
+      "entityTitle": "Mwali (Muhali)",
+      "category": "instruments"
+    },
+    {
+      "term": "रोशमुहाली",
+      "romanized": "Rosh muhaali",
+      "meaning": "Straight muhali with eight holes",
+      "entityId": "mwali",
+      "entityTitle": "Mwali (Muhali)",
+      "category": "instruments"
+    },
+    {
+      "term": "नाय खिं",
+      "romanized": "nāy khin",
+      "meaning": "The drum of the Nāy (Khadgi) community",
+      "entityId": "naykhin",
+      "entityTitle": "Naykhin drum",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "seeh baja",
+      "meaning": "Funeral procession music played on the naykhin",
+      "entityId": "naykhin",
+      "entityTitle": "Naykhin drum",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "dhyahlaygu",
+      "meaning": "Ritual musical invocation of a deity",
+      "entityId": "naykhin",
+      "entityTitle": "Naykhin drum",
+      "category": "instruments"
+    },
+    {
+      "term": "पोंगा",
+      "romanized": "pongā",
+      "meaning": "Long natural trumpet",
+      "entityId": "ponga",
+      "entityTitle": "Ponga trumpet",
+      "category": "instruments"
+    },
+    {
+      "term": "ताः",
+      "romanized": "tāḥ",
+      "meaning": "Small pair of cymbals joined by a cord",
+      "entityId": "ta",
+      "entityTitle": "Ta (Tah) cymbals",
+      "category": "instruments"
+    },
+    {
+      "term": null,
+      "romanized": "Jala",
+      "meaning": "Name used by the town's Newar families for Harisiddhi",
+      "entityId": "harisiddhi",
+      "entityTitle": "Harisiddhi (Jala)",
+      "category": "jyapu-community"
+    },
+    {
+      "term": null,
+      "romanized": "Jala Pyakhan",
+      "meaning": "The masked dance-drama of the gods of Harisiddhi",
+      "entityId": "harisiddhi",
+      "entityTitle": "Harisiddhi (Jala)",
+      "category": "jyapu-community"
+    },
+    {
+      "term": null,
+      "romanized": "dyaju",
+      "meaning": "The hereditary priest-performers who embody the gods in Jala Pyakhan",
+      "entityId": "harisiddhi",
+      "entityTitle": "Harisiddhi (Jala)",
+      "category": "jyapu-community"
+    },
+    {
+      "term": "महर्जन",
+      "romanized": "Maharjan",
+      "meaning": "The major sub-group (surname) of the Jyapu community",
+      "entityId": "jyapu-community",
+      "entityTitle": "The Jyapu Community",
+      "category": "jyapu-community"
+    },
+    {
+      "term": "डंगोल",
+      "romanized": "Dangol",
+      "meaning": "A Jyapu clan/surname, traditionally associated with land measurement",
+      "entityId": "jyapu-community",
+      "entityTitle": "The Jyapu Community",
+      "category": "jyapu-community"
+    },
+    {
+      "term": "ज्वजलपा",
+      "romanized": "jwajalapā",
+      "meaning": "hello (general greeting)",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "लसकुस",
+      "romanized": "lasakusa",
+      "meaning": "welcome",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "सुभाय्",
+      "romanized": "subhāy",
+      "meaning": "thank you",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "म्हं फु ला?",
+      "romanized": "mhaṅ phu lā?",
+      "meaning": "Are you well? (a way to ask \"How are you?\")",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "तारेमाम",
+      "romanized": "tāremāma",
+      "meaning": "a greeting; described as a morning greeting dedicated to the goddess Tara, used mainly in Buddhist areas of Kathmandu",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "भवान सरन",
+      "romanized": "bhavāna sarana",
+      "meaning": "a greeting meaning \"in the refuge of the gods\"",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "भिंतुना",
+      "romanized": "bhintunā",
+      "meaning": "good wishes / congratulations",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "न्हू दँया भिंतुना",
+      "romanized": "nhū daṁyā bhintunā",
+      "meaning": "New Year greetings",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "छिगू नां छु ?",
+      "romanized": "chigū nāṅ chu?",
+      "meaning": "What is your name? (formal)",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "जिगू नां ... खः।",
+      "romanized": "jigū nāṅ ... khaḥ",
+      "meaning": "My name is ...",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "बांलाः",
+      "romanized": "bānlāḥ",
+      "meaning": "good, beautiful",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "पासा",
+      "romanized": "pāsā",
+      "meaning": "friend",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "थौं",
+      "romanized": "thaun",
+      "meaning": "today",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "कन्हय्",
+      "romanized": "kanhay",
+      "meaning": "tomorrow",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "म्हिगः",
+      "romanized": "mhigaḥ",
+      "meaning": "yesterday",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "ध्यबा",
+      "romanized": "dhyabā",
+      "meaning": "money",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "गुलि",
+      "romanized": "guli",
+      "meaning": "how much?",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "जिं थू ।",
+      "romanized": "jiṅ thū",
+      "meaning": "I understand",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "जिं मस्यू ।",
+      "romanized": "jiṅ masyū",
+      "meaning": "I don't know",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "प्वाः जायेक न",
+      "romanized": "pvāḥ jāyeka na",
+      "meaning": "\"eat until you are full\", said like \"enjoy your meal\"",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "भिं चा",
+      "romanized": "bhiṅ cā",
+      "meaning": "good night",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "का बाय्",
+      "romanized": "kā bāy",
+      "meaning": "goodbye",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "ग्वहालि",
+      "romanized": "gvahāli",
+      "meaning": "help",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "छं नेवाः भाय् सः ला?",
+      "romanized": "chaṅ nevāḥ bhāy saḥ lā?",
+      "meaning": "Do you speak Newar?",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "entityTitle": "First words in Nepal Bhasa",
+      "category": "language"
+    },
+    {
+      "term": "नेपालभाषा",
+      "romanized": "Nepālabhāṣā",
+      "meaning": "Nepal Bhasa, literally \"Nepalese language\"; the name found in manuscripts of 1380 and 1386",
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language"
+    },
+    {
+      "term": "नेपालवाच",
+      "romanized": "Nepālavāca",
+      "meaning": "\"Nepalese speech\", another historical name found in the same manuscripts",
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "Yeṃ-Yala Bhāy",
+      "meaning": "the Kathmandu–Lalitpur dialect, the standard form used in media and academia",
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "Khvapa Bhāy",
+      "meaning": "the Bhaktapur dialect",
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "Dvālkhā Bhāy",
+      "meaning": "the Dolakha dialect",
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language"
+    },
+    {
+      "term": "नेवाः भाय्",
+      "romanized": "nevāḥ bhāy",
+      "meaning": "Newar language (as used in the phrase \"Do you speak Newar?\")",
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language"
+    },
+    {
+      "term": "कछला",
+      "romanized": "Kachhalā",
+      "meaning": "first month (about October–November)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "थिंला",
+      "romanized": "Thinlā",
+      "meaning": "second month (about November–December)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "प्वँहेला",
+      "romanized": "Pwanhelā",
+      "meaning": "third month (about December–January)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "सिला",
+      "romanized": "Silā",
+      "meaning": "fourth month (about January–February)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "चिला",
+      "romanized": "Chilā",
+      "meaning": "fifth month (about February–March)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "चौला",
+      "romanized": "Chaulā",
+      "meaning": "sixth month (about March–April)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "बछला",
+      "romanized": "Bachhalā",
+      "meaning": "seventh month (about April–May)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "तछला",
+      "romanized": "Tachhalā",
+      "meaning": "eighth month (about May–June)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "दिला",
+      "romanized": "Dilā",
+      "meaning": "ninth month (about June–July)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "गुंला",
+      "romanized": "Gunlā",
+      "meaning": "tenth month (about July–August), the holy month of Gunla",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "ञंला",
+      "romanized": "Yanlā",
+      "meaning": "eleventh month (about August–September)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "कौला",
+      "romanized": "Kaulā",
+      "meaning": "twelfth month (about September–October)",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": "अनला",
+      "romanized": "Analā",
+      "meaning": "intercalary (extra) month",
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "Thyāsaphū",
+      "meaning": "folding-book court records and diaries, a historical prose form",
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "Vaṃśāvalī",
+      "meaning": "chronicle",
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "Kārtika Pyākhan",
+      "meaning": "play (pyākhan = dance-drama) written by King Siddhi Narasimha Malla of Patan in 1641",
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language"
+    },
+    {
+      "term": null,
+      "romanized": "dapha khalah",
+      "meaning": "Dapha singing group",
+      "entityId": "dapha-bhajan",
+      "entityTitle": "Dapha bhajan",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "dabu",
+      "meaning": "Place where dapha is performed",
+      "entityId": "dapha-bhajan",
+      "entityTitle": "Dapha bhajan",
+      "category": "music"
+    },
+    {
+      "term": "द्यः ल्हाय्",
+      "romanized": "dyaḥ lhāy",
+      "meaning": "Opening invocation piece dedicated to Nasa Dyah",
+      "entityId": "dapha-bhajan",
+      "entityTitle": "Dapha bhajan",
+      "category": "music"
+    },
+    {
+      "term": "छुमा",
+      "romanized": "chumā",
+      "meaning": "A section in the dapha performance sequence",
+      "entityId": "dapha-bhajan",
+      "entityTitle": "Dapha bhajan",
+      "category": "music"
+    },
+    {
+      "term": "आरती",
+      "romanized": "ārati",
+      "meaning": "Closing section of the sequence before the final invocation",
+      "entityId": "dapha-bhajan",
+      "entityTitle": "Dapha bhajan",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "dhimay bājā khalaḥ",
+      "meaning": "A dhime drum ensemble",
+      "entityId": "dhime-baja-groups",
+      "entityTitle": "Dhime baja groups",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "Dewa Taal",
+      "meaning": "Signature invocation beat played before the main rhythm",
+      "entityId": "dhime-baja-groups",
+      "entityTitle": "Dhime baja groups",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "tutah",
+      "meaning": "Buddhist prayers read by elders during the procession",
+      "entityId": "gunla-bajan",
+      "entityTitle": "Gunla Bajan",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "Gyanmala",
+      "meaning": "\"Garland of wisdom\", name used for the hymns and hymn groups from 1943",
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "Dyo Lhyau",
+      "meaning": "Tune played in honour of Nasa Dyah at Sithi Nakha",
+      "entityId": "monsoon-music-rest",
+      "entityTitle": "Monsoon rest from instruments (Sithi Nakha to Gathamuga)",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "Sinaa jya kusaa",
+      "meaning": "Farming umbrella once placed on the dead during this period",
+      "entityId": "monsoon-music-rest",
+      "entityTitle": "Monsoon rest from instruments (Sithi Nakha to Gathamuga)",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "Nāsadyaḥ guṭhi",
+      "meaning": "Neighbourhood association devoted to the god of music, which owns instruments and organises teaching",
+      "entityId": "nasa-dyah-music-guild",
+      "entityTitle": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "ākhāḥ cheṃ",
+      "meaning": "\"House of letters\": the house where drumming is taught",
+      "entityId": "nasa-dyah-music-guild",
+      "entityTitle": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "dhimay syanegu",
+      "meaning": "Dhime drum teaching",
+      "entityId": "nasa-dyah-music-guild",
+      "entityTitle": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "guru bhet",
+      "meaning": "An offering of respect to a teacher",
+      "entityId": "nasa-dyah-music-guild",
+      "entityTitle": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "khalaḥ",
+      "meaning": "A traditional music group or ensemble",
+      "entityId": "newar-music-tradition",
+      "entityTitle": "Newar music tradition",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "bājā",
+      "meaning": "Generic word for a music group or ensemble",
+      "entityId": "newar-music-tradition",
+      "entityTitle": "Newar music tradition",
+      "category": "music"
+    },
+    {
+      "term": null,
+      "romanized": "dyahlhaygu",
+      "meaning": "\"Calling the god\": musical invocation of a deity",
+      "entityId": "newar-music-tradition",
+      "entityTitle": "Newar music tradition",
+      "category": "music"
+    },
+    {
+      "term": "बराह तयेगु",
+      "romanized": "bahra tayegu",
+      "meaning": "alternative name of the rite",
+      "entityId": "bahra-chuyegu",
+      "entityTitle": "Bahra Chuyegu (Girls’ Seclusion Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": "बराह चुयेगु",
+      "romanized": "bahra chuyegu",
+      "meaning": "name of the girls’ seclusion rite",
+      "entityId": "bahra-chuyegu",
+      "entityTitle": "Bahra Chuyegu (Girls’ Seclusion Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "bahra khayak",
+      "meaning": "doll representing a spirit kept in the seclusion room",
+      "entityId": "bahra-chuyegu",
+      "entityTitle": "Bahra Chuyegu (Girls’ Seclusion Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "gufa",
+      "meaning": "cave; the darkened seclusion room",
+      "entityId": "bahra-chuyegu",
+      "entityTitle": "Bahra Chuyegu (Girls’ Seclusion Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "silaku",
+      "meaning": "monk’s staff topped with a stupa or Buddha image",
+      "entityId": "bare-chuyegu",
+      "entityTitle": "Bare Chuyegu (Monastic Initiation)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "tupi",
+      "meaning": "topknot cut at the rite (Nepali)",
+      "entityId": "bare-chuyegu",
+      "entityTitle": "Bare Chuyegu (Monastic Initiation)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "phuki",
+      "meaning": "members of the same patrilineage",
+      "entityId": "digu-dyah",
+      "entityTitle": "Digu Dyah (Lineage Deity Worship)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "swan chayegu",
+      "meaning": "offering of flowers at Digu Puja",
+      "entityId": "digu-dyah",
+      "entityTitle": "Digu Dyah (Lineage Deity Worship)",
+      "category": "rituals"
+    },
+    {
+      "term": "ईही",
+      "romanized": "Ihi",
+      "meaning": "symbolic marriage of a young girl",
+      "entityId": "ihi-bel-bibaha",
+      "entityTitle": "Ihi (Bel Bibaha)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "jyatha janko",
+      "meaning": "old-age celebration",
+      "entityId": "janku-ceremony",
+      "entityTitle": "Janku (Old-Age Ceremonies)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "ratharohana",
+      "meaning": "mounting the chariot",
+      "entityId": "janku-ceremony",
+      "entityTitle": "Janku (Old-Age Ceremonies)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "gubaju",
+      "meaning": "Vajracharya ritual master who sets the date and leads the rites",
+      "entityId": "janku-ceremony",
+      "entityTitle": "Janku (Old-Age Ceremonies)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "kayta / keyata",
+      "meaning": "loincloth given to the boy",
+      "entityId": "kayta-puja",
+      "entityTitle": "Kayta Puja (Boys’ Loincloth Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "paju",
+      "meaning": "maternal uncle",
+      "entityId": "kayta-puja",
+      "entityTitle": "Kayta Puja (Boys’ Loincloth Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "nini",
+      "meaning": "paternal aunt",
+      "entityId": "kayta-puja",
+      "entityTitle": "Kayta Puja (Boys’ Loincloth Rite)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "macha",
+      "meaning": "child, baby (as used in the rite name Macha Janko)",
+      "entityId": "macha-janko",
+      "entityTitle": "Macha Janko (First Rice Feeding)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "thaybhu / thaa bu",
+      "meaning": "brass ritual plate heaped with foods from which the baby is given a taste",
+      "entityId": "macha-janko",
+      "entityTitle": "Macha Janko (First Rice Feeding)",
+      "category": "rituals"
+    },
+    {
+      "term": "सनां गुठी",
+      "romanized": "sanah guthi",
+      "meaning": "funeral association",
+      "entityId": "newar-death-rites",
+      "entityTitle": "Newar Death Rites",
+      "category": "rituals"
+    },
+    {
+      "term": "न्हय्नुमा",
+      "romanized": "nhyenuma",
+      "meaning": "name of a Newar death ritual (details not documented here)",
+      "entityId": "newar-death-rites",
+      "entityTitle": "Newar Death Rites",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "sidyah",
+      "meaning": "deity of a funeral guthi, a form of Bhairava",
+      "entityId": "newar-death-rites",
+      "entityTitle": "Newar Death Rites",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "lami",
+      "meaning": "matchmaker (among Jyapus usually a woman)",
+      "entityId": "newar-wedding",
+      "entityTitle": "Newar Wedding (Ihipa)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "gwe lakha kayegu",
+      "meaning": "betel-nut exchange sealing the engagement",
+      "entityId": "newar-wedding",
+      "entityTitle": "Newar Wedding (Ihipa)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "gwe sayekegu",
+      "meaning": "bride giving betel nuts to relatives and deities",
+      "entityId": "newar-wedding",
+      "entityTitle": "Newar Wedding (Ihipa)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "lasakus",
+      "meaning": "welcome of the bride at the groom’s house",
+      "entityId": "newar-wedding",
+      "entityTitle": "Newar Wedding (Ihipa)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "hwonkegu",
+      "meaning": "“to unite”; rite joining the couple",
+      "entityId": "newar-wedding",
+      "entityTitle": "Newar Wedding (Ihipa)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "khwa swayegu",
+      "meaning": "“looking at the face”; the bride’s family viewing her face after the wedding",
+      "entityId": "newar-wedding",
+      "entityTitle": "Newar Wedding (Ihipa)",
+      "category": "rituals"
+    },
+    {
+      "term": null,
+      "romanized": "bhujin / bhojini",
+      "meaning": "housefly",
+      "entityId": "bhujimol-script",
+      "entityTitle": "Bhujimol script",
+      "category": "scripts"
+    },
+    {
+      "term": null,
+      "romanized": "mol",
+      "meaning": "head",
+      "entityId": "bhujimol-script",
+      "entityTitle": "Bhujimol script",
+      "category": "scripts"
+    },
+    {
+      "term": null,
+      "romanized": "Nepal lipi",
+      "meaning": "Nepal script, the Newar name for Prachalit",
+      "entityId": "prachalit-script",
+      "entityTitle": "Prachalit (Nepal Lipi) script",
+      "category": "scripts"
+    },
+    {
+      "term": null,
+      "romanized": "Kutākshar",
+      "meaning": "a monogram form of Ranjana written top to bottom",
+      "entityId": "ranjana-script",
+      "entityTitle": "Ranjana script",
+      "category": "scripts"
+    },
+    {
+      "term": "अजिमा",
+      "romanized": "Ajima",
+      "meaning": "grandmother-mother; name for the protective mother goddesses",
+      "entityId": "ajima-mother-goddesses",
+      "entityTitle": "Ajima (Mother Goddesses) and Harati",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "aji",
+      "meaning": "grandmother",
+      "entityId": "ajima-mother-goddesses",
+      "entityTitle": "Ajima (Mother Goddesses) and Harati",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "ma",
+      "meaning": "mother",
+      "entityId": "ajima-mother-goddesses",
+      "entityTitle": "Ajima (Mother Goddesses) and Harati",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Aaju Dyo / Ajudeu",
+      "meaning": "Grandfather god, a local name for Aakash Bhairav in Kathmandu and Bagh Bhairab in Kirtipur",
+      "entityId": "bhairav-worship",
+      "entityTitle": "Bhairav Worship",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "chhwasha",
+      "meaning": "hole or stone at a crossroads where ritually impure items are deposited",
+      "entityId": "chwasa",
+      "entityTitle": "Chwasa (Crossroads Offering Place)",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "chhwasha ajima",
+      "meaning": "goddess believed to dwell in the chwasa",
+      "entityId": "chwasa",
+      "entityTitle": "Chwasa (Crossroads Offering Place)",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "dyo chhen",
+      "meaning": "god’s house",
+      "entityId": "dyah-chhen",
+      "entityTitle": "Dyah Chhen (God House)",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Ganedyo",
+      "meaning": "Newar form of the name Ganesh (as in Maru Ganedyo)",
+      "entityId": "ganesh-worship",
+      "entityTitle": "Ganesh Worship among Newars",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Cha Tha",
+      "meaning": "Ganesh’s birthday on Bhadra Shukla Chaturthi",
+      "entityId": "ganesh-worship",
+      "entityTitle": "Ganesh Worship among Newars",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Shivamargi",
+      "meaning": "Hindu Newar castes",
+      "entityId": "hindu-buddhist-syncretism",
+      "entityTitle": "Hindu–Buddhist Coexistence among Newars",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Buddhamargi",
+      "meaning": "Buddhist Newar castes",
+      "entityId": "hindu-buddhist-syncretism",
+      "entityTitle": "Hindu–Buddhist Coexistence among Newars",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Dya Maiju",
+      "meaning": "“little girl goddess”, how the Patan Kumari is addressed",
+      "entityId": "kumari-of-patan",
+      "entityTitle": "Kumari of Patan",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "Gunhu Punhi",
+      "meaning": "Newar name for the full-moon day of Janai Purnima",
+      "entityId": "kumbheshwar-shiva",
+      "entityTitle": "Kumbheshwar Shiva and Janai Purnima",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "kwati",
+      "meaning": "soup of sprouted beans eaten that day",
+      "entityId": "kumbheshwar-shiva",
+      "entityTitle": "Kumbheshwar Shiva and Janai Purnima",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "nasah pvah",
+      "meaning": "wall cavities that form the shrine of Nasa Dyah",
+      "entityId": "nasa-dyah",
+      "entityTitle": "Nasa Dyah (God of Music and Dance)",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "nasah salegu",
+      "meaning": "rite bringing the god’s presence to the house where music is taught",
+      "entityId": "nasa-dyah",
+      "entityTitle": "Nasa Dyah (God of Music and Dance)",
+      "category": "spirituality"
+    },
+    {
+      "term": null,
+      "romanized": "baha / bahal",
+      "meaning": "Buddhist monastic courtyard",
+      "entityId": "newar-buddhism",
+      "entityTitle": "Newar Buddhism (Vajrayana)",
+      "category": "spirituality"
+    }
+  ]
+}

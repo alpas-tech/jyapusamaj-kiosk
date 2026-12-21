@@ -1,0 +1,168 @@
+{
+  "id": "bhoto-jatra",
+  "category": "festivals",
+  "subcategory": "chariot-festival-finale",
+  "title": {
+    "en": "Bhoto Jatra",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Festival of the Vest",
+    "Pwaklo Jatra"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Pwaklo",
+      "meaning": "A sleeveless vest; the Nepal Bhasa word behind the name Pwaklo Jatra"
+    }
+  ],
+  "summary": "The closing ceremony of the Rato Machhindranath Jatra, held at Jawalakhel in Lalitpur, where a jewel-studded black vest is held up from the chariot before the head of state and the public.",
+  "description": "Bhoto Jatra (bhoto means vest) ends the month-long chariot festival of Rato Machhindranath. After the chariot reaches the open ground at Jawalakhel, astrologers choose an auspicious day. On that day a government official holds up a black, jewel-studded vest on all four sides of the chariot in the presence of the head of state and the crowd. The President of Nepal attends, often with the Prime Minister and other senior officials. The Kumari of Patan watches from a special rest house. Afterwards the chariot is taken apart and stored, and the deity moves to Bungamati, where it stays for about six months of the year. The vest is shown every year in case its rightful owner comes forward.",
+  "history": "According to the popular legend, a Jyapu farmer helped Karkotaka Naga, the serpent king, by curing the serpent's sick wife. Some versions say he used herbs, others the dirt of his own body. The naga gave him a jewelled vest as thanks. Later the farmer saw a stranger wearing his lost vest at Jawalakhel. Neither could prove ownership, so the vest was given to Bunga Dyah to keep until the true owner is proven. The Kathmandu Post reports that the celebration is believed to have begun about 1,600 years ago.",
+  "culturalSignificance": "It is one of the few Newar festival rites attended by the head of state every year, linking a local Lalitpur deity with the national state.",
+  "religiousSignificance": "Paying homage to Rato Machhindranath, the god of rain and harvest, on this day is believed to bring good luck and grant wishes.",
+  "socialSignificance": "The legend gives a Jyapu farmer the central role, reflecting the farming community's close tie to the rain deity.",
+  "traditions": [
+    "Showing the vest on all four sides of the chariot",
+    "Attendance by the head of state",
+    "Kumari of Patan watching from a rest house",
+    "Taking the deity to Bungamati after the festival"
+  ],
+  "geography": [
+    "Jawalakhel, Lalitpur"
+  ],
+  "period": null,
+  "communities": [
+    "Jyapu community (in legend)",
+    "Newar devotees of Lalitpur",
+    "State officials"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Astrologers fix the date",
+    "The vest is shown on all four sides of the chariot",
+    "Dignitaries attend the ceremony"
+  ],
+  "process": null,
+  "symbolism": [
+    "The unclaimed vest kept by the deity until its true owner appears"
+  ],
+  "events": [
+    "Conclusion of the Rato Machhindranath Jatra"
+  ],
+  "facts": [
+    "The date is fixed by astrologers.",
+    "The vest is black and studded with jewels.",
+    "In 2024 the President, Prime Minister, Chief Justice, Speaker and National Assembly Chairman attended, according to The Kathmandu Post.",
+    "After the ceremony the deity goes to Bungamati."
+  ],
+  "audiences": {
+    "child": "A long time ago a farmer lost a magic vest given to him by a serpent king. Every year the vest is held up from the chariot in case its owner comes to claim it.",
+    "tourist": "Held at the open ground at Jawalakhel, Lalitpur, at the end of the Rato Machhindranath festival (usually May to June, date fixed by astrologers). There are large crowds and heavy security because the President attends.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "concluding ceremony of"
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "relation": "vest kept by"
+    },
+    {
+      "id": "kumari-of-patan",
+      "relation": "attended by"
+    },
+    {
+      "id": "bungamati",
+      "relation": "deity moves to afterwards"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "legend features a Jyapu farmer"
+    }
+  ],
+  "sources": [
+    "src-fest-001",
+    "src-fest-002",
+    "src-fest-006",
+    "src-fest-008"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "chariot",
+    "palette": [
+      "#111111",
+      "#c9a227",
+      "#b22222",
+      "#2e7d32"
+    ],
+    "features": [
+      "Black sleeveless vest studded with jewels",
+      "Vest held up from the chariot platform",
+      "Crowds on the open ground at Jawalakhel"
+    ],
+    "caption": "Artistic reconstruction of the vest being shown at Jawalakhel"
+  },
+  "story": {
+    "title": "The farmer and the serpent's vest",
+    "scenes": [
+      {
+        "heading": "A sick serpent queen",
+        "narration": "In the legend, the wife of Karkotaka Naga, the serpent king, fell ill. A Jyapu farmer cured her. Some say he used healing herbs, and others say he used only the dirt rubbed from his own skin.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A precious gift",
+        "narration": "To thank him, the serpent king gave the farmer a black vest covered with jewels. But one day the vest went missing.",
+        "visual": "garment-male"
+      },
+      {
+        "heading": "A dispute at Jawalakhel",
+        "narration": "Later, at Jawalakhel, the farmer saw a stranger wearing his vest. Neither man could prove it was his, so the vest was given to the deity Bunga Dyah to keep safe.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Shown every year",
+        "narration": "Ever since, at the end of the chariot festival, the vest is held up on all four sides of the chariot. The head of state watches, and the vest waits for its true owner to come forward.",
+        "visual": "chariot"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"bhoto\" mean?",
+      "options": [
+        "Chariot",
+        "Vest",
+        "Rain",
+        "Serpent"
+      ],
+      "answer": 1,
+      "explain": "Bhoto means vest. A jewelled vest is shown at the ceremony."
+    },
+    {
+      "q": "Who gave the farmer the vest in the legend?",
+      "options": [
+        "A king of Patan",
+        "Karkotaka Naga, the serpent king",
+        "The Kumari",
+        "A merchant"
+      ],
+      "answer": 1,
+      "explain": "The legend says the serpent king Karkotaka Naga gave it."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

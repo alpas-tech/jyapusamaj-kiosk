@@ -1,0 +1,18 @@
+{
+ "id": "topic-kumari-attire",
+ "hash": "95fa0b86bd5e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7765,
+ "text": "Attire of the Kumari. In public the Kumari, the living goddess of Kathmandu, Patan and Bhaktapur, wears only red, with a topknot, kohl-lined eyes, a painted third eye and silver and gold ornaments including a tayo and naga chains. The red dress and ornaments transform a young girl into the visible form of the goddess during festivals.",
+ "seconds": 22.425,
+ "charsPerSec": 14.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

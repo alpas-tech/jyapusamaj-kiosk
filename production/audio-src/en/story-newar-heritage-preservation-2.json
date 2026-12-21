@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-heritage-preservation-2",
+ "hash": "ce71cc23366c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7003,
+ "text": "In April 2015 a powerful earthquake struck. In Patan Durbar Square, temples such as Char Narayan and Hari Shankar fell. The restored wings of Sundari Chowk survived, but its unrestored wing collapsed.",
+ "seconds": 15.875,
+ "charsPerSec": 12.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

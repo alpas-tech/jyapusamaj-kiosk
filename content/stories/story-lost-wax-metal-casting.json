@@ -1,0 +1,60 @@
+{
+  "id": "story-lost-wax-metal-casting",
+  "entityId": "lost-wax-metal-casting",
+  "title": "From wax to gold",
+  "category": "craftsmanship",
+  "status": "published",
+  "palette": [
+    "#b87333",
+    "#c9a227",
+    "#8b5a2b",
+    "#3d3a33"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A figure in wax",
+      "narration": "In a Patan home workshop, an artisan warms beeswax mixed with resin and oil, and slowly shapes a deity in wax.",
+      "spoken": "In a Patan home workshop, an artisan warms beeswax mixed with resin and oil, and slowly shapes a deity in wax.",
+      "visual": "metal-craft",
+      "audioId": "story-lost-wax-metal-casting-1",
+      "hash": "d12093c8dfe2"
+    },
+    {
+      "n": 2,
+      "heading": "A coat of clay",
+      "narration": "The wax figure is covered with fine clay mixed with cow dung, then thicker clay with rice husk. Each layer must dry before the next.",
+      "spoken": "The wax figure is covered with fine clay mixed with cow dung, then thicker clay with rice husk. Each layer must dry before the next.",
+      "visual": "pottery",
+      "audioId": "story-lost-wax-metal-casting-2",
+      "hash": "effcc1674b42"
+    },
+    {
+      "n": 3,
+      "heading": "The wax is lost",
+      "narration": "The mould is heated. The wax melts and runs out, leaving a hollow in the exact shape of the figure.",
+      "spoken": "The mould is heated. The wax melts and runs out, leaving a hollow in the exact shape of the figure.",
+      "visual": "fire-ritual",
+      "audioId": "story-lost-wax-metal-casting-3",
+      "hash": "9db4cee2e270"
+    },
+    {
+      "n": 4,
+      "heading": "Pouring the metal",
+      "narration": "Molten copper alloy is poured into the mould. When it cools, the clay is broken away and the metal image appears.",
+      "spoken": "Molten copper alloy is poured into the mould. When it cools, the clay is broken away and the metal image appears.",
+      "visual": "metal-craft",
+      "audioId": "story-lost-wax-metal-casting-4",
+      "hash": "a47123a4f536"
+    },
+    {
+      "n": 5,
+      "heading": "Finishing and blessing",
+      "narration": "Finishers chisel the fine details, a goldsmith may gild it, and finally a priest consecrates it so the deity can dwell inside.",
+      "spoken": "Finishers chisel the fine details, a goldsmith may gild it, and finally a priest consecrates it so the deity can dwell inside.",
+      "visual": "deity-shrine",
+      "audioId": "story-lost-wax-metal-casting-5",
+      "hash": "0a4336bb01b0"
+    }
+  ]
+}

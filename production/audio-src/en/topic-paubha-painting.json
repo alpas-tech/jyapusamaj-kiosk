@@ -1,0 +1,18 @@
+{
+ "id": "topic-paubha-painting",
+ "hash": "1c7942b87ce1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7474,
+ "text": "Paubha Painting. Paubha are sacred Newar paintings on cloth showing Hindu and Buddhist deities and mandalas, used for worship and meditation. Painted with mineral and plant colours and gold to strict rules, they are the ancestors of Tibetan thangka. The oldest known examples are from the 11th century. Paubha is one of the great classical arts of the Newars and the root of Tibetan thangka painting.",
+ "seconds": 25.375,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-3",
+ "hash": "14cf08436c99",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7965,
+ "text": "The mould is heated. The wax melts and runs out, leaving a hollow in the exact shape of the figure.",
+ "seconds": 6.675,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

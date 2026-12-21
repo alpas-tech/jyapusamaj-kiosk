@@ -1,0 +1,17 @@
+{
+ "id": "topic-chatamari",
+ "hash": "9a6327efe10f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7387,
+ "text": "चतांमरि। चतांमरि चामलको पिठोको घोललाई चेप्टो तावामा पकाएर बनाइने पातलो रोटी हो, जसमाथि प्रायः किमा वा अण्डा राखिन्छ। नेवा पिज्जा भनेर पनि चिनिने यो परिकार काठमाडौँ उपत्यकामा चाडपर्व र विशेष अवसरमा खाइन्छ।",
+ "seconds": 17.28,
+ "charsPerSec": 11.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "seto-machhindranath-jatra",
+  "category": "festivals",
+  "subcategory": "chariot-festival",
+  "title": {
+    "en": "Seto Machhindranath Jatra (Jana Baha Dyah Jatra)",
+    "ne": "सेतो मच्छिन्द्रनाथको रथयात्रा",
+    "new": "जन: बहा: द्य जात्रा"
+  },
+  "altNames": [
+    "Jana Baha Dyah Jatra",
+    "White Machhindranath chariot festival",
+    "White Karunamaya Jatra"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "मूस्वां",
+      "romanized": "muswan",
+      "meaning": "Sweet marjoram flowers, a special offering"
+    }
+  ],
+  "summary": "Kathmandu's three-day chariot festival of Jana Baha Dyah (Seto Machhindranath, the white Karunamaya), held from the 8th to 10th day of the bright fortnight of Chaula, the Kathmandu counterpart to Patan's Bunga Dyah Jatra.",
+  "description": "Jana Baha Dyah Jatra honours Jana Baha Dyah, the white Karunamaya, a bodhisattva of compassion identified with Avalokiteshvara. It is held in Kathmandu over three days, from the 8th to the 10th day of the bright fortnight of Chaula, the sixth month of Nepal Sambat (around March–April). The image is taken from its temple at Jana Baha to Durbar Marg and installed in a tower-like chariot about 35 feet high. Kansakar musicians play a fanfare and the Guruju Paltan fires a musket salute. The chariot is pulled in three stages. On the first day it goes from Jamal via Bhotahiti to Asan. On the second, from Indra Chowk to Kathmandu Durbar Square. On the third, via Maru and Chikan Mugal to Lagan. Devotees offer food and butter lamps, and sweet marjoram flowers are a special offering. At Lagan the chariot circles a temple three times, the image returns to Jana Baha, and the chariot is taken apart.",
+  "history": "Chronicles show the festival was well established by the 17th century, and it may date to the 6th century or earlier. One legend says a Jyapu farmer found the Karunamaya image in the fields at Jamal, where the procession begins.",
+  "culturalSignificance": "One of Kathmandu's two great chariot festivals, alongside the Kumari Jatra.",
+  "religiousSignificance": "It honours the bodhisattva of compassion, worshipped by Buddhists and Hindus.",
+  "socialSignificance": "Crowds of Kathmandu residents pull the chariot and make offerings along the route.",
+  "traditions": [
+    "Installing the image in the chariot at Durbar Marg",
+    "Three-day chariot pull",
+    "Offering sweet marjoram flowers"
+  ],
+  "geography": [
+    "Jana Baha, Kathmandu",
+    "Jamal",
+    "Asan",
+    "Kathmandu Durbar Square",
+    "Lagan"
+  ],
+  "period": "Well established by the 17th century; possibly 6th century or earlier",
+  "communities": [
+    "Newars of Kathmandu",
+    "Kansakar musicians",
+    "Jyapu community (in legend)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur",
+      "note": "Patan's Bunga Dyah (Rato Machhindranath) Jatra is a related but much longer chariot festival."
+    }
+  ],
+  "practices": [
+    "Musket salute by the Guruju Paltan",
+    "Offering food trays and butter lamps"
+  ],
+  "process": null,
+  "symbolism": [
+    "Compassion of the white Karunamaya"
+  ],
+  "events": [],
+  "facts": [
+    "The chariot is about 35 feet tall.",
+    "It runs over three days in Kathmandu."
+  ],
+  "audiences": {
+    "child": "In Kathmandu, a white-faced god of kindness rides in a tall chariot for three days. Legend says a farmer once found his image in a field.",
+    "tourist": "Held in Kathmandu around March–April over three days, from Jamal through Asan and Durbar Square to Lagan.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "Patan counterpart"
+    },
+    {
+      "id": "karunamaya",
+      "relation": "honours"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "other great Kathmandu chariot festival"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "legend features a Jyapu farmer"
+    }
+  ],
+  "sources": [
+    "src-fest-049"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "chariot",
+    "palette": [
+      "#fafafa",
+      "#8b5a2b",
+      "#2e7d32",
+      "#c62828"
+    ],
+    "features": [
+      "Tower-like chariot about 35 feet tall",
+      "White-faced image of Karunamaya",
+      "Butter lamps along the route"
+    ],
+    "caption": "Artistic reconstruction of the Jana Baha Dyah chariot"
+  },
+  "story": {
+    "title": "The white Karunamaya rides",
+    "scenes": [
+      {
+        "heading": "Found in a field",
+        "narration": "A legend says a Jyapu farmer found the image of the white Karunamaya in the fields at Jamal in Kathmandu.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Into the chariot",
+        "narration": "Each spring, the image is taken from Jana Baha to Durbar Marg and placed in a tall chariot, with a fanfare and a musket salute.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "Three days through Kathmandu",
+        "narration": "Over three days crowds pull the chariot through Asan, Durbar Square and on to Lagan, offering lamps and sweet marjoram flowers.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "How many days does the Seto Machhindranath chariot procession last?",
+      "options": [
+        "One",
+        "Three",
+        "Thirty",
+        "Nine"
+      ],
+      "answer": 1,
+      "explain": "It is held over three days."
+    },
+    {
+      "q": "Where does the procession begin?",
+      "options": [
+        "Jamal",
+        "Pulchowk",
+        "Bhaktapur",
+        "Bungamati"
+      ],
+      "answer": 0,
+      "explain": "The image is believed to have been found at Jamal, where the procession starts."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

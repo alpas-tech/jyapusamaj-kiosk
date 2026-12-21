@@ -1,0 +1,61 @@
+{
+  "id": "story-newar-mask-making",
+  "entityId": "newar-mask-making",
+  "title": "How a god's face is made",
+  "category": "arts",
+  "status": "published",
+  "palette": [
+    "#b3261e",
+    "#1d3f8a",
+    "#f2efe6",
+    "#d4a017",
+    "#1a1a1a"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The painter family",
+      "narration": "Each Newar dance troupe traditionally works with its own family of Chitrakar painters. They keep folded model books at home that show exactly how every god's face must look.",
+      "spoken": "Each Newar dance troupe traditionally works with its own family of Chitrakar painters. They keep folded model books at home that show exactly how every god's face must look.",
+      "visual": "painting",
+      "audioId": "story-newar-mask-making-1",
+      "hash": "f08e67800cea"
+    },
+    {
+      "n": 2,
+      "heading": "Clay, paper and jute",
+      "narration": "The mask maker mixes clay with handmade paper, jute and cotton, and presses it into a clay mould to shape the face. In Patan, many old masks were made of copper or brass instead.",
+      "spoken": "The mask maker mixes clay with handmade paper, jute and cotton, and presses it into a clay mould to shape the face. In Patan, many old masks were made of copper or brass instead.",
+      "visual": "pottery",
+      "audioId": "story-newar-mask-making-2",
+      "hash": "2a00aeeac524"
+    },
+    {
+      "n": 3,
+      "heading": "Colours with meaning",
+      "narration": "Each deity has its own colour. White shows a calm god, black a demon, and red a fierce and powerful one. Most gods receive a third eye painted on the forehead.",
+      "spoken": "Each deity has its own colour. White shows a calm god, black a demon, and red a fierce and powerful one. Most gods receive a third eye painted on the forehead.",
+      "visual": "masked-dance",
+      "audioId": "story-newar-mask-making-3",
+      "hash": "7f92020e1c0a"
+    },
+    {
+      "n": 4,
+      "heading": "The mask becomes the god",
+      "narration": "When the mask is finished, it is consecrated. Newars use the same word for god and for mask, and when a dancer wears it, the god is believed to dance among the people.",
+      "spoken": "When the mask is finished, it is consecrated. Newars use the same word for god and for mask, and when a dancer wears it, the god is believed to dance among the people.",
+      "visual": "deity-shrine",
+      "audioId": "story-newar-mask-making-4",
+      "hash": "7e9484c88e7b"
+    },
+    {
+      "n": 5,
+      "heading": "A farewell",
+      "narration": "When a ritual mask is worn out, it is not simply thrown away. It is cremated or placed in a river, and its dancer mourns it like a family member.",
+      "spoken": "When a ritual mask is worn out, it is not simply thrown away. It is cremated or placed in a river, and its dancer mourns it like a family member.",
+      "visual": "fire-ritual",
+      "audioId": "story-newar-mask-making-5",
+      "hash": "81d15c0764df"
+    }
+  ]
+}

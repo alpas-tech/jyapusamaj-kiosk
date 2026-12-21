@@ -1,0 +1,149 @@
+{
+  "id": "prachalit-script",
+  "category": "scripts",
+  "subcategory": "Nepalese scripts",
+  "title": {
+    "en": "Prachalit (Nepal Lipi) script",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nepal Lipi",
+    "Newa script",
+    "Nepalakshar",
+    "Pracalit"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Nepal lipi",
+      "meaning": "Nepal script, the Newar name for Prachalit"
+    }
+  ],
+  "summary": "Prachalit, \"the popular script\", also called Nepal Lipi, was the everyday script of Newar manuscripts and inscriptions from the 10th century. Replaced by Devanagari after Rana-era bans, it gained its own Unicode block, \"Newa\", in 2016.",
+  "description": "Prachalit, whose name means \"popular\" or \"current\", is the most widely used of the traditional Nepalese scripts, which is why it is also simply called Nepal Lipi (Nepal script) or the Newa script. It is an abugida written from left to right and descended from Brahmi. The earliest known example is a Lankavatara Sutra manuscript dated 908 CE; the first inscription in it dates from 920 CE, and it appears on coins from the reign of Shivadeva III (1098–1126). It was used mainly for Nepal Bhasa and Sanskrit, but in the Nepal Mandala it was also used to write Nepali, Maithili, Bengali and Hindustani. After the Rana government declared official documents in Newar illegal in the first decade of the 20th century, Prachalit was gradually replaced by Devanagari. Since then, volunteer groups such as Nepal Lipi Guthi have taught it in workshops, and in June 2016 Unicode 9.0 added the Newa block, allowing the script to be typed on computers and phones.",
+  "history": "Earliest manuscript 908 CE; first inscription 920 CE; coins under Shivadeva III (1098–1126); displaced by Devanagari in the 20th century; encoded in Unicode 9.0 (June 2016).",
+  "culturalSignificance": "Most surviving Newar manuscripts and many inscriptions in Patan are written in Prachalit, so reading it is key to Newar history.",
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Sikkim (India)"
+  ],
+  "period": "10th century – present",
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Script workshops",
+    "Typing in the Unicode Newa block"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "The oldest known Prachalit manuscript is dated 908 CE.",
+    "\"Prachalit\" means \"popular\", because the script was so widely used.",
+    "Prachalit was added to Unicode in 2016 as the \"Newa\" block."
+  ],
+  "audiences": {
+    "child": "Prachalit was the everyday alphabet of Newar people for more than a thousand years. Now you can even type it on a phone!",
+    "tourist": "Many old inscriptions on Patan's temples and water spouts use Prachalit. Revival groups in the valley run short classes.",
+    "advanced": "Unicode Newa block U+11400–U+1147F (Unicode 9.0, 2016), ISO 15924 code Newa (333). Note that sources place the Rana prohibition on Newar official documents in 1905 or 1906."
+  },
+  "timeline": [
+    {
+      "date": "908 CE",
+      "sortYear": 908,
+      "label": "Earliest known Prachalit manuscript (Lankavatara Sutra)",
+      "sources": [
+        "src-lang-004"
+      ]
+    },
+    {
+      "date": "920 CE",
+      "sortYear": 920,
+      "label": "First inscription in Prachalit",
+      "sources": [
+        "src-lang-004"
+      ]
+    },
+    {
+      "date": "June 2016",
+      "sortYear": 2016,
+      "label": "Newa block added in Unicode 9.0",
+      "sources": [
+        "src-lang-004",
+        "src-lang-026"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "ranjana-script",
+      "relation": "sister script of"
+    },
+    {
+      "id": "bhujimol-script",
+      "relation": "sister script of"
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "relation": "revived by"
+    },
+    {
+      "id": "nepal-bhasa",
+      "relation": "used to write"
+    },
+    {
+      "id": "newar-literature",
+      "relation": "manuscripts written in"
+    }
+  ],
+  "sources": [
+    "src-lang-004",
+    "src-lang-024",
+    "src-lang-026"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "script",
+    "palette": [
+      "#3b2f2f",
+      "#efe0c0",
+      "#8b5a2b",
+      "#b22222"
+    ],
+    "features": [
+      "rounded letters hanging from a head-line",
+      "manuscript page in black ink",
+      "phone keyboard showing Newa letters"
+    ],
+    "caption": "Artistic reconstruction of Prachalit letters, old and digital."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does the name \"Prachalit\" mean?",
+      "options": [
+        "Sacred",
+        "Popular",
+        "Ancient",
+        "Royal"
+      ],
+      "answer": 1,
+      "explain": "Prachalit means \"popular\" or \"current\" because it was so widely used."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

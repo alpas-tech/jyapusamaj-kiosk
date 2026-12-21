@@ -1,0 +1,18 @@
+{
+ "id": "topic-dapha-bhajan",
+ "hash": "66e061ecd8c3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7631,
+ "text": "Dapha bhajan. Dapha is the classical devotional singing of the Newars, based on raga and tala, sung by groups with drums, cymbals and flutes. Considered the oldest surviving devotional music in Nepal, it began in Malla courts and is now sung mainly by farmers. Described as the oldest surviving devotional music of Nepal; Malshree, the Dashain dapha song, entered mainstream Nepali music.",
+ "seconds": 26.35,
+ "charsPerSec": 14.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

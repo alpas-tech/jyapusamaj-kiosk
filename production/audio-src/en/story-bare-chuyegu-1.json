@@ -1,0 +1,18 @@
+{
+ "id": "story-bare-chuyegu-1",
+ "hash": "264e055def58",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7238,
+ "text": "In Patan and other Newar cities, Shakya and Vajracharya families belong to Buddhist monasteries called baha. Their sons join through a rite called bare chuyegu.",
+ "seconds": 10.675,
+ "charsPerSec": 14.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

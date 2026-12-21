@@ -1,0 +1,232 @@
+{
+  "id": "holi-in-newar-tradition",
+  "category": "festivals",
+  "subcategory": "spring festival",
+  "title": {
+    "en": "Holi in Newar tradition (Holi Punhi and the Chir)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Holi Punhi",
+    "Fagu Purnima",
+    "Phagu Purnima",
+    "Holi Purnima"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Dhaalasikwo Manandhar Sana:gu Khala",
+      "meaning": "Registered committee of the Dhaalasikwo Manandhars who raise the Chir"
+    }
+  ],
+  "summary": "In the Kathmandu Valley, Holi begins when Newar Manandhars of Ason raise the Chir, a tall bamboo pole hung with three tiers of coloured cloth, at Basantapur on the eighth day of the bright half of Falgun. It ends on the full moon, Holi Punhi, when the Chir is taken down.",
+  "description": "Holi Punhi is the full moon of Falgun, the main day of Holi. In Kathmandu the festival opens a week earlier, on Falgun Shukla Ashtami, when the Dhaalasikwo Manandhars, a Newar group from Ason named after a pomegranate (dhaale) tree once in their neighbourhood, erect the Chir at Basantapur. It is a bamboo pole about 32 feet long, decorated with yellow cloth and a three-tier umbrella of bamboo, wire and cloth, topped with a pomegranate branch. The Damai community cuts and sews the cloth and the Manandhars assemble it. On the same day coloured cloth is hung at the Krishna Temple in Patan Durbar Square, at Pashupati and at Sundari Chowk of Hanumandhoka. Colour play builds through the week and peaks on the full moon. On the full-moon night the Chir is taken down; Onlinekhabar reports that it is dragged to Tundikhel and burned, while the Kathmandu Post describes carrying it to a river for immersion.",
+  "history": "The Manandhars say that in the Malla period the Chir stood in Mohan Chowk at Hanumandhoka and was only two to three feet high, and that King Prithvi Narayan Shah moved it near Gaddi Baithak. Legend credits King Gunakamadev with giving them the duty. Chirs once stood at four sites; after the monarchy ended in 2008, only two are raised. The Marwadi community has handled the burning since 1953, and the state has funded the ritual since 2010 (Onlinekhabar).",
+  "culturalSignificance": "The Chir ceremony is a Newar-run ritual that formally opens a festival celebrated across Nepal.",
+  "religiousSignificance": "The Manandhars link the Chir to Krishna taking the gopis' clothes with a bamboo pole, and the burning to Prahlad's escape from the fire that killed Holika.",
+  "socialSignificance": "A hereditary duty of the Dhaalasikwo Manandhars, now carried out through their registered committee with help from the Nepal Army.",
+  "traditions": [
+    "Raising the Chir at Basantapur on Falgun Shukla Ashtami",
+    "Hanging coloured cloth at the Krishna Temple in Patan",
+    "Playing with colours through the week",
+    "Taking down the Chir on the full moon"
+  ],
+  "geography": [
+    "Basantapur and Hanumandhoka, Kathmandu",
+    "Krishna Temple, Patan Durbar Square",
+    "Pashupati",
+    "Tundikhel"
+  ],
+  "period": "Traced by the Manandhars to the Malla period; annual",
+  "communities": [
+    "Dhaalasikwo Manandhars of Ason (Newar)",
+    "Damai tailors",
+    "Marwadi community (burning)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Coloured cloth is hung at the Krishna Temple in Patan Durbar Square on the day the Chir is raised in Kathmandu (Onlinekhabar 2026)."
+    },
+    {
+      "place": "Kathmandu (end of festival)",
+      "note": "Onlinekhabar says the Chir is burned at Tundikhel; the Kathmandu Post says it is carried to a river for immersion."
+    }
+  ],
+  "practices": [
+    "Newlyweds walk around the Chir fire and offer alms (Onlinekhabar)",
+    "People play with the ashes after the burning"
+  ],
+  "process": [
+    {
+      "step": "Bringing the pole",
+      "detail": "A bamboo of about 32 feet is brought from a forest near the valley with help from the Nepal Army."
+    },
+    {
+      "step": "Making the umbrella",
+      "detail": "Damai tailors cut and sew the cloth; Manandhars assemble the three-tier bamboo, wire and cloth umbrella."
+    },
+    {
+      "step": "Raising",
+      "detail": "On Falgun Shukla Ashtami the pole, wrapped in yellow cloth and topped with a pomegranate branch, is raised at Basantapur."
+    },
+    {
+      "step": "Taking down",
+      "detail": "On the full-moon evening the Chir is taken down and burned at Tundikhel (Onlinekhabar)."
+    }
+  ],
+  "symbolism": [
+    "Chir as a sign of prosperity",
+    "Burning as victory of innocence over cruelty"
+  ],
+  "events": [
+    "Fagu Purnima (Holi Punhi)"
+  ],
+  "facts": [
+    "The Chir is raised by Newar Manandhars of Ason.",
+    "Its top carries a branch of the pomegranate (dhaale) tree.",
+    "Coloured cloth is also hung at Patan's Krishna Temple."
+  ],
+  "audiences": {
+    "child": "Holi starts in Kathmandu when a tall bamboo pole covered in colourful cloth is raised. A week later, on the full moon, everyone plays with bright colours and the pole comes down.",
+    "tourist": "Holi falls in February–March. Watch the Chir being raised at Basantapur on the eighth day of the bright half of Falgun, see the coloured cloth at Patan's Krishna Temple, and join the colour play on the full moon.",
+    "advanced": "Onlinekhabar records a Manandhar legend linking the Chir's route to Tundikhel with the Gurumapa story, a distinctively Newar overlay on pan-South Asian Holi myths."
+  },
+  "timeline": [
+    {
+      "date": "1953",
+      "sortYear": 1953,
+      "label": "Marwadi community takes over burning the Chir",
+      "sources": [
+        "src-gapb-030"
+      ]
+    },
+    {
+      "date": "2008",
+      "sortYear": 2008,
+      "label": "Chirs reduced from four sites to two after the monarchy ends",
+      "sources": [
+        "src-gapb-030",
+        "src-gapb-033"
+      ]
+    },
+    {
+      "date": "2010",
+      "sortYear": 2010,
+      "label": "State funding of the Chir ritual begins",
+      "sources": [
+        "src-gapb-030"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "krishna-mandir",
+      "relation": "cloth hung at, in Patan"
+    },
+    {
+      "id": "gurumapa-legend",
+      "relation": "linked by legend to the Chir burning"
+    },
+    {
+      "id": "malla-period",
+      "relation": "tradition traced to"
+    },
+    {
+      "id": "shah-unification",
+      "relation": "Chir site moved by Prithvi Narayan Shah"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "observed at"
+    },
+    {
+      "id": "newar-caste-structure",
+      "relation": "duty of the Manandhar group"
+    }
+  ],
+  "sources": [
+    "src-gapb-030",
+    "src-gapb-031",
+    "src-gapb-032",
+    "src-gapb-033",
+    "src-gapb-023",
+    "src-gapb-021"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#f9a825",
+      "#c62828",
+      "#1565c0",
+      "#2e7d32",
+      "#ffffff"
+    ],
+    "features": [
+      "Tall bamboo pole with three-tier cloth umbrella",
+      "Strips of coloured cloth",
+      "Pomegranate branch at the top",
+      "Crowds with coloured powder"
+    ],
+    "caption": "Artistic reconstruction of the Chir at Basantapur"
+  },
+  "story": {
+    "title": "The pole that opens Holi",
+    "scenes": [
+      {
+        "heading": "A family duty",
+        "narration": "The Dhaalasikwo Manandhars of Ason in Kathmandu have the duty of making the Chir, the pole that opens Holi. They say the duty goes back to the time of the Malla kings.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Building the Chir",
+        "narration": "A long bamboo is wrapped in yellow cloth and topped with a three-tier umbrella of coloured cloth and a branch of the pomegranate tree.",
+        "visual": "textile"
+      },
+      {
+        "heading": "Raising day",
+        "narration": "On the eighth day of the bright half of Falgun, the Chir is raised at Basantapur, and coloured cloth is hung at the Krishna Temple in Patan.",
+        "visual": "procession"
+      },
+      {
+        "heading": "The full moon",
+        "narration": "A week later, on Holi Punhi, people play with colours. That evening the Chir is taken down and burned, a sign of good overcoming cruelty.",
+        "visual": "fire-ritual"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which Newar group raises the Chir at Basantapur?",
+      "options": [
+        "Manandhars of Ason",
+        "Jyapus of Khokana",
+        "Shakyas of Patan",
+        "Chitrakars"
+      ],
+      "answer": 0,
+      "explain": "The Dhaalasikwo Manandhars of Ason raise the Chir."
+    },
+    {
+      "q": "Where in Patan is coloured cloth hung for Holi?",
+      "options": [
+        "Golden Temple",
+        "Krishna Temple",
+        "Kumbheshwar Temple",
+        "Mahabouddha"
+      ],
+      "answer": 1,
+      "explain": "Cloth is hung at the Krishna Temple in Patan Durbar Square."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-3",
+ "hash": "23b75b3846eb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7599,
+ "text": "Many women fast and sing on the temple steps. Some stay awake until midnight, the hour Krishna is said to have been born.",
+ "seconds": 7.9,
+ "charsPerSec": 15.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

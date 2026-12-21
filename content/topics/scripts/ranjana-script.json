@@ -1,0 +1,157 @@
+{
+  "id": "ranjana-script",
+  "category": "scripts",
+  "subcategory": "Nepalese scripts",
+  "title": {
+    "en": "Ranjana script",
+    "ne": "रञ्जना लिपि",
+    "new": null
+  },
+  "altNames": [
+    "Rañjanā",
+    "Lantsa (Tibet)",
+    "Kutakshar (monogram form)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Kutākshar",
+      "meaning": "a monogram form of Ranjana written top to bottom"
+    }
+  ],
+  "summary": "Ranjana is an ornate Nepalese script, in use since about 1100 CE, for Buddhist scriptures, mantras and inscriptions in Nepal Bhasa and Sanskrit. Known in Tibet as Lantsa, it is now being revived on signs and letterheads in Kathmandu, Lalitpur and Bhaktapur.",
+  "description": "Ranjana is an abugida, a script in which each consonant carries a built-in vowel, belonging to the family of Nepalese scripts descended from Brahmi. It developed around 1100 CE and was used to write Sanskrit and Nepal Bhasa, especially in Buddhist manuscripts. An early dated example is a Prajnaparamita sutra copied in gold ink in Nepal Sambat 345 (1215 CE). Ranjana spread to Tibet, where it is called Lantsa and was used for Sanskrit texts, consecration inscriptions and decoration on temples and prayer wheels; the mantra \"Om mani padme hum\" is often written in it. A special monogram form, Kutakshar, stacks letters vertically. Ranjana fell out of common use in the mid-20th century after Rana-era restrictions on Nepal Bhasa, but it has returned: municipalities including Kathmandu, Lalitpur and Bhaktapur use it on signboards and letterheads, newspapers use it in mastheads, and it appears on stupas, monasteries, prayer wheels and wedding invitations. Unicode proposals for Ranjana have been made since 2009, while digital fonts such as Nithya Ranjana have been designed by revival groups.",
+  "history": "Developed c. 1100 CE; dated gold-ink manuscript of 1215 CE; carried into Tibet as Lantsa; declined in the mid-20th century; revived from the late 20th century onward through classes, signage and digital fonts.",
+  "culturalSignificance": "Ranjana is a visible marker of Newar identity and Newar Buddhist heritage, and is admired for its calligraphic beauty.",
+  "religiousSignificance": "Used for Buddhist sutras, mantras and dharanis, and for consecration inscriptions on stupas and images in Nepal and Tibet.",
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Tibet"
+  ],
+  "period": "c. 1100 CE – present",
+  "communities": [
+    "Newar people",
+    "Newar Buddhists"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Calligraphy classes",
+    "Inscriptions on prayer wheels and temples",
+    "Municipal signboards"
+  ],
+  "process": null,
+  "symbolism": [
+    "Sacred syllables written in Ranjana are treated as objects of devotion"
+  ],
+  "events": [],
+  "facts": [
+    "Ranjana has been in use since about 1100 CE.",
+    "In Tibet it is called Lantsa.",
+    "Kutakshar, a monogram form of Ranjana, is written from top to bottom.",
+    "Kathmandu, Lalitpur and Bhaktapur municipalities use Ranjana on signs."
+  ],
+  "audiences": {
+    "child": "Ranjana is a fancy, curly alphabet that Newar people have used for about 900 years. Look for it on prayer wheels and signboards in Patan!",
+    "tourist": "Look for Ranjana letters on prayer wheels, stupas and monastery gateways in Patan and on some municipal signboards. Calligraphy workshops are sometimes offered in Kathmandu.",
+    "advanced": "Ranjana is closely related to Prachalit (Nepal Lipi) and Bhujimol. Unicode encoding has been proposed (Everson 2009; revisions to 2023 by Anshuman Pandey); the separate Newa block (2016) covers Prachalit, not Ranjana."
+  },
+  "timeline": [
+    {
+      "date": "c. 1100 CE",
+      "sortYear": 1100,
+      "label": "Ranjana script develops",
+      "sources": [
+        "src-lang-002"
+      ]
+    },
+    {
+      "date": "1215 CE (NS 345)",
+      "sortYear": 1215,
+      "label": "Gold-ink Prajnaparamita manuscript in Ranjana",
+      "sources": [
+        "src-lang-002"
+      ]
+    },
+    {
+      "date": "2009",
+      "sortYear": 2009,
+      "label": "First Unicode proposal for Ranjana",
+      "sources": [
+        "src-lang-002"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "prachalit-script",
+      "relation": "sister script of"
+    },
+    {
+      "id": "bhujimol-script",
+      "relation": "sister script of"
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "relation": "revived by"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "scriptures written in"
+    },
+    {
+      "id": "nepal-bhasa",
+      "relation": "used to write"
+    },
+    {
+      "id": "chaitya",
+      "relation": "inscribed on"
+    }
+  ],
+  "sources": [
+    "src-lang-002",
+    "src-lang-024",
+    "src-lang-026"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "script",
+    "palette": [
+      "#9c1c1c",
+      "#f4e4c1",
+      "#d4a017",
+      "#2b2b2b"
+    ],
+    "features": [
+      "ornate letters with curling hooks",
+      "thick horizontal head-strokes",
+      "mantra lettering on a prayer wheel",
+      "vertical Kutakshar monogram"
+    ],
+    "caption": "Artistic reconstruction of Ranjana lettering on a prayer wheel."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is Ranjana called in Tibet?",
+      "options": [
+        "Lantsa",
+        "Bhujimol",
+        "Devanagari",
+        "Kutila"
+      ],
+      "answer": 0,
+      "explain": "The Tibetan variant is called Lantsa."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

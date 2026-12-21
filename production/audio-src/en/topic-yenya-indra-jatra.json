@@ -1,0 +1,18 @@
+{
+ "id": "topic-yenya-indra-jatra",
+ "hash": "e7c4bac3b8f7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7671,
+ "text": "Yenya. An eight-day street festival of Kathmandu in the month of Yanla, opened by raising Indra's pole at Hanuman Dhoka and including the chariot procession of the living goddess Kumari, masked dances and displays of Bhairav. Yenya brings together many Newar performance traditions, including Lakhey, Pulu Kisi, Sawa Bhakku and Mahakali Pyakhan, as well as tableaux such as the Dasavatar.",
+ "seconds": 25.625,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

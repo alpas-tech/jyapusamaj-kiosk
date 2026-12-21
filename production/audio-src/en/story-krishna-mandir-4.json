@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-mandir-4",
+ "hash": "e1c489d673f1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7383,
+ "text": "The 2015 earthquake cracked its pillars and cornerstones. Patan and Bhaktapur artisans reset each cornerstone in lime mortar, and in 2018 pilgrims returned.",
+ "seconds": 13.5,
+ "charsPerSec": 11.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

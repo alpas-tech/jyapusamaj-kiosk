@@ -1,0 +1,18 @@
+{
+ "id": "story-bahra-chuyegu-2",
+ "hash": "dbdf8c88a23e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7100,
+ "text": "She must not see the sun or any man, not even her father. In the first days she eats no salt and does not look in a mirror. A small spirit doll sits in the corner.",
+ "seconds": 10.1,
+ "charsPerSec": 16.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

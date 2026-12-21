@@ -1,0 +1,188 @@
+{
+  "id": "jyapu-livelihoods-today",
+  "category": "jyapu-community",
+  "subcategory": "occupations and social change",
+  "title": {
+    "en": "Jyapu Livelihoods: From Fields to City",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Jyapu occupations",
+    "Changing Jyapu livelihoods"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "ku",
+      "meaning": "The crooked hoe Jyapu farmers use to dig their fields (kodali in Nepali)"
+    }
+  ],
+  "summary": "For centuries the Jyapu farmed the Kathmandu Valley floor and grew most of Kathmandu's fresh vegetables. Since the 1960s land reform, rising land prices, education and urban growth have moved many Jyapu families into business, salaried work and renting property, while farming itself has become hard to sustain.",
+  "description": "The Jyapu are the farming community of the Newar, but they have long worked in other trades too: as potters, masons, musicians, artisans and, among Dangols, as land measurers. Their vegetable farming was highly skilled. A 1994 report described how Jyapu farmers dug the heavy valley clay with a crooked hoe called ku rather than ploughing with cattle, grew many vegetables in narrow strips, rotated them with rice, used raised and sunken beds for drainage, selected their own seed, and fertilised fields with compost and black clay (kalimati). Many common vegetable varieties in Nepal were developed by them. In the 1960s and 1970s most urban Jyapu still farmed land owned by others, often guthi land. Land reform gave tenants security, and some registered guthi land in their own names. Rising land values then let families sell fields, educate their children and enter white-collar jobs, business and politics. By 2010 Jyapu were working in carpentry, photography, music retail, physical education and ceramics. Today many Kathmandu Valley landowners find farming non-viable and rent out land or build houses to let.",
+  "history": "Gérard Toffin describes the rise of the Jyapu as one of the biggest social changes in the valley since the 1960s. After the fall of the Ranas, land reforms in the 1960s and 1970s gave tenants greater security; chemical fertiliser and improved seed raised yields; and sharply rising land prices made some farming families wealthy. Already in 1994, Down To Earth reported that urban sprawl, rising land values and young people's preference for education were eroding Jyapu farming. Anthropologist Mahesh Raj Maharjan's fieldwork in Kirtipur in 2018–2019 found that, after 1990 and especially after 2006, many Jyapu families sold land, put money in banks and cooperatives, and built houses to rent to migrants, while those who kept farming struggled with lack of irrigation water, costly labour and rubbish dumped in their fields.",
+  "culturalSignificance": "Farming remains central to Jyapu identity, festivals and food. A traditional saying recorded in Kirtipur ranks farming as the best occupation, business as middling and clerical service as the lowest, a view still celebrated in Newari music videos.",
+  "religiousSignificance": null,
+  "socialSignificance": "Wealth from land and education has lifted many Jyapu families into the urban middle class, and some now marry into former landlord castes. Toffin notes that Jyapu once served as messengers and helpers at the rites of other castes and now often refuse such roles, though caste stereotypes persist. Maharjan argues that brokers and a discourse that 'Newars do not need so much land' push owners to sell.",
+  "traditions": [
+    "Digging with the ku hoe",
+    "Rice–vegetable rotation",
+    "Composting and seed selection"
+  ],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Kirtipur",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Historic to present (major change since the 1960s)",
+  "communities": [
+    "Jyapu",
+    "Maharjan",
+    "Dangol"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Urban Kathmandu vs villages",
+      "note": "Toffin notes that in the 1960s–70s urban Jyapu mostly farmed others' land, while village Jyapu more often owned land and held local dominance."
+    },
+    {
+      "place": "Thimi (Bhaktapur)",
+      "note": "In 2010 young Prajapati potters were turning to decorative ceramics for export, while the number of potters was declining (ECS)."
+    }
+  ],
+  "practices": [
+    "Vegetable and rice farming",
+    "Pottery and masonry",
+    "Business and salaried work",
+    "Renting houses and rooms"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Jyapu farmers traditionally dig fields with a hoe instead of ploughing with cattle.",
+    "Nearly 70 percent of Kathmandu Valley produce came from rice-based vegetable systems, according to a 1994 report.",
+    "Kirtipur lost about 6,500 ropani of farmland to Tribhuvan University from 1956.",
+    "Land reforms of the 1960s and 1970s gave Jyapu tenants more security."
+  ],
+  "audiences": {
+    "child": "Jyapu farmers grew rice and vegetables for the whole valley, digging the soil with a special hoe. Today many of their children are teachers, shopkeepers or office workers, but farming is still part of who they are.",
+    "tourist": "Look for small vegetable plots and rice fields on the edges of Patan, Kirtipur and the southern Lalitpur villages. Rice is grown in the rainy season, from late June to early October, with vegetables in the other months.",
+    "advanced": "Toffin attributes the Jyapu rise to land reform, technology, land values and investment in education rather than affirmative action; Maharjan frames current land loss as commodification driven by brokers, migration and a 'city as growth machine' political economy."
+  },
+  "timeline": [
+    {
+      "date": "1956 CE",
+      "sortYear": 1956,
+      "label": "Land acquisition for Tribhuvan University begins in Kirtipur",
+      "sources": [
+        "src-gapa-014"
+      ]
+    },
+    {
+      "date": "1960s–1970s",
+      "sortYear": 1965,
+      "label": "Land reforms give tenant farmers greater security",
+      "sources": [
+        "src-gapa-030"
+      ]
+    },
+    {
+      "date": "1994 CE",
+      "sortYear": 1994,
+      "label": "Down To Earth reports the decline of traditional Jyapu farming practices",
+      "sources": [
+        "src-gapa-031"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "jyapu-community",
+      "relation": "part of"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "traditional farming"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "core crop"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "land often held by"
+    },
+    {
+      "id": "kirtipur",
+      "relation": "case study of land change"
+    },
+    {
+      "id": "newar-pottery",
+      "relation": "traditional trade"
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "relation": "social context"
+    }
+  ],
+  "sources": [
+    "src-gapa-029",
+    "src-gapa-030",
+    "src-gapa-031",
+    "src-gapa-014",
+    "src-gapa-032",
+    "src-gapa-016"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "farming-tools",
+    "palette": [
+      "#5d8a3a",
+      "#6b4a2b",
+      "#1f1f1f",
+      "#d9b44a"
+    ],
+    "features": [
+      "Crooked ku hoe",
+      "Narrow vegetable strips beside rice paddies",
+      "New concrete houses rising at the field edge",
+      "Farmer carrying vegetables on a pole"
+    ],
+    "caption": "Artistic reconstruction of Jyapu fields at the edge of a growing city"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What tool do Jyapu farmers traditionally use to dig their fields?",
+      "options": [
+        "An ox plough",
+        "A crooked hoe called ku",
+        "A tractor",
+        "A sickle"
+      ],
+      "answer": 1,
+      "explain": "Jyapu farmers dig with a crooked hoe called ku rather than ploughing with cattle."
+    },
+    {
+      "q": "Which change since the 1960s helped many Jyapu families become wealthier?",
+      "options": [
+        "Rising land prices",
+        "New gold mines",
+        "Fishing",
+        "The Rana regime"
+      ],
+      "answer": 0,
+      "explain": "Land reform and sharply rising land prices let families sell land and invest in education."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

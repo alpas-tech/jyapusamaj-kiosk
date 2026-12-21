@@ -1,0 +1,165 @@
+{
+  "id": "khokana",
+  "category": "heritage-sites",
+  "subcategory": "historic Newar village",
+  "title": {
+    "en": "Khokana",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Khona",
+    "Jitapur"
+  ],
+  "nepalBhasa": [],
+  "summary": "A traditional Newar village south of Patan, famous for its mustard oil pressed in wooden mills. It was nominated for UNESCO World Heritage listing in 1996 as a vernacular village and mustard-oil industrial heritage. Its three-storey Rudrayani temple is dedicated to the town's mother goddess.",
+  "description": "Khokana lies about 8 km south of Kathmandu, now within Lalitpur Metropolitan City. For a long time it has been known for mustard oil, pressed by crushing seed under a heavy wooden beam; one source calls it the land of oil. In 1996 it was nominated for the UNESCO World Heritage list as a vernacular village and as mustard-oil industrial heritage. In Chwe Lachi square stands a three-storey temple to Rudrayani, the town's mother goddess. According to the village's history, King Amar Malla rebuilt it around 1513 to stop epidemics and named the settlement Jitapur. The Shikali (Sikali) temple is about a 30-minute walk to the south. Khokana was one of the first villages in Nepal to get electricity, in 1911. Today about 20 oil mills work in and around the village, most using imported seed because local mustard farming has declined.",
+  "history": "Rudrayani temple: c. 1513, under Amar Malla. Electrified in 1911 under Chandra Shamsher. According to The Kathmandu Post, oil processing at the Gabu Jaaysha mill began nearly a century ago, when Rana prime minister Juddha Shumsher commissioned it. The 2015 earthquake destroyed the Jitapur Mandap, which was later rebuilt.",
+  "culturalSignificance": "Its traditional layout and living oil industry make it a candidate for World Heritage status.",
+  "religiousSignificance": "Rudrayani is the village's mother goddess, and the Shikali temple lies to its south.",
+  "socialSignificance": "Families have often run oil mills for three generations. Mill owners plan a \"Khokana\" label to protect the oil's reputation.",
+  "traditions": [
+    "Mustard-oil pressing in wooden mills",
+    "Worship of Rudrayani"
+  ],
+  "geography": [
+    "About 8 km south of Kathmandu, Lalitpur Metropolitan City",
+    "Near Bungamati"
+  ],
+  "period": "Medieval settlement; Rudrayani temple c. 1513",
+  "communities": [
+    "Maharjan",
+    "Dangol",
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Oil pressing with a heavy wooden beam"
+  ],
+  "process": null,
+  "symbolism": [
+    "Rudrayani as protective mother goddess"
+  ],
+  "events": [
+    "1996 UNESCO nomination",
+    "2015 earthquake"
+  ],
+  "facts": [
+    "Khokana was nominated for UNESCO listing in 1996.",
+    "It was among the first Nepali villages to be electrified, in 1911.",
+    "About 20 oil mills operate in and around Khokana, four of them community-owned (2023)."
+  ],
+  "audiences": {
+    "child": "Khokana is a village that smells of mustard oil! People there press tiny mustard seeds with a huge wooden beam to squeeze out the oil.",
+    "tourist": "Khokana is next to Bungamati, about 8 km south of Kathmandu. Visit a traditional oil mill, see the Rudrayani temple in the main square, and walk to the Shikali temple.",
+    "advanced": "The Kathmandu Post (2023) reports that the Gabu Jaaysha mill is the only one still using the original manual method. Most mills now rely on seed imported from Canada, Australia and Ukraine."
+  },
+  "timeline": [
+    {
+      "date": "c. 1513 CE",
+      "sortYear": 1513,
+      "label": "Rudrayani temple rebuilt under Amar Malla",
+      "sources": [
+        "src-arch-018"
+      ]
+    },
+    {
+      "date": "1911 CE",
+      "sortYear": 1911,
+      "label": "Among the first villages in Nepal to be electrified",
+      "sources": [
+        "src-arch-018"
+      ]
+    },
+    {
+      "date": "1996 CE",
+      "sortYear": 1996,
+      "label": "Nominated for the UNESCO World Heritage list",
+      "sources": [
+        "src-arch-019"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Jitapur Mandap destroyed in the earthquake",
+      "sources": [
+        "src-arch-018"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "bungamati",
+      "relation": "neighbouring village"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "Maharjan farming community"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "mustard farming tradition"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "heritage under pressure"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "part of"
+    }
+  ],
+  "sources": [
+    "src-arch-018",
+    "src-arch-019"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "mountain-valley",
+    "palette": [
+      "#c9a227",
+      "#8b2e1f",
+      "#6b8e23",
+      "#5a3a22"
+    ],
+    "features": [
+      "Compact village of brick Newar houses",
+      "Three-storey Rudrayani temple in the main square",
+      "Wooden beam oil press",
+      "Mustard fields around the village"
+    ],
+    "caption": "Artistic reconstruction of Khokana"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What product is Khokana famous for?",
+      "options": [
+        "Mustard oil",
+        "Pottery",
+        "Paper"
+      ],
+      "answer": 0,
+      "explain": "Khokana is known as the land of oil for its mustard oil."
+    },
+    {
+      "q": "When was Khokana nominated for UNESCO listing?",
+      "options": [
+        "1979",
+        "1996",
+        "2015"
+      ],
+      "answer": 1,
+      "explain": "It was nominated in 1996 as a vernacular village and mustard-oil industrial heritage."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

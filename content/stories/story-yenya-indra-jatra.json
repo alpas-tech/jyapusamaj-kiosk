@@ -1,0 +1,60 @@
+{
+  "id": "story-yenya-indra-jatra",
+  "entityId": "yenya-indra-jatra",
+  "title": "Indra in the marketplace",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#b22222",
+    "#f4d03f",
+    "#1b4f72",
+    "#6e2c00"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A god picks flowers",
+      "narration": "In the legend, Indra came down to earth disguised as a farmer to pick parijat flowers for his mother. The people of Maru caught him and tied him up as a thief.",
+      "spoken": "In the legend, Indra came down to earth disguised as a farmer to pick parijat flowers for his mother. The people of Maru caught him and tied him up as a thief.",
+      "visual": "storyteller",
+      "audioId": "story-yenya-indra-jatra-1",
+      "hash": "8e612576266b"
+    },
+    {
+      "n": 2,
+      "heading": "A mother's search",
+      "narration": "His mother searched the city for him. When the people learned who he was, they freed him, and she promised dew to help their winter crops grow.",
+      "spoken": "His mother searched the city for him. When the people learned who he was, they freed him, and she promised dew to help their winter crops grow.",
+      "visual": "procession",
+      "audioId": "story-yenya-indra-jatra-2",
+      "hash": "b578a776c0eb"
+    },
+    {
+      "n": 3,
+      "heading": "Raising the pole",
+      "narration": "Each year the festival begins when a tall pole bearing Indra's banner is raised in front of Hanuman Dhoka in Kathmandu.",
+      "spoken": "Each year the festival begins when a tall pole bearing Indra's banner is raised in front of Hanuman Dhoka in Kathmandu.",
+      "visual": "community-gathering",
+      "audioId": "story-yenya-indra-jatra-3",
+      "hash": "ef1bcba70c7b"
+    },
+    {
+      "n": 4,
+      "heading": "The living goddess rides",
+      "narration": "Since 1756, the chariots of the Kumari, Ganesh and Bhairav have toured the old city on three days. Masked Lakhey and Pulu Kisi dancers roam the streets.",
+      "spoken": "Since 1756, the chariots of the Kumari, Ganesh and Bhairav have toured the old city on three days. Masked Lakhey and Pulu Kisi dancers roam the streets.",
+      "visual": "chariot",
+      "audioId": "story-yenya-indra-jatra-4",
+      "hash": "7eceb5de04ea"
+    },
+    {
+      "n": 5,
+      "heading": "Lowering the pole",
+      "narration": "After eight days, the pole is lowered and the festival ends for another year.",
+      "spoken": "After eight days, the pole is lowered and the festival ends for another year.",
+      "visual": "masked-dance",
+      "audioId": "story-yenya-indra-jatra-5",
+      "hash": "7773fd1f1c63"
+    }
+  ]
+}

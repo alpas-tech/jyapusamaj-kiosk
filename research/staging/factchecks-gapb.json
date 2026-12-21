@@ -1,0 +1,203 @@
+[
+  {
+    "entityId": "sikali-jatra",
+    "claim": "Khokana celebrates Sikali Jatra instead of Dashain, organised by Ta-Guthi, Sala Guthi and Jhahu Guthi.",
+    "sources": [
+      "src-gapb-002",
+      "src-gapb-003"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia also confirms the Dashain substitution."
+  },
+  {
+    "entityId": "sikali-jatra",
+    "claim": "Festival length.",
+    "sources": [
+      "src-gapb-001",
+      "src-gapb-002",
+      "src-gapb-003"
+    ],
+    "result": "conflicting",
+    "note": "Five days (Wikipedia, Nepali Times) vs seven days (Kathmandu Post)."
+  },
+  {
+    "entityId": "sikali-jatra",
+    "claim": "Celebrated continuously since NS 336 (1217 CE).",
+    "sources": [
+      "src-gapb-002"
+    ],
+    "result": "single-source",
+    "note": "Attributed in text."
+  },
+  {
+    "entityId": "sakimila-punhi",
+    "claim": "Boiled taro/arum and sweet potato are the traditional food; Halimali grain art made before temples.",
+    "sources": [
+      "src-gapb-017",
+      "src-gapb-019",
+      "src-gapb-020"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "nag-panchami",
+    "claim": "Household naga pictures pasted over doors; custom unique to Kathmandu Valley.",
+    "sources": [
+      "src-gapb-028",
+      "src-gapb-029"
+    ],
+    "result": "corroborated",
+    "note": "\"Unique to the valley\" is Nepali Times' wording; Onlinekhabar confirms cow-dung pasting."
+  },
+  {
+    "entityId": "holi-in-newar-tradition",
+    "claim": "Manandhars raise the Chir at Basantapur on Falgun Shukla Ashtami.",
+    "sources": [
+      "src-gapb-030",
+      "src-gapb-032",
+      "src-gapb-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "holi-in-newar-tradition",
+    "claim": "End of the Chir.",
+    "sources": [
+      "src-gapb-030",
+      "src-gapb-031"
+    ],
+    "result": "conflicting",
+    "note": "Burned at Tundikhel (Onlinekhabar) vs immersed in a river (Kathmandu Post)."
+  },
+  {
+    "entityId": "swasthani-shree-panchami-sila-chahre",
+    "claim": "Sila Chahre is the Newar name of Maha Shivaratri, on the 14th of the dark fortnight of Sila.",
+    "sources": [
+      "src-gapb-022",
+      "src-gapb-023"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "swasthani-shree-panchami-sila-chahre",
+    "claim": "Swasthani text first written in Nepal Bhasa c. NS 693.",
+    "sources": [
+      "src-gapb-026"
+    ],
+    "result": "single-source",
+    "note": "Source itself calls this unproven."
+  },
+  {
+    "entityId": "navadurga-dance",
+    "claim": "Thecho Navadurga masked dancers perform at Mul Chowk, Patan Durbar Square.",
+    "sources": [
+      "src-gapb-004",
+      "src-gapb-006"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "navadurga-dance",
+    "claim": "Grand jatra every 12 years with 28 celebrations.",
+    "sources": [
+      "src-gapb-005",
+      "src-gapb-006"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "pulukisi",
+    "claim": "Pulukisi is Indra's elephant, danced by two performers from Kilagal.",
+    "sources": [
+      "src-gapb-008",
+      "src-gapb-009"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "halchowk-bhairab-dance",
+    "claim": "Akash Bhairab with two attendants from Halchok perform at Indra Jatra; performers are Putuwar.",
+    "sources": [
+      "src-gapb-009",
+      "src-gapb-010",
+      "src-gapb-011"
+    ],
+    "result": "corroborated",
+    "note": "Putuwar detail from Kathmandu Post and Onlinekhabar."
+  },
+  {
+    "entityId": "halchowk-bhairab-dance",
+    "claim": "Whether the 12-year performance is part of Indra Jatra.",
+    "sources": [
+      "src-gapb-010",
+      "src-gapb-011"
+    ],
+    "result": "conflicting",
+    "note": "Both place the 12-year festival in Baisakh; Kathmandu Post says annual Indra Jatra performance features only three deities."
+  },
+  {
+    "entityId": "kumha-pyakhan",
+    "claim": "Dance protected Taleju on days 7 and 10 of Dashain; not performed since late 1990s.",
+    "sources": [
+      "src-gapb-012",
+      "src-gapb-013"
+    ],
+    "result": "corroborated",
+    "note": "End year 1997 (Onlinekhabar) vs 1998 (Wikipedia)."
+  },
+  {
+    "entityId": "dyo-pyakhan-bode",
+    "claim": "19 masked deities performed in Bode around Gai Jatra.",
+    "sources": [
+      "src-gapb-014",
+      "src-gapb-015"
+    ],
+    "result": "corroborated",
+    "note": "Timing relative to Gai Jatra differs."
+  },
+  {
+    "entityId": "dyo-pyakhan-bode",
+    "claim": "1514 and 1718 royal records.",
+    "sources": [
+      "src-gapb-015"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "mwali",
+    "claim": "Muhali is a reed instrument associated with the Kapali caste.",
+    "sources": [
+      "src-gapb-035",
+      "src-gapb-036",
+      "src-gapb-037"
+    ],
+    "result": "conflicting",
+    "note": "Kapali link corroborated (museum, Wikipedia Kapali); Wikipedia Kapali calls it flute-like while museum and instrument list describe a reed instrument."
+  },
+  {
+    "entityId": "gyanmala-bhajan",
+    "claim": "Founded 1937 (1994 BS), based at Swayambhu.",
+    "sources": [
+      "src-gapb-038",
+      "src-gapb-039"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "gyanmala-bhajan",
+    "claim": "Rana-era confiscation of hymn books in 1944 and 1945.",
+    "sources": [
+      "src-gapb-038"
+    ],
+    "result": "single-source",
+    "note": "Wikipedia citing LeVine & Gellner 2005."
+  }
+]

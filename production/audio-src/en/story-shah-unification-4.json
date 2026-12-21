@@ -1,0 +1,18 @@
+{
+ "id": "story-shah-unification-4",
+ "hash": "309e2ead719b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7185,
+ "text": "The Malla kings gathered in Bhaktapur, but it fell in 1769. The Malla age was over, and Kathmandu became the capital of a new, unified Nepal.",
+ "seconds": 12.575,
+ "charsPerSec": 11.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

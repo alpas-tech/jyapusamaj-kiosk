@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-seasonal-folk-songs",
+ "hash": "d1070986e0e8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7456,
+ "text": "Newar seasonal and folk songs. Newar folk song follows the seasons and the farming year, from rice-transplanting songs to devotional dapha hymns, laments such as Sitala Maju and the beloved ballad Rajamati. Many are sung by Jyapu farmer groups. The seasonal song cycle mirrors the agricultural and festival year of the valley.",
+ "seconds": 22.625,
+ "charsPerSec": 14.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

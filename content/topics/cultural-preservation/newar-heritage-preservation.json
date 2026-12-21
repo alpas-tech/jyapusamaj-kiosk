@@ -1,0 +1,209 @@
+{
+  "id": "newar-heritage-preservation",
+  "category": "cultural-preservation",
+  "subcategory": "built heritage conservation",
+  "title": {
+    "en": "Preserving Patan's built heritage",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Heritage conservation in Patan",
+    "KVPT",
+    "Patan Durbar Earthquake Response Campaign"
+  ],
+  "nepalBhasa": [],
+  "summary": "Since the early 1990s, conservationists, Newar craftspeople and donors have restored Patan Durbar Square's temples and palace courtyards. After the 2015 earthquake destroyed several monuments, a community-supported campaign restored more than 90% of Patan Durbar's built heritage by 2022.",
+  "description": "Patan Durbar Square, part of the Kathmandu Valley UNESCO World Heritage Site, has been the focus of decades of conservation. The Kathmandu Valley Preservation Trust (KVPT), founded around 1990–91 by Harvard professor Eduard Sekler and architect Erich Theophile, began with an emergency \"Band-Aid\" fund that stabilised more than a dozen Patan monuments in 1991–96 and has since restored over 30, including Krishna Mandir, Bhimsen temple and Sundari Chowk. The Patan Museum, created in the palace's Keshav Narayan Chowk by Austrian architect Götz Hagmüller with Austrian government funding, opened in 1997. KVPT restored Sundari Chowk over ten years from 2006; when the earthquake struck in April 2015, its three restored wings survived while the unrestored east wing collapsed, and it was rebuilt from earlier documentation to house Nepal's first architecture galleries. The 2015 Gorkha earthquake flattened temples including Char Narayan and Hari Shankar. A day later KVPT launched the Patan Durbar Earthquake Response Campaign (2015–2021); citizens worked alongside the army, police and experts to clear rubble and rescue hundreds of art objects, and master artisans rebuilt temples using salvaged original pieces. By July 2022 more than 90% of Patan Darbar's built heritage had been restored. Alongside these monuments, Newar guthis (community trusts) have long maintained temples and organised the festivals that give them life.",
+  "history": "KVPT's Band-Aid Fund 1991–96; Patan Museum inaugurated 1997; Sundari Chowk restoration 2006–2016; 2015 earthquake; Patan Durbar Earthquake Response Campaign 2015–2021; over 90% restored by July 2022.",
+  "culturalSignificance": "Restoration keeps Patan Durbar Square a living ritual space and sustains traditional Newar crafts of wood carving, metalwork and brick building.",
+  "religiousSignificance": null,
+  "socialSignificance": "Post-earthquake rebuilding brought together local residents, master artisans, government agencies and international donors.",
+  "traditions": [],
+  "geography": [
+    "Patan Durbar Square",
+    "Lalitpur (Patan)",
+    "Kathmandu Valley"
+  ],
+  "period": "1990s – present",
+  "communities": [
+    "Newar artisans",
+    "Residents of Patan",
+    "Conservation professionals"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Documentation before repair",
+    "Reusing salvaged original elements",
+    "Structural strengthening during restoration",
+    "Adaptive reuse as museums and galleries"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "2015 Gorkha earthquake"
+  ],
+  "facts": [
+    "KVPT has restored more than 30 monuments in Patan Durbar Square.",
+    "In 2015 the restored wings of Sundari Chowk survived the earthquake while the unrestored wing collapsed.",
+    "By July 2022, more than 90% of Patan Darbar's built heritage had been restored.",
+    "The Patan Museum holds over 1,100 artefacts, mostly cast bronzes and gilt-copper repoussé."
+  ],
+  "audiences": {
+    "child": "When the big earthquake of 2015 knocked down some temples in Patan, local people, soldiers and craftspeople worked together to save the pieces and build the temples again.",
+    "tourist": "In 2018 one entry ticket at Patan Durbar Square covered the Patan Museum in Keshav Narayan Chowk, Mul Chowk and Sundari Chowk, where the architecture galleries explain how Newar buildings are made and restored.",
+    "advanced": "Patan's conservation combines international best practice with traditional Newar building knowledge; the Sundari Chowk outcome in 2015 is often cited as evidence for the value of prior structural strengthening. Sources give 1990 or 1991 for KVPT's founding."
+  },
+  "timeline": [
+    {
+      "date": "1991–1996",
+      "sortYear": 1991,
+      "label": "KVPT Band-Aid Fund stabilises more than a dozen Patan monuments",
+      "sources": [
+        "src-lang-022"
+      ]
+    },
+    {
+      "date": "1997",
+      "sortYear": 1997,
+      "label": "Patan Museum inaugurated in Keshav Narayan Chowk",
+      "sources": [
+        "src-lang-021"
+      ]
+    },
+    {
+      "date": "2006",
+      "sortYear": 2006,
+      "label": "Ten-year restoration of Sundari Chowk begins",
+      "sources": [
+        "src-lang-023"
+      ]
+    },
+    {
+      "date": "April 2015",
+      "sortYear": 2015,
+      "label": "Gorkha earthquake; Patan Durbar Earthquake Response Campaign launched",
+      "sources": [
+        "src-lang-023",
+        "src-lang-036"
+      ]
+    },
+    {
+      "date": "July 2022",
+      "sortYear": 2022,
+      "label": "More than 90% of Patan Darbar's built heritage restored",
+      "sources": [
+        "src-lang-036"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "patan-durbar-square",
+      "relation": "restores"
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "relation": "created"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "restored"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "relation": "responded to"
+    },
+    {
+      "id": "krishna-mandir",
+      "relation": "restored"
+    },
+    {
+      "id": "newar-wood-carving",
+      "relation": "relies on craft of"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "community custodians"
+    },
+    {
+      "id": "guthi-bill-2019",
+      "relation": "related struggle over"
+    }
+  ],
+  "sources": [
+    "src-lang-020",
+    "src-lang-021",
+    "src-lang-022",
+    "src-lang-023",
+    "src-lang-036"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#8b4513",
+      "#b22222",
+      "#d2b48c",
+      "#556b2f"
+    ],
+    "features": [
+      "tiered brick-and-timber temple in scaffolding",
+      "carved wooden struts laid out for repair",
+      "artisans carving new timber",
+      "palace courtyard"
+    ],
+    "caption": "Artistic impression of temple restoration in Patan Durbar Square."
+  },
+  "story": {
+    "title": "Rebuilding Patan after the earthquake",
+    "scenes": [
+      {
+        "heading": "Saving a courtyard",
+        "narration": "From 2006, conservators spent ten years restoring Sundari Chowk in Patan's palace, strengthening its walls while keeping its traditional look.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "The earth shakes",
+        "narration": "In April 2015 a powerful earthquake struck. In Patan Durbar Square, temples such as Char Narayan and Hari Shankar fell. The restored wings of Sundari Chowk survived, but its unrestored wing collapsed.",
+        "visual": "pagoda-temple"
+      },
+      {
+        "heading": "Rescuing the pieces",
+        "narration": "Citizens worked beside soldiers, police and experts to clear rubble and rescue hundreds of carved and cast objects, so that original pieces could be used again.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Master artisans",
+        "narration": "Newar master craftspeople carved new timber and reset bricks, combining salvaged original parts with new structural strengthening.",
+        "visual": "wood-craft"
+      },
+      {
+        "heading": "Standing again",
+        "narration": "By July 2022, more than ninety percent of Patan Darbar's built heritage had been restored.",
+        "visual": "pagoda-temple"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What happened to Sundari Chowk in the 2015 earthquake?",
+      "options": [
+        "Its restored wings survived but the unrestored wing collapsed",
+        "It was completely destroyed",
+        "It was not affected at all",
+        "It was moved to a museum"
+      ],
+      "answer": 0,
+      "explain": "The three restored wings survived; the unrestored east wing collapsed and was later rebuilt."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

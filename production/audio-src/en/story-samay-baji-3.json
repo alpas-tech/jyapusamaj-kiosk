@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "53bcaae0b6d1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7508,
+ "text": "Over time, many families added spiced buffalo meat and a little aila. Sweets such as lakhamari are said to have joined the platter only in the 1970s.",
+ "seconds": 10.15,
+ "charsPerSec": 14.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

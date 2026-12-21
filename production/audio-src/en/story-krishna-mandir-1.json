@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-mandir-1",
+ "hash": "9a92165dc81b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7586,
+ "text": "Legend says King Siddhi Narasimha Malla of Patan dreamed that the god Krishna and Radha stood right in front of his palace.",
+ "seconds": 9.5,
+ "charsPerSec": 12.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

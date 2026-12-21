@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-calendar-5",
+ "hash": "55583c730d06",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7281,
+ "text": "Nepal Sambat was the official calendar until 1769. After long campaigns, Nepal's government documents began carrying Nepal Sambat dates again in November 2023.",
+ "seconds": 13.875,
+ "charsPerSec": 11.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

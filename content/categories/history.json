@@ -1,0 +1,15 @@
+{
+  "id": "history",
+  "order": 0,
+  "title": {
+    "en": "History",
+    "ne": "इतिहास",
+    "new": null
+  },
+  "blurb": "Kingdoms, eras and events that shaped Lalitpur and the Newa world.",
+  "icon": "timeline",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

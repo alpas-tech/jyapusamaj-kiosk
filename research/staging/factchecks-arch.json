@@ -1,0 +1,360 @@
+[
+  {
+    "entityId": "patan-durbar-square",
+    "claim": "Inscribed by UNESCO in 1979 as part of the Kathmandu Valley WHS",
+    "sources": [
+      "src-arch-001",
+      "src-arch-058"
+    ],
+    "result": "corroborated",
+    "note": "UNESCO site page returned 403; relied on two encyclopedia entries."
+  },
+  {
+    "entityId": "krishna-mandir",
+    "claim": "Completed in 1637 by Siddhi Narasimha Malla",
+    "sources": [
+      "src-arch-002",
+      "src-arch-003",
+      "src-arch-004",
+      "src-arch-001"
+    ],
+    "result": "conflicting",
+    "note": "Three sources give 1637; Wikipedia Patan Durbar Square article gives 1667. Majority date used."
+  },
+  {
+    "entityId": "krishna-mandir",
+    "claim": "Topped by 21 golden pinnacles",
+    "sources": [
+      "src-arch-001",
+      "src-arch-004"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "krishna-mandir",
+    "claim": "KVPT restoration took 18 months and cost Rs 5.7 million; reopened 2018",
+    "sources": [
+      "src-arch-003",
+      "src-arch-004"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "golden-temple-hiranya-varna-mahavihar",
+    "claim": "Founding date and founder",
+    "sources": [
+      "src-arch-005",
+      "src-arch-006",
+      "src-arch-007"
+    ],
+    "result": "conflicting",
+    "note": "Rubin: mid-11th c. Bhaskara Deva; KP/Wikipedia: 12th c. Bhaskar Varman; Wikipedia infobox: 1409."
+  },
+  {
+    "entityId": "golden-temple-hiranya-varna-mahavihar",
+    "claim": "Rat-chasing-cat founding legend; rats still fed",
+    "sources": [
+      "src-arch-005",
+      "src-arch-006",
+      "src-arch-007"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "mahabouddha-temple",
+    "claim": "Modelled on the Mahabodhi temple, Bodh Gaya, by Abhayaraja and descendants",
+    "sources": [
+      "src-arch-008",
+      "src-arch-009",
+      "src-arch-010"
+    ],
+    "result": "corroborated",
+    "note": "Construction dates vary (1564–1610, 1585, early 17th c.)."
+  },
+  {
+    "entityId": "mahabouddha-temple",
+    "claim": "Destroyed in the 1934 earthquake and rebuilt",
+    "sources": [
+      "src-arch-008",
+      "src-arch-009"
+    ],
+    "result": "corroborated",
+    "note": "Tricycle gives the quake year as 1933."
+  },
+  {
+    "entityId": "kumbheshwar-temple",
+    "claim": "Built c. 1392 by Jayasthiti Malla; one of two free-standing five-storey temples",
+    "sources": [
+      "src-arch-011",
+      "src-arch-012",
+      "src-arch-013"
+    ],
+    "result": "corroborated",
+    "note": "Complex article adds that Srinivasa Malla added three storeys."
+  },
+  {
+    "entityId": "sundari-chowk",
+    "claim": "Tusha Hiti commissioned by Siddhi Narasimha Malla",
+    "sources": [
+      "src-arch-023",
+      "src-arch-024",
+      "src-arch-025"
+    ],
+    "result": "corroborated",
+    "note": "Year conflicts: 1647 (KVPT) vs 1642 (Nepali Times)."
+  },
+  {
+    "entityId": "sundari-chowk",
+    "claim": "72 carved stone sculptures line the stepwell",
+    "sources": [
+      "src-arch-023"
+    ],
+    "result": "single-source",
+    "note": "Nepali Times says \"more than 50\"; consistent but less precise."
+  },
+  {
+    "entityId": "mul-chowk",
+    "claim": "Established by Srinivasa Malla in 1666",
+    "sources": [
+      "src-arch-028"
+    ],
+    "result": "single-source",
+    "note": "Patan Museum material reportedly says the same (seen in search), Lonely Planet gives a 1662 fire and rebuild three years later."
+  },
+  {
+    "entityId": "keshav-narayan-chowk-patan-museum",
+    "claim": "Present form 1734; museum opened 1997",
+    "sources": [
+      "src-arch-025",
+      "src-arch-027"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "keshav-narayan-chowk-patan-museum",
+    "claim": "Austrian–Nepalese restoration began 1982",
+    "sources": [
+      "src-arch-026"
+    ],
+    "result": "single-source",
+    "note": "Official museum site."
+  },
+  {
+    "entityId": "uku-bahal",
+    "claim": "Founded by Licchavi king Shivadeva",
+    "sources": [
+      "src-arch-056",
+      "src-arch-057"
+    ],
+    "result": "corroborated",
+    "note": "Himalayan Times calls it \"alleged\"; presented as tradition."
+  },
+  {
+    "entityId": "uku-bahal",
+    "claim": "Uku Bahal is one of Patan's two Buddhist casting centres",
+    "sources": [
+      "src-arch-037",
+      "src-arch-056"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "pimbahal-pokhari",
+    "claim": "Chandeshwari temple built 1663",
+    "sources": [
+      "src-arch-053"
+    ],
+    "result": "single-source",
+    "note": "DANAM confirms a medieval three-storey pagoda but gives no year."
+  },
+  {
+    "entityId": "pimbahal-pokhari",
+    "claim": "Lakhe legend of the pond's creation",
+    "sources": [
+      "src-arch-053",
+      "src-arch-054",
+      "src-arch-055"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "manga-hiti",
+    "claim": "Built 570 CE; oldest working hiti on record",
+    "sources": [
+      "src-arch-020",
+      "src-arch-021"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "hiti-water-system",
+    "claim": "Hiti components: rajkulo, ponds, filters, makara spouts",
+    "sources": [
+      "src-arch-020",
+      "src-arch-021",
+      "src-arch-022"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "rato-machhindranath-temple",
+    "claim": "Patan Ta Bahal temple built 1408, three roofs, four doors",
+    "sources": [
+      "src-arch-017"
+    ],
+    "result": "single-source",
+    "note": "Low-reliability student report; travel sources (unopened snippets) gave 1673. Entity pending review."
+  },
+  {
+    "entityId": "rato-machhindranath-temple",
+    "claim": "Bungamati temple is a 16th-century shikhara nearly destroyed in 2015",
+    "sources": [
+      "src-arch-015",
+      "src-arch-016"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bungamati",
+    "claim": "Karya Binayak built NS 781 / 1661 CE",
+    "sources": [
+      "src-arch-014"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "khokana",
+    "claim": "Nominated for UNESCO WHS in 1996 as vernacular village and mustard-oil heritage",
+    "sources": [
+      "src-arch-019",
+      "src-arch-018"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia cites a 2009 tentative-list document."
+  },
+  {
+    "entityId": "newar-pagoda-architecture",
+    "claim": "Brick-timber construction with carved struts supporting roof overhang; clay-bedded tiles",
+    "sources": [
+      "src-arch-032",
+      "src-arch-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "tiki-jhya-window",
+    "claim": "Tikijhya is the lattice window usually on the second floor; sanjhya on third",
+    "sources": [
+      "src-arch-034"
+    ],
+    "result": "single-source",
+    "note": "Wikipedia summarising Lehrman/Slusser; other web sources (snippets) agree."
+  },
+  {
+    "entityId": "bahal-courtyard",
+    "claim": "Three mandatory baha elements: chaitya, kvahpah dyah, agam",
+    "sources": [
+      "src-arch-007"
+    ],
+    "result": "single-source",
+    "note": "Rubin Museum essay."
+  },
+  {
+    "entityId": "pati-rest-house",
+    "claim": "Licchavi inscriptions mention dharmashalas; no Licchavi building survives",
+    "sources": [
+      "src-arch-033",
+      "src-arch-052"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "chaitya",
+    "claim": "More than 500 chaityas within Patan's four stupas, 105 Licchavi",
+    "sources": [
+      "src-arch-046"
+    ],
+    "result": "single-source",
+    "note": "Patan Museum text based on Gutschow."
+  },
+  {
+    "entityId": "lost-wax-metal-casting",
+    "claim": "Stages: wax model, clay with cow dung, wax removal, pour, break, finish, gild",
+    "sources": [
+      "src-arch-035",
+      "src-arch-038",
+      "src-arch-036"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "repousse-metalwork",
+    "claim": "Newari term thojya; sheet beaten from both sides on jhau backing",
+    "sources": [
+      "src-arch-039"
+    ],
+    "result": "single-source",
+    "note": "Patan Museum demonstration text."
+  },
+  {
+    "entityId": "newar-wood-carving",
+    "claim": "Oldest known wooden torana radiocarbon-dated 900–1030 CE",
+    "sources": [
+      "src-arch-041"
+    ],
+    "result": "single-source",
+    "note": "Rubin Museum study."
+  },
+  {
+    "entityId": "stone-carving",
+    "claim": "Licchavi period the earliest great age of Nepalese art incl. stone sculpture",
+    "sources": [
+      "src-arch-049",
+      "src-arch-051"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "newar-pottery",
+    "claim": "Prajapati hereditary craft; foot-kneading, heavy wheel, straw firing",
+    "sources": [
+      "src-arch-047",
+      "src-arch-048"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "paubha-painting",
+    "claim": "Eyes painted last (mikha chayekegu); Chitrakar painters",
+    "sources": [
+      "src-arch-043"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "paubha-painting",
+    "claim": "Paubha depicts both Hindu and Buddhist deities; thangka derived from it",
+    "sources": [
+      "src-arch-043",
+      "src-arch-044"
+    ],
+    "result": "corroborated",
+    "note": null
+  }
+]

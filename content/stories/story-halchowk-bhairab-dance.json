@@ -1,0 +1,51 @@
+{
+  "id": "story-halchowk-bhairab-dance",
+  "entityId": "halchowk-bhairab-dance",
+  "title": "The gods from Halchok",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#1565c0",
+    "#c62828",
+    "#d4a017",
+    "#212121"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A rescuer from the sky",
+      "narration": "A legend says that when plague struck old Kathmandu, Akash Bhairab came down from the sky, sheltered in the Halchok hills and saved the people.",
+      "spoken": "A legend says that when plague struck old Kathmandu, Akash Bhairab came down from the sky, sheltered in the Halchok hills and saved the people.",
+      "visual": "mountain-valley",
+      "audioId": "story-halchowk-bhairab-dance-1",
+      "hash": "0b3de9ff8e71"
+    },
+    {
+      "n": 2,
+      "heading": "Wrongly accused",
+      "narration": "When children went missing, his red-faced children Chandi Kumar and Chandi Kumari were blamed. Bhairab found the real culprit and proved them innocent before the goddess Kumari.",
+      "spoken": "When children went missing, his red-faced children Chandi Kumar and Chandi Kumari were blamed. Bhairab found the real culprit and proved them innocent before the goddess Kumari.",
+      "visual": "storyteller",
+      "audioId": "story-halchowk-bhairab-dance-2",
+      "hash": "108cd1fd15cf"
+    },
+    {
+      "n": 3,
+      "heading": "A place of honour",
+      "narration": "As a reward, the Kumari gave the three gods the front place in her procession, ahead even of Ganesh.",
+      "spoken": "As a reward, the Kumari gave the three gods the front place in her procession, ahead even of Ganesh.",
+      "visual": "procession",
+      "audioId": "story-halchowk-bhairab-dance-3",
+      "hash": "9fbcefb75d6d"
+    },
+    {
+      "n": 4,
+      "heading": "The walk to the city",
+      "narration": "Each Indra Jatra, Putuwar men of Halchok bathe, fast and put on the masks, then walk to Kilagal to dance and lead the Kumari's chariot through Kathmandu.",
+      "spoken": "Each Indra Jatra, Putuwar men of Halchok bathe, fast and put on the masks, then walk to Kilagal to dance and lead the Kumari's chariot through Kathmandu.",
+      "visual": "masked-dance",
+      "audioId": "story-halchowk-bhairab-dance-4",
+      "hash": "8d95214275a9"
+    }
+  ]
+}

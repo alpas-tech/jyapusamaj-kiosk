@@ -1,0 +1,136 @@
+{
+  "id": "ga-shawl",
+  "category": "clothing",
+  "subcategory": "shawl",
+  "title": {
+    "en": "Gā (Newa shawl)",
+    "ne": null,
+    "new": "गा"
+  },
+  "altNames": [
+    "Gaa",
+    "Ga"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "गा",
+      "romanized": "gā",
+      "meaning": "shawl wrapped around the upper body"
+    },
+    {
+      "term": null,
+      "romanized": "bhulaya ga",
+      "meaning": "a type of shawl worn by the patriarch of the groom's family in Jyapu weddings, once a sign of wealth"
+    }
+  ],
+  "summary": "The gā is the shawl of Newa dress. Women wrap it diagonally across the chest over their blouse and haku patasi; in Jyapu weddings a special shawl, the bhulaya ga, is worn by the groom's patriarch.",
+  "description": "In the traditional dress of Newa women, a cloth shawl called gā covers the upper body over the tie-fastened misālan blouse. It is worn diagonally across the chest, usually leaving the right arm outside so that it stays free. Together with the haku patasi it forms the classic festival outfit of Jyapu women. The shawl also appears in men's ceremonial dress: a 2026 ethnographic study of Jyapu weddings in Kathmandu records that during the groom's party's return procession, the patriarch of the groom's family often wears a bhulaya ga, a type of shawl that once symbolised wealth and reassured the bride's family that she was joining a prosperous household.",
+  "history": null,
+  "culturalSignificance": "An essential layer of the Newa women's ensemble and a status marker in Jyapu wedding processions.",
+  "religiousSignificance": null,
+  "socialSignificance": "The bhulaya ga displayed the wealth of the groom's family to the bride's family.",
+  "traditions": [
+    "Worn with haku patasi at festivals",
+    "Bhulaya ga worn in Jyapu wedding processions"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Newa women",
+    "Jyapu (Maharjan) community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Draped diagonally across the chest",
+    "One arm, usually the right, kept outside"
+  ],
+  "process": [
+    {
+      "step": "Over the blouse",
+      "detail": "The gā is put on after the blouse and patasi, covering the upper body."
+    },
+    {
+      "step": "Diagonal wrap",
+      "detail": "It is wrapped diagonally across the chest, leaving one arm, usually the right, outside."
+    }
+  ],
+  "symbolism": [
+    "Wealth and status (bhulaya ga in weddings)"
+  ],
+  "events": [
+    "newar-wedding"
+  ],
+  "facts": [
+    "Women usually keep the right arm outside the gā.",
+    "In Jyapu weddings the groom's patriarch may wear a bhulaya ga, once a sign of wealth."
+  ],
+  "audiences": {
+    "child": "The gā is a shawl that Newa women wrap across their chest, keeping one arm free to work.",
+    "tourist": "Watch for women in haku patasi with a shawl worn diagonally across the chest at Newa festivals such as the Nepal Sambat new year.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "jyapu-attire-female",
+      "relation": "part of"
+    },
+    {
+      "id": "haku-patasi",
+      "relation": "worn with"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "bhulaya ga worn in"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "worn by"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-002",
+    "src-cloth-009"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "textile",
+    "palette": [
+      "#1c1a1a",
+      "#b3202a",
+      "#f2efe6"
+    ],
+    "features": [
+      "Cloth shawl",
+      "Worn diagonally across the chest",
+      "Right arm left outside"
+    ],
+    "caption": "The gā shawl as worn with Newa women's dress. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How do Newa women usually wear the gā?",
+      "options": [
+        "On the head",
+        "Diagonally across the chest with the right arm outside",
+        "Tied around the knees",
+        "As a belt"
+      ],
+      "answer": 1,
+      "explain": "It goes diagonally across the chest, usually leaving the right arm free."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

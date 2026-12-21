@@ -1,0 +1,65 @@
+{
+  "id": "jyapu-day",
+  "category": "jyapu-community",
+  "subcategory": "community-celebration",
+  "title": { "en": "Jyapu Day (Jyapu Diwas)", "ne": null, "new": null },
+  "altNames": ["Jyapu Diwas", "National Jyapu Day"],
+  "nepalBhasa": [],
+  "summary": "Jyapu Day is an annual celebration of Jyapu identity and culture held on Yomari Punhi, the full moon of Mangsir (November–December). The main event in Kathmandu includes a cultural rally with traditional music and a programme at Basantapur, attended by national leaders.",
+  "description": "Jyapu Day, also called Jyapu Diwas, celebrates the culture and heritage of the Jyapu, the Newar farming community. It falls on Yomari Punhi, the full moon of the month of Mangsir, which is also the Newar harvest festival when yomari dumplings are made. The main national programme is organised in Kathmandu by the Jyapu Culture Development Trust (also reported as the Jyapu Culture Development Fund). Participants in traditional dress march in a cultural rally with musical instruments and gather at Basantapur Durbar Square for a formal programme, where people who have contributed to society are honoured. Prime ministers and other senior officials have attended in recent years. Speakers have called the day a way to protect the traditional culture and religious heritage of the Jyapu community, and have described yomari as a symbol of prosperity, fertility and family unity linked to respect for the land. Anthropologist Gérard Toffin noted in 2014 that a Miss Jyapu is also elected on this day.",
+  "history": "The cultural campaign linked to the day was launched in 2061 BS (around 2004 CE). Edition numbers reported in the press fit an annual series: the 19th National Jyapu Day was held in December 2022 and the 22nd in December 2025.",
+  "culturalSignificance": "The day has become a public showcase for Jyapu music, dress and food, and a statement of Jyapu pride in a community whose name was once used as an insult.",
+  "religiousSignificance": null,
+  "socialSignificance": "Jyapu Day is part of a wider Jyapu identity movement. Politicians use the occasion to acknowledge the community's contribution to agriculture and the economy.",
+  "traditions": ["Cultural rally with traditional instruments", "Wearing traditional Jyapu dress", "Honouring community contributors", "Eating yomari on Yomari Punhi"],
+  "geography": ["Basantapur Durbar Square, Kathmandu", "Kathmandu Valley"],
+  "period": "Annual since the mid-2000s",
+  "communities": ["Jyapu", "Newar"],
+  "regionalVariations": [
+    { "place": "Kathmandu", "note": "The main national programme is held at Basantapur and organised by the Jyapu Culture Development Trust. Sources consulted do not describe a separate Lalitpur programme in detail." }
+  ],
+  "practices": ["Rally and procession", "Formal programme with speeches", "Felicitation of individuals"],
+  "process": null,
+  "symbolism": ["Yomari as a symbol of prosperity, fertility and family unity"],
+  "events": ["19th National Jyapu Day, December 2022", "22nd Jyapu Day, December 2025"],
+  "facts": [
+    "Jyapu Day is held on Yomari Punhi, the full moon of Mangsir.",
+    "The 19th National Jyapu Day was held at Basantapur in December 2022.",
+    "The 22nd Jyapu Day was held in December 2025 and organised by the Jyapu Culture Development Trust."
+  ],
+  "audiences": {
+    "child": "Jyapu Day is a happy festival when Jyapu people dress up, play drums and march together in Kathmandu. It falls on the same full-moon day when families make sweet yomari dumplings.",
+    "tourist": "If you are in the valley on Yomari Punhi (usually December), head to Basantapur Durbar Square in Kathmandu to see the Jyapu Day rally with traditional music and dress.",
+    "advanced": "Jyapu Day exemplifies the public, festivalised assertion of ethnic and caste identity in post-1990 Nepal, combining heritage display with appeals to the state for recognition."
+  },
+  "timeline": [
+    { "date": "2061 BS (c. 2004 CE)", "sortYear": 2004, "label": "Cultural campaign linked to Jyapu Day launched", "sources": ["src-hist-011"] },
+    { "date": "December 2022", "sortYear": 2022, "label": "19th National Jyapu Day held at Basantapur on Yomari Punhi", "sources": ["src-hist-011"] },
+    { "date": "December 2025", "sortYear": 2025, "label": "22nd Jyapu Day held at Basantapur", "sources": ["src-hist-012"] }
+  ],
+  "related": [
+    { "id": "jyapu-community", "relation": "celebrates" },
+    { "id": "yomari-punhi", "relation": "held on" },
+    { "id": "yomari", "relation": "food of the day" },
+    { "id": "jyapu-samaj-lalitpur", "relation": "supported by" },
+    { "id": "jyapu-identity-movement", "relation": "part of" },
+    { "id": "dhime", "relation": "played at" }
+  ],
+  "sources": ["src-hist-008", "src-hist-011", "src-hist-012"],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "procession",
+    "palette": ["#1f1f1f", "#8b1e1e", "#d9b44a", "#e9dcc2"],
+    "features": ["Rally of people in black and red Jyapu dress", "Dhime drummers at the front", "Pagoda roofs of Basantapur behind", "Full moon in the evening sky"],
+    "caption": "Artistic reconstruction of the Jyapu Day rally"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "On which festival day is Jyapu Day held?", "options": ["Yomari Punhi", "Indra Jatra", "Dashain", "Holi"], "answer": 0, "explain": "Jyapu Day falls on Yomari Punhi, the full moon of Mangsir." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

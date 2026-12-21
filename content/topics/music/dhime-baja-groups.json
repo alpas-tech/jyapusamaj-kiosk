@@ -1,0 +1,179 @@
+{
+  "id": "dhime-baja-groups",
+  "category": "music",
+  "subcategory": "ensemble",
+  "title": {
+    "en": "Dhime baja groups",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Dhimay baja",
+    "Dhimaybājā",
+    "Dhime khala",
+    "Dhimay bājā khalaḥ"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "dhimay bājā khalaḥ",
+      "meaning": "A dhime drum ensemble"
+    },
+    {
+      "term": null,
+      "romanized": "Dewa Taal",
+      "meaning": "Signature invocation beat played before the main rhythm"
+    }
+  ],
+  "summary": "A dhime baja is a processional ensemble of dhime drums with bhusya cymbals and other time-keepers. Organised by neighbourhood, mainly among Jyapu farmers, these groups lead festival processions; in 1997 Patan had 34 of them.",
+  "description": "A dhime baja is the processional drumming group of the Newar farmers. At least two dhime drums play together with bhusya cymbals, and depending on place and occasion with small metal discs or plates (kẽpuī and ghau, the latter played in Patan and Bhaktapur) or a gong-like tai-nai; ponga trumpets sometimes join. The group is organised by neighbourhood, usually through a guthi devoted to Nasa Dyah, which owns the instruments. Most performances begin with an invocation beat, the Dewa Taal, before the main rhythm. Dhime groups lead chariot festivals and jatras, and play for Bratabandha and other rituals, and now also weddings and the start of public works, which are seen as auspicious. In 1997 there were 45 groups in Kathmandu, 34 in Patan (for 45 Jyapu neighbourhoods) and 11 in Bhaktapur. Competitions are now held too: in 2005 the Thecho Misa Dhime Khala in Lalitpur organised one in which Jyapu women played publicly.",
+  "history": "Drum formations of this kind appear in a paubha painting dated 1853. Teaching traditionally ran through guthis; in recent decades institutions, competitions and mixed groups have joined the picture, and groups such as Shweta Bhairav Khala welcome all castes.",
+  "culturalSignificance": "Each neighbourhood's dhime group expresses local identity; the dhime baja is the sound of Jyapu festivals.",
+  "religiousSignificance": "Groups play invocations for Nasa Dyah and the deities of their neighbourhood; most auspicious events begin with the dhime.",
+  "socialSignificance": "Traditionally an all-male neighbourhood institution; women's groups emerged from 1995 in Kathmandu and in 2005 in Thecho, Lalitpur.",
+  "traditions": [
+    "Leading processions",
+    "Dewa Taal invocation",
+    "Competitions between khalas"
+  ],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Thecho (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Documented since at least the 19th century; living tradition",
+  "communities": [
+    "Jyapu (Maharjan, Dangol and related clans)",
+    "Newar people"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "Uses the higher-pitched ghau metal plate; 34 groups for 45 Jyapu neighbourhoods were counted in 1997."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Northern neighbourhoods combine dhime drumming with acrobatics using 5.5–6 metre bamboo poles (dhunyā)."
+    },
+    {
+      "place": "Thecho (Lalitpur)",
+      "note": "Thecho Misa Dhime Khala, a women's group, organised a dhime competition in 2005."
+    }
+  ],
+  "practices": [
+    "At least two drums with cymbals",
+    "Elders often play the time-keeping idiophones",
+    "Instruments owned by the guthi, not individuals"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "Rato Machhindranath Jatra",
+    "Indra Jatra (Yenya)",
+    "Krishna Janmashtami",
+    "Bratabandha",
+    "Nepal Sambat New Year"
+  ],
+  "facts": [
+    "In 1997 Patan had 34 dhime groups.",
+    "Women in Thecho, Lalitpur, raised money themselves to buy instruments and formed a dhime group.",
+    "A Dewa Taal beat is played before the main rhythm."
+  ],
+  "audiences": {
+    "child": "A dhime baja is a band of big drums and crashing cymbals. Every neighbourhood of farmers in Patan had its own band.",
+    "tourist": "You will hear dhime groups leading almost every jatra in Lalitpur, from the Rato Machhindranath chariot festival to Indra Jatra. Look out for local dhime competitions.",
+    "advanced": "Bernède (2016) gives 1997 group counts and documents differing idiophone use (kẽpuī vs ghau) by city and quarter."
+  },
+  "timeline": [
+    {
+      "date": "1997 CE",
+      "sortYear": 1997,
+      "label": "45 dhime groups counted in Kathmandu, 34 in Patan and 11 in Bhaktapur",
+      "sources": [
+        "src-music-009"
+      ]
+    },
+    {
+      "date": "2005 CE",
+      "sortYear": 2005,
+      "label": "Thecho Misa Dhime Khala holds a dhime competition with Jyapu women players",
+      "sources": [
+        "src-music-035"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "dhime",
+      "relation": "ensemble of"
+    },
+    {
+      "id": "bhusya",
+      "relation": "uses"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "organised by"
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "relation": "linked to"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "organised through"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "leads processions of"
+    },
+    {
+      "id": "ponga",
+      "relation": "sometimes joined by"
+    }
+  ],
+  "sources": [
+    "src-music-009",
+    "src-music-013",
+    "src-music-035",
+    "src-music-001"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "musicians",
+    "palette": [
+      "#8b5a2b",
+      "#c9a227",
+      "#b22222",
+      "#f5f0e1"
+    ],
+    "features": [
+      "Row of drummers with dhime hung from shoulder straps",
+      "Cymbal players keeping time",
+      "Procession through a narrow street"
+    ],
+    "caption": "Dhime baja group: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How many dhime groups were counted in Patan in 1997?",
+      "options": [
+        "4",
+        "34",
+        "340"
+      ],
+      "answer": 1,
+      "explain": "Bernède records 34 groups in Patan for 45 Jyapu neighbourhoods."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

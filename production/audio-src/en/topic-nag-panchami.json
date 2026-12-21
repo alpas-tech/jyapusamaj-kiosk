@@ -1,0 +1,18 @@
+{
+ "id": "topic-nag-panchami",
+ "hash": "8e9c6b494334",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7428,
+ "text": "Nag Panchami in the Kathmandu Valley. Nag Panchami, on the fifth day of the bright half of Shrawan, honours the serpent deities who are linked to water and rain. In the Kathmandu Valley households paste a printed and hand-coloured serpent picture above their door, a custom sources call unique to the valley. The door pictures are a living craft of Chitrakar families; Nepali Times reports that cheaper printed posters are eroding the tradition.",
+ "seconds": 27.3,
+ "charsPerSec": 16.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,30 @@
+{
+ "warm": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "original-synthetic-ambient",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)"
+ },
+ "dawn": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "original-synthetic-ambient",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)"
+ },
+ "legend": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "original-synthetic-ambient",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)"
+ },
+ "workshop": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "original-synthetic-ambient",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)"
+ }
+}

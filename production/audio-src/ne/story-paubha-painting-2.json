@@ -1,0 +1,17 @@
+{
+ "id": "story-paubha-painting-2",
+ "hash": "7b367a2e7499",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7211,
+ "text": "कपडामा भैंसीको सरेस र सेतो माटो लगाइन्छ, अनि सतह रंगका लागि तयार नहुन्जेल ढुङ्गाले घोटेर चिल्लो बनाइन्छ।",
+ "seconds": 9.12,
+ "charsPerSec": 11.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,236 @@
+{
+  "id": "newar-jewellery",
+  "category": "clothing",
+  "subcategory": "jewellery",
+  "title": {
+    "en": "Newa traditional jewellery",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newari jewelry",
+    "Newar ornaments"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "lunswan",
+      "meaning": "\"golden flower\": circular gold head ornament worn by brides"
+    },
+    {
+      "term": null,
+      "romanized": "makashi",
+      "meaning": "U-shaped gold or silver earrings worn with haku patasi"
+    },
+    {
+      "term": null,
+      "romanized": "nyapu sikha",
+      "meaning": "head ornament of five linked chains worn at the side of the head"
+    },
+    {
+      "term": null,
+      "romanized": "bhimpumaa",
+      "meaning": "necklace of red coral beads"
+    },
+    {
+      "term": null,
+      "romanized": "tikmaa",
+      "meaning": "ornament with a triangular lattice pattern worn by girls and women at ceremonies"
+    },
+    {
+      "term": null,
+      "romanized": "tuki",
+      "meaning": "gold ear studs worn on the helix of the ear by elderly women"
+    },
+    {
+      "term": null,
+      "romanized": "pyaakhan angu",
+      "meaning": "\"dance ring\": silver ring worn on the index finger"
+    },
+    {
+      "term": null,
+      "romanized": "sinkhwa chura",
+      "meaning": "open-ended bracelet with animal-head terminals"
+    }
+  ],
+  "summary": "Newa jewellery is a rich family of gold, silver and coral ornaments for the head, ears, neck, hands and feet, many tied to life-cycle rites. Newa jewellers were once renowned across the Himalaya for repoussé, filigree and stone setting.",
+  "description": "Newa women traditionally wear a set of named ornaments chosen for the occasion. Head ornaments include the lunswan, a round gold \"golden flower\" with dangling flowers and birds and a coral image of Ganesh, worn by brides on top of the head, and the nyapu sikha, five linked chains pinned at the side of the head. Makashi are U-shaped gold or silver earrings worn with haku patasi. Necklaces include the red coral bhimpumaa, the gold kantha and the tayo pendant. Silver kalli anklets, the pyaakhan angu dance ring and tuki ear studs, worn on the helix of the ear by older women, complete the set. Motifs come from Hindu and Buddhist imagery: deities, nagas, peacocks, butterflies, flowers, the makara water creature and the sun and moon. Open-ended Newar bracelets with lion, dragon or makara heads (sinkhwa chura) were popular even in Tibet, and children wear simple silver bangles for protection. Repoussé is the main technique, followed by granulation and gilding, with some pieces cast by the lost-wax process.",
+  "history": "European travellers from the 19th to mid-20th century reported that the finest jewellers in Tibet were Newars working in state workshops; at the end of the 19th century the Thirteenth Dalai Lama barred them from those workshops, yet their work stayed popular.",
+  "culturalSignificance": "Ornaments mark life stages and occasions: tikmaa and pyaakhan angu at Ihi and Bahra, lunswan and tayo for brides, tuki after the Janku old-age rite.",
+  "religiousSignificance": "Many designs carry religious meaning; the ghau amulet box and the tayo are linked to the Five Buddhas and Swayambhu, and Durga, nagas and kirtimukha appear as protective motifs.",
+  "socialSignificance": "Gold is considered auspicious and is central to marriage; some necklaces signal married status or prosperity. Jewellery making was a traditional occupation of Buddhist Newar castes, and Shakya and Sunar artisans continue the craft.",
+  "traditions": [
+    "Ornaments for Ihi and Bahra",
+    "Bridal jewellery",
+    "Tuki worn after Janku",
+    "Jewellery worn by Kumari"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Tibet (historic Newar workshops)"
+  ],
+  "period": "Centuries-old tradition; museum examples mainly 19th–20th century",
+  "communities": [
+    "Newa women",
+    "Shakya artisans",
+    "Bajracharya",
+    "Sunar goldsmiths"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Makers",
+      "note": "A Náprstek Museum study (citing Gabriel 1999) names the Buddhist Bajracharya as traditional jewellers, while the Annapurna Express names Shakya and Sunar artisans; both may be true for different periods and places."
+    }
+  ],
+  "practices": [
+    "Repoussé over bronze dies",
+    "Granulation and fire-gilding",
+    "Lost-wax casting for some pieces",
+    "Ornaments chosen by occasion and life stage"
+  ],
+  "process": [
+    {
+      "step": "Die",
+      "detail": "Small parts are often shaped over bronze dies carrying the pattern in negative."
+    },
+    {
+      "step": "Repoussé",
+      "detail": "A sheet of gold or silver is laid on the die, covered with lead sheet or grains of rice, and hammered into it."
+    },
+    {
+      "step": "Chasing",
+      "detail": "The raised pattern is refined with chasing tools."
+    },
+    {
+      "step": "Finishing",
+      "detail": "Pieces may be granulated, gilded or set with coral and turquoise."
+    }
+  ],
+  "symbolism": [
+    "Peacock: happiness, prosperity and protection against the evil eye",
+    "Makara: abundance and fertility",
+    "Butterfly and flower: marital happiness",
+    "Sun and moon: masculine and feminine principles",
+    "Nagas: guardians of treasure"
+  ],
+  "events": [
+    "ihi-bel-bibaha",
+    "bahra-chuyegu",
+    "janku-ceremony",
+    "newar-wedding"
+  ],
+  "facts": [
+    "Newar jewellers once worked in the state workshops of Tibet.",
+    "The lunswan (\"golden flower\") carries a coral image of Ganesh at its centre.",
+    "Tuki gold ear studs on the helix of the ear are still worn by older Newa women.",
+    "In repoussé, grains of rice can be used to press the metal sheet into the die."
+  ],
+  "audiences": {
+    "child": "Newa jewellery sparkles with gold, silver and red coral. There are special pieces for the head, ears, neck, fingers and ankles, and many are worn only at big family ceremonies.",
+    "tourist": "Brides and girls at Ihi ceremonies wear the fullest sets. Older women may still be seen wearing tuki studs along the rim of the ear.",
+    "advanced": "Gabriel's Jewelry of Nepal (1999), cited by Hejzlarová (2025), remains a key reference. Recent research also tracks the adaptation of sacred Newar motifs (Kumari, chariot wheels, yomari) into commercial fashion ornaments."
+  },
+  "timeline": [
+    {
+      "date": "late 19th century",
+      "sortYear": 1895,
+      "label": "Thirteenth Dalai Lama bars Newar jewellers from Tibetan state workshops",
+      "sources": [
+        "src-cloth-008"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "tayo-necklace",
+      "relation": "includes"
+    },
+    {
+      "id": "kalli-anklets",
+      "relation": "includes"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "made using"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "made using"
+    },
+    {
+      "id": "newar-bridal-attire",
+      "relation": "worn as part of"
+    },
+    {
+      "id": "ihi-attire",
+      "relation": "worn as part of"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "crafted by"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "traditional makers"
+    }
+  ],
+  "sources": [
+    "src-cloth-004",
+    "src-cloth-005",
+    "src-cloth-007",
+    "src-cloth-008",
+    "src-cloth-021"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ornament",
+    "palette": [
+      "#d4a537",
+      "#d9503c",
+      "#c4c4cc",
+      "#2a9d8f"
+    ],
+    "features": [
+      "Round gold lunswan head ornament",
+      "U-shaped makashi earrings",
+      "Red coral bhimpumaa necklace",
+      "Open bracelet with makara heads",
+      "Silver kalli anklets"
+    ],
+    "caption": "A selection of Newa ornaments. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which ornament is called the \"golden flower\" and worn by brides?",
+      "options": [
+        "Kalli",
+        "Lunswan",
+        "Tuki",
+        "Bhimpumaa"
+      ],
+      "answer": 1,
+      "explain": "Lunswan means golden flower; brides wear it on top of the head."
+    },
+    {
+      "q": "What is the main technique used in Nepalese and Newa jewellery?",
+      "options": [
+        "Repoussé",
+        "Weaving",
+        "Glass blowing",
+        "Enamel painting"
+      ],
+      "answer": 0,
+      "explain": "Repoussé, hammering metal sheet into a patterned die, is the predominant technique."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

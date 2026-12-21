@@ -1,0 +1,15 @@
+{
+  "id": "spirituality",
+  "order": 14,
+  "title": {
+    "en": "Spirituality",
+    "ne": "आध्यात्मिकता",
+    "new": null
+  },
+  "blurb": "Deities, faiths and sacred practice.",
+  "icon": "deity-shrine",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

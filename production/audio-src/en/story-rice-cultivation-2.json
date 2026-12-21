@@ -1,0 +1,18 @@
+{
+ "id": "story-rice-cultivation-2",
+ "hash": "94ba2002235a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7069,
+ "text": "In Patan, a towering chariot carries Rato Machhindranath through the streets for weeks before the monsoon. People pray to this god of rain for a good harvest.",
+ "seconds": 10.75,
+ "charsPerSec": 14.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

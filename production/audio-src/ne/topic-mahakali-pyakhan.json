@@ -1,0 +1,17 @@
+{
+ "id": "topic-mahakali-pyakhan",
+ "hash": "a9cec441b912",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7575,
+ "text": "महाकाली प्याखं। महाकाली प्याखं भक्तपुरको मुकुण्डो नाच हो, जसमा महाकाली, महालक्ष्मी र कुमारी देवीहरूले शुम्भ र निशुम्भ राक्षससँग युद्ध गर्छन्। यो काठमाडौँमा इन्द्रजात्रामा र भक्तपुरमा गाईजात्रामा देखाइन्छ।",
+ "seconds": 15.84,
+ "charsPerSec": 12.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

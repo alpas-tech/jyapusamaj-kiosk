@@ -1,0 +1,18 @@
+{
+ "id": "story-siddhi-narasimha-malla-2",
+ "hash": "5b6dcb255668",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7492,
+ "text": "A devoted follower of Krishna, he built a stone temple in the shikhara style in Patan Durbar Square in the 1630s. Today it is known as Krishna Mandir.",
+ "seconds": 12.425,
+ "charsPerSec": 12.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-pottery",
+ "hash": "a53b6972d564",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7566,
+ "text": "Newar Pottery. Newar pottery is the hereditary craft of the Prajapati community, most famously in Thimi and Bhaktapur. Potters dig clay from beneath the rice fields, knead it with their feet, throw it on a heavy hand-spun wheel and fire it in open straw-and-ash kilns. The craft is declining as materials grow scarce. Clay vessels have traditionally been part of everyday and ritual life in Newar towns, and Bhaktapur's Pottery Square is a heritage attraction.",
+ "seconds": 28.6,
+ "charsPerSec": 16.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

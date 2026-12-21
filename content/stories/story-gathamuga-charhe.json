@@ -1,0 +1,51 @@
+{
+  "id": "story-gathamuga-charhe",
+  "entityId": "gathamuga-charhe",
+  "title": "Chasing away Ghantakarna",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#7cb342",
+    "#ff7043",
+    "#3e2723",
+    "#fdd835"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A demon at the crossroads",
+      "narration": "On the fourteenth day of the dark fortnight of Shrawan, neighbours build a straw and reed demon called Gathamuga, or Ghantakarna, and stand it at the crossroads.",
+      "spoken": "On the fourteenth day of the dark fortnight of Shrawan, neighbours build a straw and reed demon called Gathamuga, or Ghantakarna, and stand it at the crossroads.",
+      "visual": "fire-ritual",
+      "audioId": "story-gathamuga-charhe-1",
+      "hash": "2b8f8fa0fdba"
+    },
+    {
+      "n": 2,
+      "heading": "Coins and charms",
+      "narration": "Children stretch ropes across the road and ask passers-by for coins. At home, families carry smoking herbs through the rooms and nail charms above the doors.",
+      "spoken": "Children stretch ropes across the road and ask passers-by for coins. At home, families carry smoking herbs through the rooms and nail charms above the doors.",
+      "visual": "ritual-offering",
+      "audioId": "story-gathamuga-charhe-2",
+      "hash": "4cccf3b525d9"
+    },
+    {
+      "n": 3,
+      "heading": "The demon begs",
+      "narration": "At dusk a man painted as the demon goes round begging for food, followed by torch bearers, and circles the effigy three times.",
+      "spoken": "At dusk a man painted as the demon goes round begging for food, followed by torch bearers, and circles the effigy three times.",
+      "visual": "procession",
+      "audioId": "story-gathamuga-charhe-3",
+      "hash": "9ccfcba553c0"
+    },
+    {
+      "n": 4,
+      "heading": "Into the fire",
+      "narration": "The effigy is dragged away, burned and thrown into the river. After weeks of silence since Sithi Nakha, music returns and the festival season begins.",
+      "spoken": "The effigy is dragged away, burned and thrown into the river. After weeks of silence since Sithi Nakha, music returns and the festival season begins.",
+      "visual": "fire-ritual",
+      "audioId": "story-gathamuga-charhe-4",
+      "hash": "7abe7d345bda"
+    }
+  ]
+}

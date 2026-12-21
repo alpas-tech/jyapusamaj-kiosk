@@ -1,0 +1,192 @@
+{
+  "id": "dha",
+  "category": "instruments",
+  "subcategory": "membranophone (drum)",
+  "title": {
+    "en": "Dha (Dhaa) drum",
+    "ne": "धाः",
+    "new": null
+  },
+  "altNames": [
+    "Dhaa",
+    "Dhah",
+    "Dhāḥ",
+    "Gunla baja",
+    "Gunlaa Baajan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "dhāḥcā",
+      "meaning": "Diminutive name linked to the dhāḥ drum; also used for the small yalepvaḥ dhimay in Kathmandu"
+    }
+  ],
+  "summary": "The dha is a two-headed drum, slightly smaller than the dhime, hung from a belt over the shoulder. It is the main drum of Gunla Bajan, the Buddhist processional music of the holy month of Gunla.",
+  "description": "The dha (also written dhaa or dhah) is a double-headed drum made from a hollowed wooden body covered with animal skin on both sides. The left head uses thicker skin and gives a flatter sound, while the right head is thinner and sharper. Players stand, with the drum hanging from a belt over the right shoulder, and usually play in groups with an even number of drummers. One head is played by hand and the other with a stick; Bernède notes that, unlike the dhime's bamboo stick, the dha is played with a heavy hardwood stick. The dha is always accompanied by ta and bhusya cymbals and often by wind instruments. It is so closely tied to the holy Buddhist month of Gunla that it is itself called the Gunla baja. Groups such as the Lubhoo Dhaa Khala in Lubhu, Lalitpur, play it at jatras and festivals, and it is believed to bring good luck when played around chaityas and temples.",
+  "history": "Historically the dha was associated with men and, in Lubhu, with the Shrestha caste. Women first played dha in the Nyata Tuladhar Gunla Bajan Khala in Kathmandu in 1995; in Lubhu, Lalitpur, the Lubhoo Dhaa Khala (founded in 2000) admitted women in 2014 and began all-female batches in 2017.",
+  "culturalSignificance": "The dha gives Gunla its characteristic morning sound as music groups circle Swayambhu and other Buddhist sites.",
+  "religiousSignificance": "Revered in Gunla as the music the Buddha enjoyed; played around chaityas and temples for merit and good fortune.",
+  "socialSignificance": "Dha groups (khala) are organised by locality or caste; in recent decades they have opened to women and to learners from other castes.",
+  "traditions": [
+    "Dawn Gunla processions to Swayambhu",
+    "Played with ta and bhusya cymbals"
+  ],
+  "geography": [
+    "Kathmandu",
+    "Lubhu (Lalitpur)",
+    "Bhaktapur",
+    "Kathmandu Valley"
+  ],
+  "period": "Living tradition",
+  "communities": [
+    "Newar Buddhist communities (e.g. Tuladhar, Tamrakar, Shakya)",
+    "Shrestha of Lubhu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lubhu (Lalitpur)",
+      "note": "The Lubhoo Dhaa Khala plays dha and khin with tah and bhusya cymbals; once restricted to Shrestha men, now about half women."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Gunla groups such as the Tamrakar Gunla Baajan Khala teach dha baja for the dawn procession to Swayambhu."
+    }
+  ],
+  "practices": [
+    "Played standing, hung from a belt over the right shoulder",
+    "Played in even-numbered groups",
+    "One head played by hand, the other with a stick"
+  ],
+  "process": [
+    {
+      "step": "Body",
+      "detail": "A hollow wooden trunk forms the drum body."
+    },
+    {
+      "step": "Heads",
+      "detail": "Animal skin covers both sides: thicker on the left for a flat tone, thinner on the right for a sharp tone."
+    },
+    {
+      "step": "Playing",
+      "detail": "Hung from a belt over the right shoulder; one head is struck by hand and the other with a stick (described by one scholar as a heavy hardwood stick)."
+    }
+  ],
+  "symbolism": [
+    "Associated with the Buddha's favourite music and with good fortune"
+  ],
+  "events": [
+    "Gunla",
+    "Nepal Sambat New Year",
+    "Seto Machhindranath Jatra",
+    "Bisket Jatra"
+  ],
+  "facts": [
+    "The dha is so linked to the Gunla month that it is called the Gunla baja.",
+    "Its two heads use different skin thicknesses to make a flat and a sharp sound.",
+    "The Lubhoo Dhaa Khala in Lalitpur district was founded in 2000."
+  ],
+  "audiences": {
+    "child": "The dha is a drum a little smaller than the dhime. During the holy month of Gunla, groups play it early in the morning as they walk around Buddhist shrines.",
+    "tourist": "Visit Swayambhu at dawn during Gunla (around August) to hear groups of dha drummers with cymbals circling the hilltop. In Lalitpur district, the Lubhoo Dhaa Khala performs at local jatras.",
+    "advanced": "Sources disagree on which head is struck by hand and which by stick; Wikipedia gives both heads different skin thicknesses, while Bernède contrasts the dha's heavy hardwood stick with the dhimay's bamboo stick."
+  },
+  "timeline": [
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Women first play dha in a Gunla procession to Swayambhu (Nyata Tuladhar Gunla Bajan Khala)",
+      "sources": [
+        "src-music-025"
+      ]
+    },
+    {
+      "date": "2000 CE",
+      "sortYear": 2000,
+      "label": "Lubhoo Dhaa Khala founded in Lubhu, Lalitpur",
+      "sources": [
+        "src-music-037"
+      ]
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Lubhoo Dhaa Khala begins recruiting all-female batches",
+      "sources": [
+        "src-music-037"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "gunla-bajan",
+      "relation": "main drum of"
+    },
+    {
+      "id": "gunla",
+      "relation": "played during"
+    },
+    {
+      "id": "ta",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "bhusya",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "dhime",
+      "relation": "smaller relative of"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "part of the devotional music of"
+    }
+  ],
+  "sources": [
+    "src-music-022",
+    "src-music-011",
+    "src-music-037",
+    "src-music-009",
+    "src-music-024",
+    "src-music-025"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "drum",
+    "palette": [
+      "#7a4a24",
+      "#efe3c6",
+      "#8b0000",
+      "#d4af37"
+    ],
+    "features": [
+      "Two-headed drum slightly smaller than the dhime",
+      "Hollow wooden body",
+      "Thicker left skin, thinner right skin",
+      "Hung from a belt over the right shoulder",
+      "One head struck by hand, the other with a stick"
+    ],
+    "caption": "Dha drum: artistic reconstruction based on documented construction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "During which holy month is the dha mainly played?",
+      "options": [
+        "Gunla",
+        "Kartik",
+        "Chaitra"
+      ],
+      "answer": 0,
+      "explain": "The dha is the main drum of Gunla Bajan, and is even called the Gunla baja."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

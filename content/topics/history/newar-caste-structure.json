@@ -1,0 +1,70 @@
+{
+  "id": "newar-caste-structure",
+  "category": "history",
+  "subcategory": "social-structure",
+  "title": { "en": "Newar Social Structure", "ne": null, "new": null },
+  "altNames": ["Newar caste system", "Newar social organisation"],
+  "nepalBhasa": [
+    { "term": null, "romanized": "Gubhaju", "meaning": "Name used for Vajracharya Buddhist priests" },
+    { "term": null, "romanized": "Bare", "meaning": "Name used for the Shakya community" },
+    { "term": null, "romanized": "Uray", "meaning": "Buddhist merchant and artisan groups such as Tuladhar and Kansakar" }
+  ],
+  "summary": "Newar society is made up of many hereditary, mostly endogamous groups linked to traditional occupations, with both Hindu and Buddhist priestly lineages. It took shape over centuries and has changed greatly in modern times; the Jyapu farmers are the largest group.",
+  "description": "Newar society has long been organised into hereditary groups, each traditionally linked to an occupation and usually marrying within the group. Caste is attested in the Kathmandu Valley from the Licchavi period, and the system took its present form under the Malla kings. Unusually for South Asia, Buddhist and Hindu priestly lineages both hold high standing: Rajopadhyaya Brahmins serve as Hindu family and temple priests, while Vajracharya (Gubhaju) serve as Buddhist family priests and Shakya (Bare) as temple priests and traditionally as goldsmiths. Other well-known groups include the Shrestha (historically courtiers, administrators and traders); Buddhist merchant and artisan groups known as Uray, such as Tuladhar, Kansakar and Tamrakar; and the Jyapu farmers, the largest group, with major sub-groups Maharjan and Dangol. More than a dozen further occupational groups include painters (Chitrakar), blacksmiths, gardeners, oil pressers and dyers, as well as groups with specialised musical and ritual roles. Historically, some of these groups faced discrimination and untouchability. Today, education, migration, land reform and changing marriage practices have loosened many traditional roles, and occupational links are no longer fixed.",
+  "history": "Later chronicles credit King Jayasthiti Malla (ruled 1382–1395) with organising society into caste groups with the help of Brahmin advisers; historian David Gellner notes that many such 'reforms' ascribed to him in later Nepali-language chronicles in fact describe the late Malla period. After the Gorkha conquest Newars lost much of their political standing. The national legal code of 1854 (Muluki Ain), issued under Jang Bahadur Rana, placed Newars together in one category; most groups were reclassified in 1863, and Newars were not admitted to the army until 1951.",
+  "culturalSignificance": "Many Newar festivals and rituals assign specific roles to particular groups, so the social structure is woven into the valley's ceremonial life.",
+  "religiousSignificance": "The parallel Hindu (Rajopadhyaya) and Buddhist (Vajracharya) priesthoods reflect the interwoven Hindu–Buddhist character of Newar religion. Jyapu families in Kathmandu and Lalitpur often use Vajracharya priests, while those in Bhaktapur generally use Rajopadhyaya priests.",
+  "socialSignificance": "Social change has been rapid. Jyapus have moved to the centre of Newar public life and increasingly refuse service roles at others' rites that they now see as demeaning; anthropologist Gérard Toffin noted in 2014 that caste barriers nevertheless still exist.",
+  "traditions": [],
+  "geography": ["Kathmandu Valley", "Lalitpur (Patan)", "Kathmandu", "Bhaktapur"],
+  "period": "Licchavi period to present",
+  "communities": ["Newar", "Jyapu", "Vajracharya", "Shakya", "Shrestha", "Uray", "Rajopadhyaya"],
+  "regionalVariations": [
+    { "place": "Bhaktapur vs Kathmandu and Lalitpur", "note": "Choice of family priest for Jyapu differs: Rajopadhyaya in Bhaktapur, often Vajracharya in Kathmandu and Lalitpur." }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": ["Jayasthiti Malla's reign 1382–1395", "Muluki Ain 1854", "Newars admitted to the army 1951"],
+  "facts": [
+    "Caste is attested in the Kathmandu Valley from the Licchavi period.",
+    "Newar society has both Hindu (Rajopadhyaya) and Buddhist (Vajracharya) priestly lineages.",
+    "The Jyapu are the largest group in Newar society.",
+    "The 1854 Muluki Ain placed Newars in a single legal category."
+  ],
+  "audiences": {
+    "child": "In the past, Newar families were known by the work they did, such as farming, painting, metalwork or serving as priests. Today, people can choose many different jobs.",
+    "tourist": "Surnames in Patan often reflect traditional occupations, for example Chitrakar (painters) or Shakya (goldsmiths), though most people today work in all kinds of professions.",
+    "advanced": "Contested Hierarchies (eds. Gellner and Quigley, 1995) is a key collaborative ethnography of Newar caste. Gellner stresses that the Jayasthiti Malla narrative is partly emblematic, projecting late Malla arrangements back onto a 14th-century 'lawgiver'."
+  },
+  "timeline": [
+    { "date": "1382–1395 CE", "sortYear": 1382, "label": "Reign of Jayasthiti Malla, traditionally credited with codifying caste", "sources": ["src-hist-034", "src-hist-045"] },
+    { "date": "1854 CE", "sortYear": 1854, "label": "Muluki Ain legal code issued under Jang Bahadur Rana", "sources": ["src-hist-034", "src-hist-045"] },
+    { "date": "1951 CE", "sortYear": 1951, "label": "Newars admitted to the army", "sources": ["src-hist-034"] }
+  ],
+  "related": [
+    { "id": "newar-people", "relation": "social organisation of" },
+    { "id": "jyapu-community", "relation": "largest group" },
+    { "id": "vajracharya-priests", "relation": "includes" },
+    { "id": "shakya-community", "relation": "includes" },
+    { "id": "malla-period", "relation": "shaped in" },
+    { "id": "guthi-system", "relation": "organised through" }
+  ],
+  "sources": ["src-hist-034", "src-hist-045", "src-hist-008", "src-hist-001"],
+  "confidence": "medium",
+  "verification": "requires-cultural-review",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "community-gathering",
+    "palette": ["#7a1f1f", "#c9a227", "#3b3b3b", "#efe3c8"],
+    "features": ["People of different crafts: farmer, painter, metalworker, priest", "Shared courtyard setting", "Temple in the background"],
+    "caption": "Artistic illustration of traditional Newar occupations"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "Which two kinds of priests are found in Newar society?", "options": ["Hindu and Buddhist", "Christian and Muslim", "Only Hindu", "Only Buddhist"], "answer": 0, "explain": "Newar society has Hindu Rajopadhyaya and Buddhist Vajracharya priests." }
+  ],
+  "status": "pending-review",
+  "statusReason": "Caste and social hierarchy is a sensitive subject. The main detailed source is Wikipedia's Newar caste system article (supported by Gellner & Adhikari 2019 and Toffin 2014 on specific points); group rankings and terminology should be reviewed by community members and a specialist before publication.",
+  "version": 1
+}

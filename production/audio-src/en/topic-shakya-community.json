@@ -1,0 +1,18 @@
+{
+ "id": "topic-shakya-community",
+ "hash": "6c86f49c4b90",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7526,
+ "text": "Shakya Community. The Shakyas are Buddhist Newars who belong by birth to the monasteries of Patan and other cities. Initiated as monks in boyhood, they live as married householders and are traditionally known as goldsmiths and craftsmen. Shakya artisans contributed greatly to Patan’s metalwork and Buddhist art.",
+ "seconds": 20.575,
+ "charsPerSec": 15.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

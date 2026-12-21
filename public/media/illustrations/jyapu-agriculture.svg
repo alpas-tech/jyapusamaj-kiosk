@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artistic reconstruction of a Jyapu vegetable field and the ku hoe. (generated artistic reconstruction)">
+<title>Jyapu farming — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#170f08" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#38451b" opacity=".12"/>
+<line x1="250" y1="140" x2="330" y2="470" stroke="#5a3520" stroke-width="14" stroke-linecap="round"/><path d="M290 470 L380 450 L400 540 L310 560Z" fill="#5b3a1e"/><line x1="520" y1="200" x2="520" y2="420" stroke="#5a3520" stroke-width="12"/><path d="M520 200 Q620 160 640 260 Q600 210 530 230Z" fill="#5b3a1e"/><path d="M120 480 Q140 400 220 420 L240 520 L130 530Z" fill="#7c9a3d"/>
+<rect x="0" y="594" width="800" height="6" fill="#5b3a1e"/>
+</svg>

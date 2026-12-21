@@ -1,0 +1,18 @@
+{
+ "id": "story-haku-patasi-4",
+ "hash": "f803cf5074f1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7252,
+ "text": "In their spare hours, Jyapu men and women wove the black cloth on hand looms, adding a red border, often with an orange stripe.",
+ "seconds": 8.3,
+ "charsPerSec": 15.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

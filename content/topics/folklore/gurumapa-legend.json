@@ -1,0 +1,153 @@
+{
+  "id": "gurumapa-legend",
+  "category": "folklore",
+  "subcategory": "legend",
+  "title": {
+    "en": "Gurumapa, the ogre of Itum Bahal",
+    "ne": null,
+    "new": "गुरुमापा"
+  },
+  "altNames": [
+    "Guru Mapa",
+    "Gurumapa of Tundikhel"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "गुरुमापा",
+      "romanized": "Gurumāpā",
+      "meaning": "a giant ogre of Kathmandu folklore said to carry off naughty children"
+    }
+  ],
+  "summary": "Gurumapa is a fanged forest ogre of Kathmandu folklore. Brought into Itum Bahal by a gambler named Kesh Chandra, he began taking children, until the people moved him to the Tundikhel field in exchange for a yearly feast of rice and buffalo meat.",
+  "description": "Gurumapa is a giant with a terrifying face and fangs, and Newar parents in Kathmandu once warned misbehaving children that he would take them away. His story is set in Itum Bahal, an old Buddhist courtyard in central Kathmandu. A gambler named Kesh Chandra lost everything and moved in with his sister. After he gambled away even his plate, she served his rice on the floor to shame him. He carried the food into the forest, spread it out to dry and fell asleep; pigeons ate it and, pitying him, left droppings that turned to gold. When the man-eating ogre Gurumapa came near, Kesh Chandra flattered him by calling him \"uncle\" and got him to carry the gold home, promising a feast and the right to take any child whose parents called his name in anger. Gurumapa settled in the attic at Itum Bahal, and soon children began to vanish; one version says he even ate Kesh Chandra's own son. The residents persuaded him to move out to the great open field of Tundikhel in exchange for a yearly feast of boiled rice and buffalo meat. The people of Itum Bahal still carry this feast to Tundikhel once a year; a painted scroll of the story is displayed in the Gunla season.",
+  "history": "Itum Bahal is mentioned in a 14th-century chronicle and linked to a 1357 palm-leaf manuscript; legend credits its founding to Kesh Chandra. A 16th–17th-century painted scroll depicts the Gurumapa story.",
+  "culturalSignificance": "The tale is a well-known Newar cautionary story and is tied to the identity of the Itum Bahal neighbourhood.",
+  "religiousSignificance": null,
+  "socialSignificance": "The annual feast is organised by residents of Itum Bahal.",
+  "traditions": [
+    "Annual feast of rice and buffalo meat carried to Tundikhel",
+    "Display of the Gurumapa painting"
+  ],
+  "geography": [
+    "Itum Bahal, Kathmandu",
+    "Tundikhel, Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Newar people of Itum Bahal"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Sources disagree on the feast's timing: one links it to the night of Holi, another to a full-moon night in March, another to the eve of a new moon in early spring."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Moving the ogre from the city to the field as a bargain with wild power",
+    "Warning against gambling and misbehaviour"
+  ],
+  "events": [],
+  "facts": [
+    "Gurumapa is said to live in the Tundikhel field in Kathmandu.",
+    "He is offered a feast of boiled rice and buffalo meat once a year.",
+    "In the tale, pigeon droppings turned to gold for the gambler Kesh Chandra."
+  ],
+  "audiences": {
+    "child": "Gurumapa is a big, scary giant from an old Kathmandu story. People made a deal with him: he would stay out in the big field, and they would give him a huge feast once a year!",
+    "tourist": "The story belongs to Itum Bahal in old Kathmandu, a short trip from Patan. A painting of the tale is shown there for a few days during the Gunla season.",
+    "advanced": "The legend parallels the Lakhe pact: a dangerous outsider is relocated to the city's margin and bound by ritual obligation. One commentator suggests Gurumapa may echo a tantric figure, based on carvings at the site."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "lakhe-legend",
+      "relation": "similar tale of a tamed demon"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "set in a"
+    },
+    {
+      "id": "gunla",
+      "relation": "painting displayed during"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "folklore of"
+    }
+  ],
+  "sources": [
+    "src-lang-015",
+    "src-lang-018"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "storyteller",
+    "palette": [
+      "#6b4226",
+      "#2f4f2f",
+      "#d4a373",
+      "#8b0000"
+    ],
+    "features": [
+      "fanged giant ogre",
+      "courtyard attic window",
+      "pigeons and gold",
+      "feast pot on an open field at night"
+    ],
+    "caption": "Artistic reconstruction of the Gurumapa legend."
+  },
+  "story": {
+    "title": "The gambler and the ogre",
+    "scenes": [
+      {
+        "heading": "A gambler's fall",
+        "narration": "In Itum Bahal in old Kathmandu lived a gambler named Kesh Chandra. He lost everything, even his plate, so his sister served his rice on the floor.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "Gold from the pigeons",
+        "narration": "Ashamed, he took the food to the forest and fell asleep. Pigeons ate it, and out of pity left droppings that turned to gold.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Uncle Gurumapa",
+        "narration": "A man-eating ogre called Gurumapa came near. Kesh Chandra called him uncle and asked him to carry the gold home, promising him a feast and any child whose parents called his name.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Trouble in the courtyard",
+        "narration": "Gurumapa lived in the attic at Itum Bahal, and children began to disappear. The worried neighbours had to find a solution.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "A feast in the field",
+        "narration": "They persuaded Gurumapa to move to the open field of Tundikhel. In return, every year they carry him a great feast of rice and buffalo meat.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Where does Gurumapa live in the legend after leaving Itum Bahal?",
+      "options": [
+        "Tundikhel",
+        "Bungamati",
+        "Swayambhu",
+        "Patan Durbar Square"
+      ],
+      "answer": 0,
+      "explain": "He moved to the open field of Tundikhel in exchange for a yearly feast."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,51 @@
+{
+  "id": "story-sakimila-punhi",
+  "entityId": "sakimila-punhi",
+  "title": "Pictures made of grain",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#e0a030",
+    "#6d4c41",
+    "#f5deb3",
+    "#2e7d32"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The first full moon",
+      "narration": "Sakimila Punhi falls on the full moon of Kachhala, the first month of the Nepal Sambat year, at the same time as Kartik Purnima.",
+      "spoken": "Sakimila Punhi falls on the full moon of Kachhala, the first month of the Nepal Sambat year, at the same time as Kartik Purnima.",
+      "visual": "calendar",
+      "audioId": "story-sakimila-punhi-1",
+      "hash": "d59c7e9dc3e0"
+    },
+    {
+      "n": 2,
+      "heading": "A taro feast",
+      "narration": "Saki means taro. Families boil taro, sweet potato and jaggery, offer them to their family gods, and then eat them to stay strong for the coming winter.",
+      "spoken": "Saki means taro. Families boil taro, sweet potato and jaggery, offer them to their family gods, and then eat them to stay strong for the coming winter.",
+      "visual": "food-plate",
+      "audioId": "story-sakimila-punhi-2",
+      "hash": "0089b5a69bfd"
+    },
+    {
+      "n": 3,
+      "heading": "Making Halimali",
+      "narration": "On the evening before, groups arrange roasted maize, soybeans, wheat and peas into pictures of gods and temples in front of shrines.",
+      "spoken": "On the evening before, groups arrange roasted maize, soybeans, wheat and peas into pictures of gods and temples in front of shrines.",
+      "visual": "ritual-offering",
+      "audioId": "story-sakimila-punhi-3",
+      "hash": "aa79bd18b25a"
+    },
+    {
+      "n": 4,
+      "heading": "Songs and sharing",
+      "narration": "Hymn groups sing Dapha Bhajan in the evening, and afterwards the grains of the pictures are shared with devotees as blessed food.",
+      "spoken": "Hymn groups sing Dapha Bhajan in the evening, and afterwards the grains of the pictures are shared with devotees as blessed food.",
+      "visual": "musicians",
+      "audioId": "story-sakimila-punhi-4",
+      "hash": "bc20c6bba56d"
+    }
+  ]
+}

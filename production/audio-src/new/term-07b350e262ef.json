@@ -1,0 +1,17 @@
+{
+ "id": "term-07b350e262ef",
+ "hash": "a12a9cb3e5a2",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7417,
+ "text": "खेन",
+ "seconds": 1.2,
+ "charsPerSec": 2.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

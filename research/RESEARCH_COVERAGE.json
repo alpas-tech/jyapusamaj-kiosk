@@ -1,0 +1,4541 @@
+{
+  "generated": "2026-12-21",
+  "lifecycle": [
+    "DISCOVERED",
+    "RESEARCHED",
+    "CROSS-REFERENCED",
+    "STRUCTURED",
+    "CONTENT GENERATED",
+    "MULTIMEDIA GENERATED",
+    "LOCALIZED",
+    "INTEGRATED",
+    "TESTED",
+    "PUBLICATION READY"
+  ],
+  "summary": {
+    "discovered": 394,
+    "withEntity": 318,
+    "published": 190,
+    "publicationReady": 308,
+    "tracedWithOutcome": 394,
+    "untraced": 0,
+    "byOutcome": {
+      "PUBLICATION READY": 190,
+      "INSUFFICIENT EVIDENCE": 40,
+      "RESTRICTED CULTURAL INFORMATION": 4,
+      "MERGED INTO newari-bhoj": 2,
+      "DISCOVERED (NOT YET RESEARCHED)": 15,
+      "MERGED INTO kirtipur": 2,
+      "MERGED INTO gunla": 3,
+      "MERGED INTO bahra-chuyegu": 1,
+      "MERGED INTO rato-machhindranath-jatra": 3,
+      "MERGED INTO bhairav-worship": 2,
+      "MERGED INTO ihi-bel-bibaha": 1,
+      "MERGED INTO bhadgaule-topi": 1,
+      "REQUIRES CULTURAL REVIEW": 16,
+      "MERGED INTO patan-durbar-square": 2,
+      "MERGED INTO rato-machhindranath-legend": 1,
+      "MERGED INTO ga-shawl": 1,
+      "MERGED INTO newar-buffalo-dishes": 3,
+      "MERGED INTO guthi-system": 5,
+      "MERGED INTO ghya-chaku": 2,
+      "MERGED INTO pimbahal-pokhari": 1,
+      "MERGED INTO newar-heritage-preservation": 2,
+      "EXCLUDED WITH DOCUMENTED REASON": 11,
+      "MERGED INTO charya-nritya": 1,
+      "MERGED INTO jyapu-community": 6,
+      "MERGED INTO dapha-bhajan": 2,
+      "MERGED INTO tiki-jhya-window": 1,
+      "MERGED INTO theravada-revival": 1,
+      "MERGED INTO dhime-baja-groups": 2,
+      "MERGED INTO newar-buddhism": 3,
+      "MERGED INTO repousse-metalwork": 1,
+      "MERGED INTO ganesh-worship": 1,
+      "MERGED INTO nepal-bhasa-revival": 1,
+      "MERGED INTO mul-chowk": 2,
+      "MERGED INTO haku-patasi": 2,
+      "MERGED INTO newar-wedding": 3,
+      "MERGED INTO choila": 1,
+      "MERGED INTO sakimila-punhi": 1,
+      "MERGED INTO ajima-mother-goddesses": 1,
+      "MERGED INTO harisiddhi": 1,
+      "MERGED INTO janku-ceremony": 1,
+      "MERGED INTO malla-period": 2,
+      "MERGED INTO kumbheshwar-shiva": 1,
+      "MERGED INTO nepal-bhasa-basic-vocabulary": 1,
+      "MERGED INTO jyapu-day": 2,
+      "MERGED INTO newar-seasonal-folk-songs": 2,
+      "MERGED INTO jyapu-identity-movement": 1,
+      "MERGED INTO jyapu-agriculture": 2,
+      "MERGED INTO rato-machhindranath-bunga-dyah": 1,
+      "MERGED INTO bungamati": 1,
+      "MERGED INTO 2015-earthquake-and-recovery": 1,
+      "MERGED INTO jyapu-attire-male": 2,
+      "MERGED INTO khokana": 2,
+      "MERGED INTO lalitpur-name-legend": 1,
+      "MERGED INTO swanti-tihar": 1,
+      "MERGED INTO yenya-indra-jatra": 1,
+      "MERGED INTO kumari-of-patan": 1,
+      "MERGED INTO ranjana-script": 1,
+      "MERGED INTO newar-jewellery": 3,
+      "MERGED INTO manga-hiti": 1,
+      "MERGED INTO yomari-punhi": 1,
+      "MERGED INTO lakhe-dance": 1,
+      "MERGED INTO nag-bahal": 1,
+      "MERGED INTO newar-music-tradition": 3,
+      "MERGED INTO nepal-bhasa": 1,
+      "MERGED INTO newar-death-rites": 3,
+      "MERGED INTO saptapatal-pond": 1,
+      "MERGED INTO khin": 2,
+      "MERGED INTO history-of-lalitpur": 4,
+      "MERGED INTO hindu-buddhist-syncretism": 1,
+      "MERGED INTO samay-baji": 1,
+      "MERGED INTO nepal-sambat-era": 1,
+      "MERGED INTO chaitya": 1,
+      "MERGED INTO bisket-jatra": 1,
+      "MERGED INTO hiti-water-system": 1,
+      "MERGED INTO macha-janko": 1,
+      "MERGED INTO mataya": 1,
+      "MERGED INTO thecho-village": 1,
+      "MERGED INTO newar-literature": 1,
+      "MERGED INTO newar-wood-carving": 1
+    }
+  },
+  "topics": [
+    {
+      "id": "2015-earthquake-and-recovery",
+      "topic": "2015 earthquake and recovery in Patan",
+      "category": "history",
+      "entityId": "2015-earthquake-and-recovery",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "achhetamari",
+      "topic": "Achhetamari (Swasthani Purnima sweet)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022).",
+      "entityId": null
+    },
+    {
+      "id": "agam-dyah",
+      "topic": "Agam secret tantric shrines",
+      "category": "spirituality",
+      "entityId": "agam-dyah",
+      "stage": "CONTENT GENERATED",
+      "outcome": "RESTRICTED CULTURAL INFORMATION",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review."
+    },
+    {
+      "id": "aila",
+      "topic": "Aila",
+      "category": "food",
+      "entityId": "aila",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "topic": "Ajima mother goddesses and Harati",
+      "category": "spirituality",
+      "entityId": "ajima-mother-goddesses",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "alu-tama",
+      "topic": "Alu Tama / Chho / Chhon kwa",
+      "category": "food",
+      "entityId": "alu-tama",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "anti-vessel",
+      "topic": "Anti (liquor-serving vessel)",
+      "category": "food",
+      "entityId": "newari-bhoj",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newari-bhoj",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Mentioned only as the serving vessel for aila/thwon; covered in newari-bhoj and aila. Could become a craft/object entity with dedicated sources."
+    },
+    {
+      "id": "araniko",
+      "topic": "Araniko, Newar artist",
+      "category": "arts",
+      "entityId": "araniko",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "arniko",
+      "topic": "Arniko (born in Yala)",
+      "category": "history",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Only one passing mention found; deserves dedicated research.",
+      "entityId": null
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "topic": "Ashoka stupas of Patan",
+      "category": "history",
+      "entityId": "ashoka-stupas-of-patan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "topic": "Asta Matrika dance / Ga Pyakhan (Patan, during Mohani)",
+      "category": "festivals",
+      "entityId": "mohani-dashain",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered as Patan variation of mohani-dashain; a standalone dance entity belongs to the music domain."
+    },
+    {
+      "id": "babhu",
+      "topic": "Babhu",
+      "category": "instruments",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Conflicting identification: Newar music list classes babhu as an idiophone (cymbal) while the Musical instruments of Nepal list describes a plucked bamboo-tube string instrument (yakucha babhu). No description could be verified; not created.",
+      "entityId": null
+    },
+    {
+      "id": "bagh-bhairab-kirtipur",
+      "topic": "Bagh Bhairab temple, Kirtipur",
+      "category": "heritage-sites",
+      "entityId": "kirtipur",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO kirtipur",
+      "flags": [],
+      "reason": "Covered within kirtipur"
+    },
+    {
+      "id": "bahal-courtyard",
+      "topic": "Baha and bahi monastic courtyards",
+      "category": "architecture",
+      "entityId": "bahal-courtyard",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bahidyah-bwayegu",
+      "topic": "Bahidyah Bwayegu (Gunla Buddha display)",
+      "category": "festivals",
+      "entityId": "gunla",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO gunla",
+      "flags": [],
+      "reason": "Covered within gunla."
+    },
+    {
+      "id": "bahra-chuyegu",
+      "topic": "Bahra Chuyegu",
+      "category": "rituals",
+      "entityId": "bahra-chuyegu",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "bahra-khayak",
+      "topic": "Bahra khayak spirit doll",
+      "category": "rituals",
+      "entityId": "bahra-chuyegu",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO bahra-chuyegu",
+      "flags": [],
+      "reason": "Element of Bahra."
+    },
+    {
+      "id": "bansuri",
+      "topic": "Bansuri flute",
+      "category": "instruments",
+      "entityId": "bansuri",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "bara-wo",
+      "topic": "Wo / Bara",
+      "category": "food",
+      "entityId": "bara-wo",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "bare-chuyegu",
+      "topic": "Bare chuyegu (Shakya/Vajracharya monastic initiation)",
+      "category": "rituals",
+      "entityId": "bare-chuyegu",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "barha-barsa-jatra",
+      "topic": "Barha Barsa Jatra (12-year Bungamati cycle)",
+      "category": "festivals",
+      "entityId": "rato-machhindranath-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO rato-machhindranath-jatra",
+      "flags": [],
+      "reason": "Described as a regional variation of the Rato Machhindranath Jatra."
+    },
+    {
+      "id": "battle-of-kirtipur",
+      "topic": "Battle of Kirtipur (1757–1767)",
+      "category": "heritage-sites",
+      "entityId": "kirtipur",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO kirtipur",
+      "flags": [],
+      "reason": "Covered in the kirtipur entity history, timeline and story"
+    },
+    {
+      "id": "batuk-bhairav-lagankhel",
+      "topic": "Batuk Bhairav temple, Lagankhel",
+      "category": "spirituality",
+      "entityId": "bhairav-worship",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO bhairav-worship",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only travel and blog detail beyond two Onlinekhabar items; covered within bhairav-worship."
+    },
+    {
+      "id": "beaten-rice-baji",
+      "topic": "Baji (beaten rice)",
+      "category": "food",
+      "entityId": "beaten-rice-baji",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bel-fruit",
+      "topic": "Bel tree symbolism",
+      "category": "rituals",
+      "entityId": "ihi-bel-bibaha",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ihi-bel-bibaha",
+      "flags": [],
+      "reason": "Element of Ihi."
+    },
+    {
+      "id": "bhadgaule-topi",
+      "topic": "Bhadgaule topi (black cap)",
+      "category": "clothing",
+      "entityId": "bhadgaule-topi",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "bhairav-worship",
+      "topic": "Bhairav worship",
+      "category": "spirituality",
+      "entityId": "bhairav-worship",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bhaju-topi",
+      "topic": "Bhaju topi / Jyapu cap",
+      "category": "clothing",
+      "entityId": "bhadgaule-topi",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO bhadgaule-topi",
+      "flags": [],
+      "reason": "No source found using the term 'bhaju topi'. The sourced black Newa cap is the Bhadgaule topi; Jyapu coloured caps are covered in jyapu-attire-male."
+    },
+    {
+      "id": "bhaktapur-navadurga-dance",
+      "topic": "Bhaktapur Navadurga (Gathu Pyakhan)",
+      "category": "dances",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Single source opened (Onlinekhabar); recorded as a regional variation of navadurga-dance; could become its own entity.",
+      "entityId": null
+    },
+    {
+      "id": "bhimsen-temple-patan",
+      "topic": "Bhimsen Temple, Patan",
+      "category": "heritage-sites",
+      "entityId": "patan-durbar-square",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO patan-durbar-square",
+      "flags": [],
+      "reason": "Only one source opened; covered within Patan Durbar Square."
+    },
+    {
+      "id": "bhoto-jatra",
+      "topic": "Bhoto Jatra",
+      "category": "festivals",
+      "entityId": "bhoto-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bhoto-legend",
+      "topic": "Bhoto legend (Jyapu and Karkotaka naga)",
+      "category": "folklore",
+      "entityId": "rato-machhindranath-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO rato-machhindranath-legend",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bhujimol-script",
+      "topic": "Bhujimol script",
+      "category": "scripts",
+      "entityId": "bhujimol-script",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bhulaya-ga",
+      "topic": "Bhulaya ga (wedding shawl)",
+      "category": "clothing",
+      "entityId": "ga-shawl",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ga-shawl",
+      "flags": [],
+      "reason": "Single academic mention; folded into ga-shawl."
+    },
+    {
+      "id": "bhusya",
+      "topic": "Bhusya cymbals",
+      "category": "instruments",
+      "entityId": "bhusya",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "bhuttan",
+      "topic": "Bhuttan (stir-fried buffalo offal)",
+      "category": "food",
+      "entityId": "newar-buffalo-dishes",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-buffalo-dishes",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Sources give only a line or two each (stir-fried intestines, with or without liver; a pan-Nepali dish made with goat outside Newar kitchens). Too thin for a stand-alone entry, so covered with its variations in the whole-buffalo overview."
+    },
+    {
+      "id": "bichaa-guthi",
+      "topic": "Bichaa guthi (death-rite guthi)",
+      "category": "community-institutions",
+      "entityId": "guthi-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO guthi-system",
+      "flags": [],
+      "reason": "Named only in an abstract; functions not described."
+    },
+    {
+      "id": "bisket-jatra",
+      "topic": "Bisket (Biska) Jatra – Bhaktapur",
+      "category": "festivals",
+      "entityId": "bisket-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "buddha-jayanti",
+      "topic": "Buddha Jayanti / Swanya Punhi",
+      "category": "festivals",
+      "entityId": "buddha-jayanti",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "bulla",
+      "topic": "Bulla / Ka kwa (rice-beer dregs soup)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only in the Wikipedia overview, flagged as needing citations.",
+      "entityId": null
+    },
+    {
+      "id": "bungamati",
+      "topic": "Bungamati",
+      "category": "heritage-sites",
+      "entityId": "bungamati",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "bwo-gi",
+      "topic": "Bwo-gi (Lalitpur pre-dawn stupa circuit in Gunla)",
+      "category": "festivals",
+      "entityId": "gunla",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO gunla",
+      "flags": [],
+      "reason": "Only one source (Wikipedia Gunla); covered as a Lalitpur variation within gunla."
+    },
+    {
+      "id": "chaitya",
+      "topic": "Votive chaityas",
+      "category": "architecture",
+      "entityId": "chaitya",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "chakrasamvara",
+      "topic": "Chakrasamvara / Vajravarahi agam deities",
+      "category": "spirituality",
+      "entityId": "agam-dyah",
+      "stage": "CONTENT GENERATED",
+      "outcome": "RESTRICTED CULTURAL INFORMATION",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review."
+    },
+    {
+      "id": "chakusala",
+      "topic": "Chakusala / Taula (sesame-molasses balls)",
+      "category": "food",
+      "entityId": "ghya-chaku",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ghya-chaku",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Mentioned within ghya-chaku; single source."
+    },
+    {
+      "id": "chakuwa-dyah",
+      "topic": "Chakuwa Dyah / Minnath chariot",
+      "category": "festivals",
+      "entityId": "rato-machhindranath-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO rato-machhindranath-jatra",
+      "flags": [],
+      "reason": "Companion chariot covered within rato-machhindranath-jatra."
+    },
+    {
+      "id": "chandeshwari-temple-pimbahal",
+      "topic": "Chandeshwari temple, Pimbahal",
+      "category": "heritage-sites",
+      "entityId": "pimbahal-pokhari",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO pimbahal-pokhari",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "chapagaun",
+      "topic": "Chapagaun and Bajrabarahi jatra",
+      "category": "jyapu-community",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Search found only a Ratopati article and Wikipedia with conflicting jatra dates; not opened in time, no Jyapu-specific source",
+      "entityId": null
+    },
+    {
+      "id": "char-narayan-rebuilding",
+      "topic": "Char Narayan and Hari Shankar rebuilding",
+      "category": "cultural-preservation",
+      "entityId": "newar-heritage-preservation",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-heritage-preservation",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Completion date of Hari Shankar not found"
+    },
+    {
+      "id": "char-narayan-temple",
+      "topic": "Char Narayan and Harishankar temples",
+      "category": "heritage-sites",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Architecture domain; dates (1563, 1706) recorded in earthquake entity.",
+      "entityId": null
+    },
+    {
+      "id": "charumati-stupa",
+      "topic": "Charumati stupa (Chabahil)",
+      "category": "history",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "In Kathmandu, not Lalitpur; mentioned only as Ashoka legend context.",
+      "entityId": null
+    },
+    {
+      "id": "charya-nritya",
+      "topic": "Charya Nritya",
+      "category": "dances",
+      "entityId": "charya-nritya",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Only the publicly presented form is described; the esoteric shrine form is intentionally excluded."
+    },
+    {
+      "id": "chatamari",
+      "topic": "Chatamari",
+      "category": "food",
+      "entityId": "chatamari",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "chaturmasa",
+      "topic": "Chaturmasa",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "No source found describing a distinct Newar/Lalitpur observance; Gunla covers the Buddhist rains retreat.",
+      "entityId": null
+    },
+    {
+      "id": "chhinnapatta-maiju",
+      "topic": "Chhinnapatta Maiju folktale linked to yomari shape",
+      "category": "folklore",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Single popular source (Onlinekhabar); folklore domain may wish to research.",
+      "entityId": null
+    },
+    {
+      "id": "chitrakar-community",
+      "topic": "Chitrakar painter caste",
+      "category": "arts",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Referenced in mask and mural entities; could become a community entity",
+      "entityId": null
+    },
+    {
+      "id": "chittadhar-hridaya",
+      "topic": "Chittadhar Hridaya",
+      "category": "language",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Mentioned in rana-period; sources differ on prison sentence (five vs six years)",
+      "entityId": null
+    },
+    {
+      "id": "choila",
+      "topic": "Choila",
+      "category": "food",
+      "entityId": "choila",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "chwasa",
+      "topic": "Chwasa crossroads offering places",
+      "category": "spirituality",
+      "entityId": "chwasa",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "damaru",
+      "topic": "Damaru hourglass drum",
+      "category": "dances",
+      "entityId": "charya-nritya",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO charya-nritya",
+      "flags": [],
+      "reason": "Only the publicly presented form is described; the esoteric shrine form is intentionally excluded."
+    },
+    {
+      "id": "dangol",
+      "topic": "Dangol sub-group (Amin, land measurement)",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-community",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "dapha-bhajan",
+      "topic": "Dapha bhajan",
+      "category": "music",
+      "entityId": "dapha-bhajan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "dapha-ragas",
+      "topic": "Seasonal and time-of-day ragas of dapha",
+      "category": "music",
+      "entityId": "dapha-bhajan",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO dapha-bhajan",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "degutalle-patan",
+      "topic": "Degu Taleju / Degutalle temple, Patan",
+      "category": "heritage-sites",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Seen only in search snippets; dates and location conflict.",
+      "entityId": null
+    },
+    {
+      "id": "desay-madu-jhya",
+      "topic": "Desay Madu Jhya (Kathmandu)",
+      "category": "architecture",
+      "entityId": "tiki-jhya-window",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO tiki-jhya-window",
+      "flags": [],
+      "reason": "Kathmandu monument; mentioned as a regional variation only."
+    },
+    {
+      "id": "devi-pyakhan",
+      "topic": "Devi Pyakhan (Kilagal, Kathmandu)",
+      "category": "dances",
+      "entityId": "devi-pyakhan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "dha",
+      "topic": "Dha drum",
+      "category": "instruments",
+      "entityId": "dha",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "dharmodaya-sabha",
+      "topic": "Dharmodaya Sabha",
+      "category": "spirituality",
+      "entityId": "theravada-revival",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO theravada-revival",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered within theravada-revival."
+    },
+    {
+      "id": "dhau-baji",
+      "topic": "Dhau Baji (curd and beaten rice; Asar 15)",
+      "category": "food",
+      "entityId": "dhau-baji",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "dhimay-apprenticeship",
+      "topic": "Dhimay drum apprenticeship among Jyapus",
+      "category": "music",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Music domain; Bernède 2016 used only for Patan group counts",
+      "entityId": null
+    },
+    {
+      "id": "dhime",
+      "topic": "Dhime / Dhimay drum",
+      "category": "instruments",
+      "entityId": "dhime",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "dhime-baja-groups",
+      "topic": "Dhime baja groups",
+      "category": "music",
+      "entityId": "dhime-baja-groups",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "dhunjey-procession",
+      "topic": "Dhunjey procession",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only one passing mention (ECS Nepal); no detail on place or date.",
+      "entityId": null
+    },
+    {
+      "id": "dhunya-pole-acrobatics",
+      "topic": "Dhunyā bamboo-pole acrobatics with dhimay (Kathmandu)",
+      "category": "music",
+      "entityId": "dhime-baja-groups",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO dhime-baja-groups",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Kathmandu-specific; summarised as a regional variation."
+    },
+    {
+      "id": "digu-dyah",
+      "topic": "Digu Dyah / Digu Puja",
+      "category": "rituals",
+      "entityId": "digu-dyah",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "dipankha-yatra",
+      "topic": "Dipankha Yatra",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Pilgrimage said to start at Nag Bahal; only an encyclopedic mention seen.",
+      "entityId": null
+    },
+    {
+      "id": "dyah-chhen",
+      "topic": "Dyah chhen (god houses)",
+      "category": "spirituality",
+      "entityId": "dyah-chhen",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "dyah-lwahan",
+      "topic": "Dyah lwahan",
+      "category": "agriculture",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "No source found defining this as a distinct topic in this domain",
+      "entityId": null
+    },
+    {
+      "id": "dyah-thayegu",
+      "topic": "Dyah Thayegu (clay stupa making)",
+      "category": "festivals",
+      "entityId": "gunla",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO gunla",
+      "flags": [],
+      "reason": "Covered within gunla."
+    },
+    {
+      "id": "dyo-pyakhan-bode",
+      "topic": "Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances",
+      "entityId": "dyo-pyakhan-bode",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Published with openly performed aspects only; tantric rites guiding the performers are deliberately not described."
+    },
+    {
+      "id": "eighteen-bahals-of-patan",
+      "topic": "Eighteen main bahals of Patan",
+      "category": "spirituality",
+      "entityId": "newar-buddhism",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-buddhism",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only an organisation website lists 18; Heidelberg figures (15/16/18) could not be opened. Mentioned with caveat."
+    },
+    {
+      "id": "fire-gilding",
+      "topic": "Fire-gilding",
+      "category": "craftsmanship",
+      "entityId": "repousse-metalwork",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO repousse-metalwork",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "four-binayaks",
+      "topic": "Four Binayaks of the Kathmandu Valley",
+      "category": "spirituality",
+      "entityId": "ganesh-worship",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ganesh-worship",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Sources conflict on membership; presented as a variation within ganesh-worship."
+    },
+    {
+      "id": "four-pillars-of-nepal-bhasa",
+      "topic": "Four Pillars of Nepal Bhasa",
+      "category": "cultural-preservation",
+      "entityId": "nepal-bhasa-revival",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO nepal-bhasa-revival",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "ga-shawl",
+      "topic": "Gā shawl",
+      "category": "clothing",
+      "entityId": "ga-shawl",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "topic": "Gai Jatra / Sa Paru",
+      "category": "festivals",
+      "entityId": "gai-jatra-saparu",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "ganesh-worship",
+      "topic": "Ganesh worship",
+      "category": "spirituality",
+      "entityId": "ganesh-worship",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "gathamuga-charhe",
+      "topic": "Gathamuga Charhe / Ghantakarna",
+      "category": "festivals",
+      "entityId": "gathamuga-charhe",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "ghode-jatra",
+      "topic": "Ghode Jatra",
+      "category": "festivals",
+      "entityId": "ghode-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "ghya-chaku",
+      "topic": "Ghya Chaku / Chaku (Ghya Chaku Sanhu)",
+      "category": "food",
+      "entityId": "ghya-chaku",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "ghya-chaku-sanhu",
+      "topic": "Ghya Chaku Sanhu (Maghe Sankranti)",
+      "category": "food",
+      "entityId": "ghya-chaku",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ghya-chaku",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "The existing food entity ghya-chaku already covers Ghya Chaku Sanhu (altName and description: ghee and chaku eaten on the first day of Magh). The only source found for the day as a festival (Shanker Hotel blog) adds nothing beyond foods already described, so no separate festival entity."
+    },
+    {
+      "id": "gokarna-aunsi",
+      "topic": "Gokarna Aunsi (Father's Day)",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Pan-Nepali Hindu observance at Gokarna; not Lalitpur- or Newar-specific enough for this collection, although it closes Gunla. ISTB entry src: hav.univie.ac.at node/315 (not added to sources list).",
+      "entityId": null
+    },
+    {
+      "id": "golden-doorway-mul-chowk",
+      "topic": "Golden Doorway (Mul Chowk)",
+      "category": "heritage-sites",
+      "entityId": "mul-chowk",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO mul-chowk",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "topic": "Golden Temple / Hiranya Varna Mahavihar (Kwa Baha)",
+      "category": "heritage-sites",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "guita-bahi",
+      "topic": "Guita Prathamshri Mahavihara",
+      "category": "heritage-sites",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only a low-reliability blog source found.",
+      "entityId": null
+    },
+    {
+      "id": "guniyo-cholo",
+      "topic": "Guniyo cholo worn with haku patasi in Thecho",
+      "category": "clothing",
+      "entityId": "haku-patasi",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO haku-patasi",
+      "flags": [],
+      "reason": "Mentioned as a regional variation only."
+    },
+    {
+      "id": "gunla",
+      "topic": "Gunla",
+      "category": "festivals",
+      "entityId": "gunla",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "gunla-bajan",
+      "topic": "Gunla Bajan",
+      "category": "music",
+      "entityId": "gunla-bajan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "gurumapa-legend",
+      "topic": "Gurumapa legend",
+      "category": "folklore",
+      "entityId": "gurumapa-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "guthi-bill-2019",
+      "topic": "2019 Guthi Bill protests",
+      "category": "history",
+      "entityId": "guthi-bill-2019",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "guthi-bill-movement-2019",
+      "topic": "Guthi Bill 2019 movement",
+      "category": "cultural-preservation",
+      "entityId": "guthi-bill-movement-2019",
+      "stage": "CONTENT GENERATED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Duplicate finding: same event as history/guthi-bill-2019, which has broader sourcing (5 sources) and a story. Merged there; this file kept for traceability."
+    },
+    {
+      "id": "guthi-sansthan",
+      "topic": "Guthi Sansthan (Guthi Corporation)",
+      "category": "community-institutions",
+      "entityId": "guthi-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO guthi-system",
+      "flags": [],
+      "reason": "Covered within guthi-system history; founding legislation (1964 vs Guthi Corporation Act 2033 BS/1976) not fully verified from primary text."
+    },
+    {
+      "id": "guthi-system",
+      "topic": "Guthi system",
+      "category": "community-institutions",
+      "entityId": "guthi-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "gwaramari",
+      "topic": "Gwaramari",
+      "category": "food",
+      "entityId": "gwaramari",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "gwe-betel-nut-ritual",
+      "topic": "Betel nut (gwe) in Newar ritual exchange",
+      "category": "rituals",
+      "entityId": "newar-wedding",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-wedding",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Sources describe it within wedding sequence; insufficient for a standalone entity."
+    },
+    {
+      "id": "gyanmala-bhajan",
+      "topic": "Gyanmala Bhajan",
+      "category": "music",
+      "entityId": "gyanmala-bhajan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "haku-chhoila",
+      "topic": "Haku Chhoila",
+      "category": "food",
+      "entityId": "choila",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO choila",
+      "flags": [],
+      "reason": "Haku chhoyala is the straw-roasted style of choila; covered fully inside the choila entity to avoid duplication."
+    },
+    {
+      "id": "haku-patasi",
+      "topic": "Haku Patasi",
+      "category": "clothing",
+      "entityId": "haku-patasi",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "haku-patasi-day",
+      "topic": "Haku Patasi Day / dress revival events by Jyapu Samaj",
+      "category": "cultural-preservation",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "No source found for a dedicated Haku Patasi Day or Jyapu Samaj Lalitpur dress campaign; Jyapu Day (Yomari Punhi) dress rallies found only for Kathmandu (belongs to festivals domain).",
+      "entityId": null
+    },
+    {
+      "id": "haku-patasi-symbolism",
+      "topic": "Haku patasi colour symbolism (black = fertile soil, red = shakti) and widow/red-border rules",
+      "category": "clothing",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Appeared only in a search snippet from a travel site whose page returned 404; not verified, so not published.",
+      "entityId": null
+    },
+    {
+      "id": "halchowk-bhairab-dance",
+      "topic": "Halchowk Akash Bhairab dance (Sawa Bhakku)",
+      "category": "dances",
+      "entityId": "halchowk-bhairab-dance",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "halimali",
+      "topic": "Halimali grain art",
+      "category": "festivals",
+      "entityId": "sakimila-punhi",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO sakimila-punhi",
+      "flags": [],
+      "reason": "Ritual grain art made for Sakimila Punhi; described within that entity."
+    },
+    {
+      "id": "harati-temple",
+      "topic": "Harati temple",
+      "category": "spirituality",
+      "entityId": "ajima-mother-goddesses",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ajima-mother-goddesses",
+      "flags": [],
+      "reason": "No dedicated Harati temple in Patan is documented in sources; the well-documented Harati temple is at Swayambhu (Kathmandu) and is already covered by ajima-mother-goddesses, while the Patan shrine in the Kumbheshwar complex is already mentioned there and in kumbheshwar-temple. New detail found (Kuber Singh Shakya made the Hariti temple roof and torana; his grandson repaired its gilt roof) is recorded in kuber-singh."
+    },
+    {
+      "id": "harisiddhi",
+      "topic": "Harisiddhi (Jala) and Jala Pyakhan",
+      "category": "jyapu-community",
+      "entityId": "harisiddhi",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Jala Pyakhan dance covered inside this entity; could later become its own dances entity"
+    },
+    {
+      "id": "hayagriva-bhairav-bungamati",
+      "topic": "Hayagriva Bhairav, Bungamati",
+      "category": "spirituality",
+      "entityId": "bhairav-worship",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO bhairav-worship",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Single popular source; mentioned in bhairav-worship."
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "topic": "Hindu-Buddhist syncretism",
+      "category": "spirituality",
+      "entityId": "hindu-buddhist-syncretism",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "hisakimana",
+      "topic": "Hisakimana (boiled taro and sweet potato, Sakimana Punhi)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022).",
+      "entityId": null
+    },
+    {
+      "id": "historic-newar-garments",
+      "topic": "Parsi (long pleated sari) and bhāntānlan (girls' gown)",
+      "category": "clothing",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single Wikipedia mention without detail; needs further sources.",
+      "entityId": null
+    },
+    {
+      "id": "history-of-lalitpur",
+      "topic": "History of Lalitpur / Kingdom of Lalitpur",
+      "category": "history",
+      "entityId": "history-of-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "hiti-water-system",
+      "topic": "Hiti / dhunge dhara water system",
+      "category": "architecture",
+      "entityId": "hiti-water-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "holi-in-newar-tradition",
+      "topic": "Holi in Newar tradition (Holi Punhi, Chir)",
+      "category": "festivals",
+      "entityId": "holi-in-newar-tradition",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "ihi-attire",
+      "topic": "Ihi / Bahra attire",
+      "category": "clothing",
+      "entityId": "ihi-attire",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "topic": "Ihi / Bel Bibaha",
+      "category": "rituals",
+      "entityId": "ihi-bel-bibaha",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "indra-jatra-1768",
+      "topic": "Prithvi Narayan Shah's capture of Kathmandu during Indra Jatra (1768)",
+      "category": "history",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only search-result snippets seen (Wikipedia Battle of Kathmandu not opened); omitted from yenya-indra-jatra. Belongs to history domain.",
+      "entityId": null
+    },
+    {
+      "id": "itum-bahal-rajamati",
+      "topic": "Itum Bahal Rajamati legend",
+      "category": "folklore",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Not in Lalitpur scope: Rajamati is from Taha Nani, Itum Bahal, in central Kathmandu, and no source links her or the song to Patan. The Rajamati song itself (the best-known Nepal Bhasa song) could be a Newa-wide music topic in future.",
+      "entityId": null
+    },
+    {
+      "id": "jala-pyakhan",
+      "topic": "Jala Pyakhan (Harisiddhi dance-drama)",
+      "category": "jyapu-community",
+      "entityId": "harisiddhi",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO harisiddhi",
+      "flags": [],
+      "reason": "Covered within harisiddhi; parts of the ritual are restricted"
+    },
+    {
+      "id": "janko-paubha",
+      "topic": "Buddhist old-age janko iconography (Ushnishavijaya paubha)",
+      "category": "rituals",
+      "entityId": "janku-ceremony",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO janku-ceremony",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Element of Janku."
+    },
+    {
+      "id": "janku-attire",
+      "topic": "Janku attire",
+      "category": "clothing",
+      "entityId": "janku-attire",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "janku-ceremony",
+      "topic": "Janku old-age ceremonies",
+      "category": "rituals",
+      "entityId": "janku-ceremony",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jayasthiti-malla",
+      "topic": "Jayasthiti Malla",
+      "category": "history",
+      "entityId": "malla-period",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO malla-period",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered in malla-period and newar-caste-structure; could become its own entity with more sources."
+    },
+    {
+      "id": "jhankri-shamans",
+      "topic": "Jhankri shamans at Kumbheshwar",
+      "category": "spirituality",
+      "entityId": "kumbheshwar-shiva",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO kumbheshwar-shiva",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Documented only in Janai Purnima context."
+    },
+    {
+      "id": "jhyali",
+      "topic": "Jhyali cymbals",
+      "category": "instruments",
+      "entityId": "jhyali",
+      "stage": "LOCALIZED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: INTEGRATED",
+        "missing: TESTED"
+      ],
+      "reason": "Sources conflict on size and on whether the Newar jhyali matches the Damai Panche baja instrument; Newar-specific construction and use need expert confirmation."
+    },
+    {
+      "id": "juga-kwati",
+      "topic": "Jugaquati (Jugachahre soup)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022).",
+      "entityId": null
+    },
+    {
+      "id": "juju-dhau",
+      "topic": "Juju Dhau (Bhaktapur)",
+      "category": "food",
+      "entityId": "juju-dhau",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "jwajalapa-greeting",
+      "topic": "Jwajalapa greeting history",
+      "category": "language",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO nepal-bhasa-basic-vocabulary",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jyapu-agriculture",
+      "topic": "Jyapu agriculture",
+      "category": "agriculture",
+      "entityId": "jyapu-agriculture",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jyapu-attire-female",
+      "topic": "Jyapu women's full attire",
+      "category": "clothing",
+      "entityId": "jyapu-attire-female",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jyapu-attire-male",
+      "topic": "Jyapu men's attire (tapalan/suruwa)",
+      "category": "clothing",
+      "entityId": "jyapu-attire-male",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Integrated as Newa men's attire; no source describes a distinct Jyapu-only men's costume in Lalitpur, stated in entity text."
+    },
+    {
+      "id": "jyapu-community",
+      "topic": "Jyapu community",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "jyapu-culture-development-trust",
+      "topic": "Jyapu Culture Development Trust",
+      "category": "jyapu-community",
+      "entityId": "jyapu-day",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-day",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only known as organiser of Jyapu Day; founding details not found."
+    },
+    {
+      "id": "jyapu-day",
+      "topic": "Jyapu Day / Jyapu Diwas",
+      "category": "jyapu-community",
+      "entityId": "jyapu-day",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jyapu-day-costumes",
+      "topic": "Jyapu Day 'Astamatrika' costume rallies",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Festival domain; Kathmandu-based reports only.",
+      "entityId": null
+    },
+    {
+      "id": "jyapu-festival-caps",
+      "topic": "Jyapu coloured festival caps",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-community",
+      "flags": [],
+      "reason": "Single source (ECS); clothing domain may expand."
+    },
+    {
+      "id": "jyapu-folk-songs",
+      "topic": "Jyapu folk songs",
+      "category": "folklore",
+      "entityId": "newar-seasonal-folk-songs",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-seasonal-folk-songs",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "No Jyapu-specific song sources accessible (Heidelberg volume blocked); merged into general Newar seasonal songs entity"
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "topic": "Jyapu political organising since 1951",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Shared ID owned by lang domain; facts recorded in jyapu-community and jyapu-samaj-lalitpur."
+    },
+    {
+      "id": "jyapu-land-loss-rana-era",
+      "topic": "Jyapu land loss under the Ranas (Singha Durbar)",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-community",
+      "flags": [],
+      "reason": "Single community-oriented source (Indigenous Voice); mentioned as community account."
+    },
+    {
+      "id": "jyapu-livelihoods-today",
+      "topic": "Jyapu occupations and livelihoods today",
+      "category": "jyapu-community",
+      "entityId": "jyapu-livelihoods-today",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jyapu-maha-guthi",
+      "topic": "Jyapu Maha Guthi (Kathmandu)",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-community",
+      "flags": [],
+      "reason": "Founding date not found; facts (60 guthis, ~200,000 members) merged into jyapu-community and guthi-system."
+    },
+    {
+      "id": "jyapu-museum",
+      "topic": "Jyapu museum",
+      "category": "cultural-preservation",
+      "entityId": "jyapu-identity-movement",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-identity-movement",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Location and founding date not given in source"
+    },
+    {
+      "id": "jyapu-museum-fiesta",
+      "topic": "Jyapu Museum Fiesta food showcase (Patan)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Seen only in a search snippet (Nepali Times \"My City\") without a date; page not opened.",
+      "entityId": null
+    },
+    {
+      "id": "jyapu-museum-lalitpur",
+      "topic": "Jyapu Museum / Ethnic Community Museum, Lalitpur",
+      "category": "community-institutions",
+      "entityId": "jyapu-museum-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "jyapu-samaj-lalitpur",
+      "topic": "Jyapu Samaj Lalitpur",
+      "category": "community-institutions",
+      "entityId": "jyapu-samaj-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "jyapu-surnames",
+      "topic": "Jyapu surnames (Maharjan, Dangol, Awale, Suwal, etc.)",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-community",
+      "flags": [],
+      "reason": "Already listed in jyapu-community; sources conflict on groupings and meanings (e.g. Dangol as land measurers vs other glosses), so a separate entity would risk misrepresentation"
+    },
+    {
+      "id": "jyapu-women",
+      "topic": "Jyapu women's roles",
+      "category": "jyapu-community",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "The main academic study (Hiroshima University) could not be opened (bot verification); other sources mention women only in passing (thread spinning, Thecho volunteers)",
+      "entityId": null
+    },
+    {
+      "id": "kachila",
+      "topic": "Kachila",
+      "category": "food",
+      "entityId": "kachila",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kaha",
+      "topic": "Kāhā funerary trumpet",
+      "category": "instruments",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only one source found (Bernède, Oral Tradition 2016): kāhā are funerary natural trumpets reserved to men, with apprenticeship rites before an uncooked-brick form of Nāsadyaḥ. Wikipedia lists \"Kaha\" only as unidentified. No construction, players or ritual-use details sourced; Heidelberg glossaries blocked automated access.",
+      "entityId": null
+    },
+    {
+      "id": "kalimati-compost",
+      "topic": "Kalimati compost",
+      "category": "agriculture",
+      "entityId": "jyapu-agriculture",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-agriculture",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "kalli-anklets",
+      "topic": "Kalli anklets / tutibaggi",
+      "category": "clothing",
+      "entityId": "kalli-anklets",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "kartik-nach",
+      "topic": "Kartik Nach",
+      "category": "dances",
+      "entityId": "kartik-nach",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kartik-nach-devi-pyakhan",
+      "topic": "Devi Pyakhan within Kartik Nach (Patan)",
+      "category": "dances",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Mentioned only in a search snippet; source not opened.",
+      "entityId": null
+    },
+    {
+      "id": "karunamaya",
+      "topic": "Karunamaya (deity)",
+      "category": "spirituality",
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO rato-machhindranath-bunga-dyah",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Karunamaya is the Buddhist name of Bunga Dyah; a separate entity would duplicate."
+    },
+    {
+      "id": "karya-binayak",
+      "topic": "Karya Binayak temple, Bungamati",
+      "category": "heritage-sites",
+      "entityId": "bungamati",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO bungamati",
+      "flags": [],
+      "reason": "Single-source detail; folded into Bungamati."
+    },
+    {
+      "id": "kathmandu-valley",
+      "topic": "Kathmandu Valley",
+      "category": "history",
+      "entityId": "kathmandu-valley",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kathmandu-valley-preservation-trust",
+      "topic": "Kathmandu Valley Preservation Trust",
+      "category": "history",
+      "entityId": "2015-earthquake-and-recovery",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO 2015-earthquake-and-recovery",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Organisation profile (founding year etc.) not researched; role covered in earthquake entity."
+    },
+    {
+      "id": "kaynpin",
+      "topic": "Kaynpin / kẽpuī and ghau metal discs",
+      "category": "music",
+      "entityId": "dhime-baja-groups",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO dhime-baja-groups",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only brief mentions; covered within dhime baja and dapha entities."
+    },
+    {
+      "id": "kayta-puja",
+      "topic": "Kayta Puja",
+      "category": "rituals",
+      "entityId": "kayta-puja",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "kayta-puja-attire",
+      "topic": "Kayta puja loincloth / monk's robe (boys' rite attire)",
+      "category": "clothing",
+      "entityId": "jyapu-attire-male",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-attire-male",
+      "flags": [],
+      "reason": "Only brief mentions (loincloth, monk's robe, 'dressed as monks for the day'); too thin for an entity. Better covered by the rituals domain entity kayta-puja."
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "topic": "Keshav Narayan Chowk / Patan Museum",
+      "category": "heritage-sites",
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "khae-kwati",
+      "topic": "Khaeequati / Ghemoquati (bitter soup of Nepal New Year, 1 Baisakh)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022); names inconsistent within the source.",
+      "entityId": null
+    },
+    {
+      "id": "khin",
+      "topic": "Khin / Dapha khin / Lala khin",
+      "category": "instruments",
+      "entityId": "khin",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "khokana",
+      "topic": "Khokana",
+      "category": "heritage-sites",
+      "entityId": "khokana",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "khokana-fast-track",
+      "topic": "Khokana–Bungamati Fast Track dispute",
+      "category": "cultural-preservation",
+      "entityId": "khokana-fast-track",
+      "stage": "CONTENT GENERATED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Live, politically contested dispute. The entry is current to 20 December 2026 and should be checked for updates before display, especially after the three-month negotiation period."
+    },
+    {
+      "id": "khokana-mustard-oil",
+      "topic": "Khokana mustard oil pressing",
+      "category": "heritage-sites",
+      "entityId": "khokana",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO khokana",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "No sourced step-by-step process found; folded into Khokana. Step-by-step oil-pressing process needs further research."
+    },
+    {
+      "id": "khwa-swayegu",
+      "topic": "Khwa swayegu (face-viewing)",
+      "category": "rituals",
+      "entityId": "newar-wedding",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-wedding",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Part of the wedding sequence."
+    },
+    {
+      "id": "khwapa-lalitpur-yala-names",
+      "topic": "Khwapa / Yala / Yen city names",
+      "category": "folklore",
+      "entityId": "lalitpur-name-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO lalitpur-name-legend",
+      "flags": [],
+      "reason": "Too little sourced content (no Devanagari found) for a standalone entity; Yala/Yen/Khwapa names covered in lalitpur-name-legend and nepal-bhasa"
+    },
+    {
+      "id": "kija-puja",
+      "topic": "Kija Puja (Bhai Tika, Newar)",
+      "category": "festivals",
+      "entityId": "swanti-tihar",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO swanti-tihar",
+      "flags": [],
+      "reason": "Covered within swanti-tihar."
+    },
+    {
+      "id": "kija-puja-yomari",
+      "topic": "Kija Puja use of yomari among Lalitpur Jyapus",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Seen only in a search-result snippet from an unidentified page; not verified.",
+      "entityId": null
+    },
+    {
+      "id": "kirtipur",
+      "topic": "Kirtipur",
+      "category": "heritage-sites",
+      "entityId": "kirtipur",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Placed under heritage-sites as a historic town; Jyapu land change covered"
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "topic": "Krishna Janmashtami at Krishna Mandir, Patan",
+      "category": "festivals",
+      "entityId": "krishna-janmashtami-patan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "krishna-mandir",
+      "topic": "Krishna Mandir",
+      "category": "heritage-sites",
+      "entityId": "krishna-mandir",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kuber-singh",
+      "topic": "Kuber Singh Shakya, Patan repoussé master",
+      "category": "craftsmanship",
+      "entityId": "kuber-singh",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Published as single-source: the main source is the scholarly Slusser and Giambrone study. The Alsop and Charlton article confirms only that he made a beaten-copper image at a Swayambhu gompa."
+    },
+    {
+      "id": "kumari-attire",
+      "topic": "Kumari attire",
+      "category": "clothing",
+      "entityId": "kumari-attire",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Public appearance only; selection and private rites deliberately omitted."
+    },
+    {
+      "id": "kumari-jatra",
+      "topic": "Kumari Jatra (Kathmandu)",
+      "category": "festivals",
+      "entityId": "yenya-indra-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO yenya-indra-jatra",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Part of Yenya; covered inside yenya-indra-jatra (1756 origin, three chariot days, women pullers since 2012)."
+    },
+    {
+      "id": "kumari-legend",
+      "topic": "Kumari legend",
+      "category": "folklore",
+      "entityId": "kumari-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Restricted/secret rites deliberately excluded"
+    },
+    {
+      "id": "kumari-of-patan",
+      "topic": "Kumari of Patan",
+      "category": "spirituality",
+      "entityId": "kumari-of-patan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kumari-restricted-rites",
+      "topic": "Kumari secret rituals (e.g. night rituals)",
+      "category": "folklore",
+      "stage": "DISCOVERED",
+      "outcome": "RESTRICTED CULTURAL INFORMATION",
+      "reason": "Sacred/restricted material, not published per protocol",
+      "entityId": null
+    },
+    {
+      "id": "kumari-selection-ritual",
+      "topic": "Kumari selection secret ritual",
+      "category": "spirituality",
+      "entityId": "kumari-of-patan",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO kumari-of-patan",
+      "flags": [],
+      "reason": "National Geographic describes the narrowing ritual as secret; only its existence is stated."
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela",
+      "topic": "Janai Purnima / Gun Punhi at Kumbheshwar, Patan",
+      "category": "festivals",
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "topic": "Kumbheshwar Shiva and Janai Purnima",
+      "category": "spirituality",
+      "entityId": "kumbheshwar-shiva",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "topic": "Kumbheshwar Temple",
+      "category": "heritage-sites",
+      "entityId": "kumbheshwar-temple",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kumha-pyakhan",
+      "topic": "Kumha Pyakhan (Kathmandu)",
+      "category": "dances",
+      "entityId": "kumha-pyakhan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Integrated as a discontinued (since 1997–98) tradition."
+    },
+    {
+      "id": "kutakshar",
+      "topic": "Kutakshar monogram",
+      "category": "scripts",
+      "entityId": "ranjana-script",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO ranjana-script",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "kwa-baha-liturgy",
+      "topic": "Kwa Baha daily liturgy and boy chief priest (Bapacha)",
+      "category": "spirituality",
+      "entityId": "newar-buddhism",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-buddhism",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Site belongs to arch (golden-temple-hiranya-varna-mahavihar); ritual facts integrated in newar-buddhism."
+    },
+    {
+      "id": "kwati",
+      "topic": "Kwati",
+      "category": "food",
+      "entityId": "kwati",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "lakhamari",
+      "topic": "Lakhamari",
+      "category": "food",
+      "entityId": "lakhamari",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "lakhe-dance",
+      "topic": "Lakhe dance (incl. Patan Mi Pwa Lakhe)",
+      "category": "dances",
+      "entityId": "lakhe-dance",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "lakhe-legend",
+      "topic": "Lakhe legend",
+      "category": "folklore",
+      "entityId": "lakhe-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "lalitpur-city",
+      "topic": "Lalitpur city",
+      "category": "history",
+      "entityId": "lalitpur-city",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "lalitpur-indra-jatra",
+      "topic": "Lalitpur Indra Jatra revival with Lakhe",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only seen in search snippet; not verified. Festival domain.",
+      "entityId": null
+    },
+    {
+      "id": "lalitpur-metropolitan-city",
+      "topic": "Lalitpur Metropolitan City (2017 status, administration)",
+      "category": "history",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Official LMC site timed out; metropolitan date only from a travel blog in search results.",
+      "entityId": null
+    },
+    {
+      "id": "lalitpur-name-legend",
+      "topic": "Lalitpur name legend (farmer Lalit)",
+      "category": "folklore",
+      "entityId": "lalitpur-name-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "lapte-leaf-plate",
+      "topic": "Lapte leaf plate",
+      "category": "food",
+      "entityId": "lapte-leaf-plate",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "lasakus",
+      "topic": "Lasakus welcome rite",
+      "category": "rituals",
+      "entityId": "newar-wedding",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-wedding",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Part of the wedding sequence."
+    },
+    {
+      "id": "lhasa-newar-merchants",
+      "topic": "Newar merchants in Lhasa",
+      "category": "history",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Touched on in rana-period via KP 2018; deserves its own entity with more sources",
+      "entityId": null
+    },
+    {
+      "id": "licchavi-period",
+      "topic": "Licchavi period",
+      "category": "history",
+      "entityId": "licchavi-period",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "lmc-intangible-heritage-report",
+      "topic": "Lalitpur Metropolitan City 'Report on Intangible Heritage of Lalitpur'",
+      "category": "clothing",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Retried 20 Dec 2026 with WebFetch (no data after 30 s) and curl (could not connect to lalitpurmun.gov.np after 75 s); the archive.org fallback is blocked for this tool. The URL appears in search results, but the content could not be read, so nothing from it is used.",
+      "entityId": null
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "topic": "Lost-wax metal casting",
+      "category": "craftsmanship",
+      "entityId": "lost-wax-metal-casting",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "lowdin-food-ritual-society",
+      "topic": "Per Löwdin, Food, Ritual and Society among the Newars (1985)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Key academic monograph; not available online, so not consulted directly.",
+      "entityId": null
+    },
+    {
+      "id": "lubhu",
+      "topic": "Lubhu (weaving town, Mahalaxmi temple)",
+      "category": "jyapu-community",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Search results were municipal and Wikipedia mirror pages; none opened; no Jyapu-specific source found",
+      "entityId": null
+    },
+    {
+      "id": "lunswan",
+      "topic": "Lunswan head ornament",
+      "category": "clothing",
+      "entityId": "newar-jewellery",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-jewellery",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered within newar-jewellery and newar-bridal-attire."
+    },
+    {
+      "id": "macha-janko",
+      "topic": "Macha Janko",
+      "category": "rituals",
+      "entityId": "macha-janko",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "madhav-narayan-sankhu",
+      "topic": "Madhav Narayan observance and Sali Nadi fair (Sankhu)",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Overlaps Swasthani month in Sankhu; mentioned only.",
+      "entityId": null
+    },
+    {
+      "id": "magar-2023-cereal-dishes",
+      "topic": "Magar et al. 2023, Traditional cereal-based dishes of the Newari community (EUREKA: Life Sciences)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only the catalogue abstract was found; full text not accessed.",
+      "entityId": null
+    },
+    {
+      "id": "mahabouddha-temple",
+      "topic": "Mahabouddha Temple",
+      "category": "heritage-sites",
+      "entityId": "mahabouddha-temple",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "topic": "Mahakali Pyakhan",
+      "category": "dances",
+      "entityId": "mahakali-pyakhan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "maharjan",
+      "topic": "Maharjan surname/sub-group",
+      "category": "jyapu-community",
+      "entityId": "jyapu-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-community",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "malla-period",
+      "topic": "Malla period",
+      "category": "history",
+      "entityId": "malla-period",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "manga-hiti",
+      "topic": "Manga Hiti",
+      "category": "heritage-sites",
+      "entityId": "manga-hiti",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "mani-mandapa",
+      "topic": "Mani Mandapa",
+      "category": "heritage-sites",
+      "entityId": "manga-hiti",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO manga-hiti",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered within Manga Hiti and Pati entities."
+    },
+    {
+      "id": "mataya",
+      "topic": "Mataya (Patan)",
+      "category": "festivals",
+      "entityId": "mataya",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "matinaa-paaru",
+      "topic": "Matinaa Paaru (day after Yomari Punhi)",
+      "category": "festivals",
+      "entityId": "yomari-punhi",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO yomari-punhi",
+      "flags": [],
+      "reason": "Covered within yomari-punhi."
+    },
+    {
+      "id": "mayebuja",
+      "topic": "Mayebuja / Khichari on 1 Magh",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022).",
+      "entityId": null
+    },
+    {
+      "id": "mha-puja",
+      "topic": "Mha Puja",
+      "category": "festivals",
+      "entityId": "mha-puja",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "mha-puja-foods",
+      "topic": "Mha Puja food offerings (Dhalemu salad)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022); festival owned by festivals domain.",
+      "entityId": null
+    },
+    {
+      "id": "mi-pwa-lakhe",
+      "topic": "Mi Pwa Lakhe of Patan",
+      "category": "dances",
+      "entityId": "lakhe-dance",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO lakhe-dance",
+      "flags": [],
+      "reason": "Limited detail available; included as Patan regional variation and story scene."
+    },
+    {
+      "id": "mipwa-lakhey",
+      "topic": "Mipwa Lakhey of Lalitpur",
+      "category": "folklore",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only an image caption mention found; noted as regional variation in lakhe-legend",
+      "entityId": null
+    },
+    {
+      "id": "miss-jyapu",
+      "topic": "Miss Jyapu contest",
+      "category": "jyapu-community",
+      "entityId": "jyapu-day",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-day",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only one passing mention (Toffin 2014)."
+    },
+    {
+      "id": "mohani-dashain",
+      "topic": "Mohani (Newar Dashain)",
+      "category": "festivals",
+      "entityId": "mohani-dashain",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "monsoon-music-rest",
+      "topic": "Monsoon rest from instruments (Sithi Nakha–Gathamuga)",
+      "category": "music",
+      "entityId": "monsoon-music-rest",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "mridanga-bhajan-patan",
+      "topic": "Rato Machhindranath Mridanga Bhajan (Patan)",
+      "category": "music",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only a passing mention naming its chief guru (Kathmandu Post 2026) was found; no description of repertoire, history, membership or performance occasions.",
+      "entityId": null
+    },
+    {
+      "id": "mul-chowk",
+      "topic": "Mul Chowk",
+      "category": "heritage-sites",
+      "entityId": "mul-chowk",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "muluki-ain-1854",
+      "topic": "Muluki Ain 1854 and Newars",
+      "category": "history",
+      "entityId": "newar-caste-structure",
+      "stage": "CONTENT GENERATED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Caste and social hierarchy is a sensitive subject. The main detailed source is Wikipedia's Newar caste system article (supported by Gellner & Adhikari 2019 and Toffin 2014 on specific points); group rankings and terminology should be reviewed by community members and a specialist before publication."
+    },
+    {
+      "id": "mwali",
+      "topic": "Mwali / Muhali reed pipe",
+      "category": "instruments",
+      "entityId": "mwali",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Construction details sourced from the Music Museum of Nepal (Kokil Muhaali) only."
+    },
+    {
+      "id": "nag-bahal",
+      "topic": "Nag Bahal, Patan",
+      "category": "heritage-sites",
+      "entityId": "nag-bahal",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "nag-panchami",
+      "topic": "Nag Panchami",
+      "category": "festivals",
+      "entityId": "nag-panchami",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Integrated with Kathmandu Valley focus (Chitrakar door pictures, valley-lake legend); pan-Hindu elements flagged."
+    },
+    {
+      "id": "nagara",
+      "topic": "Nagara kettle drum (jwo nagara)",
+      "category": "music",
+      "entityId": "dapha-bhajan",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO dapha-bhajan",
+      "flags": [],
+      "reason": "Only listed as part of dapha ensemble; Wikipedia description refers to a Rolpa (non-Newar) context."
+    },
+    {
+      "id": "nagbahal-hiti",
+      "topic": "Nagbahal Hiti",
+      "category": "heritage-sites",
+      "entityId": "nag-bahal",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO nag-bahal",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered within nag-bahal."
+    },
+    {
+      "id": "nardevi-guthi",
+      "topic": "Nardevi Guthi (Kathmandu Jyapu festival guthi)",
+      "category": "community-institutions",
+      "entityId": "guthi-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO guthi-system",
+      "flags": [],
+      "reason": "Single source; Kathmandu-specific; mentioned as regional variation."
+    },
+    {
+      "id": "nasa-dyah",
+      "topic": "Nasa Dyah",
+      "category": "spirituality",
+      "entityId": "nasa-dyah",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "topic": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music",
+      "entityId": "nasa-dyah-music-guild",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Published as a public outline only; secret initiation details are deliberately excluded."
+    },
+    {
+      "id": "nau-baja",
+      "topic": "Navabaja / Nau baja (set of nine drums)",
+      "category": "music",
+      "entityId": "newar-music-tradition",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-music-tradition",
+      "flags": [],
+      "reason": "Only passing references in accessible sources; main study (Wegner) blocked by bot protection."
+    },
+    {
+      "id": "navadurga-dance",
+      "topic": "Navadurga dance (Thecho Navadurga, performed in Patan)",
+      "category": "dances",
+      "entityId": "navadurga-dance",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Restricted Brindaban-hut rites of the 12-year jatra not described."
+    },
+    {
+      "id": "naykhin",
+      "topic": "Naykhin drum",
+      "category": "instruments",
+      "entityId": "naykhin",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "nepal-bhasa",
+      "topic": "Nepal Bhasa",
+      "category": "language",
+      "entityId": "nepal-bhasa",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary",
+      "topic": "Everyday Nepal Bhasa vocabulary",
+      "category": "language",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "nepal-bhasa-dialects",
+      "topic": "Nepal Bhasa dialects (Yen-Yala, Khwapa, Dolakha)",
+      "category": "language",
+      "entityId": "nepal-bhasa",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO nepal-bhasa",
+      "flags": [],
+      "reason": "Covered as regionalVariations of nepal-bhasa"
+    },
+    {
+      "id": "nepal-bhasa-kinship-food-words",
+      "topic": "Nepal Bhasa kinship and food vocabulary",
+      "category": "language",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "No accessible source with verified Devanagari spellings for kinship and food terms was found; not added to avoid fabrication",
+      "entityId": null
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "topic": "Nepal Bhasa movement / revival",
+      "category": "cultural-preservation",
+      "entityId": "nepal-bhasa-revival",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "topic": "Nepal Sambat calendar",
+      "category": "language",
+      "entityId": "nepal-sambat-calendar",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "nepal-sambat-era",
+      "topic": "Nepal Sambat era",
+      "category": "history",
+      "entityId": "nepal-sambat-era",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "topic": "Nepal Sambat New Year",
+      "category": "festivals",
+      "entityId": "nepal-sambat-new-year",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "topic": "Script revival (Callijatra, Nepal Lipi Guthi, signage)",
+      "category": "scripts",
+      "entityId": "nepal-scripts-revival",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-bridal-attire",
+      "topic": "Newa bridal attire",
+      "category": "clothing",
+      "entityId": "newar-bridal-attire",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-buddhism",
+      "topic": "Newar Buddhism",
+      "category": "spirituality",
+      "entityId": "newar-buddhism",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-buffalo-dishes",
+      "topic": "Newar buffalo dishes / whole-animal cuisine",
+      "category": "food",
+      "entityId": "newar-buffalo-dishes",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-caste-structure",
+      "topic": "Newar social structure / caste",
+      "category": "history",
+      "entityId": "newar-caste-structure",
+      "stage": "CONTENT GENERATED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Caste and social hierarchy is a sensitive subject. The main detailed source is Wikipedia's Newar caste system article (supported by Gellner & Adhikari 2019 and Toffin 2014 on specific points); group rankings and terminology should be reviewed by community members and a specialist before publication."
+    },
+    {
+      "id": "newar-death-rites",
+      "topic": "Newar death rites (outline)",
+      "category": "rituals",
+      "entityId": "newar-death-rites",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-dried-fish",
+      "topic": "Kunyā (smoked fish) and sanya (dried fish)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only passing mentions.",
+      "entityId": null
+    },
+    {
+      "id": "newar-farming-tools",
+      "topic": "Newar farming tools (ku)",
+      "category": "agriculture",
+      "entityId": "jyapu-agriculture",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-agriculture",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only the ku hoe is documented in sources found; merged rather than creating a thin entity. Other tool names (e.g. from Jyapu museum) need sourcing"
+    },
+    {
+      "id": "newar-fashion-revival",
+      "topic": "Modern fashion reuse of haku patasi and Newar motifs",
+      "category": "clothing",
+      "entityId": "haku-patasi",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO haku-patasi",
+      "flags": [],
+      "reason": "Covered in haku-patasi timeline and newar-jewellery advanced note."
+    },
+    {
+      "id": "newar-handloom-weaving",
+      "topic": "Newar handloom weaving and dyeing (Chhipa/Ranjitkar)",
+      "category": "craftsmanship",
+      "entityId": "newar-handloom-weaving",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "topic": "Newar heritage preservation (KVPT, Patan Museum, post-2015)",
+      "category": "cultural-preservation",
+      "entityId": "newar-heritage-preservation",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-influence-tibetan-art",
+      "topic": "Newar contributions to Tibetan art (Beri style)",
+      "category": "arts",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Wikipedia notes Beri style adopted in Tibet in the 14th century; needs scholarly sources",
+      "entityId": null
+    },
+    {
+      "id": "newar-jewellery",
+      "topic": "Newar jewellery",
+      "category": "clothing",
+      "entityId": "newar-jewellery",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-jewellery-items",
+      "topic": "Makashi, nyapu sikha, bhimpumaa, tikmaa, pyaakhan angu, ghau, kantha, tilhari, bulaki, sinkhwa chura",
+      "category": "clothing",
+      "entityId": "newar-jewellery",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-jewellery",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Individual items described inside newar-jewellery."
+    },
+    {
+      "id": "newar-literature",
+      "topic": "Newar literature",
+      "category": "language",
+      "entityId": "newar-literature",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-manuscript-illumination",
+      "topic": "Newar manuscript illumination",
+      "category": "arts",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Only a one-line mention in Wikipedia Nepalese painting found",
+      "entityId": null
+    },
+    {
+      "id": "newar-mask-making",
+      "topic": "Newar mask making",
+      "category": "arts",
+      "entityId": "newar-mask-making",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-mourning-period",
+      "topic": "13-day mourning, dashakarma and annual shraddha as Newar-specific",
+      "category": "rituals",
+      "entityId": "newar-death-rites",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-death-rites",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only pan-Nepali or Brahmin-context sources found."
+    },
+    {
+      "id": "newar-mural-painting",
+      "topic": "Newar mural / wall painting",
+      "category": "arts",
+      "entityId": "newar-mural-painting",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-music-tradition",
+      "topic": "Newar music tradition",
+      "category": "music",
+      "entityId": "newar-music-tradition",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "topic": "Newar pagoda architecture",
+      "category": "architecture",
+      "entityId": "newar-pagoda-architecture",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-people",
+      "topic": "Newar people",
+      "category": "history",
+      "entityId": "newar-people",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "newar-postpartum-foods",
+      "topic": "Imuquati / post-delivery foods (Puwakhuna, Khichavwath quati)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source; life-cycle food topic worth future research with medical-claim caution.",
+      "entityId": null
+    },
+    {
+      "id": "newar-pottery",
+      "topic": "Newar pottery",
+      "category": "craftsmanship",
+      "entityId": "newar-pottery",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-sand-mandala",
+      "topic": "Sand mandala (Newar)",
+      "category": "arts",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Only a one-line mention in Wikipedia Newar art",
+      "entityId": null
+    },
+    {
+      "id": "newar-sculpture",
+      "topic": "Newar sculpture and bronze art",
+      "category": "arts",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Not researched this round; casting already covered by lost-wax-metal-casting",
+      "entityId": null
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "topic": "Newar seasonal folk songs",
+      "category": "folklore",
+      "entityId": "newar-seasonal-folk-songs",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-wedding",
+      "topic": "Newar wedding sequence",
+      "category": "rituals",
+      "entityId": "newar-wedding",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newar-wood-carving",
+      "topic": "Newar wood carving",
+      "category": "craftsmanship",
+      "entityId": "newar-wood-carving",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "newari-bhoj",
+      "topic": "Newar feast (bhwey / bhoj) and serving order",
+      "category": "food",
+      "entityId": "newari-bhoj",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "nhyenuma",
+      "topic": "Nhyenuma and other specific Newar death rituals (Sikayaa bwo, Pakhajaa)",
+      "category": "rituals",
+      "entityId": "newar-death-rites",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-death-rites",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only names found (Nepal Bhasa article body unreadable); timing and content not established. Death rites kept at outline level for respect."
+    },
+    {
+      "id": "nyaykan",
+      "topic": "Nyaykan",
+      "category": "clothing",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Term not found in any source consulted; may be a misspelling.",
+      "entityId": null
+    },
+    {
+      "id": "pachali-bhairav-jatra",
+      "topic": "Pachali Bhairav Jatra (Kathmandu, organised by Jyapu community)",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Mentioned only as a Mohani variation; no dedicated source opened. Candidate for a future entity.",
+      "entityId": null
+    },
+    {
+      "id": "pahan-charhe",
+      "topic": "Pahan Charhe",
+      "category": "festivals",
+      "entityId": "pahan-charhe",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "paleswo-pond",
+      "topic": "Paleswo Pond, Lagankhel",
+      "category": "cultural-preservation",
+      "entityId": "saptapatal-pond",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO saptapatal-pond",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Mentioned only as linked by footbridge to Saptapatal."
+    },
+    {
+      "id": "pancha-dan",
+      "topic": "Pancha Dan / Panjaran",
+      "category": "festivals",
+      "entityId": "pancha-dan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "pashchima",
+      "topic": "Pashchima drum",
+      "category": "instruments",
+      "entityId": "pashchima",
+      "stage": "CONTENT GENERATED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Ensemble role and legend are sourced, but the drum's physical construction and playing technique could not be verified from accessible sources (the main scholarly source, Wegner 2023, was not reachable). Needs construction details before publication with an illustration."
+    },
+    {
+      "id": "pasta-khin",
+      "topic": "Pasta khin",
+      "category": "instruments",
+      "entityId": "khin",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO khin",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "patan-durbar-square",
+      "topic": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "entityId": "patan-durbar-square",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "patan-founding-legends",
+      "topic": "Founding of Patan by King Varadeva (290 CE) / Yalamber legend",
+      "category": "history",
+      "entityId": "history-of-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO history-of-lalitpur",
+      "flags": [],
+      "reason": "Legends conflict and lack scholarly support; noted as regional variation."
+    },
+    {
+      "id": "patan-jyapu-tols",
+      "topic": "Jyapu neighbourhoods (tols) of Patan",
+      "category": "jyapu-community",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "No source found that identifies Jyapu tols of Patan",
+      "entityId": null
+    },
+    {
+      "id": "patan-rajkulo",
+      "topic": "Patan Rajkulo royal canal",
+      "category": "agriculture",
+      "entityId": "patan-rajkulo",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "pati-rest-house",
+      "topic": "Pati, mandapa and sattal rest houses",
+      "category": "architecture",
+      "entityId": "pati-rest-house",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "paubha-painting",
+      "topic": "Paubha painting",
+      "category": "arts",
+      "entityId": "paubha-painting",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "paun-kwa",
+      "topic": "Paun Kwa (hog plum sour soup)",
+      "category": "food",
+      "entityId": "paun-kwa",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "topic": "Pimbahal Pokhari",
+      "category": "heritage-sites",
+      "entityId": "pimbahal-pokhari",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "ponga",
+      "topic": "Ponga trumpet",
+      "category": "instruments",
+      "entityId": "ponga",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "prachalit-script",
+      "topic": "Prachalit script",
+      "category": "scripts",
+      "entityId": "prachalit-script",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "pradhans-of-patan",
+      "topic": "Six Pradhans of Patan / Pradhan nobles",
+      "category": "history",
+      "entityId": "history-of-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO history-of-lalitpur",
+      "flags": [],
+      "reason": "Sources are a partly unsourced Wikipedia article; mentioned cautiously in history-of-lalitpur and shah-unification."
+    },
+    {
+      "id": "pulukisi",
+      "topic": "Pulukisi (Indra's elephant dance)",
+      "category": "dances",
+      "entityId": "pulukisi",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "pulukisi-nagdesh",
+      "topic": "Pulukisi Jatra of Nagdesh (Swasthani story)",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Seen in search results only (eKantipur); not opened.",
+      "entityId": null
+    },
+    {
+      "id": "raj-kumar-shakya",
+      "topic": "Raj Kumar Shakya (repoussé artist, 1967–2021)",
+      "category": "craftsmanship",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Grandson of Kuber Singh per Slusser and Giambrone; a Nepali Times obituary exists. Could become a separate entry.",
+      "entityId": null
+    },
+    {
+      "id": "rajamati",
+      "topic": "Rajamati (early recorded Newar song)",
+      "category": "music",
+      "entityId": "newar-music-tradition",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-music-tradition",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "rajamati-song",
+      "topic": "Rajamati (song)",
+      "category": "music",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Kathmandu-origin Nepal Bhasa song; could be a Newa-wide music entry.",
+      "entityId": null
+    },
+    {
+      "id": "rajkarnikar-confectioners",
+      "topic": "Rajkarnikar (Newar confectioner clan) and Samyak Mahadan sweets",
+      "category": "community-institutions",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Wikipedia article thinly sourced; mention of 1970s sweets kept in samay-baji history only. Community/history domain could research.",
+      "entityId": null
+    },
+    {
+      "id": "rajopadhyaya-brahmans",
+      "topic": "Rajopadhyaya Brahman priests",
+      "category": "spirituality",
+      "entityId": "hindu-buddhist-syncretism",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO hindu-buddhist-syncretism",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered as head of Hindu side; standalone needs more sources."
+    },
+    {
+      "id": "rana-palaces",
+      "topic": "Rana-era neoclassical palaces",
+      "category": "architecture",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Only KP 2017 opened; claims about Newar architects/craftsmen building them were seen only in search snippets and not verified",
+      "entityId": null
+    },
+    {
+      "id": "rana-period",
+      "topic": "Rana period and the Newars",
+      "category": "history",
+      "entityId": "rana-period",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Language suppression summarised briefly; detailed account remains in nepal-bhasa-revival"
+    },
+    {
+      "id": "ranjana-script",
+      "topic": "Ranjana script",
+      "category": "scripts",
+      "entityId": "ranjana-script",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "topic": "Bunga Dyah / Rato Machhindranath as deity",
+      "category": "spirituality",
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "topic": "Rato Machhindranath (Bunga Dyah) Jatra",
+      "category": "festivals",
+      "entityId": "rato-machhindranath-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "topic": "Rato Machhindranath legend",
+      "category": "folklore",
+      "entityId": "rato-machhindranath-legend",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "topic": "Rato Machhindranath temples (Ta Bahal and Bungamati)",
+      "category": "heritage-sites",
+      "entityId": "rato-machhindranath-temple",
+      "stage": "CONTENT GENERATED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "The Patan (Ta Bahal) temple's construction date, patron and roof description rest on a single student architecture report, and travel sources disagree with it. The Bungamati facts are well sourced, but the Patan temple details need verification against Department of Archaeology, DANAM or scholarly sources before publication."
+    },
+    {
+      "id": "repousse-metalwork",
+      "topic": "Repoussé metalwork",
+      "category": "craftsmanship",
+      "entityId": "repousse-metalwork",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "rice-cultivation",
+      "topic": "Rice cultivation cycle",
+      "category": "agriculture",
+      "entityId": "rice-cultivation",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "rice-planting-rituals",
+      "topic": "Rice-planting rituals (land worship, sons-in-law invited, feeding frogs)",
+      "category": "agriculture",
+      "entityId": "rice-planting-rituals",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "The CUHK QUEST paper loaded this round."
+    },
+    {
+      "id": "ropain-jatra-boudha",
+      "topic": "Ropain Jatra of Boudha (Tamang)",
+      "category": "agriculture",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Tamang, not Newar; noted to avoid conflation",
+      "entityId": null
+    },
+    {
+      "id": "ropain-transplanting",
+      "topic": "Ropain / Sinajya / Asar 15",
+      "category": "agriculture",
+      "entityId": "ropain-transplanting",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "rudrayani-temple-khokana",
+      "topic": "Rudrayani temple, Khokana",
+      "category": "heritage-sites",
+      "entityId": "khokana",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO khokana",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Single-source; folded into Khokana."
+    },
+    {
+      "id": "sagan-ceremony",
+      "topic": "Sagan (auspicious offering of egg, fish, meat, bara, aila, dhau)",
+      "category": "rituals",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "A ritual rather than a dish; belongs to the rituals domain. Sources seen only in search results and the Dhau article.",
+      "entityId": null
+    },
+    {
+      "id": "sakhati",
+      "topic": "Sakhati (spiced jaggery water distributed in April)",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Single source (Joshi 2022).",
+      "entityId": null
+    },
+    {
+      "id": "sakimila-punhi",
+      "topic": "Sakimila Punhi (Sakimana Punhi)",
+      "category": "festivals",
+      "entityId": "sakimila-punhi",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "samay-baji",
+      "topic": "Samay Baji",
+      "category": "food",
+      "entityId": "samay-baji",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "samyak-mahadan",
+      "topic": "Samyak Mahadan (Patan)",
+      "category": "festivals",
+      "entityId": "samyak-mahadan",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sana-guthi",
+      "topic": "Sana guthi",
+      "category": "community-institutions",
+      "entityId": "guthi-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO guthi-system",
+      "flags": [],
+      "reason": "Sources opened describe its funeral role only briefly and do not clearly distinguish it from si guthi; merged as a section of guthi-system until a dedicated ethnographic source is read."
+    },
+    {
+      "id": "sanacha",
+      "topic": "Sanacha (fermented taro-stem pickle eaten at Indra Jatra)",
+      "category": "food",
+      "entityId": "samay-baji",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO samay-baji",
+      "flags": [],
+      "reason": "Single academic source; mentioned in samay-baji practices."
+    },
+    {
+      "id": "sankhadhar-sakhwa",
+      "topic": "Sankhadhar Sakhwa",
+      "category": "history",
+      "entityId": "nepal-sambat-era",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO nepal-sambat-era",
+      "flags": [],
+      "reason": "Legendary figure; historicity debated; covered within nepal-sambat-era."
+    },
+    {
+      "id": "sankhamul-ghat",
+      "topic": "Sankhamul cremation ghat, Patan",
+      "category": "heritage-sites",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Could not open a source confirming its role as a cremation ghat.",
+      "entityId": null
+    },
+    {
+      "id": "sanyakhuna",
+      "topic": "Sanyakhuna (spicy takha)",
+      "category": "food",
+      "entityId": "newar-buffalo-dishes",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-buffalo-dishes",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Mentioned as the spicy form of takha; takha already exists as an entity."
+    },
+    {
+      "id": "saptapatal-pond",
+      "topic": "Saptapatal Pond revival, Lagankhel",
+      "category": "cultural-preservation",
+      "entityId": "saptapatal-pond",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sapu-mhicha",
+      "topic": "Sapu Mhicha",
+      "category": "food",
+      "entityId": "sapu-mhicha",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "sat-gaunle-jatra",
+      "topic": "Sat Gaunle Jatra (Kirtipur)",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Single academic source (Gautam et al. 2025); mentioned in kirtipur",
+      "entityId": null
+    },
+    {
+      "id": "sayn-kayta",
+      "topic": "Sayn kaytā silk trousers",
+      "category": "clothing",
+      "entityId": "jyapu-attire-male",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO jyapu-attire-male",
+      "flags": [],
+      "reason": "Single encyclopedia source; mentioned in men's attire history."
+    },
+    {
+      "id": "sel-roti",
+      "topic": "Sel roti",
+      "category": "food",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Pan-Nepali Hindu festival bread; sources do not tie it specifically to Newar tradition.",
+      "entityId": null
+    },
+    {
+      "id": "senla",
+      "topic": "Senla (buffalo liver dish)",
+      "category": "food",
+      "entityId": "newar-buffalo-dishes",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-buffalo-dishes",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only brief, conflicting descriptions (raw ground liver vs. liver cooked with mustard oil and garlic). Merged into the overview with the conflict noted."
+    },
+    {
+      "id": "seto-machhindranath-jatra",
+      "topic": "Seto Machhindranath / Jana Baha Dyah Jatra",
+      "category": "festivals",
+      "entityId": "seto-machhindranath-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "shah-unification",
+      "topic": "Gorkha conquest 1768–69",
+      "category": "history",
+      "entityId": "shah-unification",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "shakya-community",
+      "topic": "Shakya community",
+      "category": "spirituality",
+      "entityId": "shakya-community",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "shikharakuta-chaitya",
+      "topic": "Shikharakuta chaitya type",
+      "category": "architecture",
+      "entityId": "chaitya",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO chaitya",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "si-guthi",
+      "topic": "Si guthi",
+      "category": "community-institutions",
+      "entityId": "guthi-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO guthi-system",
+      "flags": [],
+      "reason": "Only one source with concrete detail (Annapurna Express on a Kathmandu Jyapu si guthi); merged into guthi-system."
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "topic": "Siddhi Narasimha Malla",
+      "category": "history",
+      "entityId": "siddhi-narasimha-malla",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sidyah",
+      "topic": "Sidyah (deity of funeral guthis)",
+      "category": "rituals",
+      "entityId": "newar-death-rites",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-death-rites",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only a single scholarly mention; included as a fact."
+    },
+    {
+      "id": "sikali-jatra",
+      "topic": "Sikali Jatra (Khokana)",
+      "category": "festivals",
+      "entityId": "sikali-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "sinajya-mourning-custom",
+      "topic": "Sinajya mourning-delay custom (body kept on south side of house)",
+      "category": "agriculture",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Seen only in a search-result snippet from an unopened source; sources disagree; only the general 'abstain from mourning' claim from Onlinekhabar was used",
+      "entityId": null
+    },
+    {
+      "id": "sindoor-jatra-thimi",
+      "topic": "Chanesiya Jatra / Sindoor Jatra (Thimi)",
+      "category": "festivals",
+      "entityId": "bisket-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO bisket-jatra",
+      "flags": [],
+      "reason": "Covered as a regional variation of bisket-jatra."
+    },
+    {
+      "id": "sisapusa",
+      "topic": "Sisapusa (fruit/vegetable slices ending a feast)",
+      "category": "food",
+      "entityId": "newari-bhoj",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newari-bhoj",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only described as the closing course of the feast; covered there."
+    },
+    {
+      "id": "sitala-maju",
+      "topic": "Sitala Maju lament",
+      "category": "folklore",
+      "entityId": "newar-seasonal-folk-songs",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-seasonal-folk-songs",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sithi-nakha",
+      "topic": "Sithi Nakha",
+      "category": "festivals",
+      "entityId": "sithi-nakha",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sivasimha-malla",
+      "topic": "Sivasimha Malla conquest of Patan 1597",
+      "category": "history",
+      "entityId": "history-of-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO history-of-lalitpur",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "srinivasa-malla",
+      "topic": "Shrinivasa Malla",
+      "category": "history",
+      "entityId": "srinivasa-malla",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "stone-carving",
+      "topic": "Stone carving",
+      "category": "craftsmanship",
+      "entityId": "stone-carving",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "stone-cutters-row",
+      "topic": "Stone Cutters' Row, Lalitpur",
+      "category": "craftsmanship",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Atlas Obscura page returned 403; not used.",
+      "entityId": null
+    },
+    {
+      "id": "sukul-weaving",
+      "topic": "Sukul straw mats of Siddhipur",
+      "category": "craftsmanship",
+      "stage": "DISCOVERED",
+      "outcome": "EXCLUDED WITH DOCUMENTED REASON",
+      "reason": "Mat weaving, not clothing; suggest arts/crafts domain.",
+      "entityId": null
+    },
+    {
+      "id": "sumangala-vihara",
+      "topic": "Sumangala Vihara, Patan (Theravada monastery)",
+      "category": "heritage-sites",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Patan Theravada monastery with an ordination sima; only one academic mention found this round.",
+      "entityId": null
+    },
+    {
+      "id": "sunakothi",
+      "topic": "Sunakothi",
+      "category": "jyapu-community",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only mentioned as sharing Thecho's twelve-year jatra; no dedicated source found that describes the settlement",
+      "entityId": null
+    },
+    {
+      "id": "sundari-chowk",
+      "topic": "Sundari Chowk and Tusha Hiti",
+      "category": "heritage-sites",
+      "entityId": "sundari-chowk",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sundari-chowk-restoration",
+      "topic": "Sundari Chowk restoration",
+      "category": "cultural-preservation",
+      "entityId": "newar-heritage-preservation",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-heritage-preservation",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "sundhara-patan",
+      "topic": "Sundhara (Nuga Hiti), Patan",
+      "category": "architecture",
+      "entityId": "hiti-water-system",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO hiti-water-system",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "swan-puka",
+      "topic": "Swan Puka",
+      "category": "food",
+      "entityId": "swan-puka",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "swanti-tihar",
+      "topic": "Swanti (Newar Tihar)",
+      "category": "festivals",
+      "entityId": "swanti-tihar",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre",
+      "topic": "Swasthani / Shree Panchami / Sila Chahre",
+      "category": "festivals",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": "Integrated as one entity on the three observances of the Nepal Sambat month of Sila; each could later be split into its own entity."
+    },
+    {
+      "id": "ta",
+      "topic": "Ta / Tah cymbals",
+      "category": "instruments",
+      "entityId": "ta",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "takha",
+      "topic": "Takha",
+      "category": "food",
+      "entityId": "takha",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "taleju",
+      "topic": "Taleju (public aspects)",
+      "category": "spirituality",
+      "entityId": "taleju",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Only publicly documented aspects are included. Taleju's image and tantric worship are restricted, so their details are deliberately left out."
+    },
+    {
+      "id": "taleju-temple-patan",
+      "topic": "Taleju temples of Patan palace",
+      "category": "heritage-sites",
+      "entityId": "mul-chowk",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO mul-chowk",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Dates conflict (1640/1667/1671); covered in Mul Chowk and Patan Durbar Square."
+    },
+    {
+      "id": "tantric-diksha",
+      "topic": "Tantric initiation (diksha / achaluyegu / acharya abhisheka)",
+      "category": "spirituality",
+      "entityId": "agam-dyah",
+      "stage": "CONTENT GENERATED",
+      "outcome": "RESTRICTED CULTURAL INFORMATION",
+      "flags": [
+        "missing: MULTIMEDIA GENERATED",
+        "missing: LOCALIZED",
+        "missing: INTEGRATED",
+        "missing: TESTED",
+        "requires translation review"
+      ],
+      "reason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review."
+    },
+    {
+      "id": "tayo-necklace",
+      "topic": "Tayo necklace",
+      "category": "clothing",
+      "entityId": "tayo-necklace",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "tej-narasimha-malla",
+      "topic": "Tej Narasimha Malla, last king of Patan",
+      "category": "history",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only mentioned in partly unsourced Wikipedia article.",
+      "entityId": null
+    },
+    {
+      "id": "thaybhu",
+      "topic": "Thaybhu ritual plate",
+      "category": "rituals",
+      "entityId": "macha-janko",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO macha-janko",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Documented only as an element of Macha Janko, Bahra and wedding rites."
+    },
+    {
+      "id": "thecho-jatra",
+      "topic": "Thecho Jatra guthi feast (Punhi Guthi)",
+      "category": "festivals",
+      "stage": "DISCOVERED",
+      "outcome": "REQUIRES CULTURAL REVIEW",
+      "reason": "Mentioned in Kathmandu Post takha article; festival not researched by food domain and its locality was not stated in the source.",
+      "entityId": null
+    },
+    {
+      "id": "thecho-mataya",
+      "topic": "Thecho Mataya",
+      "category": "festivals",
+      "entityId": "mataya",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO mataya",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Noted as regional variation in mataya; single photo-feature source (Ekantipur) not added to sources list."
+    },
+    {
+      "id": "thecho-navadurga-jatra",
+      "topic": "Thecho Navadurga twelve-year jatra",
+      "category": "jyapu-community",
+      "entityId": "thecho-village",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO thecho-village",
+      "flags": [],
+      "reason": "Covered within thecho-village; tantric rites restricted to guthi members not described"
+    },
+    {
+      "id": "thecho-village",
+      "topic": "Thecho village",
+      "category": "jyapu-community",
+      "entityId": "thecho-village",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "theravada-revival",
+      "topic": "Theravada revival among Newars",
+      "category": "spirituality",
+      "entityId": "theravada-revival",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "thwon",
+      "topic": "Thwon",
+      "category": "food",
+      "entityId": "thwon",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "thyasaphu",
+      "topic": "Thyasaphu court diaries",
+      "category": "language",
+      "entityId": "newar-literature",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-literature",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "tiki-jhya-window",
+      "topic": "Tiki jhya and Newar windows",
+      "category": "architecture",
+      "entityId": "tiki-jhya-window",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    },
+    {
+      "id": "tisa-ornaments",
+      "topic": "Tisa ornaments",
+      "category": "clothing",
+      "stage": "DISCOVERED",
+      "outcome": "INSUFFICIENT EVIDENCE",
+      "reason": "Only a blog post title mentions 'Tisha (तिसा)' without any description; no reliable description found.",
+      "entityId": null
+    },
+    {
+      "id": "tuki",
+      "topic": "Tuki ear studs",
+      "category": "clothing",
+      "entityId": "newar-jewellery",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-jewellery",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Covered within newar-jewellery and janku-attire."
+    },
+    {
+      "id": "udaaya-museum",
+      "topic": "Udaaya Museum, Asan",
+      "category": "cultural-preservation",
+      "stage": "DISCOVERED",
+      "outcome": "DISCOVERED (NOT YET RESEARCHED)",
+      "reason": "Mentioned as holding Kumha Pyakhan costume; not researched.",
+      "entityId": null
+    },
+    {
+      "id": "uku-bahal",
+      "topic": "Uku Bahal (Rudravarna Mahavihar)",
+      "category": "heritage-sites",
+      "entityId": "uku-bahal",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "vajracharya-priests",
+      "topic": "Vajracharya priests",
+      "category": "spirituality",
+      "entityId": "vajracharya-priests",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "vajrayana",
+      "topic": "Vajrayana",
+      "category": "spirituality",
+      "entityId": "newar-buddhism",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-buddhism",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Newar Buddhism is the Vajrayana form relevant to this kiosk; general Vajrayana is out of scope."
+    },
+    {
+      "id": "vishwanath-temple-patan",
+      "topic": "Vishwanath Temple, Patan",
+      "category": "heritage-sites",
+      "entityId": "patan-durbar-square",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO patan-durbar-square",
+      "flags": [],
+      "reason": "Only one source opened."
+    },
+    {
+      "id": "women-in-newar-music",
+      "topic": "Women entering Newar instrumental music",
+      "category": "music",
+      "entityId": "newar-music-tradition",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-music-tradition",
+      "flags": [],
+      "reason": "Integrated across dhime, dha, gunla-bajan and guild entities."
+    },
+    {
+      "id": "yaaka-khin",
+      "topic": "Yaaka khin",
+      "category": "instruments",
+      "entityId": "khin",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO khin",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "yakah-misaya-bhujya",
+      "topic": "Yakah Misaya Bhujya (women's chariot-pulling day)",
+      "category": "festivals",
+      "entityId": "rato-machhindranath-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO rato-machhindranath-jatra",
+      "flags": [],
+      "reason": "Covered within rato-machhindranath-jatra."
+    },
+    {
+      "id": "yaksha-malla",
+      "topic": "Yaksha Malla and the 1482 division",
+      "category": "history",
+      "entityId": "malla-period",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO malla-period",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "topic": "Yenya / Indra Jatra",
+      "category": "festivals",
+      "entityId": "yenya-indra-jatra",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "yetakha-baha-torana",
+      "topic": "Yetakha Baha torana (Kathmandu)",
+      "category": "craftsmanship",
+      "entityId": "newar-wood-carving",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO newar-wood-carving",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": "Kathmandu object used as dated evidence for woodcarving."
+    },
+    {
+      "id": "yoganarendra-malla",
+      "topic": "Yoganarendra Malla",
+      "category": "history",
+      "entityId": "history-of-lalitpur",
+      "stage": "PUBLICATION READY",
+      "outcome": "MERGED INTO history-of-lalitpur",
+      "flags": [],
+      "reason": "Only pillar date (1693) and reign span found in sources opened; merged into history-of-lalitpur and earthquake entity."
+    },
+    {
+      "id": "yomari",
+      "topic": "Yomari",
+      "category": "food",
+      "entityId": "yomari",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [
+        "missing: LOCALIZED",
+        "requires translation review"
+      ],
+      "reason": null
+    },
+    {
+      "id": "yomari-punhi",
+      "topic": "Yomari Punhi",
+      "category": "festivals",
+      "entityId": "yomari-punhi",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
+      "reason": null
+    }
+  ]
+}

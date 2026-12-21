@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-2",
+ "hash": "9a398b297db2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7914,
+ "text": "In 1854 a new law code placed all Newars in a single caste category. Some Newar families served the rulers as officials, but Newars were not allowed to join the army until 1951.",
+ "seconds": 15.425,
+ "charsPerSec": 11.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

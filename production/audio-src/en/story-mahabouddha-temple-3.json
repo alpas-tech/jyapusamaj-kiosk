@@ -1,0 +1,18 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "9f4015a9eeea",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7326,
+ "text": "His son Jivaraja turned the shrine into a tall tower modelled on the great temple at Bodh Gaya, covered with bricks showing the Buddha.",
+ "seconds": 9.375,
+ "charsPerSec": 14.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

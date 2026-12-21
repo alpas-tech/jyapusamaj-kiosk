@@ -1,0 +1,79 @@
+{
+  "id": "malla-period",
+  "category": "history",
+  "subcategory": "historical-periods",
+  "title": { "en": "The Malla Period", "ne": null, "new": null },
+  "altNames": ["Malla dynasty", "Malla era", "Mallas of Nepal"],
+  "nepalBhasa": [],
+  "summary": "The Malla kings ruled the Kathmandu Valley from about 1200 until 1769. After 1482 the valley split into the rival kingdoms of Kathmandu, Lalitpur (Patan) and Bhaktapur, whose competition produced the palace squares, temples and festivals that define Newar culture.",
+  "description": "The Malla period began with Arimalla (reigned 1200–1216), the first ruler to take the name malla, meaning 'wrestler' in Sanskrit. Under the early Mallas, trade and coinage revived and the towns that became Kathmandu, Patan and Bhaktapur grew steadily. Jayasthiti Malla (ruled the whole valley 1382–1395) is credited with the first comprehensive codification of law in Nepal, including the caste order. The dynasty peaked under Yaksha Malla (c. 1428–1482); after his death the valley was divided among his heirs into three kingdoms: Bhaktapur (Khwopa), Kantipur or Kathmandu (Yen) and Lalitpur (Yala). The three royal houses were related and intermarried, yet they fought constantly over small territories and ritual precedence. Kings, as protectors of dharma, built many of the valley's temples; the palace complexes of the three Durbar Squares took much of their present form; and guthi endowments preserved art, architecture and religious literature. Newar became a literary language by the 14th century and the main language of the valley's towns, while Maithili became popular at court in the 17th century. The Mallas adopted the goddess Taleju as their protective deity. The period ended with the conquest of the valley by Prithvi Narayan Shah of Gorkha in 1768–69.",
+  "history": "In Patan, notable Malla kings included Siddhi Narasimha Malla (1619–1661), Shrinivasa Malla (1661–1685) and Yoganarendra Malla (1685–1705). In the 18th century, noble families increasingly controlled the Patan throne. The last Malla stronghold, Bhaktapur, fell in November 1769.",
+  "culturalSignificance": "Most of the valley's famous monuments, including Patan Durbar Square and Krishna Mandir, date from the Malla period, as do many festivals and dance-dramas still performed today.",
+  "religiousSignificance": "Malla kings patronised both Hindu and Buddhist institutions. Buddhism remained especially strong in Patan.",
+  "socialSignificance": "Newar society took its present caste-based shape under the Mallas. Historian David Gellner notes that many 'reforms' attributed to Jayasthiti Malla were described in later chronicles and may reflect late Malla practice.",
+  "traditions": ["Taleju worship", "Indra Jatra", "Matsyendranath (Rato Machhindranath) festivals", "Newar dance-dramas such as Kartik Nach"],
+  "geography": ["Kathmandu (Kantipur, Yen)", "Lalitpur (Patan, Yala)", "Bhaktapur (Bhadgaon, Khwopa)"],
+  "period": "c. 1200–1769 CE",
+  "communities": ["Newar"],
+  "regionalVariations": [
+    { "place": "Kathmandu, Lalitpur, Bhaktapur", "note": "Each kingdom had its own territory: Bhaktapur reached east to the Dudh Kosi, Kathmandu north and west to Nuwakot, and Patan south to Makwanpur." }
+  ],
+  "practices": ["Royal temple building", "Guthi endowments", "Court patronage of drama and music"],
+  "process": null,
+  "symbolism": ["Taleju as protective goddess of the Malla kings"],
+  "events": ["Arimalla's reign begins 1200", "Jayasthiti Malla rules 1382–1395", "Division of the valley 1482", "Gorkha conquest 1768–69"],
+  "facts": [
+    "Arimalla (1200–1216) was the first ruler to use the name malla, meaning 'wrestler'.",
+    "After Yaksha Malla's death in 1482, the valley split into three kingdoms.",
+    "Jayasthiti Malla is credited with the first comprehensive codification of law in Nepal.",
+    "Newar was a literary language by the 14th century."
+  ],
+  "audiences": {
+    "child": "The Malla kings ruled three cities: Kathmandu, Patan and Bhaktapur. They tried to outdo each other by building the most beautiful palaces and temples.",
+    "tourist": "Almost everything you see in Patan Durbar Square was built by the Malla kings of Lalitpur in the 16th to 18th centuries.",
+    "advanced": "Gellner argues that Jayasthiti Malla's role as lawgiver is partly emblematic, with later vamsavalis projecting late Malla arrangements back onto him; caste itself is attested from the Licchavi period."
+  },
+  "timeline": [
+    { "date": "1200 CE", "sortYear": 1200, "label": "Arimalla becomes the first Malla king", "sources": ["src-hist-022", "src-hist-039"] },
+    { "date": "1382–1395 CE", "sortYear": 1382, "label": "Jayasthiti Malla rules the whole valley and codifies laws", "sources": ["src-hist-022", "src-hist-039"] },
+    { "date": "1482 CE", "sortYear": 1482, "label": "Valley divided into the kingdoms of Bhaktapur, Kathmandu and Lalitpur", "sources": ["src-hist-022", "src-hist-040"] },
+    { "date": "25 November 1769", "sortYear": 1769.9, "label": "Fall of Bhaktapur ends the Malla dynasty", "sources": ["src-hist-022"] }
+  ],
+  "related": [
+    { "id": "licchavi-period", "relation": "followed" },
+    { "id": "history-of-lalitpur", "relation": "includes" },
+    { "id": "siddhi-narasimha-malla", "relation": "king of the period" },
+    { "id": "srinivasa-malla", "relation": "king of the period" },
+    { "id": "shah-unification", "relation": "ended by" },
+    { "id": "newar-caste-structure", "relation": "shaped" },
+    { "id": "patan-durbar-square", "relation": "built during" },
+    { "id": "nepal-sambat-era", "relation": "official calendar of" }
+  ],
+  "sources": ["src-hist-022", "src-hist-039", "src-hist-040", "src-hist-034", "src-hist-001", "src-hist-045"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "palace",
+    "palette": ["#8b2e16", "#c9a227", "#5a3a22", "#efe3c8"],
+    "features": ["Three palace squares side by side", "Multi-tiered pagoda temples", "Carved wooden windows", "Royal pillar statue"],
+    "caption": "Artistic reconstruction of a Malla-period palace square"
+  },
+  "story": {
+    "title": "Three kingdoms in one valley",
+    "scenes": [
+      { "heading": "The first Malla", "narration": "Around the year 1200, King Arimalla became the first ruler to use the name malla, which means wrestler in Sanskrit. Trade revived and the valley's towns grew.", "visual": "timeline" },
+      { "heading": "The lawgiver", "narration": "Jayasthiti Malla, who ruled the whole valley from 1382 to 1395, is remembered for writing down laws, including rules for the caste order.", "visual": "manuscript" },
+      { "heading": "A kingdom divided", "narration": "When King Yaksha Malla died in 1482, the valley was split between his heirs. Kathmandu, Patan and Bhaktapur became three rival kingdoms.", "visual": "map" },
+      { "heading": "Rivals in beauty", "narration": "The related royal families competed with temples and palaces as much as with armies. Their Durbar Squares took shape, and guthis kept art and religious texts alive.", "visual": "pagoda-temple" },
+      { "heading": "The end of an era", "narration": "In 1768 and 1769, Prithvi Narayan Shah of Gorkha conquered the three cities, ending more than five centuries of Malla rule.", "visual": "palace" }
+    ]
+  },
+  "quiz": [
+    { "q": "What does the word 'malla' mean in Sanskrit?", "options": ["King", "Wrestler", "Farmer", "Priest"], "answer": 1, "explain": "Malla means wrestler." },
+    { "q": "Into how many kingdoms was the valley divided after 1482?", "options": ["Two", "Three", "Four", "Seven"], "answer": 1, "explain": "It split into Kathmandu, Lalitpur and Bhaktapur." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

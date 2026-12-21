@@ -1,0 +1,337 @@
+[
+  {
+    "entityId": "krishna-mandir",
+    "topic": "Construction date",
+    "variants": [
+      {
+        "place": "Most sources",
+        "practice": "1637 CE",
+        "sources": [
+          "src-arch-002",
+          "src-arch-003",
+          "src-arch-004"
+        ]
+      },
+      {
+        "place": "Wikipedia (Patan Durbar Square article)",
+        "practice": "1667 CE",
+        "sources": [
+          "src-arch-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "golden-temple-hiranya-varna-mahavihar",
+    "topic": "Founding date and founder",
+    "variants": [
+      {
+        "place": "Rubin Museum",
+        "practice": "Mid-11th century, Bhaskara Deva (r. 1045–1048)",
+        "sources": [
+          "src-arch-007"
+        ]
+      },
+      {
+        "place": "Kathmandu Post / Wikipedia",
+        "practice": "12th century, King Bhaskar Varman",
+        "sources": [
+          "src-arch-006",
+          "src-arch-005"
+        ]
+      },
+      {
+        "place": "Wikipedia infobox",
+        "practice": "1409",
+        "sources": [
+          "src-arch-005"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "mahabouddha-temple",
+    "topic": "Construction dates",
+    "variants": [
+      {
+        "place": "Wikipedia",
+        "practice": "1585",
+        "sources": [
+          "src-arch-008"
+        ]
+      },
+      {
+        "place": "Tricycle",
+        "practice": "16th century founding, consecrated early 17th century",
+        "sources": [
+          "src-arch-009"
+        ]
+      },
+      {
+        "place": "Mandalas Life",
+        "practice": "Begun late 16th c., completed 17th c. under Siddhi Narasimha Malla",
+        "sources": [
+          "src-arch-010"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumbheshwar-temple",
+    "topic": "Builder of the five storeys",
+    "variants": [
+      {
+        "place": "Wikipedia (temple), Spotlight Nepal",
+        "practice": "Built by Jayasthiti Malla c. 1392",
+        "sources": [
+          "src-arch-011",
+          "src-arch-013"
+        ]
+      },
+      {
+        "place": "Wikipedia (complex)",
+        "practice": "Two storeys by Jayasthiti Malla; three added by Srinivasa Malla in 17th c.",
+        "sources": [
+          "src-arch-012"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumbheshwar-temple",
+    "topic": "Five-storey temples in the Valley",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Kumbheshwar",
+        "sources": [
+          "src-arch-011"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Nyatapola",
+        "sources": [
+          "src-arch-011"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "sundari-chowk",
+    "topic": "Date of Tusha Hiti / Sundari Chowk",
+    "variants": [
+      {
+        "place": "KVPT",
+        "practice": "1647",
+        "sources": [
+          "src-arch-023"
+        ]
+      },
+      {
+        "place": "Nepali Times",
+        "practice": "1642",
+        "sources": [
+          "src-arch-024"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "sundari-chowk",
+    "topic": "Function of Tusha Hiti",
+    "variants": [
+      {
+        "place": "Common/tour-guide account",
+        "practice": "Royal bath",
+        "sources": [
+          "src-arch-025"
+        ]
+      },
+      {
+        "place": "Nepali Times",
+        "practice": "Bathing considered implausible in a shrine crowded with deities",
+        "sources": [
+          "src-arch-024"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "mul-chowk",
+    "topic": "Founding sequence",
+    "variants": [
+      {
+        "place": "KVPT",
+        "practice": "Established 1666 by Srinivasa Malla",
+        "sources": [
+          "src-arch-028"
+        ]
+      },
+      {
+        "place": "Patan Durbar Square (Wikipedia)",
+        "practice": "Taleju temple built 1640, rebuilt 1667 after fire",
+        "sources": [
+          "src-arch-001"
+        ]
+      },
+      {
+        "place": "KVPT Taleju",
+        "practice": "Taleju consecrated 1671",
+        "sources": [
+          "src-arch-030"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "pimbahal-pokhari",
+    "topic": "Date of stupa damage by Bengal sultan",
+    "variants": [
+      {
+        "place": "Wikipedia",
+        "practice": "1357",
+        "sources": [
+          "src-arch-053"
+        ]
+      },
+      {
+        "place": "Mandalas Life",
+        "practice": "1349",
+        "sources": [
+          "src-arch-055"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "rato-machhindranath-temple",
+    "topic": "Two homes of the deity",
+    "variants": [
+      {
+        "place": "Patan (Ta Bahal)",
+        "practice": "Tiered temple in the Ta Bahal courtyard",
+        "sources": [
+          "src-arch-017"
+        ]
+      },
+      {
+        "place": "Bungamati",
+        "practice": "16th-century shikhara in the village square",
+        "sources": [
+          "src-arch-016",
+          "src-arch-014"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "lost-wax-metal-casting",
+    "topic": "Casting methods compared",
+    "variants": [
+      {
+        "place": "Patan (Newar)",
+        "practice": "Beeswax-resin wax, ~90% copper/10% zinc, moulds kept for replicas",
+        "sources": [
+          "src-arch-036"
+        ]
+      },
+      {
+        "place": "Dhamrai, Bangladesh",
+        "practice": "Beeswax with paraffin, ~70% copper, no moulds kept",
+        "sources": [
+          "src-arch-036"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "tiki-jhya-window",
+    "topic": "Famous windows by city",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Lunjhya (golden window), Patan Durbar",
+        "sources": [
+          "src-arch-034"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Desay Madu Jhya",
+        "sources": [
+          "src-arch-034"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Mhaykha Jhya (peacock window)",
+        "sources": [
+          "src-arch-034"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-pottery",
+    "topic": "Caste name of potters",
+    "variants": [
+      {
+        "place": "Thimi (Nepali Times)",
+        "practice": "Newar Prajapati",
+        "sources": [
+          "src-arch-047"
+        ]
+      },
+      {
+        "place": "Bhaktapur (Kathmandu Post)",
+        "practice": "Prajapati community",
+        "sources": [
+          "src-arch-048"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "paubha-painting",
+    "topic": "Paubha vs thangka",
+    "variants": [
+      {
+        "place": "Kathmandu Valley",
+        "practice": "Paubha: Hindu and Buddhist, painted by Chitrakar",
+        "sources": [
+          "src-arch-043",
+          "src-arch-044"
+        ]
+      },
+      {
+        "place": "Tibet",
+        "practice": "Thangka: purely Buddhist, traditionally painted by monks",
+        "sources": [
+          "src-arch-044"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "hiti-water-system",
+    "topic": "Oldest spout",
+    "variants": [
+      {
+        "place": "Hadigaon, Kathmandu",
+        "practice": "First known hiti c. 550 CE",
+        "sources": [
+          "src-arch-020"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Manga Hiti 570 CE, oldest working on record",
+        "sources": [
+          "src-arch-020",
+          "src-arch-021"
+        ]
+      }
+    ]
+  }
+]

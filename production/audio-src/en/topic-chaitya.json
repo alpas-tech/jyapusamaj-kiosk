@@ -1,0 +1,18 @@
+{
+ "id": "topic-chaitya",
+ "hash": "8d2939153233",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7516,
+ "text": "Chaitya: Votive Stupas. Chaityas are small stone or brick Buddhist monuments, usually 1. 5–2 m high, built as memorials and objects of worship. Patan has more than 500 of them, including over a hundred from the Licchavi period. Patan craftsmen invented new designs that neighbouring cities copied. Chaityas record about 1,500 years of Newar Buddhist art and are found throughout Patan's neighbourhoods.",
+ "seconds": 27.525,
+ "charsPerSec": 14.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

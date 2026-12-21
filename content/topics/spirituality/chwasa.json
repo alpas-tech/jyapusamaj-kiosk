@@ -1,0 +1,121 @@
+{
+  "id": "chwasa",
+  "category": "spirituality",
+  "subcategory": "sacred site (crossroads)",
+  "title": {
+    "en": "Chwasa (Crossroads Offering Place)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Chhwasha",
+    "Chwasa Ajima"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "chhwasha",
+      "meaning": "hole or stone at a crossroads where ritually impure items are deposited"
+    },
+    {
+      "term": null,
+      "romanized": "chhwasha ajima",
+      "meaning": "goddess believed to dwell in the chwasa"
+    }
+  ],
+  "summary": "A chwasa is a stone or hole at a crossroads in old Newar towns where items such as a newborn’s placenta or a deceased person’s clothes are deposited. It is regarded as the seat of the goddess Chhwasha Ajima.",
+  "description": "Walking through old Newar neighbourhoods, visitors may notice flat stones at crossroads that look like random rocks receiving offerings. These are chwasa (chhwasha). According to Republica, the Nepal Bhasa Academy dictionary defines the word both as a place for disposing of the placenta and the deceased’s cloth, and as a hole at a crossroads. Items deposited include a newborn’s placenta and pieces of cloth from a recently deceased person, and offerings are also made there at births, deaths, marriages and feasts. The goddess living there is called Chhwasha Ajima; scholar Satya Mohan Joshi described her as an abstract concept without a specific image. Members of the Kusle community traditionally cleared the deposited items and, by doing so, kept track of births, deaths and marriages in the town, which is why Republica called the chwasa the “Newar census hole”. Lukhusi in Patan is cited as a notable example.",
+  "history": null,
+  "culturalSignificance": "Shows how Newar towns built ritual management of life events into their street plan.",
+  "religiousSignificance": "Seat of Chhwasha Ajima; a place to dispose of ritually impure items connected with birth and death.",
+  "socialSignificance": "The Kusle community’s role at the chwasa gave them informal knowledge of births, deaths and marriages.",
+  "traditions": [],
+  "geography": [
+    "Lalitpur (Lukhusi)",
+    "Kathmandu (Nachhe Galli, New Road)"
+  ],
+  "period": null,
+  "communities": [
+    "Newar households",
+    "Kusle (Jogi) community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Depositing placenta after birth",
+    "Depositing cloth of the deceased",
+    "Offerings at life events"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Republica called the chwasa the “Newar census hole”.",
+    "The goddess of the chwasa has no specific image.",
+    "Lukhusi in Patan has a notable chwasa."
+  ],
+  "audiences": {
+    "child": "At some street corners in old Patan there are special stones where families leave certain things after a baby is born or someone dies. People believe a goddess looks after these places.",
+    "tourist": "Look for flat stones at crossroads with traces of offerings in old Patan; please do not step on them or disturb them.",
+    "advanced": "Documented here from a single news source citing the Nepal Bhasa Academy dictionary and Satya Mohan Joshi; further ethnographic confirmation is desirable."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "goddess is a form of Ajima"
+    },
+    {
+      "id": "newar-death-rites",
+      "relation": "used after a death"
+    },
+    {
+      "id": "macha-janko",
+      "relation": "birth-related offerings"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "example at Lukhusi"
+    }
+  ],
+  "sources": [
+    "src-rit-019"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#6B6B6B",
+      "#C8102E",
+      "#F2A900",
+      "#8B6F47"
+    ],
+    "features": [
+      "flat stone set in the ground at a crossroads",
+      "traces of red powder and offerings",
+      "old brick houses around the junction"
+    ],
+    "caption": "Artistic reconstruction of a chwasa stone at a Patan crossroads"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Where are chwasa usually found?",
+      "options": [
+        "At crossroads",
+        "On rooftops",
+        "Inside temples",
+        "On mountain tops"
+      ],
+      "answer": 0,
+      "explain": "Chwasa are at crossroads in old towns."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

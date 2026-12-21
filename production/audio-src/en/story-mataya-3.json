@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-3",
+ "hash": "69f167b60480",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7323,
+ "text": "All day, people go from courtyard to courtyard and leave lamps, rice and coins at each small chaitya. Many walk barefoot and fast. A priest invites the Buddha to be present at every stop.",
+ "seconds": 12.4,
+ "charsPerSec": 15.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

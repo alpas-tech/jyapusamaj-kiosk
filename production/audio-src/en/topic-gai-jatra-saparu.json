@@ -1,0 +1,18 @@
+{
+ "id": "topic-gai-jatra-saparu",
+ "hash": "9c1264c53117",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7652,
+ "text": "Gai Jatra. A Newar festival held the day after the full moon of Gunla in which families who lost someone during the year join a cow procession through the city, known for its costumes, humour and satire. Gai Jatra lets a community share grief openly and is also a carnival that makes fun of the powerful.",
+ "seconds": 20.1,
+ "charsPerSec": 15.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

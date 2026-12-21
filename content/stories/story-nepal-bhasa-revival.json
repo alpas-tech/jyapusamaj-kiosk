@@ -1,0 +1,60 @@
+{
+  "id": "story-nepal-bhasa-revival",
+  "entityId": "nepal-bhasa-revival",
+  "title": "A language that refused to be silenced",
+  "category": "cultural-preservation",
+  "status": "published",
+  "palette": [
+    "#7f0000",
+    "#f5deb3",
+    "#000000",
+    "#cd853f"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A ban",
+      "narration": "At the start of the twentieth century, the Rana rulers banned Nepal Bhasa from courts and government papers. Families kept speaking it at home, but writing it in public became risky.",
+      "spoken": "At the start of the twentieth century, the Rana rulers banned Nepal Bhasa from courts and government papers. Families kept speaking it at home, but writing it in public became risky.",
+      "visual": "manuscript",
+      "audioId": "story-nepal-bhasa-revival-1",
+      "hash": "011d591fd864"
+    },
+    {
+      "n": 2,
+      "heading": "The printing press",
+      "narration": "In 1909, Nisthananda Bajracharya printed the first Nepal Bhasa book with movable type. He and three other writers are remembered as the Four Pillars of Nepal Bhasa.",
+      "spoken": "In 1909, Nisthananda Bajracharya printed the first Nepal Bhasa book with movable type. He and three other writers are remembered as the Four Pillars of Nepal Bhasa.",
+      "visual": "script",
+      "audioId": "story-nepal-bhasa-revival-2",
+      "hash": "5d55f22b4a9b"
+    },
+    {
+      "n": 3,
+      "heading": "Prison and exile",
+      "narration": "In 1940 the regime jailed writers such as Chittadhar Hridaya, who composed a great poem on the life of the Buddha in prison. In 1944, eight Buddhist monks were expelled for writing in the language.",
+      "spoken": "In 1940 the regime jailed writers such as Chittadhar Hridaya, who composed a great poem on the life of the Buddha in prison. In 1944, eight Buddhist monks were expelled for writing in the language.",
+      "visual": "storyteller",
+      "audioId": "story-nepal-bhasa-revival-3",
+      "hash": "ab6fca545e6a"
+    },
+    {
+      "n": 4,
+      "heading": "Radio silence",
+      "narration": "In 1965 the language was banned from Radio Nepal, and people protested in the streets. Activists kept publishing magazines and songs.",
+      "spoken": "In 1965 the language was banned from Radio Nepal, and people protested in the streets. Activists kept publishing magazines and songs.",
+      "visual": "community-gathering",
+      "audioId": "story-nepal-bhasa-revival-4",
+      "hash": "79db7d3cf085"
+    },
+    {
+      "n": 5,
+      "heading": "Official again",
+      "narration": "After democracy returned in 1990, the first Nepal Bhasa school opened. In 2024 the language became an official language of Bagmati Province.",
+      "spoken": "After democracy returned in 1990, the first Nepal Bhasa school opened. In 2024 the language became an official language of Bagmati Province.",
+      "visual": "timeline",
+      "audioId": "story-nepal-bhasa-revival-5",
+      "hash": "58ded08425f8"
+    }
+  ]
+}

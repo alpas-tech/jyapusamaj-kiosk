@@ -1,0 +1,207 @@
+{
+  "id": "krishna-mandir",
+  "category": "heritage-sites",
+  "subcategory": "stone shikhara temple",
+  "title": {
+    "en": "Krishna Mandir, Patan",
+    "ne": "कृष्ण मन्दिर",
+    "new": null
+  },
+  "altNames": [
+    "Krishna Temple"
+  ],
+  "nepalBhasa": [],
+  "summary": "A three-storey stone temple in the shikhara style on Patan Durbar Square, built by King Siddhi Narasimha Malla and completed in 1637. It is topped by 21 golden pinnacles, and stone friezes on its upper floors show scenes from the Mahabharata and Ramayana.",
+  "description": "Krishna Mandir is one of the oldest stone temples in Nepal and one of the best-known monuments of Patan Durbar Square. Unlike the brick-and-timber pagoda temples around it, it is built of carved stone in the shikhara style. Some writers call its form Granthakuta, a local version of the shikhara with open pavilions on several levels. The temple has three storeys topped by 21 golden pinnacles. The ground-floor shrine holds Krishna with his consorts; the second floor has a shrine to Shiva, and the top floor once held an image of Avalokiteshvara (Lokeshwor). Carved beams above the first- and second-floor pillars show scenes from the Mahabharata and the Ramayana. A statue of Garuda, Krishna's mount, kneels on a column facing the temple. The 2015 earthquake badly damaged the cornerstones and pillars. The Kathmandu Valley Preservation Trust restored the temple in the traditional way, and it reopened to pilgrims in 2018.",
+  "history": "King Siddhi Narasimha Malla had the temple built, and most sources give 1637 as the completion date. One Wikipedia article gives 1667 instead. According to legend, the king dreamed that Krishna and Radha stood in front of his palace, and he built the temple on that spot. The temple came through earlier earthquakes, but the 1934 quake weakened its cornerstones. In 2015 it suffered serious structural damage, especially to the floor above the Krishna shrine. Rather than take it down, KVPT propped it up and reset the cornerstones one at a time in lime mortar. Local artisans from Patan and Bhaktapur did the work over 18 months, at a cost of Rs 5.7 million.",
+  "culturalSignificance": "It is a masterpiece of Newar stone carving and an early stone shikhara in the Kathmandu Valley. A miniature stone temple above the Tusha Hiti in Sundari Chowk is thought to have been its architectural model.",
+  "religiousSignificance": "The temple is dedicated to Krishna, and its upper shrines honour Shiva and Avalokiteshvara, a sign of Patan's mix of Hindu and Buddhist devotion. It is crowded with devotees during Krishna Janmashtami.",
+  "socialSignificance": null,
+  "traditions": [
+    "Krishna Janmashtami worship",
+    "Garuda column facing the temple"
+  ],
+  "geography": [
+    "Patan Durbar Square, Lalitpur"
+  ],
+  "period": "17th century (completed 1637)",
+  "communities": [
+    "Newar",
+    "Hindu devotees from across the Kathmandu Valley"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "Most sources date the temple to 1637, but Wikipedia's Patan Durbar Square article gives 1667."
+    }
+  ],
+  "practices": [
+    "Worship of Krishna on the ground floor",
+    "Pilgrimage during Janmashtami"
+  ],
+  "process": null,
+  "symbolism": [
+    "Krishna and his consorts",
+    "Mahabharata and Ramayana epics carved in stone",
+    "Garuda as Krishna's mount"
+  ],
+  "events": [
+    "2015 earthquake damage",
+    "2018 reopening after restoration"
+  ],
+  "facts": [
+    "The temple is crowned by 21 golden pinnacles.",
+    "Mahabharata scenes are carved on the first-floor beam and Ramayana scenes on the second-floor beam.",
+    "The post-2015 restoration took 18 months and cost Rs 5.7 million.",
+    "Sculptor Surya Bahadur Ranjitkar designed stone clips for the cornerstones modelled on the locks used in wooden temples."
+  ],
+  "audiences": {
+    "child": "This temple is made entirely of stone, like a giant carved puzzle. Look up and you can find stories of heroes and gods carved all around it!",
+    "tourist": "Krishna Mandir stands on Patan Durbar Square, opposite the palace. The friezes are best seen from the square. It is especially busy and festive on Krishna Janmashtami.",
+    "advanced": "The style is usually called shikhara, and some sources describe it as the Granthakuta form, with pavilions stacked over several levels. The 2015–2018 KVPT restoration chose to keep the original 17th-century fabric instead of rebuilding."
+  },
+  "timeline": [
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Completed under King Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-003",
+        "src-arch-004",
+        "src-arch-002"
+      ]
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Earthquake weakens the cornerstones",
+      "sources": [
+        "src-arch-003"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Serious structural damage in the Gorkha earthquake",
+      "sources": [
+        "src-arch-003",
+        "src-arch-002"
+      ]
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Reopens to pilgrims after KVPT restoration",
+      "sources": [
+        "src-arch-003",
+        "src-arch-002"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "patan-durbar-square",
+      "relation": "located at"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "relation": "built by"
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "relation": "focus of"
+    },
+    {
+      "id": "stone-carving",
+      "relation": "masterpiece of"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "modelled on the miniature temple in"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "example of"
+    }
+  ],
+  "sources": [
+    "src-arch-002",
+    "src-arch-003",
+    "src-arch-004",
+    "src-arch-001",
+    "src-arch-024"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "shikhara-temple",
+    "palette": [
+      "#9e9a8f",
+      "#6b6458",
+      "#c9a227",
+      "#3d3a33"
+    ],
+    "features": [
+      "Three storeys built entirely of carved stone",
+      "21 golden pinnacles on the shikhara",
+      "Open pillared pavilions on each level",
+      "Carved beams with Mahabharata and Ramayana scenes",
+      "Garuda kneeling on a column in front"
+    ],
+    "caption": "Artistic reconstruction of Krishna Mandir, Patan"
+  },
+  "story": {
+    "title": "The king's dream",
+    "scenes": [
+      {
+        "heading": "A vision at the palace",
+        "narration": "Legend says King Siddhi Narasimha Malla of Patan dreamed that the god Krishna and Radha stood right in front of his palace.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A temple of stone",
+        "narration": "The king ordered a temple on that very spot. Instead of brick and wood, it was built from carved stone, and it was completed in 1637.",
+        "visual": "shikhara-temple"
+      },
+      {
+        "heading": "Stories in stone",
+        "narration": "Carvers filled the beams with scenes from two great epics, the Mahabharata and the Ramayana. Facing the temple, Garuda kneels on a column.",
+        "visual": "shikhara-temple"
+      },
+      {
+        "heading": "Saved stone by stone",
+        "narration": "The 2015 earthquake cracked its pillars and cornerstones. Patan and Bhaktapur artisans reset each cornerstone in lime mortar, and in 2018 pilgrims returned.",
+        "visual": "shikhara-temple"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is Krishna Mandir mainly built from?",
+      "options": [
+        "Brick and timber",
+        "Carved stone",
+        "Bamboo"
+      ],
+      "answer": 1,
+      "explain": "Unlike the pagoda temples around it, Krishna Mandir is built of carved stone."
+    },
+    {
+      "q": "Which epics are carved on its beams?",
+      "options": [
+        "Mahabharata and Ramayana",
+        "Only the Vedas",
+        "The Jataka tales only"
+      ],
+      "answer": 0,
+      "explain": "The first-floor beam shows the Mahabharata and the second-floor beam the Ramayana."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

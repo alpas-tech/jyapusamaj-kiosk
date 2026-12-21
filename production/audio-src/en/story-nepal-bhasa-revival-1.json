@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-1",
+ "hash": "1cc78ce905cb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7132,
+ "text": "At the start of the twentieth century, the Rana rulers banned Nepal Bhasa from courts and government papers. Families kept speaking it at home, but writing it in public became risky.",
+ "seconds": 13.4,
+ "charsPerSec": 13.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

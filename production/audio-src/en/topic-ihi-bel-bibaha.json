@@ -1,0 +1,18 @@
+{
+ "id": "topic-ihi-bel-bibaha",
+ "hash": "2ff3ec2d64df",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7211,
+ "text": "Ihi. Ihi is a Newar ceremony in which young girls, usually aged five to nine, are symbolically married to a divine groom represented by a bel fruit. It makes the girl a full member of her family and caste. A defining Newar rite that has no exact equivalent in other Nepali communities; it is one of three “marriages” in a traditional Newar girl’s life: Ihi, Bahra and the human wedding.",
+ "seconds": 25.475,
+ "charsPerSec": 15.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

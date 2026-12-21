@@ -1,0 +1,4525 @@
+{
+  "count": 331,
+  "questions": [
+    {
+      "id": "jyapu-agriculture-q1",
+      "entityId": "jyapu-agriculture",
+      "category": "agriculture",
+      "q": "What is the ku?",
+      "options": [
+        "A crooked hoe for digging fields",
+        "A rice-planting song",
+        "A water spout",
+        "A festival drum"
+      ],
+      "answer": 0,
+      "explain": "The ku is the crooked hoe Jyapus use to dig their fields (kodali in Nepali)."
+    },
+    {
+      "id": "jyapu-agriculture-q2",
+      "entityId": "jyapu-agriculture",
+      "category": "agriculture",
+      "q": "Why did Jyapus use raised beds?",
+      "options": [
+        "To keep crops away from heavy, waterlogged clay",
+        "To make fields look pretty",
+        "Because of a festival rule",
+        "To grow rice"
+      ],
+      "answer": 0,
+      "explain": "Raised beds protect crops like cauliflower and cabbage from waterlogging in the heavy clay soil."
+    },
+    {
+      "id": "patan-rajkulo-q1",
+      "entityId": "patan-rajkulo",
+      "category": "agriculture",
+      "q": "Where did Patan's royal canal take its water from?",
+      "options": [
+        "The Lele river at Tika Bhairab",
+        "The Bagmati at Pashupati",
+        "Phewa Lake",
+        "The Bishnumati"
+      ],
+      "answer": 0,
+      "explain": "It drew water from the Lele river at Tika Bhairab on the valley's southern edge."
+    },
+    {
+      "id": "rice-cultivation-q1",
+      "entityId": "rice-cultivation",
+      "category": "agriculture",
+      "q": "What do Newars do at Sithi Nakha?",
+      "options": [
+        "Clean wells and water sources",
+        "Pull a chariot",
+        "Harvest rice",
+        "Fly kites"
+      ],
+      "answer": 0,
+      "explain": "At Sithi Nakha, wells, ponds and spouts are cleaned before the monsoon."
+    },
+    {
+      "id": "rice-planting-rituals-q1",
+      "entityId": "rice-planting-rituals",
+      "category": "agriculture",
+      "q": "Why do farmers say they feed the frogs?",
+      "options": [
+        "Frogs eat pests and are linked with rain",
+        "Frogs pull the plough",
+        "Frogs guard the granary"
+      ],
+      "answer": 0,
+      "explain": "Frogs are thanked for eating crop pests and are seen as messengers of the rain god."
+    },
+    {
+      "id": "rice-planting-rituals-q2",
+      "entityId": "rice-planting-rituals",
+      "category": "agriculture",
+      "q": "Who is invited at Sithi Nakha to help with transplanting?",
+      "options": [
+        "Sons-in-law",
+        "Priests from India",
+        "Kings"
+      ],
+      "answer": 0,
+      "explain": "At Sithi Nakha, married daughters and sons-in-law are invited to the coming rice transplanting."
+    },
+    {
+      "id": "ropain-transplanting-q1",
+      "entityId": "ropain-transplanting",
+      "category": "agriculture",
+      "q": "What do Jyapu farmers call the rice-planting season?",
+      "options": [
+        "Sinajya",
+        "Gunla",
+        "Mohani",
+        "Pahan Charhe"
+      ],
+      "answer": 0,
+      "explain": "Sinajya is the Jyapu name for the intense planting period."
+    },
+    {
+      "id": "ropain-transplanting-q2",
+      "entityId": "ropain-transplanting",
+      "category": "agriculture",
+      "q": "What food is eaten on Asar 15?",
+      "options": [
+        "Curd with beaten rice",
+        "Yomari",
+        "Momo",
+        "Sel roti"
+      ],
+      "answer": 0,
+      "explain": "Dahi-chiura, curd with beaten rice, is the traditional food of planting day."
+    },
+    {
+      "id": "bahal-courtyard-q1",
+      "entityId": "bahal-courtyard",
+      "category": "architecture",
+      "q": "Which three elements must every baha have, according to the Rubin Museum?",
+      "options": [
+        "A chaitya, a public shrine and a secret shrine",
+        "A pond, a tower and a gate",
+        "A kitchen, a school and a market"
+      ],
+      "answer": 0,
+      "explain": "Every baha has a chaitya, a public shrine (kvahpah dyah) and a secret tantric shrine (agam)."
+    },
+    {
+      "id": "chaitya-q1",
+      "entityId": "chaitya",
+      "category": "architecture",
+      "q": "Roughly how many chaityas have been built within Patan's four ancient stupas?",
+      "options": [
+        "About 50",
+        "More than 500",
+        "About 10,000"
+      ],
+      "answer": 1,
+      "explain": "More than 500 chaityas have been built in that area over about 1,500 years."
+    },
+    {
+      "id": "hiti-water-system-q1",
+      "entityId": "hiti-water-system",
+      "category": "architecture",
+      "q": "What are the royal canals that fed hitis called?",
+      "options": [
+        "Rajkulo",
+        "Pati",
+        "Torana"
+      ],
+      "answer": 0,
+      "explain": "Rajkulos carried water from the foothills."
+    },
+    {
+      "id": "hiti-water-system-q2",
+      "entityId": "hiti-water-system",
+      "category": "architecture",
+      "q": "What did Licchavi inscriptions call water spouts?",
+      "options": [
+        "Pranali",
+        "Bahal",
+        "Jhya"
+      ],
+      "answer": 0,
+      "explain": "Licchavi inscriptions used the term pranali."
+    },
+    {
+      "id": "newar-pagoda-architecture-q1",
+      "entityId": "newar-pagoda-architecture",
+      "category": "architecture",
+      "q": "What are the carved wooden props that hold up a pagoda roof called?",
+      "options": [
+        "Tunala (struts)",
+        "Hiti",
+        "Pati"
+      ],
+      "answer": 0,
+      "explain": "Carved struts called tunala support the wide roof overhang."
+    },
+    {
+      "id": "newar-pagoda-architecture-q2",
+      "entityId": "newar-pagoda-architecture",
+      "category": "architecture",
+      "q": "What is pressed into the clay layer on a traditional roof?",
+      "options": [
+        "Small interlocking tiles",
+        "Glass panels",
+        "Straw bundles"
+      ],
+      "answer": 0,
+      "explain": "Small interlocking tiles are pressed into a thick layer of clay."
+    },
+    {
+      "id": "pati-rest-house-q1",
+      "entityId": "pati-rest-house",
+      "category": "architecture",
+      "q": "What does the Nepal Bhasa word phale or phalacha mean?",
+      "options": [
+        "Platform",
+        "Window",
+        "Water"
+      ],
+      "answer": 0,
+      "explain": "Phale and phalacha mean \"platform\"."
+    },
+    {
+      "id": "pati-rest-house-q2",
+      "entityId": "pati-rest-house",
+      "category": "architecture",
+      "q": "How many columns does a mandapa usually have?",
+      "options": [
+        "Four",
+        "Sixteen",
+        "Thirty"
+      ],
+      "answer": 1,
+      "explain": "It is the \"sixteen-legged\" pavilion."
+    },
+    {
+      "id": "tiki-jhya-window-q1",
+      "entityId": "tiki-jhya-window",
+      "category": "architecture",
+      "q": "What does a tiki jhya let in while hiding the people inside?",
+      "options": [
+        "Light and air",
+        "Rain",
+        "Animals"
+      ],
+      "answer": 0,
+      "explain": "The lattice admits light and air but hides the interior from passers-by."
+    },
+    {
+      "id": "tiki-jhya-window-q2",
+      "entityId": "tiki-jhya-window",
+      "category": "architecture",
+      "q": "What is the gilded \"golden window\" at Patan Durbar called?",
+      "options": [
+        "Lunjhya",
+        "Gajhya",
+        "Hiti"
+      ],
+      "answer": 0,
+      "explain": "Lunjhya means golden window."
+    },
+    {
+      "id": "araniko-q1",
+      "entityId": "araniko",
+      "category": "arts",
+      "q": "Which famous monument in Beijing is linked to Araniko?",
+      "options": [
+        "The Great Wall",
+        "The White Stupa",
+        "The Forbidden City",
+        "The Temple of Heaven"
+      ],
+      "answer": 1,
+      "explain": "Araniko helped design and supervise the White Stupa at Miaoying Temple in Beijing."
+    },
+    {
+      "id": "araniko-q2",
+      "entityId": "araniko",
+      "category": "arts",
+      "q": "Which emperor did Araniko serve?",
+      "options": [
+        "Ashoka",
+        "Kublai Khan",
+        "Akbar",
+        "Genghis Khan"
+      ],
+      "answer": 1,
+      "explain": "Araniko worked at the Yuan court of Kublai Khan."
+    },
+    {
+      "id": "newar-mask-making-q1",
+      "entityId": "newar-mask-making",
+      "category": "arts",
+      "q": "Which Newar group traditionally makes and paints masks?",
+      "options": [
+        "Chitrakar painters",
+        "Vajracharya priests",
+        "Tuladhar merchants",
+        "Rajopadhyaya Brahmins"
+      ],
+      "answer": 0,
+      "explain": "Masks are normally made by the Chitrakar painter caste, called Pum in Nepal Bhasa."
+    },
+    {
+      "id": "newar-mask-making-q2",
+      "entityId": "newar-mask-making",
+      "category": "arts",
+      "q": "What material are many old masks in Patan made from?",
+      "options": [
+        "Stone",
+        "Copper or brass",
+        "Glass",
+        "Bamboo"
+      ],
+      "answer": 1,
+      "explain": "Metal masks are common in Patan, which has a strong metalworking tradition."
+    },
+    {
+      "id": "newar-mask-making-q3",
+      "entityId": "newar-mask-making",
+      "category": "arts",
+      "q": "What happens to a worn-out ritual mask?",
+      "options": [
+        "It is sold",
+        "It is cremated or put in a river",
+        "It is buried in a field",
+        "It is hung on a tree"
+      ],
+      "answer": 1,
+      "explain": "Discarded ritual masks are cremated or immersed in a river."
+    },
+    {
+      "id": "newar-mural-painting-q1",
+      "entityId": "newar-mural-painting",
+      "category": "arts",
+      "q": "In which period were the surviving palace murals of Patan and Bhaktapur painted?",
+      "options": [
+        "Licchavi period",
+        "Malla period",
+        "Rana period",
+        "Modern period"
+      ],
+      "answer": 1,
+      "explain": "The palace murals date from the 17th–18th centuries, in the Malla period."
+    },
+    {
+      "id": "newar-mural-painting-q2",
+      "entityId": "newar-mural-painting",
+      "category": "arts",
+      "q": "Why were the Patan palace murals hard to see for many years?",
+      "options": [
+        "They were covered by whitewash",
+        "They were painted on the roof",
+        "They were taken to Europe",
+        "They were under water"
+      ],
+      "answer": 0,
+      "explain": "The murals were repeatedly whitewashed when the palace was used by police."
+    },
+    {
+      "id": "paubha-painting-q1",
+      "entityId": "paubha-painting",
+      "category": "arts",
+      "q": "Which part of the deity is painted last?",
+      "options": [
+        "The eyes",
+        "The feet",
+        "The crown"
+      ],
+      "answer": 0,
+      "explain": "The eyes are painted last in the ritual of mikha chayekegu."
+    },
+    {
+      "id": "paubha-painting-q2",
+      "entityId": "paubha-painting",
+      "category": "arts",
+      "q": "Which caste traditionally paints paubha?",
+      "options": [
+        "Chitrakar",
+        "Prajapati",
+        "Shilpakar"
+      ],
+      "answer": 0,
+      "explain": "The Chitrakar caste (Pun in Nepal Bhasa) are the traditional painters."
+    },
+    {
+      "id": "bhadgaule-topi-q1",
+      "entityId": "bhadgaule-topi",
+      "category": "clothing",
+      "q": "Where does the Bhadgaule topi get its name?",
+      "options": [
+        "From Bhadgaon, the old name of Bhaktapur",
+        "From a king named Bhadra",
+        "From a mountain",
+        "From the colour of rice"
+      ],
+      "answer": 0,
+      "explain": "Bhadgaon is the old name of Bhaktapur, where the cap is made."
+    },
+    {
+      "id": "bhadgaule-topi-q2",
+      "entityId": "bhadgaule-topi",
+      "category": "clothing",
+      "q": "What colour is the Bhadgaule topi?",
+      "options": [
+        "Red",
+        "Black",
+        "Many colours",
+        "White"
+      ],
+      "answer": 1,
+      "explain": "It is the black cap, also called kalo topi."
+    },
+    {
+      "id": "ga-shawl-q1",
+      "entityId": "ga-shawl",
+      "category": "clothing",
+      "q": "How do Newa women usually wear the gā?",
+      "options": [
+        "On the head",
+        "Diagonally across the chest with the right arm outside",
+        "Tied around the knees",
+        "As a belt"
+      ],
+      "answer": 1,
+      "explain": "It goes diagonally across the chest, usually leaving the right arm free."
+    },
+    {
+      "id": "haku-patasi-q1",
+      "entityId": "haku-patasi",
+      "category": "clothing",
+      "q": "What does \"haku patasi\" literally mean?",
+      "options": [
+        "Red shawl",
+        "Black sari",
+        "Silver anklet",
+        "Festival cap"
+      ],
+      "answer": 1,
+      "explain": "Haku means black, and patasi is the sari: a black sari with a red border."
+    },
+    {
+      "id": "haku-patasi-q2",
+      "entityId": "haku-patasi",
+      "category": "clothing",
+      "q": "Why is the haku patasi worn higher than an ordinary sari?",
+      "options": [
+        "To show off shoes",
+        "To leave the legs free for field work",
+        "Because it is too short to wear lower",
+        "Because of a royal rule"
+      ],
+      "answer": 1,
+      "explain": "Worn high, it allows movement for farm and house work and reduces wear on the fabric."
+    },
+    {
+      "id": "haku-patasi-q3",
+      "entityId": "haku-patasi",
+      "category": "clothing",
+      "q": "What was traditionally boiled to make the black dye?",
+      "options": [
+        "Kafal tree bark",
+        "Rice husk",
+        "Marigold petals",
+        "Walnut shells"
+      ],
+      "answer": 0,
+      "explain": "Kafal bark was boiled in a copper pot to make a deep black dye."
+    },
+    {
+      "id": "ihi-attire-q1",
+      "entityId": "ihi-attire",
+      "category": "clothing",
+      "q": "What does a girl's Ihi dress look like?",
+      "options": [
+        "School uniform",
+        "A bride's red and gold outfit",
+        "A black shawl only",
+        "A white robe"
+      ],
+      "answer": 1,
+      "explain": "Girls are dressed as brides in red brocade or gold cloth."
+    },
+    {
+      "id": "ihi-attire-q2",
+      "entityId": "ihi-attire",
+      "category": "clothing",
+      "q": "What do Jyapu girls do on the first day of Ihi?",
+      "options": [
+        "Plant rice",
+        "Make thread (ka wayekegu)",
+        "Paint masks",
+        "Bake bread"
+      ],
+      "answer": 1,
+      "explain": "Thread making prepares them to make garments in the future."
+    },
+    {
+      "id": "janku-attire-q1",
+      "entityId": "janku-attire",
+      "category": "clothing",
+      "q": "At what age is the first old-age Janku held?",
+      "options": [
+        "50 years",
+        "77 years, 7 months, 7 days",
+        "60 years exactly",
+        "100 years"
+      ],
+      "answer": 1,
+      "explain": "The first old-age rite falls at 77 years, 7 months and 7 days."
+    },
+    {
+      "id": "jyapu-attire-female-q1",
+      "entityId": "jyapu-attire-female",
+      "category": "clothing",
+      "q": "What holds the haku patasi in place at the waist?",
+      "options": [
+        "A leather belt",
+        "A white cloth called jani or patuka",
+        "A silver chain",
+        "Safety pins"
+      ],
+      "answer": 1,
+      "explain": "A long white cloth, the jani or patuka, is wrapped around the waist like a belt."
+    },
+    {
+      "id": "jyapu-attire-female-q2",
+      "entityId": "jyapu-attire-female",
+      "category": "clothing",
+      "q": "How is the gā shawl worn?",
+      "options": [
+        "Over the head",
+        "Diagonally across the chest",
+        "Around the waist",
+        "Folded on one shoulder only"
+      ],
+      "answer": 1,
+      "explain": "It is draped diagonally across the chest with one arm, usually the right, outside."
+    },
+    {
+      "id": "jyapu-attire-male-q1",
+      "entityId": "jyapu-attire-male",
+      "category": "clothing",
+      "q": "What is the tapālan?",
+      "options": [
+        "A cap",
+        "A long shirt",
+        "A drum",
+        "A shawl"
+      ],
+      "answer": 1,
+      "explain": "Tapālan is the long shirt of Newa men, worn with tight suruwā trousers."
+    },
+    {
+      "id": "jyapu-attire-male-q2",
+      "entityId": "jyapu-attire-male",
+      "category": "clothing",
+      "q": "Why did Kathmandu Jyapus wear red, yellow and green caps?",
+      "options": [
+        "To show their age",
+        "To tell neighbourhood groups apart in crowds",
+        "To mark the seasons",
+        "For school uniforms"
+      ],
+      "answer": 1,
+      "explain": "The colours identified neighbourhood groups at festivals such as Ghode Jatra."
+    },
+    {
+      "id": "kalli-anklets-q1",
+      "entityId": "kalli-anklets",
+      "category": "clothing",
+      "q": "Who places the tutibaggi anklets on a new bride?",
+      "options": [
+        "Her mother",
+        "Her father-in-law",
+        "A priest",
+        "Her sister"
+      ],
+      "answer": 1,
+      "explain": "The father-in-law puts them on to welcome her into the family."
+    },
+    {
+      "id": "kumari-attire-q1",
+      "entityId": "kumari-attire",
+      "category": "clothing",
+      "q": "What colour does the Kumari wear?",
+      "options": [
+        "Only white",
+        "Only red",
+        "Black and red",
+        "Yellow"
+      ],
+      "answer": 1,
+      "explain": "A living goddess wears only red."
+    },
+    {
+      "id": "kumari-attire-q2",
+      "entityId": "kumari-attire",
+      "category": "clothing",
+      "q": "What is the agni chakchuu?",
+      "options": [
+        "A drum",
+        "The silver \"fire eye\" on her forehead",
+        "Her throne",
+        "A shawl"
+      ],
+      "answer": 1,
+      "explain": "It is the silver third eye set in her festival tika."
+    },
+    {
+      "id": "newar-bridal-attire-q1",
+      "entityId": "newar-bridal-attire",
+      "category": "clothing",
+      "q": "Which gold ornament does a Newa bride wear on top of her head?",
+      "options": [
+        "Kalli",
+        "Lunswan",
+        "Tuki",
+        "Topi"
+      ],
+      "answer": 1,
+      "explain": "The lunswan, the \"golden flower\", is worn on top of the head."
+    },
+    {
+      "id": "newar-jewellery-q1",
+      "entityId": "newar-jewellery",
+      "category": "clothing",
+      "q": "Which ornament is called the \"golden flower\" and worn by brides?",
+      "options": [
+        "Kalli",
+        "Lunswan",
+        "Tuki",
+        "Bhimpumaa"
+      ],
+      "answer": 1,
+      "explain": "Lunswan means golden flower; brides wear it on top of the head."
+    },
+    {
+      "id": "newar-jewellery-q2",
+      "entityId": "newar-jewellery",
+      "category": "clothing",
+      "q": "What is the main technique used in Nepalese and Newa jewellery?",
+      "options": [
+        "Repoussé",
+        "Weaving",
+        "Glass blowing",
+        "Enamel painting"
+      ],
+      "answer": 0,
+      "explain": "Repoussé, hammering metal sheet into a patterned die, is the predominant technique."
+    },
+    {
+      "id": "tayo-necklace-q1",
+      "entityId": "tayo-necklace",
+      "category": "clothing",
+      "q": "What guards the top of the tayo pendant?",
+      "options": [
+        "Elephants",
+        "Snake (naga) heads",
+        "Lions",
+        "Bells"
+      ],
+      "answer": 1,
+      "explain": "An odd number of naga heads guards the pendant's riches."
+    },
+    {
+      "id": "tayo-necklace-q2",
+      "entityId": "tayo-necklace",
+      "category": "clothing",
+      "q": "Who can wear the tayo?",
+      "options": [
+        "Only kings",
+        "Girls, brides, elders, the Kumari and deity images",
+        "Only priests",
+        "Only boys"
+      ],
+      "answer": 1,
+      "explain": "It is worn at many rites by people and also by statues of deities."
+    },
+    {
+      "id": "guthi-system-q1",
+      "entityId": "guthi-system",
+      "category": "community-institutions",
+      "q": "What is a guthi?",
+      "options": [
+        "A type of temple roof",
+        "A Newar community trust",
+        "A kind of drum",
+        "A royal title"
+      ],
+      "answer": 1,
+      "explain": "A guthi is a Newar community trust, often endowed with land."
+    },
+    {
+      "id": "guthi-system-q2",
+      "entityId": "guthi-system",
+      "category": "community-institutions",
+      "q": "Who leads a guthi?",
+      "options": [
+        "The youngest member",
+        "The thakali, the eldest member",
+        "A government officer",
+        "The king"
+      ],
+      "answer": 1,
+      "explain": "Each guthi is headed by its thakali, the eldest member."
+    },
+    {
+      "id": "guthi-system-q3",
+      "entityId": "guthi-system",
+      "category": "community-institutions",
+      "q": "In which year was the Guthi Sansthan created?",
+      "options": [
+        "1768",
+        "1964",
+        "1994",
+        "2015"
+      ],
+      "answer": 1,
+      "explain": "The government created the Guthi Sansthan in 1964."
+    },
+    {
+      "id": "jyapu-museum-lalitpur-q1",
+      "entityId": "jyapu-museum-lalitpur",
+      "category": "community-institutions",
+      "q": "Who opened the Jyapu Museum in Lalitpur?",
+      "options": [
+        "The Department of Archaeology",
+        "Jyapu Samaj",
+        "UNESCO",
+        "A foreign embassy"
+      ],
+      "answer": 1,
+      "explain": "Jyapu Samaj opened the museum in October 2012."
+    },
+    {
+      "id": "jyapu-samaj-lalitpur-q1",
+      "entityId": "jyapu-samaj-lalitpur",
+      "category": "community-institutions",
+      "q": "In which year was Jyapu Samaj founded in Lalitpur?",
+      "options": [
+        "1951",
+        "1979",
+        "1994",
+        "2015"
+      ],
+      "answer": 2,
+      "explain": "It was founded on 10 September 1994."
+    },
+    {
+      "id": "jyapu-samaj-lalitpur-q2",
+      "entityId": "jyapu-samaj-lalitpur",
+      "category": "community-institutions",
+      "q": "What does Jyapu Samaj run near Patan Durbar Square?",
+      "options": [
+        "A bank",
+        "A community museum",
+        "A hospital",
+        "A stadium"
+      ],
+      "answer": 1,
+      "explain": "It runs the Jyapu Academy and an ethnic community museum."
+    },
+    {
+      "id": "kuber-singh-q1",
+      "entityId": "kuber-singh",
+      "category": "craftsmanship",
+      "q": "Which metal technique was Kuber Singh Shakya famous for?",
+      "options": [
+        "Repoussé (hammering sheet metal)",
+        "Weaving",
+        "Pottery"
+      ],
+      "answer": 0,
+      "explain": "He was a master of repoussé, raising images by hammering copper and silver sheets."
+    },
+    {
+      "id": "kuber-singh-q2",
+      "entityId": "kuber-singh",
+      "category": "craftsmanship",
+      "q": "Which Patan neighbourhood did he come from?",
+      "options": [
+        "Uku Bahal and Mahabouddha",
+        "Khokana",
+        "Jawalakhel"
+      ],
+      "answer": 0,
+      "explain": "He was born in the Uku Bahal and Mahabouddha quarter of Patan."
+    },
+    {
+      "id": "lost-wax-metal-casting-q1",
+      "entityId": "lost-wax-metal-casting",
+      "category": "craftsmanship",
+      "q": "Why is it called \"lost-wax\" casting?",
+      "options": [
+        "The wax is melted out of the mould",
+        "The wax is thrown in the river",
+        "The wax is hidden in the statue"
+      ],
+      "answer": 0,
+      "explain": "The wax model is melted out of the clay mould and replaced by metal."
+    },
+    {
+      "id": "lost-wax-metal-casting-q2",
+      "entityId": "lost-wax-metal-casting",
+      "category": "craftsmanship",
+      "q": "What is mixed into the first clay layer?",
+      "options": [
+        "Cow dung",
+        "Sugar",
+        "Sand only"
+      ],
+      "answer": 0,
+      "explain": "The first fine clay layer is mixed with cow dung."
+    },
+    {
+      "id": "lost-wax-metal-casting-q3",
+      "entityId": "lost-wax-metal-casting",
+      "category": "craftsmanship",
+      "q": "Which Patan courtyards are the two Buddhist casting centres?",
+      "options": [
+        "Uku Bahal and Nag Bahal",
+        "Mul Chowk and Sundari Chowk",
+        "Khokana and Bungamati"
+      ],
+      "answer": 0,
+      "explain": "Uku Bahal and Nag Bahal are the two Buddhist casting centres of Patan."
+    },
+    {
+      "id": "newar-handloom-weaving-q1",
+      "entityId": "newar-handloom-weaving",
+      "category": "craftsmanship",
+      "q": "What was a customary gift for a Newa bride?",
+      "options": [
+        "A spinning wheel",
+        "A bicycle",
+        "A drum",
+        "A clay lamp"
+      ],
+      "answer": 0,
+      "explain": "A spinning wheel and seed separator were once required bridal gifts."
+    },
+    {
+      "id": "newar-handloom-weaving-q2",
+      "entityId": "newar-handloom-weaving",
+      "category": "craftsmanship",
+      "q": "What is the Chhipa dyer caste known as today?",
+      "options": [
+        "Shakya",
+        "Ranjitkar",
+        "Maharjan",
+        "Bajracharya"
+      ],
+      "answer": 1,
+      "explain": "The Chhipa are now known as Ranjit or Ranjitkar."
+    },
+    {
+      "id": "newar-pottery-q1",
+      "entityId": "newar-pottery",
+      "category": "craftsmanship",
+      "q": "How do Thimi potters knead their clay?",
+      "options": [
+        "With their feet",
+        "With a machine",
+        "With sticks"
+      ],
+      "answer": 0,
+      "explain": "Potters knead the clay with their feet."
+    },
+    {
+      "id": "newar-wood-carving-q1",
+      "entityId": "newar-wood-carving",
+      "category": "craftsmanship",
+      "q": "What does the surname Shilpakar mean?",
+      "options": [
+        "Woodworker",
+        "Farmer",
+        "Priest"
+      ],
+      "answer": 0,
+      "explain": "The Shilpakar surname literally means \"woodworker\"."
+    },
+    {
+      "id": "newar-wood-carving-q2",
+      "entityId": "newar-wood-carving",
+      "category": "craftsmanship",
+      "q": "Which village south of Patan is known as a woodcarving centre?",
+      "options": [
+        "Bungamati",
+        "Pokhara",
+        "Lumbini"
+      ],
+      "answer": 0,
+      "explain": "Bungamati is widely described as the valley's woodcarving centre."
+    },
+    {
+      "id": "repousse-metalwork-q1",
+      "entityId": "repousse-metalwork",
+      "category": "craftsmanship",
+      "q": "What does the Newari word thojya mean?",
+      "options": [
+        "Hammering work",
+        "Painting",
+        "Weaving"
+      ],
+      "answer": 0,
+      "explain": "Thojya means \"hammering work\"."
+    },
+    {
+      "id": "repousse-metalwork-q2",
+      "entityId": "repousse-metalwork",
+      "category": "craftsmanship",
+      "q": "What is the jhau backing made of?",
+      "options": [
+        "Mustard oil, resin and brick dust",
+        "Rice and water",
+        "Wax and honey"
+      ],
+      "answer": 0,
+      "explain": "Jhau is a mix of mustard oil, resin and brick dust."
+    },
+    {
+      "id": "stone-carving-q1",
+      "entityId": "stone-carving",
+      "category": "craftsmanship",
+      "q": "Which period is called the earliest great age of Nepalese art?",
+      "options": [
+        "Licchavi",
+        "Rana",
+        "Shah"
+      ],
+      "answer": 0,
+      "explain": "The Licchavi period is regarded as the earliest great age of Nepalese art."
+    },
+    {
+      "id": "jyapu-identity-movement-q1",
+      "entityId": "jyapu-identity-movement",
+      "category": "cultural-preservation",
+      "q": "National Jyapu Day is celebrated together with which festival?",
+      "options": [
+        "Yomari Punhi",
+        "Holi",
+        "Gai Jatra",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "National Jyapu Day is held with Yomari Punhi."
+    },
+    {
+      "id": "nepal-bhasa-revival-q1",
+      "entityId": "nepal-bhasa-revival",
+      "category": "cultural-preservation",
+      "q": "Who are the \"Four Pillars of Nepal Bhasa\"?",
+      "options": [
+        "Four writers of the 1909–1941 Renaissance",
+        "Four temple columns in Patan",
+        "Four Malla kings",
+        "Four newspapers"
+      ],
+      "answer": 0,
+      "explain": "Nisthananda Bajracharya, Siddhidas Mahaju, Jagat Sundar Malla and Yogbir Singh Kansakar."
+    },
+    {
+      "id": "nepal-bhasa-revival-q2",
+      "entityId": "nepal-bhasa-revival",
+      "category": "cultural-preservation",
+      "q": "What do activists remember on 1 June?",
+      "options": [
+        "Black Day, after a 1999 court ruling",
+        "Nepal Sambat New Year",
+        "The first printed book",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "On 1 June 1999 the Supreme Court ruled municipal use of Nepal Bhasa unconstitutional."
+    },
+    {
+      "id": "newar-heritage-preservation-q1",
+      "entityId": "newar-heritage-preservation",
+      "category": "cultural-preservation",
+      "q": "What happened to Sundari Chowk in the 2015 earthquake?",
+      "options": [
+        "Its restored wings survived but the unrestored wing collapsed",
+        "It was completely destroyed",
+        "It was not affected at all",
+        "It was moved to a museum"
+      ],
+      "answer": 0,
+      "explain": "The three restored wings survived; the unrestored east wing collapsed and was later rebuilt."
+    },
+    {
+      "id": "saptapatal-pond-q1",
+      "entityId": "saptapatal-pond",
+      "category": "cultural-preservation",
+      "q": "Which monument stands beside Saptapatal Pond?",
+      "options": [
+        "An Ashoka stupa",
+        "The Krishna Mandir",
+        "The Golden Temple"
+      ],
+      "answer": 0,
+      "explain": "The pond lies beside the Ashoka Stupa at Lagankhel."
+    },
+    {
+      "id": "saptapatal-pond-q2",
+      "entityId": "saptapatal-pond",
+      "category": "cultural-preservation",
+      "q": "About how long did the legal battle to recover the pond last?",
+      "options": [
+        "15 years",
+        "1 year",
+        "100 years"
+      ],
+      "answer": 0,
+      "explain": "Residents fought for about 15 years, from a 2004 petition to the 2019 Supreme Court ruling."
+    },
+    {
+      "id": "asta-matrika-dance-patan-q1",
+      "entityId": "asta-matrika-dance-patan",
+      "category": "dances",
+      "q": "How many days does the Asta Matrika dance last?",
+      "options": [
+        "3",
+        "11",
+        "30"
+      ],
+      "answer": 1,
+      "explain": "It begins on Ghatasthapana and lasts 11 days during Dashain."
+    },
+    {
+      "id": "charya-nritya-q1",
+      "entityId": "charya-nritya",
+      "category": "dances",
+      "q": "Which priests traditionally perform Charya dance?",
+      "options": [
+        "Vajracharya and Shakya",
+        "Jyapu farmers",
+        "Khadgi"
+      ],
+      "answer": 0,
+      "explain": "Charya was traditionally performed by Vajracharya and Shakya priests."
+    },
+    {
+      "id": "devi-pyakhan-q1",
+      "entityId": "devi-pyakhan",
+      "category": "dances",
+      "q": "Why is the Devi Pyakhan called \"the dance for peace\"?",
+      "options": [
+        "The demon escapes instead of being killed",
+        "There is no music",
+        "It is danced only at night"
+      ],
+      "answer": 0,
+      "explain": "Unlike other dances, the demon escapes rather than being killed."
+    },
+    {
+      "id": "dyo-pyakhan-bode-q1",
+      "entityId": "dyo-pyakhan-bode",
+      "category": "dances",
+      "q": "How many masked deities dance in Bode's Dyo Pyakhan?",
+      "options": [
+        "Five",
+        "Nine",
+        "Nineteen",
+        "Thirty"
+      ],
+      "answer": 2,
+      "explain": "Nineteen masked dancers represent the deities."
+    },
+    {
+      "id": "dyo-pyakhan-bode-q2",
+      "entityId": "dyo-pyakhan-bode",
+      "category": "dances",
+      "q": "Which goddess is said to have taught the dance?",
+      "options": [
+        "Nil Barahi",
+        "Taleju",
+        "Saraswati",
+        "Harati"
+      ],
+      "answer": 0,
+      "explain": "Folklore says Nil Barahi taught it to a Bode farmer."
+    },
+    {
+      "id": "halchowk-bhairab-dance-q1",
+      "entityId": "halchowk-bhairab-dance",
+      "category": "dances",
+      "q": "Which community performs the Halchok Akash Bhairab dance?",
+      "options": [
+        "Putuwar",
+        "Manandhar",
+        "Shakya",
+        "Chitrakar"
+      ],
+      "answer": 0,
+      "explain": "Only members of the Putuwar community may perform."
+    },
+    {
+      "id": "halchowk-bhairab-dance-q2",
+      "entityId": "halchowk-bhairab-dance",
+      "category": "dances",
+      "q": "Where do the three deities walk in the Kumari procession?",
+      "options": [
+        "At the back",
+        "At the front",
+        "On the chariot",
+        "They stay home"
+      ],
+      "answer": 1,
+      "explain": "The Kumari gave them the front place in her procession."
+    },
+    {
+      "id": "kartik-nach-q1",
+      "entityId": "kartik-nach",
+      "category": "dances",
+      "q": "Which king started Kartik Nach?",
+      "options": [
+        "Siddhi Narasimha Malla",
+        "Prithvi Narayan Shah",
+        "Jayasthiti Malla"
+      ],
+      "answer": 0,
+      "explain": "King Siddhi Narasimha Malla began it in 1641."
+    },
+    {
+      "id": "kartik-nach-q2",
+      "entityId": "kartik-nach",
+      "category": "dances",
+      "q": "Which avatar of Vishnu defeats Hiranyakashipu in Kartik Nach?",
+      "options": [
+        "Narasimha",
+        "Rama",
+        "Krishna"
+      ],
+      "answer": 0,
+      "explain": "The Narasimha episode depicts the slaying of Hiranyakashipu."
+    },
+    {
+      "id": "kartik-nach-q3",
+      "entityId": "kartik-nach",
+      "category": "dances",
+      "q": "Where is Kartik Nach performed?",
+      "options": [
+        "Bhaktapur Durbar Square",
+        "Kartik Dabali in Patan Durbar Square",
+        "Swayambhu"
+      ],
+      "answer": 1,
+      "explain": "It is staged at the Kartik Dabali in Patan Durbar Square."
+    },
+    {
+      "id": "kumha-pyakhan-q1",
+      "entityId": "kumha-pyakhan",
+      "category": "dances",
+      "q": "Which goddess did the Kumha protect?",
+      "options": [
+        "Kumari",
+        "Taleju",
+        "Saraswati",
+        "Harati"
+      ],
+      "answer": 1,
+      "explain": "He danced to protect Taleju during Dashain."
+    },
+    {
+      "id": "kumha-pyakhan-q2",
+      "entityId": "kumha-pyakhan",
+      "category": "dances",
+      "q": "How long did a Kumha serve?",
+      "options": [
+        "One day",
+        "About five years",
+        "Twelve years",
+        "For life"
+      ],
+      "answer": 1,
+      "explain": "The term lasted about five years."
+    },
+    {
+      "id": "lakhe-dance-q1",
+      "entityId": "lakhe-dance",
+      "category": "dances",
+      "q": "What is the Lakhe's mane made from?",
+      "options": [
+        "Yak tails",
+        "Rice straw",
+        "Paper strips"
+      ],
+      "answer": 0,
+      "explain": "The Lakhe's hair is typically made from yak tails."
+    },
+    {
+      "id": "lakhe-dance-q2",
+      "entityId": "lakhe-dance",
+      "category": "dances",
+      "q": "What is special about Patan's Mi Pwa Lakhe?",
+      "options": [
+        "It blows real fire",
+        "It dances on stilts",
+        "It never wears a mask"
+      ],
+      "answer": 0,
+      "explain": "Patan's Mi Pwa Lakhe performs a fire-blowing ritual of protection."
+    },
+    {
+      "id": "mahakali-pyakhan-q1",
+      "entityId": "mahakali-pyakhan",
+      "category": "dances",
+      "q": "Which demons do the goddesses fight in Mahakali Pyakhan?",
+      "options": [
+        "Shumbha and Nishumbha",
+        "Ravana and Kumbhakarna",
+        "Hiranyakashipu"
+      ],
+      "answer": 0,
+      "explain": "The goddesses battle Shumbha and Nishumbha."
+    },
+    {
+      "id": "navadurga-dance-q1",
+      "entityId": "navadurga-dance",
+      "category": "dances",
+      "q": "Where in Patan do the Thecho Navadurga dancers perform at Dashain?",
+      "options": [
+        "Mul Chowk",
+        "Kumbheshwar",
+        "Jawalakhel",
+        "Pimbahal"
+      ],
+      "answer": 0,
+      "explain": "They dance at Mul Chowk in Patan Durbar Square."
+    },
+    {
+      "id": "navadurga-dance-q2",
+      "entityId": "navadurga-dance",
+      "category": "dances",
+      "q": "How often is the great Navadurga Jatra held?",
+      "options": [
+        "Every year",
+        "Every 5 years",
+        "Every 12 years",
+        "Every 50 years"
+      ],
+      "answer": 2,
+      "explain": "The Barabarse Jatra takes place every 12 years."
+    },
+    {
+      "id": "pulukisi-q1",
+      "entityId": "pulukisi",
+      "category": "dances",
+      "q": "How many dancers form Pulukisi?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "answer": 1,
+      "explain": "Two dancers form the elephant."
+    },
+    {
+      "id": "pulukisi-q2",
+      "entityId": "pulukisi",
+      "category": "dances",
+      "q": "Whose elephant is Pulukisi?",
+      "options": [
+        "Shiva's",
+        "Indra's",
+        "Ganesh's",
+        "The king's"
+      ],
+      "answer": 1,
+      "explain": "Pulukisi is the white elephant of Indra."
+    },
+    {
+      "id": "bhoto-jatra-q1",
+      "entityId": "bhoto-jatra",
+      "category": "festivals",
+      "q": "What does \"bhoto\" mean?",
+      "options": [
+        "Chariot",
+        "Vest",
+        "Rain",
+        "Serpent"
+      ],
+      "answer": 1,
+      "explain": "Bhoto means vest. A jewelled vest is shown at the ceremony."
+    },
+    {
+      "id": "bhoto-jatra-q2",
+      "entityId": "bhoto-jatra",
+      "category": "festivals",
+      "q": "Who gave the farmer the vest in the legend?",
+      "options": [
+        "A king of Patan",
+        "Karkotaka Naga, the serpent king",
+        "The Kumari",
+        "A merchant"
+      ],
+      "answer": 1,
+      "explain": "The legend says the serpent king Karkotaka Naga gave it."
+    },
+    {
+      "id": "bisket-jatra-q1",
+      "entityId": "bisket-jatra",
+      "category": "festivals",
+      "q": "Which calendar does Bisket Jatra follow?",
+      "options": [
+        "Lunar Nepal Sambat",
+        "Solar calendar",
+        "Chinese calendar",
+        "Tibetan calendar"
+      ],
+      "answer": 1,
+      "explain": "It follows the solar calendar and marks the solar New Year."
+    },
+    {
+      "id": "bisket-jatra-q2",
+      "entityId": "bisket-jatra",
+      "category": "festivals",
+      "q": "In which city is Bisket Jatra mainly held?",
+      "options": [
+        "Lalitpur",
+        "Bhaktapur",
+        "Kirtipur",
+        "Kathmandu"
+      ],
+      "answer": 1,
+      "explain": "It is Bhaktapur's festival."
+    },
+    {
+      "id": "buddha-jayanti-q1",
+      "entityId": "buddha-jayanti",
+      "category": "festivals",
+      "q": "Where was the Buddha born?",
+      "options": [
+        "Patan",
+        "Lumbini",
+        "Bhaktapur",
+        "Kathmandu"
+      ],
+      "answer": 1,
+      "explain": "The Buddha was born at Lumbini, in present-day Nepal."
+    },
+    {
+      "id": "buddha-jayanti-q2",
+      "entityId": "buddha-jayanti",
+      "category": "festivals",
+      "q": "What do Newar Buddhists call Buddha Jayanti?",
+      "options": [
+        "Swanya Punhi",
+        "Yomari Punhi",
+        "Gun Punhi",
+        "Mohani"
+      ],
+      "answer": 0,
+      "explain": "Newar festival lists name it Swanya Punhi."
+    },
+    {
+      "id": "gai-jatra-saparu-q1",
+      "entityId": "gai-jatra-saparu",
+      "category": "festivals",
+      "q": "What does \"sa\" mean in Nepal Bhasa?",
+      "options": [
+        "Cow",
+        "Light",
+        "Rain",
+        "King"
+      ],
+      "answer": 0,
+      "explain": "Sa means cow, which is why the festival is called Gai (cow) Jatra."
+    },
+    {
+      "id": "gai-jatra-saparu-q2",
+      "entityId": "gai-jatra-saparu",
+      "category": "festivals",
+      "q": "Which king is popularly credited with Gai Jatra?",
+      "options": [
+        "Siddhi Narasimha Malla",
+        "Pratap Malla",
+        "Narendra Deva",
+        "Gunakamadeva"
+      ],
+      "answer": 1,
+      "explain": "Popular tradition credits Pratap Malla, though historians question it."
+    },
+    {
+      "id": "gathamuga-charhe-q1",
+      "entityId": "gathamuga-charhe",
+      "category": "festivals",
+      "q": "What do people wear on Gathamuga to keep evil away?",
+      "options": [
+        "Gold necklaces",
+        "Iron rings",
+        "Flower garlands",
+        "Red caps"
+      ],
+      "answer": 1,
+      "explain": "People wear iron rings, believing iron keeps spirits away."
+    },
+    {
+      "id": "gathamuga-charhe-q2",
+      "entityId": "gathamuga-charhe",
+      "category": "festivals",
+      "q": "What happens to the effigy in the evening?",
+      "options": [
+        "It is kept in a temple",
+        "It is burned",
+        "It is buried",
+        "It is sold"
+      ],
+      "answer": 1,
+      "explain": "The effigy is dragged through the streets and burned."
+    },
+    {
+      "id": "ghode-jatra-q1",
+      "entityId": "ghode-jatra",
+      "category": "festivals",
+      "q": "What is the demon in the Ghode Jatra legend called?",
+      "options": [
+        "Gathamuga",
+        "Gurumapa",
+        "Lakhe",
+        "Mara"
+      ],
+      "answer": 1,
+      "explain": "Gurumapa is said to have lived at Tundikhel."
+    },
+    {
+      "id": "ghode-jatra-q2",
+      "entityId": "ghode-jatra",
+      "category": "festivals",
+      "q": "Who stages the horse displays at Tundikhel?",
+      "options": [
+        "Jyapu Samaj",
+        "Nepal Army",
+        "Guthi Sansthan",
+        "Patan Museum"
+      ],
+      "answer": 1,
+      "explain": "The Nepal Army organises the displays."
+    },
+    {
+      "id": "gunla-q1",
+      "entityId": "gunla",
+      "category": "festivals",
+      "q": "Which stupa do Gunla Bajan bands visit?",
+      "options": [
+        "Boudhanath",
+        "Swayambhu",
+        "Chabahil",
+        "Mahabouddha"
+      ],
+      "answer": 1,
+      "explain": "Early-morning pilgrimages with Gunla Bajan go to Swayambhu."
+    },
+    {
+      "id": "gunla-q2",
+      "entityId": "gunla",
+      "category": "festivals",
+      "q": "What is Dyah Thayegu?",
+      "options": [
+        "A horse race",
+        "Making small clay stupas",
+        "A chariot pull",
+        "A feast"
+      ],
+      "answer": 1,
+      "explain": "Dyah Thayegu is making small stupas from black clay with a mould."
+    },
+    {
+      "id": "holi-in-newar-tradition-q1",
+      "entityId": "holi-in-newar-tradition",
+      "category": "festivals",
+      "q": "Which Newar group raises the Chir at Basantapur?",
+      "options": [
+        "Manandhars of Ason",
+        "Jyapus of Khokana",
+        "Shakyas of Patan",
+        "Chitrakars"
+      ],
+      "answer": 0,
+      "explain": "The Dhaalasikwo Manandhars of Ason raise the Chir."
+    },
+    {
+      "id": "holi-in-newar-tradition-q2",
+      "entityId": "holi-in-newar-tradition",
+      "category": "festivals",
+      "q": "Where in Patan is coloured cloth hung for Holi?",
+      "options": [
+        "Golden Temple",
+        "Krishna Temple",
+        "Kumbheshwar Temple",
+        "Mahabouddha"
+      ],
+      "answer": 1,
+      "explain": "Cloth is hung at the Krishna Temple in Patan Durbar Square."
+    },
+    {
+      "id": "krishna-janmashtami-patan-q1",
+      "entityId": "krishna-janmashtami-patan",
+      "category": "festivals",
+      "q": "Who built Krishna Mandir in Patan?",
+      "options": [
+        "Pratap Malla",
+        "Siddhi Narasimha Malla",
+        "Jayasthiti Malla",
+        "Narendra Deva"
+      ],
+      "answer": 1,
+      "explain": "Most sources say Siddhi Narasimha Malla completed it in 1637."
+    },
+    {
+      "id": "krishna-janmashtami-patan-q2",
+      "entityId": "krishna-janmashtami-patan",
+      "category": "festivals",
+      "q": "At what time is Krishna believed to have been born?",
+      "options": [
+        "Sunrise",
+        "Noon",
+        "Midnight",
+        "Sunset"
+      ],
+      "answer": 2,
+      "explain": "Krishna is said to have been born at midnight, which is why some keep vigil."
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela-q1",
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "category": "festivals",
+      "q": "Which lake is the Kumbheshwar pond believed to be fed by?",
+      "options": [
+        "Phewa",
+        "Gosainkunda",
+        "Rara",
+        "Taudaha"
+      ],
+      "answer": 1,
+      "explain": "Popular belief links the pond to Gosainkunda."
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela-q2",
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "category": "festivals",
+      "q": "Who built Kumbheshwar temple?",
+      "options": [
+        "Jayasthiti Malla",
+        "Pratap Malla",
+        "Amar Malla",
+        "Narendra Deva"
+      ],
+      "answer": 0,
+      "explain": "Jayasthiti Malla built it around 1392."
+    },
+    {
+      "id": "mataya-q1",
+      "entityId": "mataya",
+      "category": "festivals",
+      "q": "What does \"mata\" mean in Mataya?",
+      "options": [
+        "Mother",
+        "Light",
+        "Horn",
+        "Rain"
+      ],
+      "answer": 1,
+      "explain": "Mata means light or lamp, and ya means procession."
+    },
+    {
+      "id": "mataya-q2",
+      "entityId": "mataya",
+      "category": "festivals",
+      "q": "When is Mataya held?",
+      "options": [
+        "On Nepal Sambat New Year",
+        "The day after Gai Jatra",
+        "On Buddha Jayanti",
+        "During Dashain"
+      ],
+      "answer": 1,
+      "explain": "Mataya falls the day after Gai Jatra in Gunla."
+    },
+    {
+      "id": "mha-puja-q1",
+      "entityId": "mha-puja",
+      "category": "festivals",
+      "q": "What does \"Mha Puja\" mean?",
+      "options": [
+        "Worship of the moon",
+        "Worship of the self",
+        "Worship of crows",
+        "Worship of brothers"
+      ],
+      "answer": 1,
+      "explain": "Mha Puja means worship of the self or body."
+    },
+    {
+      "id": "mha-puja-q2",
+      "entityId": "mha-puja",
+      "category": "festivals",
+      "q": "Which fruit in the basket symbolises long life?",
+      "options": [
+        "Banana",
+        "Citron",
+        "Apple",
+        "Pomegranate"
+      ],
+      "answer": 1,
+      "explain": "Citron (tahsibwa) symbolises long life."
+    },
+    {
+      "id": "mohani-dashain-q1",
+      "entityId": "mohani-dashain",
+      "category": "festivals",
+      "q": "What is sown on the first day of Mohani?",
+      "options": [
+        "Rice",
+        "Barley",
+        "Mustard",
+        "Wheat"
+      ],
+      "answer": 1,
+      "explain": "Barley is sown in sand and grows into jamara shoots."
+    },
+    {
+      "id": "mohani-dashain-q2",
+      "entityId": "mohani-dashain",
+      "category": "festivals",
+      "q": "Which dance is performed in Patan during Mohani?",
+      "options": [
+        "Lakhe dance",
+        "Astamatrika (Ga Pyakhan)",
+        "Kartik Naach",
+        "Ghintang Ghisi"
+      ],
+      "answer": 1,
+      "explain": "The Astamatrika masked dance is performed in the Patan palace courtyard."
+    },
+    {
+      "id": "nag-panchami-q1",
+      "entityId": "nag-panchami",
+      "category": "festivals",
+      "q": "Where do households place the naga picture?",
+      "options": [
+        "On the roof",
+        "Above the main door",
+        "In the river",
+        "Under the bed"
+      ],
+      "answer": 1,
+      "explain": "The picture is pasted over the main door."
+    },
+    {
+      "id": "nag-panchami-q2",
+      "entityId": "nag-panchami",
+      "category": "festivals",
+      "q": "Which community traditionally paints the naga pictures?",
+      "options": [
+        "Chitrakar",
+        "Jyapu",
+        "Shakya",
+        "Manandhar"
+      ],
+      "answer": 0,
+      "explain": "Chitrakar painters print and hand-colour them."
+    },
+    {
+      "id": "nepal-sambat-new-year-q1",
+      "entityId": "nepal-sambat-new-year",
+      "category": "festivals",
+      "q": "Who is credited by tradition with starting Nepal Sambat?",
+      "options": [
+        "Sankhadhar Sakhwa",
+        "Pratap Malla",
+        "Narendra Deva",
+        "Siddhi Narasimha Malla"
+      ],
+      "answer": 0,
+      "explain": "Folklore credits Sankhadhar Sakhwa, who cleared people's debts."
+    },
+    {
+      "id": "nepal-sambat-new-year-q2",
+      "entityId": "nepal-sambat-new-year",
+      "category": "festivals",
+      "q": "What are the New Year street parades called?",
+      "options": [
+        "Bhintuna rallies",
+        "Kumari Jatra",
+        "Mataya",
+        "Paya"
+      ],
+      "answer": 0,
+      "explain": "Newa communities hold Bhintuna rallies on the New Year."
+    },
+    {
+      "id": "pahan-charhe-q1",
+      "entityId": "pahan-charhe",
+      "category": "festivals",
+      "q": "What does \"pahan\" mean?",
+      "options": [
+        "Goddess",
+        "Guest",
+        "Horse",
+        "Flower"
+      ],
+      "answer": 1,
+      "explain": "Pahan means guest; feasting with guests is central."
+    },
+    {
+      "id": "pahan-charhe-q2",
+      "entityId": "pahan-charhe",
+      "category": "festivals",
+      "q": "Where do the three sister goddesses meet on the last day?",
+      "options": [
+        "Patan Durbar Square",
+        "Asan",
+        "Bhaktapur",
+        "Jawalakhel"
+      ],
+      "answer": 1,
+      "explain": "The three Ajima palanquins meet at Asan market square."
+    },
+    {
+      "id": "pancha-dan-q1",
+      "entityId": "pancha-dan",
+      "category": "festivals",
+      "q": "Which of these is one of the main gifts of Pancha Dan?",
+      "options": [
+        "Salt",
+        "Gold",
+        "Silk",
+        "Horses"
+      ],
+      "answer": 0,
+      "explain": "The main gifts are unhusked rice, husked rice, wheat, salt and money."
+    },
+    {
+      "id": "pancha-dan-q2",
+      "entityId": "pancha-dan",
+      "category": "festivals",
+      "q": "Who receives the alms?",
+      "options": [
+        "Vajracharya and Shakya",
+        "The king",
+        "Soldiers",
+        "Merchants"
+      ],
+      "answer": 0,
+      "explain": "Vajracharya and Shakya receive the offerings."
+    },
+    {
+      "id": "rato-machhindranath-jatra-q1",
+      "entityId": "rato-machhindranath-jatra",
+      "category": "festivals",
+      "q": "What is the chariot built without?",
+      "options": [
+        "Wood",
+        "Metal nails",
+        "Rope",
+        "Rattan"
+      ],
+      "answer": 1,
+      "explain": "The chariot is joined with wooden joints, rope and rattan, with no metal nails."
+    },
+    {
+      "id": "rato-machhindranath-jatra-q2",
+      "entityId": "rato-machhindranath-jatra",
+      "category": "festivals",
+      "q": "Which group provides the teams who pull the chariot?",
+      "options": [
+        "Jyapu Samaj",
+        "Nepal Army",
+        "Guthi Sansthan",
+        "Kartik Naach Committee"
+      ],
+      "answer": 0,
+      "explain": "An academic study names the Jyapu Samaj as providing the large group needed to pull the chariot."
+    },
+    {
+      "id": "rato-machhindranath-jatra-q3",
+      "entityId": "rato-machhindranath-jatra",
+      "category": "festivals",
+      "q": "Where does the festival end?",
+      "options": [
+        "Bungamati",
+        "Pulchowk",
+        "Jawalakhel",
+        "Basantapur"
+      ],
+      "answer": 2,
+      "explain": "The procession ends at Jawalakhel with the Bhoto Jatra."
+    },
+    {
+      "id": "sakimila-punhi-q1",
+      "entityId": "sakimila-punhi",
+      "category": "festivals",
+      "q": "What does \"saki\" mean?",
+      "options": [
+        "Rice",
+        "Taro",
+        "Moon",
+        "Temple"
+      ],
+      "answer": 1,
+      "explain": "Saki means taro, the root vegetable boiled and eaten on this day."
+    },
+    {
+      "id": "sakimila-punhi-q2",
+      "entityId": "sakimila-punhi",
+      "category": "festivals",
+      "q": "What are Halimali made of?",
+      "options": [
+        "Clay",
+        "Roasted grains",
+        "Flowers",
+        "Cloth"
+      ],
+      "answer": 1,
+      "explain": "Halimali are pictures made from roasted grains such as maize, soybeans and wheat."
+    },
+    {
+      "id": "samyak-mahadan-q1",
+      "entityId": "samyak-mahadan",
+      "category": "festivals",
+      "q": "How often is Samyak Mahadan held in Patan?",
+      "options": [
+        "Every year",
+        "Every five years",
+        "Every twelve years",
+        "Every hundred years"
+      ],
+      "answer": 1,
+      "explain": "Patan holds it every five years; Kathmandu every 12; Bhaktapur yearly."
+    },
+    {
+      "id": "samyak-mahadan-q2",
+      "entityId": "samyak-mahadan",
+      "category": "festivals",
+      "q": "Which Buddha's images are gathered for Samyak?",
+      "options": [
+        "Dipankara",
+        "Maitreya",
+        "Amitabha",
+        "Vairochana"
+      ],
+      "answer": 0,
+      "explain": "Images of Dipankara Buddha are assembled at Nag Bahal."
+    },
+    {
+      "id": "seto-machhindranath-jatra-q1",
+      "entityId": "seto-machhindranath-jatra",
+      "category": "festivals",
+      "q": "How many days does the Seto Machhindranath chariot procession last?",
+      "options": [
+        "One",
+        "Three",
+        "Thirty",
+        "Nine"
+      ],
+      "answer": 1,
+      "explain": "It is held over three days."
+    },
+    {
+      "id": "seto-machhindranath-jatra-q2",
+      "entityId": "seto-machhindranath-jatra",
+      "category": "festivals",
+      "q": "Where does the procession begin?",
+      "options": [
+        "Jamal",
+        "Pulchowk",
+        "Bhaktapur",
+        "Bungamati"
+      ],
+      "answer": 0,
+      "explain": "The image is believed to have been found at Jamal, where the procession starts."
+    },
+    {
+      "id": "sikali-jatra-q1",
+      "entityId": "sikali-jatra",
+      "category": "festivals",
+      "q": "Which festival does Khokana replace with Sikali Jatra?",
+      "options": [
+        "Tihar",
+        "Dashain",
+        "Holi",
+        "Indra Jatra"
+      ],
+      "answer": 1,
+      "explain": "Khokana never adopted Dashain and celebrates Sikali Jatra at that time instead."
+    },
+    {
+      "id": "sikali-jatra-q2",
+      "entityId": "sikali-jatra",
+      "category": "festivals",
+      "q": "How many masked deities dance in Sikali Jatra?",
+      "options": [
+        "Four",
+        "Nine",
+        "Fourteen",
+        "Twenty"
+      ],
+      "answer": 2,
+      "explain": "Fourteen masked deities perform the ritual dance."
+    },
+    {
+      "id": "sithi-nakha-q1",
+      "entityId": "sithi-nakha",
+      "category": "festivals",
+      "q": "What do communities clean on Sithi Nakha?",
+      "options": [
+        "Temples",
+        "Water sources such as wells and spouts",
+        "Chariots",
+        "Roads"
+      ],
+      "answer": 1,
+      "explain": "Wells, ponds and stone spouts are cleaned before the monsoon."
+    },
+    {
+      "id": "sithi-nakha-q2",
+      "entityId": "sithi-nakha",
+      "category": "festivals",
+      "q": "Whose birthday is celebrated on Sithi Nakha?",
+      "options": [
+        "Krishna",
+        "Kumar",
+        "Indra",
+        "Buddha"
+      ],
+      "answer": 1,
+      "explain": "Sithi Nakha is also Kumar Shashthi, Kumar's birthday."
+    },
+    {
+      "id": "swanti-tihar-q1",
+      "entityId": "swanti-tihar",
+      "category": "festivals",
+      "q": "Which animal is honoured on the first day of Swanti?",
+      "options": [
+        "Cow",
+        "Crow",
+        "Dog",
+        "Elephant"
+      ],
+      "answer": 1,
+      "explain": "Kwah Puja honours crows, seen as messengers of death."
+    },
+    {
+      "id": "swanti-tihar-q2",
+      "entityId": "swanti-tihar",
+      "category": "festivals",
+      "q": "What does \"kija\" mean?",
+      "options": [
+        "Sister",
+        "Brother",
+        "Self",
+        "Light"
+      ],
+      "answer": 1,
+      "explain": "Kija means brother; Kija Puja honours brothers."
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre-q1",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "category": "festivals",
+      "q": "What is Sila Chahre?",
+      "options": [
+        "The Newar name for Maha Shivaratri",
+        "A harvest dance",
+        "A kind of drum",
+        "A wedding rite"
+      ],
+      "answer": 0,
+      "explain": "Sila Chahre is the Newar name for Maha Shivaratri."
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre-q2",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "category": "festivals",
+      "q": "What do children do on Shree Panchami?",
+      "options": [
+        "Fly kites",
+        "Write their first letters",
+        "Pull a chariot",
+        "Light bonfires"
+      ],
+      "answer": 1,
+      "explain": "Children write their first letters on the walls of Saraswati shrines."
+    },
+    {
+      "id": "yenya-indra-jatra-q1",
+      "entityId": "yenya-indra-jatra",
+      "category": "festivals",
+      "q": "What opens Yenya?",
+      "options": [
+        "Lighting lamps",
+        "Raising the Yosin pole",
+        "A horse race",
+        "Burning an effigy"
+      ],
+      "answer": 1,
+      "explain": "Yosin Thanegu, the raising of Indra's pole, opens the festival."
+    },
+    {
+      "id": "yenya-indra-jatra-q2",
+      "entityId": "yenya-indra-jatra",
+      "category": "festivals",
+      "q": "In what year did the Kumari Jatra begin?",
+      "options": [
+        "1637",
+        "1756",
+        "1015",
+        "2012"
+      ],
+      "answer": 1,
+      "explain": "Kumari Jatra began in 1756 under Jaya Prakash Malla."
+    },
+    {
+      "id": "yomari-punhi-q1",
+      "entityId": "yomari-punhi",
+      "category": "festivals",
+      "q": "Which goddess is thanked on Yomari Punhi?",
+      "options": [
+        "Lakshmi",
+        "Annapurna",
+        "Taleju",
+        "Kumari"
+      ],
+      "answer": 1,
+      "explain": "Yomari are offered to Annapurna, goddess of grain."
+    },
+    {
+      "id": "yomari-punhi-q2",
+      "entityId": "yomari-punhi",
+      "category": "festivals",
+      "q": "What is yomari made from?",
+      "options": [
+        "Wheat flour",
+        "Rice flour from the new harvest",
+        "Lentils",
+        "Millet"
+      ],
+      "answer": 1,
+      "explain": "Yomari is made from flour of newly harvested rice."
+    },
+    {
+      "id": "gurumapa-legend-q1",
+      "entityId": "gurumapa-legend",
+      "category": "folklore",
+      "q": "Where does Gurumapa live in the legend after leaving Itum Bahal?",
+      "options": [
+        "Tundikhel",
+        "Bungamati",
+        "Swayambhu",
+        "Patan Durbar Square"
+      ],
+      "answer": 0,
+      "explain": "He moved to the open field of Tundikhel in exchange for a yearly feast."
+    },
+    {
+      "id": "kumari-legend-q1",
+      "entityId": "kumari-legend",
+      "category": "folklore",
+      "q": "In the popular legend, what game did Taleju play with the king?",
+      "options": [
+        "Dice (tripasa)",
+        "Chess",
+        "Cards",
+        "Kite fighting"
+      ],
+      "answer": 0,
+      "explain": "She played the dice game tripasa with him each night."
+    },
+    {
+      "id": "lakhe-legend-q1",
+      "entityId": "lakhe-legend",
+      "category": "folklore",
+      "q": "In the Majipa legend, what did the king ask the Lakhe to do?",
+      "options": [
+        "Protect the town's children",
+        "Leave the valley forever",
+        "Build a temple",
+        "Bring rain"
+      ],
+      "answer": 0,
+      "explain": "He was spared on condition he give up eating people and protect the children."
+    },
+    {
+      "id": "lalitpur-name-legend-q1",
+      "entityId": "lalitpur-name-legend",
+      "category": "folklore",
+      "q": "What does \"Lalit\" mean in the legend?",
+      "options": [
+        "Handsome",
+        "Farmer",
+        "Water",
+        "King"
+      ],
+      "answer": 0,
+      "explain": "The king named the farmer Lalit, meaning handsome."
+    },
+    {
+      "id": "lalitpur-name-legend-q2",
+      "entityId": "lalitpur-name-legend",
+      "category": "folklore",
+      "q": "What is Patan called in Nepal Bhasa?",
+      "options": [
+        "Yala",
+        "Khwopa",
+        "Yen",
+        "Kirtipur"
+      ],
+      "answer": 0,
+      "explain": "Patan's Nepal Bhasa name is Yala."
+    },
+    {
+      "id": "newar-seasonal-folk-songs-q1",
+      "entityId": "newar-seasonal-folk-songs",
+      "category": "folklore",
+      "q": "What is Sitala Maju about?",
+      "options": [
+        "Children expelled from the valley for fear of smallpox",
+        "A rice harvest",
+        "A royal wedding",
+        "Building a temple"
+      ],
+      "answer": 0,
+      "explain": "It mourns the expulsion of children ordered by King Rana Bahadur Shah, who feared smallpox."
+    },
+    {
+      "id": "rato-machhindranath-legend-q1",
+      "entityId": "rato-machhindranath-legend",
+      "category": "folklore",
+      "q": "In the legend, why did the rain stop?",
+      "options": [
+        "Gorakhnath sat on the rain-giving serpents",
+        "The king forgot a festival",
+        "A demon drank the rivers",
+        "The mountains blocked the clouds"
+      ],
+      "answer": 0,
+      "explain": "Gorakhnath meditated sitting on the serpents that bring rain."
+    },
+    {
+      "id": "rato-machhindranath-legend-q2",
+      "entityId": "rato-machhindranath-legend",
+      "category": "folklore",
+      "q": "What does the Newar name \"Bunga Dyah\" mean?",
+      "options": [
+        "God of Bungamati",
+        "Red chariot",
+        "King of serpents",
+        "Rain cloud"
+      ],
+      "answer": 0,
+      "explain": "Bunga Dyah means the god of Bungamati."
+    },
+    {
+      "id": "aila-q1",
+      "entityId": "aila",
+      "category": "food",
+      "q": "What is aila poured from at a Newar feast?",
+      "options": [
+        "A glass bottle",
+        "A vessel called the anti",
+        "A teapot"
+      ],
+      "answer": 1,
+      "explain": "Aila is poured from a traditional vessel called the anti."
+    },
+    {
+      "id": "alu-tama-q1",
+      "entityId": "alu-tama",
+      "category": "food",
+      "q": "Which two main vegetables are in alu tama?",
+      "options": [
+        "Potato and bamboo shoot",
+        "Carrot and pea",
+        "Tomato and onion"
+      ],
+      "answer": 0,
+      "explain": "Alu is potato and tama is bamboo shoot."
+    },
+    {
+      "id": "bara-wo-q1",
+      "entityId": "bara-wo",
+      "category": "food",
+      "q": "Which festival is especially known for wo?",
+      "options": [
+        "Sithi Nakha",
+        "Yomari Punhi",
+        "Holi"
+      ],
+      "answer": 0,
+      "explain": "Wo is the special preparation for Sithi Nakha."
+    },
+    {
+      "id": "bara-wo-q2",
+      "entityId": "bara-wo",
+      "category": "food",
+      "q": "What is wo mainly made from?",
+      "options": [
+        "Rice flour",
+        "Ground lentil paste",
+        "Potato"
+      ],
+      "answer": 1,
+      "explain": "Wo is made from lentil paste, most often black gram."
+    },
+    {
+      "id": "beaten-rice-baji-q1",
+      "entityId": "beaten-rice-baji",
+      "category": "food",
+      "q": "What is baji called in Nepali?",
+      "options": [
+        "Chiura",
+        "Dal",
+        "Roti"
+      ],
+      "answer": 0,
+      "explain": "Baji is called chiura in Nepali."
+    },
+    {
+      "id": "beaten-rice-baji-q2",
+      "entityId": "beaten-rice-baji",
+      "category": "food",
+      "q": "Which tool was traditionally used to beat rice into baji?",
+      "options": [
+        "A dhiki or okhal",
+        "A spinning wheel",
+        "A loom"
+      ],
+      "answer": 0,
+      "explain": "Rice was beaten with an okhal (mortar and pestle) or a dhiki (rice beater)."
+    },
+    {
+      "id": "chatamari-q1",
+      "entityId": "chatamari",
+      "category": "food",
+      "q": "What is chatamari mainly made from?",
+      "options": [
+        "Wheat flour",
+        "Rice flour",
+        "Lentils"
+      ],
+      "answer": 1,
+      "explain": "Chatamari is a crepe of rice-flour paste."
+    },
+    {
+      "id": "choila-q1",
+      "entityId": "choila",
+      "category": "food",
+      "q": "What does \"haku\" mean in haku chhoyala?",
+      "options": [
+        "Hot",
+        "Black",
+        "Sweet"
+      ],
+      "answer": 1,
+      "explain": "Haku means black, from the meat being charred over a straw fire."
+    },
+    {
+      "id": "choila-q2",
+      "entityId": "choila",
+      "category": "food",
+      "q": "What is traditionally used as fuel to roast haku chhoyala?",
+      "options": [
+        "Rice and wheat straw",
+        "Coal",
+        "Gas"
+      ],
+      "answer": 0,
+      "explain": "The meat is roasted over burning rice and wheat straw."
+    },
+    {
+      "id": "dhau-baji-q1",
+      "entityId": "dhau-baji",
+      "category": "food",
+      "q": "On which day is curd with beaten rice traditionally eaten after planting rice?",
+      "options": [
+        "Asar 15",
+        "Magh 1",
+        "Baisakh 1"
+      ],
+      "answer": 0,
+      "explain": "Asar 15 is paddy-planting day, marked with curd and beaten rice."
+    },
+    {
+      "id": "ghya-chaku-q1",
+      "entityId": "ghya-chaku",
+      "category": "food",
+      "q": "On which day do Newars eat ghee and chaku?",
+      "options": [
+        "The first day of Magh (Ghya Chaku Sanhu)",
+        "Gunhu Punhi",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "Ghee and chaku are eaten on the first day of Magh, Maghe Sankranti."
+    },
+    {
+      "id": "gwaramari-q1",
+      "entityId": "gwaramari",
+      "category": "food",
+      "q": "What does \"gwaramari\" mean?",
+      "options": [
+        "Round bread",
+        "Hot soup",
+        "Black meat"
+      ],
+      "answer": 0,
+      "explain": "Gwara means round and mari means bread."
+    },
+    {
+      "id": "juju-dhau-q1",
+      "entityId": "juju-dhau",
+      "category": "food",
+      "q": "Which town is Juju Dhau a speciality of?",
+      "options": [
+        "Lalitpur",
+        "Bhaktapur",
+        "Pokhara"
+      ],
+      "answer": 1,
+      "explain": "Juju Dhau is a speciality of Bhaktapur."
+    },
+    {
+      "id": "juju-dhau-q2",
+      "entityId": "juju-dhau",
+      "category": "food",
+      "q": "What is Juju Dhau set in?",
+      "options": [
+        "Plastic cups",
+        "Unglazed clay pots",
+        "Glass jars"
+      ],
+      "answer": 1,
+      "explain": "It is set in unglazed red clay pots called kataaro."
+    },
+    {
+      "id": "kachila-q1",
+      "entityId": "kachila",
+      "category": "food",
+      "q": "What is poured over kachila while it is prepared?",
+      "options": [
+        "Hot mustard oil with fenugreek",
+        "Sugar syrup",
+        "Yogurt"
+      ],
+      "answer": 0,
+      "explain": "Mustard oil heated with fenugreek seeds is poured over the minced meat."
+    },
+    {
+      "id": "kwati-q1",
+      "entityId": "kwati",
+      "category": "food",
+      "q": "What does \"kwati\" mean in Nepal Bhasa?",
+      "options": [
+        "Sweet bread",
+        "Hot soup",
+        "Rice beer"
+      ],
+      "answer": 1,
+      "explain": "Kwa means hot and ti means soup."
+    },
+    {
+      "id": "kwati-q2",
+      "entityId": "kwati",
+      "category": "food",
+      "q": "On which day is kwati traditionally eaten?",
+      "options": [
+        "Gunhu Punhi (Janai Purnima)",
+        "Yomari Punhi",
+        "Maghe Sankranti"
+      ],
+      "answer": 0,
+      "explain": "Kwati is eaten on Gunhu Punhi, the same day as Janai Purnima."
+    },
+    {
+      "id": "lakhamari-q1",
+      "entityId": "lakhamari",
+      "category": "food",
+      "q": "When is lakhamari sent to the bride's family?",
+      "options": [
+        "With the wedding invitation",
+        "At Dashain only",
+        "At a child's first rice feeding"
+      ],
+      "answer": 0,
+      "explain": "The groom's family sends lakhamari together with the wedding invitation."
+    },
+    {
+      "id": "lapte-leaf-plate-q1",
+      "entityId": "lapte-leaf-plate",
+      "category": "food",
+      "q": "What are lapte made from?",
+      "options": [
+        "Clay",
+        "Stitched sal leaves",
+        "Brass"
+      ],
+      "answer": 1,
+      "explain": "A lapte is made by stitching sal leaves together."
+    },
+    {
+      "id": "newar-buffalo-dishes-q1",
+      "entityId": "newar-buffalo-dishes",
+      "category": "food",
+      "q": "What is bhuttan made from?",
+      "options": [
+        "Buffalo intestines",
+        "Rice flour",
+        "Black lentils",
+        "Bamboo shoots"
+      ],
+      "answer": 0,
+      "explain": "Bhuttan is stir-fried buffalo intestines; one Patan version also includes liver."
+    },
+    {
+      "id": "newar-buffalo-dishes-q2",
+      "entityId": "newar-buffalo-dishes",
+      "category": "food",
+      "q": "What happens to the bones after takha broth is made?",
+      "options": [
+        "They are thrown away",
+        "They are reused as firewood",
+        "They are carved into tools"
+      ],
+      "answer": 1,
+      "explain": "The bones are boiled in a sack, removed and then used as firewood, so nothing is wasted."
+    },
+    {
+      "id": "newari-bhoj-q1",
+      "entityId": "newari-bhoj",
+      "category": "food",
+      "q": "Who is served first at a Newar feast?",
+      "options": [
+        "The youngest child",
+        "The eldest guest",
+        "The host"
+      ],
+      "answer": 1,
+      "explain": "Guests sit by seniority and the eldest is served first."
+    },
+    {
+      "id": "newari-bhoj-q2",
+      "entityId": "newari-bhoj",
+      "category": "food",
+      "q": "What is the first food placed on the leaf plate?",
+      "options": [
+        "Yogurt",
+        "Beaten rice",
+        "Fruit"
+      ],
+      "answer": 1,
+      "explain": "The feast opens with two handfuls of beaten rice."
+    },
+    {
+      "id": "newari-bhoj-q3",
+      "entityId": "newari-bhoj",
+      "category": "food",
+      "q": "What formally ends the feast?",
+      "options": [
+        "Fruit slices with salt (sisapusa)",
+        "Rice beer",
+        "Kwati"
+      ],
+      "answer": 0,
+      "explain": "Sisapusa, fruit and vegetable slices with a pinch of salt, closes the feast."
+    },
+    {
+      "id": "paun-kwa-q1",
+      "entityId": "paun-kwa",
+      "category": "food",
+      "q": "Which fruit is paun kwa made from?",
+      "options": [
+        "Lapsi (hog plum)",
+        "Mango",
+        "Banana"
+      ],
+      "answer": 0,
+      "explain": "Paun kwa is made from the pulp of lapsi, the hog plum."
+    },
+    {
+      "id": "samay-baji-q1",
+      "entityId": "samay-baji",
+      "category": "food",
+      "q": "What is the base of a samay baji platter?",
+      "options": [
+        "Steamed rice",
+        "Beaten rice (baji)",
+        "Wheat bread",
+        "Noodles"
+      ],
+      "answer": 1,
+      "explain": "Samay baji is built on baji, beaten or flattened rice."
+    },
+    {
+      "id": "samay-baji-q2",
+      "entityId": "samay-baji",
+      "category": "food",
+      "q": "During which festival are large samay displays called samay dwoh offered in Kathmandu?",
+      "options": [
+        "Yenya (Indra Jatra)",
+        "Holi",
+        "Buddha Jayanti"
+      ],
+      "answer": 0,
+      "explain": "Neighbourhoods display and share samay dwoh during Yenya (Indra Jatra)."
+    },
+    {
+      "id": "sapu-mhicha-q1",
+      "entityId": "sapu-mhicha",
+      "category": "food",
+      "q": "What is inside sapu mhicha?",
+      "options": [
+        "Bone marrow",
+        "Rice",
+        "Sweet molasses"
+      ],
+      "answer": 0,
+      "explain": "The tripe bags are stuffed with bone marrow."
+    },
+    {
+      "id": "swan-puka-q1",
+      "entityId": "swan-puka",
+      "category": "food",
+      "q": "When is swan puka served at a feast?",
+      "options": [
+        "At the very start",
+        "After the main course, before dessert",
+        "Only as dessert"
+      ],
+      "answer": 1,
+      "explain": "It is served after the main course and before dessert."
+    },
+    {
+      "id": "takha-q1",
+      "entityId": "takha",
+      "category": "food",
+      "q": "What happens to takha overnight?",
+      "options": [
+        "It sets into a jelly",
+        "It turns into bread",
+        "It ferments into beer"
+      ],
+      "answer": 0,
+      "explain": "The broth is left overnight to set into a jelly."
+    },
+    {
+      "id": "takha-q2",
+      "entityId": "takha",
+      "category": "food",
+      "q": "What is added to make sanyakhuna spicy and distinct?",
+      "options": [
+        "Fried dried fish and spices",
+        "Sugar and milk",
+        "Rice flour"
+      ],
+      "answer": 0,
+      "explain": "Sanyakhuna adds fried dried anchovy (sanya), herbs and spices."
+    },
+    {
+      "id": "thwon-q1",
+      "entityId": "thwon",
+      "category": "food",
+      "q": "What is thwon mainly brewed from?",
+      "options": [
+        "Rice",
+        "Apples",
+        "Barley only"
+      ],
+      "answer": 0,
+      "explain": "Thwon is a rice beer; the brown winter variety is made from maize."
+    },
+    {
+      "id": "yomari-q1",
+      "entityId": "yomari",
+      "category": "food",
+      "q": "What festival is yomari made for?",
+      "options": [
+        "Yomari Punhi",
+        "Gai Jatra",
+        "Holi"
+      ],
+      "answer": 0,
+      "explain": "Yomari Punhi, the December full moon, is named after the dumpling."
+    },
+    {
+      "id": "yomari-q2",
+      "entityId": "yomari",
+      "category": "food",
+      "q": "What is the classic sweet filling of yomari?",
+      "options": [
+        "Chocolate",
+        "Chaku (molasses) and sesame",
+        "Cheese"
+      ],
+      "answer": 1,
+      "explain": "Yomari is usually filled with chaku and sesame, or with khuwa."
+    },
+    {
+      "id": "yomari-q3",
+      "entityId": "yomari",
+      "category": "food",
+      "q": "On which birthdays do Newar children wear yomari garlands?",
+      "options": [
+        "Odd-numbered birthdays",
+        "Even-numbered birthdays up to 12",
+        "Only the first"
+      ],
+      "answer": 1,
+      "explain": "Children receive yomari garlands on the 2nd, 4th, 6th, 8th, 10th and 12th birthdays."
+    },
+    {
+      "id": "bungamati-q1",
+      "entityId": "bungamati",
+      "category": "heritage-sites",
+      "q": "Which deity spends part of each year in Bungamati?",
+      "options": [
+        "Rato Machhindranath",
+        "Kumari",
+        "Bhimsen"
+      ],
+      "answer": 0,
+      "explain": "Rato Machhindranath (Bungadyah) lives in Bungamati for part of the year."
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar-q1",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "category": "heritage-sites",
+      "q": "How long does each boy priest serve at the Golden Temple?",
+      "options": [
+        "One day",
+        "One month",
+        "Twelve years"
+      ],
+      "answer": 1,
+      "explain": "Each boy priest (Bapacha) serves for one month."
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar-q2",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "category": "heritage-sites",
+      "q": "According to legend, which sign showed the king where to build?",
+      "options": [
+        "A rat chasing a cat",
+        "A white elephant",
+        "A falling star"
+      ],
+      "answer": 0,
+      "explain": "The chronicle says the site was where a rat chased a cat."
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum-q1",
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "category": "heritage-sites",
+      "q": "When did the Patan Museum open?",
+      "options": [
+        "1734",
+        "1934",
+        "1997"
+      ],
+      "answer": 2,
+      "explain": "The museum was inaugurated in 1997 after the restoration."
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum-q2",
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "category": "heritage-sites",
+      "q": "Keshav Narayan is a form of which god?",
+      "options": [
+        "Shiva",
+        "Vishnu",
+        "Ganesh"
+      ],
+      "answer": 1,
+      "explain": "The courtyard is named after a temple to Keshav Narayan, a form of Vishnu."
+    },
+    {
+      "id": "khokana-q1",
+      "entityId": "khokana",
+      "category": "heritage-sites",
+      "q": "What product is Khokana famous for?",
+      "options": [
+        "Mustard oil",
+        "Pottery",
+        "Paper"
+      ],
+      "answer": 0,
+      "explain": "Khokana is known as the land of oil for its mustard oil."
+    },
+    {
+      "id": "khokana-q2",
+      "entityId": "khokana",
+      "category": "heritage-sites",
+      "q": "When was Khokana nominated for UNESCO listing?",
+      "options": [
+        "1979",
+        "1996",
+        "2015"
+      ],
+      "answer": 1,
+      "explain": "It was nominated in 1996 as a vernacular village and mustard-oil industrial heritage."
+    },
+    {
+      "id": "kirtipur-q1",
+      "entityId": "kirtipur",
+      "category": "heritage-sites",
+      "q": "What is Kirtipur called in Nepal Bhasa?",
+      "options": [
+        "Yala",
+        "Kipu",
+        "Khwopa",
+        "Yen"
+      ],
+      "answer": 1,
+      "explain": "Kirtipur's Nepal Bhasa name is Kipu."
+    },
+    {
+      "id": "kirtipur-q2",
+      "entityId": "kirtipur",
+      "category": "heritage-sites",
+      "q": "In which year did Kirtipur surrender to Prithvi Narayan Shah?",
+      "options": [
+        "1757",
+        "1764",
+        "1767",
+        "1846"
+      ],
+      "answer": 2,
+      "explain": "Kirtipur fell in 1767, after two earlier Gorkhali attacks had failed."
+    },
+    {
+      "id": "krishna-mandir-q1",
+      "entityId": "krishna-mandir",
+      "category": "heritage-sites",
+      "q": "What is Krishna Mandir mainly built from?",
+      "options": [
+        "Brick and timber",
+        "Carved stone",
+        "Bamboo"
+      ],
+      "answer": 1,
+      "explain": "Unlike the pagoda temples around it, Krishna Mandir is built of carved stone."
+    },
+    {
+      "id": "krishna-mandir-q2",
+      "entityId": "krishna-mandir",
+      "category": "heritage-sites",
+      "q": "Which epics are carved on its beams?",
+      "options": [
+        "Mahabharata and Ramayana",
+        "Only the Vedas",
+        "The Jataka tales only"
+      ],
+      "answer": 0,
+      "explain": "The first-floor beam shows the Mahabharata and the second-floor beam the Ramayana."
+    },
+    {
+      "id": "kumbheshwar-temple-q1",
+      "entityId": "kumbheshwar-temple",
+      "category": "heritage-sites",
+      "q": "How many roof tiers does Kumbheshwar Temple have?",
+      "options": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "answer": 2,
+      "explain": "It is one of only two free-standing five-storey temples in Nepal."
+    },
+    {
+      "id": "kumbheshwar-temple-q2",
+      "entityId": "kumbheshwar-temple",
+      "category": "heritage-sites",
+      "q": "Which lake is believed to feed its pond?",
+      "options": [
+        "Phewa",
+        "Gosaikunda",
+        "Rara"
+      ],
+      "answer": 1,
+      "explain": "Popular belief holds that the spring is fed by Gosaikunda."
+    },
+    {
+      "id": "mahabouddha-temple-q1",
+      "entityId": "mahabouddha-temple",
+      "category": "heritage-sites",
+      "q": "Which famous temple was Mahabouddha modelled on?",
+      "options": [
+        "Mahabodhi temple at Bodh Gaya",
+        "Swayambhunath",
+        "Nyatapola"
+      ],
+      "answer": 0,
+      "explain": "It was modelled on the Mahabodhi temple at Bodh Gaya, India."
+    },
+    {
+      "id": "mahabouddha-temple-q2",
+      "entityId": "mahabouddha-temple",
+      "category": "heritage-sites",
+      "q": "Why is it called the Temple of a Thousand Buddhas?",
+      "options": [
+        "It has a thousand statues inside",
+        "Its bricks are stamped with Buddha images",
+        "A thousand monks built it"
+      ],
+      "answer": 1,
+      "explain": "Its terracotta bricks each bear an image of the Buddha."
+    },
+    {
+      "id": "manga-hiti-q1",
+      "entityId": "manga-hiti",
+      "category": "heritage-sites",
+      "q": "According to its inscription, when was Manga Hiti built?",
+      "options": [
+        "570 CE",
+        "1637 CE",
+        "1934 CE"
+      ],
+      "answer": 0,
+      "explain": "Its foundation inscription is dated 570 CE."
+    },
+    {
+      "id": "manga-hiti-q2",
+      "entityId": "manga-hiti",
+      "category": "heritage-sites",
+      "q": "What creature are its spouts shaped like?",
+      "options": [
+        "Makara",
+        "Tiger",
+        "Peacock only"
+      ],
+      "answer": 0,
+      "explain": "The three spouts are carved as makaras."
+    },
+    {
+      "id": "mul-chowk-q1",
+      "entityId": "mul-chowk",
+      "category": "heritage-sites",
+      "q": "Who established Mul Chowk in 1666?",
+      "options": [
+        "Srinivasa Malla",
+        "Jayasthiti Malla",
+        "Prithvi Narayan Shah"
+      ],
+      "answer": 0,
+      "explain": "KVPT records that Srinivasa Malla established Mul Chowk in 1666."
+    },
+    {
+      "id": "mul-chowk-q2",
+      "entityId": "mul-chowk",
+      "category": "heritage-sites",
+      "q": "Which river goddesses flank the Golden Doorway?",
+      "options": [
+        "Ganga and Yamuna",
+        "Saraswati and Lakshmi",
+        "Kali and Durga"
+      ],
+      "answer": 0,
+      "explain": "Life-size gilt figures of Ganga and Yamuna flank the doorway."
+    },
+    {
+      "id": "nag-bahal-q1",
+      "entityId": "nag-bahal",
+      "category": "heritage-sites",
+      "q": "Which festival is held at Nag Bahal every five years?",
+      "options": [
+        "Samyak Mahadan",
+        "Bisket Jatra",
+        "Ghode Jatra",
+        "Indra Jatra"
+      ],
+      "answer": 0,
+      "explain": "Samyak Mahadan, a Buddhist festival of giving, is held at Nag Bahal every five years."
+    },
+    {
+      "id": "nag-bahal-q2",
+      "entityId": "nag-bahal",
+      "category": "heritage-sites",
+      "q": "Which craft is Nag Bahal traditionally known for?",
+      "options": [
+        "Metal image casting",
+        "Pottery",
+        "Paper making"
+      ],
+      "answer": 0,
+      "explain": "Nag Bahal and Uku Bahal are Patan's two traditional Buddhist casting centres."
+    },
+    {
+      "id": "patan-durbar-square-q1",
+      "entityId": "patan-durbar-square",
+      "category": "heritage-sites",
+      "q": "In which year was the Kathmandu Valley, including Patan Durbar Square, inscribed as a World Heritage Site?",
+      "options": [
+        "1934",
+        "1979",
+        "1997",
+        "2015"
+      ],
+      "answer": 1,
+      "explain": "UNESCO inscribed the Kathmandu Valley World Heritage Site in 1979."
+    },
+    {
+      "id": "patan-durbar-square-q2",
+      "entityId": "patan-durbar-square",
+      "category": "heritage-sites",
+      "q": "Which Patan Durbar Square temple is known for three interconnected golden windows?",
+      "options": [
+        "Krishna Mandir",
+        "Bhimsen temple",
+        "Vishwanath temple"
+      ],
+      "answer": 1,
+      "explain": "The Bhimsen temple is famous for its three interconnected golden windows."
+    },
+    {
+      "id": "pimbahal-pokhari-q1",
+      "entityId": "pimbahal-pokhari",
+      "category": "heritage-sites",
+      "q": "Who, according to legend, dug Pimbahal Pokhari?",
+      "options": [
+        "Lakhe demons",
+        "Malla soldiers",
+        "British engineers"
+      ],
+      "answer": 0,
+      "explain": "Folklore says the Lakhes dug it at Gaya Bajya's command."
+    },
+    {
+      "id": "pimbahal-pokhari-q2",
+      "entityId": "pimbahal-pokhari",
+      "category": "heritage-sites",
+      "q": "Which goddess has a temple on the pond's north side?",
+      "options": [
+        "Taleju",
+        "Chandeshwari",
+        "Harati"
+      ],
+      "answer": 1,
+      "explain": "The Chandeshwari temple, built in 1663, stands on the north side."
+    },
+    {
+      "id": "sundari-chowk-q1",
+      "entityId": "sundari-chowk",
+      "category": "heritage-sites",
+      "q": "How many carved stone sculptures line the Tusha Hiti?",
+      "options": [
+        "12",
+        "72",
+        "108"
+      ],
+      "answer": 1,
+      "explain": "Three rows of 72 carved stone sculptures line its walls."
+    },
+    {
+      "id": "sundari-chowk-q2",
+      "entityId": "sundari-chowk",
+      "category": "heritage-sites",
+      "q": "Which temple is the miniature on the Tusha Hiti thought to be a model for?",
+      "options": [
+        "Krishna Mandir",
+        "Kumbheshwar",
+        "Golden Temple"
+      ],
+      "answer": 0,
+      "explain": "The miniature stone temple predates Krishna Mandir and is thought to be its model."
+    },
+    {
+      "id": "uku-bahal-q1",
+      "entityId": "uku-bahal",
+      "category": "heritage-sites",
+      "q": "Which craft is Uku Bahal's neighbourhood especially known for?",
+      "options": [
+        "Pottery",
+        "Lost-wax metal casting",
+        "Weaving"
+      ],
+      "answer": 1,
+      "explain": "Uku Bahal is one of Patan's two Buddhist casting centres."
+    },
+    {
+      "id": "uku-bahal-q2",
+      "entityId": "uku-bahal",
+      "category": "heritage-sites",
+      "q": "According to tradition, which king founded Uku Bahal?",
+      "options": [
+        "Shivadeva",
+        "Prithvi Narayan Shah",
+        "Jayasthiti Malla"
+      ],
+      "answer": 0,
+      "explain": "Tradition credits the Licchavi king Shivadeva."
+    },
+    {
+      "id": "2015-earthquake-and-recovery-q1",
+      "entityId": "2015-earthquake-and-recovery",
+      "category": "history",
+      "q": "When did the earthquake strike?",
+      "options": [
+        "25 April 2015",
+        "26 September 1768",
+        "10 September 1994",
+        "19 June 2019"
+      ],
+      "answer": 0,
+      "explain": "The earthquake struck on 25 April 2015."
+    },
+    {
+      "id": "2015-earthquake-and-recovery-q2",
+      "entityId": "2015-earthquake-and-recovery",
+      "category": "history",
+      "q": "Where were rescued temple fragments stored?",
+      "options": [
+        "In the Patan Museum courtyard",
+        "In a bank",
+        "Abroad",
+        "In a river"
+      ],
+      "answer": 0,
+      "explain": "Volunteers stored them in the Patan Museum courtyard."
+    },
+    {
+      "id": "ashoka-stupas-of-patan-q1",
+      "entityId": "ashoka-stupas-of-patan",
+      "category": "history",
+      "q": "Which of Patan's four stupas is the largest?",
+      "options": [
+        "The northern one",
+        "The southern one at Lagankhel",
+        "The western one at Pulchowk",
+        "The eastern one"
+      ],
+      "answer": 1,
+      "explain": "The southern stupa at Lagankhel is the largest, about 47.4 metres across."
+    },
+    {
+      "id": "ashoka-stupas-of-patan-q2",
+      "entityId": "ashoka-stupas-of-patan",
+      "category": "history",
+      "q": "What do historians say about the Ashoka legend?",
+      "options": [
+        "It is proven by inscriptions",
+        "There is no evidence Ashoka visited Nepal",
+        "Ashoka was born in Patan",
+        "Ashoka built all of Patan"
+      ],
+      "answer": 1,
+      "explain": "Mary Slusser noted there is no evidence that Ashoka visited Nepal."
+    },
+    {
+      "id": "guthi-bill-2019-q1",
+      "entityId": "guthi-bill-2019",
+      "category": "history",
+      "q": "What did protesters at Maitighar in June 2019 want?",
+      "options": [
+        "A new festival",
+        "The Guthi Bill scrapped entirely",
+        "A new temple",
+        "Higher taxes"
+      ],
+      "answer": 1,
+      "explain": "They demanded that the Guthi Bill be scrapped, not just amended."
+    },
+    {
+      "id": "guthi-bill-2019-q2",
+      "entityId": "guthi-bill-2019",
+      "category": "history",
+      "q": "When did the government announce the bill's withdrawal?",
+      "options": [
+        "29 April 2019",
+        "18 June 2019",
+        "25 April 2015",
+        "10 September 1994"
+      ],
+      "answer": 1,
+      "explain": "The withdrawal was announced on 18 June 2019."
+    },
+    {
+      "id": "history-of-lalitpur-q1",
+      "entityId": "history-of-lalitpur",
+      "category": "history",
+      "q": "From which year was Lalitpur a separate Malla kingdom?",
+      "options": [
+        "879",
+        "1482",
+        "1768",
+        "1994"
+      ],
+      "answer": 1,
+      "explain": "The valley was divided after Yaksha Malla's death in 1482."
+    },
+    {
+      "id": "history-of-lalitpur-q2",
+      "entityId": "history-of-lalitpur",
+      "category": "history",
+      "q": "Who annexed Lalitpur in 1768?",
+      "options": [
+        "Jayasthiti Malla",
+        "Prithvi Narayan Shah",
+        "Manadeva",
+        "Yaksha Malla"
+      ],
+      "answer": 1,
+      "explain": "Prithvi Narayan Shah of Gorkha annexed Lalitpur in 1768."
+    },
+    {
+      "id": "kathmandu-valley-q1",
+      "entityId": "kathmandu-valley",
+      "category": "history",
+      "q": "According to the Swayambhu Purana, what was the valley once?",
+      "options": [
+        "A desert",
+        "A lake",
+        "A forest",
+        "A glacier"
+      ],
+      "answer": 1,
+      "explain": "The legend says the valley was a lake called Nagahrada."
+    },
+    {
+      "id": "lalitpur-city-q1",
+      "entityId": "lalitpur-city",
+      "category": "history",
+      "q": "What is Lalitpur's original Nepal Bhasa name?",
+      "options": [
+        "Yen",
+        "Khwopa",
+        "Yala",
+        "Kirtipur"
+      ],
+      "answer": 2,
+      "explain": "Yala is the Nepal Bhasa name of Lalitpur."
+    },
+    {
+      "id": "licchavi-period-q1",
+      "entityId": "licchavi-period",
+      "category": "history",
+      "q": "In what language are Licchavi inscriptions written?",
+      "options": [
+        "Nepali",
+        "Sanskrit",
+        "English",
+        "Tibetan"
+      ],
+      "answer": 1,
+      "explain": "All known Licchavi inscriptions are in Sanskrit."
+    },
+    {
+      "id": "licchavi-period-q2",
+      "entityId": "licchavi-period",
+      "category": "history",
+      "q": "Which king made the earliest known Licchavi inscription, dated 464 CE?",
+      "options": [
+        "Amshuverma",
+        "Manadeva I",
+        "Yaksha Malla",
+        "Prithvi Narayan Shah"
+      ],
+      "answer": 1,
+      "explain": "Manadeva I's inscription at Changu Narayan is dated 464 CE."
+    },
+    {
+      "id": "malla-period-q1",
+      "entityId": "malla-period",
+      "category": "history",
+      "q": "What does the word 'malla' mean in Sanskrit?",
+      "options": [
+        "King",
+        "Wrestler",
+        "Farmer",
+        "Priest"
+      ],
+      "answer": 1,
+      "explain": "Malla means wrestler."
+    },
+    {
+      "id": "malla-period-q2",
+      "entityId": "malla-period",
+      "category": "history",
+      "q": "Into how many kingdoms was the valley divided after 1482?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Seven"
+      ],
+      "answer": 1,
+      "explain": "It split into Kathmandu, Lalitpur and Bhaktapur."
+    },
+    {
+      "id": "nepal-sambat-era-q1",
+      "entityId": "nepal-sambat-era",
+      "category": "history",
+      "q": "When did the Nepal Sambat era begin?",
+      "options": [
+        "464 CE",
+        "879 CE",
+        "1482 CE",
+        "1769 CE"
+      ],
+      "answer": 1,
+      "explain": "Nepal Sambat began on 20 October 879 CE."
+    },
+    {
+      "id": "nepal-sambat-era-q2",
+      "entityId": "nepal-sambat-era",
+      "category": "history",
+      "q": "Who is the legendary founder of Nepal Sambat?",
+      "options": [
+        "Sankhadhar Sakhwa",
+        "Arniko",
+        "Manadeva",
+        "Siddhi Narasimha Malla"
+      ],
+      "answer": 0,
+      "explain": "Legend credits the merchant Sankhadhar Sakhwa."
+    },
+    {
+      "id": "newar-people-q1",
+      "entityId": "newar-people",
+      "category": "history",
+      "q": "What do the Newar call themselves?",
+      "options": [
+        "Newa",
+        "Gurkha",
+        "Sherpa",
+        "Tharu"
+      ],
+      "answer": 0,
+      "explain": "The community's own name is Newa (नेवाः)."
+    },
+    {
+      "id": "newar-people-q2",
+      "entityId": "newar-people",
+      "category": "history",
+      "q": "What is the mother tongue of the Newar?",
+      "options": [
+        "Hindi",
+        "Nepal Bhasa",
+        "Tibetan",
+        "Sanskrit"
+      ],
+      "answer": 1,
+      "explain": "Newars speak Nepal Bhasa, a Tibeto-Burman language."
+    },
+    {
+      "id": "rana-period-q1",
+      "entityId": "rana-period",
+      "category": "history",
+      "q": "Which years mark the Rana period in Nepal?",
+      "options": [
+        "1768–1846",
+        "1846–1951",
+        "1951–1990",
+        "1482–1769"
+      ],
+      "answer": 1,
+      "explain": "The Rana family ruled from 1846 until the revolution of 1951."
+    },
+    {
+      "id": "rana-period-q2",
+      "entityId": "rana-period",
+      "category": "history",
+      "q": "What did Chittadhar Hridaya write while imprisoned by the Ranas?",
+      "options": [
+        "A grammar book",
+        "The epic Sugata Saurabha",
+        "A newspaper",
+        "A legal code"
+      ],
+      "answer": 1,
+      "explain": "Chittadhar Hridaya composed Sugata Saurabha, an epic on the Buddha's life, in prison."
+    },
+    {
+      "id": "shah-unification-q1",
+      "entityId": "shah-unification",
+      "category": "history",
+      "q": "Who conquered the Kathmandu Valley in 1768–69?",
+      "options": [
+        "Prithvi Narayan Shah",
+        "Jayasthiti Malla",
+        "Manadeva",
+        "Jang Bahadur Rana"
+      ],
+      "answer": 0,
+      "explain": "Prithvi Narayan Shah of Gorkha conquered the valley."
+    },
+    {
+      "id": "shah-unification-q2",
+      "entityId": "shah-unification",
+      "category": "history",
+      "q": "Which city was the last Malla stronghold?",
+      "options": [
+        "Kathmandu",
+        "Patan",
+        "Bhaktapur",
+        "Kirtipur"
+      ],
+      "answer": 2,
+      "explain": "Bhaktapur fell last, in 1769."
+    },
+    {
+      "id": "siddhi-narasimha-malla-q1",
+      "entityId": "siddhi-narasimha-malla",
+      "category": "history",
+      "q": "Which famous stone temple did Siddhi Narasimha Malla build?",
+      "options": [
+        "Golden Temple",
+        "Krishna Mandir",
+        "Kumbheshwar",
+        "Swayambhunath"
+      ],
+      "answer": 1,
+      "explain": "He built the Krishna Mandir in Patan Durbar Square."
+    },
+    {
+      "id": "siddhi-narasimha-malla-q2",
+      "entityId": "siddhi-narasimha-malla",
+      "category": "history",
+      "q": "Which dance-drama did he start in Patan?",
+      "options": [
+        "Kartik Nach",
+        "Lakhe dance",
+        "Gai Jatra",
+        "Bisket Jatra"
+      ],
+      "answer": 0,
+      "explain": "He began the Kartik Pyakhan (Kartik Nach) in 1641."
+    },
+    {
+      "id": "srinivasa-malla-q1",
+      "entityId": "srinivasa-malla",
+      "category": "history",
+      "q": "Who was Shrinivasa Malla's father?",
+      "options": [
+        "Yaksha Malla",
+        "Siddhi Narasimha Malla",
+        "Prithvi Narayan Shah",
+        "Pratap Malla"
+      ],
+      "answer": 1,
+      "explain": "He was the son of Siddhi Narasimha Malla."
+    },
+    {
+      "id": "bansuri-q1",
+      "entityId": "bansuri",
+      "category": "instruments",
+      "q": "How many finger-holes does the bansuri have?",
+      "options": [
+        "Four",
+        "Six",
+        "Ten"
+      ],
+      "answer": 1,
+      "explain": "The bansuri is a six-holed, side-blown bamboo flute."
+    },
+    {
+      "id": "bhusya-q1",
+      "entityId": "bhusya",
+      "category": "instruments",
+      "q": "What is the main job of the bhusya cymbals in a drum group?",
+      "options": [
+        "Keeping the rhythmic cycle",
+        "Playing the melody",
+        "Announcing news"
+      ],
+      "answer": 0,
+      "explain": "The cymbals regulate the tāla, the rhythmic cycle."
+    },
+    {
+      "id": "dha-q1",
+      "entityId": "dha",
+      "category": "instruments",
+      "q": "During which holy month is the dha mainly played?",
+      "options": [
+        "Gunla",
+        "Kartik",
+        "Chaitra"
+      ],
+      "answer": 0,
+      "explain": "The dha is the main drum of Gunla Bajan, and is even called the Gunla baja."
+    },
+    {
+      "id": "dhime-q1",
+      "entityId": "dhime",
+      "category": "instruments",
+      "q": "How is the dhime played?",
+      "options": [
+        "With two sticks",
+        "One head by hand and the other with a thin stick",
+        "By shaking it",
+        "By blowing into it"
+      ],
+      "answer": 1,
+      "explain": "The left head is struck by hand and the right head with a thin cane or bamboo stick."
+    },
+    {
+      "id": "dhime-q2",
+      "entityId": "dhime",
+      "category": "instruments",
+      "q": "Which community is most closely linked to the dhime?",
+      "options": [
+        "Jyapu farmers",
+        "Khadgi butchers",
+        "Vajracharya priests"
+      ],
+      "answer": 0,
+      "explain": "The dhime is mainly played by Jyapu farmers, though other communities play it too."
+    },
+    {
+      "id": "khin-q1",
+      "entityId": "khin",
+      "category": "instruments",
+      "q": "Which drum is appreciated above all in Patan?",
+      "options": [
+        "Dapha khin",
+        "Pashchima",
+        "Naykhin"
+      ],
+      "answer": 0,
+      "explain": "Scholars note that Patan particularly prizes the dapha khin."
+    },
+    {
+      "id": "mwali-q1",
+      "entityId": "mwali",
+      "category": "instruments",
+      "q": "Which community traditionally plays the mwali?",
+      "options": [
+        "Kapali",
+        "Chitrakar",
+        "Manandhar",
+        "Shakya"
+      ],
+      "answer": 0,
+      "explain": "The muhali is associated with Kapali musicians."
+    },
+    {
+      "id": "mwali-q2",
+      "entityId": "mwali",
+      "category": "instruments",
+      "q": "What is the Kokil Muhaali named after?",
+      "options": [
+        "A river",
+        "The cuckoo bird",
+        "A king",
+        "A temple"
+      ],
+      "answer": 1,
+      "explain": "Its sweet sound is compared to the song of the cuckoo."
+    },
+    {
+      "id": "naykhin-q1",
+      "entityId": "naykhin",
+      "category": "instruments",
+      "q": "Which community is the naykhin identified with?",
+      "options": [
+        "Khadgi (Naya) community",
+        "Jyapu farmers",
+        "Vajracharya priests"
+      ],
+      "answer": 0,
+      "explain": "The naykhin is identified as the instrument of the Khadgis, the Naya Newa community."
+    },
+    {
+      "id": "naykhin-q2",
+      "entityId": "naykhin",
+      "category": "instruments",
+      "q": "What is seeh baja?",
+      "options": [
+        "Wedding music",
+        "Funeral procession music",
+        "A harvest song"
+      ],
+      "answer": 1,
+      "explain": "The naykhin plays seeh baja, the music for death processions."
+    },
+    {
+      "id": "ponga-q1",
+      "entityId": "ponga",
+      "category": "instruments",
+      "q": "What is the ponga made of?",
+      "options": [
+        "Copper tubing",
+        "Bamboo",
+        "Clay"
+      ],
+      "answer": 0,
+      "explain": "The ponga is described as a long straight copper tube."
+    },
+    {
+      "id": "ta-q1",
+      "entityId": "ta",
+      "category": "instruments",
+      "q": "Which sacred dance is accompanied by small ta cymbals?",
+      "options": [
+        "Charya dance",
+        "Lakhe dance",
+        "Kartik Nach"
+      ],
+      "answer": 0,
+      "explain": "Charya Giti songs are accompanied by small ta and the damaru."
+    },
+    {
+      "id": "harisiddhi-q1",
+      "entityId": "harisiddhi",
+      "category": "jyapu-community",
+      "q": "What do Harisiddhi's Newar families call their town?",
+      "options": [
+        "Yala",
+        "Jala",
+        "Khwopa",
+        "Kipu"
+      ],
+      "answer": 1,
+      "explain": "The Newar families of Harisiddhi call the town Jala."
+    },
+    {
+      "id": "harisiddhi-q2",
+      "entityId": "harisiddhi",
+      "category": "jyapu-community",
+      "q": "How many hereditary priest-performers keep Jala Pyakhan alive?",
+      "options": [
+        "7",
+        "13",
+        "29",
+        "108"
+      ],
+      "answer": 2,
+      "explain": "There are 29 Jyapu priest-performers."
+    },
+    {
+      "id": "jyapu-community-q1",
+      "entityId": "jyapu-community",
+      "category": "jyapu-community",
+      "q": "What is the traditional occupation of the Jyapu?",
+      "options": [
+        "Trading",
+        "Farming",
+        "Priesthood",
+        "Fishing"
+      ],
+      "answer": 1,
+      "explain": "The Jyapu are the traditional farming community of the Newar."
+    },
+    {
+      "id": "jyapu-community-q2",
+      "entityId": "jyapu-community",
+      "category": "jyapu-community",
+      "q": "Which are the two main Jyapu sub-groups?",
+      "options": [
+        "Shakya and Vajracharya",
+        "Maharjan and Dangol",
+        "Tuladhar and Kansakar",
+        "Rana and Shah"
+      ],
+      "answer": 1,
+      "explain": "Maharjan and Dangol are the main Jyapu sub-groups."
+    },
+    {
+      "id": "jyapu-community-q3",
+      "entityId": "jyapu-community",
+      "category": "jyapu-community",
+      "q": "Which drum is the Jyapu signature instrument?",
+      "options": [
+        "Dhime",
+        "Tabla",
+        "Madal",
+        "Damphu"
+      ],
+      "answer": 0,
+      "explain": "Jyapu Samaj describes the dhime as the community's traditional instrument."
+    },
+    {
+      "id": "jyapu-day-q1",
+      "entityId": "jyapu-day",
+      "category": "jyapu-community",
+      "q": "On which festival day is Jyapu Day held?",
+      "options": [
+        "Yomari Punhi",
+        "Indra Jatra",
+        "Dashain",
+        "Holi"
+      ],
+      "answer": 0,
+      "explain": "Jyapu Day falls on Yomari Punhi, the full moon of Mangsir."
+    },
+    {
+      "id": "jyapu-livelihoods-today-q1",
+      "entityId": "jyapu-livelihoods-today",
+      "category": "jyapu-community",
+      "q": "What tool do Jyapu farmers traditionally use to dig their fields?",
+      "options": [
+        "An ox plough",
+        "A crooked hoe called ku",
+        "A tractor",
+        "A sickle"
+      ],
+      "answer": 1,
+      "explain": "Jyapu farmers dig with a crooked hoe called ku rather than ploughing with cattle."
+    },
+    {
+      "id": "jyapu-livelihoods-today-q2",
+      "entityId": "jyapu-livelihoods-today",
+      "category": "jyapu-community",
+      "q": "Which change since the 1960s helped many Jyapu families become wealthier?",
+      "options": [
+        "Rising land prices",
+        "New gold mines",
+        "Fishing",
+        "The Rana regime"
+      ],
+      "answer": 0,
+      "explain": "Land reform and sharply rising land prices let families sell land and invest in education."
+    },
+    {
+      "id": "thecho-village-q1",
+      "entityId": "thecho-village",
+      "category": "jyapu-community",
+      "q": "Where is Thecho?",
+      "options": [
+        "North of Kathmandu",
+        "About 6 km south of Patan",
+        "Inside Bhaktapur",
+        "Near Pokhara"
+      ],
+      "answer": 1,
+      "explain": "Thecho is about 6 km south of central Lalitpur, in Godawari Municipality."
+    },
+    {
+      "id": "thecho-village-q2",
+      "entityId": "thecho-village",
+      "category": "jyapu-community",
+      "q": "Which goddess is considered the elder sister of Balkumari in Thecho?",
+      "options": [
+        "Brahmayani",
+        "Taleju",
+        "Kumari",
+        "Harati"
+      ],
+      "answer": 0,
+      "explain": "Brahmayani is regarded as Balkumari's elder sister."
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary-q1",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "category": "language",
+      "q": "How do you say \"thank you\" in Nepal Bhasa?",
+      "options": [
+        "Subhay",
+        "Lasakusa",
+        "Bhintuna",
+        "Guli"
+      ],
+      "answer": 0,
+      "explain": "\"Subhay\" (सुभाय्) means thank you; \"lasakusa\" means welcome."
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary-q2",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "category": "language",
+      "q": "What does \"bhagwan sarana\" mean?",
+      "options": [
+        "Good night",
+        "In the refuge of the gods",
+        "How much?",
+        "My friend"
+      ],
+      "answer": 1,
+      "explain": "It is a greeting meaning \"in the refuge of the gods\"."
+    },
+    {
+      "id": "nepal-bhasa-q1",
+      "entityId": "nepal-bhasa",
+      "category": "language",
+      "q": "Where was the oldest dated Nepal Bhasa document found?",
+      "options": [
+        "Uku Bahal, Lalitpur",
+        "Bhaktapur Durbar Square",
+        "Dolakha",
+        "Pokhara"
+      ],
+      "answer": 0,
+      "explain": "It is a palm-leaf manuscript from Uku Bahal in Lalitpur, dated 1114 CE."
+    },
+    {
+      "id": "nepal-bhasa-q2",
+      "entityId": "nepal-bhasa",
+      "category": "language",
+      "q": "Which language family does Nepal Bhasa belong to?",
+      "options": [
+        "Indo-Aryan",
+        "Sino-Tibetan",
+        "Dravidian",
+        "Austroasiatic"
+      ],
+      "answer": 1,
+      "explain": "Nepal Bhasa is a Tibeto-Burman language in the Sino-Tibetan family."
+    },
+    {
+      "id": "nepal-sambat-calendar-q1",
+      "entityId": "nepal-sambat-calendar",
+      "category": "language",
+      "q": "From which year does Nepal Sambat count?",
+      "options": [
+        "57 BCE",
+        "879 CE",
+        "1769 CE",
+        "1951 CE"
+      ],
+      "answer": 1,
+      "explain": "The Nepal Sambat era begins on 20 October 879 CE."
+    },
+    {
+      "id": "nepal-sambat-calendar-q2",
+      "entityId": "nepal-sambat-calendar",
+      "category": "language",
+      "q": "Which ritual is performed on Nepal Sambat New Year?",
+      "options": [
+        "Mha Puja",
+        "Ihi",
+        "Bhoto Jatra",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "Newars perform Mha Puja, worship of one's own body, on New Year."
+    },
+    {
+      "id": "newar-literature-q1",
+      "entityId": "newar-literature",
+      "category": "language",
+      "q": "Which Patan king wrote the play Kartika Pyakhan?",
+      "options": [
+        "Siddhi Narasimha Malla",
+        "Jayasthiti Malla",
+        "Prithvi Narayan Shah",
+        "Narendra Deva"
+      ],
+      "answer": 0,
+      "explain": "Siddhi Narasimha Malla of Patan wrote it in 1641."
+    },
+    {
+      "id": "newar-literature-q2",
+      "entityId": "newar-literature",
+      "category": "language",
+      "q": "Where did Chittadhar Hridaya write Sugata Saurabha?",
+      "options": [
+        "In a monastery in Tibet",
+        "In prison",
+        "In Kolkata",
+        "In the royal palace"
+      ],
+      "answer": 1,
+      "explain": "He wrote the epic while jailed in 1941–45."
+    },
+    {
+      "id": "dapha-bhajan-q1",
+      "entityId": "dapha-bhajan",
+      "category": "music",
+      "q": "What does a dapha performance begin with?",
+      "options": [
+        "An invocation to Nasa Dyah",
+        "A dance",
+        "A drum competition"
+      ],
+      "answer": 0,
+      "explain": "The first piece, dyaḥ lhāy, is dedicated to Nasa Dyah."
+    },
+    {
+      "id": "dapha-bhajan-q2",
+      "entityId": "dapha-bhajan",
+      "category": "music",
+      "q": "What decides which raga is sung?",
+      "options": [
+        "The weather only",
+        "The time of day and the season",
+        "The audience"
+      ],
+      "answer": 1,
+      "explain": "Dapha ragas are scheduled by season and time of day."
+    },
+    {
+      "id": "dhime-baja-groups-q1",
+      "entityId": "dhime-baja-groups",
+      "category": "music",
+      "q": "How many dhime groups were counted in Patan in 1997?",
+      "options": [
+        "4",
+        "34",
+        "340"
+      ],
+      "answer": 1,
+      "explain": "Bernède records 34 groups in Patan for 45 Jyapu neighbourhoods."
+    },
+    {
+      "id": "gunla-bajan-q1",
+      "entityId": "gunla-bajan",
+      "category": "music",
+      "q": "Which drum leads Gunla Bajan?",
+      "options": [
+        "Dha",
+        "Dhime",
+        "Naykhin"
+      ],
+      "answer": 0,
+      "explain": "The dha is the main drum and is even called the Gunla baja."
+    },
+    {
+      "id": "gyanmala-bhajan-q1",
+      "entityId": "gyanmala-bhajan",
+      "category": "music",
+      "q": "What does \"Gyanmala\" mean?",
+      "options": [
+        "Garland of wisdom",
+        "Song of rain",
+        "House of music",
+        "Golden drum"
+      ],
+      "answer": 0,
+      "explain": "Gyanmala means garland of wisdom."
+    },
+    {
+      "id": "gyanmala-bhajan-q2",
+      "entityId": "gyanmala-bhajan",
+      "category": "music",
+      "q": "Where is the Gyanmala Bhajan Khala based?",
+      "options": [
+        "Patan Durbar Square",
+        "Swayambhu",
+        "Bhaktapur",
+        "Pokhara"
+      ],
+      "answer": 1,
+      "explain": "It is based at a rest house at Swayambhu, Kathmandu."
+    },
+    {
+      "id": "monsoon-music-rest-q1",
+      "entityId": "monsoon-music-rest",
+      "category": "music",
+      "q": "Why are most Newar instruments put away during the early monsoon?",
+      "options": [
+        "Nasa Dyah, the god of music, is believed to rest",
+        "Instruments are sold",
+        "It is too hot"
+      ],
+      "answer": 0,
+      "explain": "Musicians believe the god of instrumental music rests during this time; rain and farm work are also reasons."
+    },
+    {
+      "id": "nasa-dyah-music-guild-q1",
+      "entityId": "nasa-dyah-music-guild",
+      "category": "music",
+      "q": "Who owns the drums in a traditional Jyapu dhime group?",
+      "options": [
+        "Each player",
+        "The neighbourhood guthi",
+        "The king"
+      ],
+      "answer": 1,
+      "explain": "Instruments belong to the Nasa Dyah guthi, not to the musicians."
+    },
+    {
+      "id": "newar-music-tradition-q1",
+      "entityId": "newar-music-tradition",
+      "category": "music",
+      "q": "Which god presides over Newar music and dance?",
+      "options": [
+        "Nasa Dyah",
+        "Indra",
+        "Bhimsen"
+      ],
+      "answer": 0,
+      "explain": "All musical activity falls under the patronage of Nasa Dyah."
+    },
+    {
+      "id": "newar-music-tradition-q2",
+      "entityId": "newar-music-tradition",
+      "category": "music",
+      "q": "Which types of instruments dominate Newar music?",
+      "options": [
+        "String instruments",
+        "Percussion and wind instruments",
+        "Keyboards"
+      ],
+      "answer": 1,
+      "explain": "Newar music is dominated by percussion and wind instruments."
+    },
+    {
+      "id": "bahra-chuyegu-q1",
+      "entityId": "bahra-chuyegu",
+      "category": "rituals",
+      "q": "What is the Bahra seclusion room often called?",
+      "options": [
+        "The cave",
+        "The tower",
+        "The garden",
+        "The kitchen"
+      ],
+      "answer": 0,
+      "explain": "It is called gufa, meaning cave."
+    },
+    {
+      "id": "bahra-chuyegu-q2",
+      "entityId": "bahra-chuyegu",
+      "category": "rituals",
+      "q": "What does the girl see at the end of Bahra?",
+      "options": [
+        "The moon",
+        "The sun",
+        "A river",
+        "A mountain"
+      ],
+      "answer": 1,
+      "explain": "She emerges to see the sun."
+    },
+    {
+      "id": "bare-chuyegu-q1",
+      "entityId": "bare-chuyegu",
+      "category": "rituals",
+      "q": "Which boys undergo bare chuyegu?",
+      "options": [
+        "Shakya and Vajracharya boys",
+        "All Nepali boys",
+        "Only kings",
+        "Jyapu farmers only"
+      ],
+      "answer": 0,
+      "explain": "It is the initiation of Shakya and Vajracharya boys into their monastery."
+    },
+    {
+      "id": "bare-chuyegu-q2",
+      "entityId": "bare-chuyegu",
+      "category": "rituals",
+      "q": "How long do the boys live as monks?",
+      "options": [
+        "About four days",
+        "One year",
+        "One hour",
+        "Twelve years"
+      ],
+      "answer": 0,
+      "explain": "Sources describe about four days."
+    },
+    {
+      "id": "digu-dyah-q1",
+      "entityId": "digu-dyah",
+      "category": "rituals",
+      "q": "Who leads the worship at Digu Puja?",
+      "options": [
+        "The head of the lineage",
+        "The youngest child",
+        "A tourist guide",
+        "The mayor"
+      ],
+      "answer": 0,
+      "explain": "The head of the lineage performs the puja."
+    },
+    {
+      "id": "digu-dyah-q2",
+      "entityId": "digu-dyah",
+      "category": "rituals",
+      "q": "What is the non-Newar equivalent called?",
+      "options": [
+        "Dewali",
+        "Dashain",
+        "Holi",
+        "Teej"
+      ],
+      "answer": 0,
+      "explain": "Non-Newars call lineage worship Dewali."
+    },
+    {
+      "id": "ihi-bel-bibaha-q1",
+      "entityId": "ihi-bel-bibaha",
+      "category": "rituals",
+      "q": "Which fruit is used in the Ihi ceremony?",
+      "options": [
+        "Mango",
+        "Bel (wood apple)",
+        "Banana",
+        "Pomegranate"
+      ],
+      "answer": 1,
+      "explain": "Ihi is also called Bel Bibaha, marriage with the bel fruit."
+    },
+    {
+      "id": "ihi-bel-bibaha-q2",
+      "entityId": "ihi-bel-bibaha",
+      "category": "rituals",
+      "q": "About how old are girls at Ihi?",
+      "options": [
+        "1 to 2",
+        "5 to 9",
+        "15 to 18",
+        "Over 20"
+      ],
+      "answer": 1,
+      "explain": "Ihi is usually held at ages five, seven or nine."
+    },
+    {
+      "id": "janku-ceremony-q1",
+      "entityId": "janku-ceremony",
+      "category": "rituals",
+      "q": "At what age is the first Janku held?",
+      "options": [
+        "50 years",
+        "77 years, 7 months, 7 days",
+        "60 years",
+        "100 years"
+      ],
+      "answer": 1,
+      "explain": "Bhimaratha is held at 77 years, 7 months and 7 days."
+    },
+    {
+      "id": "janku-ceremony-q2",
+      "entityId": "janku-ceremony",
+      "category": "rituals",
+      "q": "Who often pulls the Janku chariot?",
+      "options": [
+        "Grandchildren",
+        "Soldiers",
+        "Monks",
+        "Tourists"
+      ],
+      "answer": 0,
+      "explain": "Grandchildren pull or carry the chariot."
+    },
+    {
+      "id": "kayta-puja-q1",
+      "entityId": "kayta-puja",
+      "category": "rituals",
+      "q": "What is a kayta?",
+      "options": [
+        "A drum",
+        "A loincloth",
+        "A sweet",
+        "A temple"
+      ],
+      "answer": 1,
+      "explain": "Kayta is the loincloth the boy receives."
+    },
+    {
+      "id": "kayta-puja-q2",
+      "entityId": "kayta-puja",
+      "category": "rituals",
+      "q": "Who brings the boy back home in the rite?",
+      "options": [
+        "His maternal uncle",
+        "The king",
+        "A teacher",
+        "His sister"
+      ],
+      "answer": 0,
+      "explain": "The maternal uncle coaxes him back with money."
+    },
+    {
+      "id": "macha-janko-q1",
+      "entityId": "macha-janko",
+      "category": "rituals",
+      "q": "What does the baby eat for the first time at Macha Janko?",
+      "options": [
+        "Rice",
+        "Bread",
+        "Fruit juice",
+        "Meat soup"
+      ],
+      "answer": 0,
+      "explain": "Macha Janko is the first feeding of rice."
+    },
+    {
+      "id": "macha-janko-q2",
+      "entityId": "macha-janko",
+      "category": "rituals",
+      "q": "Which god is worshipped before the feeding?",
+      "options": [
+        "Indra",
+        "Ganesh",
+        "Bhairav",
+        "Surya"
+      ],
+      "answer": 1,
+      "explain": "Ganesh is worshipped first."
+    },
+    {
+      "id": "newar-death-rites-q1",
+      "entityId": "newar-death-rites",
+      "category": "rituals",
+      "q": "What are Newar funeral associations called?",
+      "options": [
+        "Sanah guthi and si guthi",
+        "Dapha groups",
+        "Bahals",
+        "Dhime groups"
+      ],
+      "answer": 0,
+      "explain": "Sanah guthi and si guthi organise funerals."
+    },
+    {
+      "id": "newar-death-rites-q2",
+      "entityId": "newar-death-rites",
+      "category": "rituals",
+      "q": "Which festival remembers people who died in the past year?",
+      "options": [
+        "Gai Jatra",
+        "Yomari Punhi",
+        "Holi",
+        "Bisket Jatra"
+      ],
+      "answer": 0,
+      "explain": "Gai Jatra honours relatives who died in the past year."
+    },
+    {
+      "id": "newar-wedding-q1",
+      "entityId": "newar-wedding",
+      "category": "rituals",
+      "q": "What does a Newar bride hold as she enters her new home?",
+      "options": [
+        "A key",
+        "A drum",
+        "A sword",
+        "A book"
+      ],
+      "answer": 0,
+      "explain": "She holds one end of a large key."
+    },
+    {
+      "id": "newar-wedding-q2",
+      "entityId": "newar-wedding",
+      "category": "rituals",
+      "q": "Who is the lami?",
+      "options": [
+        "The matchmaker",
+        "The priest",
+        "The cook",
+        "The drummer"
+      ],
+      "answer": 0,
+      "explain": "The lami brings marriage proposals."
+    },
+    {
+      "id": "bhujimol-script-q1",
+      "entityId": "bhujimol-script",
+      "category": "scripts",
+      "q": "Why is Bhujimol called \"housefly-headed\"?",
+      "options": [
+        "It was written with fly wings",
+        "Its head-marks look like a fly's wing",
+        "It was invented by a man named Bhuji",
+        "It is very small"
+      ],
+      "answer": 1,
+      "explain": "The curved head-mark of each letter resembles a housefly's forewing."
+    },
+    {
+      "id": "nepal-scripts-revival-q1",
+      "entityId": "nepal-scripts-revival",
+      "category": "scripts",
+      "q": "Which group, founded in 2017, works to preserve Ranjana and Nepal Lipi?",
+      "options": [
+        "Callijatra",
+        "KVPT",
+        "Guthi Sansthan",
+        "Jyapu Samaj"
+      ],
+      "answer": 0,
+      "explain": "Callijatra was founded in 2017 by font designer Ananda K Maharjan with Sunita Dangol."
+    },
+    {
+      "id": "prachalit-script-q1",
+      "entityId": "prachalit-script",
+      "category": "scripts",
+      "q": "What does the name \"Prachalit\" mean?",
+      "options": [
+        "Sacred",
+        "Popular",
+        "Ancient",
+        "Royal"
+      ],
+      "answer": 1,
+      "explain": "Prachalit means \"popular\" or \"current\" because it was so widely used."
+    },
+    {
+      "id": "ranjana-script-q1",
+      "entityId": "ranjana-script",
+      "category": "scripts",
+      "q": "What is Ranjana called in Tibet?",
+      "options": [
+        "Lantsa",
+        "Bhujimol",
+        "Devanagari",
+        "Kutila"
+      ],
+      "answer": 0,
+      "explain": "The Tibetan variant is called Lantsa."
+    },
+    {
+      "id": "ajima-mother-goddesses-q1",
+      "entityId": "ajima-mother-goddesses",
+      "category": "spirituality",
+      "q": "What does Ajima mean?",
+      "options": [
+        "Grandmother-mother",
+        "Sun god",
+        "Rain cloud",
+        "Little monk"
+      ],
+      "answer": 0,
+      "explain": "Aji means grandmother and ma means mother."
+    },
+    {
+      "id": "ajima-mother-goddesses-q2",
+      "entityId": "ajima-mother-goddesses",
+      "category": "spirituality",
+      "q": "Which disease was Harati worshipped against?",
+      "options": [
+        "Smallpox",
+        "Toothache",
+        "Sunburn",
+        "Hiccups"
+      ],
+      "answer": 0,
+      "explain": "Harati was the goddess against smallpox."
+    },
+    {
+      "id": "bhairav-worship-q1",
+      "entityId": "bhairav-worship",
+      "category": "spirituality",
+      "q": "Which animal is linked to Batuk Bhairav at Lagankhel?",
+      "options": [
+        "Dog",
+        "Elephant",
+        "Peacock",
+        "Fish"
+      ],
+      "answer": 0,
+      "explain": "Batuk Bhairav is shown with a dog, and devotees feed dogs to please him."
+    },
+    {
+      "id": "bhairav-worship-q2",
+      "entityId": "bhairav-worship",
+      "category": "spirituality",
+      "q": "Bhairav is usually described as a fierce form of which god?",
+      "options": [
+        "Shiva",
+        "Indra",
+        "Ganesh"
+      ],
+      "answer": 0,
+      "explain": "Bhairav is mainly seen as a wrathful form of Shiva who protects devotees."
+    },
+    {
+      "id": "chwasa-q1",
+      "entityId": "chwasa",
+      "category": "spirituality",
+      "q": "Where are chwasa usually found?",
+      "options": [
+        "At crossroads",
+        "On rooftops",
+        "Inside temples",
+        "On mountain tops"
+      ],
+      "answer": 0,
+      "explain": "Chwasa are at crossroads in old towns."
+    },
+    {
+      "id": "dyah-chhen-q1",
+      "entityId": "dyah-chhen",
+      "category": "spirituality",
+      "q": "What does dyo chhen mean?",
+      "options": [
+        "God’s house",
+        "Rice field",
+        "Music school",
+        "Market"
+      ],
+      "answer": 0,
+      "explain": "Dyo chhen means god’s house."
+    },
+    {
+      "id": "ganesh-worship-q1",
+      "entityId": "ganesh-worship",
+      "category": "spirituality",
+      "q": "Why is Ganesh worshipped first?",
+      "options": [
+        "He removes obstacles",
+        "He brings rain",
+        "He guards money",
+        "He plays the drum"
+      ],
+      "answer": 0,
+      "explain": "Ganesh is the remover of obstacles."
+    },
+    {
+      "id": "ganesh-worship-q2",
+      "entityId": "ganesh-worship",
+      "category": "spirituality",
+      "q": "Which Ganesh temple is in Lalitpur near Bungamati?",
+      "options": [
+        "Karya Binayak",
+        "Surya Binayak",
+        "Ashok Binayak",
+        "Jal Binayak"
+      ],
+      "answer": 0,
+      "explain": "Karya Binayak is near Bungamati."
+    },
+    {
+      "id": "hindu-buddhist-syncretism-q1",
+      "entityId": "hindu-buddhist-syncretism",
+      "category": "spirituality",
+      "q": "What do Hindus call the deity Buddhists know as Karunamaya?",
+      "options": [
+        "Rato Machhindranath",
+        "Ganesh",
+        "Indra",
+        "Bhairav"
+      ],
+      "answer": 0,
+      "explain": "Bunga Dyah is Rato Machhindranath to Hindus."
+    },
+    {
+      "id": "kumari-of-patan-q1",
+      "entityId": "kumari-of-patan",
+      "category": "spirituality",
+      "q": "From which courtyard community does the Patan Kumari come?",
+      "options": [
+        "Hakha Bahal",
+        "Pashupati",
+        "Swayambhu",
+        "Thamel"
+      ],
+      "answer": 0,
+      "explain": "Only girls from the Buddhist lineage of Hakha Bahal are eligible."
+    },
+    {
+      "id": "kumari-of-patan-q2",
+      "entityId": "kumari-of-patan",
+      "category": "spirituality",
+      "q": "When does a Kumari’s tenure end?",
+      "options": [
+        "At puberty",
+        "After one month",
+        "At age 30",
+        "Never"
+      ],
+      "answer": 0,
+      "explain": "It ends with first menstruation or significant blood loss."
+    },
+    {
+      "id": "kumbheshwar-shiva-q1",
+      "entityId": "kumbheshwar-shiva",
+      "category": "spirituality",
+      "q": "Which holy lake is believed to feed the Kumbheshwar pond?",
+      "options": [
+        "Gosainkunda",
+        "Phewa",
+        "Rara",
+        "Begnas"
+      ],
+      "answer": 0,
+      "explain": "Popular belief traces the spring to Gosainkunda."
+    },
+    {
+      "id": "kumbheshwar-shiva-q2",
+      "entityId": "kumbheshwar-shiva",
+      "category": "spirituality",
+      "q": "What soup do Newars eat on Gunhu Punhi?",
+      "options": [
+        "Kwati",
+        "Tomato soup",
+        "Thukpa",
+        "Dal only"
+      ],
+      "answer": 0,
+      "explain": "Kwati is a soup of sprouted beans."
+    },
+    {
+      "id": "nasa-dyah-q1",
+      "entityId": "nasa-dyah",
+      "category": "spirituality",
+      "q": "What is Nasa Dyah the god of?",
+      "options": [
+        "Music and dance",
+        "Rain",
+        "Wealth",
+        "War"
+      ],
+      "answer": 0,
+      "explain": "Nasa Dyah is the god of music, dance and performing arts."
+    },
+    {
+      "id": "nasa-dyah-q2",
+      "entityId": "nasa-dyah",
+      "category": "spirituality",
+      "q": "What does a Nasa Dyah shrine usually look like?",
+      "options": [
+        "Triangular openings in a wall",
+        "A tall golden statue",
+        "A big tree",
+        "A pond"
+      ],
+      "answer": 0,
+      "explain": "His shrines are usually wall cavities."
+    },
+    {
+      "id": "newar-buddhism-q1",
+      "entityId": "newar-buddhism",
+      "category": "spirituality",
+      "q": "Which city is described as the most Buddhist in the valley?",
+      "options": [
+        "Patan",
+        "Bhaktapur",
+        "Pokhara",
+        "Birgunj"
+      ],
+      "answer": 0,
+      "explain": "Patan is described as the most Buddhist of the three cities."
+    },
+    {
+      "id": "newar-buddhism-q2",
+      "entityId": "newar-buddhism",
+      "category": "spirituality",
+      "q": "What language is used for Newar Buddhist ritual?",
+      "options": [
+        "Sanskrit",
+        "English",
+        "Hindi",
+        "Tibetan only"
+      ],
+      "answer": 0,
+      "explain": "Sanskrit is the sacred language of Newar Buddhism."
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah-q1",
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "category": "spirituality",
+      "q": "What do Buddhists call Bunga Dyah?",
+      "options": [
+        "Karunamaya",
+        "Bhairav",
+        "Indra",
+        "Taleju"
+      ],
+      "answer": 0,
+      "explain": "Karunamaya means full of compassion."
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah-q2",
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "category": "spirituality",
+      "q": "Which village is Bunga Dyah’s home?",
+      "options": [
+        "Bungamati",
+        "Pokhara",
+        "Lumbini",
+        "Nagarkot"
+      ],
+      "answer": 0,
+      "explain": "His name comes from Bungamati."
+    },
+    {
+      "id": "shakya-community-q1",
+      "entityId": "shakya-community",
+      "category": "spirituality",
+      "q": "Which craft are Shakyas traditionally known for?",
+      "options": [
+        "Goldsmithing",
+        "Fishing",
+        "Weaving baskets",
+        "Pottery"
+      ],
+      "answer": 0,
+      "explain": "Shakyas traditionally work as goldsmiths."
+    },
+    {
+      "id": "taleju-q1",
+      "entityId": "taleju",
+      "category": "spirituality",
+      "q": "On which day does the Kathmandu Taleju temple open to the public?",
+      "options": [
+        "The ninth day of Dashain",
+        "New Year's Day",
+        "Every Saturday",
+        "Buddha Jayanti"
+      ],
+      "answer": 0,
+      "explain": "It opens only on Maha Navami, the ninth day of Dashain."
+    },
+    {
+      "id": "taleju-q2",
+      "entityId": "taleju",
+      "category": "spirituality",
+      "q": "Which living goddess is regarded as Taleju's human form?",
+      "options": [
+        "Kumari",
+        "Harati",
+        "Saraswati"
+      ],
+      "answer": 0,
+      "explain": "The Kumari is regarded as a human manifestation of Taleju."
+    },
+    {
+      "id": "theravada-revival-q1",
+      "entityId": "theravada-revival",
+      "category": "spirituality",
+      "q": "Where did the exiled monks found the Dharmodaya Sabha in 1944?",
+      "options": [
+        "Sarnath",
+        "Lhasa",
+        "Patan",
+        "Colombo"
+      ],
+      "answer": 0,
+      "explain": "The monks exiled in 1944 founded the Dharmodaya Sabha at Sarnath in India."
+    },
+    {
+      "id": "theravada-revival-q2",
+      "entityId": "theravada-revival",
+      "category": "spirituality",
+      "q": "Which Patan monastery has one of Nepal's Theravada ordination halls?",
+      "options": [
+        "Sumangala Vihara",
+        "Uku Bahal",
+        "Kwa Bahal"
+      ],
+      "answer": 0,
+      "explain": "Sumangala Vihara in Patan is one of the places with a formal sima for ordinations."
+    },
+    {
+      "id": "vajracharya-priests-q1",
+      "entityId": "vajracharya-priests",
+      "category": "spirituality",
+      "q": "What is another name for a Vajracharya priest?",
+      "options": [
+        "Gubhaju",
+        "Lakhe",
+        "Kumari",
+        "Dhime"
+      ],
+      "answer": 0,
+      "explain": "Vajracharya priests are called gubhaju."
+    }
+  ]
+}

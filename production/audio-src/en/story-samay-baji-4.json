@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-4",
+ "hash": "6cf83dbacd0a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7289,
+ "text": "During Yenya, the Indra Jatra festival in Kathmandu, neighbourhoods build great mounds of samay baji called samay dwoh and offer them to the gods.",
+ "seconds": 9.325,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

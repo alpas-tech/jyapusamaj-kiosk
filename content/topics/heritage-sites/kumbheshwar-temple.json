@@ -1,0 +1,163 @@
+{
+  "id": "kumbheshwar-temple",
+  "category": "heritage-sites",
+  "subcategory": "five-tiered pagoda temple",
+  "title": {
+    "en": "Kumbheshwar Temple",
+    "ne": "कुम्भेश्वर मन्दिर",
+    "new": null
+  },
+  "altNames": [
+    "Kumbheshwor Mahadev",
+    "Kumbeshwar temple complex"
+  ],
+  "nepalBhasa": [],
+  "summary": "A five-tiered pagoda temple to Shiva in northern Patan, one of only two free-standing five-storey temples in Nepal; the other is Nyatapola in Bhaktapur. Its spring-fed ponds are believed to draw water from the holy lake of Gosaikunda, and they draw huge crowds at Janai Purnima.",
+  "description": "The Kumbheshwar complex is one of the oldest and busiest religious sites in Patan. Its centrepiece is a tall pagoda to Shiva with five wooden roof tiers and fine woodcarvings, and a large stone Nandi bull kneels in front of it. Next to the temple, a natural spring fills ponds that are popularly believed to be fed by Gosaikunda, a sacred lake about 43 km north of Kathmandu. Many other shrines share the complex: Bagalamukhi, a well-known Shakti shrine visited especially on Thursdays, and shrines to Unmatta Bhairava, Gaurikunda, Harati, Kedarnath and Badrinath, as well as the Misha Hiti stone water spout. For the Kumbheshwar Mela at Janai Purnima, a silver-sheathed linga is placed in a pavilion in the middle of the pond. Pilgrims bathe there, and Tamang jhankris (shamans) from nearby villages come to perform their own rituals.",
+  "history": "King Jayasthiti Malla built the temple in the 14th century, around 1392. Wikipedia's complex article says he built it as a two-storey shrine and that King Srinivasa Malla added three more storeys in the 17th century. Some sources call it the oldest temple in Patan.",
+  "culturalSignificance": "It is one of only two free-standing five-storey pagoda temples in Nepal, and one of the finest examples of tiered roofs and carved timber in Patan. A local legend links a spring at the site to the origin of the name Lalitpur, though the story is disputed.",
+  "religiousSignificance": "The temple is dedicated to Shiva. Bathing in its pond at Janai Purnima is believed to be as meritorious as bathing at Gosaikunda. The Bagalamukhi shrine in the complex is regarded as a wish-granting goddess.",
+  "socialSignificance": "The complex hosts weddings, bhajan singing and other community rituals, and fees for private rituals are a major source of the temple's income.",
+  "traditions": [
+    "Kumbheshwar Mela at Janai Purnima",
+    "Thursday worship of Bagalamukhi",
+    "Ritual bathing in the spring-fed pond"
+  ],
+  "geography": [
+    "Northern old Patan, Lalitpur"
+  ],
+  "period": "14th century (c. 1392), with upper storeys added in the 17th century",
+  "communities": [
+    "Newar",
+    "Hindu devotees of the Kathmandu Valley",
+    "Tamang jhankris (at the Janai Purnima mela)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Nyatapola, Bhaktapur",
+      "note": "The only other free-standing five-storey temple in Nepal."
+    }
+  ],
+  "practices": [
+    "Bathing in the pond",
+    "Worship of the silver-sheathed linga during the mela",
+    "Weddings and bhajan in the temple grounds"
+  ],
+  "process": null,
+  "symbolism": [
+    "Kumbha (water vessel) in the temple name",
+    "Gosaikunda water arriving underground"
+  ],
+  "events": [
+    "Janai Purnima (August full moon)"
+  ],
+  "facts": [
+    "About 200,000 devotees attend the Janai Purnima mela, according to Wikipedia.",
+    "A legend says the name Lalitpur comes from a farmer named Lalit, for whom a hiti was built at this spring. The story is disputed.",
+    "The complex includes the Misha Hiti stone water spout."
+  ],
+  "audiences": {
+    "child": "This tall temple has five roofs stacked like hats! People believe its pond is filled by water that travels all the way from a holy lake high in the mountains.",
+    "tourist": "Kumbheshwar is in northern old Patan, north of Patan Durbar Square. Visit on Janai Purnima (August full moon) to see the bathing festival and the shamans who come for it, but expect very large crowds.",
+    "advanced": "Wikipedia credits Jayasthiti Malla with the original two-storey shrine and Srinivasa Malla with the upper three storeys. Shorter accounts simply credit Jayasthiti Malla, c. 1392."
+  },
+  "timeline": [
+    {
+      "date": "c. 1392 CE",
+      "sortYear": 1392,
+      "label": "Built by King Jayasthiti Malla",
+      "sources": [
+        "src-arch-011",
+        "src-arch-013"
+      ]
+    },
+    {
+      "date": "17th century",
+      "sortYear": 1670,
+      "label": "Three upper storeys added by Srinivasa Malla",
+      "sources": [
+        "src-arch-012"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "kumbheshwar-shiva",
+      "relation": "temple of"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "relation": "five-tiered example of"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "spring-fed ponds and spout"
+    },
+    {
+      "id": "harati-temple",
+      "relation": "contains a shrine of"
+    },
+    {
+      "id": "khwapa-lalitpur-yala-names",
+      "relation": "legend about the name Lalitpur"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "north of"
+    }
+  ],
+  "sources": [
+    "src-arch-011",
+    "src-arch-012",
+    "src-arch-013"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#8b2e1f",
+      "#5a3a22",
+      "#c9a227",
+      "#6f8f8f"
+    ],
+    "features": [
+      "Five diminishing wooden roof tiers",
+      "Carved timber struts and woodwork",
+      "Gilded pinnacle",
+      "Stone Nandi bull kneeling in front",
+      "Spring-fed pond with a central pavilion"
+    ],
+    "caption": "Artistic reconstruction of Kumbheshwar Temple"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How many roof tiers does Kumbheshwar Temple have?",
+      "options": [
+        "Two",
+        "Three",
+        "Five"
+      ],
+      "answer": 2,
+      "explain": "It is one of only two free-standing five-storey temples in Nepal."
+    },
+    {
+      "q": "Which lake is believed to feed its pond?",
+      "options": [
+        "Phewa",
+        "Gosaikunda",
+        "Rara"
+      ],
+      "answer": 1,
+      "explain": "Popular belief holds that the spring is fed by Gosaikunda."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

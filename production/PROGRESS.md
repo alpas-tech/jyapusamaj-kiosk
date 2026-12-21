@@ -1,0 +1,45 @@
+# Cinematic production: progress log
+
+This file persists across sessions. Update it as each workstream changes state.
+Directive: the "Authenticity-first cinematic production" directive (2026-12-20), which supersedes the SVG-and-macOS-say approach.
+
+## Decisions (with evidence)
+
+| Area | Decision | Evidence / reason |
+|---|---|---|
+| Machine | Apple M1 Max, 32 GB, MPS GPU, ~31 GB free disk | `uname`, `system_profiler` |
+| ML env | `tools/.venv` (uv, Python 3.12, torch 2.8.0 / torchaudio 2.8.0, transformers 4.57.3) | torch 2.16 broke transformers/VITS imports; Whisper on MPS produces garbage, so ASR runs on CPU |
+| English voice | **Kokoro-82M** (Apache-2.0), British voices | Round-trip CER 1.8% (Whisper large-v3-turbo) vs 3.5% for macOS `say`; ~0.15× real time |
+| Nepali voice | **nepalgetonline/ngo-nepali-tts-v1** (Apache-2.0; trained on CC-BY/CC0 data; cloning disabled) | CER 13% female / 18% male by Whisper, which itself makes Nepali spelling and spacing errors; ~5× real time on MPS fp32. fp16 and batching on MPS give NaN; CPU is 20× real time |
+| Nepal Bhasa voice | **facebook/mms-tts-new** (CC-BY-NC-4.0, non-commercial) is the only existing model | No Nepal Bhasa ASR exists, so it cannot be scored automatically. Samples in production/voice-eval/ need native listening. Not public-release ready |
+| Naturalness scoring | Not automated | A UTMOS predictor would execute remote GitHub code; that was refused. Human listening required |
+| Nepal Bhasa text | Sourced only: Nepal Bhasa Wikipedia (CC BY-SA), translatewiki.net / MediaWiki i18n (UI terms), sourced terminology | The directive forbids unverified translation |
+| Nepali text | Draft translations of the researched English scripts, labelled `draft-needs-review` | Keeps facts traceable to the same sources |
+| Photos | Wikimedia Commons, licence-filtered (CC0 / PD / CC BY / CC BY-SA), curated per topic, provenance registry | — |
+| Living photos | Depth-Anything-V2-Small (Apache-2.0) depth maps → 2.5D parallax (in-app WebGL + offline video render) | — |
+| Characters | Original rigged 2.5D vector character family, dressed per researched clothing entities; viseme lip-sync from forced alignment | Realistic 3D character rendering with lip-sync is not achievable at quality locally; documented |
+| Alignment | torchaudio MMS_FA forced alignment (language-agnostic via uroman) for word timings | Replaces estimated cue timing |
+
+## Workstreams (state as of 2026-12-20, late evening)
+
+- [x] **W0** Voice evaluation → `production/VOICE_EVALUATION_REPORT.md`, `production/voice-eval/`
+- [x] **W1** Commons photo curation, **complete**: 402 photos for 155 entities (12 artwork reproductions), 390 depth maps, 70 documented gaps, 0 provenance problems. Groups A–D plus C2, which finished group C after an interruption. Originally 4 agents (groups A–D in `build/photo-group-*.txt`); protocol `production/PHOTO_CURATION_PROTOCOL.md`; tool `scripts/media/commons.mjs`; output `research/staging/photos-grp*.json` + `photo-gaps-grp*.json`. Commons downloads use the standard-size thumbnails from imageinfo (`iiurlwidth`) behind a cross-process lock with pacing, because upload.wikimedia.org answers original-file requests with 429 / retry-after 600. Commons audio survey (`scripts/media/commons-audio.mjs`) still to do once the agents finish (the API returns 429 under load). The first category pass found only non-Newar recordings (Gandharva sarangi, Bhaktapur snake charmers), which are not used outside their context.
+  - Hand-back review (main agent; **not** a human review) is recorded in `research/staging/photo-review.json` and applied by `photos:register`. Its overrides can set `kind: artwork` (paintings, paubhas, manuscripts: credited as "Reproduction of an artwork", never depth-animated, shown with a frame icon), correct a caption, or set `withdraw`. Group D's kayta-puja candidate was withdrawn as probably Bare chuyegu and is recorded as a gap. The Patan Kumari's personal name was removed from the displayed caption. `commons.mjs select --kind artwork` sets the kind at selection time. All groups are done; open doubts are in `production/PHOTO_REVIEW_QUEUE.md`. Protocol rule 4 now covers children (no identifiable child in a private rite, no minor's name in a caption). Low-resolution exceptions (kumha-pyakhan, chatamari, tayo) are recorded in each record's `curationNote`.
+- [x] **W2** Nepal Bhasa sourcing → `content/translations/new/` (50 exact/alias titles, 42 voiceable leads, 5 UI strings, 114 pronunciation terms; `SOURCING_REPORT.md`). Only `match: exact|alias` items are used.
+- [x] **W3** Nepali drafts → `content/translations/ne/{stories,entities,quizzes,categories}.json`, ui.ne.json reviewed. All `draft-machine-translation-needs-native-review`.
+- [~] **W4** Narration: `tools/narrate.py <lang>` (resumable, hash-keyed) from `build/narration-jobs-<lang>.json` (`npm run`: `node scripts/run.mjs voice:jobs`). en 563/563 done (Kokoro); new 156/156 done (MMS); **ne running as 2 shards** (`narrate.py ne --shard=0/2` and `--shard=1/2`, logs `production/logs/narrate-ne-{0,1}.log`; about 45 clips/h combined; rerun the same commands to resume). Mastering: `audio:master`. −16 LUFS integrated with a look-ahead limiter when the crest factor exceeds headroom; static gain for clips < 3 s (loudnorm forces dynamic mode there); the **delivered AAC file is re-measured**, and the ceiling is lowered until it is ≤ −1.0 dBTP (target −1.5) → `manifests/NARRATION_MANIFEST.json`. The previous manifest recorded loudnorm's prediction, which hid AAC overshoot up to +1.5 dBTP; fixed.
+- [!] **W4 finding** The Nepali TTS dropped words on long texts (alignment scores exposed it). Fixed by sentence-chunked synthesis with per-chunk rate checks; 48 clips are regenerating with the remaining narration. See VOICE_EVALUATION_REPORT.md, "Production finding".
+- [~] **W5** Alignment: `tools/align.py <lang>` → `*.align.json`; `subtitles:align` → VTT + `*.timing.json` (words + visemes) + `manifests/SUBTITLE_MANIFEST.json` (low-confidence list). Re-run for ne as clips land.
+- [~] **W6** Depth: `tools/depth.py` (rerun after curation) → `*-depth.png`; in-app WebGL `LivingPhoto` (quality profiles high/balanced/low via `?quality=`). Video parallax pending (W10).
+- [x] **W7** Characters: `content/characters/characters.json` (spec + dress sources), `voice-profiles.json`, rig `src/components/Narrator.tsx` (breath, blink, gaze, nod, 8-viseme lip sync); QA gallery `#/characters`.
+- [~] **W8** Commons audio survey: no licensed Newar music or Patan ambience recordings were found (searches: Newar music, dhime/dhimay, bhajan, Gai/Indra Jatra, temple bells, Kathmandu ambience). The only hits were non-Newar (Gandharva sarangi, snake charmers) or spoken name pronunciations, none usable in context. Lingua Libre has Nepali (`nep`) recordings but no Nepal Bhasa ones. A final retry of 4 rate-limited searches is pending.
+   Original beds `tools/ambient.py` → `audio:beds` (Opus, −26 LUFS, fixed gain, loop-safe), Web Audio engine with ducking `src/components/bed.ts`; registry `manifests/AUDIO_LICENSING.json`. Licensed recordings pending the Commons survey.
+- [~] **W9** UI redesign done (dark museum, photo-first, Nepal Bhasa default, honest `LangNote` fallbacks, SVG icons). Remaining: About page with photo credits and language explanation; Timeline/Language/Connections/Search photo polish.
+- [x] **Cleanup** Retired the `say` audio, estimated-cue subtitle and slideshow video stages (`media.mjs` now only generates labelled SVG reconstructions); deleted `public/media/{audio,video,subtitles}` and `AUDIO_MANIFEST`/`VIDEO_MANIFEST`; admin console reads the new manifests. Term audio IDs are `term-` + sha1(term)[0:12] (the earlier hex-prefix IDs collided).
+- [~] **W10** 1080p films: `tools/film.py` (H.264 High@4.1, CRF 23 capped at 4.5 Mb/s, about 33 MB/min). Reconstructions are rasterised with Chrome (`scripts/media/rasterize.mjs`); on-screen labels come from the UI bundles; writes are atomic (`.part` then rename). en rendering (one process: see the resource limit in memory); ne after narration.
+- [~] **W11** QA tool `scripts/qa/screens.mjs` (1920×1080, `--cpu N` throttle, fps + console errors → `reports/screens/`). Full QA + readiness pending.
+
+## Resume checklist (new session)
+1. Check `production/logs/narrate-ne.log`; if not running, rerun `tools/.venv/bin/python tools/narrate.py ne` (resumes).
+2. `node scripts/run.mjs photos:register && tools/.venv/bin/python -I tools/depth.py && node scripts/run.mjs audio:master && tools/.venv/bin/python -I tools/align.py ne && node scripts/run.mjs subtitles:align && node scripts/run.mjs content:integrate && npm run build`
+3. `node scripts/qa/screens.mjs` for visual QA.

@@ -1,0 +1,51 @@
+{
+  "id": "story-kumha-pyakhan",
+  "entityId": "kumha-pyakhan",
+  "title": "The boy who guarded the goddess",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#c62828",
+    "#d4a017",
+    "#ffffff",
+    "#1a237e"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Choosing the Kumha",
+      "narration": "A young boy from the Tuladhar or Kansakar community of Kathmandu was chosen to become Kumha, a living god, for about five years.",
+      "spoken": "A young boy from the Tuladhar or Kansakar community of Kathmandu was chosen to become Kumha, a living god, for about five years.",
+      "visual": "community-gathering",
+      "audioId": "story-kumha-pyakhan-1",
+      "hash": "8cb707ad72f3"
+    },
+    {
+      "n": 2,
+      "heading": "A life of rules",
+      "narration": "Every day he worshipped Nasadyah, the god of dance. He could not eat onions or chicken, sleep away from home or leave the valley.",
+      "spoken": "Every day he worshipped Nasadyah, the god of dance. He could not eat onions or chicken, sleep away from home or leave the valley.",
+      "visual": "deity-shrine",
+      "audioId": "story-kumha-pyakhan-2",
+      "hash": "c714fe6eafe6"
+    },
+    {
+      "n": 3,
+      "heading": "Guarding Taleju",
+      "narration": "On the seventh day of Dashain, when the goddess Taleju came out of her temple, the Kumha danced with his bow and arrow to protect her, and again when she returned.",
+      "spoken": "On the seventh day of Dashain, when the goddess Taleju came out of her temple, the Kumha danced with his bow and arrow to protect her, and again when she returned.",
+      "visual": "dancers",
+      "audioId": "story-kumha-pyakhan-3",
+      "hash": "91a62df05567"
+    },
+    {
+      "n": 4,
+      "heading": "The last dance",
+      "narration": "The last Kumha began in 1990. When no new boy came forward, the dance stopped in the late 1990s. Today his costume can be seen at a museum in Asan.",
+      "spoken": "The last Kumha began in 1990. When no new boy came forward, the dance stopped in the late 1990s. Today his costume can be seen at a museum in Asan.",
+      "visual": "storyteller",
+      "audioId": "story-kumha-pyakhan-4",
+      "hash": "ff5812d82fd0"
+    }
+  ]
+}

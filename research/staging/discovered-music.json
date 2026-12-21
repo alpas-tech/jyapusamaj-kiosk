@@ -1,0 +1,541 @@
+[
+  {
+    "topic": "Dhime / Dhimay drum",
+    "proposedId": "dhime",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-001",
+      "src-music-009",
+      "src-music-013"
+    ]
+  },
+  {
+    "topic": "Dha drum",
+    "proposedId": "dha",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-022",
+      "src-music-011",
+      "src-music-037"
+    ]
+  },
+  {
+    "topic": "Khin / Dapha khin / Lala khin",
+    "proposedId": "khin",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-018",
+      "src-music-009"
+    ]
+  },
+  {
+    "topic": "Naykhin drum",
+    "proposedId": "naykhin",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-010",
+      "src-music-024"
+    ]
+  },
+  {
+    "topic": "Pashchima drum",
+    "proposedId": "pashchima",
+    "category": "instruments",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Physical construction not verifiable from accessible sources; entity written with status pending-review.",
+    "sources": [
+      "src-music-002",
+      "src-music-016",
+      "src-music-033"
+    ]
+  },
+  {
+    "topic": "Bansuri flute",
+    "proposedId": "bansuri",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-024",
+      "src-music-016"
+    ]
+  },
+  {
+    "topic": "Ponga trumpet",
+    "proposedId": "ponga",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-009",
+      "src-music-024",
+      "src-music-034"
+    ]
+  },
+  {
+    "topic": "Bhusya cymbals",
+    "proposedId": "bhusya",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-009",
+      "src-music-020"
+    ]
+  },
+  {
+    "topic": "Ta / Tah cymbals",
+    "proposedId": "ta",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-024",
+      "src-music-029"
+    ]
+  },
+  {
+    "topic": "Jhyali cymbals",
+    "proposedId": "jhyali",
+    "category": "instruments",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Sources conflict on size and Newar vs Damai usage; entity written with status pending-review.",
+    "sources": [
+      "src-music-021",
+      "src-music-024"
+    ]
+  },
+  {
+    "topic": "Babhu",
+    "proposedId": "babhu",
+    "category": "instruments",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Conflicting identification: Newar music list classes babhu as an idiophone (cymbal) while the Musical instruments of Nepal list describes a plucked bamboo-tube string instrument (yakucha babhu). No description could be verified; not created.",
+    "sources": [
+      "src-music-002",
+      "src-music-024"
+    ]
+  },
+  {
+    "topic": "Kaynpin / kẽpuī and ghau metal discs",
+    "proposedId": "kaynpin",
+    "category": "instruments",
+    "status": "merged",
+    "mergedInto": "dhime-baja-groups",
+    "reason": "Only brief mentions; covered within dhime baja and dapha entities.",
+    "sources": [
+      "src-music-009",
+      "src-music-016"
+    ]
+  },
+  {
+    "topic": "Nagara kettle drum (jwo nagara)",
+    "proposedId": "nagara",
+    "category": "instruments",
+    "status": "merged",
+    "mergedInto": "dapha-bhajan",
+    "reason": "Only listed as part of dapha ensemble; Wikipedia description refers to a Rolpa (non-Newar) context.",
+    "sources": [
+      "src-music-016",
+      "src-music-024"
+    ]
+  },
+  {
+    "topic": "Damaru hourglass drum",
+    "proposedId": "damaru",
+    "category": "instruments",
+    "status": "merged",
+    "mergedInto": "charya-nritya",
+    "reason": "Mentioned as accompaniment in Charya and dapha only.",
+    "sources": [
+      "src-music-029",
+      "src-music-016"
+    ]
+  },
+  {
+    "topic": "Mwali / Muhali pipe",
+    "proposedId": "mwali",
+    "category": "instruments",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Brief description only (reed instrument, two styles); not developed within time.",
+    "sources": [
+      "src-music-024",
+      "src-music-033"
+    ]
+  },
+  {
+    "topic": "Kāhā funerary trumpet",
+    "proposedId": "kaha",
+    "category": "instruments",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned by Bernède as men-only funerary trumpet; no construction source opened.",
+    "sources": [
+      "src-music-009"
+    ]
+  },
+  {
+    "topic": "Yaaka khin",
+    "proposedId": "yaaka-khin",
+    "category": "instruments",
+    "status": "merged",
+    "mergedInto": "khin",
+    "reason": null,
+    "sources": [
+      "src-music-024"
+    ]
+  },
+  {
+    "topic": "Pasta khin",
+    "proposedId": "pasta-khin",
+    "category": "instruments",
+    "status": "merged",
+    "mergedInto": "khin",
+    "reason": null,
+    "sources": [
+      "src-music-024"
+    ]
+  },
+  {
+    "topic": "Navabaja / Nau baja (set of nine drums)",
+    "proposedId": "nau-baja",
+    "category": "music",
+    "status": "merged",
+    "mergedInto": "newar-music-tradition",
+    "reason": "Only passing references in accessible sources; main study (Wegner) blocked by bot protection.",
+    "sources": [
+      "src-music-001",
+      "src-music-010",
+      "src-music-016"
+    ]
+  },
+  {
+    "topic": "Newar music tradition",
+    "proposedId": "newar-music-tradition",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-002",
+      "src-music-008"
+    ]
+  },
+  {
+    "topic": "Dhime baja groups",
+    "proposedId": "dhime-baja-groups",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-009",
+      "src-music-013",
+      "src-music-035"
+    ]
+  },
+  {
+    "topic": "Dapha bhajan",
+    "proposedId": "dapha-bhajan",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-016",
+      "src-music-018"
+    ]
+  },
+  {
+    "topic": "Gunla Bajan",
+    "proposedId": "gunla-bajan",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-011",
+      "src-music-025"
+    ]
+  },
+  {
+    "topic": "Nasa Dyah music guilds and apprenticeship",
+    "proposedId": "nasa-dyah-music-guild",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Published as public outline only; initiation-specific ritual details (sacrifices, secret syllable teaching) deliberately omitted.",
+    "sources": [
+      "src-music-009",
+      "src-music-008"
+    ]
+  },
+  {
+    "topic": "Monsoon rest from instruments (Sithi Nakha–Gathamuga)",
+    "proposedId": "monsoon-music-rest",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-014"
+    ]
+  },
+  {
+    "topic": "Seasonal and time-of-day ragas of dapha",
+    "proposedId": "dapha-ragas",
+    "category": "music",
+    "status": "merged",
+    "mergedInto": "dapha-bhajan",
+    "reason": null,
+    "sources": [
+      "src-music-016"
+    ]
+  },
+  {
+    "topic": "Dhunyā bamboo-pole acrobatics with dhimay (Kathmandu)",
+    "proposedId": "dhunya-pole-acrobatics",
+    "category": "music",
+    "status": "merged",
+    "mergedInto": "dhime-baja-groups",
+    "reason": "Kathmandu-specific; summarised as a regional variation.",
+    "sources": [
+      "src-music-009"
+    ]
+  },
+  {
+    "topic": "Women entering Newar instrumental music",
+    "proposedId": "women-in-newar-music",
+    "category": "music",
+    "status": "merged",
+    "mergedInto": "newar-music-tradition",
+    "reason": "Integrated across dhime, dha, gunla-bajan and guild entities.",
+    "sources": [
+      "src-music-025",
+      "src-music-035",
+      "src-music-037"
+    ]
+  },
+  {
+    "topic": "Rajamati (early recorded Newar song)",
+    "proposedId": "rajamati",
+    "category": "music",
+    "status": "merged",
+    "mergedInto": "newar-music-tradition",
+    "reason": null,
+    "sources": [
+      "src-music-002"
+    ]
+  },
+  {
+    "topic": "Gyanmala bhajan",
+    "proposedId": "gyanmala-bhajan",
+    "category": "music",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Single brief mention.",
+    "sources": [
+      "src-music-025"
+    ]
+  },
+  {
+    "topic": "Rato Machhindranath Mridanga Bhajan (Patan)",
+    "proposedId": "mridanga-bhajan-patan",
+    "category": "music",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Single mention of its guru; no description found.",
+    "sources": [
+      "src-music-017"
+    ]
+  },
+  {
+    "topic": "Nasa Dyah (god of music) as deity",
+    "proposedId": "nasa-dyah",
+    "category": "spirituality",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Owned by rituals domain (rit); linked from music entities.",
+    "sources": [
+      "src-music-009",
+      "src-music-015"
+    ]
+  },
+  {
+    "topic": "Kartik Nach",
+    "proposedId": "kartik-nach",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-003",
+      "src-music-005",
+      "src-music-007"
+    ]
+  },
+  {
+    "topic": "Lakhe dance (incl. Patan Mi Pwa Lakhe)",
+    "proposedId": "lakhe-dance",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-004",
+      "src-music-030",
+      "src-music-023"
+    ]
+  },
+  {
+    "topic": "Mi Pwa Lakhe of Patan",
+    "proposedId": "mi-pwa-lakhe",
+    "category": "dances",
+    "status": "merged",
+    "mergedInto": "lakhe-dance",
+    "reason": "Limited detail available; included as Patan regional variation and story scene.",
+    "sources": [
+      "src-music-023"
+    ]
+  },
+  {
+    "topic": "Charya Nritya",
+    "proposedId": "charya-nritya",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Sacred esoteric form excluded; public form only.",
+    "sources": [
+      "src-music-012",
+      "src-music-029"
+    ]
+  },
+  {
+    "topic": "Mahakali Pyakhan",
+    "proposedId": "mahakali-pyakhan",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-033",
+      "src-music-032"
+    ]
+  },
+  {
+    "topic": "Devi Pyakhan (Kilagal, Kathmandu)",
+    "proposedId": "devi-pyakhan",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-032",
+      "src-music-031"
+    ]
+  },
+  {
+    "topic": "Asta Matrika dance of Patan (Gaan Pyakhan)",
+    "proposedId": "asta-matrika-dance-patan",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-music-028",
+      "src-music-027"
+    ]
+  },
+  {
+    "topic": "Dyo Pyakhan of Bode (Thimi)",
+    "proposedId": "dyo-pyakhan-bode",
+    "category": "dances",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Single photo-story source; outside Lalitpur; involves tantric rites. Candidate for later research.",
+    "sources": [
+      "src-music-019"
+    ]
+  },
+  {
+    "topic": "Kumha Pyakhan (Kathmandu)",
+    "proposedId": "kumha-pyakhan",
+    "category": "dances",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Single encyclopedia source; reported not performed since 1998.",
+    "sources": [
+      "src-music-034"
+    ]
+  },
+  {
+    "topic": "Pulukisi (Indra's elephant dance)",
+    "proposedId": "pulukisi",
+    "category": "dances",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Brief mentions only.",
+    "sources": [
+      "src-music-032",
+      "src-music-030"
+    ]
+  },
+  {
+    "topic": "Halchowk Akash Bhairab dance (with Sawa Bhakku)",
+    "proposedId": "halchowk-bhairab-dance",
+    "category": "dances",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Brief mention only.",
+    "sources": [
+      "src-music-032"
+    ]
+  },
+  {
+    "topic": "Navadurga dance (Thecho Navadurga performed in Patan)",
+    "proposedId": "navadurga-dance",
+    "category": "dances",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Seen in search results (Kathmandu Post visual story) but not opened.",
+    "sources": []
+  },
+  {
+    "topic": "Devi Pyakhan within Kartik Nach (Patan)",
+    "proposedId": "kartik-nach-devi-pyakhan",
+    "category": "dances",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Mentioned only in a search snippet; source not opened.",
+    "sources": []
+  },
+  {
+    "topic": "Lalitpur Indra Jatra revival with Lakhe",
+    "proposedId": "lalitpur-indra-jatra",
+    "category": "festivals",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only seen in search snippet; not verified. Festival domain.",
+    "sources": []
+  }
+]

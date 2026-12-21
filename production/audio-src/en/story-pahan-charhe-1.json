@@ -1,0 +1,18 @@
+{
+ "id": "story-pahan-charhe-1",
+ "hash": "f6533fd8afa8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7804,
+ "text": "On the fourteenth day of the dark fortnight of Chilla, families worship Luku Mahadyah, a form of Shiva kept in a pit, and feast with friends and guests.",
+ "seconds": 9.4,
+ "charsPerSec": 16.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

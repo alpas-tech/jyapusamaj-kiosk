@@ -1,0 +1,18 @@
+{
+ "id": "topic-samyak-mahadan",
+ "hash": "f6fc61bce115",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7481,
+ "text": "Samyak Mahadan. A Newar Buddhist almsgiving festival held once every five years at Nag Bahal in Patan, where well over a hundred images of Dipankara Buddha are gathered and devotees give alms to their keepers and to the Buddhist community. It is one of the largest gatherings of Newar Buddhist art and community, with each Dipankara image cared for by a hereditary group.",
+ "seconds": 24.9,
+ "charsPerSec": 14.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

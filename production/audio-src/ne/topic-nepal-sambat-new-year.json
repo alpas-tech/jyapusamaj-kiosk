@@ -1,0 +1,17 @@
+{
+ "id": "topic-nepal-sambat-new-year",
+ "hash": "e6e0008c0199",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7320,
+ "text": "नेपाल संवत् नयाँ वर्ष। नेपाल संवत् चान्द्र वर्षको पहिलो दिन, जुन स्वन्तीमा म्हपुजाको दिन पर्छ। यो दिन घरमा आत्मपूजा गरिन्छ र सडकमा परम्परागत पहिरन र सङ्गीतसहित भिन्तुना र्याली निकालिन्छ।",
+ "seconds": 15.2,
+ "charsPerSec": 12.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

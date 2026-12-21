@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-3",
+ "hash": "89da51b3c788",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7819,
+ "text": "Images of Dipankara Buddha are carried from across Patan to the courtyard of Nag Bahal, where they sit in rows, dressed in rich cloth.",
+ "seconds": 8.675,
+ "charsPerSec": 15.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-shah-unification-1",
+ "hash": "eb4b9ed21c47",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7784,
+ "text": "Prithvi Narayan Shah, king of the hill state of Gorkha, spent many years trying to win the rich cities of the Kathmandu Valley.",
+ "seconds": 9.55,
+ "charsPerSec": 13.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

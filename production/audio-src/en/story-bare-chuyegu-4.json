@@ -1,0 +1,18 @@
+{
+ "id": "story-bare-chuyegu-4",
+ "hash": "dfcdfb83aa48",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7816,
+ "text": "For about four days he lives as a monk, collecting alms and keeping the precepts, though he still sleeps at home.",
+ "seconds": 7.125,
+ "charsPerSec": 15.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

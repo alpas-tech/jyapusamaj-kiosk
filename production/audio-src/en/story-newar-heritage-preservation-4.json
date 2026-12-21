@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-heritage-preservation-4",
+ "hash": "dc4c467848ab",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7043,
+ "text": "Newar master craftspeople carved new timber and reset bricks, combining salvaged original parts with new structural strengthening.",
+ "seconds": 10.025,
+ "charsPerSec": 12.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

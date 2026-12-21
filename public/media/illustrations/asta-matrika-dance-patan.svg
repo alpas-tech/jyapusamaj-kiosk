@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Asta Matrika dance: artistic reconstruction (generated artistic reconstruction)">
+<title>Asta Matrika Dance of Patan (Gaan Pyakhan) — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#300e0b" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#6c5807" opacity=".12"/>
+<rect x="0" y="480" width="800" height="120" fill="#7c7569"/><g transform="translate(400,330) scale(2)"><path d="M-26 0 L26 0 L34 96 L-34 96Z" fill="#2980b9"/><path d="M-34 88 L34 88 L34 96 L-34 96Z" fill="#f1c40f"/><path d="M-20 -46 Q0 -54 20 -46 L24 6 L-24 6Z" fill="#2980b9"/><rect x="-5" y="-60" width="10" height="12" fill="#b07a55"/><circle cx="0" cy="-74" r="16" fill="#c0392b"/><circle cx="-6" cy="-77" r="3" fill="#fff"/><circle cx="6" cy="-77" r="3" fill="#fff"/><path d="M-8 -66 Q0 -60 8 -66" stroke="#fff" stroke-width="2" fill="none"/><path d="M-20 -80 Q-30 -100 -10 -94 Q0 -112 10 -94 Q30 -100 20 -80" fill="#f1c40f"/><path d="M-22 -40 L-34 -70" stroke="#2980b9" stroke-width="9" stroke-linecap="round"/><path d="M22 -40 L34 -70" stroke="#2980b9" stroke-width="9" stroke-linecap="round"/></g>
+<rect x="0" y="594" width="800" height="6" fill="#c0392b"/>
+</svg>

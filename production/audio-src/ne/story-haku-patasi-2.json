@@ -1,0 +1,17 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "35eb4e9f56d8",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7226,
+ "text": "घरमा फोसी भनिने तामाको भाँडोमा काफलको रूखको बोक्रा पानीसँग उमालिन्थ्यो। बिस्तारै पानी गाढा कालो हुँदै जान्थ्यो।",
+ "seconds": 10.4,
+ "charsPerSec": 10.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

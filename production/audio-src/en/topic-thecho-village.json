@@ -1,0 +1,18 @@
+{
+ "id": "topic-thecho-village",
+ "hash": "58b0b2899009",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7927,
+ "text": "Thecho. Thecho is a Newar farming town about 6 km south of Patan, in Godawari Municipality, Lalitpur. Described by anthropologist Gérard Toffin as a Jyapu/Malakar village, it is known for its goddess temples of Balkumari and Brahmayani, its Navadurga masked dances and a satirical Mataya procession. Thecho is one of the southern Lalitpur towns where Newar ritual life remains very active. Its twelve-year Navadurga Jatra, shared with neighbouring Sunakothi, lasts about eight months with 28 key celebrations, and its Mataya procession has become a stage for social and political satire.",
+ "seconds": 41.65,
+ "charsPerSec": 14.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

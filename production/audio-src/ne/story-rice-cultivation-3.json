@@ -1,0 +1,17 @@
+{
+ "id": "story-rice-cultivation-3",
+ "hash": "917db3d05fbd",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7157,
+ "text": "पानी परेपछि परिवारहरू हतारिँदै खेततिर दौडन्छन्। असार पन्ध्रतिर हिलोमा बेर्ना रोपिन्छ। ज्यापु किसानहरू यो व्यस्त मौसमलाई सिनाज्या, अर्थात् पर्खन नमिल्ने काम भन्छन्।",
+ "seconds": 12.24,
+ "charsPerSec": 13.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

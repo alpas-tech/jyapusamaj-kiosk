@@ -1,0 +1,104 @@
+[
+  {
+    "entityId": "asta-matrika-dance-patan",
+    "searched": [
+      "cats 'Asta Matrika dance'",
+      "'Asta Matrika'",
+      "'Matrika dance Patan'",
+      "'Patan masked dance'",
+      "Category:Mul Chowk, Patan",
+      "'Gaan Pyakhan'",
+      "'Asta Matrika Patan'",
+      "'Matrika dance'"
+    ],
+    "reason": "Re-checked after the search outage: no photo of the Patan Asta Matrika (Gaan Pyakhan) dance on Commons. 'Nyatamaru Ajima Pyakhan' (Kathmandu) is a different dance, so not used. Mul Chowk setting photos cover scenes 1 and 4 only."
+  },
+  {
+    "entityId": "charya-nritya",
+    "searched": [
+      "'Charya'",
+      "'Charya nritya OR Charya dance Nepal'",
+      "cats 'Charya dance'",
+      "'Charya Nritya'",
+      "'Charya dance Nepal'",
+      "'Newar Buddhist dance'",
+      "'Vajrayana dance Patan'"
+    ],
+    "reason": "Re-checked after the outage: the only Charya Nritya photos (Pranata.jpg, Nibedana.jpg) show the Assamese Gaud-kamrupi form, not Newar Charya Nritya."
+  },
+  {
+    "entityId": "dyo-pyakhan-bode",
+    "searched": [
+      "'Nil Barahi OR Neel Barahi'",
+      "'Bode Madhyapur Thimi dance'",
+      "'Bode Thimi jatra'",
+      "'Nil Barahi'",
+      "'Bode jatra'",
+      "'Bode Thimi'"
+    ],
+    "reason": "Re-checked after the outage: only Nil Barahi temple photos in Kathmandu and Bode/Thimi Bisket photos turn up. No photo of the Bode Nil Barahi dance."
+  },
+  {
+    "entityId": "halchowk-bhairab-dance",
+    "searched": [
+      "Category:Bhairab Naach (10 files, all licence-rejected)",
+      "'Halchok Bhairab OR Akash Bhairab dance'",
+      "'Bhairav naach Halchok'",
+      "Category:Indra Jatra Festival in Kathmandu",
+      "'Halchowk'",
+      "'Halchok Bhairab'",
+      "'Bhairav naach'",
+      "'Bhairab dance'"
+    ],
+    "reason": "Re-checked after the outage: Category:Bhairab Naach fails the licence filter. 'Bhairab, Nyatabhulu Ajima Naach' shows a different (Naradevi) dance. Halchok hits are landscape views only."
+  },
+  {
+    "entityId": "kumha-pyakhan",
+    "searched": [
+      "'Kumha OR Kumhaa dance'",
+      "cats 'Kumha Pyakhan'",
+      "'Kumha'",
+      "'Kumah pyakhan dance'"
+    ],
+    "reason": "One genuine photo exists: File:Kumah pyakhan dance.jpg (Kamal Ratna Tuladhar, Kathmandu c.1988, CC BY-SA 3.0). It is 750x1070 px and the tool rejects it (licence/format/resolution filter), so it was not selected. Worth a human decision."
+  },
+  {
+    "entityId": "mahakali-pyakhan",
+    "searched": [
+      "'Mahakali dance'",
+      "'Mahakali naach OR Mahakali pyakhan'",
+      "'Newar Mahakali dance'",
+      "'Mahakali naach'",
+      "'Mahakali pyakhan'"
+    ],
+    "reason": "Re-checked after the outage: all hits are Bhaktapur Navadurga (Gatha) dancers dressed as Mahakali. That is a different dance from Mahakali Pyakhan, so none was used."
+  },
+  {
+    "entityId": "ghode-jatra",
+    "searched": [
+      "'Ghode Jatra'",
+      "'Ghodejatra OR Ghode jatra'",
+      "'Ghode Jatra Tundikhel'",
+      "'Tundikhel horse'",
+      "'Ghode Jatra' (fixed tool, search succeeded)",
+      "'Ghodejatra'",
+      "'Ghode'",
+      "'horse festival Kathmandu'",
+      "'Tundikhel'",
+      "'intitle:jatra horse'"
+    ],
+    "reason": "Re-checked with working search: no Ghode Jatra photo on Commons. The only hit is a photo of the Nepal Army cavalry, not the festival. Tundikhel photos show other events."
+  },
+  {
+    "entityId": "mataya",
+    "searched": [
+      "'Mataya Patan'",
+      "'Matya OR Mataya Lalitpur'",
+      "'Matya Patan OR Mataya festival'",
+      "'Mataya'",
+      "'Matya Patan'",
+      "'Matya festival'"
+    ],
+    "reason": "Re-checked with working search: no Mataya photos. The 'Mataya' hits are unrelated (people's surnames)."
+  }
+]

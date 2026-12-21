@@ -1,0 +1,18 @@
+{
+ "id": "story-mahakali-pyakhan-2",
+ "hash": "f8971d22b94c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7036,
+ "text": "The demon brothers Shumbha and Nishumbha have defeated Indra, king of the gods, and are celebrating their victory.",
+ "seconds": 8.225,
+ "charsPerSec": 13.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

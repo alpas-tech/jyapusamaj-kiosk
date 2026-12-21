@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-legend-4",
+ "hash": "31deddc4a7b7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7334,
+ "text": "Today the Lakhe dances through the streets in a red mask, while a little boy named Jhyalincha teases him and runs away. People offer him food and honour him as a protector.",
+ "seconds": 12.95,
+ "charsPerSec": 13.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

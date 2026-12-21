@@ -1,0 +1,100 @@
+{
+  "id": "agam-dyah",
+  "category": "spirituality",
+  "subcategory": "secret tantric shrine",
+  "title": {
+    "en": "Agam (Secret Tantric Shrines)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Agam",
+    "Aagam",
+    "Agam chhen",
+    "agam shrine"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "agam",
+      "meaning": "secret tantric shrine"
+    }
+  ],
+  "summary": "Agam shrines house the esoteric tantric deities of Newar monasteries, lineages and god houses. Their deities and rites are secret and accessible only to initiated members, so this kiosk describes only what is openly documented.",
+  "description": "In Newar religion many communities keep a secret shrine, called agam, alongside their public shrines. In Buddhist monasteries every baha has three elements: a stupa, a public shrine deity and an agam. At Kwa Baha in Patan, the Rubin Museum notes that the agam sits above the public shrine and that access is limited to the most senior initiated members. Scholars note that tantric initiates take vows not to reveal tantric teachings openly. Because these are restricted sacred traditions, the identity of specific agam deities, initiation rites and ritual procedures are not presented here in detail. Visitors should not attempt to enter or photograph agam shrines.",
+  "history": null,
+  "culturalSignificance": null,
+  "religiousSignificance": "Seat of esoteric tantric worship restricted to initiates.",
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Kwa Baha, Patan",
+    "Newar monasteries and god houses"
+  ],
+  "period": null,
+  "communities": [
+    "Initiated Vajracharya, Shakya and other initiated members"
+  ],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Access to agam shrines is limited to initiated senior members.",
+    "Every Newar Buddhist monastery is said to include an agam."
+  ],
+  "audiences": {
+    "child": "Some shrines are secret and only specially trained priests may go inside. We respect that by not showing what is in them.",
+    "tourist": "Agam shrines are closed to outsiders; please respect signs and do not enter or photograph them.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dyah-chhen",
+      "relation": "housed in"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "part of"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "has an agam"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "rites performed by initiates"
+    }
+  ],
+  "sources": [
+    "src-rit-015",
+    "src-rit-059",
+    "src-rit-024"
+  ],
+  "confidence": "medium",
+  "verification": "requires-cultural-review",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "carved-window",
+    "palette": [
+      "#4A3B2A",
+      "#8B3A1E",
+      "#D4AF37"
+    ],
+    "features": [
+      "closed upper-storey carved window",
+      "no interior shown"
+    ],
+    "caption": "Symbolic illustration only; interiors are not depicted"
+  },
+  "story": null,
+  "quiz": [],
+  "status": "restricted",
+  "statusReason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review.",
+  "version": 1
+}

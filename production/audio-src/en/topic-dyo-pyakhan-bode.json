@@ -1,0 +1,18 @@
+{
+ "id": "topic-dyo-pyakhan-bode",
+ "hash": "013609466082",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7755,
+ "text": "Nil Barahi Dyo Pyakhan of Bode. A sacred masked dance of 19 deities, led by the goddess Nil Barahi, performed each August around Gai Jatra in Bode, Madhyapur Thimi. Its dancers perform for days without eating, speaking or sitting. A long-running masked dance tradition of Thimi and a notable example of Newar ritual dance outside the three royal cities.",
+ "seconds": 25.1,
+ "charsPerSec": 14.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

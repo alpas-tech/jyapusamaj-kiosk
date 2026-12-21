@@ -1,0 +1,198 @@
+{
+  "id": "newar-literature",
+  "category": "language",
+  "subcategory": "literature",
+  "title": {
+    "en": "Newar literature",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nepal Bhasa literature"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Thyāsaphū",
+      "meaning": "folding-book court records and diaries, a historical prose form"
+    },
+    {
+      "term": null,
+      "romanized": "Vaṃśāvalī",
+      "meaning": "chronicle"
+    },
+    {
+      "term": null,
+      "romanized": "Kārtika Pyākhan",
+      "meaning": "play (pyākhan = dance-drama) written by King Siddhi Narasimha Malla of Patan in 1641"
+    }
+  ],
+  "summary": "Newar literature stretches from 14th-century medical and legal books through Malla-era royal poetry and dance-dramas to the 20th-century Renaissance and modern writing, much of it produced under censorship and even in prison.",
+  "description": "The earliest Newar writings are documents and inscriptions, beginning with the 1114 CE Uku Bahal palm-leaf from Lalitpur. The first books appear in the 14th century: the medical manual Haramekhala (1374), the law book Manava Nyayashastra (1380), the Sanskrit–Newar dictionary Amarkosha (1381) and the Gopalaraja Vamshavali, a history of Nepal (1389). In the Malla period, kings themselves were poets and playwrights. Mahendra Malla (r. 1560–1574) is considered the first Newar poet; Pratap Malla and Jagat Prakash Malla composed many songs; and Queen Riddhi Laxmi is the earliest known woman poet. King Siddhi Narasimha Malla of Patan wrote the first one-act play, Ekadashivrata (1633), and the dance-drama Kartika Pyakhan (1641). Prose included chronicles, court diaries (thyasaphu), religious tales such as the Swasthani stories, and popular story collections. After 1847 came a \"dark\" period under the Ranas, followed by a Renaissance from 1909, led by four writers remembered as the Four Pillars of Nepal Bhasa: Nisthananda Bajracharya, Siddhidas Mahaju, Jagat Sundar Malla and Yogbir Singh Kansakar. Modern Newar literature begins around 1941; Chittadhar Hridaya wrote his epic on the life of the Buddha, Sugata Saurabha, while imprisoned for writing in his mother tongue.",
+  "history": "Scholars divide Newar literature into a Classical period (1374–1847), an Intermediate period (1847–1941) made up of a Dark age (1847–1909) and a Renaissance (1909–1941), and a Modern period from 1941.",
+  "culturalSignificance": "Malla-era songs and dance-dramas such as Kartika Pyakhan are still performed in Patan, linking literature, music and festival life.",
+  "religiousSignificance": null,
+  "socialSignificance": "Writing in Nepal Bhasa became an act of resistance in the 20th century; several writers were jailed in 1940–45.",
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Kathmandu",
+    "Bhaktapur",
+    "Kolkata (Calcutta), where early printed works and magazines appeared"
+  ],
+  "period": "14th century – present",
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "Kartika Pyakhan performances in Patan"
+  ],
+  "facts": [
+    "The first Newar books date from the 14th century, starting with the medical manual Haramekhala (1374).",
+    "King Siddhi Narasimha Malla of Patan wrote the first Newar one-act play, Ekadashivrata, in 1633.",
+    "Chittadhar Hridaya wrote the epic Sugata Saurabha while in prison (1941–45).",
+    "Nisthananda Bajracharya published the first printed Newar book in 1909."
+  ],
+  "audiences": {
+    "child": "Long ago, even the kings of Patan wrote poems and plays in Nepal Bhasa. One king, Siddhi Narasimha Malla, wrote a play that is still danced today!",
+    "tourist": "Patan's own king Siddhi Narasimha Malla, who built much of Patan Durbar, was also a playwright. Look for Nepal Bhasa poetry, songs and plays at cultural events and bookshops in the valley.",
+    "advanced": "Newar prose genres include thyasaphu (court diaries) and vamshavali (chronicles), which are key historical sources. The 1909–1941 Renaissance coincided with the first use of movable type for Nepal Bhasa."
+  },
+  "timeline": [
+    {
+      "date": "1374",
+      "sortYear": 1374,
+      "label": "Haramekhala, medical manual, among the first Newar books",
+      "sources": [
+        "src-lang-007"
+      ]
+    },
+    {
+      "date": "1389",
+      "sortYear": 1389,
+      "label": "Gopalaraja Vamshavali, a chronicle of Nepal",
+      "sources": [
+        "src-lang-007"
+      ]
+    },
+    {
+      "date": "1633",
+      "sortYear": 1633,
+      "label": "Siddhi Narasimha Malla writes Ekadashivrata, the first one-act play",
+      "sources": [
+        "src-lang-007"
+      ]
+    },
+    {
+      "date": "1641",
+      "sortYear": 1641,
+      "label": "Kartika Pyakhan by Siddhi Narasimha Malla",
+      "sources": [
+        "src-lang-007"
+      ]
+    },
+    {
+      "date": "1909",
+      "sortYear": 1909,
+      "label": "First printed Newar book, by Nisthananda Bajracharya",
+      "sources": [
+        "src-lang-007",
+        "src-lang-006"
+      ]
+    },
+    {
+      "date": "1941–1945",
+      "sortYear": 1941,
+      "label": "Chittadhar Hridaya writes Sugata Saurabha in prison",
+      "sources": [
+        "src-lang-007"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "nepal-bhasa",
+      "relation": "written in"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "relation": "playwright and poet"
+    },
+    {
+      "id": "kartik-nach",
+      "relation": "drama still performed"
+    },
+    {
+      "id": "malla-period",
+      "relation": "flourished in"
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "relation": "renaissance part of"
+    },
+    {
+      "id": "prachalit-script",
+      "relation": "manuscripts written in"
+    }
+  ],
+  "sources": [
+    "src-lang-007",
+    "src-lang-006",
+    "src-lang-001"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "manuscript",
+    "palette": [
+      "#6b3e26",
+      "#e8d3a0",
+      "#1f1f1f",
+      "#a0522d"
+    ],
+    "features": [
+      "folding thyasaphu book",
+      "palm-leaf manuscript",
+      "royal poet writing",
+      "printed book of 1909"
+    ],
+    "caption": "Artistic reconstruction of Newar manuscripts and an early printed book."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which Patan king wrote the play Kartika Pyakhan?",
+      "options": [
+        "Siddhi Narasimha Malla",
+        "Jayasthiti Malla",
+        "Prithvi Narayan Shah",
+        "Narendra Deva"
+      ],
+      "answer": 0,
+      "explain": "Siddhi Narasimha Malla of Patan wrote it in 1641."
+    },
+    {
+      "q": "Where did Chittadhar Hridaya write Sugata Saurabha?",
+      "options": [
+        "In a monastery in Tibet",
+        "In prison",
+        "In Kolkata",
+        "In the royal palace"
+      ],
+      "answer": 1,
+      "explain": "He wrote the epic while jailed in 1941–45."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

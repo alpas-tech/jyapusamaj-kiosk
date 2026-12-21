@@ -1,0 +1,18 @@
+{
+ "id": "topic-choila",
+ "hash": "6d92c99c6171",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7749,
+ "text": "Choila. Choila is spiced buffalo meat, eaten with beaten rice. Its best-known form, haku chhoyala, is charred over a rice- and wheat-straw fire, then tossed with ginger, garlic, chilli and mustard oil. It is essential at Newar festivals and feasts. Choila is considered a necessary part of Newar festival food and an important element of samay baji.",
+ "seconds": 23.35,
+ "charsPerSec": 14.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

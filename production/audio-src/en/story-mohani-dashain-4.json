@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "47d809e7ea90",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7022,
+ "text": "On the tenth day, Chalan, elders give barley shoots and tika to the young. In some towns a sword procession winds through the streets.",
+ "seconds": 8.825,
+ "charsPerSec": 15.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

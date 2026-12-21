@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artistic reconstruction of a paubha painting (generated artistic reconstruction)">
+<title>Paubha Painting — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#230707" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#0e2336" opacity=".12"/>
+<rect x="200" y="80" width="400" height="460" fill="#1f4e79"/><rect x="230" y="110" width="340" height="400" fill="#8b1a1a"/><circle cx="400" cy="300" r="140" fill="none" stroke="#d4a536" stroke-width="6"/><rect x="310" y="210" width="180" height="180" fill="none" stroke="#d4a536" stroke-width="4" transform="rotate(45 400 300)"/><circle cx="400" cy="300" r="56" fill="#d4a017"/><circle cx="400" cy="300" r="22" fill="#d4a536"/>
+<rect x="0" y="594" width="800" height="6" fill="#8b1a1a"/>
+</svg>

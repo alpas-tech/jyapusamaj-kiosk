@@ -1,0 +1,18 @@
+{
+ "id": "topic-bhusya",
+ "hash": "2f535e4b199a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7582,
+ "text": "Bhusya cymbals. Bhusya are a pair of large metal cymbals that keep the rhythmic cycle for dhime and dha drum groups. In Kathmandu the two plates are deliberately unequal and held in different ways. The cymbal player sets the tempo for the whole dhime baja; the role is a mark of seniority.",
+ "seconds": 19.4,
+ "charsPerSec": 14.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

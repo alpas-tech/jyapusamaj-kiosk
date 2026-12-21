@@ -1,0 +1,18 @@
+{
+ "id": "story-navadurga-dance-1",
+ "hash": "791448c2d104",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7476,
+ "text": "In Thecho, a Newar village in Lalitpur, the temple of Navadurga Bhawani holds nine powerful goddesses worshipped as one.",
+ "seconds": 9.45,
+ "charsPerSec": 12.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-bahal-courtyard",
+ "hash": "fa1fbfe3d42a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7506,
+ "text": "Baha and Bahi: Newar Monastic Courtyards. Newar Buddhist monasteries are courtyards called baha and bahi. Houses and shrine rooms enclose an open square containing a chaitya. A Patan Museum text counts 185 monastery courtyards in old Patan, maintained by Shakya and Vajracharya householder families. Baha courtyards hold much of Patan's Buddhist art: struts, toranas, metal images, chaityas and manuscripts.",
+ "seconds": 28.4,
+ "charsPerSec": 14.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

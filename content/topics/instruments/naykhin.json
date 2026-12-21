@@ -1,0 +1,200 @@
+{
+  "id": "naykhin",
+  "category": "instruments",
+  "subcategory": "membranophone (drum)",
+  "title": {
+    "en": "Naykhin drum",
+    "ne": null,
+    "new": "नाय खिं"
+  },
+  "altNames": [
+    "Nayakhin",
+    "Nayakhin baja",
+    "Naya Khin",
+    "Nyah khin",
+    "Dyah Khin",
+    "Naykhi baja"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "नाय खिं",
+      "romanized": "nāy khin",
+      "meaning": "The drum of the Nāy (Khadgi) community"
+    },
+    {
+      "term": null,
+      "romanized": "seeh baja",
+      "meaning": "Funeral procession music played on the naykhin"
+    },
+    {
+      "term": null,
+      "romanized": "dhyahlaygu",
+      "meaning": "Ritual musical invocation of a deity"
+    }
+  ],
+  "summary": "The naykhin is a two-headed cylindrical drum identified with the Khadgi (Naya) community. Played with a stick on the barrel and a palm on the head, it accompanies festivals, deity worship and funeral processions.",
+  "description": "The naykhin is a small two-headed cylindrical drum, similar in type to the dha and dhime. The player holds a stick in the left hand to strike the drum while the right palm pounds the other side. It belongs to the nau baja, the set of nine drums of Newar music, and is identified above all with the Khadgis, the Naya Newa community traditionally associated with butchery. The naykhin had many roles: it announced news and led festival processions, played funeral music (seeh baja), and invoked Nasa Dyah through the ritual dhyahlaygu. It is heard during Gunla, the Bunga Dyah (Rato Machhindranath) chariot festival, Indra Jatra and Pahan Charhe. Some tunes were said to call rain or fire, and some rhythms represent seasons, so playing followed rules about where and when. The tradition has declined sharply and has died out in Bhaktapur; since 2018 the Nepal Rastriya Khadgi Samaj has been looking for teachers and offers training in Patan, Kathmandu and Bhaktapur.",
+  "history": "Players trace the decline back to the 1930s as livelihoods changed. Caste discrimination, which barred the community from more honoured instruments, and a lack of teachers are both cited. Training was once limited to members of the community and to the month of Yanla. Ethnomusicologist Gert-Matthias Wegner has documented the Naykhi baja of Bhaktapur.",
+  "culturalSignificance": "The naykhin is one of the clearest examples of a Newar instrument tied to a specific community and its ritual duties.",
+  "religiousSignificance": "Used to invoke Nasa Dyah (described as a form of Shiva) and to accompany deity worship; appears in images of Nateshwori.",
+  "socialSignificance": "Its history reflects caste hierarchy in Newar music, and its revival is now led by the Khadgi community's own organisation.",
+  "traditions": [
+    "Funeral procession music (seeh baja)",
+    "Announcing news",
+    "Leading festival processions",
+    "Morning bhajan sessions in old town cores"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Living but endangered tradition",
+  "communities": [
+    "Khadgi (Nay / Naya) community"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "The practice has died out; the Swa Bigu procession during Gai Jatra has revived some temple-visiting music."
+    },
+    {
+      "place": "Patan, Kathmandu and Bhaktapur",
+      "note": "Monthly training offered by the Nepal Rastriya Khadgi Samaj."
+    }
+  ],
+  "practices": [
+    "Stick held in the left hand strikes the drum; right palm pounds the head"
+  ],
+  "process": [
+    {
+      "step": "Body",
+      "detail": "A two-headed cylindrical drum, described as about 14 by 7 inches."
+    },
+    {
+      "step": "Playing",
+      "detail": "A stick in the left hand strikes the drum while the right palm beats the other head."
+    }
+  ],
+  "symbolism": [
+    "Some tunes are believed to call rain or light fire; some rhythms represent seasons"
+  ],
+  "events": [
+    "Gunla",
+    "Rato Machhindranath (Bunga Dyah) Jatra",
+    "Indra Jatra",
+    "Pahan Charhe",
+    "Gai Jatra (Bhaktapur, Swa Bigu procession)"
+  ],
+  "facts": [
+    "The naykhin was once used to announce news to the town.",
+    "It plays seeh baja, the music of funeral processions.",
+    "In 2018 the Nepal Rastriya Khadgi Samaj began searching for naykhin teachers to systematise training."
+  ],
+  "audiences": {
+    "child": "The naykhin is a small drum played with a stick in one hand and the palm of the other. Long ago it was used to tell the whole town important news.",
+    "tourist": "The naykhin is now rare. You may hear it in festival processions in Patan and Kathmandu during Gunla, Indra Jatra or Pahan Charhe.",
+    "advanced": "The Kathmandu Post (2020) records two explanations for decline: caste-based exclusion and a shortage of teachers and support. Bernède (2016) notes the Nāy butchers as custodians of the nāykhiṃ bājā, citing Wegner (1988)."
+  },
+  "timeline": [
+    {
+      "date": "1930s",
+      "sortYear": 1935,
+      "label": "Decline of naykhin playing begins, according to teacher Ratna Lal Shahi",
+      "sources": [
+        "src-music-010"
+      ]
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Nepal Rastriya Khadgi Samaj begins searching for gurus to systematise training",
+      "sources": [
+        "src-music-010"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "nasa-dyah",
+      "relation": "invokes"
+    },
+    {
+      "id": "gunla",
+      "relation": "played during"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "played in"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "played in"
+    },
+    {
+      "id": "pahan-charhe",
+      "relation": "played in"
+    },
+    {
+      "id": "newar-death-rites",
+      "relation": "plays funeral music for"
+    },
+    {
+      "id": "khin",
+      "relation": "related drum"
+    }
+  ],
+  "sources": [
+    "src-music-010",
+    "src-music-024",
+    "src-music-009",
+    "src-music-002"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "drum",
+    "palette": [
+      "#6b3e1f",
+      "#e6d3a8",
+      "#3b3b3b",
+      "#a52a2a"
+    ],
+    "features": [
+      "Small two-headed cylindrical drum",
+      "Stick held in the left hand strikes the drum",
+      "Right palm beats the other head"
+    ],
+    "caption": "Naykhin drum: artistic reconstruction based on documented descriptions"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which community is the naykhin identified with?",
+      "options": [
+        "Khadgi (Naya) community",
+        "Jyapu farmers",
+        "Vajracharya priests"
+      ],
+      "answer": 0,
+      "explain": "The naykhin is identified as the instrument of the Khadgis, the Naya Newa community."
+    },
+    {
+      "q": "What is seeh baja?",
+      "options": [
+        "Wedding music",
+        "Funeral procession music",
+        "A harvest song"
+      ],
+      "answer": 1,
+      "explain": "The naykhin plays seeh baja, the music for death processions."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

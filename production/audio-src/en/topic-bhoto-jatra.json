@@ -1,0 +1,18 @@
+{
+ "id": "topic-bhoto-jatra",
+ "hash": "899d4888ce50",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7638,
+ "text": "Bhoto Jatra. The closing ceremony of the Rato Machhindranath Jatra, held at Jawalakhel in Lalitpur, where a jewel-studded black vest is held up from the chariot before the head of state and the public. It is one of the few Newar festival rites attended by the head of state every year, linking a local Lalitpur deity with the national state.",
+ "seconds": 22.05,
+ "charsPerSec": 15.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

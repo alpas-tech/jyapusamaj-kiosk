@@ -1,0 +1,18 @@
+{
+ "id": "topic-kayta-puja",
+ "hash": "2201df9b88e3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7026,
+ "text": "Kayta Puja. Kayta Puja is the Newar coming-of-age rite for boys, named after the loincloth the boy receives. His head is shaved, he symbolically leaves home as an ascetic, and his maternal uncle brings him back. The key male rite of passage for most Newar castes; ECS Nepal notes that for most Newars it is a one-day ceremony.",
+ "seconds": 22.2,
+ "charsPerSec": 14.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

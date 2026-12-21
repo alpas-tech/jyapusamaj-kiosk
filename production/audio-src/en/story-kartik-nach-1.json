@@ -1,0 +1,18 @@
+{
+ "id": "story-kartik-nach-1",
+ "hash": "9ab7208600bb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7295,
+ "text": "In the seventeenth century, King Siddhi Narasimha Malla ruled Patan. According to a well-known account, his gurus warned of a bad omen threatening the kingdom and advised a terrible sacrifice. The king, a devotee of Vishnu, chose another path.",
+ "seconds": 18.375,
+ "charsPerSec": 13.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-dhime",
+ "hash": "585e67165ffc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7390,
+ "text": "Dhime drum. The dhime is a large two-headed cylindrical drum, one head played by hand and the other with a thin cane or bamboo stick. It leads Newar processions and is above all the drum of the Jyapu farmers of the Kathmandu Valley. For the Jyapu, dhime training has been a major event in a young man's life and the drum is a marker of neighbourhood identity. Its sound opens jatras, life-cycle rituals and, increasingly, weddings and civic events.",
+ "seconds": 28.6,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

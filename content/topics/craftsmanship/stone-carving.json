@@ -1,0 +1,168 @@
+{
+  "id": "stone-carving",
+  "category": "craftsmanship",
+  "subcategory": "stonework",
+  "title": {
+    "en": "Newar Stone Carving",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Stone sculpture of the Kathmandu Valley"
+  ],
+  "nepalBhasa": [],
+  "summary": "Stone carving in the Kathmandu Valley goes back to the Licchavi period, the earliest great age of Nepalese art. In Patan it produced Licchavi Buddhas, chaityas, makara water spouts, the 72 deities of the Tusha Hiti and the all-stone Krishna Mandir. Carvers still work in the lanes and restore monuments today.",
+  "description": "The Licchavi period is regarded as the earliest great age of Nepalese art, and its surviving stone sculptures include Buddhas found in Patan monasteries, such as a standing Buddha relief at Bhinche Baha (8th–9th century). Stone was used for chaityas, the makara spouts and basins of hitis, guardian lions and elephants, and architectural pieces. In the 17th century, Patan carvers made the stepwell of Sundari Chowk with three rows of 72 carved deities, and then Krishna Mandir, built entirely of stone, with friezes of the Mahabharata and Ramayana. Carving is still done mostly by hand and passed on through apprenticeship. Master carvers do the central and most detailed images, and modern aids such as power tools and sandpaper save labour. Restoration keeps the skill alive. After the 2015 earthquake, Patan sculptor Surya Bahadur Ranjitkar and his team reshaped Krishna Mandir's cornerstones and recreated its carved friezes.",
+  "history": "The Licchavi dynasty ruled the valley from about the mid-5th to the mid-9th century and left many stone sculptures. Some once stood at Patan's Northern Ashoka Stupa and Naka Bahi but were stolen in the 1970s and 1980s. A visiting missionary described large single-stone pillars at temples in 1768, and said the courtyard pavement at Bungamati was almost entirely of blue-tinged marble. Major Malla-period works in Patan include the Tusha Hiti (17th century) and Krishna Mandir (1637).",
+  "culturalSignificance": "Stone carving gave Patan some of its most lasting monuments, and the dated stone images help scholars trace the history of Nepalese art.",
+  "religiousSignificance": "Stone images of Buddhas, Hindu deities and guardian figures are worshipped in temples, monasteries and water spouts.",
+  "socialSignificance": null,
+  "traditions": [
+    "Apprenticeship to master carvers"
+  ],
+  "geography": [
+    "Patan",
+    "Kathmandu Valley"
+  ],
+  "period": "Licchavi period (c. 5th–9th century) to today",
+  "communities": [
+    "Newar stone carvers"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Hand carving",
+    "Restoration of historic stonework"
+  ],
+  "process": null,
+  "symbolism": [
+    "Makara spouts",
+    "Guardian lions and elephants"
+  ],
+  "events": [
+    "Theft of Licchavi sculptures in the 1970s–80s",
+    "Post-2015 restoration"
+  ],
+  "facts": [
+    "A standing Buddha relief at Bhinche Baha, Patan, is dated to the 8th–9th century.",
+    "The Tusha Hiti in Sundari Chowk carries 72 carved stone sculptures.",
+    "Dating stone images is difficult: similar styles were repeated over centuries."
+  ],
+  "audiences": {
+    "child": "Patan's stone carvers can make gods, lions and whole temples out of hard rock! Some of their statues are more than a thousand years old.",
+    "tourist": "See the stone friezes of Krishna Mandir, the carved stepwell in Sundari Chowk (in the Patan Museum) and the makara spouts of Manga Hiti, all around Patan Durbar Square.",
+    "advanced": "The Rubin Museum warns that style is a weak guide to date. Later carvers deliberately imitated Licchavi styles, as with the 15th-century Lundeva Buddha at Swayambhu."
+  },
+  "timeline": [
+    {
+      "date": "8th–9th century",
+      "sortYear": 850,
+      "label": "Standing Buddha relief at Bhinche Baha, Patan",
+      "sources": [
+        "src-arch-049"
+      ]
+    },
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Stone Krishna Mandir completed",
+      "sources": [
+        "src-arch-003"
+      ]
+    },
+    {
+      "date": "1647 CE",
+      "sortYear": 1647,
+      "label": "Tusha Hiti with 72 carved deities",
+      "sources": [
+        "src-arch-023"
+      ]
+    },
+    {
+      "date": "1768 CE",
+      "sortYear": 1768,
+      "label": "Missionary describes stone pillars and Bungamati's marble pavement",
+      "sources": [
+        "src-arch-050"
+      ]
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Krishna Mandir's stonework restored after the earthquake",
+      "sources": [
+        "src-arch-003"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "krishna-mandir",
+      "relation": "masterpiece"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "carved stepwell"
+    },
+    {
+      "id": "manga-hiti",
+      "relation": "carved spouts"
+    },
+    {
+      "id": "chaitya",
+      "relation": "carves"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "flourished in"
+    },
+    {
+      "id": "newar-wood-carving",
+      "relation": "sister craft"
+    }
+  ],
+  "sources": [
+    "src-arch-049",
+    "src-arch-050",
+    "src-arch-003",
+    "src-arch-023",
+    "src-arch-051"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#7d7a70",
+      "#4b4a44",
+      "#a9a59a",
+      "#8b2e1f"
+    ],
+    "features": [
+      "Stone relief of a standing Buddha",
+      "Makara water spout carved in stone",
+      "Stone frieze with epic scenes",
+      "Carver's chisel and mallet"
+    ],
+    "caption": "Artistic reconstruction of Newar stone carving"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which period is called the earliest great age of Nepalese art?",
+      "options": [
+        "Licchavi",
+        "Rana",
+        "Shah"
+      ],
+      "answer": 0,
+      "explain": "The Licchavi period is regarded as the earliest great age of Nepalese art."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

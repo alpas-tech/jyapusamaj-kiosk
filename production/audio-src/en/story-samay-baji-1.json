@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-1",
+ "hash": "2eb99f199eb3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7328,
+ "text": "Every samay baji begins with baji, beaten rice. Newars treat this simple food as sacred, and it forms the base of the whole platter.",
+ "seconds": 8.95,
+ "charsPerSec": 14.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

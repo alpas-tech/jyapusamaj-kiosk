@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-2",
+ "hash": "2cce2328d22c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7122,
+ "text": "On the eighth day, Kuchhi Bhoy, the family sits in a long row from eldest to youngest for a great feast of beaten rice and many dishes.",
+ "seconds": 8.525,
+ "charsPerSec": 15.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

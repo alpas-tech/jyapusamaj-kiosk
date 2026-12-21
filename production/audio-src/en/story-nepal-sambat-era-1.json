@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-era-1",
+ "hash": "04370b0e5a2d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7558,
+ "text": "Legend says an astrologer foretold that sand from a river near Kathmandu would turn to gold at a special hour.",
+ "seconds": 8.75,
+ "charsPerSec": 12.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

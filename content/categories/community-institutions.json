@@ -1,0 +1,15 @@
+{
+  "id": "community-institutions",
+  "order": 2,
+  "title": {
+    "en": "Community Institutions",
+    "ne": "सामुदायिक संस्था",
+    "new": null
+  },
+  "blurb": "Guthis, samajs and the organisations that keep traditions alive.",
+  "icon": "community-gathering",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

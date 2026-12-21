@@ -1,0 +1,17 @@
+{
+ "id": "term-db6f37600d20",
+ "hash": "68a19e1f0ccf",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7640,
+ "text": "महर्जन",
+ "seconds": 1.28,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

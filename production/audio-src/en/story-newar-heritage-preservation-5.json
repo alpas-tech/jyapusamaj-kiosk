@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-heritage-preservation-5",
+ "hash": "095ae214bbe6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7468,
+ "text": "By July 2022, more than ninety percent of Patan Darbar's built heritage had been restored.",
+ "seconds": 8.225,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

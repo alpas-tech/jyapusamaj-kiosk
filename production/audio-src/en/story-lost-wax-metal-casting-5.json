@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-5",
+ "hash": "22b1e18775a8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7349,
+ "text": "Finishers chisel the fine details, a goldsmith may gild it, and finally a priest consecrates it so the deity can dwell inside.",
+ "seconds": 8.225,
+ "charsPerSec": 15.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

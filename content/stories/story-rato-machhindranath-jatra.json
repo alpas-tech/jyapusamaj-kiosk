@@ -1,0 +1,61 @@
+{
+  "id": "story-rato-machhindranath-jatra",
+  "entityId": "rato-machhindranath-jatra",
+  "title": "The chariot of the rain god",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#b22222",
+    "#8b5a2b",
+    "#2e7d32",
+    "#d4a017",
+    "#1a1a1a"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A valley without rain",
+      "narration": "Long ago, the legend says, the valley suffered twelve years without rain. People believed the serpents that bring rain had been held still by the meditating guru Gorakhnath. Only Machhindranath could set them free.",
+      "spoken": "Long ago, the legend says, the valley suffered twelve years without rain. People believed the serpents that bring rain had been held still by the meditating guru Gorakhnath. Only Machhindranath could set them free.",
+      "visual": "mountain-valley",
+      "audioId": "story-rato-machhindranath-jatra-1",
+      "hash": "04794bddb0b1"
+    },
+    {
+      "n": 2,
+      "heading": "Bringing Bunga Dyah",
+      "narration": "Machhindranath was brought to the valley from distant Kamarupa. The serpents were freed and rain fell again. Tradition says the chariot festival began in the time of King Narendra Deva to celebrate this arrival.",
+      "spoken": "Machhindranath was brought to the valley from distant Kamarupa. The serpents were freed and rain fell again. Tradition says the chariot festival began in the time of King Narendra Deva to celebrate this arrival.",
+      "visual": "deity-shrine",
+      "audioId": "story-rato-machhindranath-jatra-2",
+      "hash": "b2090be6fd6e"
+    },
+    {
+      "n": 3,
+      "heading": "Building without nails",
+      "narration": "Each spring Barahi carpenters gather timber and build a chariot about sixty feet tall at Pulchowk, using wooden joints instead of nails. Yawal rope specialists bind it with rattan, and the deity is installed inside.",
+      "spoken": "Each spring Barahi carpenters gather timber and build a chariot about sixty feet tall at Pulchowk, using wooden joints instead of nails. Yawal rope specialists bind it with rattan, and the deity is installed inside.",
+      "visual": "chariot",
+      "audioId": "story-rato-machhindranath-jatra-3",
+      "hash": "1fc0e9431f0b"
+    },
+    {
+      "n": 4,
+      "heading": "Many hands pull",
+      "narration": "The Jyapu Samaj provides the teams that pull the heavy chariot through Gabahal, Sundhara and Lagankhel, while the Ghaku work the brakes. On one special day at Iti Tole, women take the ropes.",
+      "spoken": "The Jyapu Samaj provides the teams that pull the heavy chariot through Gabahal, Sundhara and Lagankhel, while the Ghaku work the brakes. On one special day at Iti Tole, women take the ropes.",
+      "visual": "procession",
+      "audioId": "story-rato-machhindranath-jatra-4",
+      "hash": "b19705cb4f08"
+    },
+    {
+      "n": 5,
+      "heading": "The vest at Jawalakhel",
+      "narration": "At Jawalakhel the journey ends with the Bhoto Jatra. A jewelled vest is held up on all four sides of the chariot before the head of state and the crowd. Then the deity goes to Bungamati.",
+      "spoken": "At Jawalakhel the journey ends with the Bhoto Jatra. A jewelled vest is held up on all four sides of the chariot before the head of state and the crowd. Then the deity goes to Bungamati.",
+      "visual": "community-gathering",
+      "audioId": "story-rato-machhindranath-jatra-5",
+      "hash": "af68ddc3f902"
+    }
+  ]
+}

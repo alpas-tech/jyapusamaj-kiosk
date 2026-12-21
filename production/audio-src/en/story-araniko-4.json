@@ -1,0 +1,18 @@
+{
+ "id": "story-araniko-4",
+ "hash": "b708349e6aaa",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7678,
+ "text": "Kublai Khan ordered a great white stupa for his capital, today's Beijing. Araniko helped design it, and it was consecrated in 1279. About fifty-one metres tall, it still stands at the Miaoying Temple.",
+ "seconds": 12.725,
+ "charsPerSec": 15.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

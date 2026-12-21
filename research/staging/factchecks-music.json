@@ -1,0 +1,322 @@
+[
+  {
+    "entityId": "dhime",
+    "claim": "Dhime is a double-headed drum, one head played by hand and the other with a stick",
+    "sources": [
+      "src-music-001",
+      "src-music-009",
+      "src-music-013",
+      "src-music-024"
+    ],
+    "result": "corroborated",
+    "note": "All agree; which side is hand-played is consistent in Bernède and Wikipedia (left hand)."
+  },
+  {
+    "entityId": "dhime",
+    "claim": "Dhime is mainly played by Jyapu farmers",
+    "sources": [
+      "src-music-001",
+      "src-music-009",
+      "src-music-035"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "dhime",
+    "claim": "Dimensions of the dhime",
+    "sources": [
+      "src-music-001",
+      "src-music-009",
+      "src-music-024",
+      "src-music-013"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia gives 40–51 in diameter (implausible), Bernède 38–50 cm diameter for mū dhimay; sizes omitted from description except as variable."
+  },
+  {
+    "entityId": "dha",
+    "claim": "Dha is the main drum of Gunla music and called Gunla baja",
+    "sources": [
+      "src-music-022",
+      "src-music-037",
+      "src-music-011"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "dha",
+    "claim": "Which dha head is struck by hand vs stick",
+    "sources": [
+      "src-music-022",
+      "src-music-009",
+      "src-music-024"
+    ],
+    "result": "conflicting",
+    "note": "Stated generically in text."
+  },
+  {
+    "entityId": "naykhin",
+    "claim": "Naykhin is identified with the Khadgi community",
+    "sources": [
+      "src-music-010",
+      "src-music-024",
+      "src-music-009"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "khin",
+    "claim": "Lala khin is the central drum of dapha",
+    "sources": [
+      "src-music-018"
+    ],
+    "result": "single-source",
+    "note": "Supported indirectly by Dapha wiki instrument list."
+  },
+  {
+    "entityId": "khin",
+    "claim": "Patan especially appreciates the dapha khin",
+    "sources": [
+      "src-music-009"
+    ],
+    "result": "single-source",
+    "note": "Academic source."
+  },
+  {
+    "entityId": "pashchima",
+    "claim": "Pashchima is said to be handed down by Krishna",
+    "sources": [
+      "src-music-002"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "pashchima",
+    "claim": "Pashchima is part of dapha ensemble",
+    "sources": [
+      "src-music-016",
+      "src-music-018"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bhusya",
+    "claim": "Bhusya are large cymbals accompanying dhimay",
+    "sources": [
+      "src-music-009",
+      "src-music-020",
+      "src-music-024"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "ta",
+    "claim": "Small ta cymbals accompany Charya songs",
+    "sources": [
+      "src-music-029",
+      "src-music-038"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "jhyali",
+    "claim": "Jhyali size and construction",
+    "sources": [
+      "src-music-021",
+      "src-music-024"
+    ],
+    "result": "conflicting",
+    "note": "Entity kept pending-review."
+  },
+  {
+    "entityId": "ponga",
+    "claim": "Ponga is a long copper natural trumpet used in dapha and with dhimay",
+    "sources": [
+      "src-music-024",
+      "src-music-009",
+      "src-music-034"
+    ],
+    "result": "corroborated",
+    "note": "Copper material from Wikipedia list only."
+  },
+  {
+    "entityId": "bansuri",
+    "claim": "Bansuri is a six-holed side-blown bamboo flute",
+    "sources": [
+      "src-music-024"
+    ],
+    "result": "single-source",
+    "note": "Its use in dapha corroborated by src-016 and src-018."
+  },
+  {
+    "entityId": "newar-music-tradition",
+    "claim": "Sangit Chandra written by King Jagatjyoti Malla and Vanshamani Ojha",
+    "sources": [
+      "src-music-002",
+      "src-music-016"
+    ],
+    "result": "corroborated",
+    "note": "Both Wikipedia articles; not independent of each other."
+  },
+  {
+    "entityId": "dhime-baja-groups",
+    "claim": "34 dhimay groups in Patan in 1997",
+    "sources": [
+      "src-music-009"
+    ],
+    "result": "single-source",
+    "note": "Academic field count."
+  },
+  {
+    "entityId": "dapha-bhajan",
+    "claim": "Dapha began in Malla courts and was taken over by farmers",
+    "sources": [
+      "src-music-018",
+      "src-music-009"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "dapha-bhajan",
+    "claim": "Date of origin of dapha",
+    "sources": [
+      "src-music-016",
+      "src-music-002"
+    ],
+    "result": "conflicting",
+    "note": "17th century vs late Licchavi roots."
+  },
+  {
+    "entityId": "gunla-bajan",
+    "claim": "Women joined Gunla procession as instrumentalists",
+    "sources": [
+      "src-music-011",
+      "src-music-025"
+    ],
+    "result": "corroborated",
+    "note": "1995 (src-025) vs early 2000s (src-011); text gives 1995 for first instance."
+  },
+  {
+    "entityId": "nasa-dyah-music-guild",
+    "claim": "Every lesson/rehearsal begins with worship of Nasa Dyah; music apprenticeships involve offerings",
+    "sources": [
+      "src-music-009",
+      "src-music-008",
+      "src-music-013"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "monsoon-music-rest",
+    "claim": "No instruments between Sithi Nakha and Gathamuga",
+    "sources": [
+      "src-music-014"
+    ],
+    "result": "single-source",
+    "note": "Consistent with Bernède's apprenticeship start after Gathamugah."
+  },
+  {
+    "entityId": "kartik-nach",
+    "claim": "Started by Siddhi Narasimha Malla in 1641",
+    "sources": [
+      "src-music-003",
+      "src-music-007",
+      "src-music-036",
+      "src-music-006"
+    ],
+    "result": "corroborated",
+    "note": "Nepali Times says 17th century without year."
+  },
+  {
+    "entityId": "kartik-nach",
+    "claim": "Original duration of Kartik Nach",
+    "sources": [
+      "src-music-003",
+      "src-music-006",
+      "src-music-005"
+    ],
+    "result": "conflicting",
+    "note": "Two, five or eight days."
+  },
+  {
+    "entityId": "kartik-nach",
+    "claim": "Dedication: Vishnu narratives vs honouring Kartikeya",
+    "sources": [
+      "src-music-006",
+      "src-music-007",
+      "src-music-036"
+    ],
+    "result": "conflicting",
+    "note": "Both mentioned in text."
+  },
+  {
+    "entityId": "lakhe-dance",
+    "claim": "Lakhe mask has fangs and yak-hair mane; Jhyalincha teases him",
+    "sources": [
+      "src-music-004",
+      "src-music-030"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "lakhe-dance",
+    "claim": "Patan Mi Pwa Lakhe blows fire and was revived in 2017",
+    "sources": [
+      "src-music-023"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "charya-nritya",
+    "claim": "Charya traditionally performed by Vajracharya (and Shakya) priests",
+    "sources": [
+      "src-music-012",
+      "src-music-029",
+      "src-music-038"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "mahakali-pyakhan",
+    "claim": "Mahakali dance from Bhaktapur performed during Indra Jatra",
+    "sources": [
+      "src-music-033",
+      "src-music-032"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "devi-pyakhan",
+    "claim": "Devi dance accompanied by dhimay and bhusya, performed during Indra Jatra",
+    "sources": [
+      "src-music-031",
+      "src-music-032"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "asta-matrika-dance-patan",
+    "claim": "11-day dance from Ghatasthapana by Shakya and Bajracharya performers, ~350 years old",
+    "sources": [
+      "src-music-027",
+      "src-music-028",
+      "src-music-026"
+    ],
+    "result": "corroborated",
+    "note": null
+  }
+]

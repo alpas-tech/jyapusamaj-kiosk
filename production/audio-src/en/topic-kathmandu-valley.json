@@ -1,0 +1,18 @@
+{
+ "id": "topic-kathmandu-valley",
+ "hash": "874305691dd9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7477,
+ "text": "The Kathmandu Valley. A bowl-shaped valley in central Nepal, administered through Kathmandu, Lalitpur and Bhaktapur districts. Homeland of the Newar, it holds seven UNESCO World Heritage monument zones, including Patan Durbar Square. The valley's dense concentration of temples, monasteries, palaces and festivals reflects centuries of Newar urban culture and Hindu–Buddhist coexistence.",
+ "seconds": 26.075,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

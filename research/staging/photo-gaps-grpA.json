@@ -1,0 +1,256 @@
+[
+  {
+    "entityId": "jyapu-livelihoods-today",
+    "searched": [
+      "rice planting Nepal",
+      "paddy transplanting Kathmandu Valley",
+      "Jyapu farmer",
+      "Maharjan",
+      "Category:Khokana (grain drying)",
+      "Jyapu Day (re-run after API fix)"
+    ],
+    "reason": "Whole entity: no Commons photo found that is identified as Jyapu farmers or Kathmandu Valley Newar farming; generic Nepali rice-planting images would be non-identified substitutes."
+  },
+  {
+    "entityId": "guthi-system",
+    "scene": "story-guthi-system-1",
+    "searched": [
+      "guthi",
+      "guthi land",
+      "Category:Guthi"
+    ],
+    "reason": "Scene (gift of land to a guthi) is historical/abstract; no truthful photograph."
+  },
+  {
+    "entityId": "guthi-system",
+    "scene": "story-guthi-system-2",
+    "searched": [
+      "guthi feast",
+      "harvest guthi",
+      "Category:Guthi"
+    ],
+    "reason": "No identified photo of a guthi harvest/feast in Patan."
+  },
+  {
+    "entityId": "guthi-system",
+    "scene": "story-guthi-system-3",
+    "searched": [
+      "sana guthi",
+      "Newar funeral"
+    ],
+    "reason": "Funeral-guthi scene: protocol forbids death-ritual imagery; no appropriate image."
+  },
+  {
+    "entityId": "guthi-system",
+    "scene": "story-guthi-system-4",
+    "searched": [
+      "Guthi Sansthan",
+      "Guthi Sansthan office"
+    ],
+    "reason": "No Commons photo of the Guthi Sansthan or its office found."
+  },
+  {
+    "entityId": "golden-temple-hiranya-varna-mahavihar",
+    "scene": "story-golden-temple-hiranya-varna-mahavihar-1",
+    "searched": [
+      "Golden Temple Patan",
+      "Category:Hiranya Varna Mahavihar"
+    ],
+    "reason": "Scene narrates a legend/dream; no truthful photograph."
+  },
+  {
+    "entityId": "golden-temple-hiranya-varna-mahavihar",
+    "scene": "story-golden-temple-hiranya-varna-mahavihar-4",
+    "searched": [
+      "Golden Temple Patan priest",
+      "Category:Hiranya Varna Mahavihar"
+    ],
+    "reason": "Boy priest: no identified photo; would show a specific minor in a ritual role."
+  },
+  {
+    "entityId": "kirtipur",
+    "scene": "story-kirtipur-1",
+    "searched": [
+      "Kirtipur",
+      "Category:Kirtipur",
+      "Kirtipur siege"
+    ],
+    "reason": "Historical siege scene; no truthful photograph (only a Kalu Pande memorial found, not matching the scene)."
+  },
+  {
+    "entityId": "kirtipur",
+    "scene": "story-kirtipur-2",
+    "searched": [
+      "Kirtipur",
+      "Category:Kirtipur"
+    ],
+    "reason": "Historical battle scene; no truthful photograph."
+  },
+  {
+    "entityId": "kirtipur",
+    "scene": "story-kirtipur-3",
+    "searched": [
+      "Kirtipur",
+      "Category:Kirtipur",
+      "Kalu Pande"
+    ],
+    "reason": "Historical aftermath scene; no truthful photograph."
+  },
+  {
+    "entityId": "mahabouddha-temple",
+    "scene": "story-mahabouddha-temple-1",
+    "searched": [
+      "Mahabouddha",
+      "Category:Mahabouddha Temple"
+    ],
+    "reason": "Founding/pilgrimage scene is historical; no truthful photograph."
+  },
+  {
+    "entityId": "mahabouddha-temple",
+    "scene": "story-mahabouddha-temple-2",
+    "searched": [
+      "Mahabouddha",
+      "Category:Mahabouddha Temple"
+    ],
+    "reason": "Construction across generations is historical; no truthful photograph."
+  },
+  {
+    "entityId": "pimbahal-pokhari",
+    "scene": "story-pimbahal-pokhari-1",
+    "searched": [
+      "Pimbahal",
+      "Category:Pim Bahal"
+    ],
+    "reason": "Opening historical scene; no truthful photograph matching it."
+  },
+  {
+    "entityId": "guthi-bill-2019",
+    "scene": "story-guthi-bill-2019-1",
+    "searched": [
+      "Guthi Bill",
+      "Guthi Bill Protest",
+      "Category:Guthi Bill Protest 2019"
+    ],
+    "reason": "No photo of the bill being tabled in parliament."
+  },
+  {
+    "entityId": "guthi-bill-2019",
+    "scene": "story-guthi-bill-2019-3",
+    "searched": [
+      "Guthi Bill withdrawn",
+      "Category:Guthi Bill Protest 2019"
+    ],
+    "reason": "No photo identifiably showing the withdrawal of the bill."
+  },
+  {
+    "entityId": "history-of-lalitpur",
+    "scene": "story-history-of-lalitpur-4",
+    "searched": [
+      "Pradhan Patan",
+      "Patan Pradhans",
+      "Category:Patan Durbar Square"
+    ],
+    "reason": "Pradhan nobles scene is historical; no truthful photograph."
+  },
+  {
+    "entityId": "history-of-lalitpur",
+    "scene": "story-history-of-lalitpur-5",
+    "searched": [
+      "Patan",
+      "Category:Patan Durbar Square"
+    ],
+    "reason": "No image truthfully matching this closing scene beyond ones already used."
+  },
+  {
+    "entityId": "malla-period",
+    "scene": "story-malla-period-1",
+    "searched": [
+      "Malla dynasty",
+      "Category:Malla dynasty"
+    ],
+    "reason": "Historical scene; no truthful photograph."
+  },
+  {
+    "entityId": "malla-period",
+    "scene": "story-malla-period-2",
+    "searched": [
+      "Malla dynasty",
+      "Yaksha Malla"
+    ],
+    "reason": "Historical scene (division of the valley); no truthful photograph."
+  },
+  {
+    "entityId": "malla-period",
+    "scene": "story-malla-period-5",
+    "searched": [
+      "Malla dynasty",
+      "Prithvi Narayan Shah"
+    ],
+    "reason": "Historical scene (end of Malla rule); no truthful photograph."
+  },
+  {
+    "entityId": "nepal-sambat-era",
+    "scene": "story-nepal-sambat-era-1",
+    "searched": [
+      "Sankhadhar",
+      "Sankhadhar Sakhwa",
+      "Nepal Sambat"
+    ],
+    "reason": "Legendary prophecy scene (sand turning to gold); no truthful photograph. The only Sankhadhar image (statue) is used for scene 2."
+  },
+  {
+    "entityId": "rana-period",
+    "scene": "story-rana-period-1",
+    "searched": [
+      "Rana dynasty",
+      "Jung Bahadur Rana",
+      "Kot massacre"
+    ],
+    "reason": "Historical scene (Kot massacre); no truthful, licence-OK image found."
+  },
+  {
+    "entityId": "rana-period",
+    "scene": "story-rana-period-2",
+    "searched": [
+      "Rana dynasty",
+      "Rana palace"
+    ],
+    "reason": "No image truthfully matching this scene."
+  },
+  {
+    "entityId": "rana-period",
+    "scene": "story-rana-period-3",
+    "searched": [
+      "Rana period Patan",
+      "Rana dynasty"
+    ],
+    "reason": "No image truthfully matching this scene."
+  },
+  {
+    "entityId": "siddhi-narasimha-malla",
+    "scene": "story-siddhi-narasimha-malla-1",
+    "searched": [
+      "Siddhi Narasimha Malla",
+      "Siddhinarasimha Malla statue"
+    ],
+    "reason": "Only image labelled as his statue is probably the Yoganarendra pillar; not used."
+  },
+  {
+    "entityId": "siddhi-narasimha-malla",
+    "scene": "story-siddhi-narasimha-malla-3",
+    "searched": [
+      "Kartik Nach",
+      "Kartik Nach Patan",
+      "Kartik Naach"
+    ],
+    "reason": "Searches succeeded (re-run after API fix) but returned no Commons category or licence-OK photo of Kartik Nach."
+  },
+  {
+    "entityId": "siddhi-narasimha-malla",
+    "scene": "story-siddhi-narasimha-malla-4",
+    "searched": [
+      "Siddhi Narasimha Malla"
+    ],
+    "reason": "Renunciation/ending scene is historical; no truthful photograph."
+  }
+]

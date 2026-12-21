@@ -1,0 +1,18 @@
+{
+ "id": "topic-charya-nritya",
+ "hash": "b6a631c1dadd",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7101,
+ "text": "Charya Nritya. Charya Nritya is the meditative ritual dance of Newar Vajrayana Buddhism, traditionally performed by Vajracharya and Shakya priests, in which the dancer embodies a deity such as Manjushri, Avalokiteshvara or Vajrayogini, accompanied by Charya Giti songs. One of the most refined classical arts of the Newar Buddhist community.",
+ "seconds": 23.95,
+ "charsPerSec": 14.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "story-pancha-dan",
+  "entityId": "pancha-dan",
+  "title": "The five gifts",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#d4a017",
+    "#8d6e63",
+    "#ffffff",
+    "#b71c1c"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A gift to a past Buddha",
+      "narration": "Buddhist stories tell of gifts offered to Dipankara, the first of the twenty-four Buddhas before Shakyamuni. Pancha Dan recalls that giving.",
+      "spoken": "Buddhist stories tell of gifts offered to Dipankara, the first of the twenty-four Buddhas before Shakyamuni. Pancha Dan recalls that giving.",
+      "visual": "storyteller",
+      "audioId": "story-pancha-dan-1",
+      "hash": "6a2ba2ac2e0e"
+    },
+    {
+      "n": 2,
+      "heading": "The alms round",
+      "narration": "In the holy month of Gunla, Vajracharya and Shakya men walk an alms round, and households give rice, wheat, salt and money while reciting verses.",
+      "spoken": "In the holy month of Gunla, Vajracharya and Shakya men walk an alms round, and households give rice, wheat, salt and money while reciting verses.",
+      "visual": "procession",
+      "audioId": "story-pancha-dan-2",
+      "hash": "9a3c91a54deb"
+    },
+    {
+      "n": 3,
+      "heading": "Buddhas in the courtyards",
+      "narration": "Dipankara images and paubha paintings are displayed in courtyards. In Patan, the procession ends with the Dipankara figures at Nag Bahal.",
+      "spoken": "Dipankara images and paubha paintings are displayed in courtyards. In Patan, the procession ends with the Dipankara figures at Nag Bahal.",
+      "visual": "courtyard",
+      "audioId": "story-pancha-dan-3",
+      "hash": "23c04a0680b2"
+    }
+  ]
+}

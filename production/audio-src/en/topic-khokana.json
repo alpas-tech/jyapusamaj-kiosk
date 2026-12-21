@@ -1,0 +1,18 @@
+{
+ "id": "topic-khokana",
+ "hash": "48662a10ce29",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7744,
+ "text": "Khokana. A traditional Newar village south of Patan, famous for its mustard oil pressed in wooden mills. It was nominated for UNESCO World Heritage listing in 1996 as a vernacular village and mustard-oil industrial heritage. Its three-storey Rudrayani temple is dedicated to the town's mother goddess. Its traditional layout and living oil industry make it a candidate for World Heritage status.",
+ "seconds": 26.275,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-2",
+ "hash": "1b1623671823",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7583,
+ "text": "The place would have a pond that never dried up, and there a rat would chase a cat. The king found a rat chasing a cat and built the monastery on that spot.",
+ "seconds": 11.025,
+ "charsPerSec": 14.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

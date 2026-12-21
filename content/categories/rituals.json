@@ -1,0 +1,15 @@
+{
+  "id": "rituals",
+  "order": 13,
+  "title": {
+    "en": "Rituals & Life Cycle",
+    "ne": "संस्कार",
+    "new": null
+  },
+  "blurb": "Ceremonies that mark a life from first rice to old age.",
+  "icon": "ritual-offering",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

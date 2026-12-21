@@ -1,0 +1,18 @@
+{
+ "id": "story-rice-cultivation-1",
+ "hash": "4159e96fac63",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7378,
+ "text": "Late in spring, just before the monsoon, Newar neighbours gather at wells, ponds and stone spouts for Sithi Nakha. They clean them so the water stays pure when the monsoon arrives.",
+ "seconds": 12.075,
+ "charsPerSec": 14.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

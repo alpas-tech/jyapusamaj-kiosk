@@ -1,0 +1,181 @@
+{
+  "id": "jyapu-agriculture",
+  "category": "agriculture",
+  "subcategory": "farming system",
+  "title": {
+    "en": "Jyapu farming",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Jyapu agriculture",
+    "Jyapu vegetable farming"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "ज्यापू",
+      "romanized": "Jyapu",
+      "meaning": "Newar farmer; explained by a Patan scholar as from jya (work), \"one who can work\""
+    },
+    {
+      "term": null,
+      "romanized": "ku",
+      "meaning": "crooked hoe used to dig and till fields (kodali in Nepali)"
+    },
+    {
+      "term": null,
+      "romanized": "kalimati",
+      "meaning": "black clay formerly mixed into compost"
+    }
+  ],
+  "summary": "Jyapus, the Newar farming community, grew most of the vegetables sold in Kathmandu using an intensive, rice-based system: hand-digging with the ku hoe, raised and sunken beds, mixed cropping, careful seed selection and compost, with land never left fallow.",
+  "description": "The Jyapus are the farmers of Newar society, and their name is explained by Patan scholar Ramesh Maharjan as coming from \"jya\", work. In the Kathmandu Valley they developed a highly intensive way of farming small plots. Because they rarely kept cattle, they dug their fields by hand with a crooked hoe called the ku (kodali in Nepali). After the monsoon rice crop (late June to early October), fields were turned over to vegetables; by one 1994 estimate nearly 70% of the valley's produce came from this rice-based vegetable system. On the heavy clay soil, farmers built raised beds 1 to 1.5 metres wide for crops that dislike waterlogging, such as cauliflower and cabbage, and sunken beds for spinach, garlic and onion. They grew many vegetables side by side in strips, planted crops on bunds and field corners, never left land fallow, and chose seed only from large, healthy plants, developing many common Nepali vegetable varieties. Compost was made from agricultural waste, human waste and black clay (kalimati), turned every few weeks; the digging of kalimati was later banned because it was dangerous. Occasional home-made pest sprays used tobacco leaf, garlic, clove or china-berry leaves. Many Jyapus farmed guthi (trust) land as tenants, sharing harvests with the landowner, and families pooled labour at busy times. Urban growth, rising land prices and young people's move into education and business have steadily shrunk this farming.",
+  "history": "Reports from 1994 already warned that urbanisation, population growth and rising land values were eroding Jyapu farming, with many farmers selling land and younger farmers adopting chemical fertilisers.",
+  "culturalSignificance": "Farming shaped the Jyapu calendar of festivals and music; a Jyapu museum run by Jyapu Samaj displays traditional tools and household objects as a record of this history.",
+  "religiousSignificance": null,
+  "socialSignificance": "Most Jyapu farmers historically worked guthi land as tenants and relied on shared family labour.",
+  "traditions": [
+    "Pooling family labour at planting and harvest",
+    "Seed saving from the healthiest plants"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Traditional; documented in detail in the 1990s",
+  "communities": [
+    "Jyapu community",
+    "Maharjan",
+    "Dangol"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Hand-digging with the ku hoe",
+    "Raised and sunken beds",
+    "Mixed cropping and inter-cropping",
+    "Crop rotation with rainy-season rice",
+    "Composting",
+    "Seed selection"
+  ],
+  "process": [
+    {
+      "step": "Dig the field",
+      "detail": "Soon after a harvest the field is dug with the ku hoe; if too wet it is left to dry for a day or two, then clods are broken up."
+    },
+    {
+      "step": "Shape the beds",
+      "detail": "The field is divided into raised beds (for cauliflower and cabbage) and sunken beds (for spinach, garlic and onion), each 1–1.5 m wide."
+    },
+    {
+      "step": "Clean and compost",
+      "detail": "Pebbles, weeds and old crop remains are removed and compost is mixed in evenly."
+    },
+    {
+      "step": "Sow in mixed strips",
+      "detail": "Several crops are sown side by side, for example garlic or coriander with broad-leaf mustard to reduce pests."
+    },
+    {
+      "step": "Rotate with rice",
+      "detail": "When the monsoon arrives the fields are flooded for rice; flooding also reduces insects before the winter vegetable season."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Jyapus traditionally dug their fields by hand with a crooked hoe called the ku.",
+    "A 1994 report said nearly 70% of valley produce came from the rice-and-vegetable system.",
+    "Jyapu farmers never left land fallow.",
+    "Many common Nepali vegetable varieties were developed by Jyapu seed selection."
+  ],
+  "audiences": {
+    "child": "Jyapu farmers dug their fields by hand with a bent hoe called a ku, and grew lots of vegetables side by side, like a patchwork quilt!",
+    "tourist": "Farming continues in villages of Lalitpur such as Khokana, where paddy planting is still celebrated. A Jyapu museum run by the Jyapu Samaj displays traditional household and craft objects.",
+    "advanced": "Jyapu agronomy combined rice–vegetable rotation, bed engineering for clay soils, polyculture and nutrient recycling including night soil; it is a rare documented example of intensive urban-fringe indigenous agriculture in South Asia."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "jyapu-community",
+      "relation": "farming system of"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "rotated with"
+    },
+    {
+      "id": "ropain-transplanting",
+      "relation": "season includes"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "land often held by"
+    },
+    {
+      "id": "patan-rajkulo",
+      "relation": "irrigated by"
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "relation": "heritage of"
+    }
+  ],
+  "sources": [
+    "src-lang-008",
+    "src-lang-009",
+    "src-lang-010",
+    "src-lang-031",
+    "src-lang-030"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "farming-tools",
+    "palette": [
+      "#5b3a1e",
+      "#7c9a3d",
+      "#c2a878",
+      "#3e2a14"
+    ],
+    "features": [
+      "crooked ku hoe with wooden handle",
+      "raised and sunken vegetable beds",
+      "mixed strips of greens, garlic and cauliflower",
+      "compost heap"
+    ],
+    "caption": "Artistic reconstruction of a Jyapu vegetable field and the ku hoe."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is the ku?",
+      "options": [
+        "A crooked hoe for digging fields",
+        "A rice-planting song",
+        "A water spout",
+        "A festival drum"
+      ],
+      "answer": 0,
+      "explain": "The ku is the crooked hoe Jyapus use to dig their fields (kodali in Nepali)."
+    },
+    {
+      "q": "Why did Jyapus use raised beds?",
+      "options": [
+        "To keep crops away from heavy, waterlogged clay",
+        "To make fields look pretty",
+        "Because of a festival rule",
+        "To grow rice"
+      ],
+      "answer": 0,
+      "explain": "Raised beds protect crops like cauliflower and cabbage from waterlogging in the heavy clay soil."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

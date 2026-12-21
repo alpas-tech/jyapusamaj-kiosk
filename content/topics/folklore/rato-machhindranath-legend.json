@@ -1,0 +1,203 @@
+{
+  "id": "rato-machhindranath-legend",
+  "category": "folklore",
+  "subcategory": "legend",
+  "title": {
+    "en": "How Rato Machhindranath brought the rain",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bunga Dyah legend",
+    "Legend of Karunamaya",
+    "Matsyendranath and Gorakhnath"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "बुंग द्यः",
+      "romanized": "Bunga Dyah",
+      "meaning": "the god of Bungamati, Newar name of Rato Machhindranath"
+    },
+    {
+      "term": "करुणामय",
+      "romanized": "Karunamaya",
+      "meaning": "\"the compassionate one\", a name of the deity"
+    }
+  ],
+  "summary": "A famous legend tells how the yogi Gorakhnath sat on the valley's rain-giving serpents, causing a twelve-year drought, until his teacher Machhindranath was brought to the valley. When Gorakhnath rose to greet him, the serpents were freed and the rains returned.",
+  "description": "Rato Machhindranath, called Bunga Dyah (\"god of Bungamati\") and Karunamaya (\"the compassionate one\") by Newars, is worshipped in Patan as the giver of rain. The best-known legend explains why. The yogi Gorakhnath, offended or wishing to see his guru, sat in meditation on the serpents (nagas) whose duty was to bring rain, and the valley suffered a terrible drought, often said to last twelve years. Advisers learned that only a meeting with his teacher, Machhindranath, would make Gorakhnath rise. A party set out to bring the god to the valley. In one widely told version these were the king of Bhaktapur, a tantric from Kathmandu and a farmer from Patan; versions differ on whether the god was found in Assam (Kamarupa), reborn as a king's son, or in Bungamati. When Machhindranath arrived, Gorakhnath stood up to honour his teacher, the serpents were released and the rain returned. Because the three could not agree where the god should live, the matter was settled in Patan's favour, and since then the god has been honoured with the great chariot festival, the Bunga Dyah Jatra, held before the monsoon each year to pray for rain and a good harvest. Inscriptions in Bungamati credit the Licchavi king Narendradeva with bringing the deity from Assam. A related tale explains Bhoto Jatra: a Jyapu farmer who helped the serpent king Karkotaka was rewarded with a jewelled vest, which was later disputed and is now held up by the deity each year for its rightful owner to claim.",
+  "history": "The festival is traditionally said to have been instituted under the Licchavi king Narendradeva (7th century); inscriptions in Bungamati credit him with bringing the deity from Kamarupa (Assam).",
+  "culturalSignificance": "The legend underpins Patan's longest festival and explains why Patan and Bungamati share the god.",
+  "religiousSignificance": "Worshipped by Hindus as Matsyendranath and by Newar Buddhists as Karunamaya, a form of Avalokiteshvara; the god is prayed to for monsoon rain.",
+  "socialSignificance": "The Patan farmer in the story and the Jyapu of the Bhoto tale give farmers a central place in the city's founding myth of rain.",
+  "traditions": [
+    "Bunga Dyah Jatra chariot procession",
+    "Bhoto Jatra display of the jewelled vest",
+    "Twelve-yearly chariot building at Bungamati"
+  ],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Bungamati",
+    "Kathmandu Valley",
+    "Assam (Kamarupa)"
+  ],
+  "period": "Legend associated with the Licchavi period",
+  "communities": [
+    "Newar people",
+    "Jyapu community",
+    "Newar Buddhists",
+    "Hindus"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bungamati",
+      "note": "Bungamati is regarded as the god's birthplace or first home; one version says he was born there into a family of demons."
+    },
+    {
+      "place": "Assam (Kamarupa)",
+      "note": "Other versions say the god was brought from Kamarupa, reborn as the 108th son of a king."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Serpents (nagas) as holders of the rain",
+    "The guru–disciple bond restoring cosmic order",
+    "The vest held up at Bhoto Jatra as an unresolved claim"
+  ],
+  "events": [
+    "Rato Machhindranath Jatra",
+    "Bhoto Jatra"
+  ],
+  "facts": [
+    "In the legend, Gorakhnath sat on the rain-giving serpents and caused a long drought.",
+    "Newars call the god Bunga Dyah, \"the god of Bungamati\".",
+    "One version says the god was fetched by the king of Bhaktapur, a tantric from Kathmandu and a farmer from Patan.",
+    "The deity spends about six months of the year in Bungamati."
+  ],
+  "audiences": {
+    "child": "Once there was no rain for many years because a yogi was sitting on the rain snakes! When his teacher Machhindranath came, the yogi stood up, the snakes wriggled free, and the rain poured down.",
+    "tourist": "See the legend come alive at the Rato Machhindranath chariot festival in Patan (April–May), which ends with Bhoto Jatra at Jawalakhel. The god also lives part of the year in his temple at Bungamati.",
+    "advanced": "The legend joins a Nath-yogi narrative (Gorakhnath–Matsyendranath) to a Newar Buddhist cult of Karunamaya/Avalokiteshvara and a royal rain cult; versions differ on the god's origin (Kamarupa vs Bungamati) and on the motive for the drought."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "explained by"
+    },
+    {
+      "id": "bhoto-jatra",
+      "relation": "origin story of"
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "relation": "story of the deity"
+    },
+    {
+      "id": "karunamaya",
+      "relation": "deity in"
+    },
+    {
+      "id": "bungamati",
+      "relation": "set in"
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "relation": "deity resides at"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "rain for"
+    }
+  ],
+  "sources": [
+    "src-lang-013",
+    "src-lang-017",
+    "src-lang-041"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "storyteller",
+    "palette": [
+      "#b22222",
+      "#2e8b57",
+      "#f0e68c",
+      "#4b0082"
+    ],
+    "features": [
+      "yogi seated on coiled serpents",
+      "cracked dry fields",
+      "red-faced deity arriving",
+      "rain clouds bursting"
+    ],
+    "caption": "Artistic reconstruction of the legend of the rain god."
+  },
+  "story": {
+    "title": "The yogi, the serpents and the rain",
+    "scenes": [
+      {
+        "heading": "A valley without rain",
+        "narration": "Long ago the Kathmandu Valley grew dry. Rivers shrank and fields cracked. The drought went on for years, and people did not know why.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Gorakhnath's seat",
+        "narration": "Wise men discovered the cause. The great yogi Gorakhnath was meditating while sitting on the serpents whose task was to bring the rain. As long as he sat, no rain could fall.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Fetching the teacher",
+        "narration": "Only Gorakhnath's own teacher, Machhindranath, could make him rise. In one telling, the king of Bhaktapur, a tantric from Kathmandu and a farmer from Patan set out together to bring the god to the valley.",
+        "visual": "procession"
+      },
+      {
+        "heading": "The rain returns",
+        "narration": "When Machhindranath arrived, Gorakhnath stood up to honour his teacher. The serpents slipped free, and rain poured down on the valley once more.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "A home in Patan",
+        "narration": "The three could not agree where the god should stay, and the matter was settled in Patan's favour. Ever since, Patan has pulled a towering chariot for him each year before the monsoon, praying for rain and a good harvest.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "The farmer's vest",
+        "narration": "Another tale tells of a Jyapu farmer rewarded by the serpent king with a jewelled vest. When its ownership was disputed, the vest was given to the god, and each year at Bhoto Jatra it is held up so that its true owner may claim it.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "In the legend, why did the rain stop?",
+      "options": [
+        "Gorakhnath sat on the rain-giving serpents",
+        "The king forgot a festival",
+        "A demon drank the rivers",
+        "The mountains blocked the clouds"
+      ],
+      "answer": 0,
+      "explain": "Gorakhnath meditated sitting on the serpents that bring rain."
+    },
+    {
+      "q": "What does the Newar name \"Bunga Dyah\" mean?",
+      "options": [
+        "God of Bungamati",
+        "Red chariot",
+        "King of serpents",
+        "Rain cloud"
+      ],
+      "answer": 0,
+      "explain": "Bunga Dyah means the god of Bungamati."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

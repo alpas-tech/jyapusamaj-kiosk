@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "64d8656c8737",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7807,
+ "text": "Newar stories say that Lakhe demons once lived in the forests around the valley towns, with fierce red faces, fangs and wild manes of hair.",
+ "seconds": 11.0,
+ "charsPerSec": 12.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

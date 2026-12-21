@@ -1,0 +1,18 @@
+{
+ "id": "topic-repousse-metalwork",
+ "hash": "d5685ac08539",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7212,
+ "text": "Repoussé Metalwork. In repoussé, Newar artisans beat sheet copper from both sides over a backing of resin, oil and brick dust to raise images in relief. The method produced gilded doorways, toranas and shrine covers in Patan, such as the Golden Doorway of Mul Chowk. Together with casting, repoussé is one of the two pillars of Newar metal art, and it gives Patan's monuments many of their golden doorways, toranas and shrine covers.",
+ "seconds": 28.25,
+ "charsPerSec": 15.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

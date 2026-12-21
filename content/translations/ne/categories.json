@@ -1,0 +1,106 @@
+{
+  "_meta": {
+    "language": "ne",
+    "status": "draft-machine-translation-needs-native-review",
+    "translator": "Claude (AI) draft",
+    "created": "2026-12-20",
+    "note": "Draft machine translation. NOT reviewed by a native speaker; requires native Nepali review and community cultural review before publication.",
+    "fields": "title, blurb (from content/categories/*.json)",
+    "uncertainTerms": [
+      {
+        "term": "लोककथा र किंवदन्ती",
+        "note": "Extended existing title.ne 'लोककथा' to cover 'Legends'."
+      },
+      {
+        "term": "संस्कार र जीवनचक्र",
+        "note": "Extended existing title.ne 'संस्कार' to cover 'Life Cycle'."
+      },
+      {
+        "term": "बाजा बजाउने समूह (गुठी)",
+        "note": "Rendering of 'guilds' in the music blurb."
+      }
+    ]
+  },
+  "items": {
+    "agriculture": {
+      "title": "कृषि",
+      "blurb": "ज्यापु खेती, धानको वार्षिक चक्र र त्यससँग जोडिएका चलनहरू।"
+    },
+    "architecture": {
+      "title": "वास्तुकला",
+      "blurb": "प्यागोडा शैलीका मन्दिर, चोक, बुट्टा कुँदिएका झ्याल र हिटी (ढुङ्गेधारा)।"
+    },
+    "arts": {
+      "title": "कला",
+      "blurb": "नेवा परम्पराका चित्रकला र दृश्य कला।"
+    },
+    "clothing": {
+      "title": "पहिरन र गहना",
+      "blurb": "परम्परागत पहिरन, कपडा र गहना।"
+    },
+    "community-institutions": {
+      "title": "सामुदायिक संस्था",
+      "blurb": "परम्परालाई जीवित राख्ने गुठी, समाज र अन्य संस्थाहरू।"
+    },
+    "craftsmanship": {
+      "title": "शिल्पकला",
+      "blurb": "धातु ढलाई, काठ-ढुङ्गा कुँदाइ, माटाका भाँडा र अन्य शिल्प।"
+    },
+    "cultural-preservation": {
+      "title": "सांस्कृतिक संरक्षण",
+      "blurb": "नेवा सम्पदाको संरक्षण र पुनर्जागरणका प्रयासहरू।"
+    },
+    "dances": {
+      "title": "नृत्य",
+      "blurb": "मुखुन्डो लगाएर नाचिने नाच र पवित्र नृत्य परम्पराहरू।"
+    },
+    "festivals": {
+      "title": "चाडपर्व र जात्रा",
+      "blurb": "रथयात्रा, मौसमी चाडपर्व र सहरका उत्सवहरू।"
+    },
+    "folklore": {
+      "title": "लोककथा र किंवदन्ती",
+      "blurb": "गल्ली र चोकहरूमा सुनाइने किंवदन्तीहरू।"
+    },
+    "food": {
+      "title": "खाना र भोज",
+      "blurb": "नेवा जीवनमा विशेष अर्थ बोकेका परिकार, पेय र भोजहरू।"
+    },
+    "heritage-sites": {
+      "title": "सम्पदा स्थल",
+      "blurb": "घुम्न जान सकिने चोक, मन्दिर, विहार र बस्तीहरू।"
+    },
+    "history": {
+      "title": "इतिहास",
+      "blurb": "ललितपुर र नेवा संसारलाई आकार दिने राज्य, युग र घटनाहरू।"
+    },
+    "instruments": {
+      "title": "बाजा",
+      "blurb": "ढोलक, झ्याली र फुकेर बजाइने बाजाहरू।"
+    },
+    "jyapu-community": {
+      "title": "ज्यापु समुदाय",
+      "blurb": "ललितपुरको सांस्कृतिक जीवनको मुटुमा रहेको किसान समुदाय।"
+    },
+    "language": {
+      "title": "भाषा",
+      "blurb": "नेपाल भाषा, यसको इतिहास र दैनिक जीवनका शब्दहरू।"
+    },
+    "music": {
+      "title": "सङ्गीत",
+      "blurb": "सङ्गीत परम्परा, बाजा बजाउने समूह (गुठी) र भक्ति भजन।"
+    },
+    "rituals": {
+      "title": "संस्कार र जीवनचक्र",
+      "blurb": "पहिलो भात खुवाइदेखि बुढ्यौलीसम्म जीवनका चरण चिनाउने संस्कारहरू।"
+    },
+    "scripts": {
+      "title": "लिपि",
+      "blurb": "रञ्जना, प्रचलित र अन्य लिपिहरू।"
+    },
+    "spirituality": {
+      "title": "आध्यात्मिकता",
+      "blurb": "देवदेवी, धर्म र पवित्र आचरण।"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "65dec5f25307",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7623,
+ "text": "Folklore tells of the merchant Sankhadhar Sakhwa, who is said to have turned sand into gold and used it to pay off the debts of all the people of the valley.",
+ "seconds": 9.3,
+ "charsPerSec": 16.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

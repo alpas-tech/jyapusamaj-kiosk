@@ -1,0 +1,18 @@
+{
+ "id": "story-yenya-indra-jatra-2",
+ "hash": "49a6befdd185",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7891,
+ "text": "His mother searched the city for him. When the people learned who he was, they freed him, and she promised dew to help their winter crops grow.",
+ "seconds": 8.175,
+ "charsPerSec": 17.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,524 @@
+[
+  {
+    "topic": "Rato Machhindranath (Bunga Dyah) Jatra",
+    "proposedId": "rato-machhindranath-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-001",
+      "src-fest-003",
+      "src-fest-006"
+    ]
+  },
+  {
+    "topic": "Bhoto Jatra",
+    "proposedId": "bhoto-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-002",
+      "src-fest-008"
+    ]
+  },
+  {
+    "topic": "Mataya (Patan)",
+    "proposedId": "mataya",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-015",
+      "src-fest-016"
+    ]
+  },
+  {
+    "topic": "Gai Jatra / Sa Paru",
+    "proposedId": "gai-jatra-saparu",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-012",
+      "src-fest-013",
+      "src-fest-014"
+    ]
+  },
+  {
+    "topic": "Krishna Janmashtami at Krishna Mandir, Patan",
+    "proposedId": "krishna-janmashtami-patan",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-022",
+      "src-fest-023",
+      "src-fest-024"
+    ]
+  },
+  {
+    "topic": "Samyak Mahadan (Patan)",
+    "proposedId": "samyak-mahadan",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-019",
+      "src-fest-020"
+    ]
+  },
+  {
+    "topic": "Yenya / Indra Jatra",
+    "proposedId": "yenya-indra-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-009",
+      "src-fest-010",
+      "src-fest-011"
+    ]
+  },
+  {
+    "topic": "Mohani (Newar Dashain)",
+    "proposedId": "mohani-dashain",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-026",
+      "src-fest-027"
+    ]
+  },
+  {
+    "topic": "Swanti (Newar Tihar)",
+    "proposedId": "swanti-tihar",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-028",
+      "src-fest-030"
+    ]
+  },
+  {
+    "topic": "Mha Puja",
+    "proposedId": "mha-puja",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-029",
+      "src-fest-030"
+    ]
+  },
+  {
+    "topic": "Nepal Sambat New Year",
+    "proposedId": "nepal-sambat-new-year",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-031",
+      "src-fest-032"
+    ]
+  },
+  {
+    "topic": "Sithi Nakha",
+    "proposedId": "sithi-nakha",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-033",
+      "src-fest-034"
+    ]
+  },
+  {
+    "topic": "Yomari Punhi",
+    "proposedId": "yomari-punhi",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-035",
+      "src-fest-036"
+    ]
+  },
+  {
+    "topic": "Gunla",
+    "proposedId": "gunla",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-017",
+      "src-fest-018"
+    ]
+  },
+  {
+    "topic": "Pahan Charhe",
+    "proposedId": "pahan-charhe",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-037",
+      "src-fest-038"
+    ]
+  },
+  {
+    "topic": "Ghode Jatra",
+    "proposedId": "ghode-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-039",
+      "src-fest-040"
+    ]
+  },
+  {
+    "topic": "Bisket (Biska) Jatra – Bhaktapur",
+    "proposedId": "bisket-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-041",
+      "src-fest-042"
+    ]
+  },
+  {
+    "topic": "Buddha Jayanti / Swanya Punhi",
+    "proposedId": "buddha-jayanti",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-043",
+      "src-fest-052"
+    ]
+  },
+  {
+    "topic": "Janai Purnima / Gun Punhi at Kumbheshwar, Patan",
+    "proposedId": "kumbheshwar-janai-purnima-mela",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-044",
+      "src-fest-045",
+      "src-fest-046"
+    ]
+  },
+  {
+    "topic": "Gathamuga Charhe / Ghantakarna",
+    "proposedId": "gathamuga-charhe",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-047",
+      "src-fest-048"
+    ]
+  },
+  {
+    "topic": "Pancha Dan / Panjaran",
+    "proposedId": "pancha-dan",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-021",
+      "src-fest-017"
+    ]
+  },
+  {
+    "topic": "Seto Machhindranath / Jana Baha Dyah Jatra",
+    "proposedId": "seto-machhindranath-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-fest-049"
+    ]
+  },
+  {
+    "topic": "Kumari Jatra (Kathmandu)",
+    "proposedId": "kumari-jatra",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "yenya-indra-jatra",
+    "reason": "Part of Yenya; covered inside yenya-indra-jatra (1756 origin, three chariot days, women pullers since 2012).",
+    "sources": [
+      "src-fest-009",
+      "src-fest-010"
+    ]
+  },
+  {
+    "topic": "Barha Barsa Jatra (12-year Bungamati cycle)",
+    "proposedId": "barha-barsa-jatra",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "rato-machhindranath-jatra",
+    "reason": "Described as a regional variation of the Rato Machhindranath Jatra.",
+    "sources": [
+      "src-fest-001",
+      "src-fest-003"
+    ]
+  },
+  {
+    "topic": "Yakah Misaya Bhujya (women's chariot-pulling day)",
+    "proposedId": "yakah-misaya-bhujya",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "rato-machhindranath-jatra",
+    "reason": "Covered within rato-machhindranath-jatra.",
+    "sources": [
+      "src-fest-006",
+      "src-fest-007"
+    ]
+  },
+  {
+    "topic": "Chakuwa Dyah / Minnath chariot",
+    "proposedId": "chakuwa-dyah",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "rato-machhindranath-jatra",
+    "reason": "Companion chariot covered within rato-machhindranath-jatra.",
+    "sources": [
+      "src-fest-001",
+      "src-fest-007"
+    ]
+  },
+  {
+    "topic": "Bwo-gi (Lalitpur pre-dawn stupa circuit in Gunla)",
+    "proposedId": "bwo-gi",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "gunla",
+    "reason": "Only one source (Wikipedia Gunla); covered as a Lalitpur variation within gunla.",
+    "sources": [
+      "src-fest-017"
+    ]
+  },
+  {
+    "topic": "Bahidyah Bwayegu (Gunla Buddha display)",
+    "proposedId": "bahidyah-bwayegu",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "gunla",
+    "reason": "Covered within gunla.",
+    "sources": [
+      "src-fest-017"
+    ]
+  },
+  {
+    "topic": "Dyah Thayegu (clay stupa making)",
+    "proposedId": "dyah-thayegu",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "gunla",
+    "reason": "Covered within gunla.",
+    "sources": [
+      "src-fest-017"
+    ]
+  },
+  {
+    "topic": "Asta Matrika dance / Ga Pyakhan (Patan, during Mohani)",
+    "proposedId": "asta-matrika-dance-patan",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "mohani-dashain",
+    "reason": "Covered as Patan variation of mohani-dashain; a standalone dance entity belongs to the music domain.",
+    "sources": [
+      "src-fest-026",
+      "src-fest-027"
+    ]
+  },
+  {
+    "topic": "Kija Puja (Bhai Tika, Newar)",
+    "proposedId": "kija-puja",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "swanti-tihar",
+    "reason": "Covered within swanti-tihar.",
+    "sources": [
+      "src-fest-028",
+      "src-fest-030"
+    ]
+  },
+  {
+    "topic": "Kartik Naach / Kartik festivities in Patan",
+    "proposedId": "kartik-nach",
+    "category": "dances",
+    "status": "duplicate",
+    "mergedInto": "kartik-nach",
+    "reason": "Owned by music domain ID kartik-nach. Sourced facts for that domain: Newar name कात्तिक प्याखं; begun 1641 CE (NS 761) by Siddhi Narasimha Malla; staged on the Kartik Dabali, Patan Durbar Square, in the lunar month of Kartik; dedicated to Kartikeya; 17 Vishnu tales in Newar; Narasimha avatar and Vastraharan Leela episodes; run by the Kartik Naach Preservation Committee; ten days in 2024. Not created here to avoid a duplicate entity.",
+    "sources": [
+      "src-fest-050",
+      "src-fest-051"
+    ]
+  },
+  {
+    "topic": "Pachali Bhairav Jatra (Kathmandu, organised by Jyapu community)",
+    "proposedId": "pachali-bhairav-jatra",
+    "category": "festivals",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Mentioned only as a Mohani variation; no dedicated source opened. Candidate for a future entity.",
+    "sources": [
+      "src-fest-026",
+      "src-fest-027"
+    ]
+  },
+  {
+    "topic": "Sikali Jatra (Khokana)",
+    "proposedId": "sikali-jatra",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned in Mohani sources as a five-day sacred masked dance; not researched further.",
+    "sources": [
+      "src-fest-026"
+    ]
+  },
+  {
+    "topic": "Gokarna Aunsi (Father's Day)",
+    "proposedId": "gokarna-aunsi",
+    "category": "festivals",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Pan-Nepali Hindu observance at Gokarna; not Lalitpur- or Newar-specific enough for this collection, although it closes Gunla. ISTB entry src: hav.univie.ac.at node/315 (not added to sources list).",
+    "sources": []
+  },
+  {
+    "topic": "Nag Panchami",
+    "proposedId": "nag-panchami",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Falls in Gunla per Wikipedia Gunla; Newar-specific detail not researched.",
+    "sources": [
+      "src-fest-017"
+    ]
+  },
+  {
+    "topic": "Holi Punhi (Holi in Newar tradition)",
+    "proposedId": "holi-in-newar-tradition",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Listed in Newar festival list; no Newar-specific source opened.",
+    "sources": [
+      "src-fest-052"
+    ]
+  },
+  {
+    "topic": "Chaturmasa",
+    "proposedId": "chaturmasa",
+    "category": "festivals",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "No source found describing a distinct Newar/Lalitpur observance; Gunla covers the Buddhist rains retreat.",
+    "sources": []
+  },
+  {
+    "topic": "Sakimila Punhi",
+    "proposedId": "sakimila-punhi",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Listed in Newar festival list only.",
+    "sources": [
+      "src-fest-052"
+    ]
+  },
+  {
+    "topic": "Ghyah Chaku Sanhu / Ghayh",
+    "proposedId": "ghya-chaku-sanhu",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Listed in Newar festival list only.",
+    "sources": [
+      "src-fest-052"
+    ]
+  },
+  {
+    "topic": "Swasthani / Shree Panchami / Sila Chahre",
+    "proposedId": "swasthani-shree-panchami-sila-chahre",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Listed in Newar festival list only.",
+    "sources": [
+      "src-fest-052"
+    ]
+  },
+  {
+    "topic": "Matinaa Paaru (day after Yomari Punhi)",
+    "proposedId": "matinaa-paaru",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "yomari-punhi",
+    "reason": "Covered within yomari-punhi.",
+    "sources": [
+      "src-fest-035"
+    ]
+  },
+  {
+    "topic": "Thecho Mataya",
+    "proposedId": "thecho-mataya",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "mataya",
+    "reason": "Noted as regional variation in mataya; single photo-feature source (Ekantipur) not added to sources list.",
+    "sources": []
+  },
+  {
+    "topic": "Chanesiya Jatra / Sindoor Jatra (Thimi)",
+    "proposedId": "sindoor-jatra-thimi",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "bisket-jatra",
+    "reason": "Covered as a regional variation of bisket-jatra.",
+    "sources": [
+      "src-fest-041",
+      "src-fest-042"
+    ]
+  },
+  {
+    "topic": "Prithvi Narayan Shah's capture of Kathmandu during Indra Jatra (1768)",
+    "proposedId": "indra-jatra-1768",
+    "category": "history",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only search-result snippets seen (Wikipedia Battle of Kathmandu not opened); omitted from yenya-indra-jatra. Belongs to history domain.",
+    "sources": []
+  }
+]

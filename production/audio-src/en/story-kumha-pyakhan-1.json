@@ -1,0 +1,18 @@
+{
+ "id": "story-kumha-pyakhan-1",
+ "hash": "18d68082e84d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7755,
+ "text": "A young boy from the Tuladhar or Kansakar community of Kathmandu was chosen to become Kumha, a living god, for about five years.",
+ "seconds": 10.15,
+ "charsPerSec": 12.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

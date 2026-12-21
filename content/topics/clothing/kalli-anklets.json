@@ -1,0 +1,137 @@
+{
+  "id": "kalli-anklets",
+  "category": "clothing",
+  "subcategory": "jewellery",
+  "title": {
+    "en": "Kalli (silver anklets)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Kalli",
+    "Tutibaggi (bridal anklets)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "kalli",
+      "meaning": "thick silver anklets"
+    },
+    {
+      "term": null,
+      "romanized": "sinhakhwa kalli",
+      "meaning": "thick anklet carved with a lion's face"
+    },
+    {
+      "term": null,
+      "romanized": "tutibaggi",
+      "meaning": "pair of anklets placed on a new bride by her father-in-law"
+    }
+  ],
+  "summary": "Kalli are chunky silver anklets that stand out beneath the knee-length haku patasi. Varieties include the lion-faced sinhakhwa kalli, and a special pair, the tutibaggi, welcomes a new bride into her husband's family.",
+  "description": "Kalli are thick, usually U-shaped silver anklets worn by Newa women. Because the haku patasi ends just past the knee, the anklets are fully visible and are described as an essential part of the outfit. Several varieties exist, among them the sinhakhwa kalli, a heavy anklet carved with a lion's face, the taha kalli and the jangi selaya kalli. A special pair called tutibaggi is placed on a new bride's ankles by her father-in-law after the wedding to welcome her into the family; Onlinekhabar notes this is the first and last time he touches her feet. Silver anklets are also given to babies at the first rice-feeding ceremony, and girls wear them during the Bahra rite.",
+  "history": null,
+  "culturalSignificance": "A signature accessory of the haku patasi ensemble and a marker of welcome into a new family.",
+  "religiousSignificance": null,
+  "socialSignificance": "The tutibaggi ritual marks the bride's acceptance by her in-laws.",
+  "traditions": [
+    "Worn with haku patasi",
+    "Tutibaggi given to a new bride",
+    "Silver anklets for babies at first rice feeding"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newa women"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Worn in pairs around the ankles"
+  ],
+  "process": null,
+  "symbolism": [
+    "Welcome of a bride into the family (tutibaggi)"
+  ],
+  "events": [
+    "newar-wedding",
+    "janku-ceremony"
+  ],
+  "facts": [
+    "The haku patasi ends just past the knee, so kalli are always on show.",
+    "Sinhakhwa kalli are carved with a lion's face.",
+    "Tutibaggi anklets are put on a new bride by her father-in-law."
+  ],
+  "audiences": {
+    "child": "Kalli are heavy silver anklets. Since the black sari is short, everyone can see them shine when a Newa woman walks.",
+    "tourist": "Notice the chunky silver anklets on women in haku patasi at Newa festivals and processions.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "haku-patasi",
+      "relation": "worn with"
+    },
+    {
+      "id": "jyapu-attire-female",
+      "relation": "part of"
+    },
+    {
+      "id": "newar-jewellery",
+      "relation": "part of"
+    },
+    {
+      "id": "newar-bridal-attire",
+      "relation": "tutibaggi given at"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "given during"
+    }
+  ],
+  "sources": [
+    "src-cloth-002",
+    "src-cloth-004",
+    "src-cloth-007",
+    "src-cloth-010"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ornament",
+    "palette": [
+      "#c4c4cc",
+      "#8d8d96",
+      "#1c1a1a"
+    ],
+    "features": [
+      "Thick U-shaped silver anklet",
+      "Lion-face terminal (sinhakhwa kalli)",
+      "Worn in pairs"
+    ],
+    "caption": "Kalli silver anklets. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Who places the tutibaggi anklets on a new bride?",
+      "options": [
+        "Her mother",
+        "Her father-in-law",
+        "A priest",
+        "Her sister"
+      ],
+      "answer": 1,
+      "explain": "The father-in-law puts them on to welcome her into the family."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

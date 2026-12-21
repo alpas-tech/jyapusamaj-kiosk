@@ -1,0 +1,192 @@
+[
+  {
+    "entityId": "newar-buffalo-dishes",
+    "topic": "Bhutan/bhuttan ingredients",
+    "variants": [
+      {
+        "place": "Nepal (general)",
+        "practice": "Goat tripe, other digestive parts, liver and kidneys",
+        "sources": [
+          "src-gapc-007"
+        ]
+      },
+      {
+        "place": "Newar kitchens",
+        "practice": "Buffalo digestive organs",
+        "sources": [
+          "src-gapc-007",
+          "src-gapc-001"
+        ]
+      },
+      {
+        "place": "Honacha, Patan",
+        "practice": "Stir-fried intestines and liver, mainly cumin",
+        "sources": [
+          "src-gapc-002"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-buffalo-dishes",
+    "topic": "Senla preparation",
+    "variants": [
+      {
+        "place": "Reference description",
+        "practice": "Raw ground buffalo liver seasoned with spices",
+        "sources": [
+          "src-gapc-006"
+        ]
+      },
+      {
+        "place": "Food writer's list",
+        "practice": "Liver prepared with mustard oil and garlic",
+        "sources": [
+          "src-gapc-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "bhairav-worship",
+    "topic": "Local forms of Bhairav",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Aakash and Swet Bhairav masks displayed at Indra Jatra",
+        "sources": [
+          "src-gapc-008"
+        ]
+      },
+      {
+        "place": "Kirtipur",
+        "practice": "Tiger-form Bagh Bhairab, called Ajudyo",
+        "sources": [
+          "src-gapc-010"
+        ]
+      },
+      {
+        "place": "Lagankhel, Lalitpur",
+        "practice": "Batuk Bhairav as a boy with a dog; dogs fed",
+        "sources": [
+          "src-gapc-008",
+          "src-gapc-011"
+        ]
+      },
+      {
+        "place": "Bungamati, Lalitpur",
+        "practice": "Hayagriva Bhairav linked to Rato Machhindranath chariot",
+        "sources": [
+          "src-gapc-008"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "taleju",
+    "topic": "Taleju temples and public access",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Hanuman Dhoka temple (1564) opens on Maha Navami",
+        "sources": [
+          "src-gapc-014",
+          "src-gapc-016"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Two temples; Wikipedia says not open to the public; built 1640, rebuilt 1667",
+        "sources": [
+          "src-gapc-013",
+          "src-gapc-015"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Described as the oldest; Golden Gate 1753–54",
+        "sources": [
+          "src-gapc-013"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "theravada-revival",
+    "topic": "Expulsion dates",
+    "variants": [
+      {
+        "place": "Wikipedia account",
+        "practice": "1926 and 1944",
+        "sources": [
+          "src-gapc-018"
+        ]
+      },
+      {
+        "place": "Bechert and Hartmann 1988",
+        "practice": "1937 and 1944",
+        "sources": [
+          "src-gapc-019"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "khokana-fast-track",
+    "topic": "Viewpoints on the expressway at Khokana",
+    "variants": [
+      {
+        "place": "Government / Nepal Army",
+        "practice": "National pride project; realignment not justified after work began; harm to heritage to be minimised; delay is costly",
+        "sources": [
+          "src-gapc-029",
+          "src-gapc-031",
+          "src-gapc-032"
+        ]
+      },
+      {
+        "place": "Khokana–Bungamati residents",
+        "practice": "Loss of farmland, guthi land and sacred sites; inadequate consultation; struggle 'not about compensation'; alternative zero point at Dukuchhap",
+        "sources": [
+          "src-gapc-030",
+          "src-gapc-032"
+        ]
+      },
+      {
+        "place": "Supreme Court (Dec 2026)",
+        "practice": "Project must not drag on but heritage must be protected via negotiated alternatives",
+        "sources": [
+          "src-gapc-027",
+          "src-gapc-028"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "rice-planting-rituals",
+    "topic": "Explanations for feeding frogs",
+    "variants": [
+      {
+        "place": "Bhaktapur",
+        "practice": "Frogs as rain messengers; atonement for creatures killed during planting",
+        "sources": [
+          "src-gapc-036"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Frog killed the demon Ghantakarna (or Sambar Bhairav in another version); pest control",
+        "sources": [
+          "src-gapc-035"
+        ]
+      },
+      {
+        "place": "Valley-wide (scholarly)",
+        "practice": "Ecological repair of the paddy after transplanting; frogs' croaking pleases the rain god",
+        "sources": [
+          "src-gapc-012"
+        ]
+      }
+    ]
+  }
+]

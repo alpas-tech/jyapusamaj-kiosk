@@ -1,0 +1,18 @@
+{
+ "id": "story-ghode-jatra-2",
+ "hash": "8c250ec01098",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7288,
+ "text": "Even after he was driven away, people feared his spirit would return. So each year on the new moon of Chaitra, horses gallop over the ground to keep it down.",
+ "seconds": 9.925,
+ "charsPerSec": 15.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

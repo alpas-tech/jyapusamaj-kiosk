@@ -1,0 +1,42 @@
+{
+  "id": "story-buddha-jayanti",
+  "entityId": "buddha-jayanti",
+  "title": "One day, three great moments",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#fafafa",
+    "#f9a825",
+    "#c62828",
+    "#1565c0"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Born in Lumbini",
+      "narration": "The Buddha was born at Lumbini, which lies in present-day Nepal. Buddhists remember his birth on the full moon of Vaisakha.",
+      "spoken": "The Buddha was born at Lumbini, which lies in present-day Nepal. Buddhists remember his birth on the full moon of Vaisakha.",
+      "visual": "storyteller",
+      "audioId": "story-buddha-jayanti-1",
+      "hash": "ac8c07f31fcd"
+    },
+    {
+      "n": 2,
+      "heading": "Enlightenment and passing",
+      "narration": "Tradition holds that his enlightenment and his passing away also fell on this same full-moon day.",
+      "spoken": "Tradition holds that his enlightenment and his passing away also fell on this same full-moon day.",
+      "visual": "deity-shrine",
+      "audioId": "story-buddha-jayanti-2",
+      "hash": "6ac11769e9a0"
+    },
+    {
+      "n": 3,
+      "heading": "Lamps at the stupas",
+      "narration": "In the Kathmandu Valley, people visit Swayambhu and Boudhanath, which glow with butter lamps, and Newar Buddhists celebrate the day as Swanya Punhi.",
+      "spoken": "In the Kathmandu Valley, people visit Swayambhu and Boudhanath, which glow with butter lamps, and Newar Buddhists celebrate the day as Swanya Punhi.",
+      "visual": "lamp",
+      "audioId": "story-buddha-jayanti-3",
+      "hash": "dd3d271af227"
+    }
+  ]
+}

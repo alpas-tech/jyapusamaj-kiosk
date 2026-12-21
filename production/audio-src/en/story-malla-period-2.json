@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-2",
+ "hash": "52dbba09850f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7276,
+ "text": "Jayasthiti Malla, who ruled the whole valley from 1382 to 1395, is remembered for writing down laws, including rules for the caste order.",
+ "seconds": 12.525,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-gathamuga-charhe",
+ "hash": "e155a02f0a83",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7398,
+ "text": "Gathamuga Charhe. A Newar festival on the fourteenth day of the dark fortnight of Shrawan, when straw effigies of the demon Ghantakarna are raised at crossroads, dragged through the streets and burned to drive away evil. It marks the return of music and the start of the Newar festival season after the planting months.",
+ "seconds": 19.925,
+ "charsPerSec": 16.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

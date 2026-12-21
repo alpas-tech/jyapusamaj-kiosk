@@ -1,0 +1,205 @@
+{
+  "id": "newar-music-tradition",
+  "category": "music",
+  "subcategory": "overview",
+  "title": {
+    "en": "Newar music tradition",
+    "ne": "नेवाः संगीत",
+    "new": null
+  },
+  "altNames": [
+    "Newa music",
+    "Newar music"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "khalaḥ",
+      "meaning": "A traditional music group or ensemble"
+    },
+    {
+      "term": null,
+      "romanized": "bājā",
+      "meaning": "Generic word for a music group or ensemble"
+    },
+    {
+      "term": null,
+      "romanized": "dyahlhaygu",
+      "meaning": "\"Calling the god\": musical invocation of a deity"
+    }
+  ],
+  "summary": "Newar music is the traditional music of the Newars of the Kathmandu Valley, rooted in Hindu and Buddhist classical music and local folk song. Drums and wind instruments dominate, and music is woven into rituals, festivals, seasons and the god of music, Nasa Dyah.",
+  "description": "Newar music combines classical Hindu and Buddhist devotional traditions with the folk music of the Kathmandu Valley. Percussion and wind instruments dominate: drums such as the dhime, dha, khin, naykhin, pashchima and nagara; cymbals such as bhusya and ta; and wind instruments such as the bansuri flute, ponga trumpet and mwali pipe. Songs include hymns to deities, love and marriage songs, ballads, rice-transplanting songs and historical narratives. Music-making follows the ritual and agricultural calendar: certain songs and ragas belong to particular seasons and times of day, and most instruments fall silent for several weeks at the start of the monsoon. All musical activity falls under the patronage of Nasa Dyah, the god of music and dance, who is worshipped before lessons and performances. Each of the three old royal cities has its own emphasis: scholars note Bhaktapur's renown for the pashchima drum, Patan's love of the dapha khin, and Kathmandu's dhime acrobatics. Music is organised through neighbourhood and caste-based groups (khala), often linked to guthi associations.",
+  "history": "Mythology says Manjushri taught music to the first teachers of the valley. The earliest known Newar treatise, the Sangit Chandra, was written by King Jagatjyoti Malla of Bhaktapur and his minister Vanshamani Ojha; the Gayanlochan was written under King Jitamitra Malla. Bhaktapur's musical culture peaked under the Malla kings between the 13th and 18th centuries. In 1908 Seturam Shrestha recorded the Newar song Rajamati on gramophone in Kolkata. Women, long excluded, began joining many instrument groups from the 1990s.",
+  "culturalSignificance": "Music marks the Newar year, accompanies almost every festival and life-cycle ritual, and expresses neighbourhood and community identity.",
+  "religiousSignificance": "Music is regarded as an offering to the gods; Nasa Dyah presides over all music and dance, and invocations are played to awaken the divine energies of temples and shrines along procession routes.",
+  "socialSignificance": "Different castes traditionally held specific musical roles; groups are organised by locality, caste and guthi. These boundaries have loosened, and women and people from other communities now take part.",
+  "traditions": [
+    "Dapha devotional singing",
+    "Dhime baja processional drumming",
+    "Gunla Bajan Buddhist music",
+    "Seasonal songs and ragas",
+    "Monsoon rest from instruments"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Kathmandu",
+    "Bhaktapur",
+    "Kirtipur"
+  ],
+  "period": "Classical form from the Malla period (treatises from the 17th century); living tradition",
+  "communities": [
+    "Newar people",
+    "Jyapu farmers",
+    "Khadgi",
+    "Newar Buddhist communities"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "The dapha khin is especially appreciated."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Renowned for the pashchima; a 1984 survey counted more than 200 active music and dance groups."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Acrobatics with tall bamboo poles accompany dhime drumming."
+    }
+  ],
+  "practices": [
+    "Worship of Nasa Dyah before teaching and rehearsal",
+    "Songs and ragas scheduled by season and time of day",
+    "Processional invocations at shrines along a route"
+  ],
+  "process": null,
+  "symbolism": [
+    "The town itself acts as a musical score: crossings, holy trees and wall-holes prompt specific drum patterns"
+  ],
+  "events": [
+    "Gunla",
+    "Mohani (Dashain)",
+    "Indra Jatra (Yenya)",
+    "Vasant Panchami",
+    "Buddha Jayanti",
+    "Sithi Nakha"
+  ],
+  "facts": [
+    "The earliest known Newar music treatise, the Sangit Chandra, was written by King Jagatjyoti Malla of Bhaktapur.",
+    "The Newar song Rajamati was recorded on gramophone in Kolkata in 1908.",
+    "A 1984 survey counted more than 200 active music and dance groups in Bhaktapur."
+  ],
+  "audiences": {
+    "child": "Newar people have played drums, cymbals and flutes for hundreds of years. They play for the gods, for festivals and even for planting rice.",
+    "tourist": "Almost every festival in Patan, Kathmandu and Bhaktapur has live Newar music. Look for drum groups leading processions and singers in roadside rest-houses.",
+    "advanced": "Wegner (2011) describes how music in Bhaktapur is governed by life-cycle ritual, agricultural cycles, lunar phases and social hierarchy, with the townscape acting as a musical score."
+  },
+  "timeline": [
+    {
+      "date": "1908 CE",
+      "sortYear": 1908,
+      "label": "Seturam Shrestha records the Newar song Rajamati on gramophone in Kolkata",
+      "sources": [
+        "src-music-002"
+      ]
+    },
+    {
+      "date": "1984 CE",
+      "sortYear": 1984,
+      "label": "Survey counts over 200 active music and dance groups in Bhaktapur",
+      "sources": [
+        "src-music-008"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "includes"
+    },
+    {
+      "id": "dhime-baja-groups",
+      "relation": "includes"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "includes"
+    },
+    {
+      "id": "nasa-dyah",
+      "relation": "presided over by"
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "relation": "transmitted through"
+    },
+    {
+      "id": "monsoon-music-rest",
+      "relation": "observes"
+    },
+    {
+      "id": "newar-people",
+      "relation": "tradition of"
+    },
+    {
+      "id": "malla-period",
+      "relation": "flourished in"
+    }
+  ],
+  "sources": [
+    "src-music-002",
+    "src-music-008",
+    "src-music-009",
+    "src-music-016",
+    "src-music-025"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "musicians",
+    "palette": [
+      "#8b0000",
+      "#d4af37",
+      "#2f4f4f",
+      "#f5f0e1"
+    ],
+    "features": [
+      "Processional group led by double-headed drums",
+      "Cymbal players keeping time",
+      "Flute and long trumpet players"
+    ],
+    "caption": "Newar musicians: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which god presides over Newar music and dance?",
+      "options": [
+        "Nasa Dyah",
+        "Indra",
+        "Bhimsen"
+      ],
+      "answer": 0,
+      "explain": "All musical activity falls under the patronage of Nasa Dyah."
+    },
+    {
+      "q": "Which types of instruments dominate Newar music?",
+      "options": [
+        "String instruments",
+        "Percussion and wind instruments",
+        "Keyboards"
+      ],
+      "answer": 1,
+      "explain": "Newar music is dominated by percussion and wind instruments."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

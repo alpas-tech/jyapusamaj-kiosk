@@ -1,0 +1,18 @@
+{
+ "id": "topic-gurumapa-legend",
+ "hash": "bed49e760606",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7551,
+ "text": "Gurumapa, the ogre of Itum Bahal. Gurumapa is a fanged forest ogre of Kathmandu folklore. Brought into Itum Bahal by a gambler named Kesh Chandra, he began taking children, until the people moved him to the Tundikhel field in exchange for a yearly feast of rice and buffalo meat. The tale is a well-known Newar cautionary story and is tied to the identity of the Itum Bahal neighbourhood.",
+ "seconds": 26.2,
+ "charsPerSec": 14.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

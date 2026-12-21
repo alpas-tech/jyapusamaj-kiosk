@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-3",
+ "hash": "574e7dff71c9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7633,
+ "text": "Chitrakar painters print serpent outlines with wooden blocks and colour them by hand, ready for the festival.",
+ "seconds": 6.875,
+ "charsPerSec": 15.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

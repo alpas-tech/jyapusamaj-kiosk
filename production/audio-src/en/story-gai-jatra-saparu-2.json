@@ -1,0 +1,18 @@
+{
+ "id": "story-gai-jatra-saparu-2",
+ "hash": "f34563cab226",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7662,
+ "text": "A child dresses as a cow, or the family builds a tall bamboo cow. People believe the dead will hold the cow's tail to cross the river of the underworld.",
+ "seconds": 9.65,
+ "charsPerSec": 15.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

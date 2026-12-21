@@ -1,0 +1,217 @@
+{
+  "id": "kwati",
+  "category": "food",
+  "subcategory": "festival soup",
+  "title": {
+    "en": "Kwati (mixed sprouted bean soup)",
+    "ne": "क्वाँटी",
+    "new": "क्वाती"
+  },
+  "altNames": [
+    "Quati",
+    "Kwanti"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "क्वा",
+      "romanized": "kwa",
+      "meaning": "hot"
+    },
+    {
+      "term": "ती",
+      "romanized": "ti",
+      "meaning": "soup"
+    },
+    {
+      "term": null,
+      "romanized": "Gunhu Punhi (Gum Punhi, Kwati Punhi)",
+      "meaning": "the full moon of Gunla, when kwati is eaten"
+    }
+  ],
+  "summary": "Kwati is a thick soup of mixed sprouted beans eaten on Gunhu Punhi, the Gunla full moon that coincides with Janai Purnima. A warming food for farmers in the rice-planting season, it is often said to need nine beans, though elders dispute any fixed number.",
+  "description": "Kwati is made from several kinds of beans and pulses that are soaked for a few days until they sprout, then boiled with spices into a thick soup. A tempering of ajwain (carom seeds) fried in mustard oil gives it its characteristic flavour. Typical pulses include black gram, green gram, chickpea, soybean, field pea, garden pea, cowpea, rice bean and field beans. Newars eat it on Gunhu Punhi (also called Gum Punhi or Kwati Punhi), the full moon of the month of Gunla, which falls on the same day as the Hindu thread festival Janai Purnima (Raksha Bandhan) in July-August. In Lalitpur District, fresh leaves of lalichha, a leek-like Himalayan onion, are added to the soup. On this day some people offer kwati to frogs before sharing it.",
+  "history": "The Kathmandu Post interviewed Newar elders who found no written rule about the number of beans. One explanation, from Patan Multiple Campus lecturer Rajan Lal Shrestha, is that monsoon rain leaking through straw roofs soaked baskets of stored beans, which sprouted and were cooked so nothing was wasted.",
+  "culturalSignificance": "Kwati is a food of the monsoon planting season: it warmed and energised farmers working in muddy paddy fields during the lean months before harvest.",
+  "religiousSignificance": "Explanations for the idea of nine beans vary: the ninth month of the Nepal Sambat calendar, the Navagraha (nine planets), or a Buddhist idea that mixing many foods gives the greatest potency. A Patan priest quoted by the Kathmandu Post linked the number nine to eating kwati nine times and visiting nine of Patan's bahis.",
+  "socialSignificance": "Kwati is shared among families on Gunhu Punhi; offering it first to frogs is a custom tied to the monsoon fields.",
+  "traditions": [
+    "Eaten on Gunhu Punhi (Janai Purnima)",
+    "Offered to frogs before sharing",
+    "Leaves of lalichha (Himalayan onion) added in Lalitpur"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur",
+    "Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Jyapu farmers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur District",
+      "note": "Fresh leaves of lalichha (Allium wallichii) are added to the soup (Joshi 2022)."
+    },
+    {
+      "place": "Patan",
+      "note": "A priest links the number nine to eating kwati nine times and visiting nine of Patan's bahis (Kathmandu Post)."
+    },
+    {
+      "place": "Kathmandu Valley",
+      "note": "Bean lists differ between sources, and many elders say there was never a fixed count; one professor said a count could exceed 13."
+    }
+  ],
+  "practices": [
+    "Beans sprouted at home for several days before the festival",
+    "Ajwain tempering in mustard oil"
+  ],
+  "process": [
+    {
+      "step": "Soak and sprout",
+      "detail": "A mixture of beans and pulses is soaked in water for about three to four days until they sprout."
+    },
+    {
+      "step": "Boil",
+      "detail": "The sprouted beans are boiled with spices and Himalayan onion into a thick soup."
+    },
+    {
+      "step": "Temper",
+      "detail": "Ajwain seeds are fried in hot mustard oil and added as the final seasoning."
+    },
+    {
+      "step": "Serve",
+      "detail": "The soup is served hot on Gunhu Punhi, sometimes first offered to frogs."
+    }
+  ],
+  "symbolism": [
+    "Warmth and strength for farmers",
+    "Number nine variously linked to the ninth Nepal Sambat month, the Navagraha, or nine bahis of Patan"
+  ],
+  "events": [
+    "gunla"
+  ],
+  "facts": [
+    "Kwati means \"hot soup\": kwa (hot) plus ti (soup).",
+    "It is eaten on Gunhu Punhi, the same day as Janai Purnima.",
+    "Elders interviewed by the Kathmandu Post said there was never a fixed rule of nine beans.",
+    "In Lalitpur District, leaves of a Himalayan onion called lalichha are added."
+  ],
+  "audiences": {
+    "child": "Kwati is a warm soup made from many kinds of sprouted beans. Farmers eat it in the rainy season to feel strong, and some people even share a little with the frogs!",
+    "tourist": "Look for kwati on Janai Purnima (July-August full moon), when markets sell ready-mixed kwati beans and Newar eateries serve the soup.",
+    "advanced": "The \"nine beans\" convention is not supported by written sources consulted by the Kathmandu Post (2019); competing numerological explanations (Nepal Sambat month, Navagraha) and a Buddhist mixing rationale were offered by different elders."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "gunla",
+      "relation": "eaten on Gunhu Punhi, the Gunla full moon"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "food of the planting season"
+    },
+    {
+      "id": "ropain-transplanting",
+      "relation": "eaten by farmers during"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "linked to the monsoon season of"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "Lalitpur version adds lalichha"
+    },
+    {
+      "id": "alu-tama",
+      "relation": "monsoon companion dish"
+    }
+  ],
+  "sources": [
+    "src-food-004",
+    "src-food-025",
+    "src-food-017",
+    "src-food-033",
+    "src-food-001"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#8A5A2B",
+      "#C9A24A",
+      "#3E6B2F",
+      "#5B3A1E"
+    ],
+    "features": [
+      "bowl of thick brown soup",
+      "many kinds of sprouted beans with small white sprouts",
+      "ajwain seeds in the tempering",
+      "served hot"
+    ],
+    "caption": "Kwati, the sprouted-bean soup (artistic reconstruction)"
+  },
+  "story": {
+    "title": "Why kwati? A soup for the rainy season",
+    "scenes": [
+      {
+        "heading": "Rain on the roof",
+        "narration": "In the monsoon, farmers spent long days planting rice in muddy fields. The rice store ran low before the next harvest.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Beans that sprouted",
+        "narration": "One explanation, told by a Patan lecturer, is that rain dripped through straw roofs into baskets of stored beans. The beans sprouted, and families cooked them so nothing was wasted.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Hot soup",
+        "narration": "The sprouted beans became kwati, which means hot soup. It gave warmth and strength to people working in the fields.",
+        "visual": "food-plate"
+      },
+      {
+        "heading": "How many beans?",
+        "narration": "Many people say kwati needs nine beans. But Newar elders told the Kathmandu Post that there was never a fixed rule, and some count more than a dozen.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "A share for the frogs",
+        "narration": "On Gunhu Punhi, the full moon of Gunla, families eat kwati together, and some first offer a little to the frogs of the rainy-season fields.",
+        "visual": "ritual-offering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"kwati\" mean in Nepal Bhasa?",
+      "options": [
+        "Sweet bread",
+        "Hot soup",
+        "Rice beer"
+      ],
+      "answer": 1,
+      "explain": "Kwa means hot and ti means soup."
+    },
+    {
+      "q": "On which day is kwati traditionally eaten?",
+      "options": [
+        "Gunhu Punhi (Janai Purnima)",
+        "Yomari Punhi",
+        "Maghe Sankranti"
+      ],
+      "answer": 0,
+      "explain": "Kwati is eaten on Gunhu Punhi, the same day as Janai Purnima."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

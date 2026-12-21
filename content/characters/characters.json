@@ -1,0 +1,72 @@
+{
+  "_note": "Original illustrated narrator family for the kiosk. These are fictional composite characters, not portraits of real people, with no likeness of any identifiable individual. Dress follows the researched clothing entities cited in each profile. Rendering: realistic-stylised 2.5D vector bust (src/components/Narrator.tsx), lip-synced from forced-alignment visemes. Their depiction awaits community cultural review, like all content.",
+  "design": {
+    "style": "realistic-stylised 2.5D vector, three-tone shading, warm natural skin tones; dignified, never caricatured or exoticised",
+    "animation": ["breathing (torso and shoulders)", "natural blinks at random 2.5–6 s intervals", "slow head sway and nod on stressed words", "brow lift at sentence starts", "lip sync from aligned viseme keyframes (8 mouth shapes)", "idle gaze shifts"],
+    "visemes": { "X": "rest", "M": "m b p (lips pressed)", "A": "a (open)", "E": "e i y (wide)", "O": "o u w (round)", "F": "f v (teeth on lip)", "L": "l t d n r (tongue)", "S": "other consonants (teeth)" }
+  },
+  "characters": {
+    "grandfather": {
+      "name": { "en": "Aju (Grandfather)", "ne": "हजुरबुबा" },
+      "age": "about 75", "role": "Elder storyteller of a Jyapu family in Patan; narrates history, legends and heritage sites.",
+      "appearance": "Lean face, deep smile lines, short grey moustache, grey hair at the temples, kind eyes.",
+      "dress": "Cream tapālan (long wrap shirt) with a dark waistcoat and black Bhadgaule topi.",
+      "dressSources": ["jyapu-attire-male", "bhadgaule-topi"],
+      "voice": "grandfather"
+    },
+    "grandmother": {
+      "name": { "en": "Aji (Grandmother)", "ne": "हजुरआमा" },
+      "age": "about 70", "role": "Keeper of festivals, food and household rites.",
+      "appearance": "Round, gentle face, grey hair in a low bun tied with red thread, small gold nose stud.",
+      "dress": "Tie-fastened blouse beneath a gā shawl wrapped diagonally across the chest, over a black haku patasi with a red border; coral and silver necklace.",
+      "dressSources": ["jyapu-attire-female", "ga-shawl", "haku-patasi", "newar-jewellery"],
+      "voice": "grandmother"
+    },
+    "musician": {
+      "name": { "en": "Dhime player", "ne": "धिमे बाजा वादक" },
+      "age": "about 40", "role": "Plays dhime and dhā in a Patan music group (guthi); narrates music, instruments and dance.",
+      "appearance": "Strong jaw, short black hair, clean-shaven, lively expression.",
+      "dress": "White tapālan with a dark waistcoat and black topi; drum strap across the chest.",
+      "dressSources": ["jyapu-attire-male", "bhadgaule-topi"],
+      "voice": "musician"
+    },
+    "farmer": {
+      "name": { "en": "Jyapu farmer", "ne": "ज्यापु किसान" },
+      "age": "about 50", "role": "Farms rice and vegetables near Patan; narrates agriculture and Jyapu community life.",
+      "appearance": "Sun-weathered face, short salt-and-pepper hair, practical and warm.",
+      "dress": "Faded indigo-grey tapālan with sleeves rolled, cloth tied at the waist, no cap while working.",
+      "dressSources": ["jyapu-attire-male", "jyapu-agriculture"],
+      "voice": "farmer"
+    },
+    "artisan": {
+      "name": { "en": "Patan artisan", "ne": "पाटनका कालिगढ" },
+      "age": "about 45", "role": "Metal-repoussé and wood craftsman; narrates crafts, architecture and arts.",
+      "appearance": "Focused eyes, reading glasses pushed up on the head, short beard.",
+      "dress": "Work shirt with a canvas apron.",
+      "dressSources": ["patan-metalwork"],
+      "voice": "artisan"
+    },
+    "guide": {
+      "name": { "en": "Museum guide", "ne": "सङ्ग्रहालय मार्गदर्शक" },
+      "age": "about 30", "role": "Kiosk host; introduces topics and the language lab.",
+      "appearance": "Warm, confident, hair tied back.",
+      "dress": "Modern plain kurta with a scarf in haku patasi black and red, a contemporary nod to Newa dress.",
+      "dressSources": ["haku-patasi"],
+      "voice": "guide"
+    },
+    "explorerF": {
+      "name": { "en": "Young explorer (girl)", "ne": "सानी अन्वेषक" },
+      "age": "about 12", "role": "Asks questions in quizzes and the language lab.",
+      "appearance": "Bright eyes, two braids tied with red thread.",
+      "dress": "School cardigan over a kurta.",
+      "dressSources": [], "voice": "explorerF"
+    },
+    "explorerM": {
+      "name": { "en": "Young explorer (boy)", "ne": "सानो अन्वेषक" },
+      "age": "about 12", "role": "Companion explorer in quizzes.",
+      "appearance": "Short tousled hair, curious grin.",
+      "dress": "T-shirt and a backpack strap.",
+      "dressSources": [], "voice": "explorerM"
+    }
+  }
+}

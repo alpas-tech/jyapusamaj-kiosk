@@ -1,0 +1,575 @@
+[
+  {
+    "topic": "Patan Durbar Square",
+    "proposedId": "patan-durbar-square",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-001",
+      "src-arch-058"
+    ]
+  },
+  {
+    "topic": "Krishna Mandir",
+    "proposedId": "krishna-mandir",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-002",
+      "src-arch-003",
+      "src-arch-004"
+    ]
+  },
+  {
+    "topic": "Golden Temple / Hiranya Varna Mahavihar (Kwa Baha)",
+    "proposedId": "golden-temple-hiranya-varna-mahavihar",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-005",
+      "src-arch-006",
+      "src-arch-007"
+    ]
+  },
+  {
+    "topic": "Mahabouddha Temple",
+    "proposedId": "mahabouddha-temple",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-008",
+      "src-arch-009"
+    ]
+  },
+  {
+    "topic": "Kumbheshwar Temple",
+    "proposedId": "kumbheshwar-temple",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-011",
+      "src-arch-012",
+      "src-arch-013"
+    ]
+  },
+  {
+    "topic": "Rato Machhindranath temples (Ta Bahal and Bungamati)",
+    "proposedId": "rato-machhindranath-temple",
+    "category": "heritage-sites",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Entity created as pending-review: Patan Ta Bahal temple details rest on a single low-reliability student report.",
+    "sources": [
+      "src-arch-015",
+      "src-arch-016",
+      "src-arch-017"
+    ]
+  },
+  {
+    "topic": "Bungamati",
+    "proposedId": "bungamati",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-014",
+      "src-arch-016"
+    ]
+  },
+  {
+    "topic": "Karya Binayak temple, Bungamati",
+    "proposedId": "karya-binayak",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "bungamati",
+    "reason": "Single-source detail; folded into Bungamati.",
+    "sources": [
+      "src-arch-014"
+    ]
+  },
+  {
+    "topic": "Khokana",
+    "proposedId": "khokana",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-018",
+      "src-arch-019"
+    ]
+  },
+  {
+    "topic": "Khokana mustard oil pressing",
+    "proposedId": "khokana-mustard-oil",
+    "category": "craftsmanship",
+    "status": "merged",
+    "mergedInto": "khokana",
+    "reason": "No sourced step-by-step process found; folded into Khokana. Step-by-step oil-pressing process needs further research.",
+    "sources": [
+      "src-arch-018",
+      "src-arch-019"
+    ]
+  },
+  {
+    "topic": "Rudrayani temple, Khokana",
+    "proposedId": "rudrayani-temple-khokana",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "khokana",
+    "reason": "Single-source; folded into Khokana.",
+    "sources": [
+      "src-arch-018"
+    ]
+  },
+  {
+    "topic": "Khokana and the Kathmandu–Tarai Fast Track controversy",
+    "proposedId": "khokana-fast-track",
+    "category": "cultural-preservation",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Seen only in search snippets (Cultural Survival); not opened, so not used.",
+    "sources": []
+  },
+  {
+    "topic": "Pimbahal Pokhari",
+    "proposedId": "pimbahal-pokhari",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-053",
+      "src-arch-054",
+      "src-arch-055"
+    ]
+  },
+  {
+    "topic": "Chandeshwari temple, Pimbahal",
+    "proposedId": "chandeshwari-temple-pimbahal",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "pimbahal-pokhari",
+    "reason": null,
+    "sources": [
+      "src-arch-053",
+      "src-arch-054"
+    ]
+  },
+  {
+    "topic": "Manga Hiti",
+    "proposedId": "manga-hiti",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-020",
+      "src-arch-021"
+    ]
+  },
+  {
+    "topic": "Mani Mandapa",
+    "proposedId": "mani-mandapa",
+    "category": "architecture",
+    "status": "merged",
+    "mergedInto": "manga-hiti",
+    "reason": "Covered within Manga Hiti and Pati entities.",
+    "sources": [
+      "src-arch-033"
+    ]
+  },
+  {
+    "topic": "Hiti / dhunge dhara water system",
+    "proposedId": "hiti-water-system",
+    "category": "architecture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-020",
+      "src-arch-021",
+      "src-arch-022"
+    ]
+  },
+  {
+    "topic": "Sundhara (Nuga Hiti), Patan",
+    "proposedId": "sundhara-patan",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "hiti-water-system",
+    "reason": null,
+    "sources": [
+      "src-arch-021"
+    ]
+  },
+  {
+    "topic": "Nagbahal Hiti community restoration",
+    "proposedId": "nagbahal-hiti",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "hiti-water-system",
+    "reason": null,
+    "sources": [
+      "src-arch-021",
+      "src-arch-020"
+    ]
+  },
+  {
+    "topic": "Sundari Chowk and Tusha Hiti",
+    "proposedId": "sundari-chowk",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-023",
+      "src-arch-024",
+      "src-arch-025"
+    ]
+  },
+  {
+    "topic": "Mul Chowk",
+    "proposedId": "mul-chowk",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-028",
+      "src-arch-029",
+      "src-arch-030"
+    ]
+  },
+  {
+    "topic": "Golden Doorway (Mul Chowk)",
+    "proposedId": "golden-doorway-mul-chowk",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "mul-chowk",
+    "reason": null,
+    "sources": [
+      "src-arch-029"
+    ]
+  },
+  {
+    "topic": "Taleju temples of Patan palace",
+    "proposedId": "taleju-temple-patan",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "mul-chowk",
+    "reason": "Dates conflict (1640/1667/1671); covered in Mul Chowk and Patan Durbar Square.",
+    "sources": [
+      "src-arch-030",
+      "src-arch-001"
+    ]
+  },
+  {
+    "topic": "Bhimsen Temple, Patan",
+    "proposedId": "bhimsen-temple-patan",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "patan-durbar-square",
+    "reason": "Only one source opened; covered within Patan Durbar Square.",
+    "sources": [
+      "src-arch-001"
+    ]
+  },
+  {
+    "topic": "Vishwanath Temple, Patan",
+    "proposedId": "vishwanath-temple-patan",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "patan-durbar-square",
+    "reason": "Only one source opened.",
+    "sources": [
+      "src-arch-001"
+    ]
+  },
+  {
+    "topic": "Keshav Narayan Chowk / Patan Museum",
+    "proposedId": "keshav-narayan-chowk-patan-museum",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-025",
+      "src-arch-026",
+      "src-arch-027"
+    ]
+  },
+  {
+    "topic": "Uku Bahal (Rudravarna Mahavihar)",
+    "proposedId": "uku-bahal",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-056",
+      "src-arch-057",
+      "src-arch-037"
+    ]
+  },
+  {
+    "topic": "Nag Bahal",
+    "proposedId": "nag-bahal",
+    "category": "heritage-sites",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned as Patan's second casting centre; no dedicated sources opened.",
+    "sources": [
+      "src-arch-037"
+    ]
+  },
+  {
+    "topic": "Guita Prathamshri Mahavihara",
+    "proposedId": "guita-bahi",
+    "category": "heritage-sites",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only a low-reliability blog source found.",
+    "sources": [
+      "src-arch-010"
+    ]
+  },
+  {
+    "topic": "Newar pagoda architecture",
+    "proposedId": "newar-pagoda-architecture",
+    "category": "architecture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-032",
+      "src-arch-033"
+    ]
+  },
+  {
+    "topic": "Tiki jhya and Newar windows",
+    "proposedId": "tiki-jhya-window",
+    "category": "architecture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-034"
+    ]
+  },
+  {
+    "topic": "Desay Madu Jhya (Kathmandu)",
+    "proposedId": "desay-madu-jhya",
+    "category": "architecture",
+    "status": "out-of-scope",
+    "mergedInto": "tiki-jhya-window",
+    "reason": "Kathmandu monument; mentioned as a regional variation only.",
+    "sources": [
+      "src-arch-034"
+    ]
+  },
+  {
+    "topic": "Baha and bahi monastic courtyards",
+    "proposedId": "bahal-courtyard",
+    "category": "architecture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-007",
+      "src-arch-046"
+    ]
+  },
+  {
+    "topic": "Pati, mandapa and sattal rest houses",
+    "proposedId": "pati-rest-house",
+    "category": "architecture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-033",
+      "src-arch-052"
+    ]
+  },
+  {
+    "topic": "Votive chaityas",
+    "proposedId": "chaitya",
+    "category": "architecture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-045",
+      "src-arch-046"
+    ]
+  },
+  {
+    "topic": "Shikharakuta chaitya type",
+    "proposedId": "shikharakuta-chaitya",
+    "category": "architecture",
+    "status": "merged",
+    "mergedInto": "chaitya",
+    "reason": null,
+    "sources": [
+      "src-arch-045"
+    ]
+  },
+  {
+    "topic": "Ashokan stupas of Patan",
+    "proposedId": "ashoka-stupas-of-patan",
+    "category": "history",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Owned by hist domain; linked from chaitya and pimbahal-pokhari.",
+    "sources": [
+      "src-arch-046"
+    ]
+  },
+  {
+    "topic": "Lost-wax metal casting",
+    "proposedId": "lost-wax-metal-casting",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-035",
+      "src-arch-038",
+      "src-arch-036"
+    ]
+  },
+  {
+    "topic": "Repoussé metalwork",
+    "proposedId": "repousse-metalwork",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-039",
+      "src-arch-040"
+    ]
+  },
+  {
+    "topic": "Fire-gilding",
+    "proposedId": "fire-gilding",
+    "category": "craftsmanship",
+    "status": "merged",
+    "mergedInto": "repousse-metalwork",
+    "reason": null,
+    "sources": [
+      "src-arch-040"
+    ]
+  },
+  {
+    "topic": "Kuber Singh, Patan repoussé master",
+    "proposedId": "kuber-singh",
+    "category": "craftsmanship",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Seen only in a search snippet (asianart.com); not opened.",
+    "sources": []
+  },
+  {
+    "topic": "Newar wood carving",
+    "proposedId": "newar-wood-carving",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-041",
+      "src-arch-042"
+    ]
+  },
+  {
+    "topic": "Stone carving",
+    "proposedId": "stone-carving",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-049",
+      "src-arch-050"
+    ]
+  },
+  {
+    "topic": "Stone Cutters' Row, Lalitpur",
+    "proposedId": "stone-cutters-row",
+    "category": "craftsmanship",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Atlas Obscura page returned 403; not used.",
+    "sources": []
+  },
+  {
+    "topic": "Newar pottery",
+    "proposedId": "newar-pottery",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-047",
+      "src-arch-048"
+    ]
+  },
+  {
+    "topic": "Paubha painting",
+    "proposedId": "paubha-painting",
+    "category": "arts",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-arch-043",
+      "src-arch-044"
+    ]
+  },
+  {
+    "topic": "Araniko",
+    "proposedId": "araniko",
+    "category": "history",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned in pagoda and casting entities; dedicated research not done.",
+    "sources": [
+      "src-arch-051"
+    ]
+  },
+  {
+    "topic": "Harati temple",
+    "proposedId": "harati-temple",
+    "category": "heritage-sites",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Only noted as a shrine in the Kumbheshwar complex; no dedicated sources researched.",
+    "sources": [
+      "src-arch-012"
+    ]
+  },
+  {
+    "topic": "Yetakha Baha torana (Kathmandu)",
+    "proposedId": "yetakha-baha-torana",
+    "category": "arts",
+    "status": "merged",
+    "mergedInto": "newar-wood-carving",
+    "reason": "Kathmandu object used as dated evidence for woodcarving.",
+    "sources": [
+      "src-arch-041"
+    ]
+  }
+]

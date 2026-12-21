@@ -1,0 +1,18 @@
+{
+ "id": "story-nasa-dyah-4",
+ "hash": "9b94d0e506a7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7638,
+ "text": "For Jyapu farmers who keep this tradition alive, the beat of the dhime drum is the voice of Nasa Dyah himself.",
+ "seconds": 7.375,
+ "charsPerSec": 14.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

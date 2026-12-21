@@ -1,0 +1,17 @@
+{
+ "id": "topic-ranjana-script",
+ "hash": "3032a92d8122",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7668,
+ "text": "रञ्जना लिपि। रञ्जना लिपि छगु लिपि खः। थ्व लिपि नेपाल भाषा, संस्कृत व बौद्ध ग्रन्थ च्वेत अप्व याना छ्येलि।",
+ "seconds": 9.248,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

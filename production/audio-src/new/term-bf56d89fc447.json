@@ -1,0 +1,17 @@
+{
+ "id": "term-bf56d89fc447",
+ "hash": "618a837a850b",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7792,
+ "text": "गा",
+ "seconds": 0.8,
+ "charsPerSec": 2.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

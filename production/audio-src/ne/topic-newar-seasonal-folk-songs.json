@@ -1,0 +1,17 @@
+{
+ "id": "topic-newar-seasonal-folk-songs",
+ "hash": "35f97e807f67",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7033,
+ "text": "नेवार ऋतुगीत र लोकगीत। नेवार लोकगीतहरू ऋतु र खेतीको वर्षसँगै चल्छन्, धान रोपाइँका गीतदेखि भक्तिमय दाफा भजन, सितला माजु जस्ता विलाप गीत र सबैको प्यारो लोकगाथा राजमतिसम्म। धेरैजसो गीत ज्यापु किसान समूहले गाउँछन्।",
+ "seconds": 15.76,
+ "charsPerSec": 13.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

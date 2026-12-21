@@ -1,0 +1,3652 @@
+{
+  "count": 327,
+  "summary": {
+    "corroborated": 197,
+    "single-source": 80,
+    "conflicting": 50
+  },
+  "checks": [
+    {
+      "entityId": "patan-durbar-square",
+      "claim": "Inscribed by UNESCO in 1979 as part of the Kathmandu Valley WHS",
+      "sources": [
+        "src-arch-001",
+        "src-arch-058"
+      ],
+      "result": "corroborated",
+      "note": "UNESCO site page returned 403; relied on two encyclopedia entries.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "krishna-mandir",
+      "claim": "Completed in 1637 by Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-002",
+        "src-arch-003",
+        "src-arch-004",
+        "src-arch-001"
+      ],
+      "result": "conflicting",
+      "note": "Three sources give 1637; Wikipedia Patan Durbar Square article gives 1667. Majority date used.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "krishna-mandir",
+      "claim": "Topped by 21 golden pinnacles",
+      "sources": [
+        "src-arch-001",
+        "src-arch-004"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "krishna-mandir",
+      "claim": "KVPT restoration took 18 months and cost Rs 5.7 million; reopened 2018",
+      "sources": [
+        "src-arch-003",
+        "src-arch-004"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "claim": "Founding date and founder",
+      "sources": [
+        "src-arch-005",
+        "src-arch-006",
+        "src-arch-007"
+      ],
+      "result": "conflicting",
+      "note": "Rubin: mid-11th c. Bhaskara Deva; KP/Wikipedia: 12th c. Bhaskar Varman; Wikipedia infobox: 1409.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "claim": "Rat-chasing-cat founding legend; rats still fed",
+      "sources": [
+        "src-arch-005",
+        "src-arch-006",
+        "src-arch-007"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "mahabouddha-temple",
+      "claim": "Modelled on the Mahabodhi temple, Bodh Gaya, by Abhayaraja and descendants",
+      "sources": [
+        "src-arch-008",
+        "src-arch-009",
+        "src-arch-010"
+      ],
+      "result": "corroborated",
+      "note": "Construction dates vary (1564–1610, 1585, early 17th c.).",
+      "domain": "arch"
+    },
+    {
+      "entityId": "mahabouddha-temple",
+      "claim": "Destroyed in the 1934 earthquake and rebuilt",
+      "sources": [
+        "src-arch-008",
+        "src-arch-009"
+      ],
+      "result": "corroborated",
+      "note": "Tricycle gives the quake year as 1933.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "kumbheshwar-temple",
+      "claim": "Built c. 1392 by Jayasthiti Malla; one of two free-standing five-storey temples",
+      "sources": [
+        "src-arch-011",
+        "src-arch-012",
+        "src-arch-013"
+      ],
+      "result": "corroborated",
+      "note": "Complex article adds that Srinivasa Malla added three storeys.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "sundari-chowk",
+      "claim": "Tusha Hiti commissioned by Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-023",
+        "src-arch-024",
+        "src-arch-025"
+      ],
+      "result": "corroborated",
+      "note": "Year conflicts: 1647 (KVPT) vs 1642 (Nepali Times).",
+      "domain": "arch"
+    },
+    {
+      "entityId": "sundari-chowk",
+      "claim": "72 carved stone sculptures line the stepwell",
+      "sources": [
+        "src-arch-023"
+      ],
+      "result": "single-source",
+      "note": "Nepali Times says \"more than 50\"; consistent but less precise.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "mul-chowk",
+      "claim": "Established by Srinivasa Malla in 1666",
+      "sources": [
+        "src-arch-028"
+      ],
+      "result": "single-source",
+      "note": "Patan Museum material reportedly says the same (seen in search), Lonely Planet gives a 1662 fire and rebuild three years later.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "claim": "Present form 1734; museum opened 1997",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "claim": "Austrian–Nepalese restoration began 1982",
+      "sources": [
+        "src-arch-026"
+      ],
+      "result": "single-source",
+      "note": "Official museum site.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "uku-bahal",
+      "claim": "Founded by Licchavi king Shivadeva",
+      "sources": [
+        "src-arch-056",
+        "src-arch-057"
+      ],
+      "result": "corroborated",
+      "note": "Himalayan Times calls it \"alleged\"; presented as tradition.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "uku-bahal",
+      "claim": "Uku Bahal is one of Patan's two Buddhist casting centres",
+      "sources": [
+        "src-arch-037",
+        "src-arch-056"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "pimbahal-pokhari",
+      "claim": "Chandeshwari temple built 1663",
+      "sources": [
+        "src-arch-053"
+      ],
+      "result": "single-source",
+      "note": "DANAM confirms a medieval three-storey pagoda but gives no year.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "pimbahal-pokhari",
+      "claim": "Lakhe legend of the pond's creation",
+      "sources": [
+        "src-arch-053",
+        "src-arch-054",
+        "src-arch-055"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "manga-hiti",
+      "claim": "Built 570 CE; oldest working hiti on record",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "hiti-water-system",
+      "claim": "Hiti components: rajkulo, ponds, filters, makara spouts",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021",
+        "src-arch-022"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "rato-machhindranath-temple",
+      "claim": "Patan Ta Bahal temple built 1408, three roofs, four doors",
+      "sources": [
+        "src-arch-017"
+      ],
+      "result": "single-source",
+      "note": "Low-reliability student report; travel sources (unopened snippets) gave 1673. Entity pending review.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "rato-machhindranath-temple",
+      "claim": "Bungamati temple is a 16th-century shikhara nearly destroyed in 2015",
+      "sources": [
+        "src-arch-015",
+        "src-arch-016"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "bungamati",
+      "claim": "Karya Binayak built NS 781 / 1661 CE",
+      "sources": [
+        "src-arch-014"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "khokana",
+      "claim": "Nominated for UNESCO WHS in 1996 as vernacular village and mustard-oil heritage",
+      "sources": [
+        "src-arch-019",
+        "src-arch-018"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia cites a 2009 tentative-list document.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "newar-pagoda-architecture",
+      "claim": "Brick-timber construction with carved struts supporting roof overhang; clay-bedded tiles",
+      "sources": [
+        "src-arch-032",
+        "src-arch-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "tiki-jhya-window",
+      "claim": "Tikijhya is the lattice window usually on the second floor; sanjhya on third",
+      "sources": [
+        "src-arch-034"
+      ],
+      "result": "single-source",
+      "note": "Wikipedia summarising Lehrman/Slusser; other web sources (snippets) agree.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "bahal-courtyard",
+      "claim": "Three mandatory baha elements: chaitya, kvahpah dyah, agam",
+      "sources": [
+        "src-arch-007"
+      ],
+      "result": "single-source",
+      "note": "Rubin Museum essay.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "pati-rest-house",
+      "claim": "Licchavi inscriptions mention dharmashalas; no Licchavi building survives",
+      "sources": [
+        "src-arch-033",
+        "src-arch-052"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "chaitya",
+      "claim": "More than 500 chaityas within Patan's four stupas, 105 Licchavi",
+      "sources": [
+        "src-arch-046"
+      ],
+      "result": "single-source",
+      "note": "Patan Museum text based on Gutschow.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "lost-wax-metal-casting",
+      "claim": "Stages: wax model, clay with cow dung, wax removal, pour, break, finish, gild",
+      "sources": [
+        "src-arch-035",
+        "src-arch-038",
+        "src-arch-036"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "repousse-metalwork",
+      "claim": "Newari term thojya; sheet beaten from both sides on jhau backing",
+      "sources": [
+        "src-arch-039"
+      ],
+      "result": "single-source",
+      "note": "Patan Museum demonstration text.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "newar-wood-carving",
+      "claim": "Oldest known wooden torana radiocarbon-dated 900–1030 CE",
+      "sources": [
+        "src-arch-041"
+      ],
+      "result": "single-source",
+      "note": "Rubin Museum study.",
+      "domain": "arch"
+    },
+    {
+      "entityId": "stone-carving",
+      "claim": "Licchavi period the earliest great age of Nepalese art incl. stone sculpture",
+      "sources": [
+        "src-arch-049",
+        "src-arch-051"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "newar-pottery",
+      "claim": "Prajapati hereditary craft; foot-kneading, heavy wheel, straw firing",
+      "sources": [
+        "src-arch-047",
+        "src-arch-048"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "paubha-painting",
+      "claim": "Eyes painted last (mikha chayekegu); Chitrakar painters",
+      "sources": [
+        "src-arch-043"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "paubha-painting",
+      "claim": "Paubha depicts both Hindu and Buddhist deities; thangka derived from it",
+      "sources": [
+        "src-arch-043",
+        "src-arch-044"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "arch"
+    },
+    {
+      "entityId": "haku-patasi",
+      "claim": "Haku patasi is a black sari with a red border associated with Jyapu women",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002",
+        "src-cloth-003"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "haku-patasi",
+      "claim": "It is worn without a petticoat and higher than an ordinary sari, allowing work movement",
+      "sources": [
+        "src-cloth-002",
+        "src-cloth-003"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "haku-patasi",
+      "claim": "Black dye made by boiling kafal bark in a copper phosi",
+      "sources": [
+        "src-cloth-003"
+      ],
+      "result": "single-source",
+      "note": "Global InCH only.",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "jyapu-attire-female",
+      "claim": "Ensemble includes misālan blouse and gā shawl",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "jyapu-attire-female",
+      "claim": "Jani/patuka white waist cloth and sachika red hair thread",
+      "sources": [
+        "src-cloth-002"
+      ],
+      "result": "single-source",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "jyapu-attire-male",
+      "claim": "Men's dress is tapālan long shirt with suruwā trousers",
+      "sources": [
+        "src-cloth-001"
+      ],
+      "result": "single-source",
+      "note": "Wikipedia, partly self-published citation; consistent with search snippets from other pages.",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "jyapu-attire-male",
+      "claim": "Kathmandu Jyapus wear red, yellow and green caps at Ghode Jatra",
+      "sources": [
+        "src-cloth-014"
+      ],
+      "result": "single-source",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "bhadgaule-topi",
+      "claim": "Black cap named after Bhadgaon (Bhaktapur), worn especially by Newa men",
+      "sources": [
+        "src-cloth-015",
+        "src-cloth-016",
+        "src-cloth-017"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "bhadgaule-topi",
+      "claim": "Compulsory for entering government offices in the Panchayat era",
+      "sources": [
+        "src-cloth-015",
+        "src-cloth-016"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "ga-shawl",
+      "claim": "Gā is wrapped diagonally across the chest with one arm outside",
+      "sources": [
+        "src-cloth-002",
+        "src-cloth-001"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia says wrapped around upper body; Onlinekhabar gives diagonal detail.",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-jewellery",
+      "claim": "Lunswan is a gold head ornament worn by brides",
+      "sources": [
+        "src-cloth-004",
+        "src-cloth-002",
+        "src-cloth-007"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-jewellery",
+      "claim": "Tuki studs are worn on the ear helix by older women",
+      "sources": [
+        "src-cloth-008",
+        "src-cloth-007",
+        "src-cloth-004"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-jewellery",
+      "claim": "Traditional jewellers were Bajracharya vs Shakya/Sunar",
+      "sources": [
+        "src-cloth-008",
+        "src-cloth-005"
+      ],
+      "result": "conflicting",
+      "note": "Logged as variation; both shown.",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "tayo-necklace",
+      "claim": "Tayo worn by Kumari, Ihi girls, brides",
+      "sources": [
+        "src-cloth-006",
+        "src-cloth-004",
+        "src-cloth-012"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "kalli-anklets",
+      "claim": "Kalli are chunky silver anklets essential because patasi is knee-length",
+      "sources": [
+        "src-cloth-002",
+        "src-cloth-004",
+        "src-cloth-007"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "kalli-anklets",
+      "claim": "Tutibaggi put on bride by father-in-law",
+      "sources": [
+        "src-cloth-004"
+      ],
+      "result": "single-source",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "ihi-attire",
+      "claim": "Girls at Ihi are dressed as brides in red/gold with jewellery",
+      "sources": [
+        "src-cloth-010",
+        "src-cloth-001"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "ihi-attire",
+      "claim": "Jyapu ihi parsi is black, yellow and red with a red stripe",
+      "sources": [
+        "src-cloth-009"
+      ],
+      "result": "single-source",
+      "note": "Academic (Kathmandu Jyapu).",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "janku-attire",
+      "claim": "First old-age Janku at 77 years 7 months 7 days",
+      "sources": [
+        "src-cloth-011",
+        "src-cloth-006"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "janku-attire",
+      "claim": "Widows regain red clothing and gold at Bura Janko",
+      "sources": [
+        "src-cloth-010"
+      ],
+      "result": "single-source",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "kumari-attire",
+      "claim": "Kumari wears only red, with painted third eye",
+      "sources": [
+        "src-cloth-013",
+        "src-cloth-012"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "kumari-attire",
+      "claim": "Patan Kumari chosen from Hakha Bahal lineage",
+      "sources": [
+        "src-cloth-013"
+      ],
+      "result": "single-source",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-bridal-attire",
+      "claim": "Bride wears red and gold brocade sari and gold jewellery",
+      "sources": [
+        "src-cloth-010",
+        "src-cloth-004"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-handloom-weaving",
+      "claim": "Weaving was a major household industry; Jyapu weave patasi on hand looms",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002",
+        "src-cloth-003"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-handloom-weaving",
+      "claim": "Chhipa dyers now known as Ranjitkar",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-003"
+      ],
+      "result": "corroborated",
+      "note": "Global InCH names Ranjitkars as dyers.",
+      "domain": "cloth"
+    },
+    {
+      "entityId": "rato-machhindranath-jatra",
+      "claim": "The chariot is built without metal nails from wood, rope and rattan",
+      "sources": [
+        "src-fest-003",
+        "src-fest-006"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "rato-machhindranath-jatra",
+      "claim": "Chariot height",
+      "sources": [
+        "src-fest-001",
+        "src-fest-003",
+        "src-fest-004",
+        "src-fest-006"
+      ],
+      "result": "conflicting",
+      "note": "60 ft (Wikipedia, Gnawali), 65 ft (Nepali Times), ~20 m (Kathmandu Post); press photo captions also give 48 ft. Text states a range.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "rato-machhindranath-jatra",
+      "claim": "Jyapu Samaj provides chariot pullers; Barahi build; Yawal bind rattan",
+      "sources": [
+        "src-fest-006",
+        "src-fest-003"
+      ],
+      "result": "corroborated",
+      "note": "Barahi/Yewal roles in both; Jyapu Samaj pulling role from Gnawali only. A Republica search snippet claimed chariot building is a Jyapu responsibility; not opened (site refused) and not used.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "rato-machhindranath-jatra",
+      "claim": "Start date of festival",
+      "sources": [
+        "src-fest-001"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia body: 4th day of bright fortnight of Bachhala; infobox: Baishakh Shukla Pratipada. Both noted.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "rato-machhindranath-jatra",
+      "claim": "Yakah Misaya Bhujya stretch pulled by women",
+      "sources": [
+        "src-fest-006",
+        "src-fest-007",
+        "src-fest-001"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia says only men pull between Iti and Thati in Yakah Misaya Bhujya; Gnawali and Kathmandu Post describe it as the women-only pulling day. Entity follows the two press/academic sources.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "bhoto-jatra",
+      "claim": "Jewelled black vest displayed at Jawalakhel before head of state",
+      "sources": [
+        "src-fest-002",
+        "src-fest-008",
+        "src-fest-006"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "bhoto-jatra",
+      "claim": "Festival began about 1,600 years ago",
+      "sources": [
+        "src-fest-008"
+      ],
+      "result": "single-source",
+      "note": "Presented as belief reported by Kathmandu Post.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "mataya",
+      "claim": "Held the day after Gai Jatra and visits Patan's Buddhist shrines",
+      "sources": [
+        "src-fest-015",
+        "src-fest-016",
+        "src-fest-017"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "mataya",
+      "claim": "Ten localities rotate organisation",
+      "sources": [
+        "src-fest-015",
+        "src-fest-016"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "gai-jatra-saparu",
+      "claim": "Pratap Malla origin",
+      "sources": [
+        "src-fest-012",
+        "src-fest-013"
+      ],
+      "result": "conflicting",
+      "note": "Both sources say historians doubt it; earlier origin suggested.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "gai-jatra-saparu",
+      "claim": "Timing",
+      "sources": [
+        "src-fest-012",
+        "src-fest-014",
+        "src-fest-013"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia and ISTB: day after the full moon (start of dark fortnight); Kathmandu Post article says \"first day of the waxing moon of Gunla\". Entity uses day after full moon.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "krishna-janmashtami-patan",
+      "claim": "Krishna Mandir built 1637 by Siddhi Narasimha Malla",
+      "sources": [
+        "src-fest-024",
+        "src-fest-025",
+        "src-fest-023"
+      ],
+      "result": "conflicting",
+      "note": "1637 in two sources; Tribune/ANI gives 1667.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "krishna-janmashtami-patan",
+      "claim": "Women fast and keep night vigil",
+      "sources": [
+        "src-fest-022",
+        "src-fest-023"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "samyak-mahadan",
+      "claim": "Held every five years at Nag Bahal; first in NS 135 (1015 CE)",
+      "sources": [
+        "src-fest-019",
+        "src-fest-020"
+      ],
+      "result": "corroborated",
+      "note": "A Himalayan Times caption (not opened) reportedly says four years; not used.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "yenya-indra-jatra",
+      "claim": "Eight-day festival opened by raising Yosin pole",
+      "sources": [
+        "src-fest-009",
+        "src-fest-010",
+        "src-fest-011"
+      ],
+      "result": "corroborated",
+      "note": "Pole source: forest near Nala (Wikipedia) vs Suryabinayak (Kathmandu Post); both mentioned.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "yenya-indra-jatra",
+      "claim": "Kumari Jatra started 1756",
+      "sources": [
+        "src-fest-009"
+      ],
+      "result": "single-source",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "mohani-dashain",
+      "claim": "Asta Matrika dance performed in Patan during Mohani",
+      "sources": [
+        "src-fest-026",
+        "src-fest-027"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "mohani-dashain",
+      "claim": "Etymology of Mohani",
+      "sources": [
+        "src-fest-026",
+        "src-fest-027"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia: from mahani < Mahanavami; Annapurna Express: from the black mohani tika. Both stated.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "swanti-tihar",
+      "claim": "Number of days",
+      "sources": [
+        "src-fest-028",
+        "src-fest-030"
+      ],
+      "result": "conflicting",
+      "note": "Five days (Wikipedia) vs three days in many Newa households (Kathmandu Post).",
+      "domain": "fest"
+    },
+    {
+      "entityId": "mha-puja",
+      "claim": "Mha Puja is the first day of Nepal Sambat",
+      "sources": [
+        "src-fest-029",
+        "src-fest-030",
+        "src-fest-032"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "nepal-sambat-new-year",
+      "claim": "Era began 879/880 CE; Sakhwa credited",
+      "sources": [
+        "src-fest-031",
+        "src-fest-032"
+      ],
+      "result": "corroborated",
+      "note": "879 (Wikipedia) vs 880 (Kathmandu Post); both noted as 879/880.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "sithi-nakha",
+      "claim": "Held on Jestha Shukla Shashthi with water-source cleaning",
+      "sources": [
+        "src-fest-033",
+        "src-fest-034"
+      ],
+      "result": "corroborated",
+      "note": "Spotlight also mentions Ashadh for Kumar Shashthi in Hindu calendar; not used.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "sithi-nakha",
+      "claim": "Licchavi-era origin",
+      "sources": [
+        "src-fest-034"
+      ],
+      "result": "single-source",
+      "note": "Attributed in text.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "yomari-punhi",
+      "claim": "Full moon of Thinla marking end of rice harvest; offered to Annapurna",
+      "sources": [
+        "src-fest-035",
+        "src-fest-036"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "gunla",
+      "claim": "Gunla is tenth month of Nepal Sambat, holy Buddhist month",
+      "sources": [
+        "src-fest-017",
+        "src-fest-018",
+        "src-fest-031"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "pahan-charhe",
+      "claim": "Begins on 14th day of dark fortnight; Ajima palanquins meet at Asan",
+      "sources": [
+        "src-fest-037",
+        "src-fest-038"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "pahan-charhe",
+      "claim": "Lalitpur single-horse race",
+      "sources": [
+        "src-fest-037",
+        "src-fest-040"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia: at Bal Kumari; Onlinekhabar: one-eyed horse in Lalitpur.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "ghode-jatra",
+      "claim": "Nepal Army horse displays at Tundikhel; Gurumapa legend",
+      "sources": [
+        "src-fest-039",
+        "src-fest-040"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia gives generic demon story; Onlinekhabar names Gurumapa.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "bisket-jatra",
+      "claim": "Solar new-year festival with Thane/Kwane chariot tug-of-war",
+      "sources": [
+        "src-fest-041",
+        "src-fest-042"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "buddha-jayanti",
+      "claim": "Commemorates birth, enlightenment and death on Vaisakha full moon",
+      "sources": [
+        "src-fest-043"
+      ],
+      "result": "single-source",
+      "note": "Newar name from Wikipedia list only.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "claim": "Pond linked to Gosainkunda; bathing equals Gosainkunda",
+      "sources": [
+        "src-fest-044",
+        "src-fest-045",
+        "src-fest-046"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "claim": "Golden snake linga placed in water basin for the day",
+      "sources": [
+        "src-fest-044"
+      ],
+      "result": "single-source",
+      "note": "Academic fieldwork (ISTB).",
+      "domain": "fest"
+    },
+    {
+      "entityId": "gathamuga-charhe",
+      "claim": "Held on Shrawan Krishna Chaturdashi; effigy burned",
+      "sources": [
+        "src-fest-047",
+        "src-fest-048"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "pancha-dan",
+      "claim": "Gunla almsgiving to Vajracharya and Shakya",
+      "sources": [
+        "src-fest-021",
+        "src-fest-017"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "fest"
+    },
+    {
+      "entityId": "seto-machhindranath-jatra",
+      "claim": "Three-day chariot festival in Kathmandu in Chaula",
+      "sources": [
+        "src-fest-049"
+      ],
+      "result": "single-source",
+      "note": "Wikipedia infobox gives Chaitra Shukla Ashtami; body gives Chaula 8–10; both roughly March–April.",
+      "domain": "fest"
+    },
+    {
+      "entityId": "samay-baji",
+      "claim": "Samay baji is built on beaten rice with black soybeans and ginger.",
+      "sources": [
+        "src-food-002",
+        "src-food-005",
+        "src-food-024",
+        "src-food-017"
+      ],
+      "result": "corroborated",
+      "note": "Consistent across news, encyclopedia and academic sources.",
+      "domain": "food"
+    },
+    {
+      "entityId": "samay-baji",
+      "claim": "Core items are linked to the five Buddhas.",
+      "sources": [
+        "src-food-002"
+      ],
+      "result": "single-source",
+      "note": "Presented as attributed to the Kathmandu Post; a five-elements reading appears in the same article.",
+      "domain": "food"
+    },
+    {
+      "entityId": "samay-baji",
+      "claim": "Large samay displays are offered and shared during Indra Jatra.",
+      "sources": [
+        "src-food-002",
+        "src-food-017",
+        "src-food-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "bara-wo",
+      "claim": "Wo is the special food of Sithi Nakha.",
+      "sources": [
+        "src-food-017",
+        "src-food-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "bara-wo",
+      "claim": "Wo and bara are the same dish.",
+      "sources": [
+        "src-food-033",
+        "src-food-008",
+        "src-food-001"
+      ],
+      "result": "conflicting",
+      "note": "Onlinekhabar says they differ (bara doughnut-shaped); others use the names interchangeably. Both views presented.",
+      "domain": "food"
+    },
+    {
+      "entityId": "chatamari",
+      "claim": "Chatamari is a rice-flour crepe eaten at festivals.",
+      "sources": [
+        "src-food-022",
+        "src-food-008",
+        "src-food-017"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "yomari",
+      "claim": "Yomari is made on Yomari Punhi, the Thinla full moon, to give thanks for the rice harvest.",
+      "sources": [
+        "src-food-003",
+        "src-food-006",
+        "src-food-017",
+        "src-food-032"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "yomari",
+      "claim": "Children receive yomari garlands on even-numbered birthdays up to 12.",
+      "sources": [
+        "src-food-003",
+        "src-food-006",
+        "src-food-017"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "yomari",
+      "claim": "Yomari dates to the reign of Amshuverma (6th century).",
+      "sources": [
+        "src-food-003",
+        "src-food-006"
+      ],
+      "result": "single-source",
+      "note": "Both trace back to the Bhasa Vamsavali chronicle; labelled as a chronicle claim.",
+      "domain": "food"
+    },
+    {
+      "entityId": "yomari",
+      "claim": "Legend: a Panauti couple first made yomari and was blessed by Kubera.",
+      "sources": [
+        "src-food-003",
+        "src-food-006",
+        "src-food-032"
+      ],
+      "result": "corroborated",
+      "note": "Presented as legend.",
+      "domain": "food"
+    },
+    {
+      "entityId": "kwati",
+      "claim": "Kwati is eaten on Gunhu Punhi, coinciding with Janai Purnima.",
+      "sources": [
+        "src-food-004",
+        "src-food-025",
+        "src-food-017",
+        "src-food-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "kwati",
+      "claim": "Kwati must contain nine beans.",
+      "sources": [
+        "src-food-004",
+        "src-food-025",
+        "src-food-017"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia and Joshi list nine legumes; Kathmandu Post elders say there was never a fixed number. Presented as disputed.",
+      "domain": "food"
+    },
+    {
+      "entityId": "kwati",
+      "claim": "In Lalitpur District lalichha (Allium wallichii) is added.",
+      "sources": [
+        "src-food-017"
+      ],
+      "result": "single-source",
+      "note": "Academic source; attributed in text.",
+      "domain": "food"
+    },
+    {
+      "entityId": "choila",
+      "claim": "Haku chhoyala is buffalo meat charred over straw then spiced.",
+      "sources": [
+        "src-food-007",
+        "src-food-016",
+        "src-food-008"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "aila",
+      "claim": "Aila is distilled from fermented rice/millet and offered to deities.",
+      "sources": [
+        "src-food-011",
+        "src-food-010",
+        "src-food-035"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "thwon",
+      "claim": "Thwon is a Newar rice beer essential at rituals and festivals.",
+      "sources": [
+        "src-food-013",
+        "src-food-031",
+        "src-food-012"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "lakhamari",
+      "claim": "Lakhamari is sent by the groom's family with the wedding invitation / is the marriage sweet.",
+      "sources": [
+        "src-food-015",
+        "src-food-017"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "lakhamari",
+      "claim": "Main flour used in lakhamari.",
+      "sources": [
+        "src-food-015",
+        "src-food-017"
+      ],
+      "result": "conflicting",
+      "note": "Gram flour (Wikipedia) vs wheat flour (Joshi); rice flour and black lentil also reported in search results.",
+      "domain": "food"
+    },
+    {
+      "entityId": "sapu-mhicha",
+      "claim": "Sapu mhicha is leaf tripe stuffed with bone marrow, tied, boiled and fried.",
+      "sources": [
+        "src-food-028",
+        "src-food-008",
+        "src-food-021"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "juju-dhau",
+      "claim": "Juju Dhau is a Bhaktapur speciality set in clay pots.",
+      "sources": [
+        "src-food-014",
+        "src-food-034",
+        "src-food-037",
+        "src-food-008"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "juju-dhau",
+      "claim": "Juju Dhau originated in the 13th century.",
+      "sources": [
+        "src-food-014"
+      ],
+      "result": "single-source",
+      "note": "Other sources say no written history exists; kept as reported claim.",
+      "domain": "food"
+    },
+    {
+      "entityId": "newari-bhoj",
+      "claim": "Guests sit by seniority, eldest served first; feast begins with beaten rice and ends with fruit slices.",
+      "sources": [
+        "src-food-012",
+        "src-food-038",
+        "src-food-009"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "lapte-leaf-plate",
+      "claim": "Lapte are stitched sal-leaf plates.",
+      "sources": [
+        "src-food-009",
+        "src-food-036"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "beaten-rice-baji",
+      "claim": "Baji is essential in Newar rituals from birth to death.",
+      "sources": [
+        "src-food-029",
+        "src-food-030"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "beaten-rice-baji",
+      "claim": "Gopal Raj Vamshavali mentions beaten rice at Jayasthiti Malla's canal feast.",
+      "sources": [
+        "src-food-029"
+      ],
+      "result": "single-source",
+      "note": "Second-hand via interview; attributed in text.",
+      "domain": "food"
+    },
+    {
+      "entityId": "takha",
+      "claim": "Takha is jellied buffalo broth eaten in winter; sanyakhuna is its spicy fish version.",
+      "sources": [
+        "src-food-018",
+        "src-food-001",
+        "src-food-019",
+        "src-food-020"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "swan-puka",
+      "claim": "Swan puka is lung filled with batter, boiled, sliced and fried.",
+      "sources": [
+        "src-food-023",
+        "src-food-001",
+        "src-food-019"
+      ],
+      "result": "corroborated",
+      "note": "Animal (goat vs buffalo) conflicts; noted.",
+      "domain": "food"
+    },
+    {
+      "entityId": "gwaramari",
+      "claim": "Gwaramari is a fried round bread eaten in the morning in Patan.",
+      "sources": [
+        "src-food-020",
+        "src-food-027"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "kachila",
+      "claim": "Kachila is raw minced buffalo meat with spices and fenugreek oil.",
+      "sources": [
+        "src-food-026",
+        "src-food-008",
+        "src-food-021"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "alu-tama",
+      "claim": "Potato and bamboo shoot curry (chho) is part of samay baji / feasts.",
+      "sources": [
+        "src-food-005",
+        "src-food-001",
+        "src-food-038"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "ghya-chaku",
+      "claim": "Ghee and chaku are eaten on the first day of Magh (Ghya Chaku Sanhu).",
+      "sources": [
+        "src-food-003",
+        "src-food-017",
+        "src-food-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "dhau-baji",
+      "claim": "Curd with beaten rice is eaten on Asar 15 paddy day.",
+      "sources": [
+        "src-food-014",
+        "src-food-029"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "paun-kwa",
+      "claim": "Paun kwa is a hog-plum sour soup served at feasts.",
+      "sources": [
+        "src-food-017",
+        "src-food-001",
+        "src-food-005",
+        "src-food-038"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "food"
+    },
+    {
+      "entityId": "araniko",
+      "claim": "Araniko designed/supervised the White Stupa in Beijing for Kublai Khan",
+      "sources": [
+        "src-gapa-001",
+        "src-gapa-002",
+        "src-gapa-003"
+      ],
+      "result": "corroborated",
+      "note": "All three agree",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "araniko",
+      "claim": "Araniko travelled with 80 Nepali artists in 1260",
+      "sources": [
+        "src-gapa-002",
+        "src-gapa-003",
+        "src-gapa-001"
+      ],
+      "result": "conflicting",
+      "note": "Nepali Times and Wikipedia say 80 in 1260; Rubin Museum says invited in 1261 with 24 other Himalayan artisans",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "araniko",
+      "claim": "White Stupa construction dates",
+      "sources": [
+        "src-gapa-001",
+        "src-gapa-003"
+      ],
+      "result": "conflicting",
+      "note": "Rubin: supervised 1270–1279, consecrated 1279; Wikipedia: built 1279–1288",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "araniko",
+      "claim": "Araniko died in 1306",
+      "sources": [
+        "src-gapa-001",
+        "src-gapa-002",
+        "src-gapa-003"
+      ],
+      "result": "corroborated",
+      "note": "Birth year differs: 1244 (Rubin, Nepali Times implied) vs 1245 (Wikipedia)",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mask-making",
+      "claim": "Masks are normally made by Chitrakar painters",
+      "sources": [
+        "src-gapa-034",
+        "src-gapa-035",
+        "src-gapa-036"
+      ],
+      "result": "corroborated",
+      "note": "Toffin; Purna Chitrakar profiles",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mask-making",
+      "claim": "Newars regard the mask as the god itself and consecrate it",
+      "sources": [
+        "src-gapa-033",
+        "src-gapa-034"
+      ],
+      "result": "corroborated",
+      "note": "Alsop and Toffin",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mask-making",
+      "claim": "Metal masks are common in Patan, rare in Bhaktapur",
+      "sources": [
+        "src-gapa-034",
+        "src-gapa-033"
+      ],
+      "result": "corroborated",
+      "note": "Toffin states it directly; Alsop documents repoussé metal masks",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mural-painting",
+      "claim": "Patan palace murals date to the 17th–18th centuries and were whitewashed",
+      "sources": [
+        "src-gapa-037"
+      ],
+      "result": "single-source",
+      "note": "Nepali Times only",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mural-painting",
+      "claim": "A hidden mural was found at Hanuman Dhoka during post-2015 restoration",
+      "sources": [
+        "src-gapa-037",
+        "src-gapa-038"
+      ],
+      "result": "corroborated",
+      "note": "Nepali Times and Madan Chitrakar",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "thecho-village",
+      "claim": "Thecho is a Jyapu/Malakar settlement",
+      "sources": [
+        "src-gapa-021",
+        "src-gapa-025"
+      ],
+      "result": "corroborated",
+      "note": "Toffin (KP) and a local blog; KP 2024 and 2026 articles show Maharjan and Mali residents",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "thecho-village",
+      "claim": "Date of the Balkumari temple",
+      "sources": [
+        "src-gapa-020",
+        "src-gapa-019"
+      ],
+      "result": "conflicting",
+      "note": "KP: NS 790 (c. 1670 CE); Wikipedia: 1793 CE",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "thecho-village",
+      "claim": "The twelve-year Navadurga jatra has 28 celebrations",
+      "sources": [
+        "src-gapa-022",
+        "src-gapa-023"
+      ],
+      "result": "corroborated",
+      "note": "KP calls it year-long; Onlinekhabar says about eight months",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "harisiddhi",
+      "claim": "Jala Pyakhan is performed by 29 hereditary Jyapu priest-performers",
+      "sources": [
+        "src-gapa-027"
+      ],
+      "result": "single-source",
+      "note": "Iltis; Onlinekhabar confirms Maharjan/Jyapu majority",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "harisiddhi",
+      "claim": "Harisiddhi temple is four-tiered/four-storey",
+      "sources": [
+        "src-gapa-027",
+        "src-gapa-026"
+      ],
+      "result": "corroborated",
+      "note": "Iltis: one of two four-tiered pagodas in Nepal",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "harisiddhi",
+      "claim": "Number and dates of annual performances",
+      "sources": [
+        "src-gapa-027",
+        "src-gapa-026"
+      ],
+      "result": "conflicting",
+      "note": "Iltis: twice (Mangsir and Phagun full moons); Onlinekhabar: three times incl. Dashain Navami",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "jyapu-livelihoods-today",
+      "claim": "Land reform, land prices and education transformed Jyapu livelihoods since the 1960s",
+      "sources": [
+        "src-gapa-030",
+        "src-gapa-014"
+      ],
+      "result": "corroborated",
+      "note": "Toffin and Maharjan",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "jyapu-livelihoods-today",
+      "claim": "Jyapu farmers grew most of Kathmandu's fresh vegetables and dug with a hoe",
+      "sources": [
+        "src-gapa-031"
+      ],
+      "result": "single-source",
+      "note": "Down To Earth 1994",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "kirtipur",
+      "claim": "Kirtipur fell to Prithvi Narayan Shah in 1767 on his third attempt",
+      "sources": [
+        "src-gapa-010",
+        "src-gapa-012",
+        "src-gapa-013",
+        "src-gapa-011"
+      ],
+      "result": "corroborated",
+      "note": "All agree on 1767",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "kirtipur",
+      "claim": "Many Kirtipur residents are Jyapu farmers",
+      "sources": [
+        "src-gapa-013",
+        "src-gapa-014",
+        "src-gapa-015"
+      ],
+      "result": "corroborated",
+      "note": "Rough Guides; Maharjan fieldwork with Jyapu families; Gautam et al.",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "kirtipur",
+      "claim": "About 6,500 ropani acquired for Tribhuvan University from 1956",
+      "sources": [
+        "src-gapa-014"
+      ],
+      "result": "single-source",
+      "note": "Acharya 2023 confirms forced land acquisition without figures",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "rana-period",
+      "claim": "Rana rule lasted 1846–1951",
+      "sources": [
+        "src-gapa-004",
+        "src-gapa-008"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "rana-period",
+      "claim": "Nepal Bhasa writers were jailed by the Ranas around 1940",
+      "sources": [
+        "src-gapa-005",
+        "src-gapa-008"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia and KP",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "rana-period",
+      "claim": "Year of Nepal Bhasa ban in courts",
+      "sources": [
+        "src-gapa-005",
+        "src-gapa-008"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia: 1906; KP 2018: 1905 printing ban",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "rana-period",
+      "claim": "1854 Muluki Ain classed all Newars as one caste",
+      "sources": [
+        "src-gapa-007"
+      ],
+      "result": "single-source",
+      "note": "Also in existing newar-caste-structure entity",
+      "domain": "gapa"
+    },
+    {
+      "entityId": "sikali-jatra",
+      "claim": "Khokana celebrates Sikali Jatra instead of Dashain, organised by Ta-Guthi, Sala Guthi and Jhahu Guthi.",
+      "sources": [
+        "src-gapb-002",
+        "src-gapb-003"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia also confirms the Dashain substitution.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "sikali-jatra",
+      "claim": "Festival length.",
+      "sources": [
+        "src-gapb-001",
+        "src-gapb-002",
+        "src-gapb-003"
+      ],
+      "result": "conflicting",
+      "note": "Five days (Wikipedia, Nepali Times) vs seven days (Kathmandu Post).",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "sikali-jatra",
+      "claim": "Celebrated continuously since NS 336 (1217 CE).",
+      "sources": [
+        "src-gapb-002"
+      ],
+      "result": "single-source",
+      "note": "Attributed in text.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "sakimila-punhi",
+      "claim": "Boiled taro/arum and sweet potato are the traditional food; Halimali grain art made before temples.",
+      "sources": [
+        "src-gapb-017",
+        "src-gapb-019",
+        "src-gapb-020"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "nag-panchami",
+      "claim": "Household naga pictures pasted over doors; custom unique to Kathmandu Valley.",
+      "sources": [
+        "src-gapb-028",
+        "src-gapb-029"
+      ],
+      "result": "corroborated",
+      "note": "\"Unique to the valley\" is Nepali Times' wording; Onlinekhabar confirms cow-dung pasting.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "holi-in-newar-tradition",
+      "claim": "Manandhars raise the Chir at Basantapur on Falgun Shukla Ashtami.",
+      "sources": [
+        "src-gapb-030",
+        "src-gapb-032",
+        "src-gapb-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "holi-in-newar-tradition",
+      "claim": "End of the Chir.",
+      "sources": [
+        "src-gapb-030",
+        "src-gapb-031"
+      ],
+      "result": "conflicting",
+      "note": "Burned at Tundikhel (Onlinekhabar) vs immersed in a river (Kathmandu Post).",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "claim": "Sila Chahre is the Newar name of Maha Shivaratri, on the 14th of the dark fortnight of Sila.",
+      "sources": [
+        "src-gapb-022",
+        "src-gapb-023"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "claim": "Swasthani text first written in Nepal Bhasa c. NS 693.",
+      "sources": [
+        "src-gapb-026"
+      ],
+      "result": "single-source",
+      "note": "Source itself calls this unproven.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "navadurga-dance",
+      "claim": "Thecho Navadurga masked dancers perform at Mul Chowk, Patan Durbar Square.",
+      "sources": [
+        "src-gapb-004",
+        "src-gapb-006"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "navadurga-dance",
+      "claim": "Grand jatra every 12 years with 28 celebrations.",
+      "sources": [
+        "src-gapb-005",
+        "src-gapb-006"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "pulukisi",
+      "claim": "Pulukisi is Indra's elephant, danced by two performers from Kilagal.",
+      "sources": [
+        "src-gapb-008",
+        "src-gapb-009"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "halchowk-bhairab-dance",
+      "claim": "Akash Bhairab with two attendants from Halchok perform at Indra Jatra; performers are Putuwar.",
+      "sources": [
+        "src-gapb-009",
+        "src-gapb-010",
+        "src-gapb-011"
+      ],
+      "result": "corroborated",
+      "note": "Putuwar detail from Kathmandu Post and Onlinekhabar.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "halchowk-bhairab-dance",
+      "claim": "Whether the 12-year performance is part of Indra Jatra.",
+      "sources": [
+        "src-gapb-010",
+        "src-gapb-011"
+      ],
+      "result": "conflicting",
+      "note": "Both place the 12-year festival in Baisakh; Kathmandu Post says annual Indra Jatra performance features only three deities.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "kumha-pyakhan",
+      "claim": "Dance protected Taleju on days 7 and 10 of Dashain; not performed since late 1990s.",
+      "sources": [
+        "src-gapb-012",
+        "src-gapb-013"
+      ],
+      "result": "corroborated",
+      "note": "End year 1997 (Onlinekhabar) vs 1998 (Wikipedia).",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "dyo-pyakhan-bode",
+      "claim": "19 masked deities performed in Bode around Gai Jatra.",
+      "sources": [
+        "src-gapb-014",
+        "src-gapb-015"
+      ],
+      "result": "corroborated",
+      "note": "Timing relative to Gai Jatra differs.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "dyo-pyakhan-bode",
+      "claim": "1514 and 1718 royal records.",
+      "sources": [
+        "src-gapb-015"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "mwali",
+      "claim": "Muhali is a reed instrument associated with the Kapali caste.",
+      "sources": [
+        "src-gapb-035",
+        "src-gapb-036",
+        "src-gapb-037"
+      ],
+      "result": "conflicting",
+      "note": "Kapali link corroborated (museum, Wikipedia Kapali); Wikipedia Kapali calls it flute-like while museum and instrument list describe a reed instrument.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "gyanmala-bhajan",
+      "claim": "Founded 1937 (1994 BS), based at Swayambhu.",
+      "sources": [
+        "src-gapb-038",
+        "src-gapb-039"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapb"
+    },
+    {
+      "entityId": "gyanmala-bhajan",
+      "claim": "Rana-era confiscation of hymn books in 1944 and 1945.",
+      "sources": [
+        "src-gapb-038"
+      ],
+      "result": "single-source",
+      "note": "Wikipedia citing LeVine & Gellner 2005.",
+      "domain": "gapb"
+    },
+    {
+      "entityId": "newar-buffalo-dishes",
+      "claim": "Newar cooking uses virtually every part of the buffalo.",
+      "sources": [
+        "src-gapc-001",
+        "src-gapc-003",
+        "src-gapc-004",
+        "src-gapc-005"
+      ],
+      "result": "corroborated",
+      "note": "Four independent outlets.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "newar-buffalo-dishes",
+      "claim": "Bhuttan is stir-fried buffalo intestines.",
+      "sources": [
+        "src-gapc-001",
+        "src-gapc-002",
+        "src-gapc-007"
+      ],
+      "result": "corroborated",
+      "note": "Honacha review adds liver.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "newar-buffalo-dishes",
+      "claim": "Senla is a buffalo liver dish.",
+      "sources": [
+        "src-gapc-001",
+        "src-gapc-006"
+      ],
+      "result": "conflicting",
+      "note": "Agree on liver; disagree on raw vs cooked.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "bhairav-worship",
+      "claim": "Batuk Bhairav temple is at Lagankhel, Lalitpur.",
+      "sources": [
+        "src-gapc-008",
+        "src-gapc-011"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "bhairav-worship",
+      "claim": "Bhairav is a fierce form of Shiva who protects devotees.",
+      "sources": [
+        "src-gapc-008",
+        "src-gapc-009",
+        "src-gapc-010"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "bhairav-worship",
+      "claim": "Hayagriva Bhairav shrine at Bungamati built by Siddhi Narasimha Malla in the 16th century.",
+      "sources": [
+        "src-gapc-008"
+      ],
+      "result": "single-source",
+      "note": "Note Siddhi Narasimha reigned 1619–60 per other kiosk sources, which conflicts with '16th century'; flagged for review.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "taleju",
+      "claim": "Taleju was the tutelary goddess of the Malla kings.",
+      "sources": [
+        "src-gapc-013",
+        "src-gapc-014",
+        "src-gapc-017"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "taleju",
+      "claim": "The Kathmandu Taleju temple opens to the public only on Maha Navami.",
+      "sources": [
+        "src-gapc-013",
+        "src-gapc-014",
+        "src-gapc-016"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "taleju",
+      "claim": "Patan's Taleju temple is open to the public on Navami.",
+      "sources": [
+        "src-gapc-015"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia says the Patan temple is not open to the public; other kiosk entities (mohani-dashain) say all three open on Navami. Not asserted in taleju entity.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "theravada-revival",
+      "claim": "Eight monks were expelled in 1944 and founded the Dharmodaya Sabha at Sarnath.",
+      "sources": [
+        "src-gapc-018",
+        "src-gapc-019"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "theravada-revival",
+      "claim": "Earlier expulsion date.",
+      "sources": [
+        "src-gapc-018",
+        "src-gapc-019"
+      ],
+      "result": "conflicting",
+      "note": "1926 (Wikipedia) vs 1937 (Bechert and Hartmann).",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "nag-bahal",
+      "claim": "Nag Bahal is one of Patan's two Buddhist casting centres.",
+      "sources": [
+        "src-gapc-022"
+      ],
+      "result": "single-source",
+      "note": "Also stated in existing uku-bahal entity from the same article.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "nag-bahal",
+      "claim": "Samyak Mahadan is held at Nag Bahal every five years.",
+      "sources": [
+        "src-gapc-020",
+        "src-gapc-023"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "saptapatal-pond",
+      "claim": "Supreme Court ruled the land belonged to the pond in July 2019 (Asar 23, 2076 BS).",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-025"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "saptapatal-pond",
+      "claim": "Pond inaugurated in August 2026 after reconstruction costing about Rs 47.2 million.",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-026"
+      ],
+      "result": "corroborated",
+      "note": "Cost only in src-gapc-026.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "khokana-fast-track",
+      "claim": "Supreme Court ordered a negotiated settlement within three months (Dec 2026).",
+      "sources": [
+        "src-gapc-027",
+        "src-gapc-028"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "khokana-fast-track",
+      "claim": "Length of the expressway.",
+      "sources": [
+        "src-gapc-028",
+        "src-gapc-029",
+        "src-gapc-030"
+      ],
+      "result": "conflicting",
+      "note": "71 km, 76 km and 72.5 km in different sources.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "khokana-fast-track",
+      "claim": "Department of Archaeology's view of heritage impact.",
+      "sources": [
+        "src-gapc-029",
+        "src-gapc-030"
+      ],
+      "result": "conflicting",
+      "note": "2018: government cited a DoA study finding nothing of archaeological importance; 2021: DoA told NHRC both routes would cause irreversible damage.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "kuber-singh",
+      "claim": "Kuber Singh Shakya (c.1881–1957) was a Patan repoussé master from the Oku Bahal quarter.",
+      "sources": [
+        "src-gapc-033",
+        "src-gapc-022"
+      ],
+      "result": "single-source",
+      "note": "Alsop and Charlton confirm only that he made a beaten-copper image; biography from Slusser and Giambrone.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "rice-planting-rituals",
+      "claim": "Newar farmers feed frogs in the fields on the Gunla/Shrawan full moon.",
+      "sources": [
+        "src-gapc-012",
+        "src-gapc-035",
+        "src-gapc-036"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "rice-planting-rituals",
+      "claim": "Sons-in-law invited to transplanting at Sithi Nakha.",
+      "sources": [
+        "src-gapc-012"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "gapc"
+    },
+    {
+      "entityId": "mohani-dashain",
+      "claim": "The Patan Taleju temple opens to the public on Navami",
+      "sources": [],
+      "result": "conflicting",
+      "note": "Round-1 festival sources say all three Durbar Square Taleju temples open on Navami; round-2 research (taleju entity) found a source stating the Patan temple is not open to the public. Text hedged pending cultural review.",
+      "domain": "gapc"
+    },
+    {
+      "entityId": "newar-people",
+      "claim": "2021 census counted 1,341,363 Newars (4.6%)",
+      "sources": [
+        "src-hist-001"
+      ],
+      "result": "single-source",
+      "note": "Wikipedia citing census; not checked against CBS directly",
+      "domain": "hist"
+    },
+    {
+      "entityId": "newar-people",
+      "claim": "Newar words appear in Licchavi Sanskrit inscriptions",
+      "sources": [
+        "src-hist-001",
+        "src-hist-021"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-community",
+      "claim": "Jyapu are the largest Newar group; Maharjan and Dangol main subgroups",
+      "sources": [
+        "src-hist-008",
+        "src-hist-034",
+        "src-hist-035"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-community",
+      "claim": "Meaning of 'Jyapu' relates to work / competent worker",
+      "sources": [
+        "src-hist-007",
+        "src-hist-009",
+        "src-hist-043"
+      ],
+      "result": "corroborated",
+      "note": "Wording differs slightly between sources",
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-community",
+      "claim": "Jyapu about 44–45% of Newars",
+      "sources": [
+        "src-hist-034"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-samaj-lalitpur",
+      "claim": "Founded 10 September 1994 (25 Bhadra 2051 BS, NS 1114)",
+      "sources": [
+        "src-hist-004",
+        "src-hist-010",
+        "src-hist-006"
+      ],
+      "result": "corroborated",
+      "note": "Exact day from organisation site; year corroborated by Awale 2022",
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-samaj-lalitpur",
+      "claim": "Membership/population served",
+      "sources": [
+        "src-hist-004",
+        "src-hist-010",
+        "src-hist-042"
+      ],
+      "result": "conflicting",
+      "note": "30,000+ (website), ~70,000 (Awale 2022), 40,000+ Jyapus from three cities (OnlineKhabar)",
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-museum-lalitpur",
+      "claim": "Museum opened October 2012 by Jyapu Samaj at Bhola Ganesh",
+      "sources": [
+        "src-hist-007",
+        "src-hist-004"
+      ],
+      "result": "corroborated",
+      "note": "Opening month from Nepali Times; location corroborated by Samaj website",
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-day",
+      "claim": "Jyapu Day held on Yomari Punhi (Mangsir full moon)",
+      "sources": [
+        "src-hist-008",
+        "src-hist-011",
+        "src-hist-012"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "guthi-system",
+      "claim": "Guthi Sansthan created 1964; ~1.45m ropanis, 2,335 public guthis",
+      "sources": [
+        "src-hist-014",
+        "src-hist-016",
+        "src-hist-018"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "guthi-system",
+      "claim": "Guthi system dates to 5th century",
+      "sources": [
+        "src-hist-013",
+        "src-hist-016",
+        "src-hist-018"
+      ],
+      "result": "corroborated",
+      "note": "Wikipedia also gives '5th century B.C.', likely an error; we use 5th century CE",
+      "domain": "hist"
+    },
+    {
+      "entityId": "guthi-bill-2019",
+      "claim": "Bill tabled 29 April 2019; withdrawal announced 18 June; rally 19 June",
+      "sources": [
+        "src-hist-014",
+        "src-hist-015",
+        "src-hist-016",
+        "src-hist-017"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "lalitpur-city",
+      "claim": "Yala is the Nepal Bhasa name; Patan the Sanskrit-derived name",
+      "sources": [
+        "src-hist-002",
+        "src-hist-037",
+        "src-hist-038"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "history-of-lalitpur",
+      "claim": "Kingdom of Lalitpur 1482–1768",
+      "sources": [
+        "src-hist-022",
+        "src-hist-024",
+        "src-hist-040"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "history-of-lalitpur",
+      "claim": "Sivasimha Malla conquered Patan in 1597",
+      "sources": [
+        "src-hist-040"
+      ],
+      "result": "single-source",
+      "note": "Siddhi Narasimha article mentions an 'around 1697' date which appears to be a typo",
+      "domain": "hist"
+    },
+    {
+      "entityId": "kathmandu-valley",
+      "claim": "UNESCO listing 1979 with seven monument zones",
+      "sources": [
+        "src-hist-036",
+        "src-hist-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "licchavi-period",
+      "claim": "Earliest Licchavi inscription Manadeva 464 CE; last 733",
+      "sources": [
+        "src-hist-021",
+        "src-hist-038"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "malla-period",
+      "claim": "Arimalla first Malla king, 1200–1216",
+      "sources": [
+        "src-hist-022",
+        "src-hist-039"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "malla-period",
+      "claim": "Jayasthiti Malla codified law incl. caste; partly emblematic",
+      "sources": [
+        "src-hist-039",
+        "src-hist-034",
+        "src-hist-045"
+      ],
+      "result": "corroborated",
+      "note": "Gellner nuances the attribution",
+      "domain": "hist"
+    },
+    {
+      "entityId": "siddhi-narasimha-malla",
+      "claim": "Reign 1619–1661",
+      "sources": [
+        "src-hist-023",
+        "src-hist-024"
+      ],
+      "result": "corroborated",
+      "note": "Both Wikipedia; treated as single-source family for verification",
+      "domain": "hist"
+    },
+    {
+      "entityId": "siddhi-narasimha-malla",
+      "claim": "Krishna Mandir built 1636 or 1637",
+      "sources": [
+        "src-hist-023",
+        "src-hist-002"
+      ],
+      "result": "conflicting",
+      "note": "1636 vs 1637; a 1667 date elsewhere conflicts with his death",
+      "domain": "hist"
+    },
+    {
+      "entityId": "srinivasa-malla",
+      "claim": "Abdication year",
+      "sources": [
+        "src-hist-025",
+        "src-hist-024"
+      ],
+      "result": "conflicting",
+      "note": "1685 vs 1687",
+      "domain": "hist"
+    },
+    {
+      "entityId": "shah-unification",
+      "claim": "Kathmandu captured 26 Sept 1768",
+      "sources": [
+        "src-hist-041"
+      ],
+      "result": "single-source",
+      "note": "Cambridge History of Nepal (seen only in search results) gives 25 September",
+      "domain": "hist"
+    },
+    {
+      "entityId": "shah-unification",
+      "claim": "Manner of Lalitpur's annexation",
+      "sources": [
+        "src-hist-002",
+        "src-hist-026"
+      ],
+      "result": "conflicting",
+      "note": "Peaceful annexation vs siege and execution of nobles",
+      "domain": "hist"
+    },
+    {
+      "entityId": "nepal-sambat-era",
+      "claim": "Era began 20 October 879 CE",
+      "sources": [
+        "src-hist-027",
+        "src-hist-028",
+        "src-hist-044"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "nepal-sambat-era",
+      "claim": "Year of recognition as national calendar",
+      "sources": [
+        "src-hist-027",
+        "src-hist-028"
+      ],
+      "result": "conflicting",
+      "note": "2007 (nepalsambat.com) vs 25 Oct 2011 government decision (Wikipedia)",
+      "domain": "hist"
+    },
+    {
+      "entityId": "ashoka-stupas-of-patan",
+      "claim": "Ashoka attribution",
+      "sources": [
+        "src-hist-029",
+        "src-hist-030",
+        "src-hist-002"
+      ],
+      "result": "conflicting",
+      "note": "Tradition vs Slusser (no evidence) and Snellgrove (late 4th c. CE)",
+      "domain": "hist"
+    },
+    {
+      "entityId": "ashoka-stupas-of-patan",
+      "claim": "Southern stupa 47.40 m diameter, 11.80 m high",
+      "sources": [
+        "src-hist-029"
+      ],
+      "result": "single-source",
+      "note": "Gutschow quoted in Ranjitkar 2020",
+      "domain": "hist"
+    },
+    {
+      "entityId": "2015-earthquake-and-recovery",
+      "claim": "Char Narayan, Harishankar destroyed; Yoganarendra statue fell",
+      "sources": [
+        "src-hist-032",
+        "src-hist-033"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "2015-earthquake-and-recovery",
+      "claim": "Char Narayan rebuilt by October 2019",
+      "sources": [
+        "src-hist-031"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "newar-caste-structure",
+      "claim": "Caste attested from Licchavi period",
+      "sources": [
+        "src-hist-034",
+        "src-hist-045"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "hist"
+    },
+    {
+      "entityId": "nepal-bhasa",
+      "claim": "Oldest dated Nepal Bhasa document is the 1114 CE Uku Bahal palm-leaf",
+      "sources": [
+        "src-lang-001",
+        "src-lang-007"
+      ],
+      "result": "corroborated",
+      "note": "Both Wikipedia articles cite it; not independent of each other",
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-bhasa",
+      "claim": "Official language of Bagmati Province since 6 May 2024",
+      "sources": [
+        "src-lang-001"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "claim": "jwajalapa = hello, subhay = thank you, lasakusa = welcome (Devanagari ज्वजलपा, सुभाय्, लसकुस)",
+      "sources": [
+        "src-lang-027",
+        "src-lang-028",
+        "src-lang-029"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "claim": "Jwajalapa popularised on Good Night FM in 1996",
+      "sources": [
+        "src-lang-029"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-sambat-calendar",
+      "claim": "Era begins 20 October 879 CE; official documents carry NS since 11 Nov 2023",
+      "sources": [
+        "src-lang-003"
+      ],
+      "result": "single-source",
+      "note": "Brief stated 880 option; source gives 879",
+      "domain": "lang"
+    },
+    {
+      "entityId": "newar-literature",
+      "claim": "Siddhi Narasimha Malla wrote Ekadashivrata (1633) and Kartika Pyakhan (1641)",
+      "sources": [
+        "src-lang-007"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "ranjana-script",
+      "claim": "Ranjana used on municipal signage in Kathmandu, Lalitpur, Bhaktapur",
+      "sources": [
+        "src-lang-002",
+        "src-lang-024"
+      ],
+      "result": "corroborated",
+      "note": "Al Jazeera confirms Kathmandu signboards; Lalitpur from Wikipedia",
+      "domain": "lang"
+    },
+    {
+      "entityId": "prachalit-script",
+      "claim": "Newa block added in Unicode 9.0 (2016)",
+      "sources": [
+        "src-lang-004",
+        "src-lang-026"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "bhujimol-script",
+      "claim": "Earliest dated Bhujimol inscription 1005 CE at Taumadhi",
+      "sources": [
+        "src-lang-005"
+      ],
+      "result": "single-source",
+      "note": "Chabahil brick 3rd c. BCE dating tentative; presented as such",
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-scripts-revival",
+      "claim": "Nepal Lipi Guthi founded 1980; Callijatra 2017",
+      "sources": [
+        "src-lang-024"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "jyapu-agriculture",
+      "claim": "Jyapus dig fields with a crooked hoe called ku (kodali)",
+      "sources": [
+        "src-lang-008",
+        "src-lang-009"
+      ],
+      "result": "corroborated",
+      "note": "Two Down To Earth articles from the same 1994 issue",
+      "domain": "lang"
+    },
+    {
+      "entityId": "rice-cultivation",
+      "claim": "Sithi Nakha cleaning of water sources precedes planting; Kumar's birth marks planting season",
+      "sources": [
+        "src-lang-033"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "ropain-transplanting",
+      "claim": "Asar 15 National Paddy Day since 2004",
+      "sources": [
+        "src-lang-045",
+        "src-lang-011"
+      ],
+      "result": "corroborated",
+      "note": "Onlinekhabar says 'recently'; KP gives 2004",
+      "domain": "lang"
+    },
+    {
+      "entityId": "ropain-transplanting",
+      "claim": "Jyapu call planting season sinajya and abstain from festivals and mourning",
+      "sources": [
+        "src-lang-011"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "patan-rajkulo",
+      "claim": "Canal 11.2 km from Tika Bhairab to Patan Durbar Square",
+      "sources": [
+        "src-lang-034"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "rato-machhindranath-legend",
+      "claim": "Gorakhnath sat on rain serpents causing drought until Machhindranath arrived",
+      "sources": [
+        "src-lang-013",
+        "src-lang-017",
+        "src-lang-041"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "rato-machhindranath-legend",
+      "claim": "Origin of god: Assam vs Bungamati",
+      "sources": [
+        "src-lang-017",
+        "src-lang-041"
+      ],
+      "result": "conflicting",
+      "note": "Both versions presented",
+      "domain": "lang"
+    },
+    {
+      "entityId": "lakhe-legend",
+      "claim": "Majipa Lakhe spared on condition he protect children",
+      "sources": [
+        "src-lang-019",
+        "src-lang-014"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "gurumapa-legend",
+      "claim": "Gurumapa moved to Tundikhel in exchange for yearly feast of rice and buffalo meat",
+      "sources": [
+        "src-lang-015",
+        "src-lang-018"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "gurumapa-legend",
+      "claim": "Timing of the feast",
+      "sources": [
+        "src-lang-015"
+      ],
+      "result": "conflicting",
+      "note": "Holi night vs full moon in March vs new moon in early spring",
+      "domain": "lang"
+    },
+    {
+      "entityId": "kumari-legend",
+      "claim": "Taleju dice legend with Jaya Prakash Malla; Trailokya Malla variant",
+      "sources": [
+        "src-lang-016"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "kumari-legend",
+      "claim": "Nihira Bajracharya selected as Patan Kumari in 2018",
+      "sources": [
+        "src-lang-038",
+        "src-lang-039"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "lalitpur-name-legend",
+      "claim": "Farmer renamed Lalit; place named Lalitpur",
+      "sources": [
+        "src-lang-042"
+      ],
+      "result": "single-source",
+      "note": "Source itself calls it legend",
+      "domain": "lang"
+    },
+    {
+      "entityId": "newar-seasonal-folk-songs",
+      "claim": "Sitala Maju laments expulsion of children over smallpox under Rana Bahadur Shah",
+      "sources": [
+        "src-lang-044"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-bhasa-revival",
+      "claim": "Year of Rana ban on Nepal Bhasa in courts/offices",
+      "sources": [
+        "src-lang-001",
+        "src-lang-006"
+      ],
+      "result": "conflicting",
+      "note": "1905 vs 1906",
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-bhasa-revival",
+      "claim": "Supreme Court ruling 1 June 1999 against municipal use",
+      "sources": [
+        "src-lang-006",
+        "src-lang-001"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "newar-heritage-preservation",
+      "claim": "More than 90% of Patan Darbar heritage restored by July 2022",
+      "sources": [
+        "src-lang-036"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "newar-heritage-preservation",
+      "claim": "Sundari Chowk restored wings survived 2015; unrestored east wing collapsed",
+      "sources": [
+        "src-lang-023",
+        "src-lang-020"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "guthi-bill-movement-2019",
+      "claim": "Bill withdrawn 18 June 2019",
+      "sources": [
+        "src-lang-037"
+      ],
+      "result": "conflicting",
+      "note": "Cultural Survival (seen in search) gives 26 June",
+      "domain": "lang"
+    },
+    {
+      "entityId": "jyapu-identity-movement",
+      "claim": "National Jyapu Day held with Yomari Punhi, 19th edition 2022",
+      "sources": [
+        "src-lang-046"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "jyapu-identity-movement",
+      "claim": "Jyapu Samaj has over 40,000 members (2017)",
+      "sources": [
+        "src-lang-010"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "lang"
+    },
+    {
+      "entityId": "dhime",
+      "claim": "Dhime is a double-headed drum, one head played by hand and the other with a stick",
+      "sources": [
+        "src-music-001",
+        "src-music-009",
+        "src-music-013",
+        "src-music-024"
+      ],
+      "result": "corroborated",
+      "note": "All agree; which side is hand-played is consistent in Bernède and Wikipedia (left hand).",
+      "domain": "music"
+    },
+    {
+      "entityId": "dhime",
+      "claim": "Dhime is mainly played by Jyapu farmers",
+      "sources": [
+        "src-music-001",
+        "src-music-009",
+        "src-music-035"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "dhime",
+      "claim": "Dimensions of the dhime",
+      "sources": [
+        "src-music-001",
+        "src-music-009",
+        "src-music-024",
+        "src-music-013"
+      ],
+      "result": "conflicting",
+      "note": "Wikipedia gives 40–51 in diameter (implausible), Bernède 38–50 cm diameter for mū dhimay; sizes omitted from description except as variable.",
+      "domain": "music"
+    },
+    {
+      "entityId": "dha",
+      "claim": "Dha is the main drum of Gunla music and called Gunla baja",
+      "sources": [
+        "src-music-022",
+        "src-music-037",
+        "src-music-011"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "dha",
+      "claim": "Which dha head is struck by hand vs stick",
+      "sources": [
+        "src-music-022",
+        "src-music-009",
+        "src-music-024"
+      ],
+      "result": "conflicting",
+      "note": "Stated generically in text.",
+      "domain": "music"
+    },
+    {
+      "entityId": "naykhin",
+      "claim": "Naykhin is identified with the Khadgi community",
+      "sources": [
+        "src-music-010",
+        "src-music-024",
+        "src-music-009"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "khin",
+      "claim": "Lala khin is the central drum of dapha",
+      "sources": [
+        "src-music-018"
+      ],
+      "result": "single-source",
+      "note": "Supported indirectly by Dapha wiki instrument list.",
+      "domain": "music"
+    },
+    {
+      "entityId": "khin",
+      "claim": "Patan especially appreciates the dapha khin",
+      "sources": [
+        "src-music-009"
+      ],
+      "result": "single-source",
+      "note": "Academic source.",
+      "domain": "music"
+    },
+    {
+      "entityId": "pashchima",
+      "claim": "Pashchima is said to be handed down by Krishna",
+      "sources": [
+        "src-music-002"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "pashchima",
+      "claim": "Pashchima is part of dapha ensemble",
+      "sources": [
+        "src-music-016",
+        "src-music-018"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "bhusya",
+      "claim": "Bhusya are large cymbals accompanying dhimay",
+      "sources": [
+        "src-music-009",
+        "src-music-020",
+        "src-music-024"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "ta",
+      "claim": "Small ta cymbals accompany Charya songs",
+      "sources": [
+        "src-music-029",
+        "src-music-038"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "jhyali",
+      "claim": "Jhyali size and construction",
+      "sources": [
+        "src-music-021",
+        "src-music-024"
+      ],
+      "result": "conflicting",
+      "note": "Entity kept pending-review.",
+      "domain": "music"
+    },
+    {
+      "entityId": "ponga",
+      "claim": "Ponga is a long copper natural trumpet used in dapha and with dhimay",
+      "sources": [
+        "src-music-024",
+        "src-music-009",
+        "src-music-034"
+      ],
+      "result": "corroborated",
+      "note": "Copper material from Wikipedia list only.",
+      "domain": "music"
+    },
+    {
+      "entityId": "bansuri",
+      "claim": "Bansuri is a six-holed side-blown bamboo flute",
+      "sources": [
+        "src-music-024"
+      ],
+      "result": "single-source",
+      "note": "Its use in dapha corroborated by src-016 and src-018.",
+      "domain": "music"
+    },
+    {
+      "entityId": "newar-music-tradition",
+      "claim": "Sangit Chandra written by King Jagatjyoti Malla and Vanshamani Ojha",
+      "sources": [
+        "src-music-002",
+        "src-music-016"
+      ],
+      "result": "corroborated",
+      "note": "Both Wikipedia articles; not independent of each other.",
+      "domain": "music"
+    },
+    {
+      "entityId": "dhime-baja-groups",
+      "claim": "34 dhimay groups in Patan in 1997",
+      "sources": [
+        "src-music-009"
+      ],
+      "result": "single-source",
+      "note": "Academic field count.",
+      "domain": "music"
+    },
+    {
+      "entityId": "dapha-bhajan",
+      "claim": "Dapha began in Malla courts and was taken over by farmers",
+      "sources": [
+        "src-music-018",
+        "src-music-009"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "dapha-bhajan",
+      "claim": "Date of origin of dapha",
+      "sources": [
+        "src-music-016",
+        "src-music-002"
+      ],
+      "result": "conflicting",
+      "note": "17th century vs late Licchavi roots.",
+      "domain": "music"
+    },
+    {
+      "entityId": "gunla-bajan",
+      "claim": "Women joined Gunla procession as instrumentalists",
+      "sources": [
+        "src-music-011",
+        "src-music-025"
+      ],
+      "result": "corroborated",
+      "note": "1995 (src-025) vs early 2000s (src-011); text gives 1995 for first instance.",
+      "domain": "music"
+    },
+    {
+      "entityId": "nasa-dyah-music-guild",
+      "claim": "Every lesson/rehearsal begins with worship of Nasa Dyah; music apprenticeships involve offerings",
+      "sources": [
+        "src-music-009",
+        "src-music-008",
+        "src-music-013"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "monsoon-music-rest",
+      "claim": "No instruments between Sithi Nakha and Gathamuga",
+      "sources": [
+        "src-music-014"
+      ],
+      "result": "single-source",
+      "note": "Consistent with Bernède's apprenticeship start after Gathamugah.",
+      "domain": "music"
+    },
+    {
+      "entityId": "kartik-nach",
+      "claim": "Started by Siddhi Narasimha Malla in 1641",
+      "sources": [
+        "src-music-003",
+        "src-music-007",
+        "src-music-036",
+        "src-music-006"
+      ],
+      "result": "corroborated",
+      "note": "Nepali Times says 17th century without year.",
+      "domain": "music"
+    },
+    {
+      "entityId": "kartik-nach",
+      "claim": "Original duration of Kartik Nach",
+      "sources": [
+        "src-music-003",
+        "src-music-006",
+        "src-music-005"
+      ],
+      "result": "conflicting",
+      "note": "Two, five or eight days.",
+      "domain": "music"
+    },
+    {
+      "entityId": "kartik-nach",
+      "claim": "Dedication: Vishnu narratives vs honouring Kartikeya",
+      "sources": [
+        "src-music-006",
+        "src-music-007",
+        "src-music-036"
+      ],
+      "result": "conflicting",
+      "note": "Both mentioned in text.",
+      "domain": "music"
+    },
+    {
+      "entityId": "lakhe-dance",
+      "claim": "Lakhe mask has fangs and yak-hair mane; Jhyalincha teases him",
+      "sources": [
+        "src-music-004",
+        "src-music-030"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "lakhe-dance",
+      "claim": "Patan Mi Pwa Lakhe blows fire and was revived in 2017",
+      "sources": [
+        "src-music-023"
+      ],
+      "result": "single-source",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "charya-nritya",
+      "claim": "Charya traditionally performed by Vajracharya (and Shakya) priests",
+      "sources": [
+        "src-music-012",
+        "src-music-029",
+        "src-music-038"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "mahakali-pyakhan",
+      "claim": "Mahakali dance from Bhaktapur performed during Indra Jatra",
+      "sources": [
+        "src-music-033",
+        "src-music-032"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "devi-pyakhan",
+      "claim": "Devi dance accompanied by dhimay and bhusya, performed during Indra Jatra",
+      "sources": [
+        "src-music-031",
+        "src-music-032"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "asta-matrika-dance-patan",
+      "claim": "11-day dance from Ghatasthapana by Shakya and Bajracharya performers, ~350 years old",
+      "sources": [
+        "src-music-027",
+        "src-music-028",
+        "src-music-026"
+      ],
+      "result": "corroborated",
+      "note": null,
+      "domain": "music"
+    },
+    {
+      "entityId": "macha-janko",
+      "claim": "Girls are fed about five months, boys about six to seven months.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-042",
+        "src-rit-049",
+        "src-rit-051"
+      ],
+      "result": "conflicting",
+      "note": "Boys 6 (ECS, Oregon) vs 7 (Hinduism Today); girls 5, one blog says 5 or 7.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "macha-janko",
+      "claim": "Object-choosing game predicts the child’s future.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-042",
+        "src-rit-049"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ihi-bel-bibaha",
+      "claim": "Girls aged about 5–9 are symbolically married using a bel fruit.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-003",
+        "src-rit-040",
+        "src-rit-041"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ihi-bel-bibaha",
+      "claim": "Identity of the divine groom (Vishnu, Suvarna Kumar, Shiva, Sudhana Kumara).",
+      "sources": [
+        "src-rit-001",
+        "src-rit-040",
+        "src-rit-041",
+        "src-rit-035"
+      ],
+      "result": "conflicting",
+      "note": "Presented as variation.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ihi-bel-bibaha",
+      "claim": "Ihi is a two-day rite.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-036"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "bahra-chuyegu",
+      "claim": "Seclusion from sun and men before menarche, ending with sun viewing.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-002",
+        "src-rit-036",
+        "src-rit-035"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "bahra-chuyegu",
+      "claim": "Duration 11 vs 12 days.",
+      "sources": [
+        "src-rit-036",
+        "src-rit-035",
+        "src-rit-002",
+        "src-rit-042"
+      ],
+      "result": "conflicting",
+      "note": "Allen/Shrestha 11 days + emergence on 12th; others 12 days.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "kayta-puja",
+      "claim": "Maternal uncles shave the boy’s head and he wears a loincloth.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-045",
+        "src-rit-053"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "kayta-puja",
+      "claim": "Symbolic going forth, maternal uncle coaxes him back.",
+      "sources": [
+        "src-rit-001"
+      ],
+      "result": "single-source",
+      "note": "Heidelberg snippets suggest the same but book could not be opened.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "bare-chuyegu",
+      "claim": "Shakya and Vajracharya boys live as monks for about four days.",
+      "sources": [
+        "src-rit-057",
+        "src-rit-058",
+        "src-rit-059"
+      ],
+      "result": "corroborated",
+      "note": "Locke (snippet only) reports five days over eight.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "bare-chuyegu",
+      "claim": "Only sons of initiated men may be initiated.",
+      "sources": [
+        "src-rit-057",
+        "src-rit-054"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-wedding",
+      "claim": "Bride is welcomed at groom’s house holding a key, feet washed with red beer (lasakus).",
+      "sources": [
+        "src-rit-001",
+        "src-rit-035"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-wedding",
+      "claim": "Jyapu betel-nut exchange of 12 nuts with 2 returned.",
+      "sources": [
+        "src-rit-035"
+      ],
+      "result": "single-source",
+      "note": "Academic, interview-based.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "janku-ceremony",
+      "claim": "First Janku at 77 years 7 months 7 days with chariot ride.",
+      "sources": [
+        "src-rit-001",
+        "src-rit-004",
+        "src-rit-039",
+        "src-rit-050"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "janku-ceremony",
+      "claim": "Ages of second and fifth Janku.",
+      "sources": [
+        "src-rit-004",
+        "src-rit-039",
+        "src-rit-050",
+        "src-rit-001"
+      ],
+      "result": "conflicting",
+      "note": "82y4m4d vs 83y4m4d vs 1000 months; fifth 105 vs 110.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-death-rites",
+      "claim": "Sanah and si guthis organise funerals; membership compulsory for men.",
+      "sources": [
+        "src-rit-037",
+        "src-rit-038"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-death-rites",
+      "claim": "Eldest son performs father’s rites, youngest son mother’s.",
+      "sources": [
+        "src-rit-005"
+      ],
+      "result": "single-source",
+      "note": "Academic.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "digu-dyah",
+      "claim": "Newars observe Digu Puja yearly, organised by a Digu Puja Guthi of phuki.",
+      "sources": [
+        "src-rit-005"
+      ],
+      "result": "single-source",
+      "note": "Academic (Manandhar 2019, based on PhD).",
+      "domain": "rit"
+    },
+    {
+      "entityId": "chwasa",
+      "claim": "Chwasa are crossroads disposal places for placenta and deceased’s cloth.",
+      "sources": [
+        "src-rit-019"
+      ],
+      "result": "single-source",
+      "note": "Republica citing Nepal Bhasa Academy dictionary.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "claim": "Deity alternates between Bungamati and Ta Baha, Patan.",
+      "sources": [
+        "src-rit-062",
+        "src-rit-007"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "claim": "Association with Matsyendranath from the 17th century.",
+      "sources": [
+        "src-rit-062"
+      ],
+      "result": "single-source",
+      "note": "Alsop, museum essay.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "kumari-of-patan",
+      "claim": "Patan Kumari chosen from Bajracharya lineage of Hakha Bahal.",
+      "sources": [
+        "src-rit-010",
+        "src-rit-009"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "kumari-of-patan",
+      "claim": "Nihira Bajracharya selected February 2018.",
+      "sources": [
+        "src-rit-011",
+        "src-rit-009"
+      ],
+      "result": "corroborated",
+      "note": "Current status in 2026 not verified.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-buddhism",
+      "claim": "Non-celibate clergy of Vajracharyas and Shakyas; Sanskrit liturgy.",
+      "sources": [
+        "src-rit-008",
+        "src-rit-054",
+        "src-rit-057"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-buddhism",
+      "claim": "Every baha has chaitya, public shrine and agam.",
+      "sources": [
+        "src-rit-015"
+      ],
+      "result": "single-source",
+      "note": "Museum source (Rubin).",
+      "domain": "rit"
+    },
+    {
+      "entityId": "vajracharya-priests",
+      "claim": "Jyapus in Kathmandu and Patan invite Vajracharya priests, in Bhaktapur Brahmans.",
+      "sources": [
+        "src-rit-055"
+      ],
+      "result": "single-source",
+      "note": "Wikipedia, citing Gellner.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "shakya-community",
+      "claim": "Shakyas traditionally work as goldsmiths.",
+      "sources": [
+        "src-rit-055",
+        "src-rit-058"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "hindu-buddhist-syncretism",
+      "claim": "Bunga Dyah worshipped by Buddhists as Karunamaya and Hindus as Rato Machhindranath.",
+      "sources": [
+        "src-rit-062",
+        "src-rit-007"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "hindu-buddhist-syncretism",
+      "claim": "Kumari is Taleju for Hindus and Vajradevi for Buddhists.",
+      "sources": [
+        "src-rit-010",
+        "src-rit-009"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ajima-mother-goddesses",
+      "claim": "Harati is protector of children and was worshipped against smallpox.",
+      "sources": [
+        "src-rit-020",
+        "src-rit-025"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ajima-mother-goddesses",
+      "claim": "Ajima = aji (grandmother) + ma (mother).",
+      "sources": [
+        "src-rit-013",
+        "src-rit-025"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "nasa-dyah",
+      "claim": "Shrines are aniconic triangular wall openings.",
+      "sources": [
+        "src-rit-006",
+        "src-rit-014"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "nasa-dyah",
+      "claim": "Worship precedes music lessons.",
+      "sources": [
+        "src-rit-014",
+        "src-rit-032"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ganesh-worship",
+      "claim": "Ganesh is worshipped first in every ritual by Hindu and Buddhist Newars.",
+      "sources": [
+        "src-rit-023",
+        "src-rit-056"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "ganesh-worship",
+      "claim": "Membership of the four Binayaks.",
+      "sources": [
+        "src-rit-023",
+        "src-rit-027",
+        "src-rit-028",
+        "src-rit-029"
+      ],
+      "result": "conflicting",
+      "note": "Chandra vs Karya Binayak.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "kumbheshwar-shiva",
+      "claim": "Built c.1392 by Jayasthiti Malla; pond believed fed from Gosainkunda.",
+      "sources": [
+        "src-rit-012",
+        "src-rit-026",
+        "src-rit-021"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "kumbheshwar-shiva",
+      "claim": "Linga placed in the pond for Janai Purnima.",
+      "sources": [
+        "src-rit-016",
+        "src-rit-026",
+        "src-rit-022"
+      ],
+      "result": "corroborated",
+      "note": "Metal described differently.",
+      "domain": "rit"
+    },
+    {
+      "entityId": "dyah-chhen",
+      "claim": "Dyo chhen means god’s house; interiors restricted to initiates.",
+      "sources": [
+        "src-rit-024",
+        "src-rit-015"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    },
+    {
+      "entityId": "agam-dyah",
+      "claim": "Agam access limited to initiated senior members.",
+      "sources": [
+        "src-rit-015",
+        "src-rit-059"
+      ],
+      "result": "corroborated",
+      "note": "",
+      "domain": "rit"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-janku-ceremony-5",
+ "hash": "3ba500e2c1b4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7675,
+ "text": "In the evening the elder blesses the whole family and receives gifts. More Janku may follow at older ages.",
+ "seconds": 7.15,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

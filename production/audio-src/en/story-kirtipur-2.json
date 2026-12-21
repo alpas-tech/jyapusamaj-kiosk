@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-2",
+ "hash": "1f6da9d1d953",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7043,
+ "text": "In 1757 the town's defenders drove back the Gorkhali army, and the Gorkhali commander Kalu Pande was killed. In 1764 they repelled a second night attack.",
+ "seconds": 14.15,
+ "charsPerSec": 10.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

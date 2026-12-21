@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-3",
+ "hash": "8f4b854062e4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7700,
+ "text": "A man-eating ogre called Gurumapa came near. Kesh Chandra called him uncle and asked him to carry the gold home, promising him a feast and any child whose parents called his name.",
+ "seconds": 13.075,
+ "charsPerSec": 13.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

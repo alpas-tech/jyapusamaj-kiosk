@@ -1,0 +1,18 @@
+{
+ "id": "story-pahan-charhe-2",
+ "hash": "1b37c2fb4be7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7519,
+ "text": "At Nyata in Kathmandu, masked dancers of the goddess Ajima perform through the night.",
+ "seconds": 5.95,
+ "charsPerSec": 14.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "topic-ghode-jatra",
+ "hash": "f1f1f0413485",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7102,
+ "text": "घोडेजात्रा। चैत्र औँसीमा मनाइने काठमाडौँको घोडाको चाड, जसमा नेपाली सेनाले टुँडिखेलमा राष्ट्र प्रमुखका अगाडि घोडाको प्रदर्शन गर्छ। यसको जरा गुरुमापा राक्षसलाई भगाएको एउटा किंवदन्तीमा छ।",
+ "seconds": 14.4,
+ "charsPerSec": 12.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

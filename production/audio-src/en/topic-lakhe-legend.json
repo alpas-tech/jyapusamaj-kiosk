@@ -1,0 +1,18 @@
+{
+ "id": "topic-lakhe-legend",
+ "hash": "a1648799d694",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7005,
+ "text": "Lakhe, the demon protector. Lakhe are fanged, wild-haired demons of Newar folklore who, legend says, once lived in forests but became protectors of the towns. The best-known tale tells of a Lakhe who fell in love with a town girl and was spared on condition he guard its children. The Lakhe is one of the most recognisable figures of Newar festival culture and a symbol of protection.",
+ "seconds": 24.7,
+ "charsPerSec": 15.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

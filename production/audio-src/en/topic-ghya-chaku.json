@@ -1,0 +1,18 @@
+{
+ "id": "topic-ghya-chaku",
+ "hash": "c63edb5f3e32",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7740,
+ "text": "Ghya Chaku. Chaku is a glossy taffy made by boiling cane jaggery and pulling it hundreds of times. Eaten with ghee on Ghya Chaku Sanhu, the first day of Magh, it is believed to warm the body at the end of deep winter. Chaku also fills yomari. Chaku is described by the Kathmandu Post as central to Newar culture.",
+ "seconds": 21.6,
+ "charsPerSec": 14.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

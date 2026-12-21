@@ -1,0 +1,51 @@
+{
+  "id": "story-shah-unification",
+  "entityId": "shah-unification",
+  "title": "The fall of the three kingdoms",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#5a3a22",
+    "#8b2e16",
+    "#3e6b48",
+    "#efe3c8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A king from the hills",
+      "narration": "Prithvi Narayan Shah, king of the hill state of Gorkha, spent many years trying to win the rich cities of the Kathmandu Valley.",
+      "spoken": "Prithvi Narayan Shah, king of the hill state of Gorkha, spent many years trying to win the rich cities of the Kathmandu Valley.",
+      "visual": "mountain-valley",
+      "audioId": "story-shah-unification-1",
+      "hash": "1d19978d9eda"
+    },
+    {
+      "n": 2,
+      "heading": "Kathmandu falls",
+      "narration": "On the night of 26 September 1768 his forces entered Kathmandu. King Jaya Prakash Malla, betrayed by his nobles, fled to Patan.",
+      "spoken": "On the night of 26 September 1768 his forces entered Kathmandu. King Jaya Prakash Malla, betrayed by his nobles, fled to Patan.",
+      "visual": "palace",
+      "audioId": "story-shah-unification-2",
+      "hash": "ab6b3c47ec8f"
+    },
+    {
+      "n": 3,
+      "heading": "Patan surrenders",
+      "narration": "Later in 1768 Patan was annexed. Accounts differ: some describe a peaceful takeover, others a siege and a deal with Patan's nobles, who were later killed.",
+      "spoken": "Later in 1768 Patan was annexed. Accounts differ: some describe a peaceful takeover, others a siege and a deal with Patan's nobles, who were later killed.",
+      "visual": "map",
+      "audioId": "story-shah-unification-3",
+      "hash": "62b025dc8423"
+    },
+    {
+      "n": 4,
+      "heading": "The last stronghold",
+      "narration": "The Malla kings gathered in Bhaktapur, but it fell in 1769. The Malla age was over, and Kathmandu became the capital of a new, unified Nepal.",
+      "spoken": "The Malla kings gathered in Bhaktapur, but it fell in 1769. The Malla age was over, and Kathmandu became the capital of a new, unified Nepal.",
+      "visual": "timeline",
+      "audioId": "story-shah-unification-4",
+      "hash": "b4deaefcf2d7"
+    }
+  ]
+}

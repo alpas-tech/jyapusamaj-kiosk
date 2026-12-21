@@ -1,0 +1,83 @@
+{
+  "id": "history-of-lalitpur",
+  "category": "history",
+  "subcategory": "city-history",
+  "title": { "en": "History of Lalitpur (Patan)", "ne": "ललितपुर राज्य", "new": null },
+  "altNames": ["Kingdom of Lalitpur", "Kingdom of Patan", "Lalitapura Rajya"],
+  "nepalBhasa": [
+    { "term": null, "romanized": "Yala", "meaning": "Nepal Bhasa name of the city and kingdom" }
+  ],
+  "summary": "From a Licchavi-era centre of trade and religion, Patan became the capital of an independent Malla kingdom from 1482 until its annexation by Gorkha in 1768. Its kings, nobles and guthis built the temples and palace squares that still define the city.",
+  "description": "Local tradition and some modern accounts date the founding of Patan to the 3rd century CE, attributing it to a King Varadeva, and link its four ancient stupas to a visit by Emperor Ashoka; historians treat both claims with caution. In the Licchavi period (c. 400 to 879 CE) Patan was a centre of trade and religion, and Licchavi-era inscriptions and chaityas survive in the city. Under the early Malla kings, Jayasthiti Malla controlled Patan by 1370 and ruled it with full royal titles. After King Yaksha Malla died in 1482 the valley was divided, and Lalitpur became one of three rival kingdoms, alongside Kathmandu and Bhaktapur, with a territory reaching south to Makwanpur. Sivasimha Malla of Kathmandu conquered Patan in 1597, but in 1619 his grandson Siddhi Narasimha Malla declared Patan independent. Siddhi Narasimha (1619–1661) and his son Shrinivasa Malla (1661–1685) built much of Patan Durbar Square, and Yoganarendra Malla's gilded pillar statue was raised in 1693. Buddhism remained especially strong in Patan throughout the Malla period. In the 18th century powerful noble families, known as the Pradhans, increasingly controlled the throne and frequently replaced kings. In 1768 Prithvi Narayan Shah of Gorkha annexed Lalitpur, and the Malla kingdoms came to an end with the fall of Bhaktapur in 1769.",
+  "history": "Key rulers of Malla Lalitpur, as listed by Wikipedia: Siddhi Narasimha Malla (1619–1661), Shrinivasa Malla (1661–1685 or 1687), Yoganarendra Malla (to 1705), followed by a series of short reigns as nobles ('Kajis' or Pradhans) shuffled kings, ending with Tej Narasimha Malla in 1768. After the conquest, the Gorkhalis plundered the city, executed its leading nobles and dismantled parts of the royal palace, according to accounts summarised on Wikipedia; Patan then lost its autonomy and declined economically.",
+  "culturalSignificance": "The Malla kings of Patan were patrons of Newar drama, music and architecture; Siddhi Narasimha wrote the first known Newar-language drama and started the Kartik Nach dance-drama still performed yearly in Patan.",
+  "religiousSignificance": "Malla kings acted as protectors of dharma, building temples, while Patan's many Buddhist monasteries made it a stronghold of Newar Buddhism.",
+  "socialSignificance": "Patan was governed through a mix of royal power, noble families (pradhan) and community guthis, which together organised the city's festivals and public works.",
+  "traditions": ["Kartik Nach dance-drama", "Rato Machhindranath Jatra", "Krishna Janmashtami at Krishna Mandir"],
+  "geography": ["Lalitpur (Patan)", "Kathmandu Valley", "Makwanpur (southern limit of the kingdom)"],
+  "period": "c. 3rd century CE (traditional) to 1768 CE; modern city to present",
+  "communities": ["Newar", "Jyapu", "Shakya", "Vajracharya", "Pradhan noble families"],
+  "regionalVariations": [
+    { "place": "Founding legends", "note": "Sources differ: Wikipedia credits a King Varadeva with founding the city in 290 CE; another legend, reported by Nepali Times, links the name Lalitpur to a farmer named Lalit." }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": ["Division of the valley 1482", "Conquest by Sivasimha Malla 1597", "Independence under Siddhi Narasimha Malla 1619", "Krishna Mandir built 1636/1637", "Yoganarendra Malla pillar 1693", "Gorkha annexation 1768"],
+  "facts": [
+    "Lalitpur was an independent Malla kingdom from 1482 until 1768.",
+    "Siddhi Narasimha Malla declared Patan independent of Kantipur (Kathmandu) in 1619.",
+    "Yoganarendra Malla's pillar statue in Patan Durbar Square was erected in 1693.",
+    "Buddhism remained especially strong in Patan during the Malla period."
+  ],
+  "audiences": {
+    "child": "Long ago Patan had its own kings. They built golden temples and palaces, until a king from Gorkha took over the city in 1768.",
+    "tourist": "Patan Durbar Square shows the city's royal past: the palace courtyards, Krishna Mandir (1636–37) and the pillar of King Yoganarendra Malla (1693) were all built by Patan's Malla kings.",
+    "advanced": "Late Malla Patan is notable for the growing power of noble lineages (pradhan) over the throne; Wikipedia's account of the 1768 fall, including the betrayal and execution of the Pradhans at Teku, is partly unsourced and should be read with caution."
+  },
+  "timeline": [
+    { "date": "1370 CE", "sortYear": 1370, "label": "Jayasthiti Malla controls Patan", "sources": ["src-hist-039"] },
+    { "date": "1482 CE", "sortYear": 1482, "label": "Valley divided after Yaksha Malla's death; Lalitpur becomes a separate kingdom", "sources": ["src-hist-022", "src-hist-040"] },
+    { "date": "1597 CE", "sortYear": 1597, "label": "Sivasimha Malla of Kathmandu conquers Patan", "sources": ["src-hist-040"] },
+    { "date": "1619 CE", "sortYear": 1619, "label": "Siddhi Narasimha Malla declares Patan independent", "sources": ["src-hist-023", "src-hist-024"] },
+    { "date": "1693 CE", "sortYear": 1693, "label": "Pillar with statue of King Yoganarendra Malla erected in Patan Durbar Square", "sources": ["src-hist-032"] },
+    { "date": "1768 CE", "sortYear": 1768, "label": "Prithvi Narayan Shah annexes Lalitpur", "sources": ["src-hist-002", "src-hist-024", "src-hist-026"] }
+  ],
+  "related": [
+    { "id": "lalitpur-city", "relation": "history of" },
+    { "id": "malla-period", "relation": "flourished in" },
+    { "id": "siddhi-narasimha-malla", "relation": "king of" },
+    { "id": "srinivasa-malla", "relation": "king of" },
+    { "id": "shah-unification", "relation": "ended by" },
+    { "id": "licchavi-period", "relation": "early centre in" },
+    { "id": "patan-durbar-square", "relation": "royal palace of" },
+    { "id": "krishna-mandir", "relation": "built during" }
+  ],
+  "sources": ["src-hist-002", "src-hist-022", "src-hist-023", "src-hist-024", "src-hist-026", "src-hist-032", "src-hist-037", "src-hist-038", "src-hist-039", "src-hist-040"],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "not-started" },
+  "visual": {
+    "template": "palace",
+    "palette": ["#8b2e16", "#c9a227", "#4a3b2a", "#efe3c8"],
+    "features": ["Malla palace with tiered roofs", "Stone pillar topped by a kneeling king statue", "Shikhara temple of stone beside it", "Brick-paved square"],
+    "caption": "Artistic reconstruction of Malla-era Patan Durbar Square"
+  },
+  "story": {
+    "title": "The kingdom of Yala",
+    "scenes": [
+      { "heading": "An ancient city", "narration": "Patan, called Yala in Nepal Bhasa, was already a centre of trade and religion in the Licchavi period. Four great earthen stupas still stand around its edges.", "visual": "stupa" },
+      { "heading": "Three kingdoms", "narration": "After King Yaksha Malla died in 1482, the Kathmandu Valley was divided. Patan became a kingdom of its own, competing with Kathmandu and Bhaktapur.", "visual": "map" },
+      { "heading": "A devout king", "narration": "In 1619 Siddhi Narasimha Malla declared Patan independent. He built the stone Krishna Mandir and wrote plays in Nepal Bhasa, before giving up his throne for a religious life.", "visual": "shikhara-temple" },
+      { "heading": "Nobles and kings", "narration": "In the eighteenth century, powerful noble families called the Pradhans controlled the throne and often replaced kings, weakening the kingdom.", "visual": "palace" },
+      { "heading": "The end of the kingdom", "narration": "In 1768 Prithvi Narayan Shah of Gorkha annexed Lalitpur. A year later Bhaktapur fell too, and the age of the Malla kings came to an end.", "visual": "timeline" }
+    ]
+  },
+  "quiz": [
+    { "q": "From which year was Lalitpur a separate Malla kingdom?", "options": ["879", "1482", "1768", "1994"], "answer": 1, "explain": "The valley was divided after Yaksha Malla's death in 1482." },
+    { "q": "Who annexed Lalitpur in 1768?", "options": ["Jayasthiti Malla", "Prithvi Narayan Shah", "Manadeva", "Yaksha Malla"], "answer": 1, "explain": "Prithvi Narayan Shah of Gorkha annexed Lalitpur in 1768." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

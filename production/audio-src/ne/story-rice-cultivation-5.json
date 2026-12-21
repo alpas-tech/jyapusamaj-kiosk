@@ -1,0 +1,17 @@
+{
+ "id": "story-rice-cultivation-5",
+ "hash": "9d022c899e0b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7026,
+ "text": "धान काटेपछि ज्यापु किसानहरू कु भनिने कोदालोले खेत खन्छन् र जाडोका तरकारी लगाउँछन्, त्यसैले जमिन कहिल्यै खाली रहँदैन।",
+ "seconds": 10.4,
+ "charsPerSec": 11.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

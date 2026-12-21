@@ -1,0 +1,51 @@
+{
+  "id": "story-lakhe-legend",
+  "entityId": "lakhe-legend",
+  "title": "The Lakhe who fell in love",
+  "category": "folklore",
+  "status": "published",
+  "palette": [
+    "#c1121f",
+    "#ffd60a",
+    "#1b1b1b",
+    "#fefae0"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Demons of the forest",
+      "narration": "Newar stories say that Lakhe demons once lived in the forests around the valley towns, with fierce red faces, fangs and wild manes of hair.",
+      "spoken": "Newar stories say that Lakhe demons once lived in the forests around the valley towns, with fierce red faces, fangs and wild manes of hair.",
+      "visual": "mountain-valley",
+      "audioId": "story-lakhe-legend-1",
+      "hash": "3b05c809ec50"
+    },
+    {
+      "n": 2,
+      "heading": "A secret visitor",
+      "narration": "In Majipa, a Lakhe fell in love with a local girl. He took human form and visited her in secret.",
+      "spoken": "In Majipa, a Lakhe fell in love with a local girl. He took human form and visited her in secret.",
+      "visual": "storyteller",
+      "audioId": "story-lakhe-legend-2",
+      "hash": "0d94065502c0"
+    },
+    {
+      "n": 3,
+      "heading": "Caught!",
+      "narration": "The townspeople caught him. But the king did not punish him. He offered the Lakhe a life with the girl, if he would stop eating people and protect the children of the town.",
+      "spoken": "The townspeople caught him. But the king did not punish him. He offered the Lakhe a life with the girl, if he would stop eating people and protect the children of the town.",
+      "visual": "palace",
+      "audioId": "story-lakhe-legend-3",
+      "hash": "e8c0cd50534b"
+    },
+    {
+      "n": 4,
+      "heading": "Guardian of the streets",
+      "narration": "Today the Lakhe dances through the streets in a red mask, while a little boy named Jhyalincha teases him and runs away. People offer him food and honour him as a protector.",
+      "spoken": "Today the Lakhe dances through the streets in a red mask, while a little boy named Jhyalincha teases him and runs away. People offer him food and honour him as a protector.",
+      "visual": "masked-dance",
+      "audioId": "story-lakhe-legend-4",
+      "hash": "1529dfc4caaa"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "golden-temple-hiranya-varna-mahavihar",
+  "category": "heritage-sites",
+  "subcategory": "Buddhist monastery (baha)",
+  "title": {
+    "en": "Golden Temple (Hiranya Varna Mahavihar)",
+    "ne": "हिरण्य वर्ण महाविहार",
+    "new": "क्वबहा:"
+  },
+  "altNames": [
+    "Kwa Bahal",
+    "Kwa Baha",
+    "Bhaskaradeva Samskarita Hiranyavarna Mahavihara",
+    "Golden Temple of Patan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "क्वबहा:",
+      "romanized": "Kwa Baha",
+      "meaning": "local Newar name of the monastery"
+    },
+    {
+      "term": null,
+      "romanized": "Kwabaju",
+      "meaning": "affectionate local name for the main Buddha image"
+    },
+    {
+      "term": null,
+      "romanized": "kvahpah dyah",
+      "meaning": "public shrine deity of a baha"
+    },
+    {
+      "term": null,
+      "romanized": "agam",
+      "meaning": "secret esoteric shrine"
+    },
+    {
+      "term": null,
+      "romanized": "Bapacha",
+      "meaning": "boy priest who serves the main shrine"
+    }
+  ],
+  "summary": "A Newar Buddhist monastery courtyard in north Patan, famous for its gilded three-roofed main temple. Its Sanskrit name means 'gold-coloured great monastery'. Boys under twelve serve as its priests for a month at a time, and it keeps a centuries-old Prajnaparamita manuscript written in gold.",
+  "description": "Hiranya Varna Mahavihar, known locally as Kwa Baha, follows the classic baha plan: a nearly square courtyard entered from the east, with the main shrine on the west. The main temple has three gilt roofs, and its top roof carries thirteen gilt chaityas. In the centre of the courtyard an open pagoda shelters a small chaitya of Swayambhu, the monastery's lineage deity. The main shrine holds a Buddha image that locals call Kwabaju. Scholars identify it as Akshobhya and most date it to the 11th century. Directly above the public shrine is a secret tantric shrine open only to initiated senior members. The temple's golden shine comes from polished gilded copper. Two golden elephants standing on tortoises flank the entrance. The monastery is cared for by Shakya and Vajracharya householder monks and supported by a guthi (community trust).",
+  "history": "Founding dates differ. The Rubin Museum says the Thakuri king Bhaskara Deva (r. 1045–1048) founded it in the mid-11th century to house a metal Buddha image found in the ruins of an older monastery. Wikipedia credits a 12th-century king, Bhaskar Varman, and also gives 1409. According to the monastery's chronicle, the king was told in a dream to build where a rat chased a cat, and rats are still fed there daily. The silver torana over the main shrine replaced an earlier gilt copper one during the reign of Prithvi Bir Bikram Shah (1881–1911). The 2015 earthquake damaged the courtyard buildings, and restoration began in July 2021.",
+  "culturalSignificance": "It is one of the finest surviving examples of the Newar Buddhist baha. It also preserves living customs such as boy priests and a manuscript that the guthi restores in a traditional way.",
+  "religiousSignificance": "Every baha must have three elements: a chaitya, a public shrine deity (kvahpah dyah) and a secret tantric shrine (agam). The courtyard has all three. Devotees make the Pancha Daan offering of rice, salt, money and pulses, and they can ask for recitations of the Prajnaparamita for events such as weddings or illness.",
+  "socialSignificance": "Membership and initiation are limited to male Shakyas and Vajracharyas linked to the monastery. Each year's twelve assistant priests host a feast at Nagbahal at year's end, and they help organise the Samyak festival every five years.",
+  "traditions": [
+    "Boy priests (Bapacha) serve for one month each",
+    "Feeding of rats before closing",
+    "Annual milk offering over the Swayambhu chaitya",
+    "Restoration of the Prajnaparamita manuscript during malamaas"
+  ],
+  "geography": [
+    "Kwalakhu, north Patan, Lalitpur"
+  ],
+  "period": "Founded c. 11th–12th century (dates disputed); present buildings of later periods",
+  "communities": [
+    "Shakya",
+    "Vajracharya",
+    "Newar Buddhists"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "The founding is given as mid-11th century under Bhaskara Deva (Rubin Museum), 12th century under Bhaskar Varman, or 1409 (Wikipedia infobox)."
+    }
+  ],
+  "practices": [
+    "Twice-daily bell-ringing round by the boy priest",
+    "Pancha Daan offering",
+    "Recitation of the Prajnaparamita on request"
+  ],
+  "process": null,
+  "symbolism": [
+    "Gold colour as the radiance of the Buddha",
+    "Rat chasing a cat as the sign of the founding site",
+    "Swayambhu chaitya as lineage deity"
+  ],
+  "events": [
+    "Samyak festival (every five years)",
+    "Manuscript restoration (2023)"
+  ],
+  "facts": [
+    "The Prajnaparamita manuscript is written in gold ink in Ranjana script on black-coated paper.",
+    "Its pages are blackened with a coating that also protects against insects.",
+    "The 2023 restoration used 11.7 grams of gold and took ten guthi members 25 days.",
+    "The guthi does not allow digital scans of the manuscript."
+  ],
+  "audiences": {
+    "child": "At the Golden Temple, a boy younger than twelve can be the temple's priest for a whole month! The temple shines like gold, and people even feed the rats here because of an old story about a rat chasing a cat.",
+    "tourist": "The Golden Temple is in Kwalakhu, north Patan, a short walk from Patan Durbar Square. Follow the rules posted at the entrance, and walk around the courtyard respectfully. There is a small entry fee.",
+    "advanced": "Rubin Museum scholarship identifies the main image as Akshobhya and dates it to the 11th century, though local tradition claims an older origin. The founding dates are inconsistent across sources, and the Kvabahaya Vamshavali chronicle is the basis for the legend."
+  },
+  "timeline": [
+    {
+      "date": "c. 1045–1048 CE",
+      "sortYear": 1046,
+      "label": "Founded by King Bhaskara Deva according to the Rubin Museum",
+      "sources": [
+        "src-arch-007"
+      ]
+    },
+    {
+      "date": "1881–1911 CE",
+      "sortYear": 1900,
+      "label": "Silver torana replaces the gilt copper original",
+      "sources": [
+        "src-arch-005"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake damages the courtyard buildings",
+      "sources": [
+        "src-arch-005"
+      ]
+    },
+    {
+      "date": "July 2021",
+      "sortYear": 2021,
+      "label": "Restoration begins",
+      "sources": [
+        "src-arch-005"
+      ]
+    },
+    {
+      "date": "September 2023",
+      "sortYear": 2023,
+      "label": "Guthi restores the gold-lettered Prajnaparamita manuscript",
+      "sources": [
+        "src-arch-006"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "bahal-courtyard",
+      "relation": "classic example of"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "cared for by"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "cared for by"
+    },
+    {
+      "id": "samyak-mahadan",
+      "relation": "assistant priests organise"
+    },
+    {
+      "id": "ranjana-script",
+      "relation": "manuscript written in"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "maintained by a"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "adorned with"
+    }
+  ],
+  "sources": [
+    "src-arch-005",
+    "src-arch-006",
+    "src-arch-007"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#d4a017",
+      "#8b2e1f",
+      "#5a3a22",
+      "#e8d8a8"
+    ],
+    "features": [
+      "Main temple with three gilt roofs",
+      "Thirteen gilt chaityas on the top roof",
+      "Open pagoda sheltering a Swayambhu chaitya in the centre",
+      "Stone gate flanked by stone lions",
+      "Golden elephants standing on tortoises"
+    ],
+    "caption": "Artistic reconstruction of the Kwa Baha courtyard"
+  },
+  "story": {
+    "title": "Where the rat chased the cat",
+    "scenes": [
+      {
+        "heading": "A dream",
+        "narration": "The monastery chronicle tells that a king was shown a Buddha image in a dream and told to build a monastery in a special place.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The sign",
+        "narration": "The place would have a pond that never dried up, and there a rat would chase a cat. The king found a rat chasing a cat and built the monastery on that spot.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "Rats are still fed",
+        "narration": "To remember the story, rats are still fed in the courtyard every day before it closes.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "The boy priest",
+        "narration": "Today a boy under twelve serves as the main priest for one month. Twice a day he walks round the area ringing a bell, and he stays silent the rest of the time.",
+        "visual": "courtyard"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "How long does each boy priest serve at the Golden Temple?",
+      "options": [
+        "One day",
+        "One month",
+        "Twelve years"
+      ],
+      "answer": 1,
+      "explain": "Each boy priest (Bapacha) serves for one month."
+    },
+    {
+      "q": "According to legend, which sign showed the king where to build?",
+      "options": [
+        "A rat chasing a cat",
+        "A white elephant",
+        "A falling star"
+      ],
+      "answer": 0,
+      "explain": "The chronicle says the site was where a rat chased a cat."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

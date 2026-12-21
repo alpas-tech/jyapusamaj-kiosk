@@ -1,0 +1,65 @@
+{
+  "_note": "Corrections applied at photos:register after curator hand-back review (main agent, not a human review). kind=artwork marks a reproduction of a painting or manuscript: credited as such and never depth-animated.",
+  "overrides": {
+    "photo-rana-period-hridaya-jail": {
+      "kind": "artwork"
+    },
+    "photo-shah-unification-amar-chitrakar-portrait-of-king-prithvi-narayan-shah": {
+      "kind": "artwork"
+    },
+    "photo-shah-unification-prithvi-narayan-shah-with-senapati-shivaram-singh-basnyat": {
+      "kind": "artwork"
+    },
+    "photo-paubha-painting-anonymous-painted-banner-paubha-of-goddess-ushnishavijaya-wi": {
+      "kind": "artwork"
+    },
+    "photo-paubha-painting-paubha-painting-of-bejeweled-buddha-preaching-1648-ce-nepal": {
+      "kind": "artwork"
+    },
+    "photo-paubha-painting-paubha-waumha-tara": {
+      "kind": "artwork"
+    },
+    "photo-newar-buddhism-paubha-waumha-tara": {
+      "kind": "artwork"
+    },
+    "photo-bhujimol-script-1407-ce-naradasmriti-hindu-law-manuscript-sanskrit-bhujimol-": {
+      "kind": "artwork"
+    },
+    "photo-newar-literature-a-newar-language-palm-leaf-manuscript-written-in-bhujimol-an": {
+      "kind": "artwork"
+    },
+    "photo-newar-literature-a-newar-manuscript-of-ratneshvara-udbhava-pyakhan-written-by": {
+      "kind": "artwork"
+    },
+    "photo-newar-literature-manuscript-of-seventy-tales-of-the-parrot-written-in-newar": {
+      "kind": "artwork"
+    },
+    "photo-kumari-attire-patan-kumari-2018-04-18": {
+      "caption": "The Kumari of Patan in red with silver and gold ornaments and painted eye, April 2018",
+      "note": "child's personal name removed from the displayed caption"
+    },
+    "photo-kumari-legend-patan-kumari-2018-04-18": {
+      "caption": "The Kumari (living goddess) of Patan seated on her throne, April 2018",
+      "note": "child's personal name removed from the displayed caption"
+    },
+    "photo-kumari-of-patan-patan-kumari-2018-04-18": {
+      "caption": "The Kumari of Patan seated in ritual dress with attendants, April 2018",
+      "note": "child's personal name removed from the displayed caption"
+    },
+    "photo-ihi-attire-02": {
+      "withdraw": true,
+      "note": "identifiable girl at the conclusion of the Bahra seclusion rite (private rite of passage); protocol rule 4, children"
+    },
+    "photo-ihi-attire-03": {
+      "withdraw": true,
+      "note": "identifiable girl at the conclusion of the Bahra seclusion rite (private rite of passage); protocol rule 4, children"
+    },
+    "photo-jyapu-attire-female-a-newar-woman-lacma-m-91-134": {
+      "kind": "artwork"
+    },
+    "photo-rato-machhindranath-bunga-dyah-matsyendranath2-scene-2": {
+      "withdraw": true,
+      "note": "Duplicate: same image (identical SHA-256) as scene 4 of the same story; detected by tools/imgcheck.py. Scene 2 falls back to a different gallery photo."
+    }
+  }
+}

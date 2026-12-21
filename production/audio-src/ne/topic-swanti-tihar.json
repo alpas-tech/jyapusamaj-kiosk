@@ -1,0 +1,17 @@
+{
+ "id": "topic-swanti-tihar",
+ "hash": "0fe3f2e57b7b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7333,
+ "text": "स्वन्ती, नेवार तिहार। तिहारसँग मिल्दोजुल्दो नेवारहरूको बत्तीको चाड, जसमा काग, कुकुर, गाई, लक्ष्मी देवी, आफ्नै आत्मा, नेपाल संवत् नयाँ वर्ष सुरु गर्ने म्हपुजा, र दाजुभाइ, किजा पूजा, को सम्मान गरिन्छ।",
+ "seconds": 17.92,
+ "charsPerSec": 11.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

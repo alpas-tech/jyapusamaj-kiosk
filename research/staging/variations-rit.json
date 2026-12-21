@@ -1,0 +1,329 @@
+[
+  {
+    "entityId": "macha-janko",
+    "topic": "Age of first rice feeding",
+    "variants": [
+      {
+        "place": "Kathmandu Valley (Hinduism Today)",
+        "practice": "Girls 5 months, boys 7 months",
+        "sources": [
+          "src-rit-001"
+        ]
+      },
+      {
+        "place": "Kathmandu Valley (ECS Nepal)",
+        "practice": "Girls about 5 months, boys about 6 months",
+        "sources": [
+          "src-rit-042"
+        ]
+      },
+      {
+        "place": "Diaspora (Portland)",
+        "practice": "Daughters 5, sons 6 months; Gurumandala puja first",
+        "sources": [
+          "src-rit-051"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "ihi-bel-bibaha",
+    "topic": "Divine groom",
+    "variants": [
+      {
+        "place": "Hindu households",
+        "practice": "Vishnu or Suvarna Kumar",
+        "sources": [
+          "src-rit-001",
+          "src-rit-040"
+        ]
+      },
+      {
+        "place": "Buddhist households",
+        "practice": "Sudhana Kumara; bel as Bodhi Chitta",
+        "sources": [
+          "src-rit-001",
+          "src-rit-041"
+        ]
+      },
+      {
+        "place": "Jyapu families",
+        "practice": "Vishnu or Shiva; ihi parsi sari; thread-making",
+        "sources": [
+          "src-rit-035"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "bahra-chuyegu",
+    "topic": "Duration",
+    "variants": [
+      {
+        "place": "Allen / Shrestha",
+        "practice": "11 days in the room, emergence on the 12th",
+        "sources": [
+          "src-rit-036",
+          "src-rit-035"
+        ]
+      },
+      {
+        "place": "ECS / Wikipedia / Hinduism Today",
+        "practice": "12 days",
+        "sources": [
+          "src-rit-042",
+          "src-rit-002",
+          "src-rit-001"
+        ]
+      },
+      {
+        "place": "Modern urban practice",
+        "practice": "Shortened, or a few days at a Theravada vihar",
+        "sources": [
+          "src-rit-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kayta-puja",
+    "topic": "Form by caste",
+    "variants": [
+      {
+        "place": "Most Newar castes",
+        "practice": "One-day Keta/Kayta Puja",
+        "sources": [
+          "src-rit-043"
+        ]
+      },
+      {
+        "place": "Shakya and Vajracharya",
+        "practice": "Replaced by multi-day monastic initiation",
+        "sources": [
+          "src-rit-043",
+          "src-rit-057"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "bare-chuyegu",
+    "topic": "Number of days",
+    "variants": [
+      {
+        "place": "Most accounts",
+        "practice": "About four days",
+        "sources": [
+          "src-rit-057",
+          "src-rit-058",
+          "src-rit-059"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-wedding",
+    "topic": "Jyapu vs other Newar sequence",
+    "variants": [
+      {
+        "place": "Jyapu (Shrestha 2026)",
+        "practice": "Groom traditionally does not fetch bride; khwa swayegu before wanjala",
+        "sources": [
+          "src-rit-035"
+        ]
+      },
+      {
+        "place": "Other Newars",
+        "practice": "Wanjala before khwa swayegu",
+        "sources": [
+          "src-rit-035"
+        ]
+      },
+      {
+        "place": "Farmer castes historically",
+        "practice": "No swayamvar or kanyadan two generations ago",
+        "sources": [
+          "src-rit-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "janku-ceremony",
+    "topic": "Ages of later Janku",
+    "variants": [
+      {
+        "place": "Rubin / Hinduism Today",
+        "practice": "Chandraratha at 1000 months; fifth at 110y10m10d",
+        "sources": [
+          "src-rit-004",
+          "src-rit-001"
+        ]
+      },
+      {
+        "place": "Nepali Times",
+        "practice": "Second at 82y4m4d; fifth at 105y8m8d",
+        "sources": [
+          "src-rit-039"
+        ]
+      },
+      {
+        "place": "nepaliaustralian blog",
+        "practice": "Second at 83y4m4d",
+        "sources": [
+          "src-rit-050"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-death-rites",
+    "topic": "Women at cremation",
+    "variants": [
+      {
+        "place": "Shakya and Vajracharya families",
+        "practice": "Women do not go to the cremation site",
+        "sources": [
+          "src-rit-042"
+        ]
+      },
+      {
+        "place": "Other Newar groups",
+        "practice": "Women may join or lead the procession",
+        "sources": [
+          "src-rit-042"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "vajracharya-priests",
+    "topic": "Priest of Jyapu families",
+    "variants": [
+      {
+        "place": "Kathmandu and Patan",
+        "practice": "Vajracharya",
+        "sources": [
+          "src-rit-055"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Rajopadhyaya Brahman",
+        "sources": [
+          "src-rit-055"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumari-of-patan",
+    "topic": "Kumari caste by city",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "Bajracharya girls of Hakha Bahal",
+        "sources": [
+          "src-rit-010",
+          "src-rit-009"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Shakya girls",
+        "sources": [
+          "src-rit-009"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Shakya and Bajracharya",
+        "sources": [
+          "src-rit-009"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "ganesh-worship",
+    "topic": "The four Binayaks",
+    "variants": [
+      {
+        "place": "Most lists",
+        "practice": "Ashok, Surya, Jal, Chandra",
+        "sources": [
+          "src-rit-023",
+          "src-rit-028",
+          "src-rit-029"
+        ]
+      },
+      {
+        "place": "Karyabinayak article",
+        "practice": "Karya Binayak in place of Chandra",
+        "sources": [
+          "src-rit-027"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "rato-machhindranath-bunga-dyah",
+    "topic": "Name usage",
+    "variants": [
+      {
+        "place": "Bungamati",
+        "practice": "Bungadyah",
+        "sources": [
+          "src-rit-062"
+        ]
+      },
+      {
+        "place": "Elsewhere in the valley",
+        "practice": "Karunamaya; Hindus Rato Machhindranath",
+        "sources": [
+          "src-rit-062"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumbheshwar-shiva",
+    "topic": "Festival linga",
+    "variants": [
+      {
+        "place": "HAV database",
+        "practice": "Golden snake-coiled linga used once a year",
+        "sources": [
+          "src-rit-016"
+        ]
+      },
+      {
+        "place": "Wikipedia",
+        "practice": "Silver sheath on linga in pond pavilion",
+        "sources": [
+          "src-rit-026"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "ajima-mother-goddesses",
+    "topic": "Harati temple location at Swayambhu",
+    "variants": [
+      {
+        "place": "Republica",
+        "practice": "Right behind the stupa",
+        "sources": [
+          "src-rit-020"
+        ]
+      },
+      {
+        "place": "swoyambhustupa.com",
+        "practice": "Northwest of the stupa",
+        "sources": [
+          "src-rit-025"
+        ]
+      }
+    ]
+  }
+]

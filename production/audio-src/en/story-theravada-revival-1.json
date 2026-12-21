@@ -1,0 +1,18 @@
+{
+ "id": "story-theravada-revival-1",
+ "hash": "38cb7ad11305",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7346,
+ "text": "In the early twentieth century, a few young Newars wanted to live as celibate Buddhist monks. They travelled to India and Burma to be ordained in the Theravada tradition.",
+ "seconds": 10.35,
+ "charsPerSec": 16.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

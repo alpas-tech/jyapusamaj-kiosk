@@ -1,0 +1,17 @@
+{
+ "id": "topic-mha-puja",
+ "hash": "2b317ec82357",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7002,
+ "text": "म्हपुजा। आफ्नै शरीर र आत्माको पूजा गर्ने नेवार संस्कार, जुन स्वन्तीमा नेपाल संवत्को पहिलो दिनको साँझ गरिन्छ। यसमा परिवारका हरेक सदस्यका लागि एउटा मण्डल बनाइन्छ।",
+ "seconds": 16.0,
+ "charsPerSec": 10.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

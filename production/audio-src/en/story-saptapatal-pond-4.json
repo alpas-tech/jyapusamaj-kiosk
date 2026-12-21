@@ -1,0 +1,18 @@
+{
+ "id": "story-saptapatal-pond-4",
+ "hash": "019fe8b9f61e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7124,
+ "text": "Lalitpur Metropolitan City rebuilt the pond with a walkway, gardens and rest platforms. It opened in August 2026, and the city is now reviving the old canal.",
+ "seconds": 13.3,
+ "charsPerSec": 11.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

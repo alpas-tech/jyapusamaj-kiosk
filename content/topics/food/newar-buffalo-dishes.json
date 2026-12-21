@@ -1,0 +1,204 @@
+{
+  "id": "newar-buffalo-dishes",
+  "category": "food",
+  "subcategory": "meat and offal dishes",
+  "title": {
+    "en": "Newar Buffalo Dishes: Using the Whole Animal",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Buff dishes",
+    "Newar offal dishes",
+    "Bhuttan",
+    "Bhutan",
+    "Senla",
+    "Senlamu"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Nhyapu",
+      "meaning": "Buffalo brain, cooked with spices or boiled, sliced and fried"
+    },
+    {
+      "term": null,
+      "romanized": "Mye / Me",
+      "meaning": "Buffalo tongue"
+    },
+    {
+      "term": null,
+      "romanized": "Swan",
+      "meaning": "Lungs, often stuffed and fried"
+    },
+    {
+      "term": null,
+      "romanized": "Sen / Senla / Senlamu",
+      "meaning": "Buffalo liver dish"
+    },
+    {
+      "term": null,
+      "romanized": "Bhuttan (Bhutan)",
+      "meaning": "Stir-fried intestines and other digestive organs"
+    },
+    {
+      "term": null,
+      "romanized": "Bosyanndra",
+      "meaning": "Sausage-like intestine filled with seasoned blood"
+    },
+    {
+      "term": null,
+      "romanized": "Hi / Chwahi",
+      "meaning": "Blood dishes"
+    }
+  ],
+  "summary": "Newar cooks have long made use of nearly every part of the water buffalo: meat, skin, brain, tongue, lungs, liver, intestines, blood and bone marrow. Offal dishes such as bhuttan (fried intestines) and senla (liver) sit alongside choila, kachila and takha at feasts and in Newar eateries.",
+  "description": "In Newar cooking the water buffalo is the main source of meat, and one food writer describes the cuisine as a model of zero waste in which every part of the male buffalo is used. A 2025 list in The Annapurna Express names thirty dishes made from a single animal. Besides the well-known choila, kachila and the jellied takha, they include nhyapu (brain), mye (tongue), swan (lungs, often stuffed and fried), go (stomach), sen (liver), hi and chwahi (blood dishes), bosyanndra (intestine filled with seasoned blood), mikha (eyes), nhyepang (tail), sapu (tripe) and sapu mhicha (tripe stuffed with bone marrow). Bhuttan is stir-fried intestines: a Kathmandu Post review of Honacha in Patan describes it as intestines and liver flavoured mainly with cumin. The same dish, called bhutan, is eaten across Nepal, where it is usually made with goat, while Newar kitchens use buffalo. Senla is a liver dish, but sources disagree on how it is made: one describes raw ground liver with spices, another liver cooked with mustard oil and garlic. In winter, the bones are boiled for takha broth, removed in a sack and then reused as firewood.",
+  "history": "According to a Thecho guthi cook quoted by The Kathmandu Post, each guthi once slaughtered a whole buffalo and used all of it for takha and other feast dishes, but guthis now buy their meat instead. Offal dishes have since become standard in Newar eateries and bhattis (small taverns), such as Honacha in Patan, run by the same family for at least 60 to 70 years, and Newa Lahana in Kirtipur.",
+  "culturalSignificance": "Whole-animal cooking is presented as a point of pride in Newar food culture: one Kirtipur restaurant is described as celebrating 'every inch of the buffalo'. Several offal dishes, such as sapu mhicha, nhyapu and tongue, belong to the traditional feast (bhoye).",
+  "religiousSignificance": null,
+  "socialSignificance": "Preparing a whole buffalo was traditionally a collective task for guthi members cooking a shared feast. Today the same dishes have moved into restaurants and small taverns, where they are eaten as snacks with drinks.",
+  "traditions": [
+    "Guthi feasts once used a whole slaughtered buffalo",
+    "Offal dishes served at feasts and as snacks with aila or thwon",
+    "Takha and sanyakhuna made from buffalo skin and meat in winter"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan (Honacha)",
+    "Kirtipur (Newa Lahana)",
+    "Thecho, Lalitpur"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Nepal (non-Newar)",
+      "note": "Bhutan is widely eaten in Nepal and is usually made from goat tripe, liver and kidneys. The Newar version uses buffalo digestive organs."
+    },
+    {
+      "place": "Sources",
+      "note": "Senla is described as raw ground liver with spices in one reference work and as liver cooked with mustard oil and garlic in another."
+    },
+    {
+      "place": "Sources",
+      "note": "Bhuttan is described as stir-fried intestines in one source and as intestines and liver in another."
+    }
+  ],
+  "practices": [
+    "Nothing wasted: even boiled bones are reused as firewood",
+    "Skin used to make takha broth set like jelly",
+    "Offal fried, stuffed or spiced as separate dishes"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "One 2025 list counts 30 different dishes made from one buffalo.",
+    "Sapu mhicha is leaf tripe stuffed with bone marrow and fried.",
+    "In takha making, the bones are boiled in a sack and later used as firewood.",
+    "Bhuttan at Honacha in Patan is flavoured mainly with cumin."
+  ],
+  "audiences": {
+    "child": "Newar cooks waste almost nothing from a buffalo. Meat, tongue, liver and even bone marrow are all turned into different dishes!",
+    "tourist": "Try offal dishes such as bhuttan, sapu mhicha or fried tongue at traditional Newar eateries, for example Honacha beside Patan Durbar Square. Some dishes, such as kachila, are served raw.",
+    "advanced": "Most dish lists come from popular food writing, and the English glosses and spellings vary. Per Löwdin's 1986 study of Newar food, ritual and society, cited by Pandey (2018), would be the place to check feast order and ritual use of particular parts."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "choila",
+      "relation": "best-known buffalo dish"
+    },
+    {
+      "id": "kachila",
+      "relation": "raw buffalo dish in the same family"
+    },
+    {
+      "id": "takha",
+      "relation": "jellied dish made from leftover buffalo"
+    },
+    {
+      "id": "sapu-mhicha",
+      "relation": "offal feast dish"
+    },
+    {
+      "id": "swan-puka",
+      "relation": "stuffed lung dish"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "guthis once butchered whole buffalo for feasts"
+    },
+    {
+      "id": "aila",
+      "relation": "eaten with"
+    }
+  ],
+  "sources": [
+    "src-gapc-001",
+    "src-gapc-002",
+    "src-gapc-003",
+    "src-gapc-004",
+    "src-gapc-005",
+    "src-gapc-006",
+    "src-gapc-007",
+    "src-gapc-012"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#7A2E1F",
+      "#C98B3A",
+      "#E8D8A8",
+      "#3E6B2F",
+      "#B23A2A"
+    ],
+    "features": [
+      "several small dishes of fried offal on leaf plates",
+      "sapu mhicha parcels of tripe around marrow",
+      "a dish of fried intestine pieces spiced with cumin",
+      "beaten rice in the centre"
+    ],
+    "caption": "A spread of Newar buffalo dishes (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is bhuttan made from?",
+      "options": [
+        "Buffalo intestines",
+        "Rice flour",
+        "Black lentils",
+        "Bamboo shoots"
+      ],
+      "answer": 0,
+      "explain": "Bhuttan is stir-fried buffalo intestines; one Patan version also includes liver."
+    },
+    {
+      "q": "What happens to the bones after takha broth is made?",
+      "options": [
+        "They are thrown away",
+        "They are reused as firewood",
+        "They are carved into tools"
+      ],
+      "answer": 1,
+      "explain": "The bones are boiled in a sack, removed and then used as firewood, so nothing is wasted."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

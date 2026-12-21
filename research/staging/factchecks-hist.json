@@ -1,0 +1,320 @@
+[
+  {
+    "entityId": "newar-people",
+    "claim": "2021 census counted 1,341,363 Newars (4.6%)",
+    "sources": [
+      "src-hist-001"
+    ],
+    "result": "single-source",
+    "note": "Wikipedia citing census; not checked against CBS directly"
+  },
+  {
+    "entityId": "newar-people",
+    "claim": "Newar words appear in Licchavi Sanskrit inscriptions",
+    "sources": [
+      "src-hist-001",
+      "src-hist-021"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "jyapu-community",
+    "claim": "Jyapu are the largest Newar group; Maharjan and Dangol main subgroups",
+    "sources": [
+      "src-hist-008",
+      "src-hist-034",
+      "src-hist-035"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "jyapu-community",
+    "claim": "Meaning of 'Jyapu' relates to work / competent worker",
+    "sources": [
+      "src-hist-007",
+      "src-hist-009",
+      "src-hist-043"
+    ],
+    "result": "corroborated",
+    "note": "Wording differs slightly between sources"
+  },
+  {
+    "entityId": "jyapu-community",
+    "claim": "Jyapu about 44–45% of Newars",
+    "sources": [
+      "src-hist-034"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "jyapu-samaj-lalitpur",
+    "claim": "Founded 10 September 1994 (25 Bhadra 2051 BS, NS 1114)",
+    "sources": [
+      "src-hist-004",
+      "src-hist-010",
+      "src-hist-006"
+    ],
+    "result": "corroborated",
+    "note": "Exact day from organisation site; year corroborated by Awale 2022"
+  },
+  {
+    "entityId": "jyapu-samaj-lalitpur",
+    "claim": "Membership/population served",
+    "sources": [
+      "src-hist-004",
+      "src-hist-010",
+      "src-hist-042"
+    ],
+    "result": "conflicting",
+    "note": "30,000+ (website), ~70,000 (Awale 2022), 40,000+ Jyapus from three cities (OnlineKhabar)"
+  },
+  {
+    "entityId": "jyapu-museum-lalitpur",
+    "claim": "Museum opened October 2012 by Jyapu Samaj at Bhola Ganesh",
+    "sources": [
+      "src-hist-007",
+      "src-hist-004"
+    ],
+    "result": "corroborated",
+    "note": "Opening month from Nepali Times; location corroborated by Samaj website"
+  },
+  {
+    "entityId": "jyapu-day",
+    "claim": "Jyapu Day held on Yomari Punhi (Mangsir full moon)",
+    "sources": [
+      "src-hist-008",
+      "src-hist-011",
+      "src-hist-012"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "guthi-system",
+    "claim": "Guthi Sansthan created 1964; ~1.45m ropanis, 2,335 public guthis",
+    "sources": [
+      "src-hist-014",
+      "src-hist-016",
+      "src-hist-018"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "guthi-system",
+    "claim": "Guthi system dates to 5th century",
+    "sources": [
+      "src-hist-013",
+      "src-hist-016",
+      "src-hist-018"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia also gives '5th century B.C.', likely an error; we use 5th century CE"
+  },
+  {
+    "entityId": "guthi-bill-2019",
+    "claim": "Bill tabled 29 April 2019; withdrawal announced 18 June; rally 19 June",
+    "sources": [
+      "src-hist-014",
+      "src-hist-015",
+      "src-hist-016",
+      "src-hist-017"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "lalitpur-city",
+    "claim": "Yala is the Nepal Bhasa name; Patan the Sanskrit-derived name",
+    "sources": [
+      "src-hist-002",
+      "src-hist-037",
+      "src-hist-038"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "history-of-lalitpur",
+    "claim": "Kingdom of Lalitpur 1482–1768",
+    "sources": [
+      "src-hist-022",
+      "src-hist-024",
+      "src-hist-040"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "history-of-lalitpur",
+    "claim": "Sivasimha Malla conquered Patan in 1597",
+    "sources": [
+      "src-hist-040"
+    ],
+    "result": "single-source",
+    "note": "Siddhi Narasimha article mentions an 'around 1697' date which appears to be a typo"
+  },
+  {
+    "entityId": "kathmandu-valley",
+    "claim": "UNESCO listing 1979 with seven monument zones",
+    "sources": [
+      "src-hist-036",
+      "src-hist-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "licchavi-period",
+    "claim": "Earliest Licchavi inscription Manadeva 464 CE; last 733",
+    "sources": [
+      "src-hist-021",
+      "src-hist-038"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "malla-period",
+    "claim": "Arimalla first Malla king, 1200–1216",
+    "sources": [
+      "src-hist-022",
+      "src-hist-039"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "malla-period",
+    "claim": "Jayasthiti Malla codified law incl. caste; partly emblematic",
+    "sources": [
+      "src-hist-039",
+      "src-hist-034",
+      "src-hist-045"
+    ],
+    "result": "corroborated",
+    "note": "Gellner nuances the attribution"
+  },
+  {
+    "entityId": "siddhi-narasimha-malla",
+    "claim": "Reign 1619–1661",
+    "sources": [
+      "src-hist-023",
+      "src-hist-024"
+    ],
+    "result": "corroborated",
+    "note": "Both Wikipedia; treated as single-source family for verification"
+  },
+  {
+    "entityId": "siddhi-narasimha-malla",
+    "claim": "Krishna Mandir built 1636 or 1637",
+    "sources": [
+      "src-hist-023",
+      "src-hist-002"
+    ],
+    "result": "conflicting",
+    "note": "1636 vs 1637; a 1667 date elsewhere conflicts with his death"
+  },
+  {
+    "entityId": "srinivasa-malla",
+    "claim": "Abdication year",
+    "sources": [
+      "src-hist-025",
+      "src-hist-024"
+    ],
+    "result": "conflicting",
+    "note": "1685 vs 1687"
+  },
+  {
+    "entityId": "shah-unification",
+    "claim": "Kathmandu captured 26 Sept 1768",
+    "sources": [
+      "src-hist-041"
+    ],
+    "result": "single-source",
+    "note": "Cambridge History of Nepal (seen only in search results) gives 25 September"
+  },
+  {
+    "entityId": "shah-unification",
+    "claim": "Manner of Lalitpur's annexation",
+    "sources": [
+      "src-hist-002",
+      "src-hist-026"
+    ],
+    "result": "conflicting",
+    "note": "Peaceful annexation vs siege and execution of nobles"
+  },
+  {
+    "entityId": "nepal-sambat-era",
+    "claim": "Era began 20 October 879 CE",
+    "sources": [
+      "src-hist-027",
+      "src-hist-028",
+      "src-hist-044"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "nepal-sambat-era",
+    "claim": "Year of recognition as national calendar",
+    "sources": [
+      "src-hist-027",
+      "src-hist-028"
+    ],
+    "result": "conflicting",
+    "note": "2007 (nepalsambat.com) vs 25 Oct 2011 government decision (Wikipedia)"
+  },
+  {
+    "entityId": "ashoka-stupas-of-patan",
+    "claim": "Ashoka attribution",
+    "sources": [
+      "src-hist-029",
+      "src-hist-030",
+      "src-hist-002"
+    ],
+    "result": "conflicting",
+    "note": "Tradition vs Slusser (no evidence) and Snellgrove (late 4th c. CE)"
+  },
+  {
+    "entityId": "ashoka-stupas-of-patan",
+    "claim": "Southern stupa 47.40 m diameter, 11.80 m high",
+    "sources": [
+      "src-hist-029"
+    ],
+    "result": "single-source",
+    "note": "Gutschow quoted in Ranjitkar 2020"
+  },
+  {
+    "entityId": "2015-earthquake-and-recovery",
+    "claim": "Char Narayan, Harishankar destroyed; Yoganarendra statue fell",
+    "sources": [
+      "src-hist-032",
+      "src-hist-033"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "2015-earthquake-and-recovery",
+    "claim": "Char Narayan rebuilt by October 2019",
+    "sources": [
+      "src-hist-031"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "newar-caste-structure",
+    "claim": "Caste attested from Licchavi period",
+    "sources": [
+      "src-hist-034",
+      "src-hist-045"
+    ],
+    "result": "corroborated",
+    "note": null
+  }
+]

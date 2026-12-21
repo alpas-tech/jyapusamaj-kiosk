@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="From wax to gold: A figure in wax (generated artistic reconstruction)">
+<title>From wax to gold: A figure in wax — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#2e1d0d" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#5a4912" opacity=".12"/>
+<rect x="120" y="470" width="560" height="30" fill="#5a3520"/><path d="M360 470 Q350 360 400 340 Q450 360 440 470Z" fill="#b87333"/><circle cx="400" cy="315" r="34" fill="#b87333"/><path d="M340 470 Q400 440 460 470Z" fill="#935c29"/><path d="M370 280 Q400 230 430 280" fill="#ca7f38"/><path d="M180 470 L200 400 L280 400 L300 470Z" fill="#555"/><path d="M200 400 Q240 360 280 400" fill="#f39c12"/><path d="M520 470 Q520 400 560 380 Q600 400 600 470Z" fill="#c9a227"/>
+<rect x="0" y="594" width="800" height="6" fill="#b87333"/>
+</svg>

@@ -1,0 +1,164 @@
+[
+  {
+    "entityId": "saptapatal-pond",
+    "searched": [
+      "Category:Lagankhel, Patan",
+      "Saptapatal",
+      "Saptapatal Pokhari"
+    ],
+    "reason": "No Commons photo of the pond itself (before or after the 2020s revival); Lagankhel category holds only bus park, market and temple views."
+  },
+  {
+    "entityId": "bansuri",
+    "searched": [
+      "Category:Bansuri",
+      "Category:Flutes of Nepal",
+      "Newar flute bansuri"
+    ],
+    "reason": "Only generic or Indian bansuri photos and a Kathmandu flute seller; none shows a bansuri in a Newar dapha or flute ensemble."
+  },
+  {
+    "entityId": "khin",
+    "searched": [
+      "Category:Drums of Nepal",
+      "Category:Musical instruments of Nepal"
+    ],
+    "reason": "Drum photos are Rai/Kirati (Sakela) or unlabelled Kartik Naach drums; none identified as khin, dapha khin or lala khin."
+  },
+  {
+    "entityId": "mwali",
+    "searched": [
+      "Muhali OR mwali OR mohali",
+      "Category:Woodwinds of Nepal"
+    ],
+    "reason": "No licensed photo identified as the Newar mwali/muhali (search largely unavailable due to Commons rate limiting)."
+  },
+  {
+    "entityId": "naykhin",
+    "searched": [
+      "Naykhin OR nayakhin OR \"naya khin\"",
+      "Category:Drums of Nepal"
+    ],
+    "reason": "No photo identified as naykhin."
+  },
+  {
+    "entityId": "ponga",
+    "searched": [
+      "Category:Trumpets of Nepal",
+      "Category:Musical instruments of Nepal"
+    ],
+    "reason": "Trumpets of Nepal holds only Tibetan monastery long horns, not the Newar ponga."
+  },
+  {
+    "entityId": "ta",
+    "searched": [
+      "Category:Cymbals of Nepal"
+    ],
+    "reason": "Cymbal photos are mostly Rai Sakela festival; no small Newar ta identified with certainty."
+  },
+  {
+    "entityId": "nepal-bhasa-basic-vocabulary",
+    "searched": [
+      "Category:Nepal Bhasa language",
+      "Category:Nepal Bhasa inscriptions"
+    ],
+    "reason": "No Patan signage in Nepal Bhasa found; category holds manuscripts already used for other topics."
+  },
+  {
+    "entityId": "dapha-bhajan",
+    "searched": [
+      "Dapha bhajan",
+      "Dapha Newar",
+      "Dapha Songbook",
+      "Category:Dapha (none)"
+    ],
+    "reason": "No licensed dapha performance photo; the one Dapha songbook image (PNG) failed licence/size filter or could not be retrieved."
+  },
+  {
+    "entityId": "monsoon-music-rest",
+    "searched": [
+      "Category:Newar culture",
+      "Sithi Nakha",
+      "Gathamuga"
+    ],
+    "reason": "Topic is an absence of music; only a heavily filtered B/W Gathamuga bonfire photo exists. Not suitable."
+  },
+  {
+    "entityId": "nasa-dyah-music-guild",
+    "searched": [
+      "Nasadyo",
+      "Nasa dyo",
+      "Category:Music Museum of Nepal"
+    ],
+    "reason": "No photo of a music guthi, lesson or Nasa Dyah worship by apprentices."
+  },
+  {
+    "entityId": "bahra-chuyegu",
+    "searched": [
+      "Bahra Newar girl",
+      "Bahra chhuyegu",
+      "Gufa Newar"
+    ],
+    "reason": "No photos on Commons; rite is private (girls hidden in a room), so a gap is also the respectful outcome."
+  },
+  {
+    "entityId": "digu-dyah",
+    "searched": [
+      "Digu puja",
+      "Category:Newar culture"
+    ],
+    "reason": "No Commons photo of Digu Puja found."
+  },
+  {
+    "entityId": "newar-death-rites",
+    "searched": [
+      "Category:Funerals in Nepal",
+      "Category:Newar Buddhism"
+    ],
+    "reason": "Deliberate gap under protocol rule 4: only death-ritual material (e.g. third-day mandala) or non-Newar funerals; no public, non-intrusive Newar image."
+  },
+  {
+    "entityId": "newar-wedding",
+    "searched": [
+      "Newar wedding",
+      "Category:Marriage in Nepal",
+      "Category:Wedding ceremonies in Nepal"
+    ],
+    "reason": "Wedding photos on Commons are generic Nepali/Hindu (Lalitpur inter-caste wedding with no Newar-specific rite identified); none shows Newar wedding rites."
+  },
+  {
+    "entityId": "nepal-scripts-revival",
+    "searched": [
+      "Category:Newar script",
+      "Category:Ranjana inscriptions",
+      "Ranjana sign",
+      "Nepal Lipi sign board",
+      "Prachalit signboard"
+    ],
+    "reason": "No photo of modern Ranjana/Nepal Lipi signboards, classes or apps; categories hold historic manuscripts only."
+  },
+  {
+    "entityId": "chwasa",
+    "searched": [
+      "Chhwasa",
+      "Chwasa",
+      "Category:Newar culture"
+    ],
+    "reason": "No Commons photo of a chwasa stone found."
+  },
+  {
+    "entityId": "macha-janko",
+    "searched": [
+      "Pasni Newar",
+      "Macha janko",
+      "Category:Ganesh temples in Patan, Nepal"
+    ],
+    "reason": "Partial gap: no photo of the rice-feeding rite itself, so no hero. Scenes 2 and 5 use Patan Ganesh shrine photos."
+  },
+  {
+    "entityId": "kayta-puja",
+    "reason": "Withdrawn at review: the only candidate (File:Patan-Hiranyabarna Mahavihar-10-Fest-2007-gje.jpg, described on Commons as a Bratabandha at Kwa Baha) shows a rite at a Buddhist baha, which is more likely Bare chuyegu than Kayta Puja. Not shown under either topic until a knowledgeable reviewer identifies it.",
+    "candidate": "https://commons.wikimedia.org/wiki/File:Patan-Hiranyabarna_Mahavihar-10-Fest-2007-gje.jpg",
+    "reviewedBy": "main agent (not a human review)"
+  }
+]

@@ -1,0 +1,18 @@
+{
+ "id": "topic-yomari-punhi",
+ "hash": "864ac401f2ed",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7207,
+ "text": "योमरी पुन्हि। थिंला पूर्णिमा, नोभेम्बर, डिसेम्बर, मा मनाइने नेवारहरूको धान भित्र्याउने चाड, जसमा परिवारहरूले नयाँ चामलबाट योमरी बनाउँछन्, अन्नपूर्णालाई चढाउँछन् र अन्न राख्ने भकारीमा राख्छन्।",
+ "seconds": 17.0,
+ "charsPerSec": 11.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

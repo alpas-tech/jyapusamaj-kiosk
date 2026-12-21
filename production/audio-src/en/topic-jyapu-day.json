@@ -1,0 +1,18 @@
+{
+ "id": "topic-jyapu-day",
+ "hash": "ca59333b8671",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7768,
+ "text": "Jyapu Day. Jyapu Day is an annual celebration of Jyapu identity and culture held on Yomari Punhi, the full moon of Mangsir. The main event in Kathmandu includes a cultural rally with traditional music and a programme at Basantapur, attended by national leaders. The day has become a public showcase for Jyapu music, dress and food, and a statement of Jyapu pride in a community whose name was once used as an insult.",
+ "seconds": 27.525,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-newari-bhoj",
+ "hash": "dc3c3ef7e0e9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7155,
+ "text": "Newar Feast. The Newar feast is a long, ordered meal served on leaf plates to guests seated in a line on straw mats, eldest first. Dishes arrive in a set sequence, beginning with beaten rice and ending with yogurt and fresh fruit. The feast is the main way Newar families and guthis mark festivals and life-cycle rites, and its order of service is part of Newar dining etiquette.",
+ "seconds": 24.3,
+ "charsPerSec": 15.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

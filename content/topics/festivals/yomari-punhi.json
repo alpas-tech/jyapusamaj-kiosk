@@ -1,0 +1,216 @@
+{
+  "id": "yomari-punhi",
+  "category": "festivals",
+  "subcategory": "harvest-festival",
+  "title": {
+    "en": "Yomari Punhi",
+    "ne": "योमरी पुन्हि",
+    "new": "योमरी पुन्हि"
+  },
+  "altNames": [
+    "Dhanya Purnima",
+    "Full Moon of Yomari"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Yomari",
+      "meaning": "Steamed rice-flour dumpling with a sweet filling"
+    },
+    {
+      "term": null,
+      "romanized": "Punhi",
+      "meaning": "Full-moon day"
+    },
+    {
+      "term": null,
+      "romanized": "Yomari phonegu",
+      "meaning": "Going door to door asking for yomari"
+    },
+    {
+      "term": null,
+      "romanized": "Bayo and Mayo",
+      "meaning": "Two yomari shapes and fillings, said to symbolise the two sexes"
+    }
+  ],
+  "summary": "The Newar rice-harvest festival on the full moon of Thinla (November–December), when families make yomari dumplings from new rice, offer them to Annapurna and store them in the grain basket.",
+  "description": "Yomari Punhi falls on the full moon of Thinla, the second month of the Nepal Sambat calendar, in November or December, and marks the end of the rice harvest. Families make yomari together. These are dumplings of flour from the newly harvested rice, shaped like a fish, filled with molasses and sesame or with chaku or khuwa, and steamed. Yomari are also shaped as deities such as Lakshmi, Ganesh, Kubera and Saraswati. They are offered to Annapurna, goddess of grain, and placed in the bhakari, the family grain basket, to give thanks for the harvest. In the evening children go round the neighbourhood asking for yomari, a custom called yomari phonegu. Masked dances are performed at Harisiddhi and Thecho at the southern end of the valley, and Sankhu holds a procession for Ganesh.",
+  "history": "The Kathmandu Post cites the Bhasa Vamsavali, which dates yomari-making in Kathmandu to the time of Amshuverma (6th century CE), and notes a possible link with the Indian sweet modaka. A local legend places the first yomari in Panchal (today's Panauti). There, the god of wealth Kubera, disguised as a beggar, received yomari from a couple and blessed them with prosperity.",
+  "culturalSignificance": "Yomari is one of the most distinctive Newar foods, and the festival celebrates the end of the agricultural year's main harvest.",
+  "religiousSignificance": "It thanks Annapurna for the harvest and invokes Kubera for wealth.",
+  "socialSignificance": "The day after, Matinaa Paaru, was historically a courtship occasion when young people could visit houses under the yomari custom.",
+  "traditions": [
+    "Making yomari from new rice",
+    "Offering yomari to Annapurna",
+    "Placing yomari in the grain basket",
+    "Children asking for yomari",
+    "Masked dances at Harisiddhi and Thecho"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Harisiddhi",
+    "Thecho",
+    "Sankhu",
+    "Panauti (legend)"
+  ],
+  "period": "Yomari-making dated to the time of Amshuverma (6th century CE) by the Bhasa Vamsavali",
+  "communities": [
+    "Newar families of the Kathmandu Valley"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Harisiddhi and Thecho",
+      "note": "Sacred masked dances are performed at these villages at the southern end of the valley."
+    },
+    {
+      "place": "Sankhu",
+      "note": "A procession for Ganesh is held."
+    }
+  ],
+  "practices": [
+    "Shaping yomari as deities",
+    "Keeping yomari in the bhakari",
+    "Yomari phonegu (asking door to door)"
+  ],
+  "process": [
+    {
+      "step": "Flour",
+      "detail": "Rice flour is made from the newly harvested rice."
+    },
+    {
+      "step": "Shaping",
+      "detail": "The dough is shaped into a hollow fish-like form or into deities."
+    },
+    {
+      "step": "Filling",
+      "detail": "It is filled with molasses and sesame, chaku, khuwa, or black lentils."
+    },
+    {
+      "step": "Steaming",
+      "detail": "The yomari are steamed and offered before being eaten."
+    }
+  ],
+  "symbolism": [
+    "Thanksgiving for the rice harvest",
+    "Bayo and Mayo shapes for male and female"
+  ],
+  "events": [
+    "End of rice harvest"
+  ],
+  "facts": [
+    "It is held on the full moon of Thinla.",
+    "Yomari are made from flour of the new harvest.",
+    "Yomari shaped as gods are placed in the grain basket."
+  ],
+  "audiences": {
+    "child": "After the rice is harvested, Newar families make yomari, sweet steamed dumplings shaped like fish or little gods. Children go from house to house asking for them.",
+    "tourist": "Held on the full moon of November–December. Try fresh yomari with chaku or khuwa, and look for masked dances at Harisiddhi and Thecho at the southern end of the valley.",
+    "advanced": null
+  },
+  "timeline": [
+    {
+      "date": "6th century CE",
+      "sortYear": 600,
+      "label": "Bhasa Vamsavali dates yomari-making to the time of Amshuverma",
+      "sources": [
+        "src-fest-036"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "yomari",
+      "relation": "centred on"
+    },
+    {
+      "id": "rice-cultivation",
+      "relation": "celebrates harvest of"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "marks end of the rice harvest"
+    },
+    {
+      "id": "ganesh-worship",
+      "relation": "Sankhu procession honours Ganesh"
+    }
+  ],
+  "sources": [
+    "src-fest-035",
+    "src-fest-036"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#f5f0e6",
+      "#6d4c41",
+      "#d7a86e",
+      "#2e7d32"
+    ],
+    "features": [
+      "Pale fish-shaped steamed dumpling with tapering tail",
+      "Dark molasses and sesame filling",
+      "Yomari shaped as small deities",
+      "Woven grain basket"
+    ],
+    "caption": "Artistic reconstruction of yomari for Yomari Punhi"
+  },
+  "story": {
+    "title": "The sweet of the harvest moon",
+    "scenes": [
+      {
+        "heading": "The harvest is in",
+        "narration": "When the rice harvest ends, Newar families mark the full moon of Thinla with Yomari Punhi.",
+        "visual": "harvest"
+      },
+      {
+        "heading": "A couple and a beggar",
+        "narration": "A local legend says a couple in Panchal, today's Panauti, first made yomari. Kubera, god of wealth, came disguised as a beggar, ate their yomari and blessed them with riches.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Making yomari",
+        "narration": "Families shape flour from the new rice into fish-like dumplings and little gods, fill them with molasses and sesame, and steam them.",
+        "visual": "food-item"
+      },
+      {
+        "heading": "Thanks to Annapurna",
+        "narration": "The yomari are offered to Annapurna, goddess of grain, and placed in the grain basket. In the evening children go door to door asking for yomari.",
+        "visual": "ritual-offering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which goddess is thanked on Yomari Punhi?",
+      "options": [
+        "Lakshmi",
+        "Annapurna",
+        "Taleju",
+        "Kumari"
+      ],
+      "answer": 1,
+      "explain": "Yomari are offered to Annapurna, goddess of grain."
+    },
+    {
+      "q": "What is yomari made from?",
+      "options": [
+        "Wheat flour",
+        "Rice flour from the new harvest",
+        "Lentils",
+        "Millet"
+      ],
+      "answer": 1,
+      "explain": "Yomari is made from flour of newly harvested rice."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

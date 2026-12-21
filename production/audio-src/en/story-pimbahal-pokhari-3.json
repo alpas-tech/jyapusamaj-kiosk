@@ -1,0 +1,18 @@
+{
+ "id": "story-pimbahal-pokhari-3",
+ "hash": "3919e6b2e0a5",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7492,
+ "text": "Later, the temple of the goddess Chandeshwari was built on the north side of the pond in 1663.",
+ "seconds": 8.425,
+ "charsPerSec": 11.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

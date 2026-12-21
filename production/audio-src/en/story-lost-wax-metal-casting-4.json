@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-4",
+ "hash": "d51c686ec737",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7185,
+ "text": "Molten copper alloy is poured into the mould. When it cools, the clay is broken away and the metal image appears.",
+ "seconds": 7.45,
+ "charsPerSec": 15.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

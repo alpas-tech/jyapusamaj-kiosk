@@ -1,0 +1,51 @@
+{
+  "id": "story-golden-temple-hiranya-varna-mahavihar",
+  "entityId": "golden-temple-hiranya-varna-mahavihar",
+  "title": "Where the rat chased the cat",
+  "category": "heritage-sites",
+  "status": "published",
+  "palette": [
+    "#d4a017",
+    "#8b2e1f",
+    "#5a3a22",
+    "#e8d8a8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A dream",
+      "narration": "The monastery chronicle tells that a king was shown a Buddha image in a dream and told to build a monastery in a special place.",
+      "spoken": "The monastery chronicle tells that a king was shown a Buddha image in a dream and told to build a monastery in a special place.",
+      "visual": "storyteller",
+      "audioId": "story-golden-temple-hiranya-varna-mahavihar-1",
+      "hash": "ce55238c1d31"
+    },
+    {
+      "n": 2,
+      "heading": "The sign",
+      "narration": "The place would have a pond that never dried up, and there a rat would chase a cat. The king found a rat chasing a cat and built the monastery on that spot.",
+      "spoken": "The place would have a pond that never dried up, and there a rat would chase a cat. The king found a rat chasing a cat and built the monastery on that spot.",
+      "visual": "courtyard",
+      "audioId": "story-golden-temple-hiranya-varna-mahavihar-2",
+      "hash": "b1782b7ba242"
+    },
+    {
+      "n": 3,
+      "heading": "Rats are still fed",
+      "narration": "To remember the story, rats are still fed in the courtyard every day before it closes.",
+      "spoken": "To remember the story, rats are still fed in the courtyard every day before it closes.",
+      "visual": "ritual-offering",
+      "audioId": "story-golden-temple-hiranya-varna-mahavihar-3",
+      "hash": "94fa6813c71f"
+    },
+    {
+      "n": 4,
+      "heading": "The boy priest",
+      "narration": "Today a boy under twelve serves as the main priest for one month. Twice a day he walks round the area ringing a bell, and he stays silent the rest of the time.",
+      "spoken": "Today a boy under twelve serves as the main priest for one month. Twice a day he walks round the area ringing a bell, and he stays silent the rest of the time.",
+      "visual": "courtyard",
+      "audioId": "story-golden-temple-hiranya-varna-mahavihar-4",
+      "hash": "2298adc1435e"
+    }
+  ]
+}

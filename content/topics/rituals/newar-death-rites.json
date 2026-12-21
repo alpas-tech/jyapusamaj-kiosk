@@ -1,0 +1,176 @@
+{
+  "id": "newar-death-rites",
+  "category": "rituals",
+  "subcategory": "life-cycle ceremony (death)",
+  "title": {
+    "en": "Newar Death Rites",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newar funeral rites"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "सनां गुठी",
+      "romanized": "sanah guthi",
+      "meaning": "funeral association"
+    },
+    {
+      "term": "न्हय्नुमा",
+      "romanized": "nhyenuma",
+      "meaning": "name of a Newar death ritual (details not documented here)"
+    },
+    {
+      "term": null,
+      "romanized": "si guthi",
+      "meaning": "funeral association"
+    },
+    {
+      "term": null,
+      "romanized": "sidyah",
+      "meaning": "deity of a funeral guthi, a form of Bhairava"
+    }
+  ],
+  "summary": "Newar death rites are organised by hereditary funeral associations (sanah guthi and si guthi) whose members carry the body to a riverside cremation ground. Mourning customs follow, and the dead are remembered in Gai Jatra and annual ancestral rites.",
+  "description": "Newar funerals rely on the guthi system. Scholars describe funeral associations, called sanah guthi, si guthi and in some places bichaa guthi, as among the most important guthis in Newar society. Membership is compulsory for men and passes down the male line; women are covered by their husband’s guthi. Each association has a meeting house and a protective deity, Sidyah, a form of Bhairava. When a death occurs, members are obliged to attend and carry the body on their shoulders to a riverbank cremation ground. Practice about women differs: Shakya and Vajracharya families traditionally keep women away from the cremation site, while in other Newar groups women may join the procession. Only male relatives lead the funeral rites. In Newar families the eldest son traditionally performs his father’s death rituals and the youngest son his mother’s, though the whole family takes part. A Newar widow traditionally wears white for a year. Families who lost someone in the past year take part in Gai Jatra (Saparu), and ancestral offerings (shraddha) are repeated in later years, including during lineage-deity worship. This entry gives only an outline; detailed rites vary by caste and locality and are performed privately.",
+  "history": null,
+  "culturalSignificance": "Funeral guthis are one of the strongest expressions of Newar community solidarity.",
+  "religiousSignificance": "Rites are intended to help the deceased find peace; Buddhist and Hindu Newars both perform ancestral offerings (shraddha).",
+  "socialSignificance": "Guthi membership obliges every household to help others at a death; mourning customs affect the whole lineage and may postpone festival celebrations.",
+  "traditions": [
+    "Funeral associations (guthi)",
+    "Shoulder-borne procession to the cremation ground",
+    "Mourning period",
+    "Annual shraddha",
+    "Gai Jatra remembrance"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "riverbank cremation grounds"
+  ],
+  "period": null,
+  "communities": [
+    "All Newar castes"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Shakya and Vajracharya families",
+      "note": "Women traditionally do not go to the cremation site."
+    },
+    {
+      "place": "Other Newar groups",
+      "note": "Women may join the procession and in some cases lead it, scattering rice and coins (ECS Nepal)."
+    },
+    {
+      "place": "Patan",
+      "note": "Gai Jatra in Patan is smaller than in Kathmandu and Patan has its own Mataya festival."
+    }
+  ],
+  "practices": [
+    "Carrying the bier on the shoulders",
+    "Cremation at a riverbank",
+    "Wearing white during mourning",
+    "Ancestral offerings"
+  ],
+  "process": null,
+  "symbolism": [
+    "Shared duty of guthi members as community care"
+  ],
+  "events": [],
+  "facts": [
+    "Membership of a funeral guthi is traditionally compulsory for Newar men.",
+    "Each funeral guthi has its own deity, Sidyah, a form of Bhairava.",
+    "The eldest son traditionally performs his father’s death rites and the youngest son his mother’s."
+  ],
+  "audiences": {
+    "child": "When someone passes away, Newar neighbours belong to special groups that help the family and carry the body to the river. Later, families remember loved ones together during the Gai Jatra festival.",
+    "tourist": "Funerals are private; please do not photograph cremations without permission. Gai Jatra in Kathmandu and Mataya in Patan are public festivals connected with remembrance.",
+    "advanced": "Funeral guthis (Toffin 2021) differ in name and structure by locality; detailed sequences (e.g. Nhyenuma, Sikayaa bwo) are documented in Nepal Bhasa scholarship but not described here. Gutschow and Michaels cover Bhaktapur death rituals in detail."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "sana-guthi",
+      "relation": "organised by"
+    },
+    {
+      "id": "si-guthi",
+      "relation": "organised by"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "part of"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "remembers the recently deceased"
+    },
+    {
+      "id": "mataya",
+      "relation": "Patan festival associated with remembrance"
+    },
+    {
+      "id": "digu-dyah",
+      "relation": "lineage shraddha performed during"
+    }
+  ],
+  "sources": [
+    "src-rit-037",
+    "src-rit-038",
+    "src-rit-042",
+    "src-rit-046",
+    "src-rit-005",
+    "src-rit-047"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "community-gathering",
+    "palette": [
+      "#F5F5F0",
+      "#5A5A5A",
+      "#8B6F47",
+      "#2E4A62"
+    ],
+    "features": [
+      "guthi house",
+      "riverbank with stone ghat",
+      "oil lamp",
+      "white mourning cloth"
+    ],
+    "caption": "Artistic reconstruction (symbolic) of a Newar funeral guthi gathering"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What are Newar funeral associations called?",
+      "options": [
+        "Sanah guthi and si guthi",
+        "Dapha groups",
+        "Bahals",
+        "Dhime groups"
+      ],
+      "answer": 0,
+      "explain": "Sanah guthi and si guthi organise funerals."
+    },
+    {
+      "q": "Which festival remembers people who died in the past year?",
+      "options": [
+        "Gai Jatra",
+        "Yomari Punhi",
+        "Holi",
+        "Bisket Jatra"
+      ],
+      "answer": 0,
+      "explain": "Gai Jatra honours relatives who died in the past year."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

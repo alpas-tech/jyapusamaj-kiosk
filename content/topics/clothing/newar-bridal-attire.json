@@ -1,0 +1,189 @@
+{
+  "id": "newar-bridal-attire",
+  "category": "clothing",
+  "subcategory": "ritual attire",
+  "title": {
+    "en": "Newa bridal attire",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newari wedding dress"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "lunswan",
+      "meaning": "gold head ornament worn by brides"
+    },
+    {
+      "term": null,
+      "romanized": "nyapu sikha",
+      "meaning": "five-chain side head ornament"
+    },
+    {
+      "term": null,
+      "romanized": "bhamcha laakan",
+      "meaning": "decorated bridal slippers"
+    },
+    {
+      "term": null,
+      "romanized": "tutibaggi",
+      "meaning": "anklets put on the bride by her father-in-law"
+    },
+    {
+      "term": null,
+      "romanized": "dufanga",
+      "meaning": "red decorative cloth covering the bride's vehicle in Jyapu weddings"
+    }
+  ],
+  "summary": "A Newa bride wears a red and gold brocade sari, a cloth-of-gold blouse and as much gold as the family can gather, crowned by the lunswan head ornament and often the tayo necklace.",
+  "description": "At a Newa wedding the bride wears a red and gold brocade sari with a cloth-of-gold blouse, an elaborate hairstyle, make-up and as much gold jewellery as relatives can gather. Typical bridal pieces include the lunswan, a round gold \"golden flower\" with a coral Ganesh worn on top of the head, the five-chain nyapu sikha pinned at the side of the head, gold coin necklaces and the tayo. Brides wear decorated red slippers called bhamcha laakan. Her husband applies red sindur to the parting of her hair. After the wedding, her father-in-law places a pair of anklets called tutibaggi on her ankles to welcome her into the family. In Jyapu weddings studied in Kathmandu, the bride's vehicle is covered with a red cloth called dufanga, and the groom's patriarch often wears a bhulaya ga shawl, once a sign of wealth.",
+  "history": null,
+  "culturalSignificance": "The bride is regarded as the goddess of her new household, and her dress and gold display the family's blessing and wealth.",
+  "religiousSignificance": "In Jyapu tradition the bride's feet are washed as a symbol of the goddess Laxmi; red sindur marks her married status.",
+  "socialSignificance": "Gold bangles and chains are gifted to the bride during the khwa swoyu ritual; relatives give jewellery when they first see her face.",
+  "traditions": [
+    "Khwa swoyu (seeing the bride's face) with gifts of jewellery",
+    "Tutibaggi anklets from the father-in-law",
+    "Dufanga cloth over the bride's vehicle (Jyapu)"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Newa people",
+    "Jyapu (Maharjan) community"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Jyapu community",
+      "note": "Red dufanga cloth covers the bride's vehicle and the groom's patriarch wears a bhulaya ga (Shrestha, 2026)."
+    }
+  ],
+  "practices": [
+    "Red and gold brocade sari",
+    "Gold head ornaments",
+    "Red sindur in the hair parting",
+    "Anklets from the father-in-law"
+  ],
+  "process": [
+    {
+      "step": "Sari and blouse",
+      "detail": "The bride puts on a red and gold brocade sari and a cloth-of-gold blouse."
+    },
+    {
+      "step": "Hair and make-up",
+      "detail": "Her hair is arranged in an elaborate style and make-up is applied."
+    },
+    {
+      "step": "Head ornaments",
+      "detail": "The lunswan is placed on top of the head and the nyapu sikha at the side."
+    },
+    {
+      "step": "Jewellery and slippers",
+      "detail": "Gold necklaces such as the tayo and decorated bhamcha slippers complete the outfit."
+    },
+    {
+      "step": "Sindur",
+      "detail": "During the rites the groom applies red sindur to the parting of her hair."
+    }
+  ],
+  "symbolism": [
+    "Red and gold: auspiciousness",
+    "Bride as goddess of the household"
+  ],
+  "events": [
+    "newar-wedding"
+  ],
+  "facts": [
+    "The lunswan head ornament carries a coral image of Ganesh.",
+    "The bride's father-in-law puts tutibaggi anklets on her feet.",
+    "In Jyapu weddings, a red cloth called dufanga covers the bride's vehicle."
+  ],
+  "audiences": {
+    "child": "A Newa bride shines in red and gold, with a golden flower ornament on her head and lots of family jewellery.",
+    "tourist": "If you meet a Newa wedding procession, look for the bride's gold head ornaments and red brocade, and the shawl worn by the groom's elder in Jyapu weddings.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newar-wedding",
+      "relation": "worn at"
+    },
+    {
+      "id": "newar-jewellery",
+      "relation": "includes"
+    },
+    {
+      "id": "tayo-necklace",
+      "relation": "includes"
+    },
+    {
+      "id": "kalli-anklets",
+      "relation": "tutibaggi anklets"
+    },
+    {
+      "id": "ga-shawl",
+      "relation": "bhulaya ga in procession"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "Jyapu customs"
+    },
+    {
+      "id": "ihi-attire",
+      "relation": "model for"
+    }
+  ],
+  "sources": [
+    "src-cloth-002",
+    "src-cloth-004",
+    "src-cloth-006",
+    "src-cloth-009",
+    "src-cloth-010"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "garment-female",
+    "palette": [
+      "#b3202a",
+      "#d4a537",
+      "#d9503c",
+      "#7a1020"
+    ],
+    "features": [
+      "Red and gold brocade sari",
+      "Cloth-of-gold blouse",
+      "Round gold lunswan on top of the head",
+      "Five-chain nyapu sikha at the side",
+      "Decorated red slippers"
+    ],
+    "caption": "A Newa bride's attire. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which gold ornament does a Newa bride wear on top of her head?",
+      "options": [
+        "Kalli",
+        "Lunswan",
+        "Tuki",
+        "Topi"
+      ],
+      "answer": 1,
+      "explain": "The lunswan, the \"golden flower\", is worn on top of the head."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

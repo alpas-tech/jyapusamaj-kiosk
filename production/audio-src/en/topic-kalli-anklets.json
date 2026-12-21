@@ -1,0 +1,18 @@
+{
+ "id": "topic-kalli-anklets",
+ "hash": "c83631a1ae2c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7367,
+ "text": "Kalli. Kalli are chunky silver anklets that stand out beneath the knee-length haku patasi. Varieties include the lion-faced sinhakhwa kalli, and a special pair, the tutibaggi, welcomes a new bride into her husband's family. A signature accessory of the haku patasi ensemble and a marker of welcome into a new family.",
+ "seconds": 21.7,
+ "charsPerSec": 14.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

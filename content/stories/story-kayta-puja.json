@@ -1,0 +1,51 @@
+{
+  "id": "story-kayta-puja",
+  "entityId": "kayta-puja",
+  "title": "The boy who almost left home",
+  "category": "rituals",
+  "status": "published",
+  "palette": [
+    "#F5E6C8",
+    "#C8102E",
+    "#D4AF37",
+    "#6B3E26"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Growing up",
+      "narration": "When a Newar boy is somewhere between four and thirteen, his family holds Kayta Puja, a ceremony that makes him a full member of his family line.",
+      "spoken": "When a Newar boy is somewhere between four and thirteen, his family holds Kayta Puja, a ceremony that makes him a full member of his family line.",
+      "visual": "community-gathering",
+      "audioId": "story-kayta-puja-1",
+      "hash": "1247880ce9ac"
+    },
+    {
+      "n": 2,
+      "heading": "The uncles’ razor",
+      "narration": "His maternal uncles shave his head, leaving a small tuft, while his aunts collect the hair. He then puts on a simple loincloth called kayta.",
+      "spoken": "His maternal uncles shave his head, leaving a small tuft, while his aunts collect the hair. He then puts on a simple loincloth called kayta.",
+      "visual": "ritual-offering",
+      "audioId": "story-kayta-puja-2",
+      "hash": "343fbe57945b"
+    },
+    {
+      "n": 3,
+      "heading": "Setting out",
+      "narration": "The boy takes seven steps on leaves and petals and pretends to leave home, like a student or holy man setting out into the world.",
+      "spoken": "The boy takes seven steps on leaves and petals and pretends to leave home, like a student or holy man setting out into the world.",
+      "visual": "procession",
+      "audioId": "story-kayta-puja-3",
+      "hash": "46fbe02fa095"
+    },
+    {
+      "n": 4,
+      "heading": "Coming home",
+      "narration": "His maternal uncle calls him back and offers him money. The boy agrees to stay home and take up his duties, and the family celebrates with a feast.",
+      "spoken": "His maternal uncle calls him back and offers him money. The boy agrees to stay home and take up his duties, and the family celebrates with a feast.",
+      "visual": "food-plate",
+      "audioId": "story-kayta-puja-4",
+      "hash": "e93f8f2b345a"
+    }
+  ]
+}

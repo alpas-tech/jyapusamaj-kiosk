@@ -1,0 +1,60 @@
+{
+  "id": "story-nepal-sambat-calendar",
+  "entityId": "nepal-sambat-calendar",
+  "title": "The year that began with paying everyone's debts",
+  "category": "language",
+  "status": "published",
+  "palette": [
+    "#b5651d",
+    "#f5e1b8",
+    "#5a2d0c",
+    "#e2b13c"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A new count of years",
+      "narration": "In the year 879, in the Kathmandu Valley, a new way of counting years began. It came to be called Nepal Sambat, the era of Nepal.",
+      "spoken": "In the year 879, in the Kathmandu Valley, a new way of counting years began. It came to be called Nepal Sambat, the era of Nepal.",
+      "visual": "calendar",
+      "audioId": "story-nepal-sambat-calendar-1",
+      "hash": "1d0dda44b660"
+    },
+    {
+      "n": 2,
+      "heading": "The legend of Sankhadhar",
+      "narration": "Newar tradition tells of a merchant named Sankhadhar Sakhwa. He is said to have found that sand he bought had turned to gold, and to have used it to pay off the debts of all the people of the valley. Historians still debate whether he was a real person.",
+      "spoken": "Newar tradition tells of a merchant named Sankhadhar Sakhwa. He is said to have found that sand he bought had turned to gold, and to have used it to pay off the debts of all the people of the valley. Historians still debate whether he was a real person.",
+      "visual": "storyteller",
+      "audioId": "story-nepal-sambat-calendar-2",
+      "hash": "4bc1c72f17c6"
+    },
+    {
+      "n": 3,
+      "heading": "Months of the moon",
+      "narration": "The calendar follows the moon. Its twelve months run from Kachhala to Kaula, and an extra month is added in some years so that festivals stay in their seasons.",
+      "spoken": "The calendar follows the moon. Its twelve months run from Kachhala to Kaula, and an extra month is added in some years so that festivals stay in their seasons.",
+      "visual": "calendar",
+      "audioId": "story-nepal-sambat-calendar-3",
+      "hash": "5d7b5368d68e"
+    },
+    {
+      "n": 4,
+      "heading": "New Year and Mha Puja",
+      "narration": "On the first day of the waxing moon during Swanti, Newars celebrate New Year with Mha Puja, a worship of one's own body and soul, praying for long life.",
+      "spoken": "On the first day of the waxing moon during Swanti, Newars celebrate New Year with Mha Puja, a worship of one's own body and soul, praying for long life.",
+      "visual": "ritual-offering",
+      "audioId": "story-nepal-sambat-calendar-4",
+      "hash": "59f248dd8b3f"
+    },
+    {
+      "n": 5,
+      "heading": "Back on official papers",
+      "narration": "Nepal Sambat was the official calendar until 1769. After long campaigns, Nepal's government documents began carrying Nepal Sambat dates again in November 2023.",
+      "spoken": "Nepal Sambat was the official calendar until 1769. After long campaigns, Nepal's government documents began carrying Nepal Sambat dates again in November 2023.",
+      "visual": "timeline",
+      "audioId": "story-nepal-sambat-calendar-5",
+      "hash": "fe5224246970"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-mataya",
+ "hash": "7ed1f1396942",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7856,
+ "text": "Mataya. A day-long Buddhist procession unique to Patan, held the day after Gai Jatra in the holy month of Gunla, in which thousands walk to every stupa and chaitya in the city with lamps and offerings. Mataya traces the sacred Buddhist geography of Patan, visiting its courtyards and chaityas. Scholars describe it as a ritual that purifies the city.",
+ "seconds": 22.75,
+ "charsPerSec": 15.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

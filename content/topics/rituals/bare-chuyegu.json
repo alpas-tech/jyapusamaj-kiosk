@@ -1,0 +1,227 @@
+{
+  "id": "bare-chuyegu",
+  "category": "rituals",
+  "subcategory": "life-cycle ceremony (Buddhist monastic initiation)",
+  "title": {
+    "en": "Bare Chuyegu (Monastic Initiation)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bare chhuyegu",
+    "Pravrajya",
+    "Chudakarma",
+    "Newar Buddhist bratabandha",
+    "group bratabandha"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "bare",
+      "meaning": "Shakya and Vajracharya members of a monastery"
+    },
+    {
+      "term": null,
+      "romanized": "silaku",
+      "meaning": "monk’s staff topped with a stupa or Buddha image"
+    },
+    {
+      "term": null,
+      "romanized": "tupi",
+      "meaning": "topknot cut at the rite (Nepali)"
+    }
+  ],
+  "summary": "Bare chuyegu is the initiation in which Shakya and Vajracharya boys become monks of their father’s monastery for about four days, with shaved heads, robes, begging bowls and staffs, before returning to lay life.",
+  "description": "Among Newar Buddhists, boys of the Shakya and Vajracharya castes do not undergo Kayta Puja. Instead they are initiated into the sangha of their father’s monastery (baha) through bare chuyegu, a form of tonsure and ordination (pravrajya). The topknot is cut with a razor while mantras are recited, the boy is consecrated with water from a conch, given a monastic name, robes, a begging bowl and a staff (silaku), and he honours the main deity of the monastery. For about four days he lives as a novice monk, begging for food, keeping precepts and avoiding things considered impure such as shoes, even though he keeps living at home. He then returns the robes, bowl and staff and re-enters lay life. Membership is hereditary: only sons of initiated men may be initiated, and missing the rite meant losing caste status. Group initiations every few years help families share costs.",
+  "history": "The ritual manual used, the Kriyasamgrahapanjika, was compiled by the teacher Kuladutta in the 11th century, according to Sanjay Shakya (2025).",
+  "culturalSignificance": "Recreates the memory of celibate monasticism within a married householder clergy; it is central to Shakya and Vajracharya identity.",
+  "religiousSignificance": "Admits the boy as a member (often called a Shakyabhikshu) of his monastery’s sangha; disrobing is understood as moving to Mahayana householder practice rather than abandoning vows.",
+  "socialSignificance": "Confirms caste membership and the right to belong to a particular monastery; maternal uncles and paternal aunts take part.",
+  "traditions": [
+    "Group initiations every few years",
+    "Four days as a monk",
+    "Alms from senior elders and the family priest"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Shakya",
+    "Vajracharya"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu (Locke’s study)",
+      "note": "One scholarly account describes ceremonies on five days spread over eight, with bare chuyegu proper being the main third day; most sources simply say four days."
+    },
+    {
+      "place": "Kathmandu group rite (ECS Nepal)",
+      "note": "A Shakya group rite ended with maternal uncles guiding the boys to Hanuman Dhoka; the hair is offered at a river confluence."
+    }
+  ],
+  "practices": [
+    "Cutting the topknot with a razor",
+    "Consecration with conch water",
+    "New monastic name",
+    "Begging rounds",
+    "Keeping ten precepts"
+  ],
+  "process": [
+    {
+      "step": "Tonsure",
+      "detail": "The topknot is cut with a razor while a mantra is recited."
+    },
+    {
+      "step": "Consecration",
+      "detail": "The boy is sprinkled with water from a white conch shell."
+    },
+    {
+      "step": "Robes and bowl",
+      "detail": "He receives a monastic name, robes, a begging bowl and a staff topped with a stupa or Buddha."
+    },
+    {
+      "step": "Honouring the deity",
+      "detail": "He enters the main shrine of the monastery to honour its principal deity."
+    },
+    {
+      "step": "Days as a monk",
+      "detail": "For about four days he begs for food, follows a monk’s diet and keeps precepts."
+    },
+    {
+      "step": "Return to lay life",
+      "detail": "He returns the bowl, staff and robes; the topknot is not regrown."
+    }
+  ],
+  "symbolism": [
+    "Robes, bowl and staff as signs of the Buddhist monk",
+    "Absence of the topknot marking Shakya and Vajracharya men"
+  ],
+  "events": [],
+  "facts": [
+    "For about four days the boys live as monks while still sleeping at home.",
+    "Only the sons of initiated members can be initiated into a monastery.",
+    "Group initiations may include boys from toddlers to teenagers."
+  ],
+  "audiences": {
+    "child": "Some Newar Buddhist boys become little monks for four days! They wear robes, carry a begging bowl and walk the streets collecting food, then go back to normal life.",
+    "tourist": "Group initiations, held every few years, produce processions of young boys in maroon robes carrying bowls; ECS Nepal describes one in Kathmandu.",
+    "advanced": "Hartmann frames bare chuyegu as a substitution of initiation for ordination; Gellner calls Shakyas and Vajracharyas married householder monks. Day counts vary (three, four, or five ceremony days over eight) depending on reckoning."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "kayta-puja",
+      "relation": "equivalent rite of other castes"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "performed by"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "performed by"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "part of"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "held at the boy’s monastery"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "example of a monastery with an initiated sangha"
+    }
+  ],
+  "sources": [
+    "src-rit-057",
+    "src-rit-058",
+    "src-rit-059",
+    "src-rit-043",
+    "src-rit-042",
+    "src-rit-054"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#7B1E1E",
+      "#D4AF37",
+      "#F5E6C8",
+      "#4A3B2A"
+    ],
+    "features": [
+      "boys with shaved heads in maroon robes",
+      "begging bowls",
+      "staff topped with a small stupa",
+      "monastery courtyard (baha)"
+    ],
+    "caption": "Artistic reconstruction of boys during bare chuyegu"
+  },
+  "story": {
+    "title": "Four days as a monk",
+    "scenes": [
+      {
+        "heading": "Born into the monastery",
+        "narration": "In Patan and other Newar cities, Shakya and Vajracharya families belong to Buddhist monasteries called baha. Their sons join through a rite called bare chuyegu.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "The topknot falls",
+        "narration": "A priest cuts the boy’s topknot while chanting, sprinkles him with water from a conch shell and gives him a new monastic name.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Robes, bowl and staff",
+        "narration": "The boy puts on robes and receives a begging bowl and a staff topped with a small stupa. He bows before the main deity of the monastery.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "Begging for food",
+        "narration": "For about four days he lives as a monk, collecting alms and keeping the precepts, though he still sleeps at home.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Back to everyday life",
+        "narration": "At the end he hands back his robes, bowl and staff. He is now a full member of his monastery for life.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which boys undergo bare chuyegu?",
+      "options": [
+        "Shakya and Vajracharya boys",
+        "All Nepali boys",
+        "Only kings",
+        "Jyapu farmers only"
+      ],
+      "answer": 0,
+      "explain": "It is the initiation of Shakya and Vajracharya boys into their monastery."
+    },
+    {
+      "q": "How long do the boys live as monks?",
+      "options": [
+        "About four days",
+        "One year",
+        "One hour",
+        "Twelve years"
+      ],
+      "answer": 0,
+      "explain": "Sources describe about four days."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

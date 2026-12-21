@@ -1,0 +1,145 @@
+{
+  "id": "alu-tama",
+  "category": "food",
+  "subcategory": "curry",
+  "title": {
+    "en": "Alu Tama (potato and bamboo shoot curry)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Aloo tama",
+    "Chho",
+    "Chhon kwa",
+    "Chhoqua",
+    "Alu chwon"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "chho / chhon kwa",
+      "meaning": "curry of bamboo shoots and potato"
+    },
+    {
+      "term": null,
+      "romanized": "chwahon",
+      "meaning": "bamboo shoot (tama in Nepali)"
+    }
+  ],
+  "summary": "Alu tama (in Newar usage chho or chhon kwa) is a curry of potatoes, bamboo shoots and beans. It appears on samay baji platters and is served in a leaf bowl during Newar feasts.",
+  "description": "Alu tama combines potatoes and bamboo shoots, often with beans, into a soupy curry. Onlinekhabar lists it as chho (aloo tama), a regular part of the samay baji set, and the Newar cuisine article lists chhon kwa, a curry of bamboo shoots and potato. An ethnobotanical study of Newar ritual foods records a similar soup, chhoqua, of potato, beans, bamboo shoot and dried radish, used at festivals, feasts and life-cycle events such as weddings, rice-feeding and bratabandha. At a feast it is served in a leaf bowl after the meat gravy has been poured over the beaten rice. The dish is also widely eaten across Nepal outside Newar tradition.",
+  "history": null,
+  "culturalSignificance": "A standard feast and festival curry in Newar households.",
+  "religiousSignificance": null,
+  "socialSignificance": "Recorded as a food of weddings, rice-feeding ceremonies and bratabandha (Joshi 2022).",
+  "traditions": [
+    "Part of samay baji",
+    "Served in a leaf bowl during feasts"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Widely eaten across Nepal"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Valley",
+      "note": "Ingredients vary: some versions add beans, soybeans or dried radish."
+    }
+  ],
+  "practices": [],
+  "process": [
+    {
+      "step": "Prepare vegetables",
+      "detail": "Potatoes, bamboo shoots and beans are prepared; dried radish may be added."
+    },
+    {
+      "step": "Cook into soup",
+      "detail": "The ingredients are cooked together with spices into a soupy curry."
+    },
+    {
+      "step": "Serve",
+      "detail": "At feasts it is served in a leaf bowl beside the beaten rice."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Bamboo shoot is called chwahon in Nepal Bhasa and tama in Nepali.",
+    "It is served in a leaf bowl at Newar feasts."
+  ],
+  "audiences": {
+    "child": "Alu tama is a tangy soup-curry made with potatoes and bamboo shoots. It is often served at Newar feasts.",
+    "tourist": "Found on most Newar set menus and samay baji platters; it is vegetarian.",
+    "advanced": "Whether the Newar chho/chhon kwa and the pan-Nepali alu tama are one dish or related dishes is not settled by the sources consulted."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "samay-baji",
+      "relation": "part of"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "eaten with"
+    },
+    {
+      "id": "kwati",
+      "relation": "companion soup"
+    }
+  ],
+  "sources": [
+    "src-food-005",
+    "src-food-001",
+    "src-food-017",
+    "src-food-038",
+    "src-food-012",
+    "src-food-033"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#C9A24A",
+      "#E8D59A",
+      "#7A5A2B",
+      "#4F7A2E"
+    ],
+    "features": [
+      "soupy yellow-brown curry",
+      "chunks of potato",
+      "thin strips of bamboo shoot",
+      "beans",
+      "served in a leaf bowl"
+    ],
+    "caption": "Alu tama in a leaf bowl (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which two main vegetables are in alu tama?",
+      "options": [
+        "Potato and bamboo shoot",
+        "Carrot and pea",
+        "Tomato and onion"
+      ],
+      "answer": 0,
+      "explain": "Alu is potato and tama is bamboo shoot."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-golden-temple-hiranya-varna-mahavihar",
+ "hash": "2d39551b565e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7428,
+ "text": "Golden Temple. A Newar Buddhist monastery courtyard in north Patan, famous for its gilded three-roofed main temple. Its Sanskrit name means 'gold-coloured great monastery'. Boys under twelve serve as its priests for a month at a time, and it keeps a centuries-old Prajnaparamita manuscript written in gold. It is one of the finest surviving examples of the Newar Buddhist baha. It also preserves living customs such as boy priests and a manuscript that the guthi restores in a traditional way.",
+ "seconds": 32.6,
+ "charsPerSec": 15.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

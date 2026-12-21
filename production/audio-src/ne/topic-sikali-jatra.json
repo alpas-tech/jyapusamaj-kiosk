@@ -1,0 +1,17 @@
+{
+ "id": "topic-sikali-jatra",
+ "hash": "c11f6b893b85",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7313,
+ "text": "शिकाली जात्रा, खोकना। शिकाली जात्रा ललितपुरको नेवार गाउँ खोकनाको चाड हो, जुन दशैँको सट्टा दशैँकै बेला मनाइन्छ। यसमा रथयात्रा र चौध मुकुण्डोधारी देवदेवीको नाचद्वारा शिकाली देवी, रुद्रायणी, एक अजिमा, को सम्मान गरिन्छ।",
+ "seconds": 18.56,
+ "charsPerSec": 11.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

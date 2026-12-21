@@ -1,0 +1,178 @@
+{
+  "id": "nag-panchami",
+  "category": "festivals",
+  "subcategory": "monsoon festival",
+  "title": {
+    "en": "Nag Panchami in the Kathmandu Valley",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Naag Panchami",
+    "Naga Panchami"
+  ],
+  "nepalBhasa": [],
+  "summary": "Nag Panchami, on the fifth day of the bright half of Shrawan, honours the serpent deities (nagas) who are linked to water and rain. In the Kathmandu Valley households paste a printed and hand-coloured serpent picture above their door, a custom sources call unique to the valley.",
+  "description": "Nag Panchami falls on the fifth day of the bright fortnight of Shrawan (July–August), in the heart of the monsoon. Hindus and Buddhists in the Kathmandu Valley both observe it. The head of the household pastes a picture of the nagas over the main door with cow dung and worships it with milk, dubo grass and a paste of rice and vermilion; Nepali Times calls this doorway custom unique to the Kathmandu Valley. Many pictures are still made by Newar Chitrakar painters, who print the outlines with wooden blocks and fill the colours by hand, although cheaper printed posters are replacing them. The festival connects with the valley's origin legend: the valley was once a lake full of serpents, drained when Manjushree cut the Chobhar ridge. Ponds associated with the nagas, such as Taudaha (said to hold Karkotak), Nagdaha (said to hold Vasuki) and Nag Pokhari in Naxal, draw devotees on this day.",
+  "history": null,
+  "culturalSignificance": "The door pictures are a living craft of Chitrakar families; Nepali Times reports that cheaper printed posters are eroding the tradition.",
+  "religiousSignificance": "Nagas are worshipped as symbols of water and bringers of rain. Onlinekhabar lists eight serpent deities worshipped (Ananta, Vasuki, Padma, Mahapadma, Takshak, Kulir, Karkotak and Shankha) and notes the belief that Karkotak is a garland around Machhindranath.",
+  "socialSignificance": "Worship is led by the head of each household at the family doorway.",
+  "traditions": [
+    "Pasting a naga picture over the main door",
+    "Offering milk, dubo grass and rice-vermilion paste",
+    "Visiting serpent ponds such as Taudaha and Nagdaha"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Taudaha",
+    "Nagdaha",
+    "Nag Pokhari, Naxal (Kathmandu)",
+    "Siddhapokhari (Bhaktapur)"
+  ],
+  "period": "Annual, Shrawan Shukla Panchami",
+  "communities": [
+    "Hindus and Buddhists of the Kathmandu Valley",
+    "Chitrakar painters"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu (Nag Pokhari, Naxal)",
+      "note": "A bronze serpent head on a pedestal in the pond is ceremonially bathed in milk (Nepali Times)."
+    }
+  ],
+  "practices": [
+    "Block-printed and hand-coloured naga pictures by Chitrakar artists",
+    "Some people fast"
+  ],
+  "process": [
+    {
+      "step": "Printing",
+      "detail": "Chitrakar painters print the outline of the naga picture with a wooden block (Nepali Times)."
+    },
+    {
+      "step": "Colouring",
+      "detail": "The colours are filled in by hand, about 15 minutes per picture for one painter interviewed."
+    },
+    {
+      "step": "Pasting",
+      "detail": "The head of the household fixes the picture above the main door with cow dung."
+    },
+    {
+      "step": "Worship",
+      "detail": "Milk, dubo grass and a paste of rice and vermilion are offered."
+    }
+  ],
+  "symbolism": [
+    "Nagas as guardians of water and rain",
+    "Door picture as protection for the household"
+  ],
+  "events": [],
+  "facts": [
+    "Pasting a serpent picture on the door is described as unique to the Kathmandu Valley.",
+    "Legend says serpents lived in the lake that once filled the valley.",
+    "Taudaha is said to be home to the serpent king Karkotak."
+  ],
+  "audiences": {
+    "child": "On Nag Panchami, families stick a colourful picture of snake gods above their front door and give them milk. People believe the snake gods look after water and rain.",
+    "tourist": "Held in July–August. Look above doorways in old Kathmandu, Patan and Bhaktapur for fresh naga pictures, and visit Nag Pokhari or Taudaha to see worship at serpent ponds.",
+    "advanced": "Many details (deity lists, the Janamejaya legend) are pan-Hindu rather than specifically Newar; the Newar-specific evidence found centres on the Chitrakar-made door pictures and the valley-lake legend."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "rato-machhindranath-legend",
+      "relation": "Karkotak naga appears in"
+    },
+    {
+      "id": "paubha-painting",
+      "relation": "related Newar painting tradition"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "observed by Hindus and Buddhists"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "valley-lake legend of"
+    }
+  ],
+  "sources": [
+    "src-gapb-027",
+    "src-gapb-028",
+    "src-gapb-029"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#2e7d32",
+      "#c62828",
+      "#f9a825",
+      "#1565c0"
+    ],
+    "features": [
+      "Printed and hand-coloured serpent picture",
+      "Picture pasted above a wooden doorway",
+      "Bowl of milk and dubo grass offering"
+    ],
+    "caption": "Artistic reconstruction of a Nag Panchami door picture"
+  },
+  "story": {
+    "title": "The serpents of the lake",
+    "scenes": [
+      {
+        "heading": "A valley of water",
+        "narration": "Legend says the Kathmandu Valley was once a lake full of serpents, until Manjushree cut the Chobhar ridge and the water drained away.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "Ponds for the nagas",
+        "narration": "Some serpents are said to live on in holy ponds such as Taudaha and Nag Pokhari, which devotees visit on Nag Panchami.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "The painter at work",
+        "narration": "Chitrakar painters print serpent outlines with wooden blocks and colour them by hand, ready for the festival.",
+        "visual": "painting"
+      },
+      {
+        "heading": "A picture over the door",
+        "narration": "On the fifth day of the bright half of Shrawan, the head of each household pastes the picture above the main door and offers milk and grass to the snake gods.",
+        "visual": "ritual-offering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Where do households place the naga picture?",
+      "options": [
+        "On the roof",
+        "Above the main door",
+        "In the river",
+        "Under the bed"
+      ],
+      "answer": 1,
+      "explain": "The picture is pasted over the main door."
+    },
+    {
+      "q": "Which community traditionally paints the naga pictures?",
+      "options": [
+        "Chitrakar",
+        "Jyapu",
+        "Shakya",
+        "Manandhar"
+      ],
+      "answer": 0,
+      "explain": "Chitrakar painters print and hand-colour them."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

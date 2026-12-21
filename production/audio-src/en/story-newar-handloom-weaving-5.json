@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-handloom-weaving-5",
+ "hash": "5bd0f9fb2a22",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7110,
+ "text": "Home weaving continued until about the 1960s. Today factory cloth is common, but the patterns of the patasi still carry the memory of the looms.",
+ "seconds": 9.525,
+ "charsPerSec": 15.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

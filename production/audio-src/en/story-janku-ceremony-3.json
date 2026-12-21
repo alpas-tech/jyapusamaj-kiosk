@@ -1,0 +1,18 @@
+{
+ "id": "story-janku-ceremony-3",
+ "hash": "93cf741df8b4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7677,
+ "text": "On the main day the elder climbs into a decorated wooden chariot with protective eyes on its wheels.",
+ "seconds": 6.6,
+ "charsPerSec": 15.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

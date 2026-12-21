@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-3",
+ "hash": "125cfc974026",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7218,
+ "text": "When King Yaksha Malla died in 1482, the valley was split between his heirs. Kathmandu, Patan and Bhaktapur became three rival kingdoms.",
+ "seconds": 11.225,
+ "charsPerSec": 12.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

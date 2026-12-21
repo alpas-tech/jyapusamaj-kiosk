@@ -1,0 +1,18 @@
+{
+ "id": "story-shah-unification-3",
+ "hash": "ac4f9da0b9dd",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7238,
+ "text": "Later in 1768 Patan was annexed. Accounts differ: some describe a peaceful takeover, others a siege and a deal with Patan's nobles, who were later killed.",
+ "seconds": 12.925,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

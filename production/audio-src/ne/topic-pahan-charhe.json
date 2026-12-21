@@ -1,0 +1,17 @@
+{
+ "id": "topic-pahan-charhe",
+ "hash": "65cf5276a326",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7350,
+ "text": "पाहाँ चह्रे। चिल्लाको कृष्ण चतुर्दशीदेखि सुरु हुने काठमाडौँको तीन दिने वसन्त चाड, जसमा मातृदेवी, अजिमा, हरूलाई खटमा राखेर भेट गराउन लगिन्छ, परिवारहरू पाहुनासँग भोज खान्छन्, र विवाहित छोरीहरू माइत फर्कन्छन्।",
+ "seconds": 15.68,
+ "charsPerSec": 13.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

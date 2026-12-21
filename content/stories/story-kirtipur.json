@@ -1,0 +1,51 @@
+{
+  "id": "story-kirtipur",
+  "entityId": "kirtipur",
+  "title": "The siege of Kirtipur",
+  "category": "heritage-sites",
+  "status": "published",
+  "palette": [
+    "#8b3a2b",
+    "#c9a227",
+    "#5d8a3a",
+    "#3a3a3a"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A hilltop town",
+      "narration": "Kirtipur stood on a ridge at the edge of the valley and belonged to the kingdom of Lalitpur. In the 1750s, the Gorkhali king Prithvi Narayan Shah set out to conquer the valley, and Kirtipur blocked his way.",
+      "spoken": "Kirtipur stood on a ridge at the edge of the valley and belonged to the kingdom of Lalitpur. In the 1750s, the Gorkhali king Prithvi Narayan Shah set out to conquer the valley, and Kirtipur blocked his way.",
+      "visual": "mountain-valley",
+      "audioId": "story-kirtipur-1",
+      "hash": "dddc053e284d"
+    },
+    {
+      "n": 2,
+      "heading": "Two victories",
+      "narration": "In 1757 the town's defenders drove back the Gorkhali army, and the Gorkhali commander Kalu Pande was killed. In 1764 they repelled a second night attack.",
+      "spoken": "In 1757 the town's defenders drove back the Gorkhali army, and the Gorkhali commander Kalu Pande was killed. In 1764 they repelled a second night attack.",
+      "visual": "palace",
+      "audioId": "story-kirtipur-2",
+      "hash": "a554e1d74b56"
+    },
+    {
+      "n": 3,
+      "heading": "The fall",
+      "narration": "In 1767, after a long siege and a betrayal from inside, Kirtipur surrendered on a promise of mercy. Instead, the king ordered the noses of many people cut off. Writers ever since have recorded this cruel punishment.",
+      "spoken": "In 1767, after a long siege and a betrayal from inside, Kirtipur surrendered on a promise of mercy. Instead, the king ordered the noses of many people cut off. Writers ever since have recorded this cruel punishment.",
+      "visual": "storyteller",
+      "audioId": "story-kirtipur-3",
+      "hash": "202a36b0e320"
+    },
+    {
+      "n": 4,
+      "heading": "A town that remembers",
+      "narration": "The fall of Kirtipur opened the way to the rest of the valley. Today the old town still keeps its temples and festivals, and weapons hang on the Bagh Bhairab temple as a reminder of the siege.",
+      "spoken": "The fall of Kirtipur opened the way to the rest of the valley. Today the old town still keeps its temples and festivals, and weapons hang on the Bagh Bhairab temple as a reminder of the siege.",
+      "visual": "pagoda-temple",
+      "audioId": "story-kirtipur-4",
+      "hash": "dbf31e3341d8"
+    }
+  ]
+}

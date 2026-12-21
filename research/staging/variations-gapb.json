@@ -1,0 +1,197 @@
+[
+  {
+    "entityId": "sikali-jatra",
+    "topic": "Length of the festival",
+    "variants": [
+      {
+        "place": "Khokana (Kathmandu Post)",
+        "practice": "Seven days, Ghatasthapana to Fulpati",
+        "sources": [
+          "src-gapb-002"
+        ]
+      },
+      {
+        "place": "Khokana (Wikipedia, Nepali Times)",
+        "practice": "Five days",
+        "sources": [
+          "src-gapb-001",
+          "src-gapb-003"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "sakimila-punhi",
+    "topic": "Grain art",
+    "variants": [
+      {
+        "place": "Bhaktapur",
+        "practice": "Daf Bhajan groups display grain paintings; idols of deities from cereals and fruits",
+        "sources": [
+          "src-gapb-016",
+          "src-gapb-018"
+        ]
+      },
+      {
+        "place": "Lalitpur, Thecho, Sunakothi",
+        "practice": "Halimali made at temples",
+        "sources": [
+          "src-gapb-019"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "holi-in-newar-tradition",
+    "topic": "Chir and its end",
+    "variants": [
+      {
+        "place": "Kathmandu (Basantapur)",
+        "practice": "Chir raised by Manandhars; burned at Tundikhel",
+        "sources": [
+          "src-gapb-030"
+        ]
+      },
+      {
+        "place": "Kathmandu (Kathmandu Post)",
+        "practice": "Chir carried to a river for immersion",
+        "sources": [
+          "src-gapb-031"
+        ]
+      },
+      {
+        "place": "Patan",
+        "practice": "Coloured cloth hung at Krishna Temple instead of a Chir",
+        "sources": [
+          "src-gapb-032"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "navadurga-dance",
+    "topic": "Navadurga dance traditions",
+    "variants": [
+      {
+        "place": "Thecho, Lalitpur",
+        "practice": "Annual dances at Dashain and Yomari Punhi; 12-year jatra; performs at Mul Chowk, Patan",
+        "sources": [
+          "src-gapb-004",
+          "src-gapb-005",
+          "src-gapb-006"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Nine-month dance cycle by Gathu (Banmala) performers, 13 deities incl. Sima and Duma",
+        "sources": [
+          "src-gapb-007"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "pulukisi",
+    "topic": "Pulukisi processions",
+    "variants": [
+      {
+        "place": "Kathmandu (Kilagal)",
+        "practice": "Two dancers during Indra Jatra and Kumari chariot",
+        "sources": [
+          "src-gapb-008",
+          "src-gapb-009"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Procession from Lakulachhen toward Dattatraya Square",
+        "sources": [
+          "src-gapb-009"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "halchowk-bhairab-dance",
+    "topic": "Annual vs 12-year performance",
+    "variants": [
+      {
+        "place": "Kathmandu, Indra Jatra",
+        "practice": "Three deities (Akash Bhairab, Chandi Kumar, Chandi Kumari) lead the Kumari chariot",
+        "sources": [
+          "src-gapb-010",
+          "src-gapb-011"
+        ]
+      },
+      {
+        "place": "Halchok, Baisakh",
+        "practice": "12-year festival with more deities including Akash Devi",
+        "sources": [
+          "src-gapb-010",
+          "src-gapb-011"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "dyo-pyakhan-bode",
+    "topic": "Timing relative to Gai Jatra",
+    "variants": [
+      {
+        "place": "Bode (Kathmandu Post)",
+        "practice": "Three days after Gai Jatra",
+        "sources": [
+          "src-gapb-014"
+        ]
+      },
+      {
+        "place": "Bode (Nepali Times)",
+        "practice": "Begins four days before Gai Jatra; four nights and three days",
+        "sources": [
+          "src-gapb-015"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumha-pyakhan",
+    "topic": "Clan of the Kumha and end date",
+    "variants": [
+      {
+        "place": "Kathmandu (Wikipedia)",
+        "practice": "Kansakars of Jana Baha; not performed since 1998",
+        "sources": [
+          "src-gapb-013"
+        ]
+      },
+      {
+        "place": "Kathmandu (Onlinekhabar)",
+        "practice": "Kansakars of Keltole; ended 1997",
+        "sources": [
+          "src-gapb-012"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "mwali",
+    "topic": "Instrument classification",
+    "variants": [
+      {
+        "place": "Music Museum of Nepal / Wikipedia instrument list",
+        "practice": "Reed instrument with metal bell, straight and curved styles",
+        "sources": [
+          "src-gapb-035",
+          "src-gapb-036"
+        ]
+      },
+      {
+        "place": "Wikipedia, Kapali caste",
+        "practice": "\"Myali\" described as flute-like",
+        "sources": [
+          "src-gapb-037"
+        ]
+      }
+    ]
+  }
+]

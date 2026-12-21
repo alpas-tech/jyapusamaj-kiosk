@@ -1,0 +1,18 @@
+{
+ "id": "story-sakimila-punhi-1",
+ "hash": "23764d60ad5f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7468,
+ "text": "Sakimila Punhi falls on the full moon of Kachhala, the first month of the Nepal Sambat year, at the same time as Kartik Purnima.",
+ "seconds": 9.0,
+ "charsPerSec": 14.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

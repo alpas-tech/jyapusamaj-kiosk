@@ -1,0 +1,18 @@
+{
+ "id": "topic-macha-janko",
+ "hash": "98a90986ab7f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7418,
+ "text": "Macha Janko. Macha Janko is the Newar ceremony at which a baby eats its first solid food, rice. It is usually held at about five months for girls and about six or seven months for boys, on a day chosen by a priest or astrologer. Marks the baby’s entry into ordinary family food-sharing and is an occasion for the wider family to gather and give gifts.",
+ "seconds": 23.875,
+ "charsPerSec": 14.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

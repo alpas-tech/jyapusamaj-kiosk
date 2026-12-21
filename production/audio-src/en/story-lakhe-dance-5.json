@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-dance-5",
+ "hash": "e03a65d16c04",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7764,
+ "text": "In Patan, the Mi Pwa Lakhe blows real fire as it moves from Saugal to Mangal Bazar at Gathemangal, a ritual to shield the town. After decades of silence, it was revived in 2017.",
+ "seconds": 15.85,
+ "charsPerSec": 11.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

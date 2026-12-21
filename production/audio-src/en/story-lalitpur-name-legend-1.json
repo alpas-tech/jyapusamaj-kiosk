@@ -1,0 +1,18 @@
+{
+ "id": "story-lalitpur-name-legend-1",
+ "hash": "e792f9f304a3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7161,
+ "text": "Long ago, a farmer from Kathmandu who suffered from leprosy brought his cow to graze where the grass was better, near today's Kumbheshwar in Patan.",
+ "seconds": 11.075,
+ "charsPerSec": 13.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

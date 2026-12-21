@@ -1,0 +1,18 @@
+{
+ "id": "topic-yomari",
+ "hash": "fcbf434b65a3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7098,
+ "text": "Yomari. Yomari is a steamed dumpling of new-harvest rice flour, shaped like a teardrop and filled with chaku and sesame or with khuwa. It is the heart of Yomari Punhi, the December full-moon festival of thanks for the rice harvest. Yomari Punhi is a post-harvest festival of the Newar community, also known as Dhanya Purnima, and Onlinekhabar notes the day is also called Jyapu Diwas, linking it to the Jyapu farming community.",
+ "seconds": 27.825,
+ "charsPerSec": 15.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "story-sikali-jatra",
+  "entityId": "sikali-jatra",
+  "title": "Khokana's own festival",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#b71c1c",
+    "#f5f5f5",
+    "#d4a017",
+    "#5d4037"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A town without Dashain",
+      "narration": "When most of Nepal celebrates Dashain, the Newar village of Khokana in Lalitpur keeps its own festival instead, called Sikali Jatra.",
+      "spoken": "When most of Nepal celebrates Dashain, the Newar village of Khokana in Lalitpur keeps its own festival instead, called Sikali Jatra.",
+      "visual": "community-gathering",
+      "audioId": "story-sikali-jatra-1",
+      "hash": "d96ecc669d36"
+    },
+    {
+      "n": 2,
+      "heading": "The goddess Sikali",
+      "narration": "The festival honours the goddess Sikali, also called Rudrayani or Ajima. People believe she protects children and keeps the town safe from misfortune.",
+      "spoken": "The festival honours the goddess Sikali, also called Rudrayani or Ajima. People believe she protects children and keeps the town safe from misfortune.",
+      "visual": "deity-shrine",
+      "audioId": "story-sikali-jatra-2",
+      "hash": "bad7b7ebf6a8"
+    },
+    {
+      "n": 3,
+      "heading": "The chariot",
+      "narration": "Priests in white robes lead the procession as the goddess is carried through the village in a wooden chariot and rested in front of the Sikali temple.",
+      "spoken": "Priests in white robes lead the procession as the goddess is carried through the village in a wooden chariot and rested in front of the Sikali temple.",
+      "visual": "procession",
+      "audioId": "story-sikali-jatra-3",
+      "hash": "3f6c7b73ad5b"
+    },
+    {
+      "n": 4,
+      "heading": "Fourteen masked gods",
+      "narration": "Members of three guthis put on old masks, jewellery and regalia to become fourteen deities. Their dance begins with the gods held high in the air while musicians play.",
+      "spoken": "Members of three guthis put on old masks, jewellery and regalia to become fourteen deities. Their dance begins with the gods held high in the air while musicians play.",
+      "visual": "masked-dance",
+      "audioId": "story-sikali-jatra-4",
+      "hash": "d9d1321e5942"
+    },
+    {
+      "n": 5,
+      "heading": "Feasting together",
+      "narration": "The festival ends with communal feasts, keeping alive a tradition the town says it has celebrated for centuries.",
+      "spoken": "The festival ends with communal feasts, keeping alive a tradition the town says it has celebrated for centuries.",
+      "visual": "community-gathering",
+      "audioId": "story-sikali-jatra-5",
+      "hash": "4ad3c54ab253"
+    }
+  ]
+}

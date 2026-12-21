@@ -1,0 +1,193 @@
+{
+  "id": "ihi-attire",
+  "category": "clothing",
+  "subcategory": "ritual attire",
+  "title": {
+    "en": "Ihi and Bahra attire (girls' rite-of-passage dress)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Ihi parsi",
+    "Bel bibaha dress",
+    "Bahra dress"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "ihi parsi",
+      "meaning": "sari given to a girl at Ihi, marking the change from childhood attire"
+    },
+    {
+      "term": null,
+      "romanized": "ka wayekegu",
+      "meaning": "thread making performed by Jyapu girls on the first day of Ihi"
+    },
+    {
+      "term": null,
+      "romanized": "tikmaa",
+      "meaning": "ornament worn by girls at Ihi and Bahra"
+    },
+    {
+      "term": null,
+      "romanized": "pyaakhan angu",
+      "meaning": "silver dance ring worn at Ihi, Bahra and weddings"
+    }
+  ],
+  "summary": "At Ihi, the symbolic marriage of a young girl, and at the later Bahra rite, Newa girls are dressed like brides in red and gold with gold jewellery. Among Jyapus, the Ihi girl receives an ihi parsi marking the end of childhood dress.",
+  "description": "Ihi is a Newa rite in which young girls, roughly four to nine years old, are symbolically married to a god represented by a bel (wood-apple) fruit. For the ceremony girls are dressed as brides, in rich red brocade or cloth of gold, with reddened hands and feet and gold jewellery; Wikipedia describes silk and brocade in grown-up designs. A 2026 ethnographic study of Jyapu marriage in Kathmandu reports that the girl is given an ihi parsi, a black, yellow and red sari with a red stripe, symbolising the change from childhood attire, and that Jyapu girls perform ka wayekegu, thread making, on the first day so they will be able to make garments. Typical ornaments include the tikmaa, the pyaakhan angu dance ring and the tayo necklace. At the Bahra rite, after eleven days of seclusion, the girl is again dressed like a bride on the twelfth day in gold cloth and red brocade, with an elaborate bun, gold jewellery and a golden headdress.",
+  "history": null,
+  "culturalSignificance": "The change of dress marks the girl's entry into society: after Ihi she is no longer considered a child.",
+  "religiousSignificance": "Ihi is understood as marriage to Vishnu or Shiva; Bahra as marriage to the Sun. Girls wearing the tikmaa are regarded as a form of goddess.",
+  "socialSignificance": "Ihi is often performed for groups of girls together, and the bridal dress publicly announces the girl's new status.",
+  "traditions": [
+    "Ihi (bel bibaha)",
+    "Bahra (gufa)",
+    "Kumari puja before Ihi"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu",
+    "Lalitpur (Patan)"
+  ],
+  "period": null,
+  "communities": [
+    "Newa girls",
+    "Jyapu (Maharjan) community"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Jyapu community",
+      "note": "Girls receive an ihi parsi in black, yellow and red with a red stripe and perform thread making on the first day (Shrestha, 2026)."
+    },
+    {
+      "place": "General Newa practice",
+      "note": "Girls are dressed as brides in red brocade or gold cloth (Hinduism Today, 2010; Wikipedia)."
+    }
+  ],
+  "practices": [
+    "Hands and feet reddened",
+    "Dressed in bridal red and gold",
+    "Gold jewellery including tikmaa and tayo"
+  ],
+  "process": [
+    {
+      "step": "Thread making (Jyapu)",
+      "detail": "On the first day of Ihi, Jyapu girls perform ka wayekegu, making thread."
+    },
+    {
+      "step": "Bridal dress",
+      "detail": "The girl is dressed as a bride in red brocade or gold cloth, or receives the ihi parsi."
+    },
+    {
+      "step": "Colour",
+      "detail": "Her hands and feet are reddened."
+    },
+    {
+      "step": "Jewellery",
+      "detail": "Gold jewellery is added, such as the tikmaa necklace, pyaakhan angu ring and tayo pendant."
+    }
+  ],
+  "symbolism": [
+    "Change from childhood to social adulthood",
+    "Girl as goddess (tikmaa)"
+  ],
+  "events": [
+    "ihi-bel-bibaha",
+    "bahra-chuyegu"
+  ],
+  "facts": [
+    "Girls are usually about four to nine years old at Ihi.",
+    "Among Kathmandu Jyapus the ihi parsi is black, yellow and red with a red stripe.",
+    "At Bahra, the girl is dressed like a bride on the twelfth day."
+  ],
+  "audiences": {
+    "child": "At Ihi, little Newa girls dress up like brides in red and gold with sparkly jewellery. It is a big day that shows they are growing up.",
+    "tourist": "Ihi is often held for a group of girls together, so dozens of tiny brides in red and gold may be seen at once; always ask before photographing a family rite.",
+    "advanced": "Sources diverge on the Ihi garment: bridal red brocade in general accounts versus a tricolour ihi parsi recorded among Kathmandu Jyapus, suggesting caste and local variation."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "worn at"
+    },
+    {
+      "id": "bahra-chuyegu",
+      "relation": "worn at"
+    },
+    {
+      "id": "tayo-necklace",
+      "relation": "includes"
+    },
+    {
+      "id": "newar-jewellery",
+      "relation": "includes"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "Jyapu variant"
+    },
+    {
+      "id": "newar-bridal-attire",
+      "relation": "modelled on"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-004",
+    "src-cloth-006",
+    "src-cloth-009",
+    "src-cloth-010"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "garment-female",
+    "palette": [
+      "#b3202a",
+      "#d4a537",
+      "#1c1a1a",
+      "#e8c23a"
+    ],
+    "features": [
+      "Child-size red brocade or gold sari",
+      "Reddened hands and feet",
+      "Gold tikmaa necklace",
+      "Tayo pendant"
+    ],
+    "caption": "A girl dressed for Ihi. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does a girl's Ihi dress look like?",
+      "options": [
+        "School uniform",
+        "A bride's red and gold outfit",
+        "A black shawl only",
+        "A white robe"
+      ],
+      "answer": 1,
+      "explain": "Girls are dressed as brides in red brocade or gold cloth."
+    },
+    {
+      "q": "What do Jyapu girls do on the first day of Ihi?",
+      "options": [
+        "Plant rice",
+        "Make thread (ka wayekegu)",
+        "Paint masks",
+        "Bake bread"
+      ],
+      "answer": 1,
+      "explain": "Thread making prepares them to make garments in the future."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

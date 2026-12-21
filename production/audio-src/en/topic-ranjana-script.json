@@ -1,0 +1,18 @@
+{
+ "id": "topic-ranjana-script",
+ "hash": "20ac7b8cc1b9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7314,
+ "text": "Ranjana script. Ranjana is an ornate Nepalese script, in use since about 1100 CE, for Buddhist scriptures, mantras and inscriptions in Nepal Bhasa and Sanskrit. Known in Tibet as Lantsa, it is now being revived on signs and letterheads in Kathmandu, Lalitpur and Bhaktapur. Ranjana is a visible marker of Newar identity and Newar Buddhist heritage, and is admired for its calligraphic beauty.",
+ "seconds": 26.875,
+ "charsPerSec": 14.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

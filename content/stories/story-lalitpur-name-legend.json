@@ -1,0 +1,51 @@
+{
+  "id": "story-lalitpur-name-legend",
+  "entityId": "lalitpur-name-legend",
+  "title": "The farmer named Lalit",
+  "category": "folklore",
+  "status": "published",
+  "palette": [
+    "#4a7c59",
+    "#a0c4ff",
+    "#8b5e3c",
+    "#f1e3c6"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Better grass",
+      "narration": "Long ago, a farmer from Kathmandu who suffered from leprosy brought his cow to graze where the grass was better, near today's Kumbheshwar in Patan.",
+      "spoken": "Long ago, a farmer from Kathmandu who suffered from leprosy brought his cow to graze where the grass was better, near today's Kumbheshwar in Patan.",
+      "visual": "mountain-valley",
+      "audioId": "story-lalitpur-name-legend-1",
+      "hash": "dcb912ddafe6"
+    },
+    {
+      "n": 2,
+      "heading": "A hidden spring",
+      "narration": "He drove a wooden pole into the ground, and water sprang up. That evening, a king passed by.",
+      "spoken": "He drove a wooden pole into the ground, and water sprang up. That evening, a king passed by.",
+      "visual": "water-spout",
+      "audioId": "story-lalitpur-name-legend-2",
+      "hash": "608584b9125d"
+    },
+    {
+      "n": 3,
+      "heading": "A new name",
+      "narration": "The king saw no sign of disease. He found the farmer so handsome that he named him Lalit, which means handsome, and ordered a water spout built at the spring.",
+      "spoken": "The king saw no sign of disease. He found the farmer so handsome that he named him Lalit, which means handsome, and ordered a water spout built at the spring.",
+      "visual": "storyteller",
+      "audioId": "story-lalitpur-name-legend-3",
+      "hash": "7ac11db553f9"
+    },
+    {
+      "n": 4,
+      "heading": "Lalitpur",
+      "narration": "The place became known as Lalitpur, the town of Lalit. Storytellers admit this is a legend, and the city has other names too, such as Patan and, in Nepal Bhasa, Yala.",
+      "spoken": "The place became known as Lalitpur, the town of Lalit. Storytellers admit this is a legend, and the city has other names too, such as Patan and, in Nepal Bhasa, Yala.",
+      "visual": "map",
+      "audioId": "story-lalitpur-name-legend-4",
+      "hash": "6f506c945787"
+    }
+  ]
+}

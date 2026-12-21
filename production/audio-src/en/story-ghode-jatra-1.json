@@ -1,0 +1,18 @@
+{
+ "id": "story-ghode-jatra-1",
+ "hash": "783db3596112",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7235,
+ "text": "The legend says a demon named Gurumapa lived in a tree on the Tundikhel meadow and preyed on the children of Kathmandu.",
+ "seconds": 7.75,
+ "charsPerSec": 15.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

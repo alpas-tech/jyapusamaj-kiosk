@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-2",
+ "hash": "02cc70d1da0e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7264,
+ "text": "People believe its pond is fed by Gosainkunda, a sacred Himalayan lake. One local story says Lord Ram shot an arrow here and brought that water to Patan.",
+ "seconds": 10.75,
+ "charsPerSec": 14.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

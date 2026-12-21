@@ -1,0 +1,61 @@
+{
+  "id": "story-newari-bhoj",
+  "entityId": "newari-bhoj",
+  "title": "The order of a Newar feast",
+  "category": "food",
+  "status": "published",
+  "palette": [
+    "#6B8E3A",
+    "#D9C38C",
+    "#EDE3C8",
+    "#7A3B1E",
+    "#B5651D"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Taking seats",
+      "narration": "Guests sit cross-legged in a long line on straw mats. The line follows seniority, so the eldest sits first and is served first.",
+      "spoken": "Guests sit cross-legged in a long line on straw mats. The line follows seniority, so the eldest sits first and is served first.",
+      "visual": "community-gathering",
+      "audioId": "story-newari-bhoj-1",
+      "hash": "4bb4f98f8058"
+    },
+    {
+      "n": 2,
+      "heading": "Beaten rice first",
+      "narration": "A leaf plate is set before each guest, and the feast begins with two handfuls of beaten rice.",
+      "spoken": "A leaf plate is set before each guest, and the feast begins with two handfuls of beaten rice.",
+      "visual": "food-plate",
+      "audioId": "story-newari-bhoj-2",
+      "hash": "81e33ad6baad"
+    },
+    {
+      "n": 3,
+      "heading": "Dish after dish",
+      "narration": "Spiced meat, vegetables, beans, potatoes and pickles arrive in turn. Meat gravy is poured over the rice, and potato with bamboo shoot comes in a leaf bowl.",
+      "spoken": "Spiced meat, vegetables, beans, potatoes and pickles arrive in turn. Meat gravy is poured over the rice, and potato with bamboo shoot comes in a leaf bowl.",
+      "visual": "food-plate",
+      "audioId": "story-newari-bhoj-3",
+      "hash": "42e85e8d411c"
+    },
+    {
+      "n": 4,
+      "heading": "Drinks from the anti",
+      "narration": "Aila and rice beer are poured from a spouted vessel called the anti into small earthen bowls for the adults at the feast.",
+      "spoken": "Aila and rice beer are poured from a spouted vessel called the anti into small earthen bowls for the adults at the feast.",
+      "visual": "drink",
+      "audioId": "story-newari-bhoj-4",
+      "hash": "682f32bb3409"
+    },
+    {
+      "n": 5,
+      "heading": "Sweet and sour finish",
+      "narration": "A sour hog-plum soup helps digestion, yogurt follows, and finally slices of fruit with a pinch of salt formally end the feast.",
+      "spoken": "A sour hog-plum soup helps digestion, yogurt follows, and finally slices of fruit with a pinch of salt formally end the feast.",
+      "visual": "food-item",
+      "audioId": "story-newari-bhoj-5",
+      "hash": "3639b3fe4390"
+    }
+  ]
+}

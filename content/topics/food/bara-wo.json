@@ -1,0 +1,194 @@
+{
+  "id": "bara-wo",
+  "category": "food",
+  "subcategory": "lentil cakes",
+  "title": {
+    "en": "Wo and Bara (Newar lentil cakes)",
+    "ne": "बरा",
+    "new": null
+  },
+  "altNames": [
+    "Woh",
+    "Bara",
+    "Maye wo",
+    "Mu wo",
+    "Kasu wo"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "wo",
+      "meaning": "flat lentil cake"
+    },
+    {
+      "term": null,
+      "romanized": "maye wo",
+      "meaning": "wo made from black gram paste"
+    },
+    {
+      "term": null,
+      "romanized": "moo wo",
+      "meaning": "wo made from green gram paste"
+    },
+    {
+      "term": null,
+      "romanized": "kasoo wo",
+      "meaning": "wo made from field pea paste"
+    }
+  ],
+  "summary": "Wo (often called bara in Nepali) are savoury cakes of ground lentil paste fried in mustard oil. They are a fixture of samay baji, are central to the festival of Sithi Nakha, and are offered at birth and other rituals; bara is also a doughnut-shaped fried version.",
+  "description": "Wo is made from soaked, ground lentil paste, most often black gram, fried as a flat cake in hot mustard oil. Green gram and field pea versions are also made. Sources note that wo and bara are often used as one name but are described differently: wo is a flat, pancake-like cake, while bara is frequently described as a deep-fried, doughnut-shaped cake with a hole. Both can be made plain or topped with egg or minced meat, and in Bhaktapur an egg is often cracked into the centre while it fries. In Patan, the long-established Honacha eatery near the Durbar Square fries crisp black-lentil bara on a single large pan, plain or with egg or buff mince.",
+  "history": null,
+  "culturalSignificance": "Wo is the special food of Sithi Nakha, the festival honouring Sithi Dyah at the start of the monsoon, and it is one of the core items of samay baji. In the Kathmandu Post account of samay baji, wo represents the cereals on the platter.",
+  "religiousSignificance": "Black gram wo is offered to the gods and used in birth celebrations, according to an ethnobotanical study of Newar ritual foods. In samay baji symbolism reported by the Kathmandu Post, wo is linked with the Buddha Amitabha.",
+  "socialSignificance": "Field pea wo (kasu wo) and field pea paste are recorded as foods of the four- or six-day death rituals, showing how the cake marks both joyful and mournful occasions.",
+  "traditions": [
+    "Eaten and offered at Sithi Nakha",
+    "Part of samay baji",
+    "Black gram wo used in birth celebrations",
+    "Field pea wo used in death rituals"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Bara is described as a dense lentil patty with an egg cracked into its centre and pan-fried (Kathmandu Post)."
+    },
+    {
+      "place": "Patan",
+      "note": "Honacha, near Patan Durbar Square, serves crisp fermented black-lentil bara, plain or with egg or buff mince."
+    },
+    {
+      "place": "Kathmandu Valley",
+      "note": "Some sources treat wo and bara as the same dish; Onlinekhabar says they are different, with bara being doughnut-shaped and deep-fried."
+    }
+  ],
+  "practices": [
+    "Served with meat curry, pickle or kachila",
+    "Made plain for ritual offerings"
+  ],
+  "process": [
+    {
+      "step": "Soak the lentils",
+      "detail": "Black gram (or green gram, or field pea) is soaked in water."
+    },
+    {
+      "step": "Grind to a paste",
+      "detail": "The soaked lentils are ground into a thick paste and seasoned with spices."
+    },
+    {
+      "step": "Fry",
+      "detail": "Spoonfuls of paste are shaped into flat cakes and fried in hot mustard oil until crisp."
+    },
+    {
+      "step": "Top if desired",
+      "detail": "An egg or minced meat may be added on top while it cooks."
+    }
+  ],
+  "symbolism": [
+    "Cereals on the samay baji platter",
+    "Linked with Amitabha in one account of samay baji"
+  ],
+  "events": [
+    "sithi-nakha",
+    "yenya-indra-jatra"
+  ],
+  "facts": [
+    "Wo is the special food of Sithi Nakha, the festival honouring Sithi Dyah at the start of the monsoon.",
+    "Wo can be made from black gram, green gram or field pea.",
+    "Field pea wo is recorded as a food of Newar death rituals."
+  ],
+  "audiences": {
+    "child": "Wo is a round, crispy cake made from ground lentils and fried in oil. Newar families make lots of them for the Sithi Nakha festival.",
+    "tourist": "Order wo or bara, plain, with egg or with minced buff, in Newar eateries such as those around Patan Durbar Square. Sithi Nakha (around May-June) is the festival of wo.",
+    "advanced": "The terms wo and bara are used inconsistently in English and Nepali sources; ritual lists (Joshi 2022) distinguish wo by the pulse used (maye, moo, kasoo), each with different ritual roles."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "samay-baji",
+      "relation": "part of"
+    },
+    {
+      "id": "sithi-nakha",
+      "relation": "special food of"
+    },
+    {
+      "id": "kachila",
+      "relation": "often topped with"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "newar-death-rites",
+      "relation": "field pea wo used in"
+    }
+  ],
+  "sources": [
+    "src-food-017",
+    "src-food-033",
+    "src-food-008",
+    "src-food-021",
+    "src-food-002",
+    "src-food-001",
+    "src-food-024"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#B8873A",
+      "#6E4B1F",
+      "#F2D27A",
+      "#3A2A1A"
+    ],
+    "features": [
+      "flat round fried lentil cake",
+      "golden-brown crisp edge",
+      "optional egg cracked on top",
+      "fried in mustard oil"
+    ],
+    "caption": "Wo: a fried black-lentil cake (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which festival is especially known for wo?",
+      "options": [
+        "Sithi Nakha",
+        "Yomari Punhi",
+        "Holi"
+      ],
+      "answer": 0,
+      "explain": "Wo is the special preparation for Sithi Nakha."
+    },
+    {
+      "q": "What is wo mainly made from?",
+      "options": [
+        "Rice flour",
+        "Ground lentil paste",
+        "Potato"
+      ],
+      "answer": 1,
+      "explain": "Wo is made from lentil paste, most often black gram."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,586 @@
+{
+  "count": 83,
+  "excluded": [
+    {
+      "id": "achhetamari",
+      "topic": "Achhetamari (Swasthani Purnima sweet)",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "arniko",
+      "topic": "Arniko (born in Yala)",
+      "status": "not-researched-time",
+      "reason": "Only one passing mention found; deserves dedicated research.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "babhu",
+      "topic": "Babhu",
+      "status": "insufficient-evidence",
+      "reason": "Conflicting identification: Newar music list classes babhu as an idiophone (cymbal) while the Musical instruments of Nepal list describes a plucked bamboo-tube string instrument (yakucha babhu). No description could be verified; not created.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "bhaktapur-navadurga-dance",
+      "topic": "Bhaktapur Navadurga (Gathu Pyakhan)",
+      "status": "pending-review",
+      "reason": "Single source opened (Onlinekhabar); recorded as a regional variation of navadurga-dance; could become its own entity.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "bulla",
+      "topic": "Bulla / Ka kwa (rice-beer dregs soup)",
+      "status": "insufficient-evidence",
+      "reason": "Only in the Wikipedia overview, flagged as needing citations.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "chapagaun",
+      "topic": "Chapagaun and Bajrabarahi jatra",
+      "status": "not-researched-time",
+      "reason": "Search found only a Ratopati article and Wikipedia with conflicting jatra dates; not opened in time, no Jyapu-specific source",
+      "source": "discovery-log"
+    },
+    {
+      "id": "char-narayan-temple",
+      "topic": "Char Narayan and Harishankar temples",
+      "status": "out-of-scope",
+      "reason": "Architecture domain; dates (1563, 1706) recorded in earthquake entity.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "charumati-stupa",
+      "topic": "Charumati stupa (Chabahil)",
+      "status": "out-of-scope",
+      "reason": "In Kathmandu, not Lalitpur; mentioned only as Ashoka legend context.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "chaturmasa",
+      "topic": "Chaturmasa",
+      "status": "insufficient-evidence",
+      "reason": "No source found describing a distinct Newar/Lalitpur observance; Gunla covers the Buddhist rains retreat.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "chhinnapatta-maiju",
+      "topic": "Chhinnapatta Maiju folktale linked to yomari shape",
+      "status": "pending-review",
+      "reason": "Single popular source (Onlinekhabar); folklore domain may wish to research.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "chitrakar-community",
+      "topic": "Chitrakar painter caste",
+      "status": "pending-review",
+      "reason": "Referenced in mask and mural entities; could become a community entity",
+      "source": "discovery-log"
+    },
+    {
+      "id": "chittadhar-hridaya",
+      "topic": "Chittadhar Hridaya",
+      "status": "pending-review",
+      "reason": "Mentioned in rana-period; sources differ on prison sentence (five vs six years)",
+      "source": "discovery-log"
+    },
+    {
+      "id": "degutalle-patan",
+      "topic": "Degu Taleju / Degutalle temple, Patan",
+      "status": "not-researched-time",
+      "reason": "Seen only in search snippets; dates and location conflict.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "dhimay-apprenticeship",
+      "topic": "Dhimay drum apprenticeship among Jyapus",
+      "status": "out-of-scope",
+      "reason": "Music domain; Bernède 2016 used only for Patan group counts",
+      "source": "discovery-log"
+    },
+    {
+      "id": "dhunjey-procession",
+      "topic": "Dhunjey procession",
+      "status": "insufficient-evidence",
+      "reason": "Only one passing mention (ECS Nepal); no detail on place or date.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "dipankha-yatra",
+      "topic": "Dipankha Yatra",
+      "status": "not-researched-time",
+      "reason": "Pilgrimage said to start at Nag Bahal; only an encyclopedic mention seen.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "dyah-lwahan",
+      "topic": "Dyah lwahan",
+      "status": "insufficient-evidence",
+      "reason": "No source found defining this as a distinct topic in this domain",
+      "source": "discovery-log"
+    },
+    {
+      "id": "gokarna-aunsi",
+      "topic": "Gokarna Aunsi (Father's Day)",
+      "status": "out-of-scope",
+      "reason": "Pan-Nepali Hindu observance at Gokarna; not Lalitpur- or Newar-specific enough for this collection, although it closes Gunla. ISTB entry src: hav.univie.ac.at node/315 (not added to sources list).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "guita-bahi",
+      "topic": "Guita Prathamshri Mahavihara",
+      "status": "insufficient-evidence",
+      "reason": "Only a low-reliability blog source found.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "haku-patasi-day",
+      "topic": "Haku Patasi Day / dress revival events by Jyapu Samaj",
+      "status": "insufficient-evidence",
+      "reason": "No source found for a dedicated Haku Patasi Day or Jyapu Samaj Lalitpur dress campaign; Jyapu Day (Yomari Punhi) dress rallies found only for Kathmandu (belongs to festivals domain).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "haku-patasi-symbolism",
+      "topic": "Haku patasi colour symbolism (black = fertile soil, red = shakti) and widow/red-border rules",
+      "status": "insufficient-evidence",
+      "reason": "Appeared only in a search snippet from a travel site whose page returned 404; not verified, so not published.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "hisakimana",
+      "topic": "Hisakimana (boiled taro and sweet potato, Sakimana Punhi)",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "historic-newar-garments",
+      "topic": "Parsi (long pleated sari) and bhāntānlan (girls' gown)",
+      "status": "insufficient-evidence",
+      "reason": "Single Wikipedia mention without detail; needs further sources.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "indra-jatra-1768",
+      "topic": "Prithvi Narayan Shah's capture of Kathmandu during Indra Jatra (1768)",
+      "status": "insufficient-evidence",
+      "reason": "Only search-result snippets seen (Wikipedia Battle of Kathmandu not opened); omitted from yenya-indra-jatra. Belongs to history domain.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "itum-bahal-rajamati",
+      "topic": "Itum Bahal Rajamati legend",
+      "status": "out-of-scope",
+      "reason": "Not in Lalitpur scope: Rajamati is from Taha Nani, Itum Bahal, in central Kathmandu, and no source links her or the song to Patan. The Rajamati song itself (the best-known Nepal Bhasa song) could be a Newa-wide music topic in future.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "juga-kwati",
+      "topic": "Jugaquati (Jugachahre soup)",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "jyapu-day-costumes",
+      "topic": "Jyapu Day 'Astamatrika' costume rallies",
+      "status": "out-of-scope",
+      "reason": "Festival domain; Kathmandu-based reports only.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "jyapu-museum-fiesta",
+      "topic": "Jyapu Museum Fiesta food showcase (Patan)",
+      "status": "insufficient-evidence",
+      "reason": "Seen only in a search snippet (Nepali Times \"My City\") without a date; page not opened.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "jyapu-women",
+      "topic": "Jyapu women's roles",
+      "status": "insufficient-evidence",
+      "reason": "The main academic study (Hiroshima University) could not be opened (bot verification); other sources mention women only in passing (thread spinning, Thecho volunteers)",
+      "source": "discovery-log"
+    },
+    {
+      "id": "kaha",
+      "topic": "Kāhā funerary trumpet",
+      "status": "insufficient-evidence",
+      "reason": "Only one source found (Bernède, Oral Tradition 2016): kāhā are funerary natural trumpets reserved to men, with apprenticeship rites before an uncooked-brick form of Nāsadyaḥ. Wikipedia lists \"Kaha\" only as unidentified. No construction, players or ritual-use details sourced; Heidelberg glossaries blocked automated access.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "kartik-nach-devi-pyakhan",
+      "topic": "Devi Pyakhan within Kartik Nach (Patan)",
+      "status": "insufficient-evidence",
+      "reason": "Mentioned only in a search snippet; source not opened.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "khae-kwati",
+      "topic": "Khaeequati / Ghemoquati (bitter soup of Nepal New Year, 1 Baisakh)",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022); names inconsistent within the source.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "kija-puja-yomari",
+      "topic": "Kija Puja use of yomari among Lalitpur Jyapus",
+      "status": "insufficient-evidence",
+      "reason": "Seen only in a search-result snippet from an unidentified page; not verified.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "kumari-restricted-rites",
+      "topic": "Kumari secret rituals (e.g. night rituals)",
+      "status": "restricted",
+      "reason": "Sacred/restricted material, not published per protocol",
+      "source": "discovery-log"
+    },
+    {
+      "id": "lalitpur-indra-jatra",
+      "topic": "Lalitpur Indra Jatra revival with Lakhe",
+      "status": "insufficient-evidence",
+      "reason": "Only seen in search snippet; not verified. Festival domain.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "lalitpur-metropolitan-city",
+      "topic": "Lalitpur Metropolitan City (2017 status, administration)",
+      "status": "insufficient-evidence",
+      "reason": "Official LMC site timed out; metropolitan date only from a travel blog in search results.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "lhasa-newar-merchants",
+      "topic": "Newar merchants in Lhasa",
+      "status": "pending-review",
+      "reason": "Touched on in rana-period via KP 2018; deserves its own entity with more sources",
+      "source": "discovery-log"
+    },
+    {
+      "id": "lmc-intangible-heritage-report",
+      "topic": "Lalitpur Metropolitan City 'Report on Intangible Heritage of Lalitpur'",
+      "status": "insufficient-evidence",
+      "reason": "Retried 20 Dec 2026 with WebFetch (no data after 30 s) and curl (could not connect to lalitpurmun.gov.np after 75 s); the archive.org fallback is blocked for this tool. The URL appears in search results, but the content could not be read, so nothing from it is used.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "lowdin-food-ritual-society",
+      "topic": "Per Löwdin, Food, Ritual and Society among the Newars (1985)",
+      "status": "insufficient-evidence",
+      "reason": "Key academic monograph; not available online, so not consulted directly.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "lubhu",
+      "topic": "Lubhu (weaving town, Mahalaxmi temple)",
+      "status": "not-researched-time",
+      "reason": "Search results were municipal and Wikipedia mirror pages; none opened; no Jyapu-specific source found",
+      "source": "discovery-log"
+    },
+    {
+      "id": "madhav-narayan-sankhu",
+      "topic": "Madhav Narayan observance and Sali Nadi fair (Sankhu)",
+      "status": "not-researched-time",
+      "reason": "Overlaps Swasthani month in Sankhu; mentioned only.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "magar-2023-cereal-dishes",
+      "topic": "Magar et al. 2023, Traditional cereal-based dishes of the Newari community (EUREKA: Life Sciences)",
+      "status": "insufficient-evidence",
+      "reason": "Only the catalogue abstract was found; full text not accessed.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "mayebuja",
+      "topic": "Mayebuja / Khichari on 1 Magh",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "mha-puja-foods",
+      "topic": "Mha Puja food offerings (Dhalemu salad)",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022); festival owned by festivals domain.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "mipwa-lakhey",
+      "topic": "Mipwa Lakhey of Lalitpur",
+      "status": "insufficient-evidence",
+      "reason": "Only an image caption mention found; noted as regional variation in lakhe-legend",
+      "source": "discovery-log"
+    },
+    {
+      "id": "mridanga-bhajan-patan",
+      "topic": "Rato Machhindranath Mridanga Bhajan (Patan)",
+      "status": "insufficient-evidence",
+      "reason": "Only a passing mention naming its chief guru (Kathmandu Post 2026) was found; no description of repertoire, history, membership or performance occasions.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "nepal-bhasa-kinship-food-words",
+      "topic": "Nepal Bhasa kinship and food vocabulary",
+      "status": "insufficient-evidence",
+      "reason": "No accessible source with verified Devanagari spellings for kinship and food terms was found; not added to avoid fabrication",
+      "source": "discovery-log"
+    },
+    {
+      "id": "newar-dried-fish",
+      "topic": "Kunyā (smoked fish) and sanya (dried fish)",
+      "status": "insufficient-evidence",
+      "reason": "Only passing mentions.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "newar-influence-tibetan-art",
+      "topic": "Newar contributions to Tibetan art (Beri style)",
+      "status": "not-researched-time",
+      "reason": "Wikipedia notes Beri style adopted in Tibet in the 14th century; needs scholarly sources",
+      "source": "discovery-log"
+    },
+    {
+      "id": "newar-manuscript-illumination",
+      "topic": "Newar manuscript illumination",
+      "status": "not-researched-time",
+      "reason": "Only a one-line mention in Wikipedia Nepalese painting found",
+      "source": "discovery-log"
+    },
+    {
+      "id": "newar-postpartum-foods",
+      "topic": "Imuquati / post-delivery foods (Puwakhuna, Khichavwath quati)",
+      "status": "insufficient-evidence",
+      "reason": "Single source; life-cycle food topic worth future research with medical-claim caution.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "newar-sand-mandala",
+      "topic": "Sand mandala (Newar)",
+      "status": "not-researched-time",
+      "reason": "Only a one-line mention in Wikipedia Newar art",
+      "source": "discovery-log"
+    },
+    {
+      "id": "newar-sculpture",
+      "topic": "Newar sculpture and bronze art",
+      "status": "not-researched-time",
+      "reason": "Not researched this round; casting already covered by lost-wax-metal-casting",
+      "source": "discovery-log"
+    },
+    {
+      "id": "nyaykan",
+      "topic": "Nyaykan",
+      "status": "insufficient-evidence",
+      "reason": "Term not found in any source consulted; may be a misspelling.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "pachali-bhairav-jatra",
+      "topic": "Pachali Bhairav Jatra (Kathmandu, organised by Jyapu community)",
+      "status": "pending-review",
+      "reason": "Mentioned only as a Mohani variation; no dedicated source opened. Candidate for a future entity.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "patan-jyapu-tols",
+      "topic": "Jyapu neighbourhoods (tols) of Patan",
+      "status": "insufficient-evidence",
+      "reason": "No source found that identifies Jyapu tols of Patan",
+      "source": "discovery-log"
+    },
+    {
+      "id": "pulukisi-nagdesh",
+      "topic": "Pulukisi Jatra of Nagdesh (Swasthani story)",
+      "status": "not-researched-time",
+      "reason": "Seen in search results only (eKantipur); not opened.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "raj-kumar-shakya",
+      "topic": "Raj Kumar Shakya (repoussé artist, 1967–2021)",
+      "status": "not-researched-time",
+      "reason": "Grandson of Kuber Singh per Slusser and Giambrone; a Nepali Times obituary exists. Could become a separate entry.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "rajamati-song",
+      "topic": "Rajamati (song)",
+      "status": "not-researched-time",
+      "reason": "Kathmandu-origin Nepal Bhasa song; could be a Newa-wide music entry.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "rajkarnikar-confectioners",
+      "topic": "Rajkarnikar (Newar confectioner clan) and Samyak Mahadan sweets",
+      "status": "pending-review",
+      "reason": "Wikipedia article thinly sourced; mention of 1970s sweets kept in samay-baji history only. Community/history domain could research.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "rana-palaces",
+      "topic": "Rana-era neoclassical palaces",
+      "status": "pending-review",
+      "reason": "Only KP 2017 opened; claims about Newar architects/craftsmen building them were seen only in search snippets and not verified",
+      "source": "discovery-log"
+    },
+    {
+      "id": "ropain-jatra-boudha",
+      "topic": "Ropain Jatra of Boudha (Tamang)",
+      "status": "out-of-scope",
+      "reason": "Tamang, not Newar; noted to avoid conflation",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sagan-ceremony",
+      "topic": "Sagan (auspicious offering of egg, fish, meat, bara, aila, dhau)",
+      "status": "out-of-scope",
+      "reason": "A ritual rather than a dish; belongs to the rituals domain. Sources seen only in search results and the Dhau article.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sakhati",
+      "topic": "Sakhati (spiced jaggery water distributed in April)",
+      "status": "insufficient-evidence",
+      "reason": "Single source (Joshi 2022).",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sankhamul-ghat",
+      "topic": "Sankhamul cremation ghat, Patan",
+      "status": "insufficient-evidence",
+      "reason": "Could not open a source confirming its role as a cremation ghat.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sat-gaunle-jatra",
+      "topic": "Sat Gaunle Jatra (Kirtipur)",
+      "status": "pending-review",
+      "reason": "Single academic source (Gautam et al. 2025); mentioned in kirtipur",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sel-roti",
+      "topic": "Sel roti",
+      "status": "out-of-scope",
+      "reason": "Pan-Nepali Hindu festival bread; sources do not tie it specifically to Newar tradition.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sinajya-mourning-custom",
+      "topic": "Sinajya mourning-delay custom (body kept on south side of house)",
+      "status": "insufficient-evidence",
+      "reason": "Seen only in a search-result snippet from an unopened source; sources disagree; only the general 'abstain from mourning' claim from Onlinekhabar was used",
+      "source": "discovery-log"
+    },
+    {
+      "id": "stone-cutters-row",
+      "topic": "Stone Cutters' Row, Lalitpur",
+      "status": "insufficient-evidence",
+      "reason": "Atlas Obscura page returned 403; not used.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sukul-weaving",
+      "topic": "Sukul straw mats of Siddhipur",
+      "status": "out-of-scope",
+      "reason": "Mat weaving, not clothing; suggest arts/crafts domain.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sumangala-vihara",
+      "topic": "Sumangala Vihara, Patan (Theravada monastery)",
+      "status": "not-researched-time",
+      "reason": "Patan Theravada monastery with an ordination sima; only one academic mention found this round.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "sunakothi",
+      "topic": "Sunakothi",
+      "status": "insufficient-evidence",
+      "reason": "Only mentioned as sharing Thecho's twelve-year jatra; no dedicated source found that describes the settlement",
+      "source": "discovery-log"
+    },
+    {
+      "id": "tej-narasimha-malla",
+      "topic": "Tej Narasimha Malla, last king of Patan",
+      "status": "insufficient-evidence",
+      "reason": "Only mentioned in partly unsourced Wikipedia article.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "thecho-jatra",
+      "topic": "Thecho Jatra guthi feast (Punhi Guthi)",
+      "status": "pending-review",
+      "reason": "Mentioned in Kathmandu Post takha article; festival not researched by food domain and its locality was not stated in the source.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "tisa-ornaments",
+      "topic": "Tisa ornaments",
+      "status": "insufficient-evidence",
+      "reason": "Only a blog post title mentions 'Tisha (तिसा)' without any description; no reliable description found.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "udaaya-museum",
+      "topic": "Udaaya Museum, Asan",
+      "status": "not-researched-time",
+      "reason": "Mentioned as holding Kumha Pyakhan costume; not researched.",
+      "source": "discovery-log"
+    },
+    {
+      "id": "guthi-bill-movement-2019",
+      "topic": "The 2019 movement against the Guthi Bill",
+      "status": "excluded",
+      "reason": "Duplicate finding: same event as history/guthi-bill-2019, which has broader sourcing (5 sources) and a story. Merged there; this file kept for traceability.",
+      "source": "entity"
+    },
+    {
+      "id": "khokana-fast-track",
+      "topic": "Khokana, Bungamati and the Fast Track Dispute",
+      "status": "pending-review",
+      "reason": "Live, politically contested dispute. The entry is current to 20 December 2026 and should be checked for updates before display, especially after the three-month negotiation period.",
+      "source": "entity"
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "topic": "Rato Machhindranath Temples (Ta Bahal, Patan and Bungamati)",
+      "status": "pending-review",
+      "reason": "The Patan (Ta Bahal) temple's construction date, patron and roof description rest on a single student architecture report, and travel sources disagree with it. The Bungamati facts are well sourced, but the Patan temple details need verification against Department of Archaeology, DANAM or scholarly sources before publication.",
+      "source": "entity"
+    },
+    {
+      "id": "newar-caste-structure",
+      "topic": "Newar Social Structure",
+      "status": "pending-review",
+      "reason": "Caste and social hierarchy is a sensitive subject. The main detailed source is Wikipedia's Newar caste system article (supported by Gellner & Adhikari 2019 and Toffin 2014 on specific points); group rankings and terminology should be reviewed by community members and a specialist before publication.",
+      "source": "entity"
+    },
+    {
+      "id": "jhyali",
+      "topic": "Jhyali cymbals",
+      "status": "pending-review",
+      "reason": "Sources conflict on size and on whether the Newar jhyali matches the Damai Panche baja instrument; Newar-specific construction and use need expert confirmation.",
+      "source": "entity"
+    },
+    {
+      "id": "pashchima",
+      "topic": "Pashchima drum",
+      "status": "pending-review",
+      "reason": "Ensemble role and legend are sourced, but the drum's physical construction and playing technique could not be verified from accessible sources (the main scholarly source, Wegner 2023, was not reachable). Needs construction details before publication with an illustration.",
+      "source": "entity"
+    },
+    {
+      "id": "agam-dyah",
+      "topic": "Agam (Secret Tantric Shrines)",
+      "status": "restricted",
+      "reason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review.",
+      "source": "entity"
+    }
+  ]
+}

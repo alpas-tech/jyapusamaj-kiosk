@@ -1,0 +1,167 @@
+{
+  "id": "bahal-courtyard",
+  "category": "architecture",
+  "subcategory": "Buddhist monastic courtyards",
+  "title": {
+    "en": "Baha and Bahi: Newar Monastic Courtyards",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bahal",
+    "Baha",
+    "Bahi",
+    "Vihara"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "baha",
+      "meaning": "Newar Buddhist monastic courtyard (Sanskrit vihara)"
+    },
+    {
+      "term": null,
+      "romanized": "bahi",
+      "meaning": "another type of Newar monastic courtyard"
+    },
+    {
+      "term": null,
+      "romanized": "kvahpah dyah",
+      "meaning": "main public shrine deity of a baha"
+    },
+    {
+      "term": null,
+      "romanized": "agam",
+      "meaning": "secret esoteric shrine"
+    },
+    {
+      "term": null,
+      "romanized": "digu dyah",
+      "meaning": "lineage deity"
+    }
+  ],
+  "summary": "Newar Buddhist monasteries are courtyards called baha and bahi. Houses and shrine rooms enclose an open square containing a chaitya. A Patan Museum text counts 185 monastery courtyards in old Patan, maintained by Shakya and Vajracharya householder families.",
+  "description": "A baha is a courtyard rather than a single building. Two- or three-storey wings enclose an open, roughly square space entered through a gate. Opposite the entrance stands the shrine of the main deity, the kvahpah dyah, often a Buddha image. A Rubin Museum essay describes three elements every baha must have: a chaitya, the public shrine, and a secret tantric shrine (agam) that only initiated members may enter, usually directly above the public shrine. Most of Patan's votive chaityas stand in these courtyards. The monasteries are maintained by married householder monks of the Shakya and Vajracharya castes and supported by guthi trusts. Many families still live around them, and some practise hereditary crafts such as metal casting.",
+  "history": "Scholars generally see the bahal system as a survival from a time when the Shakyas were a monastic community. A Patan Museum text records 185 monastery courtyards within the area bounded by Patan's four ancient stupas. Founding traditions for some, such as Uku Bahal, go back to the Licchavi period.",
+  "culturalSignificance": "Baha courtyards hold much of Patan's Buddhist art: struts, toranas, metal images, chaityas and manuscripts.",
+  "religiousSignificance": "They are the main centres of Newar Vajrayana Buddhism. Male members are initiated as monks and take part in tantric rites in the agam.",
+  "socialSignificance": "Bahas are community spaces where social, cultural and religious life takes place, and members usually live near their family's monastery.",
+  "traditions": [
+    "Initiation of Shakya and Vajracharya boys",
+    "Guthi-funded upkeep",
+    "Gunla exhibitions of paubha and Dipankara images in courtyards"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Licchavi-era foundations; most present buildings from the Malla period onward",
+  "communities": [
+    "Shakya",
+    "Vajracharya",
+    "Newar Buddhists"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Patan has an especially dense concentration of monastic courtyards: 185 within the four ancient stupas, according to the Patan Museum."
+    }
+  ],
+  "practices": [
+    "Daily worship of the kvahpah dyah",
+    "Tantric rites in the agam"
+  ],
+  "process": null,
+  "symbolism": [
+    "Courtyard as mandala-like sacred space",
+    "Chaitya at the centre"
+  ],
+  "events": [],
+  "facts": [
+    "A Patan Museum text counts 185 monastery courtyards within Patan's four ancient stupas.",
+    "Most of Patan's votive chaityas stand in monastery courtyards.",
+    "Initiation in many bahas is limited to male Shakyas and Vajracharyas."
+  ],
+  "audiences": {
+    "child": "A baha is like a big stone courtyard with houses all around and a shrine for the Buddha at one end. Families live around it and look after it together.",
+    "tourist": "Step through low gateways off Patan's lanes to discover bahas. The Golden Temple (Kwa Baha) and Uku Bahal are the easiest to visit. Remove shoes and leather where asked, and walk clockwise.",
+    "advanced": "Newar usage distinguishes two kinds of monastic courtyard, baha and bahi, and their formal Sanskrit names use vihara, as in Hiranya Varna Mahavihar. Published counts of Patan's monasteries vary with the definition used."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "classic example"
+    },
+    {
+      "id": "uku-bahal",
+      "relation": "example"
+    },
+    {
+      "id": "chaitya",
+      "relation": "contains"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "maintained by"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "maintained by"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "centre of"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "funded through"
+    }
+  ],
+  "sources": [
+    "src-arch-007",
+    "src-arch-046",
+    "src-arch-037",
+    "src-arch-031"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#8b2e1f",
+      "#5a3a22",
+      "#c9a227",
+      "#a9a9a9"
+    ],
+    "features": [
+      "Square courtyard enclosed by two- or three-storey wings",
+      "Main shrine facing the entrance",
+      "Votive chaitya in the open court",
+      "Carved torana over the shrine door",
+      "Gateway guarded by stone lions"
+    ],
+    "caption": "Artistic reconstruction of a Newar baha courtyard"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which three elements must every baha have, according to the Rubin Museum?",
+      "options": [
+        "A chaitya, a public shrine and a secret shrine",
+        "A pond, a tower and a gate",
+        "A kitchen, a school and a market"
+      ],
+      "answer": 0,
+      "explain": "Every baha has a chaitya, a public shrine (kvahpah dyah) and a secret tantric shrine (agam)."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

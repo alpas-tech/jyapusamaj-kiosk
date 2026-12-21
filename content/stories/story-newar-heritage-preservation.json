@@ -1,0 +1,60 @@
+{
+  "id": "story-newar-heritage-preservation",
+  "entityId": "newar-heritage-preservation",
+  "title": "Rebuilding Patan after the earthquake",
+  "category": "cultural-preservation",
+  "status": "published",
+  "palette": [
+    "#8b4513",
+    "#b22222",
+    "#d2b48c",
+    "#556b2f"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Saving a courtyard",
+      "narration": "From 2006, conservators spent ten years restoring Sundari Chowk in Patan's palace, strengthening its walls while keeping its traditional look.",
+      "spoken": "From 2006, conservators spent ten years restoring Sundari Chowk in Patan's palace, strengthening its walls while keeping its traditional look.",
+      "visual": "courtyard",
+      "audioId": "story-newar-heritage-preservation-1",
+      "hash": "45ea452e5d27"
+    },
+    {
+      "n": 2,
+      "heading": "The earth shakes",
+      "narration": "In April 2015 a powerful earthquake struck. In Patan Durbar Square, temples such as Char Narayan and Hari Shankar fell. The restored wings of Sundari Chowk survived, but its unrestored wing collapsed.",
+      "spoken": "In April 2015 a powerful earthquake struck. In Patan Durbar Square, temples such as Char Narayan and Hari Shankar fell. The restored wings of Sundari Chowk survived, but its unrestored wing collapsed.",
+      "visual": "pagoda-temple",
+      "audioId": "story-newar-heritage-preservation-2",
+      "hash": "8bf5767de9f9"
+    },
+    {
+      "n": 3,
+      "heading": "Rescuing the pieces",
+      "narration": "Citizens worked beside soldiers, police and experts to clear rubble and rescue hundreds of carved and cast objects, so that original pieces could be used again.",
+      "spoken": "Citizens worked beside soldiers, police and experts to clear rubble and rescue hundreds of carved and cast objects, so that original pieces could be used again.",
+      "visual": "community-gathering",
+      "audioId": "story-newar-heritage-preservation-3",
+      "hash": "0b75e1c33f03"
+    },
+    {
+      "n": 4,
+      "heading": "Master artisans",
+      "narration": "Newar master craftspeople carved new timber and reset bricks, combining salvaged original parts with new structural strengthening.",
+      "spoken": "Newar master craftspeople carved new timber and reset bricks, combining salvaged original parts with new structural strengthening.",
+      "visual": "wood-craft",
+      "audioId": "story-newar-heritage-preservation-4",
+      "hash": "3903874b964f"
+    },
+    {
+      "n": 5,
+      "heading": "Standing again",
+      "narration": "By July 2022, more than ninety percent of Patan Darbar's built heritage had been restored.",
+      "spoken": "By July 2022, more than ninety percent of Patan Darbar's built heritage had been restored.",
+      "visual": "pagoda-temple",
+      "audioId": "story-newar-heritage-preservation-5",
+      "hash": "01617129c563"
+    }
+  ]
+}

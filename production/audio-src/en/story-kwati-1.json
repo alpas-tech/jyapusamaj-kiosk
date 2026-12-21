@@ -1,0 +1,18 @@
+{
+ "id": "story-kwati-1",
+ "hash": "c382c23314b8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7119,
+ "text": "In the monsoon, farmers spent long days planting rice in muddy fields. The rice store ran low before the next harvest.",
+ "seconds": 8.075,
+ "charsPerSec": 14.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

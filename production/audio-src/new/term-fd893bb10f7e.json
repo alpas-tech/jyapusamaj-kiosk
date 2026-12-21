@@ -1,0 +1,17 @@
+{
+ "id": "term-fd893bb10f7e",
+ "hash": "5843c2249988",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7887,
+ "text": "नेवाः",
+ "seconds": 1.408,
+ "charsPerSec": 3.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "licchavi-period",
+  "category": "history",
+  "subcategory": "historical-periods",
+  "title": { "en": "The Licchavi Period", "ne": null, "new": null },
+  "altNames": ["Licchavi kingdom", "Lichhavi dynasty", "Licchavis of Nepal"],
+  "nepalBhasa": [],
+  "summary": "The Licchavi dynasty ruled the Kathmandu Valley from about 400 to 879 CE, creating the first well-documented Nepalese state. Its Sanskrit inscriptions, beginning with King Manadeva's of 464 CE, are the earliest written records of the valley.",
+  "description": "The Licchavi period is the first era of Kathmandu Valley history known from written records. The dynasty ruled from about 400 CE; its earliest known record is an inscription of King Manadeva I dated 464 CE at Changu Narayan, which names three earlier rulers. About 190 Licchavi inscriptions are known, all in Sanskrit, carved in Gupta and later Kutila scripts, and they already contain words derived from early Newar. Most record donations to religious foundations, especially Hindu temples. The king was styled maharaja and ruled with a chief minister who also commanded the army, while powerful nobles (samanta) kept their own lands and soldiers. The economy rested on rice and other grains; villages (grama) were grouped into larger units (dranga), each run by a village head and an assembly, and peasants owed labour for irrigation, roads and shrines. Trade along the valley's main route, closely tied to Buddhist pilgrimage, was so important that customs duties helped fund the state. In the 7th century the minister Amshuverma held the throne from about 605 to 641. The last known Licchavi inscription dates to 733; the dynasty was succeeded by the Thakuri dynasty around 879.",
+  "history": "In this era Patan, then known by the Sanskrit name Yupagrama and the local name Yala, was already a centre of trade and religion. Licchavi-era chaityas and inscriptions survive in Patan, some relocated to sites such as Tadham Chuka. Nepal transmitted Buddhist culture to Tibet and Central Asia through merchants, pilgrims and missionaries during this period.",
+  "culturalSignificance": "Licchavi sculpture, inscriptions and chaityas are among the oldest surviving works of art in the valley, and the period laid the foundations of later Newar urban and religious life, including early forms of the guthi system.",
+  "religiousSignificance": "Major public religious sites of the period included the stupas at Swayambhunath, Boudhanath and Chabahil, the Shiva shrine at Deopatan (Pashupati) and the Vishnu shrine at Hadigaon.",
+  "socialSignificance": "Caste appears in the valley from the Licchavi period, long before its later codification under the Mallas.",
+  "traditions": [],
+  "geography": ["Kathmandu Valley", "Changu Narayan", "Lalitpur (Patan)", "Deopatan", "Hadigaon"],
+  "period": "c. 400–879 CE",
+  "communities": ["Newar (ancestors)"],
+  "regionalVariations": [
+    { "place": "Dating", "note": "Sources differ on the end date: some give the last inscription (733 CE), others the start of Nepal Sambat and the Thakuri era (879 CE)." }
+  ],
+  "practices": ["Inscribing land and temple donations in stone", "Long-distance trade"],
+  "process": null,
+  "symbolism": [],
+  "events": ["Manadeva's Changu Narayan inscription, 464 CE", "Reign of Amshuverma, c. 605–641", "Last known Licchavi inscription, 733 CE"],
+  "facts": [
+    "The earliest known Licchavi inscription is King Manadeva's, dated 464 CE.",
+    "About 190 Licchavi inscriptions are known, all in Sanskrit.",
+    "Licchavi inscriptions already contain words derived from early Newar.",
+    "Patan was known in Sanskrit as Yupagrama, 'village of the sacrificial post'."
+  ],
+  "audiences": {
+    "child": "The Licchavi kings ruled the valley more than 1,500 years ago. They carved messages into stone, and we can still read them today.",
+    "tourist": "Look for small stone chaityas and inscribed stones in Patan's courtyards and at Changu Narayan temple, where the oldest dated inscription, from 464 CE, stands.",
+    "advanced": "The Library of Congress study notes that Licchavi records are almost entirely donation deeds, which skews our view towards religious institutions. Debate continues over whether Nepal was ever subordinate to Tibet in the 7th century (Lévi) or not (D. R. Regmi)."
+  },
+  "timeline": [
+    { "date": "c. 400 CE", "sortYear": 400, "label": "Licchavi dynasty rules the Kathmandu Valley", "sources": ["src-hist-021"] },
+    { "date": "464 CE", "sortYear": 464, "label": "Manadeva I's inscription at Changu Narayan, the earliest known Licchavi record", "sources": ["src-hist-021", "src-hist-038"] },
+    { "date": "c. 605–641 CE", "sortYear": 605, "label": "Amshuverma holds the throne", "sources": ["src-hist-021", "src-hist-038"] },
+    { "date": "733 CE", "sortYear": 733, "label": "Last known Licchavi inscription", "sources": ["src-hist-038"] }
+  ],
+  "related": [
+    { "id": "kathmandu-valley", "relation": "ruled" },
+    { "id": "malla-period", "relation": "preceded" },
+    { "id": "nepal-sambat-era", "relation": "followed by the era of" },
+    { "id": "guthi-system", "relation": "origins of" },
+    { "id": "history-of-lalitpur", "relation": "early period of" },
+    { "id": "chaitya", "relation": "monuments from" }
+  ],
+  "sources": ["src-hist-021", "src-hist-038", "src-hist-037", "src-hist-034"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "script",
+    "palette": ["#7d7461", "#4a4337", "#c9b48a", "#efe3c8"],
+    "features": ["Carved stone stele with Sanskrit lettering", "Small stone chaitya beside it", "Weathered grey stone surface"],
+    "caption": "Artistic reconstruction of a Licchavi inscribed stone"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "In what language are Licchavi inscriptions written?", "options": ["Nepali", "Sanskrit", "English", "Tibetan"], "answer": 1, "explain": "All known Licchavi inscriptions are in Sanskrit." },
+    { "q": "Which king made the earliest known Licchavi inscription, dated 464 CE?", "options": ["Amshuverma", "Manadeva I", "Yaksha Malla", "Prithvi Narayan Shah"], "answer": 1, "explain": "Manadeva I's inscription at Changu Narayan is dated 464 CE." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

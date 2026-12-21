@@ -1,0 +1,18 @@
+{
+ "id": "story-holi-in-newar-tradition-1",
+ "hash": "8b9c166c7de3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7614,
+ "text": "The Dhaalasikwo Manandhars of Ason in Kathmandu have the duty of making the Chir, the pole that opens Holi. They say the duty goes back to the time of the Malla kings.",
+ "seconds": 10.475,
+ "charsPerSec": 15.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

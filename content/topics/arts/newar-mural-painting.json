@@ -1,0 +1,137 @@
+{
+  "id": "newar-mural-painting",
+  "category": "arts",
+  "subcategory": "wall painting",
+  "title": {
+    "en": "Newar Mural Painting",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newar wall painting",
+    "Palace murals of the Kathmandu Valley"
+  ],
+  "nepalBhasa": [],
+  "summary": "Alongside paubha scrolls and illuminated manuscripts, Newar artists painted murals on palace, temple and monastery walls. Surviving examples from the 17th–18th centuries in Patan's old palace, Bhaktapur and Kathmandu's Hanuman Dhoka show gods, processions and royal portraits, and are now being carefully conserved.",
+  "description": "Newar painters of the Kathmandu Valley produced religious Hindu and Buddhist art in three main forms: cloth paintings (paubha), manuscript illustrations and wall paintings. Surviving murals are rare and fragile. In a corridor of the former palace at Patan, now the Patan Museum, half-erased panels from the 17th–18th centuries show temples, a musical procession, animals and gods. In Bhaktapur, an 18th-century mural fills a whole room of the 55-Window Palace in five horizontal bands of Krishna stories and a cosmic form of Vishnu whose face resembles King Bhupatindra Malla. After the 2015 earthquake, restorers found a hidden mural in the Agam Chhen of Kathmandu's Hanuman Dhoka palace, blocked by a later wall; artist and art writer Madan Chitrakar has identified a dancing Shaiva figure with a skull cup and a goddess riding a bull. Studies show the walls were plastered, then finished with fine mud mixed with plant fibre, and painted with carbon black, orpiment and red ochre in an animal-glue and oil binder. Newar artists also painted monastery murals beyond the valley, in Mustang and Bhutan.",
+  "history": "The surviving palace murals of Patan, Bhaktapur and Kathmandu date from the Malla period, when rival kings of Kathmandu, Patan and Bhaktapur competed to build temples and commission art. Far fewer murals were made in the Shah period. After the Gorkhali conquest, the Patan palace was used by police, including as a prison wing, and its paintings were repeatedly whitewashed; in Bhaktapur the mural room served as a kitchen, leaving soot. In 1995 flaking lime in Patan revealed colours beneath, and from 1999 UNESCO worked to uncover and conserve the Patan murals and train Department of Archaeology staff. Conservation in Bhaktapur began in 1998. After the 2015 earthquake conservators cleaned murals, sealed cracks and removed harmful later additions.",
+  "culturalSignificance": "Palace murals record the beliefs, dress, music and royal self-image of the Malla courts. Madan Chitrakar attributes the Hanuman Dhoka mural to the era of King Pratap Malla.",
+  "religiousSignificance": "Murals in prayer rooms and monasteries served devotion and meditation. The Bhaktapur mural presents the king and queen in the forms of a god and his consort.",
+  "socialSignificance": "Painting was the hereditary work of the Chitrakar caste, whose later generations have continued to record Newar festivals, rituals and daily life in their art.",
+  "traditions": [
+    "Religious wall paintings in palaces, temples and monasteries",
+    "Hereditary painting by Chitrakar families"
+  ],
+  "geography": [
+    "Patan Museum (former Patan palace), Lalitpur",
+    "55-Window Palace and Taleju Temple, Bhaktapur",
+    "Hanuman Dhoka palace, Kathmandu",
+    "Monasteries in Mustang and Bhutan"
+  ],
+  "period": "Mainly Malla period (17th–18th centuries)",
+  "communities": [
+    "Chitrakar painters",
+    "Malla royal patrons"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur (Patan)",
+      "note": "Palace murals are fragmentary and largely indecipherable after repeated whitewashing; conservators are slowly reducing the lime wash."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "The 55-Window Palace mural is largely intact, though faded, cracked and partly discoloured by sunlight."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "The Hanuman Dhoka mural was only rediscovered after the 2015 earthquake and is badly abraded."
+    }
+  ],
+  "practices": [
+    "Plastering brick walls with clay and plant fibre",
+    "Mineral pigment painting",
+    "Modern conservation with local mud"
+  ],
+  "process": [
+    { "step": "Prepare the wall", "detail": "The brick wall is rendered with a plaster containing clay minerals, quartz and plant fibres." },
+    { "step": "Smooth layer", "detail": "A finer layer of mud mixed with plant fibres is laid over the plaster." },
+    { "step": "Paint", "detail": "Figures are painted with pigments such as carbon black, orpiment and red ochre, bound with animal glue and drying oil." }
+  ],
+  "symbolism": [
+    "Kings and queens shown in the forms of deities",
+    "Processions and music as images of royal and religious life"
+  ],
+  "events": [],
+  "facts": [
+    "The best-known surviving palace murals date from the 17th–18th centuries, in the Malla period.",
+    "The Bhaktapur palace mural is divided into five horizontal panels.",
+    "Later repainting used synthetic pigments that did not exist in the 17th century.",
+    "A hidden mural at Hanuman Dhoka was found during restoration after the 2015 earthquake."
+  ],
+  "audiences": {
+    "child": "Long ago, Newar painters covered palace walls with pictures of gods, music and kings. Many were hidden under white paint for years, and experts are now gently uncovering them.",
+    "tourist": "At the Patan Museum in Patan Durbar Square, look for faded mural panels in the old palace corridor. Bhaktapur's 55-Window Palace holds a room-sized 18th-century mural.",
+    "advanced": "Pigment analysis of the Patan murals shows original carbon black, orpiment and red ochre in an animal-glue and oil binder, with later overpainting in synthetic cinnabar and ultramarine. Conservators now favour in-situ work with local mud and minimal new materials."
+  },
+  "timeline": [
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Peeling lime reveals colours of the Patan palace murals",
+      "sources": ["src-gapa-037"]
+    },
+    {
+      "date": "1999 CE",
+      "sortYear": 1999,
+      "label": "UNESCO begins uncovering and conserving the Patan murals",
+      "sources": ["src-gapa-037"]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Hidden mural found at Hanuman Dhoka during post-earthquake restoration",
+      "sources": ["src-gapa-037", "src-gapa-038"]
+    }
+  ],
+  "related": [
+    { "id": "paubha-painting", "relation": "sister painting tradition" },
+    { "id": "keshav-narayan-chowk-patan-museum", "relation": "murals located at" },
+    { "id": "patan-durbar-square", "relation": "palace complex with murals" },
+    { "id": "malla-period", "relation": "main period of production" },
+    { "id": "2015-earthquake-and-recovery", "relation": "murals damaged and rediscovered after" },
+    { "id": "newar-mask-making", "relation": "also painted by Chitrakars" }
+  ],
+  "sources": ["src-gapa-037", "src-gapa-038", "src-gapa-039", "src-gapa-040", "src-gapa-041"],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "painting",
+    "palette": ["#a23b2a", "#d9a441", "#2b2b2b", "#e8dcc2"],
+    "features": [
+      "Faded wall painting in horizontal bands",
+      "Musicians in a procession",
+      "Deity with royal features",
+      "Conservator working with a fine brush"
+    ],
+    "caption": "Artistic reconstruction of a Malla-period palace mural"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "In which period were the surviving palace murals of Patan and Bhaktapur painted?",
+      "options": ["Licchavi period", "Malla period", "Rana period", "Modern period"],
+      "answer": 1,
+      "explain": "The palace murals date from the 17th–18th centuries, in the Malla period."
+    },
+    {
+      "q": "Why were the Patan palace murals hard to see for many years?",
+      "options": ["They were covered by whitewash", "They were painted on the roof", "They were taken to Europe", "They were under water"],
+      "answer": 0,
+      "explain": "The murals were repeatedly whitewashed when the palace was used by police."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

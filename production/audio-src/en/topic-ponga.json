@@ -1,0 +1,18 @@
+{
+ "id": "topic-ponga",
+ "hash": "3c4211ac3064",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7773,
+ "text": "Ponga trumpet. The ponga is a long, straight natural trumpet of copper tubing, about a metre long and resting on a bamboo support. It plays with dhime groups, in dapha devotional songs and in Kathmandu masked dances. Adds a long sustained tone to drum processions and devotional singing.",
+ "seconds": 19.95,
+ "charsPerSec": 14.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

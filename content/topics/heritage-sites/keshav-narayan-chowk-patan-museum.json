@@ -1,0 +1,178 @@
+{
+  "id": "keshav-narayan-chowk-patan-museum",
+  "category": "heritage-sites",
+  "subcategory": "palace courtyard and museum",
+  "title": {
+    "en": "Keshav Narayan Chowk and the Patan Museum",
+    "ne": "पाटन संग्रहालय",
+    "new": null
+  },
+  "altNames": [
+    "Patan Museum",
+    "Keshav Narayan Chowk",
+    "Chaukot Durbar"
+  ],
+  "nepalBhasa": [],
+  "summary": "The northernmost courtyard of the Patan palace, which took its present form in 1734 and is named after its central Vishnu temple. After an Austrian–Nepalese restoration it became the Patan Museum, opened in 1997, known for its cast bronzes and gilt copper repoussé.",
+  "description": "Keshav Narayan Chowk is the northern courtyard of the Patan palace, named after a central temple to Keshav Narayan, a form of Vishnu. Historical records call the complex Chaukot Durbar, a four-cornered fort-palace. Its present appearance dates from 1734, and a gilded door faces Krishna Mandir across the square. Under a UNESCO campaign to safeguard the Kathmandu Valley monuments, the Austrian and Nepalese governments began restoring the courtyard in 1982, and the Patan Museum opened there in 1997. Austrian architect Götz Hagmüller led the restoration, and scholar Mary Shepherd Slusser curated the collection and wrote the commentary. Galleries explain Hindu and Buddhist iconography, and one is devoted to metal technology, with models showing lost-wax casting and repoussé. Mul Chowk and the restored Sundari Chowk with its Tusha Hiti are part of the museum visit.",
+  "history": "The palace was built on the site of a Buddhist monastery and renovated many times. The courtyard took its present form in 1734. The 1934 earthquake destroyed the east wing, which was later rebuilt, and for a time the building housed a school. Austrian–Nepalese restoration began in 1982, and King Birendra opened the museum in 1997. Sundari Chowk was added in 2017.",
+  "culturalSignificance": "The restoration is often cited as a model for heritage conservation in Nepal. The museum is a major place for understanding Newar sacred art, much of it made in Patan's own workshops.",
+  "religiousSignificance": "The courtyard centres on a temple to Keshav Narayan (Vishnu). The museum interprets Hindu and Buddhist sacred art.",
+  "socialSignificance": "The courtyard hosts concerts and other events.",
+  "traditions": [],
+  "geography": [
+    "Northern wing of the Patan palace, Patan Durbar Square"
+  ],
+  "period": "1734 (present form); museum opened 1997",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "Wikipedia's infobox gives 1982 as the museum's founding year (when restoration began); the opening year is 1997."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Vishnu as Keshav Narayan"
+  ],
+  "events": [
+    "1982 start of restoration",
+    "1997 museum opening"
+  ],
+  "facts": [
+    "The museum holds over 1,100 objects, about 200 of them on permanent display, according to Wikipedia. The Nepal Tourism Board gives about 300 objects on display.",
+    "Gallery G covers metal technology.",
+    "Most objects are cast bronzes and gilt copper repoussé."
+  ],
+  "audiences": {
+    "child": "This old palace courtyard is now a museum full of shining metal gods. You can see how artists in Patan made statues from wax, clay and metal!",
+    "tourist": "The Patan Museum is on Patan Durbar Square. The visit extends into Mul Chowk and Sundari Chowk. Allow at least an hour or two, and don't miss the metal technology gallery.",
+    "advanced": "Slusser's interpretive captions, drawing on her work in Nepal Mandala, set the museum's scholarly approach to iconography and Patan's metal traditions."
+  },
+  "timeline": [
+    {
+      "date": "1734 CE",
+      "sortYear": 1734,
+      "label": "Keshav Narayan Chowk takes its present form",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ]
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Earthquake destroys the east wing",
+      "sources": [
+        "src-arch-025"
+      ]
+    },
+    {
+      "date": "1982 CE",
+      "sortYear": 1982,
+      "label": "Austrian–Nepalese restoration begins",
+      "sources": [
+        "src-arch-026"
+      ]
+    },
+    {
+      "date": "1997 CE",
+      "sortYear": 1997,
+      "label": "Patan Museum inaugurated",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ]
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Sundari Chowk added to the museum",
+      "sources": [
+        "src-arch-025"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "patan-durbar-square",
+      "relation": "northern courtyard of"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "explained in galleries"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "explained in galleries"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "includes"
+    },
+    {
+      "id": "mul-chowk",
+      "relation": "neighbouring courtyard"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "model project of"
+    }
+  ],
+  "sources": [
+    "src-arch-025",
+    "src-arch-026",
+    "src-arch-027"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "palace",
+    "palette": [
+      "#8b2e1f",
+      "#c9a227",
+      "#5a3a22",
+      "#efe6d0"
+    ],
+    "features": [
+      "Courtyard with a central Keshav Narayan temple",
+      "Gilded door and golden window facing the square",
+      "Brick palace wings with carved windows",
+      "Museum galleries of bronzes inside"
+    ],
+    "caption": "Artistic reconstruction of Keshav Narayan Chowk"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "When did the Patan Museum open?",
+      "options": [
+        "1734",
+        "1934",
+        "1997"
+      ],
+      "answer": 2,
+      "explain": "The museum was inaugurated in 1997 after the restoration."
+    },
+    {
+      "q": "Keshav Narayan is a form of which god?",
+      "options": [
+        "Shiva",
+        "Vishnu",
+        "Ganesh"
+      ],
+      "answer": 1,
+      "explain": "The courtyard is named after a temple to Keshav Narayan, a form of Vishnu."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

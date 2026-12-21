@@ -1,0 +1,638 @@
+[
+  {
+    "topic": "Macha Janko",
+    "proposedId": "macha-janko",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-001",
+      "src-rit-042",
+      "src-rit-049",
+      "src-rit-051"
+    ]
+  },
+  {
+    "topic": "Ihi / Bel Bibaha",
+    "proposedId": "ihi-bel-bibaha",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-001",
+      "src-rit-003",
+      "src-rit-036",
+      "src-rit-040",
+      "src-rit-041",
+      "src-rit-035"
+    ]
+  },
+  {
+    "topic": "Bahra Chuyegu",
+    "proposedId": "bahra-chuyegu",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-001",
+      "src-rit-002",
+      "src-rit-036",
+      "src-rit-035",
+      "src-rit-042",
+      "src-rit-041"
+    ]
+  },
+  {
+    "topic": "Kayta Puja",
+    "proposedId": "kayta-puja",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-001",
+      "src-rit-043",
+      "src-rit-045",
+      "src-rit-053"
+    ]
+  },
+  {
+    "topic": "Bare chuyegu (Shakya/Vajracharya monastic initiation)",
+    "proposedId": "bare-chuyegu",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-057",
+      "src-rit-058",
+      "src-rit-059",
+      "src-rit-043",
+      "src-rit-042",
+      "src-rit-054"
+    ]
+  },
+  {
+    "topic": "Newar wedding sequence",
+    "proposedId": "newar-wedding",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-001",
+      "src-rit-035",
+      "src-rit-044"
+    ]
+  },
+  {
+    "topic": "Janku old-age ceremonies",
+    "proposedId": "janku-ceremony",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-001",
+      "src-rit-004",
+      "src-rit-039",
+      "src-rit-050",
+      "src-rit-048"
+    ]
+  },
+  {
+    "topic": "Newar death rites (outline)",
+    "proposedId": "newar-death-rites",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-037",
+      "src-rit-038",
+      "src-rit-042",
+      "src-rit-046",
+      "src-rit-005",
+      "src-rit-047"
+    ]
+  },
+  {
+    "topic": "Digu Dyah / Digu Puja",
+    "proposedId": "digu-dyah",
+    "category": "rituals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-005",
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Chwasa crossroads offering places",
+    "proposedId": "chwasa",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-019"
+    ]
+  },
+  {
+    "topic": "Bunga Dyah / Rato Machhindranath as deity",
+    "proposedId": "rato-machhindranath-bunga-dyah",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-062",
+      "src-rit-007"
+    ]
+  },
+  {
+    "topic": "Kumari of Patan",
+    "proposedId": "kumari-of-patan",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-010",
+      "src-rit-009",
+      "src-rit-011",
+      "src-rit-063"
+    ]
+  },
+  {
+    "topic": "Newar Buddhism",
+    "proposedId": "newar-buddhism",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-008",
+      "src-rit-015",
+      "src-rit-057",
+      "src-rit-059",
+      "src-rit-056",
+      "src-rit-055",
+      "src-rit-060",
+      "src-rit-061"
+    ]
+  },
+  {
+    "topic": "Vajracharya priests",
+    "proposedId": "vajracharya-priests",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-054",
+      "src-rit-055",
+      "src-rit-057",
+      "src-rit-059",
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Shakya community",
+    "proposedId": "shakya-community",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-054",
+      "src-rit-055",
+      "src-rit-058",
+      "src-rit-057",
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Hindu-Buddhist syncretism",
+    "proposedId": "hindu-buddhist-syncretism",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-055",
+      "src-rit-056",
+      "src-rit-062",
+      "src-rit-010",
+      "src-rit-063",
+      "src-rit-057"
+    ]
+  },
+  {
+    "topic": "Ajima mother goddesses and Harati",
+    "proposedId": "ajima-mother-goddesses",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-013",
+      "src-rit-020",
+      "src-rit-025",
+      "src-rit-001",
+      "src-rit-019",
+      "src-rit-026"
+    ]
+  },
+  {
+    "topic": "Nasa Dyah",
+    "proposedId": "nasa-dyah",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-014",
+      "src-rit-006",
+      "src-rit-032"
+    ]
+  },
+  {
+    "topic": "Ganesh worship",
+    "proposedId": "ganesh-worship",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-023",
+      "src-rit-056",
+      "src-rit-033",
+      "src-rit-034",
+      "src-rit-027",
+      "src-rit-028",
+      "src-rit-029",
+      "src-rit-030",
+      "src-rit-001"
+    ]
+  },
+  {
+    "topic": "Kumbheshwar Shiva and Janai Purnima",
+    "proposedId": "kumbheshwar-shiva",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-012",
+      "src-rit-026",
+      "src-rit-016",
+      "src-rit-022",
+      "src-rit-017",
+      "src-rit-021"
+    ]
+  },
+  {
+    "topic": "Dyah chhen (god houses)",
+    "proposedId": "dyah-chhen",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-rit-024",
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Agam secret tantric shrines",
+    "proposedId": "agam-dyah",
+    "category": "spirituality",
+    "status": "restricted",
+    "mergedInto": null,
+    "reason": "Entity created with status restricted: secret by tradition, only existence and public framing documented.",
+    "sources": [
+      "src-rit-015",
+      "src-rit-059",
+      "src-rit-024"
+    ]
+  },
+  {
+    "topic": "Karunamaya (deity)",
+    "proposedId": "karunamaya",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "rato-machhindranath-bunga-dyah",
+    "reason": "Karunamaya is the Buddhist name of Bunga Dyah; a separate entity would duplicate.",
+    "sources": [
+      "src-rit-062"
+    ]
+  },
+  {
+    "topic": "Vajrayana",
+    "proposedId": "vajrayana",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "newar-buddhism",
+    "reason": "Newar Buddhism is the Vajrayana form relevant to this kiosk; general Vajrayana is out of scope.",
+    "sources": [
+      "src-rit-008"
+    ]
+  },
+  {
+    "topic": "Tantric initiation (diksha / achaluyegu / acharya abhisheka)",
+    "proposedId": "tantric-diksha",
+    "category": "spirituality",
+    "status": "restricted",
+    "mergedInto": "agam-dyah",
+    "reason": "Initiates vow secrecy; content not published. Mentioned only by name in vajracharya-priests and agam-dyah.",
+    "sources": [
+      "src-rit-059",
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Kumari selection secret ritual",
+    "proposedId": "kumari-selection-ritual",
+    "category": "spirituality",
+    "status": "restricted",
+    "mergedInto": "kumari-of-patan",
+    "reason": "National Geographic describes the narrowing ritual as secret; only its existence is stated.",
+    "sources": [
+      "src-rit-010"
+    ]
+  },
+  {
+    "topic": "Mha Puja (worship of the self)",
+    "proposedId": "mha-puja",
+    "category": "festivals",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Owned by the festivals domain (fest); sources src-rit-018 and src-rit-031 recorded for their use.",
+    "sources": [
+      "src-rit-018",
+      "src-rit-031"
+    ]
+  },
+  {
+    "topic": "Gai Jatra as remembrance of the dead",
+    "proposedId": "gai-jatra-saparu",
+    "category": "festivals",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Festival owned by fest domain; linked from newar-death-rites.",
+    "sources": [
+      "src-rit-047"
+    ]
+  },
+  {
+    "topic": "Thaybhu ritual plate",
+    "proposedId": "thaybhu",
+    "category": "rituals",
+    "status": "merged",
+    "mergedInto": "macha-janko",
+    "reason": "Documented only as an element of Macha Janko, Bahra and wedding rites.",
+    "sources": [
+      "src-rit-001",
+      "src-rit-049"
+    ]
+  },
+  {
+    "topic": "Betel nut (gwe) in Newar ritual exchange",
+    "proposedId": "gwe-betel-nut-ritual",
+    "category": "rituals",
+    "status": "merged",
+    "mergedInto": "newar-wedding",
+    "reason": "Sources describe it within wedding sequence; insufficient for a standalone entity.",
+    "sources": [
+      "src-rit-035",
+      "src-rit-001"
+    ]
+  },
+  {
+    "topic": "Lasakus welcome rite",
+    "proposedId": "lasakus",
+    "category": "rituals",
+    "status": "merged",
+    "mergedInto": "newar-wedding",
+    "reason": "Part of the wedding sequence.",
+    "sources": [
+      "src-rit-035",
+      "src-rit-001"
+    ]
+  },
+  {
+    "topic": "Khwa swayegu (face-viewing)",
+    "proposedId": "khwa-swayegu",
+    "category": "rituals",
+    "status": "merged",
+    "mergedInto": "newar-wedding",
+    "reason": "Part of the wedding sequence.",
+    "sources": [
+      "src-rit-035",
+      "src-rit-001",
+      "src-rit-044"
+    ]
+  },
+  {
+    "topic": "Bahra khayak spirit doll",
+    "proposedId": "bahra-khayak",
+    "category": "rituals",
+    "status": "merged",
+    "mergedInto": "bahra-chuyegu",
+    "reason": "Element of Bahra.",
+    "sources": [
+      "src-rit-002",
+      "src-rit-042"
+    ]
+  },
+  {
+    "topic": "Sidyah (deity of funeral guthis)",
+    "proposedId": "sidyah",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "newar-death-rites",
+    "reason": "Only a single scholarly mention; included as a fact.",
+    "sources": [
+      "src-rit-037"
+    ]
+  },
+  {
+    "topic": "Nhyenuma and other specific Newar death rituals (Sikayaa bwo, Pakhajaa)",
+    "proposedId": "nhyenuma",
+    "category": "rituals",
+    "status": "insufficient-evidence",
+    "mergedInto": "newar-death-rites",
+    "reason": "Only names found (Nepal Bhasa article body unreadable); timing and content not established. Death rites kept at outline level for respect.",
+    "sources": [
+      "src-rit-038"
+    ]
+  },
+  {
+    "topic": "Sankhamul cremation ghat, Patan",
+    "proposedId": "sankhamul-ghat",
+    "category": "heritage-sites",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Could not open a source confirming its role as a cremation ghat.",
+    "sources": []
+  },
+  {
+    "topic": "13-day mourning, dashakarma and annual shraddha as Newar-specific",
+    "proposedId": "newar-mourning-period",
+    "category": "rituals",
+    "status": "insufficient-evidence",
+    "mergedInto": "newar-death-rites",
+    "reason": "Only pan-Nepali or Brahmin-context sources found.",
+    "sources": [
+      "src-rit-046"
+    ]
+  },
+  {
+    "topic": "Four Binayaks of the Kathmandu Valley",
+    "proposedId": "four-binayaks",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "ganesh-worship",
+    "reason": "Sources conflict on membership; presented as a variation within ganesh-worship.",
+    "sources": [
+      "src-rit-023",
+      "src-rit-027",
+      "src-rit-028",
+      "src-rit-029",
+      "src-rit-030"
+    ]
+  },
+  {
+    "topic": "Karya Binayak temple",
+    "proposedId": "karya-binayak",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "ganesh-worship",
+    "reason": "Covered as a site within ganesh-worship; site entity could be created by arch domain.",
+    "sources": [
+      "src-rit-027"
+    ]
+  },
+  {
+    "topic": "Kwa Baha daily liturgy and boy chief priest (Bapacha)",
+    "proposedId": "kwa-baha-liturgy",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "newar-buddhism",
+    "reason": "Site belongs to arch (golden-temple-hiranya-varna-mahavihar); ritual facts integrated in newar-buddhism.",
+    "sources": [
+      "src-rit-059",
+      "src-rit-060",
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Eighteen main bahals of Patan",
+    "proposedId": "eighteen-bahals-of-patan",
+    "category": "architecture",
+    "status": "pending-review",
+    "mergedInto": "newar-buddhism",
+    "reason": "Only an organisation website lists 18; Heidelberg figures (15/16/18) could not be opened. Mentioned with caveat.",
+    "sources": [
+      "src-rit-061"
+    ]
+  },
+  {
+    "topic": "Rajopadhyaya Brahman priests",
+    "proposedId": "rajopadhyaya-brahmans",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "hindu-buddhist-syncretism",
+    "reason": "Covered as head of Hindu side; standalone needs more sources.",
+    "sources": [
+      "src-rit-055"
+    ]
+  },
+  {
+    "topic": "Theravada revival among Newars",
+    "proposedId": "theravada-revival",
+    "category": "spirituality",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned in sources as competitor to Vajracharya priests; not researched in depth.",
+    "sources": [
+      "src-rit-008",
+      "src-rit-057"
+    ]
+  },
+  {
+    "topic": "Taleju",
+    "proposedId": "taleju",
+    "category": "spirituality",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Royal goddess with a strictly secretive cult (Wollein); public aspects not researched in this pass.",
+    "sources": [
+      "src-rit-063"
+    ]
+  },
+  {
+    "topic": "Chakrasamvara / Vajravarahi agam deities",
+    "proposedId": "chakrasamvara",
+    "category": "spirituality",
+    "status": "restricted",
+    "mergedInto": "agam-dyah",
+    "reason": "Tantric esoteric deities; only the museum-published fact of Kwa Baha’s agam dedication is noted in sources, not elaborated.",
+    "sources": [
+      "src-rit-015"
+    ]
+  },
+  {
+    "topic": "Jhankri shamans at Kumbheshwar",
+    "proposedId": "jhankri-shamans",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "kumbheshwar-shiva",
+    "reason": "Documented only in Janai Purnima context.",
+    "sources": [
+      "src-rit-017",
+      "src-rit-022"
+    ]
+  },
+  {
+    "topic": "Bhairav worship",
+    "proposedId": "bhairav-worship",
+    "category": "spirituality",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Encountered (Sidyah, Unmatta Bhairava, wedding visit to Bhairab temple) but not researched in this pass.",
+    "sources": [
+      "src-rit-037",
+      "src-rit-026",
+      "src-rit-001"
+    ]
+  },
+  {
+    "topic": "Buddhist old-age janko iconography (Ushnishavijaya paubha)",
+    "proposedId": "janko-paubha",
+    "category": "arts",
+    "status": "merged",
+    "mergedInto": "janku-ceremony",
+    "reason": "Element of Janku.",
+    "sources": [
+      "src-rit-004"
+    ]
+  },
+  {
+    "topic": "Bel tree symbolism",
+    "proposedId": "bel-fruit",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "ihi-bel-bibaha",
+    "reason": "Element of Ihi.",
+    "sources": [
+      "src-rit-041",
+      "src-rit-040"
+    ]
+  }
+]

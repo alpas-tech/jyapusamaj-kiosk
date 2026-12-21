@@ -1,0 +1,206 @@
+{
+  "id": "pahan-charhe",
+  "category": "festivals",
+  "subcategory": "spring-festival",
+  "title": {
+    "en": "Pahan Charhe",
+    "ne": null,
+    "new": "पाहां चह्रे"
+  },
+  "altNames": [
+    "Pasa Charhe",
+    "Pāhān Charhe",
+    "Pishach Chaturdashi"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Pahan",
+      "meaning": "Guest"
+    },
+    {
+      "term": null,
+      "romanized": "Pasa",
+      "meaning": "Friend"
+    },
+    {
+      "term": null,
+      "romanized": "Charhe",
+      "meaning": "Fourteenth day of the lunar fortnight"
+    },
+    {
+      "term": "लुकु महाद्यः",
+      "romanized": "Luku Mahadyah",
+      "meaning": "Hidden Shiva, worshipped in a hole in the ground"
+    },
+    {
+      "term": "द्यः ल्वाकेगु",
+      "romanized": "Dyah Lwakegu",
+      "meaning": "Meeting of the deities (palanquins)"
+    },
+    {
+      "term": "चतांमरि",
+      "romanized": "chatanmari",
+      "meaning": "Rice flatbread thrown onto the palanquins"
+    }
+  ],
+  "summary": "A three-day spring festival of Kathmandu beginning on the fourteenth day of the dark fortnight of Chilla, when mother goddesses (Ajima) are carried in palanquins to meet, families feast with guests, and married daughters return home.",
+  "description": "Pahan Charhe (pahan means guest) begins on the fourteenth day of the dark fortnight of Chilla, the fifth month of Nepal Sambat (March–April). Nepali Times calls it second in importance only to Mohani in Kathmandu. On the first evening, families worship Luku Mahadyah, a hidden form of Shiva kept in a pit, and feast with meat and home-made alcohol. Mustard and radish blossoms, called gold and silver flowers, are part of the offerings. Masked Ajima dances are performed through the night at Nyata (Naradevi). On the second day, which coincides with Ghode Jatra, the palanquins of several Ajima goddesses meet at Tundikhel for Dyah Lwakegu. On the third day, the palanquins of three sister goddesses, Lumadhi, Kanga and Tebaha Ajima, meet at the Asan market square while chatanmari breads are thrown from rooftops. It is also a daughters' festival, when married women return to their parents' homes.",
+  "history": "Wikipedia states that King Amar Malla started the palanquin procession in Nepal Sambat 580 (1460 CE). Nepali Times recounts a legend in which Shiva, persuaded by Parvati to eat meat and drink alcohol, was reduced to a lowly spirit (pishacha), giving the name Pishach Chaturdashi.",
+  "culturalSignificance": "Its melancholy seasonal song is played by bands in the processions, and neighbourhood bearers wear red, blue or yellow caps.",
+  "religiousSignificance": "It honours the Ajima mother goddesses who guard the old city, and Luku Mahadyah.",
+  "socialSignificance": "Hospitality to guests and friends, and the homecoming of married daughters, are central.",
+  "traditions": [
+    "Worship of Luku Mahadyah",
+    "Feasts with guests",
+    "Nyata Ajima masked dance",
+    "Dyah Lwakegu at Tundikhel and Asan"
+  ],
+  "geography": [
+    "Kathmandu (Asan, Nyata/Naradevi, Tundikhel)",
+    "Lalitpur (Bal Kumari)"
+  ],
+  "period": "Palanquin procession since Nepal Sambat 580 (1460 CE) according to Wikipedia",
+  "communities": [
+    "Newars of Kathmandu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur",
+      "note": "A one-horse race is held at Bal Kumari on the second day (Wikipedia). Onlinekhabar similarly reports that Lalitpur marks the day by racing a one-eyed horse."
+    }
+  ],
+  "practices": [
+    "Offering mustard and radish blossoms",
+    "Throwing chatanmari onto palanquins",
+    "Inviting friends and relatives to feast"
+  ],
+  "process": null,
+  "symbolism": [
+    "Mustard and radish blossoms as gold and silver"
+  ],
+  "events": [
+    "Ghode Jatra (second day)"
+  ],
+  "facts": [
+    "Pahan means guest in Nepal Bhasa.",
+    "Three sister Ajimas meet at Asan on the final day.",
+    "The palanquin procession is said to date from 1460 CE."
+  ],
+  "audiences": {
+    "child": "At Pahan Charhe, goddess sisters are carried through the streets of Kathmandu in little shrines so they can meet each other, and families invite guests for a big feast.",
+    "tourist": "Held in March–April. Head to Asan in old Kathmandu on the third evening for the meeting of the goddesses. The second day coincides with Ghode Jatra at Tundikhel.",
+    "advanced": null
+  },
+  "timeline": [
+    {
+      "date": "Nepal Sambat 580 (1460 CE)",
+      "sortYear": 1460,
+      "label": "Amar Malla credited with starting the palanquin procession",
+      "sources": [
+        "src-fest-037"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "ghode-jatra",
+      "relation": "second day coincides with"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "honours"
+    },
+    {
+      "id": "chatamari",
+      "relation": "thrown on palanquins"
+    },
+    {
+      "id": "dyah-lwahan",
+      "relation": "related deity-meeting tradition"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "celebrated in"
+    }
+  ],
+  "sources": [
+    "src-fest-037",
+    "src-fest-038",
+    "src-fest-040"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#c62828",
+      "#1565c0",
+      "#f9a825",
+      "#4e342e"
+    ],
+    "features": [
+      "Portable palanquin shrines of the goddesses",
+      "Bearers in red, blue or yellow caps",
+      "Crowds at a market square",
+      "Flaming torches"
+    ],
+    "caption": "Artistic reconstruction of Dyah Lwakegu at Asan"
+  },
+  "story": {
+    "title": "When the goddess sisters meet",
+    "scenes": [
+      {
+        "heading": "A hidden Shiva",
+        "narration": "On the fourteenth day of the dark fortnight of Chilla, families worship Luku Mahadyah, a form of Shiva kept in a pit, and feast with friends and guests.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Dancing all night",
+        "narration": "At Nyata in Kathmandu, masked dancers of the goddess Ajima perform through the night.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Torches at Tundikhel",
+        "narration": "On the second day, the palanquins of the mother goddesses gather at Tundikhel late at night, and their followers exchange flaming torches.",
+        "visual": "procession"
+      },
+      {
+        "heading": "The sisters at Asan",
+        "narration": "On the third day, three sister goddesses meet in the old market square of Asan while people throw rice breads from the rooftops.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"pahan\" mean?",
+      "options": [
+        "Goddess",
+        "Guest",
+        "Horse",
+        "Flower"
+      ],
+      "answer": 1,
+      "explain": "Pahan means guest; feasting with guests is central."
+    },
+    {
+      "q": "Where do the three sister goddesses meet on the last day?",
+      "options": [
+        "Patan Durbar Square",
+        "Asan",
+        "Bhaktapur",
+        "Jawalakhel"
+      ],
+      "answer": 1,
+      "explain": "The three Ajima palanquins meet at Asan market square."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

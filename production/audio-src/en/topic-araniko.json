@@ -1,0 +1,18 @@
+{
+ "id": "topic-araniko",
+ "hash": "0acb190a3c7a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7426,
+ "text": "Araniko, the Newar Artist. Araniko was a Newar artist from the Kathmandu Valley who led Nepali craftsmen to Tibet and then served the Mongol Yuan court in China, where he designed the White Stupa in Beijing. He is the best-documented Himalayan artist of his time and a national icon in Nepal. Araniko is the best-known example of the Newar artists whose skill was prized across Asia. Scholars credit Yuan-era patronage of his workshop with artistic and technical innovations that outlasted the dynasty, and the White Stupa became a model for later stupas in China.",
+ "seconds": 37.95,
+ "charsPerSec": 14.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

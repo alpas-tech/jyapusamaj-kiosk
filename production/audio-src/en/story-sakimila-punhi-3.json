@@ -1,0 +1,18 @@
+{
+ "id": "story-sakimila-punhi-3",
+ "hash": "04ac811cc498",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7005,
+ "text": "On the evening before, groups arrange roasted maize, soybeans, wheat and peas into pictures of gods and temples in front of shrines.",
+ "seconds": 8.575,
+ "charsPerSec": 15.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

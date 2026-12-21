@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-3",
+ "hash": "dca10313c3ab",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7090,
+ "text": "On the evening before the August full moon, a golden linga shaped like a coiled snake is carried in procession and set on a pedestal in the pond.",
+ "seconds": 9.35,
+ "charsPerSec": 15.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

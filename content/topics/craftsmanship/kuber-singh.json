@@ -1,0 +1,201 @@
+{
+  "id": "kuber-singh",
+  "category": "craftsmanship",
+  "subcategory": "master artisan (repoussé)",
+  "title": {
+    "en": "Kuber Singh Shakya",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Kuber Singh",
+    "Kuber Singh Sakya"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "thakali",
+      "meaning": "Eldest leader of a community; Kuber Singh's father held this role in Oku Bahal"
+    }
+  ],
+  "summary": "Kuber Singh Shakya (about 1881–1957) was a Patan metal artist from the Uku Bahal quarter, called by art historians the most eminent recent master of repoussé. His hammered copper and silver images and shrine fittings stand from the Kathmandu Valley to the Himalayan monasteries of Nubri, Tibet and Bhutan.",
+  "description": "Kuber Singh Shakya was born about 1881 in the Uku Bahal and Mahabouddha quarter of Patan, into a Shakya family of scholars and artists that traced its line to Abhaya Raj Shakya, founder of the Mahabouddha temple. According to family tradition, the Malla kings of Patan chose the family as their royal repoussé makers. He learned the craft in the workshop of his father, Bhima Narasimha Shakya, who became thakali (elder) of Uku Bahal and later handed the workshop on to him. Kuber Singh worked in copper and silver, often gilded. He built large images from many hammered parts joined with dovetails and rivets and frequently assembled them on site. For some patrons he made preview drawings, five of which are now in the Smithsonian's Freer and Sackler Galleries. In the valley his work includes silver doors for the Pashupatinath sanctum, gilt-copper fittings at Swayambhu, the roof and torana of the Hariti (Harati) temple and roofing at Jana Bahal. Further afield he made prayer wheels and images for monasteries in Nubri and Tsum, works for Kyirong in Tibet, and a Maitreya over three metres tall for Bhutan. His last great work, a Shakyamuni Buddha more than three metres high at the Karmaraja monastery near Swayambhu, was completed by his sons.",
+  "history": "Born about 1881; died 1957 (another scholar gives 1891–1956). He worked on the Swayambhu harmika and shrines with his father and uncle, helped with restoration after the 1934 earthquake, and travelled to Nubri in 1942–43 and 1954 to make large prayer wheels and images. His sons Kesh Raj and Rudra Raj and his nephew Sankha Raj worked with him, and the family tradition continued through his grandson Raj Kumar Shakya.",
+  "culturalSignificance": "His career shows how far the work of Patan's Newar metalworkers travelled across the Himalayan Buddhist world in the 20th century.",
+  "religiousSignificance": "Most of his commissions were Buddhist images, chortens and prayer wheels for Newar and Himalayan Buddhist monasteries, alongside Hindu commissions such as the Pashupatinath doors.",
+  "socialSignificance": "He belonged to the hereditary Shakya metalworking community of Uku Bahal, where skills were passed from father to son in family workshops.",
+  "traditions": [
+    "Hereditary family workshop",
+    "Preview drawings for patrons",
+    "On-site assembly of large multi-part images"
+  ],
+  "geography": [
+    "Uku Bahal / Mahabouddha quarter, Patan",
+    "Swayambhu and Pashupatinath, Kathmandu",
+    "Nubri and Tsum, northern Nepal",
+    "Kyirong, Tibet",
+    "Bhutan"
+  ],
+  "period": "c. 1881–1957",
+  "communities": [
+    "Shakya",
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Repoussé in copper and silver",
+    "Gilding of finished work",
+    "Joining parts with dovetails and rivets"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Only one photograph of Kuber Singh is known, taken in his Patan workshop around 1930.",
+    "His Shakyamuni Buddha at Karmaraja monastery near Swayambhu is over three metres tall.",
+    "He made seventeen prayer wheels, each about two metres tall, for a monastery in Nubri.",
+    "Five of his preparatory drawings were given to the Smithsonian in 1998."
+  ],
+  "audiences": {
+    "child": "Kuber Singh was a metal artist from Patan who hammered copper into giant Buddha statues, some taller than three grown-ups!",
+    "tourist": "Visit Uku Bahal and Mahabouddha in Patan, the neighbourhood where Kuber Singh's family lived and worked, and still home to metalworking households.",
+    "advanced": "The main published study is Slusser and Giambrone (2001), which relies heavily on family testimony, especially that of his son Rudra Raj. Some attributions, such as the identity of the Bhutan Maitreya, remain unconfirmed."
+  },
+  "timeline": [
+    {
+      "date": "c. 1881",
+      "sortYear": 1881,
+      "label": "Born in the Uku Bahal quarter of Patan",
+      "sources": [
+        "src-gapc-033"
+      ]
+    },
+    {
+      "date": "c. 1938–39",
+      "sortYear": 1938,
+      "label": "Makes a Maitreya over three metres tall for Bhutan",
+      "sources": [
+        "src-gapc-033"
+      ]
+    },
+    {
+      "date": "1942–43",
+      "sortYear": 1942,
+      "label": "Works in Nubri on prayer wheels and a Padmasambhava image",
+      "sources": [
+        "src-gapc-033"
+      ]
+    },
+    {
+      "date": "1957",
+      "sortYear": 1957,
+      "label": "Dies; his sons complete the Karmaraja Shakyamuni",
+      "sources": [
+        "src-gapc-033"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "repousse-metalwork",
+      "relation": "master of"
+    },
+    {
+      "id": "uku-bahal",
+      "relation": "born and worked in the quarter of"
+    },
+    {
+      "id": "mahabouddha-temple",
+      "relation": "family descended from its founder"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "member of"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "sister craft practised by relatives"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "made roof and torana for the Harati temple of"
+    }
+  ],
+  "sources": [
+    "src-gapc-033",
+    "src-gapc-022",
+    "src-gapc-034"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "metal-craft",
+    "palette": [
+      "#B87333",
+      "#D4AF37",
+      "#C0C0C0",
+      "#4A3B2A"
+    ],
+    "features": [
+      "craftsman hammering a copper sheet on a floor anvil",
+      "large gilded seated Buddha assembled from parts",
+      "tall prayer wheel with relief decoration",
+      "preparatory line drawing of a deity"
+    ],
+    "caption": "A Patan repoussé workshop (artistic reconstruction)"
+  },
+  "story": {
+    "title": "The Hammer of Patan",
+    "scenes": [
+      {
+        "heading": "A family craft",
+        "narration": "Around 1881 a boy named Kuber Singh was born near the Mahabouddha temple in Patan. His family had made sacred metal images for generations.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "Learning",
+        "narration": "In his father's workshop he learned repoussé: hammering sheets of copper and silver from the front and back until gods and Buddhas rose out of the metal.",
+        "visual": "metal-craft"
+      },
+      {
+        "heading": "Over the mountains",
+        "narration": "His fame spread. He travelled to Nubri in the high Himalaya to make giant prayer wheels, and sent images to Tibet and Bhutan.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "The last Buddha",
+        "narration": "His final work was a golden Shakyamuni Buddha more than three metres tall near Swayambhu. He died in 1957, and his sons finished it.",
+        "visual": "metal-craft"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which metal technique was Kuber Singh Shakya famous for?",
+      "options": [
+        "Repoussé (hammering sheet metal)",
+        "Weaving",
+        "Pottery"
+      ],
+      "answer": 0,
+      "explain": "He was a master of repoussé, raising images by hammering copper and silver sheets."
+    },
+    {
+      "q": "Which Patan neighbourhood did he come from?",
+      "options": [
+        "Uku Bahal and Mahabouddha",
+        "Khokana",
+        "Jawalakhel"
+      ],
+      "answer": 0,
+      "explain": "He was born in the Uku Bahal and Mahabouddha quarter of Patan."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

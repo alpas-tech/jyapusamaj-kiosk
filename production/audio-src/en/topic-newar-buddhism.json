@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-buddhism",
+ "hash": "b82a982e3648",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7004,
+ "text": "Newar Buddhism. Newar Buddhism is the Vajrayana Buddhism of the Newars, kept alive by married householder clergy, Vajracharyas and Shakyas, in monastic courtyards. Patan is the most Buddhist of the valley’s three old cities. Source of much of Patan’s art: paubha painting, metal sculpture, charya dance and gunla bajan music.",
+ "seconds": 22.3,
+ "charsPerSec": 14.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

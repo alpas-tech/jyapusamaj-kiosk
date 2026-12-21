@@ -1,0 +1,185 @@
+{
+  "id": "nag-bahal",
+  "category": "heritage-sites",
+  "subcategory": "Buddhist courtyard (bahal) and neighbourhood",
+  "title": {
+    "en": "Nag Bahal",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nagbahal",
+    "Nag Baha"
+  ],
+  "nepalBhasa": [],
+  "summary": "Nag Bahal is a large open courtyard in the heart of Patan, once a Buddhist monastery. It has Licchavi-era sculptures and an ancient stone water spout, and it is the venue of the five-yearly Samyak Mahadan festival. Its residents are one of Patan's two traditional Buddhist metal-casting communities.",
+  "description": "Nag Bahal lies in the heart of Patan. Many of its residents are Buddhists belonging to the monastic community (sangha) of the Golden Temple, Hiranya Varna Mahavihar. It was originally a Buddhist monastery, but the original buildings are gone; today it is a broad courtyard surrounded by houses. In the middle stands the Dyalko Bhagwan temple, a fairly recent two-storey building in Newar style that was once used as a Buddhist school; its main image is Shakyamuni Buddha, and a guthi looks after it. The courtyard holds seven chaityas, two partly in Licchavi style, and an 8th-century stele with four Buddhist figures. Nagbahal Hiti, a sunken stone spout about 4.4 metres deep, has been dry at times and was restored in 2008. Every five years the courtyard fills for Samyak Mahadan, when images of Dipankara Buddha and other deities are brought from monasteries across Patan and nearby towns to receive offerings. Alongside Uku Bahal, Nag Bahal has long been one of Patan's two centres of Buddhist image casting.",
+  "history": "The history of the site is not entirely clear. An 8th-century stele with Buddhist sculptures and Licchavi-style chaityas point to an early Buddhist presence. In 1973 researchers recorded that perhaps 15 to 25 percent of Nag Bahal families worked in metal casting, compared with about 60 percent in Uku Bahal. In 2008 the Nag Bahal Hiti Rehabilitation project, funded by the US Ambassadors Fund for Cultural Preservation and supported by a local user group, restored the spout after it had been nearly dry for ten years.",
+  "culturalSignificance": "It is one of Patan's great Buddhist open spaces and the stage for Samyak Mahadan, which has been held there regularly for more than 200 years.",
+  "religiousSignificance": "A Newar Buddhist sacred space linked to the Hiranya Varna Mahavihar community. The Dipankha Yatra, a long pilgrimage around the valley's shrines, is said to begin here.",
+  "socialSignificance": "The neighbourhood is home to families such as Shakya, Bajracharya, Dhakhwa, Joshi, Maharjan and Napit, and to a hereditary casting community; in the 1970s some of its work was sold through family shops in Uku Bahal.",
+  "traditions": [
+    "Samyak Mahadan every five years",
+    "Starting point of the Dipankha Yatra",
+    "Hereditary lost-wax casting"
+  ],
+  "geography": [
+    "Central Patan, Lalitpur"
+  ],
+  "period": "Buddhist presence from the Licchavi period (8th-century stele); present buildings later",
+  "communities": [
+    "Shakya",
+    "Bajracharya",
+    "Dhakhwa",
+    "Maharjan"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Display of Dipankara images during Samyak",
+    "Worship at the Dyalko Bhagwan temple",
+    "Daily use of the stone water spout"
+  ],
+  "process": null,
+  "symbolism": [
+    "Naga (serpent) name linked to water"
+  ],
+  "events": [
+    "Samyak Mahadan",
+    "Dipankha Yatra"
+  ],
+  "facts": [
+    "Nag Bahal's original monastery buildings no longer survive.",
+    "An 8th-century stele with four Buddha figures stands in the corner of the spout basin.",
+    "The stone spout was restored in 2008 after being nearly dry for ten years.",
+    "Nag Bahal and Uku Bahal are Patan's two traditional Buddhist casting centres."
+  ],
+  "audiences": {
+    "child": "Nag Bahal is a big open courtyard in Patan. Every five years it fills with golden Buddha statues brought from many monasteries for a giant festival of giving.",
+    "tourist": "Nag Bahal is in central Patan, home to many families of the Golden Temple's Buddhist community. Look for the sunken stone spout and old chaityas. Samyak Mahadan is held here every five years; the last was in March 2024.",
+    "advanced": "The name is often explained as naga plus bahal, but no source examined gives a documented etymology. Most published detail on the courtyard comes from encyclopedic summaries drawing on Locke's Buddhist Monasteries of Nepal (1985) and studies of the hiti."
+  },
+  "timeline": [
+    {
+      "date": "8th century",
+      "sortYear": 750,
+      "label": "Stele with Buddhist sculptures placed (Licchavi period)",
+      "sources": [
+        "src-gapc-020",
+        "src-gapc-021"
+      ]
+    },
+    {
+      "date": "1973",
+      "sortYear": 1973,
+      "label": "Study records casting families in Nag Bahal and Uku Bahal",
+      "sources": [
+        "src-gapc-022"
+      ]
+    },
+    {
+      "date": "September 2008",
+      "sortYear": 2008,
+      "label": "Nagbahal Hiti restoration completed",
+      "sources": [
+        "src-gapc-021"
+      ]
+    },
+    {
+      "date": "March 2024",
+      "sortYear": 2024,
+      "label": "Samyak Mahadan held with images from 18 Patan monasteries",
+      "sources": [
+        "src-gapc-023"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "samyak-mahadan",
+      "relation": "venue of"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "neighbour and parent community of"
+    },
+    {
+      "id": "uku-bahal",
+      "relation": "fellow casting centre"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "casting centre for"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "has a stone spout of"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "example of"
+    },
+    {
+      "id": "chaitya",
+      "relation": "contains Licchavi-style"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "early sculptures from"
+    }
+  ],
+  "sources": [
+    "src-gapc-020",
+    "src-gapc-021",
+    "src-gapc-022",
+    "src-gapc-023"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#8C4A2F",
+      "#C9A227",
+      "#7A7A6E",
+      "#D9CBB0"
+    ],
+    "features": [
+      "wide open brick-paved courtyard ringed by houses",
+      "two-storey Dyalko Bhagwan temple near the centre",
+      "sunken stone water spout with stepped sides",
+      "small stone chaityas along the south side"
+    ],
+    "caption": "Nag Bahal courtyard, Patan (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which festival is held at Nag Bahal every five years?",
+      "options": [
+        "Samyak Mahadan",
+        "Bisket Jatra",
+        "Ghode Jatra",
+        "Indra Jatra"
+      ],
+      "answer": 0,
+      "explain": "Samyak Mahadan, a Buddhist festival of giving, is held at Nag Bahal every five years."
+    },
+    {
+      "q": "Which craft is Nag Bahal traditionally known for?",
+      "options": [
+        "Metal image casting",
+        "Pottery",
+        "Paper making"
+      ],
+      "answer": 0,
+      "explain": "Nag Bahal and Uku Bahal are Patan's two traditional Buddhist casting centres."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

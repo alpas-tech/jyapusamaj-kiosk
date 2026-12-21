@@ -1,0 +1,18 @@
+{
+ "id": "topic-aila",
+ "hash": "b8c8c61b00d5",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7593,
+ "text": "Aila. Aila is a strong spirit that Newar households distil from fermented rice or millet. It is offered to deities and ancestors, poured for guests as a sign of respect at feasts, and features in rituals such as Yenya. Presented here as cultural information, not encouragement to drink. Serving aila to guests is a form of respect in many Newar homes, and it is a usual companion to Newar food.",
+ "seconds": 25.85,
+ "charsPerSec": 15.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

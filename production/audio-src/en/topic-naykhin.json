@@ -1,0 +1,18 @@
+{
+ "id": "topic-naykhin",
+ "hash": "4a5d9b7b6a1e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7866,
+ "text": "Naykhin drum. The naykhin is a two-headed cylindrical drum identified with the Khadgi community. Played with a stick on the barrel and a palm on the head, it accompanies festivals, deity worship and funeral processions. The naykhin is one of the clearest examples of a Newar instrument tied to a specific community and its ritual duties.",
+ "seconds": 22.0,
+ "charsPerSec": 15.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

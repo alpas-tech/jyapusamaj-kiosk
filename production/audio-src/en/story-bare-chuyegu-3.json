@@ -1,0 +1,18 @@
+{
+ "id": "story-bare-chuyegu-3",
+ "hash": "39e0c998762c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7628,
+ "text": "The boy puts on robes and receives a begging bowl and a staff topped with a small stupa. He bows before the main deity of the monastery.",
+ "seconds": 8.65,
+ "charsPerSec": 15.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-mural-painting",
+ "hash": "bea9dde0ad64",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7625,
+ "text": "Newar Mural Painting. Alongside paubha scrolls and illuminated manuscripts, Newar artists painted murals on palace, temple and monastery walls. Surviving examples from the 17th–18th centuries in Patan's old palace, Bhaktapur and Kathmandu's Hanuman Dhoka show gods, processions and royal portraits, and are now being carefully conserved. Palace murals record the beliefs, dress, music and royal self-image of the Malla courts. Madan Chitrakar attributes the Hanuman Dhoka mural to the era of King Pratap Malla.",
+ "seconds": 34.275,
+ "charsPerSec": 14.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

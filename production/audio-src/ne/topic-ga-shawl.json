@@ -1,0 +1,17 @@
+{
+ "id": "topic-ga-shawl",
+ "hash": "5e652f2b53b1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7504,
+ "text": "गा, नेवा पछ्यौरा। गा नेवा पहिरनको पछ्यौरा हो। महिलाहरूले यसलाई चोलो र हाकु पतासिमाथि छातीमा छड्के पारेर बेर्छन्। ज्यापु विवाहमा भुलय गा भनिने विशेष पछ्यौरा बेहुलाको परिवारका मूल पुरुषले लगाउँछन्।",
+ "seconds": 16.48,
+ "charsPerSec": 11.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

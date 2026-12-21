@@ -1,0 +1,18 @@
+{
+ "id": "story-sikali-jatra-1",
+ "hash": "31fe785397f2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7828,
+ "text": "When most of Nepal celebrates Dashain, the Newar village of Khokana in Lalitpur keeps its own festival instead, called Sikali Jatra.",
+ "seconds": 9.325,
+ "charsPerSec": 14.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

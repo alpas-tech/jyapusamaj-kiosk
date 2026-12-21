@@ -1,0 +1,18 @@
+{
+ "id": "topic-guthi-system",
+ "hash": "01f62dd2c84b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7251,
+ "text": "The Guthi System. Guthis are Newar community trusts, often endowed with land, that fund and run festivals, temple care, rest houses, water spouts and funerals. Traced back to the fifth century, they still organise many of the Kathmandu Valley's great processions, including Patan's Rato Machhindranath chariot festival. Guthis are the backbone of Newar festival life: they pay for and organise chariot processions, masked dances, music groups and temple rituals, and they own ritual assets such as chariots, images and jewellery. Lineage deities are usually maintained by guthis.",
+ "seconds": 39.65,
+ "charsPerSec": 14.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

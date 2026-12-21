@@ -1,0 +1,178 @@
+{
+  "id": "kirtipur",
+  "category": "heritage-sites",
+  "subcategory": "historic Newar town",
+  "title": {
+    "en": "Kirtipur",
+    "ne": "कीर्तिपुर",
+    "new": "किपू"
+  },
+  "altNames": [
+    "Kipu",
+    "Kipoo",
+    "Kapyu",
+    "City of Glory"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "किपू",
+      "romanized": "Kipu",
+      "meaning": "Nepal Bhasa name of Kirtipur"
+    }
+  ],
+  "summary": "Kirtipur is a hilltop Newar town about 5 km south-west of Kathmandu, founded around the 12th century as an outpost of Patan. Many of its people are Jyapu farmers. Famous for its resistance to Prithvi Narayan Shah in 1767, it keeps its Bagh Bhairab and Uma Maheshwar temples, festivals and old town.",
+  "description": "Kirtipur stands on a ridge on the south-western edge of the Kathmandu Valley. Its Sanskrit name means 'city of glory'; in Nepal Bhasa it is Kipu. The old upper town, with red-brick houses, stone-paved lanes and carved windows, is still a centre of Newar culture, and Rough Guides notes that many residents are Jyapu farmers who still work the surrounding fields, threshing grain in the streets in spring and autumn. Its guardian deity is Bagh Bhairab, a tiger form of Bhairab whose three-roofed temple displays weapons said to have been captured from the Gorkhali army. Uma Maheshwar temple, built in 1655, crowns the highest point, and Chilancho Stupa on the southern hill carries a Licchavi-period inscription. The town's Newar festivals include the Indrayani Jatra in Mangsir, Bagh Bhairab Jatra and the long Sat Gaunle Jatra that follows rice planting. Below the hill lie Tribhuvan University, built on farmland acquired from local families from 1956, and the newer bazaar.",
+  "history": "Kirtipur is described as a 12th-century foundation and a western outpost of Patan, and it belonged to the territory of Lalitpur when Prithvi Narayan Shah invaded the valley. Its defenders defeated the Gorkhali army in 1757, when the Gorkhali commander Kalu Pande was killed, and again in 1764. In 1767, after a long siege and the defection of a Lalitpur noble, the town surrendered under a promise of amnesty; the king then ordered the noses of many inhabitants cut off, an event reported by Capuchin missionaries and later Nepali and British writers but still disputed in public debate. The fall of Kirtipur opened the way to the conquest of the whole valley. In 1956 the government began acquiring about 6,500 ropani of farmland for Tribhuvan University; local elders recall resistance and many families were pushed out of farming. Since the 1990s rising land prices and migration have turned Kirtipur into a mixed, fast-growing town.",
+  "culturalSignificance": "Kirtipur is one of the valley's best-preserved Newar towns and a symbol of Newar resistance to the Gorkhali conquest. Its residents are often described as anti-monarchist, and local projects such as street murals painted since 2020 celebrate its heritage, including women spinning thread and funeral processions.",
+  "religiousSignificance": "Hindu and Buddhist sites stand side by side: Bagh Bhairab, Uma Maheshwar, Indrayani, Adinath and Chilancho Stupa. Rough Guides notes that the north-west of the town is mainly Hindu and the south-east mainly Buddhist, but both share the same festivals.",
+  "socialSignificance": "A 2025 study found that Mali, Maharjan, Pode and Kusle (Kapali) households take part in the Sat Gaunle Jatra while some higher-caste Newar families do not, which the authors read as a sign of lingering caste division. Newars were the largest group in the 2011 census (37.3 percent), but by 2021 only about 28.6 percent of residents spoke Nepal Bhasa as their mother tongue.",
+  "traditions": [
+    "Indrayani Jatra (Mangsir new moon)",
+    "Bagh Bhairab Jatra",
+    "Sat Gaunle Jatra after rice planting",
+    "Dhelu Jatra linked to the Lakhe legend",
+    "Navadurga dance, whose masks are burned outside the town"
+  ],
+  "geography": [
+    "Kirtipur Municipality, Kathmandu District",
+    "Old town core, Panga and Chobhar",
+    "Nagaon and Dhalpa farmland"
+  ],
+  "period": "c. 12th century to present",
+  "communities": [
+    "Jyapu (Maharjan)",
+    "Mali",
+    "Newar",
+    "Recent migrants"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kirtipur",
+      "note": "Each Navadurga dancer carries his discarded mask to a pyre outside the town to be burned (Toffin)."
+    }
+  ],
+  "practices": [
+    "Rice and vegetable farming",
+    "Hand weaving and thread spinning",
+    "Renting rooms to students"
+  ],
+  "process": null,
+  "symbolism": [
+    "Weapons hung on the Bagh Bhairab temple as a memory of the siege",
+    "The old hilltop town as a symbol of Newar resistance"
+  ],
+  "events": [
+    "Battle of Kirtipur (1757–1767)",
+    "Indrayani Jatra",
+    "Sat Gaunle Jatra"
+  ],
+  "facts": [
+    "Kirtipur's Nepal Bhasa name is Kipu.",
+    "Uma Maheshwar temple was built in 1655.",
+    "Prithvi Narayan Shah took Kirtipur on his third attempt, in 1767.",
+    "About 6,500 ropani of Kirtipur farmland was acquired for Tribhuvan University from 1956."
+  ],
+  "audiences": {
+    "child": "Kirtipur is an old Newar town on a hill near Kathmandu. Many farmers live there, and long ago its people bravely defended their town against an invading army.",
+    "tourist": "Kirtipur's car-free upper town is a short drive south-west of Kathmandu. See Bagh Bhairab temple, climb to Uma Maheshwar for valley views, and try Newar food in the old town.",
+    "advanced": "Kirtipur's Jyapu landholders have experienced two waves of land loss: state acquisition for Tribhuvan University from 1956, and post-1990 commodification driven by brokers and migration (Maharjan 2022). Accounts of the 1767 mutilations remain contested in public memory, though historians such as Whelpton consider fabrication unlikely."
+  },
+  "timeline": [
+    {
+      "date": "1655 CE",
+      "sortYear": 1655,
+      "label": "Uma Maheshwar temple built",
+      "sources": ["src-gapa-010"]
+    },
+    {
+      "date": "1757 CE",
+      "sortYear": 1757,
+      "label": "First Gorkhali assault repulsed; Kalu Pande killed",
+      "sources": ["src-gapa-012", "src-gapa-011"]
+    },
+    {
+      "date": "1764 CE",
+      "sortYear": 1764,
+      "label": "Second Gorkhali assault repulsed",
+      "sources": ["src-gapa-012"]
+    },
+    {
+      "date": "1767 CE",
+      "sortYear": 1767,
+      "label": "Kirtipur surrenders to Prithvi Narayan Shah",
+      "sources": ["src-gapa-010", "src-gapa-012", "src-gapa-013"]
+    },
+    {
+      "date": "1956 CE",
+      "sortYear": 1956,
+      "label": "Land acquisition for Tribhuvan University begins",
+      "sources": ["src-gapa-014"]
+    }
+  ],
+  "related": [
+    { "id": "jyapu-community", "relation": "home of many Jyapu families" },
+    { "id": "shah-unification", "relation": "conquered during" },
+    { "id": "history-of-lalitpur", "relation": "once part of Lalitpur's territory" },
+    { "id": "jyapu-livelihoods-today", "relation": "case study of land change" },
+    { "id": "newar-mask-making", "relation": "Navadurga masks burned at" },
+    { "id": "haku-patasi", "relation": "worn by Kirtipur women at festivals" },
+    { "id": "lakhe-legend", "relation": "local Lakhe story" }
+  ],
+  "sources": ["src-gapa-010", "src-gapa-011", "src-gapa-012", "src-gapa-013", "src-gapa-014", "src-gapa-015", "src-gapa-016", "src-gapa-017", "src-gapa-018", "src-gapa-034"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "title-only" },
+  "visual": {
+    "template": "mountain-valley",
+    "palette": ["#8b3a2b", "#c9a227", "#5d8a3a", "#3a3a3a"],
+    "features": [
+      "Brick town along a ridge",
+      "Three-roofed Bagh Bhairab temple hung with old weapons",
+      "Stone-paved lane",
+      "Grain drying in the street"
+    ],
+    "caption": "Artistic reconstruction of Kirtipur's old town"
+  },
+  "story": {
+    "title": "The siege of Kirtipur",
+    "scenes": [
+      {
+        "heading": "A hilltop town",
+        "narration": "Kirtipur stood on a ridge at the edge of the valley and belonged to the kingdom of Lalitpur. In the 1750s, the Gorkhali king Prithvi Narayan Shah set out to conquer the valley, and Kirtipur blocked his way.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "Two victories",
+        "narration": "In 1757 the town's defenders drove back the Gorkhali army, and the Gorkhali commander Kalu Pande was killed. In 1764 they repelled a second night attack.",
+        "visual": "palace"
+      },
+      {
+        "heading": "The fall",
+        "narration": "In 1767, after a long siege and a betrayal from inside, Kirtipur surrendered on a promise of mercy. Instead, the king ordered the noses of many people cut off. Writers ever since have recorded this cruel punishment.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A town that remembers",
+        "narration": "The fall of Kirtipur opened the way to the rest of the valley. Today the old town still keeps its temples and festivals, and weapons hang on the Bagh Bhairab temple as a reminder of the siege.",
+        "visual": "pagoda-temple"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is Kirtipur called in Nepal Bhasa?",
+      "options": ["Yala", "Kipu", "Khwopa", "Yen"],
+      "answer": 1,
+      "explain": "Kirtipur's Nepal Bhasa name is Kipu."
+    },
+    {
+      "q": "In which year did Kirtipur surrender to Prithvi Narayan Shah?",
+      "options": ["1757", "1764", "1767", "1846"],
+      "answer": 2,
+      "explain": "Kirtipur fell in 1767, after two earlier Gorkhali attacks had failed."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

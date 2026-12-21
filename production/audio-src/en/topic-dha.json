@@ -1,0 +1,18 @@
+{
+ "id": "topic-dha",
+ "hash": "078d2268cb40",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7107,
+ "text": "Dha drum. The dha is a two-headed drum, slightly smaller than the dhime, hung from a belt over the shoulder. It is the main drum of Gunla Bajan, the Buddhist processional music of the holy month of Gunla. The dha gives Gunla its characteristic morning sound as music groups circle Swayambhu and other Buddhist sites.",
+ "seconds": 21.85,
+ "charsPerSec": 14.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

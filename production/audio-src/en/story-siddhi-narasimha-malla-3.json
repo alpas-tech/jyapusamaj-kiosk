@@ -1,0 +1,18 @@
+{
+ "id": "story-siddhi-narasimha-malla-3",
+ "hash": "653b3a6df56b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7698,
+ "text": "He wrote plays and songs. His drama of 1633 is described as the first in the Newar language, and the Kartik dance-drama he began in 1641 is still performed every year.",
+ "seconds": 15.15,
+ "charsPerSec": 11.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "chaitya",
+  "category": "architecture",
+  "subcategory": "Buddhist votive monuments",
+  "title": {
+    "en": "Chaitya: Votive Stupas",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Caitya",
+    "Votive chaitya",
+    "Shikharakuta chaitya"
+  ],
+  "nepalBhasa": [],
+  "summary": "Chaityas are small stone or brick Buddhist monuments, usually 1.5–2 m high, built as memorials and objects of worship. Patan has more than 500 of them, including over a hundred from the Licchavi period. Patan craftsmen invented new designs that neighbouring cities copied.",
+  "description": "A chaitya is a miniature stupa set up as a memorial and an object of veneration. Almost 2,000 have been built in the Kathmandu Valley over about 1,500 years, and they average 150–200 cm high. The early form has a drum, a dome and a finial. By the 6th century some chaityas were turning into miniature temples called shikharakuta (\"spired pavilion\"), where the dome became minor or disappeared and figures of bodhisattvas took its place. After the 17th century the lotus base became the main element, and some 18th-century chaityas illustrate the whole valley creation myth: a lotus rising from a lake, bearing the self-existent flame of Swayambhu. In Patan, most chaityas stand in the courtyards of monasteries, often lined up on the axis of the main shrine. Others stand in squares and sunken water spouts, and many are believed to cover ponds or springs.",
+  "history": "Patan's four mounds known as the \"Ashokan\" stupas are probably the oldest Buddhist monuments in the valley. More than 500 chaityas have been built within the area they enclose, including 105 from the Licchavi period (6th–8th centuries). After a long gap, a few large chaityas went up in the 16th century, and hundreds followed in the 17th and 18th centuries under Malla patronage. Shakya artisans introduced many of the stylistic changes.",
+  "culturalSignificance": "Chaityas record about 1,500 years of Newar Buddhist art and are found throughout Patan's neighbourhoods.",
+  "religiousSignificance": "They are built as memorials to the dead and are worshipped and circumambulated. A chaitya is one of the three required elements of a baha.",
+  "socialSignificance": "On the August full moon, bereaved families walk around Patan's four stupas, and a few days later thousands join a day-long procession around them.",
+  "traditions": [
+    "Circumambulation",
+    "Memorial chaitya building",
+    "August full-moon procession around Patan's four stupas"
+  ],
+  "geography": [
+    "Monastery courtyards, squares and water spouts of Patan and the Kathmandu Valley"
+  ],
+  "period": "Licchavi period to 19th century",
+  "communities": [
+    "Newar Buddhists",
+    "Shakya artisans"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Over two centuries Patan craftsmen designed completely new chaitya types, which were then copied in the neighbouring capitals."
+    }
+  ],
+  "practices": [
+    "Circumambulation",
+    "Offerings and lamps"
+  ],
+  "process": null,
+  "symbolism": [
+    "Lotus rising from the primordial lake",
+    "Self-existent flame of Swayambhu"
+  ],
+  "events": [],
+  "facts": [
+    "Almost 2,000 votive chaityas were built in the valley over about 1,500 years.",
+    "105 Patan chaityas or fragments date from the Licchavi period.",
+    "A Licchavi chaitya at Chabahil from the 7th century is 180 cm high."
+  ],
+  "audiences": {
+    "child": "A chaitya is like a tiny temple for remembering someone. People walk around it and light lamps. Patan has more than 500 of them hiding in courtyards!",
+    "tourist": "Look for chaityas in almost every Patan courtyard, especially at the Golden Temple and Uku Bahal. Walk around them clockwise.",
+    "advanced": "Gutschow's study, The Nepalese Chaitya, traces how the form developed. The Patan Museum figures given here summarise that scholarship."
+  },
+  "timeline": [
+    {
+      "date": "6th–8th century",
+      "sortYear": 650,
+      "label": "Licchavi period: 105 surviving Patan chaityas",
+      "sources": [
+        "src-arch-046"
+      ]
+    },
+    {
+      "date": "16th century",
+      "sortYear": 1550,
+      "label": "Large chaityas built again after a long gap",
+      "sources": [
+        "src-arch-046"
+      ]
+    },
+    {
+      "date": "17th–18th century",
+      "sortYear": 1700,
+      "label": "Hundreds of new chaityas under Malla patronage; new Patan types",
+      "sources": [
+        "src-arch-046",
+        "src-arch-045"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "bahal-courtyard",
+      "relation": "stands in"
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "relation": "oldest monuments of the same tradition"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "monument of"
+    },
+    {
+      "id": "stone-carving",
+      "relation": "carved in stone"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "designed by artisans of"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "earliest examples from"
+    }
+  ],
+  "sources": [
+    "src-arch-045",
+    "src-arch-046",
+    "src-arch-007"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "stupa",
+    "palette": [
+      "#7d7a70",
+      "#4b4a44",
+      "#f2efe6",
+      "#c9a227"
+    ],
+    "features": [
+      "Lotus base on a stepped plinth",
+      "Drum and dome (early form)",
+      "Finial with stacked umbrellas",
+      "Niches with Buddha or bodhisattva figures",
+      "About 1.5–2 m tall"
+    ],
+    "caption": "Artistic reconstruction of a Newar votive chaitya"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Roughly how many chaityas have been built within Patan's four ancient stupas?",
+      "options": [
+        "About 50",
+        "More than 500",
+        "About 10,000"
+      ],
+      "answer": 1,
+      "explain": "More than 500 chaityas have been built in that area over about 1,500 years."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

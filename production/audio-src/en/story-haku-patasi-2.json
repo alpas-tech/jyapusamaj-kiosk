@@ -1,0 +1,18 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "6be7e2a1bc4a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7497,
+ "text": "At home, bark from the kafal tree was boiled with water in a copper pot called a phosi. Slowly the water turned a deep black.",
+ "seconds": 8.125,
+ "charsPerSec": 15.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

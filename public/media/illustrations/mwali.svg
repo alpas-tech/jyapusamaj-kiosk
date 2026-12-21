@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Artistic reconstruction of a Kokil Muhaali (generated artistic reconstruction)">
+<title>Mwali (Muhali) — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#231c19" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#5f480a" opacity=".12"/>
+<path d="M110 330 L620 300 L700 250 L720 380 L620 330 L110 342Z" fill="#8d6e63" stroke="#55423b" stroke-width="3"/><circle cx="220" cy="330" r="7" fill="#2a1a12"/><circle cx="270" cy="328.2" r="7" fill="#2a1a12"/><circle cx="320" cy="326.4" r="7" fill="#2a1a12"/><circle cx="370" cy="324.6" r="7" fill="#2a1a12"/><circle cx="420" cy="322.8" r="7" fill="#2a1a12"/><circle cx="470" cy="321" r="7" fill="#2a1a12"/><rect x="150" y="320" width="30" height="30" fill="#d4a017"/><rect x="560" y="300" width="22" height="40" fill="#d4a017"/>
+<rect x="0" y="594" width="800" height="6" fill="#8d6e63"/>
+</svg>

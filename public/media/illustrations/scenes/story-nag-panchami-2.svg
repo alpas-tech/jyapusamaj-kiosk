@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The serpents of the lake: Ponds for the nagas (generated artistic reconstruction)">
+<title>The serpents of the lake: Ponds for the nagas — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#0c1f0d" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#591212" opacity=".12"/>
+<rect x="0" y="380" width="800" height="220" fill="#9e2020"/><rect x="120" y="380" width="560" height="30" fill="#b22424"/><rect x="144" y="410" width="512" height="30" fill="#a62222"/><rect x="168" y="440" width="464" height="30" fill="#9a1f1f"/><rect x="192" y="470" width="416" height="30" fill="#8f1d1d"/><rect x="216" y="500" width="368" height="30" fill="#831a1a"/><rect x="200" y="230" width="400" height="150" fill="#c62828" stroke="#8b1c1c" stroke-width="3"/><path d="M276 300 Q300 270 324 300 L314 330 L286 330Z" fill="#2e7d32"/><path d="M296 330 Q308 420 298 520" stroke="#7fb8d8" stroke-width="7" fill="none" opacity=".85"/><circle cx="300" cy="292" r="4" fill="#2a1a12"/><path d="M376 300 Q400 270 424 300 L414 330 L386 330Z" fill="#2e7d32"/><path d="M396 330 Q408 420 398 520" stroke="#7fb8d8" stroke-width="7" fill="none" opacity=".85"/><circle cx="400" cy="292" r="4" fill="#2a1a12"/><path d="M476 300 Q500 270 524 300 L514 330 L486 330Z" fill="#2e7d32"/><path d="M496 330 Q508 420 498 520" stroke="#7fb8d8" stroke-width="7" fill="none" opacity=".85"/><circle cx="500" cy="292" r="4" fill="#2a1a12"/><ellipse cx="400" cy="530" rx="140" ry="16" fill="#7fb8d8" opacity=".5"/><path d="M380 200 Q400 170 420 200 L420 230 L380 230Z" fill="#9b9283"/>
+<rect x="0" y="594" width="800" height="6" fill="#2e7d32"/>
+</svg>

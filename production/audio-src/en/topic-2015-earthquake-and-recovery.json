@@ -1,0 +1,18 @@
+{
+ "id": "topic-2015-earthquake-and-recovery",
+ "hash": "1c30055a8080",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7109,
+ "text": "The 2015 Earthquake and Patan's Heritage Recovery. The earthquake of 25 April 2015 destroyed or damaged many Malla-period monuments in Patan Durbar Square, including Char Narayan and Harishankar temples. Local volunteers, craftspeople, the Department of Archaeology and the Kathmandu Valley Preservation Trust spent the following decade rebuilding them, largely with original materials. The recovery kept traditional Newar building crafts alive and showed a conservation approach that values the original material of monuments over replacement.",
+ "seconds": 36.275,
+ "charsPerSec": 15.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

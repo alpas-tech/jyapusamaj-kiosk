@@ -1,0 +1,18 @@
+{
+ "id": "story-gunla-1",
+ "hash": "fce7817978aa",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7809,
+ "text": "In the Buddha's time, monks stayed in one place during the rains. Newar Buddhists continue this season as Gunla, the tenth month of their calendar.",
+ "seconds": 9.25,
+ "charsPerSec": 15.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

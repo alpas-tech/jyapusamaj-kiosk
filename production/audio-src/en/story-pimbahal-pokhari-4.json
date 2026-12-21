@@ -1,0 +1,18 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "b29f2b876ed8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7700,
+ "text": "Earthquakes damaged the pond, and in 1967 there was a plan to build a market over it. Residents refused, and today the pond is again a place to gather by the water.",
+ "seconds": 13.65,
+ "charsPerSec": 12.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

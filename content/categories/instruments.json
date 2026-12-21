@@ -1,0 +1,15 @@
+{
+  "id": "instruments",
+  "order": 11,
+  "title": {
+    "en": "Instruments",
+    "ne": "बाजा",
+    "new": null
+  },
+  "blurb": "Drums, cymbals and wind instruments.",
+  "icon": "drum",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

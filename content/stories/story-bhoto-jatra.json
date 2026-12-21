@@ -1,0 +1,51 @@
+{
+  "id": "story-bhoto-jatra",
+  "entityId": "bhoto-jatra",
+  "title": "The farmer and the serpent's vest",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#111111",
+    "#c9a227",
+    "#b22222",
+    "#2e7d32"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A sick serpent queen",
+      "narration": "In the legend, the wife of Karkotaka Naga, the serpent king, fell ill. A Jyapu farmer cured her. Some say he used healing herbs, and others say he used only the dirt rubbed from his own skin.",
+      "spoken": "In the legend, the wife of Karkotaka Naga, the serpent king, fell ill. A Jyapu farmer cured her. Some say he used healing herbs, and others say he used only the dirt rubbed from his own skin.",
+      "visual": "storyteller",
+      "audioId": "story-bhoto-jatra-1",
+      "hash": "bcd2752412ca"
+    },
+    {
+      "n": 2,
+      "heading": "A precious gift",
+      "narration": "To thank him, the serpent king gave the farmer a black vest covered with jewels. But one day the vest went missing.",
+      "spoken": "To thank him, the serpent king gave the farmer a black vest covered with jewels. But one day the vest went missing.",
+      "visual": "garment-male",
+      "audioId": "story-bhoto-jatra-2",
+      "hash": "ec0497897714"
+    },
+    {
+      "n": 3,
+      "heading": "A dispute at Jawalakhel",
+      "narration": "Later, at Jawalakhel, the farmer saw a stranger wearing his vest. Neither man could prove it was his, so the vest was given to the deity Bunga Dyah to keep safe.",
+      "spoken": "Later, at Jawalakhel, the farmer saw a stranger wearing his vest. Neither man could prove it was his, so the vest was given to the deity Bunga Dyah to keep safe.",
+      "visual": "community-gathering",
+      "audioId": "story-bhoto-jatra-3",
+      "hash": "b0ceae18fedb"
+    },
+    {
+      "n": 4,
+      "heading": "Shown every year",
+      "narration": "Ever since, at the end of the chariot festival, the vest is held up on all four sides of the chariot. The head of state watches, and the vest waits for its true owner to come forward.",
+      "spoken": "Ever since, at the end of the chariot festival, the vest is held up on all four sides of the chariot. The head of state watches, and the vest waits for its true owner to come forward.",
+      "visual": "chariot",
+      "audioId": "story-bhoto-jatra-4",
+      "hash": "88c661e4d027"
+    }
+  ]
+}

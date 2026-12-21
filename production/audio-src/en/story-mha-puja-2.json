@@ -1,0 +1,18 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "2e6e992414ae",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7092,
+ "text": "Each mandala is a lotus of eight petals drawn in white powder, with a circle of oil at the centre and rings of rice and lentils. Two extra mandalas are drawn for the messengers of death.",
+ "seconds": 12.275,
+ "charsPerSec": 15.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

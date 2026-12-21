@@ -1,0 +1,186 @@
+{
+  "id": "guthi-bill-2019",
+  "category": "history",
+  "subcategory": "modern-history",
+  "title": {
+    "en": "The 2019 Guthi Bill Protests",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Guthi Bill",
+    "Guthi Bill controversy",
+    "Guthi Bill 2019"
+  ],
+  "nepalBhasa": [],
+  "summary": "In 2019 a government bill proposing to nationalise Nepal's guthi trusts sparked mass protests led by the Newar community. The government announced its withdrawal on 18 June 2019, and on 19 June thousands still rallied at Maitighar Mandala, Kathmandu, demanding it be scrapped entirely.",
+  "description": "The Guthi Bill was tabled in the National Assembly, the upper house of Nepal's parliament, on 29 April 2019 by the Minister of Land Management, Cooperatives and Poverty Alleviation, Padma Kumari Aryal. It aimed to consolidate the laws on guthis, but it proposed replacing the Guthi Sansthan with a powerful commission, bringing private guthis under state control (section 4(6)), and allowing the commission to take over guthi rights, including those of trustees (sections 23 and 24), overriding past agreements and even court orders. Guthi trustees argued that it conflicted with Article 26(2) of the Constitution, which gives every religious denomination the right to operate and protect its religious sites and guthis. Newar guthi members feared that the state would gain control of ritual assets such as chariots, images and jewellery and that small guthis would collapse. Protests began on 9 June 2019; a protest on 10 June was dispersed with water cannon and batons. On 18 June the government announced it would withdraw the bill. Protesters went ahead on 19 June, filling the streets around Maitighar Mandala with flags, placards and traditional drums. The Kathmandu Post described it as possibly the largest apolitical mass protest since the 2006 People's Movement.",
+  "history": "The bill came after decades of tension over state management of guthi land since the Guthi Sansthan was created in 1964. The government withdrew the bill from the National Assembly on 18 June 2019, but protesters demanded that it be scrapped rather than amended.",
+  "culturalSignificance": "The protests showed how central guthis remain to Newar religious and festival life, and brought together people from many ethnic and religious backgrounds in defence of community heritage.",
+  "religiousSignificance": "Guthis fund and manage temples, deities and festivals; protesters saw the bill as a threat to their right to run their own religious institutions.",
+  "socialSignificance": "The movement was a major moment of Newar civic mobilisation, including Jyapu guthis such as Nardevi Guthi.",
+  "traditions": [],
+  "geography": [
+    "Maitighar Mandala, Kathmandu",
+    "Kathmandu Valley"
+  ],
+  "period": "April–June 2019",
+  "communities": [
+    "Newar",
+    "Jyapu",
+    "Guthi members of many backgrounds"
+  ],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "Traditional drums and national flags carried by protesters"
+  ],
+  "events": [
+    "Bill tabled 29 April 2019",
+    "Protests begin 9 June 2019",
+    "Withdrawal announced 18 June 2019",
+    "Mass rally at Maitighar 19 June 2019"
+  ],
+  "facts": [
+    "The Guthi Bill was tabled in the National Assembly on 29 April 2019.",
+    "The government announced the bill's withdrawal on 18 June 2019.",
+    "Thousands rallied at Maitighar Mandala on 19 June 2019, demanding the bill be scrapped entirely.",
+    "News reports described thousands of protesters; the Jyapu organisation Nardevi Guthi estimated more than 100,000."
+  ],
+  "audiences": {
+    "child": "In 2019 a new law could have taken away the community groups that look after temples and festivals. Thousands of people marched together, playing drums, until the government took the law back.",
+    "tourist": "This recent event explains why guthis are such a strong topic in Patan and Kathmandu: they still fund and run the festivals you may see.",
+    "advanced": "The episode illustrates the contested legal status of guthi property, the constitutional protection of religious guthis under Article 26(2), and the capacity of Newar organisations to mobilise beyond party politics."
+  },
+  "timeline": [
+    {
+      "date": "29 April 2019",
+      "sortYear": 2019.3,
+      "label": "Guthi Bill tabled in the National Assembly",
+      "sources": [
+        "src-hist-014",
+        "src-hist-016"
+      ]
+    },
+    {
+      "date": "18 June 2019",
+      "sortYear": 2019.46,
+      "label": "Government announces withdrawal of the Guthi Bill",
+      "sources": [
+        "src-hist-014",
+        "src-hist-015",
+        "src-hist-017"
+      ]
+    },
+    {
+      "date": "19 June 2019",
+      "sortYear": 2019.47,
+      "label": "Mass rally at Maitighar Mandala against the Guthi Bill",
+      "sources": [
+        "src-hist-014",
+        "src-hist-015"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "guthi-system",
+      "relation": "concerned"
+    },
+    {
+      "id": "newar-people",
+      "relation": "led by"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "participants included"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "part of"
+    }
+  ],
+  "sources": [
+    "src-hist-013",
+    "src-hist-014",
+    "src-hist-015",
+    "src-hist-016",
+    "src-hist-017",
+    "src-lang-037"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#c8102e",
+      "#003893",
+      "#1f1f1f",
+      "#f2e6cc"
+    ],
+    "features": [
+      "Large crowd filling a city street",
+      "Nepali national flags",
+      "Placards and banners",
+      "Traditional drums carried by marchers"
+    ],
+    "caption": "Artistic reconstruction of the June 2019 Maitighar rally"
+  },
+  "story": {
+    "title": "When the valley marched for its guthis",
+    "scenes": [
+      {
+        "heading": "A new bill",
+        "narration": "On 29 April 2019, a bill was tabled in Nepal's National Assembly. It proposed a new commission that could take over both public and private guthis, the trusts that run temples and festivals.",
+        "visual": "timeline"
+      },
+      {
+        "heading": "Fear for the festivals",
+        "narration": "Guthi members feared the state would control chariots, sacred images and ritual jewellery, and that small guthis would disappear. Protests began in early June.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "The government steps back",
+        "narration": "On 18 June 2019, after widespread criticism, the government announced that it would withdraw the bill from the National Assembly.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Maitighar fills with drums",
+        "narration": "The next day, thousands of people gathered around Maitighar Mandala in Kathmandu with flags, placards and traditional drums, asking that the bill be scrapped for good.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What did protesters at Maitighar in June 2019 want?",
+      "options": [
+        "A new festival",
+        "The Guthi Bill scrapped entirely",
+        "A new temple",
+        "Higher taxes"
+      ],
+      "answer": 1,
+      "explain": "They demanded that the Guthi Bill be scrapped, not just amended."
+    },
+    {
+      "q": "When did the government announce the bill's withdrawal?",
+      "options": [
+        "29 April 2019",
+        "18 June 2019",
+        "25 April 2015",
+        "10 September 1994"
+      ],
+      "answer": 1,
+      "explain": "The withdrawal was announced on 18 June 2019."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 2
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-rato-machhindranath-jatra-2",
+ "hash": "65e22d27cac2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7141,
+ "text": "Machhindranath was brought to the valley from distant Kamarupa. The serpents were freed and rain fell again. Tradition says the chariot festival began in the time of King Narendra Deva to celebrate this arrival.",
+ "seconds": 13.125,
+ "charsPerSec": 16.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

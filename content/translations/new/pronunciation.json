@@ -1,0 +1,1176 @@
+{
+  "_meta": {
+    "source": "content/translations/nepal-bhasa-terms.json (terms and romanizations as recorded from each entity's cited sources)",
+    "generated": "2026-12-20",
+    "status": "needs-native-review",
+    "count": 114,
+    "note": "One entry per unique Devanagari term (NFC-normalised). Romanization copied verbatim from the source records; romanization systems are inconsistent across sources (some IAST-like with diacritics, some plain English spellings). No source in the terms file supplies IPA, so ipa and ttsRespelling are null. Where the same term had several romanizations, the first is in 'romanized' and all are in 'romanizedVariants'. Nothing here was written or transliterated by the build tooling. A 'note' field flags entries that are shared with Nepali or are phrases rather than terms."
+  },
+  "items": [
+    {
+      "term": "ज्यापू",
+      "romanized": "Jyapu",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-agriculture"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "तिकिझ्या:",
+      "romanized": "tikijhya",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "tiki-jhya-window"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सँझ्या:",
+      "romanized": "sanjhya",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "tiki-jhya-window"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "गा:झ्या:",
+      "romanized": "gajhya",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "tiki-jhya-window"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पासुखा झ्या:",
+      "romanized": "pasukha jhya",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "tiki-jhya-window"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "लुँझ्याः",
+      "romanized": "lunjhya",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "tiki-jhya-window"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पौभा",
+      "romanized": "paubha",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "paubha-painting"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पुं",
+      "romanized": "Pun",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "paubha-painting"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "गा",
+      "romanized": "gā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "ga-shawl"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "हाकु पतासि",
+      "romanized": "hāku patāsi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "haku-patasi"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "हाकु पर्सि",
+      "romanized": "hāku parsi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "haku-patasi"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "मिसालं",
+      "romanized": "misālan",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-attire-female"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "तपालं",
+      "romanized": "tapālan",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-attire-male"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सुरुवा:",
+      "romanized": "suruwā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-attire-male"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सँय कयता",
+      "romanized": "sayn kaytā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-attire-male"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "गुथि",
+      "romanized": "guthi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "guthi-system"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ज्यापु समाज यल",
+      "romanized": "Jyapu Samaj Yala",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-samaj-lalitpur"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "शैक्षिक व आर्थिक उन्नतिया प्रवर्धन, प्रविधियुक्त कृषि हस्तकला व पर्यटन",
+      "romanized": "Shaikshik va arthik unnatiya pravardhan, pravidhiyukta krishi hastakala va paryatan",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-samaj-lalitpur"
+      ],
+      "status": "needs-native-review",
+      "note": "Organisational motto, heavily Sanskritised; only व and the -या genitive mark it as Nepal Bhasa. Phrase, not a single term."
+    },
+    {
+      "term": "कात्तिक प्याखं",
+      "romanized": "kāttik pyākhaṃ",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "kartik-nach"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "लाखे",
+      "romanized": "lākhe",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "lakhe-dance"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "झ्यालिंचा",
+      "romanized": "jhyālinchā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "lakhe-dance"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पुलुकिसि",
+      "romanized": "Pulukisi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "pulukisi"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "गुंला",
+      "romanized": "Gunla",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "gunla",
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review",
+      "romanizedVariants": [
+        "Gunla",
+        "Gunlā"
+      ]
+    },
+    {
+      "term": "म्हपुजा",
+      "romanized": "Mha Puja",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mha-puja"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "खेलु इता:",
+      "romanized": "khelu itah",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mha-puja"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "क्वखा",
+      "romanized": "kwakha",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mha-puja"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "त:सिब्व",
+      "romanized": "tahsibwa",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mha-puja"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "नःलास्वने",
+      "romanized": "Nalaswane",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mohani-dashain"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "स्याक्व त्याक्व",
+      "romanized": "Syakwa Tyakwa",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mohani-dashain"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "चालं",
+      "romanized": "Chalan",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mohani-dashain"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पाया",
+      "romanized": "Paya",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mohani-dashain"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "कछला",
+      "romanized": "Kachhala",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-new-year",
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review",
+      "romanizedVariants": [
+        "Kachhala",
+        "Kachhalā"
+      ]
+    },
+    {
+      "term": "लुकु महाद्यः",
+      "romanized": "Luku Mahadyah",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "pahan-charhe"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "द्यः ल्वाकेगु",
+      "romanized": "Dyah Lwakegu",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "pahan-charhe"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "चतांमरि",
+      "romanized": "chatanmari",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "pahan-charhe"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "बुंग द्यः",
+      "romanized": "Bunga Dyah",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "rato-machhindranath-jatra"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सकि मना पुन्हि",
+      "romanized": "Saki Mana Punhi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "sakimila-punhi"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "मूस्वां",
+      "romanized": "muswan",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "seto-machhindranath-jatra"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "लक्ष्मी द्य:",
+      "romanized": "Lakshmi Dyah",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "swanti-tihar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सिला",
+      "romanized": "Sila",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "swasthani-shree-panchami-sila-chahre",
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review",
+      "romanizedVariants": [
+        "Sila",
+        "Silā"
+      ]
+    },
+    {
+      "term": "सिला चह्रे",
+      "romanized": "Sila Charhe",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "swasthani-shree-panchami-sila-chahre"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सिला थ्व",
+      "romanized": "Sila Thwa",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "swasthani-shree-panchami-sila-chahre"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सिला गा",
+      "romanized": "Sila Ga",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "swasthani-shree-panchami-sila-chahre"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "गुरुमापा",
+      "romanized": "Gurumāpā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "gurumapa-legend"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ललित",
+      "romanized": "Lalit",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "lalitpur-name-legend"
+      ],
+      "status": "needs-native-review",
+      "note": "Personal name (Sanskrit), identical in Nepali."
+    },
+    {
+      "term": "धौ",
+      "romanized": "dhau",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "juju-dhau"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "क्वा",
+      "romanized": "kwa",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "kwati"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ती",
+      "romanized": "ti",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "kwati"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "खेन",
+      "romanized": "khen",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "samay-baji"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पालु",
+      "romanized": "palu",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "samay-baji"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "इर्हमधे",
+      "romanized": "irhamadhe",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "yomari"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "एलमाधे",
+      "romanized": "elamadhe",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "yomari"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "थिंला",
+      "romanized": "Thinla",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "yomari",
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review",
+      "romanizedVariants": [
+        "Thinla",
+        "Thinlā"
+      ]
+    },
+    {
+      "term": "क्वबहा:",
+      "romanized": "Kwa Baha",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "golden-temple-hiranya-varna-mahavihar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "किपू",
+      "romanized": "Kipu",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "kirtipur"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "यल लायकु",
+      "romanized": "Yala Layaku",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "patan-durbar-square"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "नेवाः",
+      "romanized": "Newa",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "newar-people"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "भूस्याः",
+      "romanized": "bhusyāḥ",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "bhusya"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "धिमय्",
+      "romanized": "dhimay",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "dhime"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "मा धिमे",
+      "romanized": "mā dhime",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "dhime"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पस्ता खिं",
+      "romanized": "pastā khin",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "khin"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "कोकिल मुहाली",
+      "romanized": "Kokil Muhaali",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mwali"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "भमरा मुहाल",
+      "romanized": "Bhamara muhali",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mwali"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "रोशमुहाली",
+      "romanized": "Rosh muhaali",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "mwali"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "नाय खिं",
+      "romanized": "nāy khin",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "naykhin"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पोंगा",
+      "romanized": "pongā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "ponga"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ताः",
+      "romanized": "tāḥ",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "ta"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "महर्जन",
+      "romanized": "Maharjan",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-community"
+      ],
+      "status": "needs-native-review",
+      "note": "Surname; identical in Nepali usage."
+    },
+    {
+      "term": "डंगोल",
+      "romanized": "Dangol",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "jyapu-community"
+      ],
+      "status": "needs-native-review",
+      "note": "Surname; identical in Nepali usage."
+    },
+    {
+      "term": "ज्वजलपा",
+      "romanized": "jwajalapā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "लसकुस",
+      "romanized": "lasakusa",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सुभाय्",
+      "romanized": "subhāy",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "म्हं फु ला?",
+      "romanized": "mhaṅ phu lā?",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "तारेमाम",
+      "romanized": "tāremāma",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "भवान सरन",
+      "romanized": "bhavāna sarana",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "भिंतुना",
+      "romanized": "bhintunā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "न्हू दँया भिंतुना",
+      "romanized": "nhū daṁyā bhintunā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "छिगू नां छु ?",
+      "romanized": "chigū nāṅ chu?",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "जिगू नां ... खः।",
+      "romanized": "jigū nāṅ ... khaḥ",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "बांलाः",
+      "romanized": "bānlāḥ",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "पासा",
+      "romanized": "pāsā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "थौं",
+      "romanized": "thaun",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "कन्हय्",
+      "romanized": "kanhay",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "म्हिगः",
+      "romanized": "mhigaḥ",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ध्यबा",
+      "romanized": "dhyabā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "गुलि",
+      "romanized": "guli",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "जिं थू ।",
+      "romanized": "jiṅ thū",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "जिं मस्यू ।",
+      "romanized": "jiṅ masyū",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "प्वाः जायेक न",
+      "romanized": "pvāḥ jāyeka na",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "भिं चा",
+      "romanized": "bhiṅ cā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "का बाय्",
+      "romanized": "kā bāy",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ग्वहालि",
+      "romanized": "gvahāli",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "छं नेवाः भाय् सः ला?",
+      "romanized": "chaṅ nevāḥ bhāy saḥ lā?",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa-basic-vocabulary"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "नेपालभाषा",
+      "romanized": "Nepālabhāṣā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "नेपालवाच",
+      "romanized": "Nepālavāca",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "नेवाः भाय्",
+      "romanized": "nevāḥ bhāy",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-bhasa"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "प्वँहेला",
+      "romanized": "Pwanhelā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "चिला",
+      "romanized": "Chilā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "चौला",
+      "romanized": "Chaulā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "बछला",
+      "romanized": "Bachhalā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "तछला",
+      "romanized": "Tachhalā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "दिला",
+      "romanized": "Dilā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ञंला",
+      "romanized": "Yanlā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "कौला",
+      "romanized": "Kaulā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "अनला",
+      "romanized": "Analā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "nepal-sambat-calendar"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "द्यः ल्हाय्",
+      "romanized": "dyaḥ lhāy",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "dapha-bhajan"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "छुमा",
+      "romanized": "chumā",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "dapha-bhajan"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "आरती",
+      "romanized": "ārati",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "dapha-bhajan"
+      ],
+      "status": "needs-native-review",
+      "note": "Word identical in Nepali/Sanskrit; not distinctive Nepal Bhasa."
+    },
+    {
+      "term": "बराह तयेगु",
+      "romanized": "bahra tayegu",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "bahra-chuyegu"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "बराह चुयेगु",
+      "romanized": "bahra chuyegu",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "bahra-chuyegu"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "ईही",
+      "romanized": "Ihi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "ihi-bel-bibaha"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "सनां गुठी",
+      "romanized": "sanah guthi",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "newar-death-rites"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "न्हय्नुमा",
+      "romanized": "nhyenuma",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "newar-death-rites"
+      ],
+      "status": "needs-native-review"
+    },
+    {
+      "term": "अजिमा",
+      "romanized": "Ajima",
+      "ipa": null,
+      "ttsRespelling": null,
+      "sources": [
+        "ajima-mother-goddesses"
+      ],
+      "status": "needs-native-review"
+    }
+  ]
+}

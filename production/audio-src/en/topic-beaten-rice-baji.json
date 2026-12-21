@@ -1,0 +1,18 @@
+{
+ "id": "topic-beaten-rice-baji",
+ "hash": "46c84d1cc4bb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7463,
+ "text": "Baji. Baji, beaten or flattened rice, is the most important staple of Newar ritual life. It is the base of samay baji and every feast, and it is used in rites from birth to death. Baji is a symbol of unity and a marker of Newar cultural identity, and it is so basic to daily life that a common greeting asks whether one has eaten baji.",
+ "seconds": 22.75,
+ "charsPerSec": 14.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

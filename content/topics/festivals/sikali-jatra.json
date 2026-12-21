@@ -1,0 +1,184 @@
+{
+  "id": "sikali-jatra",
+  "category": "festivals",
+  "subcategory": "village jatra",
+  "title": {
+    "en": "Sikali Jatra (Khokana)",
+    "ne": "शिकाली जात्रा",
+    "new": null
+  },
+  "altNames": [
+    "Shikali Jatra",
+    "Sikali festival"
+  ],
+  "nepalBhasa": [],
+  "summary": "Sikali Jatra is the festival of Khokana, a Newar village in Lalitpur, held during the Dashain period instead of Dashain. It honours the goddess Sikali (Rudrayani, an Ajima) with a chariot procession and the dance of 14 masked deities.",
+  "description": "Khokana, a medieval Newar town about 10 km from the city core, is one of the few places in the Kathmandu Valley that never adopted Dashain. Instead its people keep Sikali Jatra, held at the same time of year. The goddess at its centre is Sikali, also called Rudrayani or Ajima, described by the Kathmandu Post as a manifestation of Durga and by Nepali Times as a protector of children; Wikipedia adds that she is one of the sisters of the goddess of Dakshinkali. During the festival the goddess is carried through the village in a wooden chariot, led by priests in white robes, and rested in front of the Sikali temple. Fourteen masked deities, played by selected members of the organising guthis and wearing old regalia and jewellery, perform a ritual dance, starting while held high in the air by other guthi members as musicians play. Animal sacrifices and communal feasts are part of the celebration. Three guthis, Ta-Guthi, Sala Guthi and Jhahu Guthi, organise it together.",
+  "history": "The Kathmandu Post (2017) reports that the festival has been celebrated continually since Nepal Sambat 336 (1217 CE); this date comes from a single source. Nepali Times describes it as derived from a traditional post-harvest celebration.",
+  "culturalSignificance": "The Kathmandu Post calls Sikali Jatra the town's substitute for Dashain and an essential part of Khokana's communal identity.",
+  "religiousSignificance": "Locals believe the goddess Sikali protects the town from misfortune and calamities in the coming year.",
+  "socialSignificance": "The festival is run collectively by three guthis whose members take the masked deity roles and organise the feasts. Nepali Times suggests the focus on a protector of children may reflect high child mortality in the past.",
+  "traditions": [
+    "Chariot procession of the goddess Rudrayani (Sikali)",
+    "Dance of 14 masked deities",
+    "Communal feasts",
+    "Animal sacrifices"
+  ],
+  "geography": [
+    "Khokana, Lalitpur",
+    "Sikali temple, Khokana"
+  ],
+  "period": "Reported as continuous since Nepal Sambat 336 (1217 CE) (Kathmandu Post); living tradition",
+  "communities": [
+    "Newar residents of Khokana",
+    "Ta-Guthi, Sala Guthi and Jhahu Guthi"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Khokana (sources differ)",
+      "note": "Wikipedia and Nepali Times call it a five-day festival; the Kathmandu Post describes seven days from Ghatasthapana to Fulpati. Nepali Times uses both \"five days\" and \"week-long\"."
+    }
+  ],
+  "practices": [
+    "Selected guthi members wear the deity masks",
+    "Priests in white robes lead the procession",
+    "The goddess is rested before the Sikali temple"
+  ],
+  "process": null,
+  "symbolism": [
+    "Sikali as protector of children and of the town"
+  ],
+  "events": [
+    "Held during the Dashain period (Mohani)"
+  ],
+  "facts": [
+    "Khokana celebrates Sikali Jatra instead of Dashain.",
+    "Fourteen masked deities dance during the festival.",
+    "Three guthis organise the festival together."
+  ],
+  "audiences": {
+    "child": "In the village of Khokana, people do not celebrate Dashain. Instead they carry their goddess Sikali through the lanes in a wooden chariot, and dancers in masks become gods for the festival.",
+    "tourist": "Khokana is a Newar village in Lalitpur district. Sikali Jatra takes place in the Dashain season (September–October); look for the chariot procession and masked dances near the Sikali temple. Ask before photographing rituals.",
+    "advanced": "Wikipedia notes that the masked dances follow tantric rituals; those rites are not described here. Sources disagree on the festival's length (five vs seven days), and the 1217 CE start date rests on a single newspaper report."
+  },
+  "timeline": [
+    {
+      "date": "Nepal Sambat 336 (1217 CE)",
+      "sortYear": 1217,
+      "label": "Reported start of continuous celebration (Kathmandu Post)",
+      "sources": [
+        "src-gapb-002"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "khokana",
+      "relation": "celebrated in"
+    },
+    {
+      "id": "mohani-dashain",
+      "relation": "held instead of"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "honours an Ajima"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "organised by guthis"
+    },
+    {
+      "id": "bungamati",
+      "relation": "neighbouring Newar village"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "in the district of"
+    }
+  ],
+  "sources": [
+    "src-gapb-001",
+    "src-gapb-002",
+    "src-gapb-003"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#b71c1c",
+      "#f5f5f5",
+      "#d4a017",
+      "#5d4037"
+    ],
+    "features": [
+      "Wooden chariot of the goddess",
+      "Priests in white robes leading",
+      "Masked deity dancers lifted high",
+      "Village temple square"
+    ],
+    "caption": "Artistic reconstruction of Sikali Jatra in Khokana"
+  },
+  "story": {
+    "title": "Khokana's own festival",
+    "scenes": [
+      {
+        "heading": "A town without Dashain",
+        "narration": "When most of Nepal celebrates Dashain, the Newar village of Khokana in Lalitpur keeps its own festival instead, called Sikali Jatra.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "The goddess Sikali",
+        "narration": "The festival honours the goddess Sikali, also called Rudrayani or Ajima. People believe she protects children and keeps the town safe from misfortune.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "The chariot",
+        "narration": "Priests in white robes lead the procession as the goddess is carried through the village in a wooden chariot and rested in front of the Sikali temple.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Fourteen masked gods",
+        "narration": "Members of three guthis put on old masks, jewellery and regalia to become fourteen deities. Their dance begins with the gods held high in the air while musicians play.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Feasting together",
+        "narration": "The festival ends with communal feasts, keeping alive a tradition the town says it has celebrated for centuries.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which festival does Khokana replace with Sikali Jatra?",
+      "options": [
+        "Tihar",
+        "Dashain",
+        "Holi",
+        "Indra Jatra"
+      ],
+      "answer": 1,
+      "explain": "Khokana never adopted Dashain and celebrates Sikali Jatra at that time instead."
+    },
+    {
+      "q": "How many masked deities dance in Sikali Jatra?",
+      "options": [
+        "Four",
+        "Nine",
+        "Fourteen",
+        "Twenty"
+      ],
+      "answer": 2,
+      "explain": "Fourteen masked deities perform the ritual dance."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

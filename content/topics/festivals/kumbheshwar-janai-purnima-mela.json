@@ -1,0 +1,200 @@
+{
+  "id": "kumbheshwar-janai-purnima-mela",
+  "category": "festivals",
+  "subcategory": "temple-festival",
+  "title": {
+    "en": "Janai Purnima at Kumbheshwar, Patan (Gun Punhi)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Kumbheshvara Jatra",
+    "Kumbheshwar Mela",
+    "Gun Punhi",
+    "Gunhu Punhi",
+    "Janai Purnima",
+    "Raksha Bandhan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Gun Punhi",
+      "meaning": "Full moon of Gunla, the Newar name for the Janai Purnima full moon"
+    }
+  ],
+  "summary": "On the August full moon (Janai Purnima, called Gun Punhi in Gunla), crowds gather at Patan's Kumbheshwar temple, where a golden linga is set in the temple pond, whose water is believed to come from the sacred lake of Gosainkunda.",
+  "description": "On the full moon of Gunla, the same day as Janai Purnima and Raksha Bandhan, a yearly fair fills the Kumbheshwar temple complex in Patan. Brahmins renew their sacred thread (janai), and others have a protective thread tied on the wrist. The evening before, a pedestal is set up in the temple's water basin. After a solemn procession, one of the temple's two golden Shiva lingas is placed on it. This linga, used only once a year, is shaped largely as a coiled snake. Throughout the day devotees worship at the basin and bathe in the pond and spouts. Popular belief holds that the pond is fed from Gosainkunda, the Himalayan lake where Shiva is said to stay on this day. Bathing here is therefore considered equal to bathing at Gosainkunda. After sunset the linga is carried back to the temple in procession.",
+  "history": "Kumbheshwar temple was built by King Jayasthiti Malla around 1392 and is described as the oldest temple in Patan. Onlinekhabar records a local belief that Lord Ram shot an arrow at the spot and brought the water of Gosainkunda into the pond.",
+  "culturalSignificance": "One of the main fairs of Patan, centred on one of only two free-standing five-storey temples in the valley.",
+  "religiousSignificance": "Shiva is believed to journey to Gosainkunda on this day, and the return of the linga to the temple may symbolise his return.",
+  "socialSignificance": "Devotees come from across the country. Police help manage the long queues.",
+  "traditions": [
+    "Installing the golden snake linga in the pond",
+    "Renewing the sacred thread",
+    "Tying protective wrist threads",
+    "Bathing in the pond"
+  ],
+  "geography": [
+    "Kumbheshwar temple, Patan",
+    "Gosainkunda (linked by belief)"
+  ],
+  "period": "Temple built c. 1392 CE",
+  "communities": [
+    "Brahmins",
+    "Hindu devotees of the valley"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Brahmins changing their janai",
+    "Young people swimming in the pond",
+    "Worship at the water basin"
+  ],
+  "process": [
+    {
+      "step": "Evening before",
+      "detail": "A pedestal is set up in the water basin of the temple compound."
+    },
+    {
+      "step": "Installation",
+      "detail": "After a procession, the golden snake linga is placed on the pedestal."
+    },
+    {
+      "step": "Day of worship",
+      "detail": "Devotees worship at the basin, bathe, and receive sacred threads."
+    },
+    {
+      "step": "Return",
+      "detail": "After sunset the linga is carried back to the temple and stored in a side niche."
+    }
+  ],
+  "symbolism": [
+    "The pond as a local Gosainkunda",
+    "The snake-shaped linga"
+  ],
+  "events": [
+    "Gunla full moon",
+    "Day before Gai Jatra"
+  ],
+  "facts": [
+    "The temple was built around 1392 by Jayasthiti Malla.",
+    "The snake-shaped golden linga is used only once a year.",
+    "Bathing here is believed to equal bathing at Gosainkunda."
+  ],
+  "audiences": {
+    "child": "On one full-moon day in August, people in Patan believe the water in the Kumbheshwar temple pond comes all the way from a holy mountain lake. They bathe in it and tie colourful threads on their wrists.",
+    "tourist": "Held on the August full moon (Janai Purnima) at Kumbheshwar temple in Patan. Expect queues, bathing in the pond, and Brahmins tying threads.",
+    "advanced": "ISTB fieldwork (University of Vienna, 2008) documents the snake-form linga's yearly installation and return, read as Shiva's journey to Gosainkunda and back."
+  },
+  "timeline": [
+    {
+      "date": "c. 1392 CE",
+      "sortYear": 1392,
+      "label": "Kumbheshwar temple built by Jayasthiti Malla",
+      "sources": [
+        "src-fest-046"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "kumbheshwar-temple",
+      "relation": "held at"
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "relation": "honours"
+    },
+    {
+      "id": "gunla",
+      "relation": "full moon of"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "followed next day by"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "temple ponds and spouts"
+    }
+  ],
+  "sources": [
+    "src-fest-044",
+    "src-fest-045",
+    "src-fest-046",
+    "src-fest-017"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#8d6e63",
+      "#d4af37",
+      "#4fc3f7",
+      "#c62828"
+    ],
+    "features": [
+      "Five-tiered pagoda temple",
+      "Stone-lined pond with water spouts",
+      "Golden linga on a pedestal in the water",
+      "Coloured wrist threads"
+    ],
+    "caption": "Artistic reconstruction of Janai Purnima at Kumbheshwar"
+  },
+  "story": {
+    "title": "Gosainkunda in Patan",
+    "scenes": [
+      {
+        "heading": "An old temple",
+        "narration": "Around 1392, King Jayasthiti Malla built the Kumbheshwar temple in Patan, today one of the valley's two free-standing five-storey temples.",
+        "visual": "pagoda-temple"
+      },
+      {
+        "heading": "Water from the mountains",
+        "narration": "People believe its pond is fed by Gosainkunda, a sacred Himalayan lake. One local story says Lord Ram shot an arrow here and brought that water to Patan.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "The golden snake linga",
+        "narration": "On the evening before the August full moon, a golden linga shaped like a coiled snake is carried in procession and set on a pedestal in the pond.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "Threads and bathing",
+        "narration": "All day, Brahmins renew their sacred threads, others tie threads on their wrists, and devotees bathe. After sunset the linga goes back into the temple.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which lake is the Kumbheshwar pond believed to be fed by?",
+      "options": [
+        "Phewa",
+        "Gosainkunda",
+        "Rara",
+        "Taudaha"
+      ],
+      "answer": 1,
+      "explain": "Popular belief links the pond to Gosainkunda."
+    },
+    {
+      "q": "Who built Kumbheshwar temple?",
+      "options": [
+        "Jayasthiti Malla",
+        "Pratap Malla",
+        "Amar Malla",
+        "Narendra Deva"
+      ],
+      "answer": 0,
+      "explain": "Jayasthiti Malla built it around 1392."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

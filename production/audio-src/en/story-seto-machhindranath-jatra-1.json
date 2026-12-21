@@ -1,0 +1,18 @@
+{
+ "id": "story-seto-machhindranath-jatra-1",
+ "hash": "e11cdcf6945d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7419,
+ "text": "A legend says a Jyapu farmer found the image of the white Karunamaya in the fields at Jamal in Kathmandu.",
+ "seconds": 7.25,
+ "charsPerSec": 14.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

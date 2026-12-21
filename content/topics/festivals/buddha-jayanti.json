@@ -1,0 +1,146 @@
+{
+  "id": "buddha-jayanti",
+  "category": "festivals",
+  "subcategory": "buddhist-festival",
+  "title": {
+    "en": "Buddha Jayanti (Swanya Punhi)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Swanya Punhi",
+    "Buddha Purnima",
+    "Vaisakha full moon"
+  ],
+  "nepalBhasa": [],
+  "summary": "The full moon of Vaisakha (usually May), when Buddhists in Nepal, including Newar Buddhists who call it Swanya Punhi, commemorate the Buddha's birth, enlightenment and passing.",
+  "description": "Buddha Jayanti falls on the full moon of the month of Vaisakha, usually in May. It commemorates the Buddha's birth, enlightenment and death, which tradition holds all fell on the same day. Newar Buddhists list it among their festivals as Swanya Punhi. Buddhists visit viharas, make offerings to monks and to Buddha images, and listen to teachings. Some wear white, avoid meat, or buy animals meant for slaughter and set them free. In the Kathmandu Valley, many gather at Swayambhu and Boudhanath, where the stupas are lit with butter lamps. Because the Buddha was born at Lumbini, inside Nepal's present borders, many Nepalis of all faiths honour the day.",
+  "history": "Lumbini, the Buddha's birthplace, drew international attention only in the late 19th century, according to the Rubin Museum.",
+  "culturalSignificance": "For Nepal it celebrates the Buddha as born on Nepali soil.",
+  "religiousSignificance": "It is the most important day of the Buddhist year, marking the Buddha's birth, enlightenment and parinirvana.",
+  "socialSignificance": "Hindus and Buddhists alike take part.",
+  "traditions": [
+    "Visiting viharas",
+    "Offerings to monks and Buddha images",
+    "Lighting butter lamps at stupas",
+    "Releasing animals"
+  ],
+  "geography": [
+    "Swayambhu",
+    "Boudhanath",
+    "Lumbini",
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar Buddhists",
+    "Buddhists of Nepal"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Wearing white",
+    "Avoiding meat",
+    "Attending teachings"
+  ],
+  "process": null,
+  "symbolism": [
+    "Lamps as the light of the Buddha's teaching"
+  ],
+  "events": [],
+  "facts": [
+    "It falls on the full moon of Vaisakha.",
+    "The Buddha's birthplace, Lumbini, lies in present-day Nepal."
+  ],
+  "audiences": {
+    "child": "On Buddha Jayanti, people remember the Buddha, who was born in Lumbini in Nepal. They light butter lamps at stupas and share kindness.",
+    "tourist": "Held on the full moon of May. Swayambhu and Boudhanath are lit with butter lamps.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newar-buddhism",
+      "relation": "observed in"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "Newar Buddhist community observing"
+    },
+    {
+      "id": "chaitya",
+      "relation": "Buddhist shrines visited"
+    }
+  ],
+  "sources": [
+    "src-fest-043",
+    "src-fest-052"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "stupa",
+    "palette": [
+      "#fafafa",
+      "#f9a825",
+      "#c62828",
+      "#1565c0"
+    ],
+    "features": [
+      "White stupa dome with gilded spire",
+      "Rows of butter lamps",
+      "Devotees in white"
+    ],
+    "caption": "Artistic reconstruction of a stupa lit for Buddha Jayanti"
+  },
+  "story": {
+    "title": "One day, three great moments",
+    "scenes": [
+      {
+        "heading": "Born in Lumbini",
+        "narration": "The Buddha was born at Lumbini, which lies in present-day Nepal. Buddhists remember his birth on the full moon of Vaisakha.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Enlightenment and passing",
+        "narration": "Tradition holds that his enlightenment and his passing away also fell on this same full-moon day.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "Lamps at the stupas",
+        "narration": "In the Kathmandu Valley, people visit Swayambhu and Boudhanath, which glow with butter lamps, and Newar Buddhists celebrate the day as Swanya Punhi.",
+        "visual": "lamp"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Where was the Buddha born?",
+      "options": [
+        "Patan",
+        "Lumbini",
+        "Bhaktapur",
+        "Kathmandu"
+      ],
+      "answer": 1,
+      "explain": "The Buddha was born at Lumbini, in present-day Nepal."
+    },
+    {
+      "q": "What do Newar Buddhists call Buddha Jayanti?",
+      "options": [
+        "Swanya Punhi",
+        "Yomari Punhi",
+        "Gun Punhi",
+        "Mohani"
+      ],
+      "answer": 0,
+      "explain": "Newar festival lists name it Swanya Punhi."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

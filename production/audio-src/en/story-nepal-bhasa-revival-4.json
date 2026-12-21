@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-4",
+ "hash": "2974de416991",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7002,
+ "text": "In 1965 the language was banned from Radio Nepal, and people protested in the streets. Activists kept publishing magazines and songs.",
+ "seconds": 11.75,
+ "charsPerSec": 11.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

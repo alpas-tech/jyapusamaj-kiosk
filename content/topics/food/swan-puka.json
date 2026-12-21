@@ -1,0 +1,130 @@
+{
+  "id": "swan-puka",
+  "category": "food",
+  "subcategory": "meat delicacy",
+  "title": {
+    "en": "Swan Puka",
+    "ne": null,
+    "new": "स्वँपुका"
+  },
+  "altNames": [
+    "Swan pukā",
+    "Swan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "swan puka",
+      "meaning": "glossed as \"lung fried\""
+    }
+  ],
+  "summary": "Swan puka is a Newar feast dish of lungs filled with a spiced batter, boiled, sliced and fried. It is traditionally served at special dinners after the main course and before dessert.",
+  "description": "For swan puka, a spiced batter is forced into an animal's lungs through the windpipe, the lungs are patted to help them fill, and the windpipe is folded and tied. The filled lungs are boiled, sliced and pan-fried. Wikipedia and the Newar cuisine article describe goat's lungs, while the Annapurna Express lists swan among dishes made from buffalo. The dish is traditionally served at special dinners and feasts, placed after the main course and before dessert, and is now on the menu of local eateries and restaurants.",
+  "history": null,
+  "culturalSignificance": "An example of the Newar practice of using nearly every part of an animal.",
+  "religiousSignificance": null,
+  "socialSignificance": "Traditionally a dish for special dinners and feasts.",
+  "traditions": [
+    "Served after the main course and before dessert at feasts"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Valley",
+      "note": "Sources differ on the animal: goat lungs (Wikipedia) or buffalo lungs (Annapurna Express)."
+    }
+  ],
+  "practices": [],
+  "process": [
+    {
+      "step": "Fill",
+      "detail": "A spiced batter is pushed into the lungs through the windpipe, and the lungs are patted to help them fill."
+    },
+    {
+      "step": "Tie",
+      "detail": "The windpipe is folded and tied with string."
+    },
+    {
+      "step": "Boil",
+      "detail": "The filled lungs are boiled until set."
+    },
+    {
+      "step": "Slice and fry",
+      "detail": "They are sliced and pan-fried."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Swan puka is glossed as \"lung fried\".",
+    "It is served after the main course and before dessert at feasts."
+  ],
+  "audiences": {
+    "child": "Swan puka is a special feast food made by filling meat with a spicy batter, then boiling and frying it in slices.",
+    "tourist": "Offered in some Newar eateries in Kathmandu and Patan. It is an organ-meat dish, good to try as a shared plate.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "sapu-mhicha",
+      "relation": "served at the same stage of a feast"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "takha",
+      "relation": "related offal dish"
+    }
+  ],
+  "sources": [
+    "src-food-023",
+    "src-food-001",
+    "src-food-019"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#C68B59",
+      "#8A4B2A",
+      "#E8C07A",
+      "#5A3420"
+    ],
+    "features": [
+      "fried slices with a firm filling",
+      "golden-brown pan-fried edges",
+      "arranged on a small plate"
+    ],
+    "caption": "Swan puka slices (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "When is swan puka served at a feast?",
+      "options": [
+        "At the very start",
+        "After the main course, before dessert",
+        "Only as dessert"
+      ],
+      "answer": 1,
+      "explain": "It is served after the main course and before dessert."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,197 @@
+{
+  "id": "ajima-mother-goddesses",
+  "category": "spirituality",
+  "subcategory": "deity (mother goddesses)",
+  "title": {
+    "en": "Ajima (Mother Goddesses) and Harati",
+    "ne": null,
+    "new": "अजिमा"
+  },
+  "altNames": [
+    "Ajima",
+    "Ajimaa",
+    "Harati",
+    "Hariti",
+    "Harati Ma",
+    "Hariti Maaju",
+    "Sitala Maju",
+    "Chwaasa Ajima"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "अजिमा",
+      "romanized": "Ajima",
+      "meaning": "grandmother-mother; name for the protective mother goddesses"
+    },
+    {
+      "term": null,
+      "romanized": "aji",
+      "meaning": "grandmother"
+    },
+    {
+      "term": null,
+      "romanized": "ma",
+      "meaning": "mother"
+    }
+  ],
+  "summary": "Ajima, “grandmother-mother”, is the name Newars give to a group of protective mother goddesses honoured by Hindus and Buddhists alike. The best known is Harati (Hariti), protector of children against illness, especially smallpox.",
+  "description": "Ajima combines the Nepal Bhasa words aji (grandmother) and ma (mother). The Ajimas are a group of goddesses worshipped by Newars of all castes, both Hindu and Buddhist, as protectors of children and of the city. Kathmandu has a ring of Ajima temples around its old core, each identified with one of the mother goddesses (such as Bhadrakali or Vaishnavi). The most famous Ajima is Harati, or Hariti, whose multi-roofed temple stands beside the great stupa of Swayambhu. In the Buddhist story told there, Harati was an ogress with hundreds of children who stole the children of others, until the Buddha hid her children and made her understand a mother’s grief; she then vowed to protect children, traditionally those under twelve. Before vaccination, Harati was worshipped as the goddess against smallpox, and families still bring offerings to protect their children. Another Ajima, Chwaasa Ajima, is honoured at birth rites and at crossroads disposal stones. In Patan, the Kumbheshwar temple complex includes a Harati shrine.",
+  "history": null,
+  "culturalSignificance": "Ajima shrines are among the oldest and most widely respected sacred places in Newar towns.",
+  "religiousSignificance": "Mother goddesses protecting children and towns; Harati is integrated into Buddhist worship at Swayambhu.",
+  "socialSignificance": "Parents bring young children to Harati for protection; midwives traditionally invoked Chwaasa Ajima after a birth.",
+  "traditions": [
+    "Worship for the protection of children",
+    "Offerings before visiting the main stupa at Swayambhu"
+  ],
+  "geography": [
+    "Swayambhu, Kathmandu",
+    "Boudhanath",
+    "Kumbheshwar complex, Patan",
+    "Ajima temples around old Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Newar Hindu and Buddhist families"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Eight Ajima temples are described around the old core, each linked with a mother goddess form."
+    },
+    {
+      "place": "Swayambhu",
+      "note": "Accounts differ on whether Harati’s temple is directly behind or northwest of the stupa."
+    }
+  ],
+  "practices": [
+    "Offerings for children’s health",
+    "Worship after birth (Chwaasa Ajima)",
+    "Bali, kalah and bhakal pujas at the Swayambhu Harati temple"
+  ],
+  "process": null,
+  "symbolism": [
+    "Mother holding children",
+    "Transformation from child-stealer to child-protector"
+  ],
+  "events": [],
+  "facts": [
+    "Ajima means grandmother-mother in Nepal Bhasa.",
+    "Harati was worshipped as the goddess against smallpox before vaccines.",
+    "Harati is said to protect children under twelve."
+  ],
+  "audiences": {
+    "child": "Ajima are grandmother goddesses who look after children. Harati was once a scary ogress, but after learning how much mothers love their children, she became their protector.",
+    "tourist": "Visit the Harati temple beside the stupa at Swayambhu, or the Harati shrine in the Kumbheshwar complex in Patan; parents often bring small children there.",
+    "advanced": "The claim that Ajima worship reflects matriarchal origins appears in Wikipedia but is poorly sourced and is not repeated here as fact."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "harati-temple",
+      "relation": "temple of"
+    },
+    {
+      "id": "chwasa",
+      "relation": "Chwaasa Ajima dwells at"
+    },
+    {
+      "id": "macha-janko",
+      "relation": "birth goddess honoured"
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "relation": "Harati shrine in Kumbheshwar complex"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "worshipped by both faiths"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "Harati in Buddhist worship"
+    }
+  ],
+  "sources": [
+    "src-rit-013",
+    "src-rit-020",
+    "src-rit-025",
+    "src-rit-001",
+    "src-rit-019",
+    "src-rit-026"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#C8102E",
+      "#D4AF37",
+      "#C0C0C0",
+      "#2E5E4E"
+    ],
+    "features": [
+      "goddess image with five children",
+      "silver jewellery on the image",
+      "multi-roofed pagoda shrine",
+      "offerings of flowers and red powder"
+    ],
+    "caption": "Artistic reconstruction of the goddess Harati"
+  },
+  "story": {
+    "title": "How Harati became a protector",
+    "scenes": [
+      {
+        "heading": "A mother of many",
+        "narration": "Long ago, the story says, there was an ogress named Harati with hundreds of children of her own. Yet she stole and harmed the children of other people.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The Buddha’s lesson",
+        "narration": "The Buddha hid her children. Frantic, Harati searched everywhere, and finally understood how other mothers had felt.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "A promise",
+        "narration": "Harati vowed to protect children instead. Today she is honoured as an Ajima, a grandmother goddess, beside the great stupa of Swayambhu.",
+        "visual": "stupa"
+      },
+      {
+        "heading": "Still trusted",
+        "narration": "Before vaccines, families prayed to her against smallpox. Parents still bring children to her shrines for protection.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does Ajima mean?",
+      "options": [
+        "Grandmother-mother",
+        "Sun god",
+        "Rain cloud",
+        "Little monk"
+      ],
+      "answer": 0,
+      "explain": "Aji means grandmother and ma means mother."
+    },
+    {
+      "q": "Which disease was Harati worshipped against?",
+      "options": [
+        "Smallpox",
+        "Toothache",
+        "Sunburn",
+        "Hiccups"
+      ],
+      "answer": 0,
+      "explain": "Harati was the goddess against smallpox."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

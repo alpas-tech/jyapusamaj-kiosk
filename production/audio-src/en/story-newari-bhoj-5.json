@@ -1,0 +1,18 @@
+{
+ "id": "story-newari-bhoj-5",
+ "hash": "db858f7a0f18",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7945,
+ "text": "A sour hog-plum soup helps digestion, yogurt follows, and finally slices of fruit with a pinch of salt formally end the feast.",
+ "seconds": 8.725,
+ "charsPerSec": 14.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

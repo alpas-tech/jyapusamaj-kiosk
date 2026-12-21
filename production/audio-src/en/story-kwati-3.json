@@ -1,0 +1,18 @@
+{
+ "id": "story-kwati-3",
+ "hash": "1df52ba7e6b1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7285,
+ "text": "The sprouted beans became kwati, which means hot soup. It gave warmth and strength to people working in the fields.",
+ "seconds": 7.5,
+ "charsPerSec": 15.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "topic-gathamuga-charhe",
+ "hash": "66d292dbf2cb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7542,
+ "text": "गठेमंगल चह्रे, घण्टाकर्ण। साउन कृष्ण चतुर्दशीमा मनाइने नेवार चाड, जसमा घण्टाकर्ण, गठेमंगल, राक्षसका परालका पुत्ला चोबाटोमा उभ्याइन्छन्, सडकभरि घिसारिन्छन् र खराबी भगाउन जलाइन्छन्।",
+ "seconds": 15.36,
+ "charsPerSec": 11.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

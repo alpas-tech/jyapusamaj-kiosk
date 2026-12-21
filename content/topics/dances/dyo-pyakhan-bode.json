@@ -1,0 +1,216 @@
+{
+  "id": "dyo-pyakhan-bode",
+  "category": "dances",
+  "subcategory": "masked dance",
+  "title": {
+    "en": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Dyo Pyakhan",
+    "Nil Barahi Dyo Pyakhan",
+    "Bode Dyo Pyakhan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Dyo Pyakhan",
+      "meaning": "Dance of the gods"
+    },
+    {
+      "term": null,
+      "romanized": "jwokalu",
+      "meaning": "Helpers who massage the dancers' feet"
+    },
+    {
+      "term": null,
+      "romanized": "kisli",
+      "meaning": "Earthenware vessel of rice, betel nut and a coin offered to the deities"
+    },
+    {
+      "term": null,
+      "romanized": "Dyo Gan Hilegu",
+      "meaning": "Ceremony handing responsibility to a new group of dancers"
+    }
+  ],
+  "summary": "A sacred masked dance of 19 deities, led by the goddess Nil Barahi, performed each August around Gai Jatra in Bode, Madhyapur Thimi. Its dancers perform for days without eating, speaking or sitting.",
+  "description": "Dyo Pyakhan, \"the dance of the gods\", is held every year in Bode, a Newar town in Madhyapur Thimi. Nineteen masked dancers represent deities including Nil Barahi, Bhairab, Kumari, Simha, Dwarpal and Ganesh, and around a hundred residents take part as musicians, helpers and gurus. The masks follow each deity's iconography and the dancers process from the god-house through the lanes, accepting offerings such as kisli. A synchronised lion (Simha) leap is a highlight. During performances dancers abstain from eating, speaking or sitting, are carried to the dance ground and have their feet massaged by helpers. Two-headed drums, cymbals and flutes accompany the dance, and a lamp must stay lit throughout. Folklore says Nil Barahi took a Bode farmer into the Tigini forest and taught him the dance. The performers follow tantric rituals passed down within the group; those rites are not described here.",
+  "history": "Nepali Times reports that some believe the ritual dates to the Licchavi era, that the earliest record is from 1514 when King Subarna Malla commissioned related dances, and that in 1718 King Bhupatindra Malla gave a royal sceptre, still surviving with its date, and land for the ritual. The Kathmandu Post describes it as over 500 years old and rooted in the Malla era.",
+  "culturalSignificance": "A long-running masked dance tradition of Thimi and a notable example of Newar ritual dance outside the three royal cities.",
+  "religiousSignificance": "Honours Nil Barahi and the other deities, who are believed to be present in the masked dancers.",
+  "socialSignificance": "The same group has performed since 1958, and most members are now elderly; responsibility passes to a new group through Dyo Gan Hilegu. Sources note a decline in traditional gurus and caste restrictions on who may perform.",
+  "traditions": [
+    "Annual performance around Gai Jatra",
+    "19 masked deities",
+    "Lion leap highlight",
+    "Kha Tyeligu ritual every 12 years"
+  ],
+  "geography": [
+    "Bode, Madhyapur Thimi",
+    "Mahalaxmi Temple, Bode",
+    "Tigini forest (legend)"
+  ],
+  "period": "Earliest record 1514 (Nepali Times); living tradition",
+  "communities": [
+    "Newar residents of Bode"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bode (timing)",
+      "note": "The Kathmandu Post describes a three-day ritual after Gai Jatra; Nepali Times says it begins four days before Gai Jatra and lasts four nights and three days (24–27 August in 2021)."
+    }
+  ],
+  "practices": [
+    "Dancers fast and keep silent while performing",
+    "Helpers carry dancers and massage their feet",
+    "Sukunda lamp kept lit throughout"
+  ],
+  "process": null,
+  "symbolism": [
+    "Dancers as living deities"
+  ],
+  "events": [
+    "Gai Jatra season (August)"
+  ],
+  "facts": [
+    "Nineteen masked deities take part.",
+    "Dancers do not eat, speak or sit during the performance.",
+    "A royal sceptre given in 1718 still survives."
+  ],
+  "audiences": {
+    "child": "In Bode, nineteen dancers in masks become gods for several days. They do not eat, talk or even sit while they dance, and helpers rub their tired feet.",
+    "tourist": "Held each August around Gai Jatra in Bode, Madhyapur Thimi. Watch respectfully from the lanes; performances start at dawn.",
+    "advanced": "This entity covers only openly performed aspects. Tantric rites that guide the performers are not described. The 1514 and 1718 dates come from Nepali Times and have not been checked against primary documents."
+  },
+  "timeline": [
+    {
+      "date": "1514",
+      "sortYear": 1514,
+      "label": "King Subarna Malla commissions related dances (earliest record)",
+      "sources": [
+        "src-gapb-015"
+      ]
+    },
+    {
+      "date": "1718",
+      "sortYear": 1718,
+      "label": "King Bhupatindra Malla grants a sceptre and land for the ritual",
+      "sources": [
+        "src-gapb-015"
+      ]
+    },
+    {
+      "date": "1958",
+      "sortYear": 1958,
+      "label": "Current group of dancers begins performing",
+      "sources": [
+        "src-gapb-015"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "held around"
+    },
+    {
+      "id": "malla-period",
+      "relation": "earliest records from"
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "relation": "related masked deity dance"
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "relation": "related masked deity dance"
+    },
+    {
+      "id": "dyah-chhen",
+      "relation": "procession starts from the god-house"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "performed in"
+    }
+  ],
+  "sources": [
+    "src-gapb-014",
+    "src-gapb-015"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#1a237e",
+      "#c62828",
+      "#d4a017",
+      "#ffffff"
+    ],
+    "features": [
+      "Masks following deity iconography",
+      "Ornate crowns and jewellery",
+      "Synchronised lion leap",
+      "Oil lamp kept burning"
+    ],
+    "caption": "Artistic reconstruction of the Dyo Pyakhan of Bode"
+  },
+  "story": {
+    "title": "The dance taught by a goddess",
+    "scenes": [
+      {
+        "heading": "A farmer in the forest",
+        "narration": "Folklore in Bode says the goddess Nil Barahi took a farmer into the Tigini forest and taught him the dance of the gods.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Nineteen gods",
+        "narration": "Each August, nineteen dancers in masks of Nil Barahi, Bhairab, Ganesh, Kumari and other deities process from the god-house through Bode's lanes.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Discipline",
+        "narration": "While they perform, the dancers do not eat, speak or sit. Helpers carry them and massage their feet, and a lamp burns throughout.",
+        "visual": "lamp"
+      },
+      {
+        "heading": "Royal gifts",
+        "narration": "Records say a Malla king commissioned related dances in 1514, and in 1718 King Bhupatindra Malla gave a sceptre that still survives.",
+        "visual": "timeline"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "How many masked deities dance in Bode's Dyo Pyakhan?",
+      "options": [
+        "Five",
+        "Nine",
+        "Nineteen",
+        "Thirty"
+      ],
+      "answer": 2,
+      "explain": "Nineteen masked dancers represent the deities."
+    },
+    {
+      "q": "Which goddess is said to have taught the dance?",
+      "options": [
+        "Nil Barahi",
+        "Taleju",
+        "Saraswati",
+        "Harati"
+      ],
+      "answer": 0,
+      "explain": "Folklore says Nil Barahi taught it to a Bode farmer."
+    }
+  ],
+  "status": "published",
+  "statusReason": "Published with openly performed aspects only; tantric rites guiding the performers are deliberately not described.",
+  "version": 1
+}

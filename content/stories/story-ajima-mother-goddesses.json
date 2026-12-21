@@ -1,0 +1,51 @@
+{
+  "id": "story-ajima-mother-goddesses",
+  "entityId": "ajima-mother-goddesses",
+  "title": "How Harati became a protector",
+  "category": "spirituality",
+  "status": "published",
+  "palette": [
+    "#C8102E",
+    "#D4AF37",
+    "#C0C0C0",
+    "#2E5E4E"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A mother of many",
+      "narration": "Long ago, the story says, there was an ogress named Harati with hundreds of children of her own. Yet she stole and harmed the children of other people.",
+      "spoken": "Long ago, the story says, there was an ogress named Harati with hundreds of children of her own. Yet she stole and harmed the children of other people.",
+      "visual": "storyteller",
+      "audioId": "story-ajima-mother-goddesses-1",
+      "hash": "63ad911cb51f"
+    },
+    {
+      "n": 2,
+      "heading": "The Buddha’s lesson",
+      "narration": "The Buddha hid her children. Frantic, Harati searched everywhere, and finally understood how other mothers had felt.",
+      "spoken": "The Buddha hid her children. Frantic, Harati searched everywhere, and finally understood how other mothers had felt.",
+      "visual": "deity-shrine",
+      "audioId": "story-ajima-mother-goddesses-2",
+      "hash": "4f3b22b222a5"
+    },
+    {
+      "n": 3,
+      "heading": "A promise",
+      "narration": "Harati vowed to protect children instead. Today she is honoured as an Ajima, a grandmother goddess, beside the great stupa of Swayambhu.",
+      "spoken": "Harati vowed to protect children instead. Today she is honoured as an Ajima, a grandmother goddess, beside the great stupa of Swayambhu.",
+      "visual": "stupa",
+      "audioId": "story-ajima-mother-goddesses-3",
+      "hash": "f7b790149584"
+    },
+    {
+      "n": 4,
+      "heading": "Still trusted",
+      "narration": "Before vaccines, families prayed to her against smallpox. Parents still bring children to her shrines for protection.",
+      "spoken": "Before vaccines, families prayed to her against smallpox. Parents still bring children to her shrines for protection.",
+      "visual": "community-gathering",
+      "audioId": "story-ajima-mother-goddesses-4",
+      "hash": "b30010734169"
+    }
+  ]
+}

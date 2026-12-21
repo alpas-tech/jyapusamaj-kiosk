@@ -1,0 +1,215 @@
+{
+  "id": "newar-pagoda-architecture",
+  "category": "architecture",
+  "subcategory": "temple architecture",
+  "title": {
+    "en": "Newar Pagoda Architecture",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Tiered-roof temple",
+    "Nepalese pagoda temple"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "tunala",
+      "meaning": "carved wooden roof strut"
+    },
+    {
+      "term": null,
+      "romanized": "dhalin",
+      "meaning": "closely spaced floor joists"
+    }
+  ],
+  "summary": "The Newar pagoda temple is a square brick-and-timber shrine with one to five shrinking roof tiers. It stands on a stepped plinth, and its wide eaves are held up by carved wooden struts called tunala. Patan's squares are full of them, from two-roofed shrines to five-tiered Kumbheshwar.",
+  "description": "A Newar pagoda temple is built from earth and wood: kiln-fired brick, clay roof tiles and carved timber, joined with wooden pegs. The core is a box of thick brick walls, 50–75 cm wide, built in three layers: smooth fired brick outside, sun-dried brick inside, and a rubble-and-mud core between them, usually bonded with clay or mud mortar. A frame of sal wood forms the ground floor, and timber floors are tied into the walls with wooden wedges and a ring of wall plates. The roofs rise in one to five diminishing tiers. Small rafters radiate from the corners and rest on wall plates and purlins, and the overhang is propped by slanting carved struts (tunala) that carry the load from the purlins back to the wall. Each roof is a timber frame covered with a thick layer of waterproofing clay, into which small interlocking tiles are pressed; larger tiles cap the ridges, and important temples have gilded metal roofs and a gilt pinnacle. Many temples stand on a massive stepped plinth 1–5 m high, which also acts as a broad masonry foundation.",
+  "history": "An engineering study suggests multi-tiered temples began to appear around the middle of the 14th century under the Malla kings, and most surviving monuments date from the Malla period. Newar architecture as a whole is traced back to the Licchavi period (c. 400–750 CE). The Newar artist Araniko is remembered for taking Newar skills abroad: in 1278 he led Newar craftsmen to Tibet and later to the court of Kublai Khan.",
+  "culturalSignificance": "The tiered temple is the defining image of the Kathmandu Valley, and it is a key reason the valley's monument zones are on the World Heritage list.",
+  "religiousSignificance": "Struts are carved with deities and figures that match the temple's dedication, so the building itself teaches its religious meaning.",
+  "socialSignificance": null,
+  "traditions": [
+    "Carving of deities on roof struts",
+    "Periodic renewal and re-roofing of temples"
+  ],
+  "geography": [
+    "Kathmandu Valley: Patan, Kathmandu, Bhaktapur"
+  ],
+  "period": "Malla period (c. 1200–1768) for most surviving temples",
+  "communities": [
+    "Newar builders and woodcarvers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan and Bhaktapur",
+      "note": "Only two free-standing five-roofed temples exist: Kumbheshwar in Patan and Nyatapola in Bhaktapur."
+    }
+  ],
+  "practices": [
+    "Brick-and-timber construction with wooden pegs",
+    "Clay-bedded tile roofing"
+  ],
+  "process": [
+    {
+      "step": "Plinth and foundation",
+      "detail": "A wide masonry mat is laid, often as broad as the plinth itself, and a stepped plinth is raised on it. Sometimes this is built directly at ground level on a thin brick layer."
+    },
+    {
+      "step": "Ground-floor timber frame",
+      "detail": "A sal-wood frame of columns, set on stone bases with pins, and beams carries the wall above."
+    },
+    {
+      "step": "Three-layer brick walls",
+      "detail": "Thick walls are built with smooth fired brick outside, sun-dried brick inside and a rubble-and-mud core, bonded with clay or mud mortar."
+    },
+    {
+      "step": "Floors and wall plates",
+      "detail": "Timber joists and planks form the floors, tied into the walls with wooden wedges and a ring of wall plates."
+    },
+    {
+      "step": "Roof frame and struts",
+      "detail": "Radiating rafters rest on wall plates and purlins, and slanting carved struts carry the overhang back to the wall."
+    },
+    {
+      "step": "Clay and tile covering",
+      "detail": "A thick layer of waterproofing clay is spread over the frame and small interlocking tiles are pressed into it. Larger tiles cover the ridges and hips."
+    }
+  ],
+  "symbolism": [
+    "Stacked roofs rising toward a pinnacle",
+    "Deities on struts expressing the temple's dedication"
+  ],
+  "events": [],
+  "facts": [
+    "Walls of Nepalese pagoda temples are typically 50–75 cm thick.",
+    "Struts are not rigidly fixed to the purlins or walls.",
+    "Plinths can be 1 to 5 metres high."
+  ],
+  "audiences": {
+    "child": "Pagoda temples look like stacks of hats, with a big roof at the bottom and smaller ones on top! Carved wooden arms called struts hold up each roof.",
+    "tourist": "In Patan Durbar Square, look up at the slanting carved struts under each roof, and count the tiers. Kumbheshwar, north of the square, has five.",
+    "advanced": "Shakya et al. (2012) identify the base-storey masonry walls as the most critical component for seismic stiffness, since the outer and inner brick layers are poorly connected to the rubble core."
+  },
+  "timeline": [
+    {
+      "date": "c. 400–750 CE",
+      "sortYear": 575,
+      "label": "Licchavi period: roots of Newar architecture",
+      "sources": [
+        "src-arch-031"
+      ]
+    },
+    {
+      "date": "Mid-14th century",
+      "sortYear": 1350,
+      "label": "Multi-tiered temples begin to appear under the Mallas",
+      "sources": [
+        "src-arch-032"
+      ]
+    },
+    {
+      "date": "1278 CE",
+      "sortYear": 1278,
+      "label": "Araniko leads Newar craftsmen to Tibet and later to Kublai Khan's court",
+      "sources": [
+        "src-arch-051"
+      ]
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Bihar–Nepal earthquake destroys many temples",
+      "sources": [
+        "src-arch-032"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "kumbheshwar-temple",
+      "relation": "five-tiered example"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "seen at"
+    },
+    {
+      "id": "newar-wood-carving",
+      "relation": "struts carved by"
+    },
+    {
+      "id": "tiki-jhya-window",
+      "relation": "shares building techniques with"
+    },
+    {
+      "id": "repousse-metalwork",
+      "relation": "metal ornament from"
+    },
+    {
+      "id": "malla-period",
+      "relation": "flourished in"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "relation": "damaged in"
+    }
+  ],
+  "sources": [
+    "src-arch-032",
+    "src-arch-033",
+    "src-arch-031",
+    "src-arch-051"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#8b2e1f",
+      "#5a3a22",
+      "#c9a227",
+      "#7d7a70",
+      "#a0522d"
+    ],
+    "features": [
+      "Stepped brick plinth",
+      "Square brick shrine with carved timber doors",
+      "One to five diminishing roof tiers",
+      "Slanting carved struts (tunala) under each roof",
+      "Clay-bedded tile or gilded metal roofs",
+      "Gilt pinnacle on top"
+    ],
+    "caption": "Artistic reconstruction of a Newar pagoda temple"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What are the carved wooden props that hold up a pagoda roof called?",
+      "options": [
+        "Tunala (struts)",
+        "Hiti",
+        "Pati"
+      ],
+      "answer": 0,
+      "explain": "Carved struts called tunala support the wide roof overhang."
+    },
+    {
+      "q": "What is pressed into the clay layer on a traditional roof?",
+      "options": [
+        "Small interlocking tiles",
+        "Glass panels",
+        "Straw bundles"
+      ],
+      "answer": 0,
+      "explain": "Small interlocking tiles are pressed into a thick layer of clay."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

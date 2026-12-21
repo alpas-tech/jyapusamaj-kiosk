@@ -1,0 +1,51 @@
+{
+  "id": "story-siddhi-narasimha-malla",
+  "entityId": "siddhi-narasimha-malla",
+  "title": "The king who gave up his crown",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#b7a68a",
+    "#6b5b45",
+    "#c9a227",
+    "#efe3c8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A young king",
+      "narration": "Siddhi Narasimha Malla was born in Patan in 1606. In 1619, when the king of Kathmandu died, he declared Patan independent and became its king.",
+      "spoken": "Siddhi Narasimha Malla was born in Patan in 1606. In 1619, when the king of Kathmandu died, he declared Patan independent and became its king.",
+      "visual": "palace",
+      "audioId": "story-siddhi-narasimha-malla-1",
+      "hash": "02618c23d30f"
+    },
+    {
+      "n": 2,
+      "heading": "A temple for Krishna",
+      "narration": "A devoted follower of Krishna, he built a stone temple in the shikhara style in Patan Durbar Square in the 1630s. Today it is known as Krishna Mandir.",
+      "spoken": "A devoted follower of Krishna, he built a stone temple in the shikhara style in Patan Durbar Square in the 1630s. Today it is known as Krishna Mandir.",
+      "visual": "shikhara-temple",
+      "audioId": "story-siddhi-narasimha-malla-2",
+      "hash": "416227742dad"
+    },
+    {
+      "n": 3,
+      "heading": "Plays in Nepal Bhasa",
+      "narration": "He wrote plays and songs. His drama of 1633 is described as the first in the Newar language, and the Kartik dance-drama he began in 1641 is still performed every year.",
+      "spoken": "He wrote plays and songs. His drama of 1633 is described as the first in the Newar language, and the Kartik dance-drama he began in 1641 is still performed every year.",
+      "visual": "masked-dance",
+      "audioId": "story-siddhi-narasimha-malla-3",
+      "hash": "3fdd0a62ddab"
+    },
+    {
+      "n": 4,
+      "heading": "Leaving the throne",
+      "narration": "In 1657 he handed power to his son Shrinivasa and left for a religious life by the river Ganges. He died in Varanasi in 1661.",
+      "spoken": "In 1657 he handed power to his son Shrinivasa and left for a religious life by the river Ganges. He died in Varanasi in 1661.",
+      "visual": "storyteller",
+      "audioId": "story-siddhi-narasimha-malla-4",
+      "hash": "b6fa4bc16dac"
+    }
+  ]
+}

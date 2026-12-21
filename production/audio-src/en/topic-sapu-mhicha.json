@@ -1,0 +1,18 @@
+{
+ "id": "topic-sapu-mhicha",
+ "hash": "3af2ba233a21",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7421,
+ "text": "Sapu Mhicha. Sapu mhicha is a rare Newar delicacy of small bags of buffalo leaf tripe stuffed with bone marrow, tied with thread, boiled and fried. It is served at special festival dinners, traditionally to honour a son-in-law. One of many Newar dishes that use nearly every part of the buffalo.",
+ "seconds": 20.6,
+ "charsPerSec": 14.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,1691 @@
+{
+  "published": 190,
+  "heldBack": 7,
+  "routes": 303,
+  "entities": [
+    {
+      "id": "jyapu-agriculture",
+      "category": "agriculture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-agriculture"
+    },
+    {
+      "id": "patan-rajkulo",
+      "category": "agriculture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/patan-rajkulo"
+    },
+    {
+      "id": "rice-cultivation",
+      "category": "agriculture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/rice-cultivation"
+    },
+    {
+      "id": "rice-planting-rituals",
+      "category": "agriculture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/rice-planting-rituals"
+    },
+    {
+      "id": "ropain-transplanting",
+      "category": "agriculture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ropain-transplanting"
+    },
+    {
+      "id": "bahal-courtyard",
+      "category": "architecture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bahal-courtyard"
+    },
+    {
+      "id": "chaitya",
+      "category": "architecture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/chaitya"
+    },
+    {
+      "id": "hiti-water-system",
+      "category": "architecture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/hiti-water-system"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "category": "architecture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-pagoda-architecture"
+    },
+    {
+      "id": "pati-rest-house",
+      "category": "architecture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/pati-rest-house"
+    },
+    {
+      "id": "tiki-jhya-window",
+      "category": "architecture",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/tiki-jhya-window"
+    },
+    {
+      "id": "araniko",
+      "category": "arts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/araniko"
+    },
+    {
+      "id": "newar-mask-making",
+      "category": "arts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-mask-making"
+    },
+    {
+      "id": "newar-mural-painting",
+      "category": "arts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-mural-painting"
+    },
+    {
+      "id": "paubha-painting",
+      "category": "arts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/paubha-painting"
+    },
+    {
+      "id": "bhadgaule-topi",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bhadgaule-topi"
+    },
+    {
+      "id": "ga-shawl",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ga-shawl"
+    },
+    {
+      "id": "haku-patasi",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/haku-patasi"
+    },
+    {
+      "id": "ihi-attire",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ihi-attire"
+    },
+    {
+      "id": "janku-attire",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/janku-attire"
+    },
+    {
+      "id": "jyapu-attire-female",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-attire-female"
+    },
+    {
+      "id": "jyapu-attire-male",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-attire-male"
+    },
+    {
+      "id": "kalli-anklets",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kalli-anklets"
+    },
+    {
+      "id": "kumari-attire",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumari-attire"
+    },
+    {
+      "id": "newar-bridal-attire",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-bridal-attire"
+    },
+    {
+      "id": "newar-jewellery",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-jewellery"
+    },
+    {
+      "id": "tayo-necklace",
+      "category": "clothing",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/tayo-necklace"
+    },
+    {
+      "id": "guthi-system",
+      "category": "community-institutions",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/guthi-system"
+    },
+    {
+      "id": "jyapu-museum-lalitpur",
+      "category": "community-institutions",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-museum-lalitpur"
+    },
+    {
+      "id": "jyapu-samaj-lalitpur",
+      "category": "community-institutions",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-samaj-lalitpur"
+    },
+    {
+      "id": "kuber-singh",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kuber-singh"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lost-wax-metal-casting"
+    },
+    {
+      "id": "newar-handloom-weaving",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-handloom-weaving"
+    },
+    {
+      "id": "newar-pottery",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-pottery"
+    },
+    {
+      "id": "newar-wood-carving",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-wood-carving"
+    },
+    {
+      "id": "repousse-metalwork",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/repousse-metalwork"
+    },
+    {
+      "id": "stone-carving",
+      "category": "craftsmanship",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/stone-carving"
+    },
+    {
+      "id": "guthi-bill-movement-2019",
+      "category": "cultural-preservation",
+      "status": "excluded",
+      "reason": "Duplicate finding: same event as history/guthi-bill-2019, which has broader sourcing (5 sources) and a story. Merged there; this file kept for traceability.",
+      "route": null
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "category": "cultural-preservation",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-identity-movement"
+    },
+    {
+      "id": "khokana-fast-track",
+      "category": "cultural-preservation",
+      "status": "pending-review",
+      "reason": "Live, politically contested dispute. The entry is current to 20 December 2026 and should be checked for updates before display, especially after the three-month negotiation period.",
+      "route": null
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "category": "cultural-preservation",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-bhasa-revival"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "category": "cultural-preservation",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-heritage-preservation"
+    },
+    {
+      "id": "saptapatal-pond",
+      "category": "cultural-preservation",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/saptapatal-pond"
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/asta-matrika-dance-patan"
+    },
+    {
+      "id": "charya-nritya",
+      "category": "dances",
+      "status": "published",
+      "reason": "Only the publicly presented form is described; the esoteric shrine form is intentionally excluded.",
+      "route": "#/topic/charya-nritya"
+    },
+    {
+      "id": "devi-pyakhan",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/devi-pyakhan"
+    },
+    {
+      "id": "dyo-pyakhan-bode",
+      "category": "dances",
+      "status": "published",
+      "reason": "Published with openly performed aspects only; tantric rites guiding the performers are deliberately not described.",
+      "route": "#/topic/dyo-pyakhan-bode"
+    },
+    {
+      "id": "halchowk-bhairab-dance",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/halchowk-bhairab-dance"
+    },
+    {
+      "id": "kartik-nach",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kartik-nach"
+    },
+    {
+      "id": "kumha-pyakhan",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumha-pyakhan"
+    },
+    {
+      "id": "lakhe-dance",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lakhe-dance"
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mahakali-pyakhan"
+    },
+    {
+      "id": "navadurga-dance",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/navadurga-dance"
+    },
+    {
+      "id": "pulukisi",
+      "category": "dances",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/pulukisi"
+    },
+    {
+      "id": "bhoto-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bhoto-jatra"
+    },
+    {
+      "id": "bisket-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bisket-jatra"
+    },
+    {
+      "id": "buddha-jayanti",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/buddha-jayanti"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gai-jatra-saparu"
+    },
+    {
+      "id": "gathamuga-charhe",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gathamuga-charhe"
+    },
+    {
+      "id": "ghode-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ghode-jatra"
+    },
+    {
+      "id": "gunla",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gunla"
+    },
+    {
+      "id": "holi-in-newar-tradition",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/holi-in-newar-tradition"
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/krishna-janmashtami-patan"
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumbheshwar-janai-purnima-mela"
+    },
+    {
+      "id": "mataya",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mataya"
+    },
+    {
+      "id": "mha-puja",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mha-puja"
+    },
+    {
+      "id": "mohani-dashain",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mohani-dashain"
+    },
+    {
+      "id": "nag-panchami",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nag-panchami"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-sambat-new-year"
+    },
+    {
+      "id": "pahan-charhe",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/pahan-charhe"
+    },
+    {
+      "id": "pancha-dan",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/pancha-dan"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/rato-machhindranath-jatra"
+    },
+    {
+      "id": "sakimila-punhi",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/sakimila-punhi"
+    },
+    {
+      "id": "samyak-mahadan",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/samyak-mahadan"
+    },
+    {
+      "id": "seto-machhindranath-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/seto-machhindranath-jatra"
+    },
+    {
+      "id": "sikali-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/sikali-jatra"
+    },
+    {
+      "id": "sithi-nakha",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/sithi-nakha"
+    },
+    {
+      "id": "swanti-tihar",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/swanti-tihar"
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/swasthani-shree-panchami-sila-chahre"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/yenya-indra-jatra"
+    },
+    {
+      "id": "yomari-punhi",
+      "category": "festivals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/yomari-punhi"
+    },
+    {
+      "id": "gurumapa-legend",
+      "category": "folklore",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gurumapa-legend"
+    },
+    {
+      "id": "kumari-legend",
+      "category": "folklore",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumari-legend"
+    },
+    {
+      "id": "lakhe-legend",
+      "category": "folklore",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lakhe-legend"
+    },
+    {
+      "id": "lalitpur-name-legend",
+      "category": "folklore",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lalitpur-name-legend"
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "category": "folklore",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-seasonal-folk-songs"
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "category": "folklore",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/rato-machhindranath-legend"
+    },
+    {
+      "id": "aila",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/aila"
+    },
+    {
+      "id": "alu-tama",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/alu-tama"
+    },
+    {
+      "id": "bara-wo",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bara-wo"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/beaten-rice-baji"
+    },
+    {
+      "id": "chatamari",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/chatamari"
+    },
+    {
+      "id": "choila",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/choila"
+    },
+    {
+      "id": "dhau-baji",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/dhau-baji"
+    },
+    {
+      "id": "ghya-chaku",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ghya-chaku"
+    },
+    {
+      "id": "gwaramari",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gwaramari"
+    },
+    {
+      "id": "juju-dhau",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/juju-dhau"
+    },
+    {
+      "id": "kachila",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kachila"
+    },
+    {
+      "id": "kwati",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kwati"
+    },
+    {
+      "id": "lakhamari",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lakhamari"
+    },
+    {
+      "id": "lapte-leaf-plate",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lapte-leaf-plate"
+    },
+    {
+      "id": "newar-buffalo-dishes",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-buffalo-dishes"
+    },
+    {
+      "id": "newari-bhoj",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newari-bhoj"
+    },
+    {
+      "id": "paun-kwa",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/paun-kwa"
+    },
+    {
+      "id": "samay-baji",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/samay-baji"
+    },
+    {
+      "id": "sapu-mhicha",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/sapu-mhicha"
+    },
+    {
+      "id": "swan-puka",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/swan-puka"
+    },
+    {
+      "id": "takha",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/takha"
+    },
+    {
+      "id": "thwon",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/thwon"
+    },
+    {
+      "id": "yomari",
+      "category": "food",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/yomari"
+    },
+    {
+      "id": "bungamati",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bungamati"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/golden-temple-hiranya-varna-mahavihar"
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/keshav-narayan-chowk-patan-museum"
+    },
+    {
+      "id": "khokana",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/khokana"
+    },
+    {
+      "id": "kirtipur",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kirtipur"
+    },
+    {
+      "id": "krishna-mandir",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/krishna-mandir"
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumbheshwar-temple"
+    },
+    {
+      "id": "mahabouddha-temple",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mahabouddha-temple"
+    },
+    {
+      "id": "manga-hiti",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/manga-hiti"
+    },
+    {
+      "id": "mul-chowk",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mul-chowk"
+    },
+    {
+      "id": "nag-bahal",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nag-bahal"
+    },
+    {
+      "id": "patan-durbar-square",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/patan-durbar-square"
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/pimbahal-pokhari"
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "category": "heritage-sites",
+      "status": "pending-review",
+      "reason": "The Patan (Ta Bahal) temple's construction date, patron and roof description rest on a single student architecture report, and travel sources disagree with it. The Bungamati facts are well sourced, but the Patan temple details need verification against Department of Archaeology, DANAM or scholarly sources before publication.",
+      "route": null
+    },
+    {
+      "id": "sundari-chowk",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/sundari-chowk"
+    },
+    {
+      "id": "uku-bahal",
+      "category": "heritage-sites",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/uku-bahal"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/2015-earthquake-and-recovery"
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ashoka-stupas-of-patan"
+    },
+    {
+      "id": "guthi-bill-2019",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/guthi-bill-2019"
+    },
+    {
+      "id": "history-of-lalitpur",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/history-of-lalitpur"
+    },
+    {
+      "id": "kathmandu-valley",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kathmandu-valley"
+    },
+    {
+      "id": "lalitpur-city",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/lalitpur-city"
+    },
+    {
+      "id": "licchavi-period",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/licchavi-period"
+    },
+    {
+      "id": "malla-period",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/malla-period"
+    },
+    {
+      "id": "nepal-sambat-era",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-sambat-era"
+    },
+    {
+      "id": "newar-caste-structure",
+      "category": "history",
+      "status": "pending-review",
+      "reason": "Caste and social hierarchy is a sensitive subject. The main detailed source is Wikipedia's Newar caste system article (supported by Gellner & Adhikari 2019 and Toffin 2014 on specific points); group rankings and terminology should be reviewed by community members and a specialist before publication.",
+      "route": null
+    },
+    {
+      "id": "newar-people",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-people"
+    },
+    {
+      "id": "rana-period",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/rana-period"
+    },
+    {
+      "id": "shah-unification",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/shah-unification"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/siddhi-narasimha-malla"
+    },
+    {
+      "id": "srinivasa-malla",
+      "category": "history",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/srinivasa-malla"
+    },
+    {
+      "id": "bansuri",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bansuri"
+    },
+    {
+      "id": "bhusya",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bhusya"
+    },
+    {
+      "id": "dha",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/dha"
+    },
+    {
+      "id": "dhime",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/dhime"
+    },
+    {
+      "id": "jhyali",
+      "category": "instruments",
+      "status": "pending-review",
+      "reason": "Sources conflict on size and on whether the Newar jhyali matches the Damai Panche baja instrument; Newar-specific construction and use need expert confirmation.",
+      "route": null
+    },
+    {
+      "id": "khin",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/khin"
+    },
+    {
+      "id": "mwali",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/mwali"
+    },
+    {
+      "id": "naykhin",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/naykhin"
+    },
+    {
+      "id": "pashchima",
+      "category": "instruments",
+      "status": "pending-review",
+      "reason": "Ensemble role and legend are sourced, but the drum's physical construction and playing technique could not be verified from accessible sources (the main scholarly source, Wegner 2023, was not reachable). Needs construction details before publication with an illustration.",
+      "route": null
+    },
+    {
+      "id": "ponga",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ponga"
+    },
+    {
+      "id": "ta",
+      "category": "instruments",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ta"
+    },
+    {
+      "id": "harisiddhi",
+      "category": "jyapu-community",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/harisiddhi"
+    },
+    {
+      "id": "jyapu-community",
+      "category": "jyapu-community",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-community"
+    },
+    {
+      "id": "jyapu-day",
+      "category": "jyapu-community",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-day"
+    },
+    {
+      "id": "jyapu-livelihoods-today",
+      "category": "jyapu-community",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/jyapu-livelihoods-today"
+    },
+    {
+      "id": "thecho-village",
+      "category": "jyapu-community",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/thecho-village"
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary",
+      "category": "language",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-bhasa-basic-vocabulary"
+    },
+    {
+      "id": "nepal-bhasa",
+      "category": "language",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-bhasa"
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "category": "language",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-sambat-calendar"
+    },
+    {
+      "id": "newar-literature",
+      "category": "language",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-literature"
+    },
+    {
+      "id": "dapha-bhajan",
+      "category": "music",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/dapha-bhajan"
+    },
+    {
+      "id": "dhime-baja-groups",
+      "category": "music",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/dhime-baja-groups"
+    },
+    {
+      "id": "gunla-bajan",
+      "category": "music",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gunla-bajan"
+    },
+    {
+      "id": "gyanmala-bhajan",
+      "category": "music",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/gyanmala-bhajan"
+    },
+    {
+      "id": "monsoon-music-rest",
+      "category": "music",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/monsoon-music-rest"
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "category": "music",
+      "status": "published",
+      "reason": "Published as a public outline only; secret initiation details are deliberately excluded.",
+      "route": "#/topic/nasa-dyah-music-guild"
+    },
+    {
+      "id": "newar-music-tradition",
+      "category": "music",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-music-tradition"
+    },
+    {
+      "id": "bahra-chuyegu",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bahra-chuyegu"
+    },
+    {
+      "id": "bare-chuyegu",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bare-chuyegu"
+    },
+    {
+      "id": "digu-dyah",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/digu-dyah"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ihi-bel-bibaha"
+    },
+    {
+      "id": "janku-ceremony",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/janku-ceremony"
+    },
+    {
+      "id": "kayta-puja",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kayta-puja"
+    },
+    {
+      "id": "macha-janko",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/macha-janko"
+    },
+    {
+      "id": "newar-death-rites",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-death-rites"
+    },
+    {
+      "id": "newar-wedding",
+      "category": "rituals",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-wedding"
+    },
+    {
+      "id": "bhujimol-script",
+      "category": "scripts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bhujimol-script"
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "category": "scripts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nepal-scripts-revival"
+    },
+    {
+      "id": "prachalit-script",
+      "category": "scripts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/prachalit-script"
+    },
+    {
+      "id": "ranjana-script",
+      "category": "scripts",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ranjana-script"
+    },
+    {
+      "id": "agam-dyah",
+      "category": "spirituality",
+      "status": "restricted",
+      "reason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review.",
+      "route": null
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ajima-mother-goddesses"
+    },
+    {
+      "id": "bhairav-worship",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/bhairav-worship"
+    },
+    {
+      "id": "chwasa",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/chwasa"
+    },
+    {
+      "id": "dyah-chhen",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/dyah-chhen"
+    },
+    {
+      "id": "ganesh-worship",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/ganesh-worship"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/hindu-buddhist-syncretism"
+    },
+    {
+      "id": "kumari-of-patan",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumari-of-patan"
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/kumbheshwar-shiva"
+    },
+    {
+      "id": "nasa-dyah",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/nasa-dyah"
+    },
+    {
+      "id": "newar-buddhism",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/newar-buddhism"
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/rato-machhindranath-bunga-dyah"
+    },
+    {
+      "id": "shakya-community",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/shakya-community"
+    },
+    {
+      "id": "taleju",
+      "category": "spirituality",
+      "status": "published",
+      "reason": "Only publicly documented aspects are included. Taleju's image and tantric worship are restricted, so their details are deliberately left out.",
+      "route": "#/topic/taleju"
+    },
+    {
+      "id": "theravada-revival",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/theravada-revival"
+    },
+    {
+      "id": "vajracharya-priests",
+      "category": "spirituality",
+      "status": "published",
+      "reason": null,
+      "route": "#/topic/vajracharya-priests"
+    }
+  ],
+  "routeList": [
+    "#/",
+    "#/timeline",
+    "#/quiz",
+    "#/search",
+    "#/language",
+    "#/connections",
+    "#/about",
+    "#/category/history",
+    "#/category/jyapu-community",
+    "#/category/community-institutions",
+    "#/category/festivals",
+    "#/category/food",
+    "#/category/clothing",
+    "#/category/architecture",
+    "#/category/heritage-sites",
+    "#/category/arts",
+    "#/category/craftsmanship",
+    "#/category/music",
+    "#/category/instruments",
+    "#/category/dances",
+    "#/category/rituals",
+    "#/category/spirituality",
+    "#/category/language",
+    "#/category/scripts",
+    "#/category/agriculture",
+    "#/category/folklore",
+    "#/category/cultural-preservation",
+    "#/topic/jyapu-agriculture",
+    "#/topic/patan-rajkulo",
+    "#/topic/rice-cultivation",
+    "#/topic/rice-planting-rituals",
+    "#/topic/ropain-transplanting",
+    "#/topic/bahal-courtyard",
+    "#/topic/chaitya",
+    "#/topic/hiti-water-system",
+    "#/topic/newar-pagoda-architecture",
+    "#/topic/pati-rest-house",
+    "#/topic/tiki-jhya-window",
+    "#/topic/araniko",
+    "#/topic/newar-mask-making",
+    "#/topic/newar-mural-painting",
+    "#/topic/paubha-painting",
+    "#/topic/bhadgaule-topi",
+    "#/topic/ga-shawl",
+    "#/topic/haku-patasi",
+    "#/topic/ihi-attire",
+    "#/topic/janku-attire",
+    "#/topic/jyapu-attire-female",
+    "#/topic/jyapu-attire-male",
+    "#/topic/kalli-anklets",
+    "#/topic/kumari-attire",
+    "#/topic/newar-bridal-attire",
+    "#/topic/newar-jewellery",
+    "#/topic/tayo-necklace",
+    "#/topic/guthi-system",
+    "#/topic/jyapu-museum-lalitpur",
+    "#/topic/jyapu-samaj-lalitpur",
+    "#/topic/kuber-singh",
+    "#/topic/lost-wax-metal-casting",
+    "#/topic/newar-handloom-weaving",
+    "#/topic/newar-pottery",
+    "#/topic/newar-wood-carving",
+    "#/topic/repousse-metalwork",
+    "#/topic/stone-carving",
+    "#/topic/jyapu-identity-movement",
+    "#/topic/nepal-bhasa-revival",
+    "#/topic/newar-heritage-preservation",
+    "#/topic/saptapatal-pond",
+    "#/topic/asta-matrika-dance-patan",
+    "#/topic/charya-nritya",
+    "#/topic/devi-pyakhan",
+    "#/topic/dyo-pyakhan-bode",
+    "#/topic/halchowk-bhairab-dance",
+    "#/topic/kartik-nach",
+    "#/topic/kumha-pyakhan",
+    "#/topic/lakhe-dance",
+    "#/topic/mahakali-pyakhan",
+    "#/topic/navadurga-dance",
+    "#/topic/pulukisi",
+    "#/topic/bhoto-jatra",
+    "#/topic/bisket-jatra",
+    "#/topic/buddha-jayanti",
+    "#/topic/gai-jatra-saparu",
+    "#/topic/gathamuga-charhe",
+    "#/topic/ghode-jatra",
+    "#/topic/gunla",
+    "#/topic/holi-in-newar-tradition",
+    "#/topic/krishna-janmashtami-patan",
+    "#/topic/kumbheshwar-janai-purnima-mela",
+    "#/topic/mataya",
+    "#/topic/mha-puja",
+    "#/topic/mohani-dashain",
+    "#/topic/nag-panchami",
+    "#/topic/nepal-sambat-new-year",
+    "#/topic/pahan-charhe",
+    "#/topic/pancha-dan",
+    "#/topic/rato-machhindranath-jatra",
+    "#/topic/sakimila-punhi",
+    "#/topic/samyak-mahadan",
+    "#/topic/seto-machhindranath-jatra",
+    "#/topic/sikali-jatra",
+    "#/topic/sithi-nakha",
+    "#/topic/swanti-tihar",
+    "#/topic/swasthani-shree-panchami-sila-chahre",
+    "#/topic/yenya-indra-jatra",
+    "#/topic/yomari-punhi",
+    "#/topic/gurumapa-legend",
+    "#/topic/kumari-legend",
+    "#/topic/lakhe-legend",
+    "#/topic/lalitpur-name-legend",
+    "#/topic/newar-seasonal-folk-songs",
+    "#/topic/rato-machhindranath-legend",
+    "#/topic/aila",
+    "#/topic/alu-tama",
+    "#/topic/bara-wo",
+    "#/topic/beaten-rice-baji",
+    "#/topic/chatamari",
+    "#/topic/choila",
+    "#/topic/dhau-baji",
+    "#/topic/ghya-chaku",
+    "#/topic/gwaramari",
+    "#/topic/juju-dhau",
+    "#/topic/kachila",
+    "#/topic/kwati",
+    "#/topic/lakhamari",
+    "#/topic/lapte-leaf-plate",
+    "#/topic/newar-buffalo-dishes",
+    "#/topic/newari-bhoj",
+    "#/topic/paun-kwa",
+    "#/topic/samay-baji",
+    "#/topic/sapu-mhicha",
+    "#/topic/swan-puka",
+    "#/topic/takha",
+    "#/topic/thwon",
+    "#/topic/yomari",
+    "#/topic/bungamati",
+    "#/topic/golden-temple-hiranya-varna-mahavihar",
+    "#/topic/keshav-narayan-chowk-patan-museum",
+    "#/topic/khokana",
+    "#/topic/kirtipur",
+    "#/topic/krishna-mandir",
+    "#/topic/kumbheshwar-temple",
+    "#/topic/mahabouddha-temple",
+    "#/topic/manga-hiti",
+    "#/topic/mul-chowk",
+    "#/topic/nag-bahal",
+    "#/topic/patan-durbar-square",
+    "#/topic/pimbahal-pokhari",
+    "#/topic/sundari-chowk",
+    "#/topic/uku-bahal",
+    "#/topic/2015-earthquake-and-recovery",
+    "#/topic/ashoka-stupas-of-patan",
+    "#/topic/guthi-bill-2019",
+    "#/topic/history-of-lalitpur",
+    "#/topic/kathmandu-valley",
+    "#/topic/lalitpur-city",
+    "#/topic/licchavi-period",
+    "#/topic/malla-period",
+    "#/topic/nepal-sambat-era",
+    "#/topic/newar-people",
+    "#/topic/rana-period",
+    "#/topic/shah-unification",
+    "#/topic/siddhi-narasimha-malla",
+    "#/topic/srinivasa-malla",
+    "#/topic/bansuri",
+    "#/topic/bhusya",
+    "#/topic/dha",
+    "#/topic/dhime",
+    "#/topic/khin",
+    "#/topic/mwali",
+    "#/topic/naykhin",
+    "#/topic/ponga",
+    "#/topic/ta",
+    "#/topic/harisiddhi",
+    "#/topic/jyapu-community",
+    "#/topic/jyapu-day",
+    "#/topic/jyapu-livelihoods-today",
+    "#/topic/thecho-village",
+    "#/topic/nepal-bhasa-basic-vocabulary",
+    "#/topic/nepal-bhasa",
+    "#/topic/nepal-sambat-calendar",
+    "#/topic/newar-literature",
+    "#/topic/dapha-bhajan",
+    "#/topic/dhime-baja-groups",
+    "#/topic/gunla-bajan",
+    "#/topic/gyanmala-bhajan",
+    "#/topic/monsoon-music-rest",
+    "#/topic/nasa-dyah-music-guild",
+    "#/topic/newar-music-tradition",
+    "#/topic/bahra-chuyegu",
+    "#/topic/bare-chuyegu",
+    "#/topic/digu-dyah",
+    "#/topic/ihi-bel-bibaha",
+    "#/topic/janku-ceremony",
+    "#/topic/kayta-puja",
+    "#/topic/macha-janko",
+    "#/topic/newar-death-rites",
+    "#/topic/newar-wedding",
+    "#/topic/bhujimol-script",
+    "#/topic/nepal-scripts-revival",
+    "#/topic/prachalit-script",
+    "#/topic/ranjana-script",
+    "#/topic/ajima-mother-goddesses",
+    "#/topic/bhairav-worship",
+    "#/topic/chwasa",
+    "#/topic/dyah-chhen",
+    "#/topic/ganesh-worship",
+    "#/topic/hindu-buddhist-syncretism",
+    "#/topic/kumari-of-patan",
+    "#/topic/kumbheshwar-shiva",
+    "#/topic/nasa-dyah",
+    "#/topic/newar-buddhism",
+    "#/topic/rato-machhindranath-bunga-dyah",
+    "#/topic/shakya-community",
+    "#/topic/taleju",
+    "#/topic/theravada-revival",
+    "#/topic/vajracharya-priests",
+    "#/story/story-rice-cultivation",
+    "#/story/story-ropain-transplanting",
+    "#/story/story-araniko",
+    "#/story/story-newar-mask-making",
+    "#/story/story-paubha-painting",
+    "#/story/story-haku-patasi",
+    "#/story/story-guthi-system",
+    "#/story/story-kuber-singh",
+    "#/story/story-lost-wax-metal-casting",
+    "#/story/story-newar-handloom-weaving",
+    "#/story/story-nepal-bhasa-revival",
+    "#/story/story-newar-heritage-preservation",
+    "#/story/story-saptapatal-pond",
+    "#/story/story-asta-matrika-dance-patan",
+    "#/story/story-dyo-pyakhan-bode",
+    "#/story/story-halchowk-bhairab-dance",
+    "#/story/story-kartik-nach",
+    "#/story/story-kumha-pyakhan",
+    "#/story/story-lakhe-dance",
+    "#/story/story-mahakali-pyakhan",
+    "#/story/story-navadurga-dance",
+    "#/story/story-pulukisi",
+    "#/story/story-bhoto-jatra",
+    "#/story/story-bisket-jatra",
+    "#/story/story-buddha-jayanti",
+    "#/story/story-gai-jatra-saparu",
+    "#/story/story-gathamuga-charhe",
+    "#/story/story-ghode-jatra",
+    "#/story/story-gunla",
+    "#/story/story-holi-in-newar-tradition",
+    "#/story/story-krishna-janmashtami-patan",
+    "#/story/story-kumbheshwar-janai-purnima-mela",
+    "#/story/story-mataya",
+    "#/story/story-mha-puja",
+    "#/story/story-mohani-dashain",
+    "#/story/story-nag-panchami",
+    "#/story/story-nepal-sambat-new-year",
+    "#/story/story-pahan-charhe",
+    "#/story/story-pancha-dan",
+    "#/story/story-rato-machhindranath-jatra",
+    "#/story/story-sakimila-punhi",
+    "#/story/story-samyak-mahadan",
+    "#/story/story-seto-machhindranath-jatra",
+    "#/story/story-sikali-jatra",
+    "#/story/story-sithi-nakha",
+    "#/story/story-swanti-tihar",
+    "#/story/story-swasthani-shree-panchami-sila-chahre",
+    "#/story/story-yenya-indra-jatra",
+    "#/story/story-yomari-punhi",
+    "#/story/story-gurumapa-legend",
+    "#/story/story-kumari-legend",
+    "#/story/story-lakhe-legend",
+    "#/story/story-lalitpur-name-legend",
+    "#/story/story-rato-machhindranath-legend",
+    "#/story/story-kwati",
+    "#/story/story-newari-bhoj",
+    "#/story/story-samay-baji",
+    "#/story/story-takha",
+    "#/story/story-yomari",
+    "#/story/story-golden-temple-hiranya-varna-mahavihar",
+    "#/story/story-kirtipur",
+    "#/story/story-krishna-mandir",
+    "#/story/story-mahabouddha-temple",
+    "#/story/story-patan-durbar-square",
+    "#/story/story-pimbahal-pokhari",
+    "#/story/story-2015-earthquake-and-recovery",
+    "#/story/story-guthi-bill-2019",
+    "#/story/story-history-of-lalitpur",
+    "#/story/story-malla-period",
+    "#/story/story-nepal-sambat-era",
+    "#/story/story-rana-period",
+    "#/story/story-shah-unification",
+    "#/story/story-siddhi-narasimha-malla",
+    "#/story/story-nepal-sambat-calendar",
+    "#/story/story-bahra-chuyegu",
+    "#/story/story-bare-chuyegu",
+    "#/story/story-ihi-bel-bibaha",
+    "#/story/story-janku-ceremony",
+    "#/story/story-kayta-puja",
+    "#/story/story-macha-janko",
+    "#/story/story-newar-wedding",
+    "#/story/story-ajima-mother-goddesses",
+    "#/story/story-kumbheshwar-shiva",
+    "#/story/story-nasa-dyah",
+    "#/story/story-rato-machhindranath-bunga-dyah",
+    "#/story/story-theravada-revival"
+  ]
+}

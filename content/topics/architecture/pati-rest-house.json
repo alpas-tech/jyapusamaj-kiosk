@@ -1,0 +1,180 @@
+{
+  "id": "pati-rest-house",
+  "category": "architecture",
+  "subcategory": "public rest houses",
+  "title": {
+    "en": "Pati, Mandapa and Sattal: Public Rest Houses",
+    "ne": "पति",
+    "new": null
+  },
+  "altNames": [
+    "Pati",
+    "Phalcha",
+    "Phale",
+    "Sattal",
+    "Mandapa",
+    "Dharmashala"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "phale / phalacha",
+      "meaning": "platform; Newar name for a pati"
+    },
+    {
+      "term": null,
+      "romanized": "madu",
+      "meaning": "mandapa, a columned pavilion"
+    }
+  ],
+  "summary": "Patis are raised, roofed platforms built as free public shelters for travellers, pilgrims and neighbours. Larger relatives include the sixteen-pillared mandapa and the multi-storey sattal. In Patan they line streets, squares and ponds, and many are still used for gatherings and festival displays.",
+  "description": "All these buildings are dharmashalas, free public rest houses. The simplest and most common is the pati, called phale or phalacha in Nepal Bhasa, meaning \"platform\". It is typically about 6 by 12 feet, raised 2–3 feet on a brick or earth-filled platform with a solid brick back wall and an open front of widely spaced wooden posts on stone piers. A mandapa (madu) is an unwalled, usually square pavilion, most often with sixteen wooden columns, and served as a council hall or market. A sattal, from Sanskrit sattra or \"alms house\", has more than one storey, reached by steep wooden stairs. It was used by longer-term residents such as ascetics and often contains a shrine. Patan examples include the Mani Mandapa beside the palace, renovated in 1701, and the Sundhara sattal of 1700. Pimbahal alone has 12 phalchas, where figures of Indra are displayed during Indra Jatra.",
+  "history": "Licchavi inscriptions already mention dharmashalas, but no building from that period survives. A pati is first named explicitly (\"pattika\") in an inscription of 1171 CE. Most surviving patis date from the late Malla period and the Gorkha period. They were usually paid for by individuals, families or religious groups and kept up through guthi income from land.",
+  "culturalSignificance": "Patis made Newar towns welcoming to travellers and gave neighbourhoods shared space.",
+  "religiousSignificance": "Building a rest house was an act of merit. Sattals often contain shrines, some with secret upper shrines.",
+  "socialSignificance": "Locals use patis to rest, talk, sing bhajans and display deities during festivals.",
+  "traditions": [
+    "Festival displays in phalchas",
+    "Donation of rest houses as merit"
+  ],
+  "geography": [
+    "Streets, squares, ponds and water spouts throughout the Kathmandu Valley"
+  ],
+  "period": "Licchavi references; most surviving buildings late Malla and Gorkha periods",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Resting and gathering",
+    "Festival displays"
+  ],
+  "process": null,
+  "symbolism": [
+    "Charity and hospitality"
+  ],
+  "events": [],
+  "facts": [
+    "A typical pati is about 6 by 12 feet and raised 2–3 feet.",
+    "A mandapa usually has sixteen columns, four on each side and four in the centre.",
+    "The earliest explicit mention of a pati is from an inscription of 1171 CE."
+  ],
+  "audiences": {
+    "child": "A pati is a little roofed platform by the road where anyone can sit and rest for free. Long ago, tired travellers could even sleep there!",
+    "tourist": "You will see patis all over Patan, at Pimbahal Pokhari, beside water spouts and on Durbar Square. Locals often sit there to chat, so ask before photographing people.",
+    "advanced": "Slusser and Vajracharya (1974) classify pati, mandapa and sattal as types of dharmashala, and suggest Patan's Mani Mandapa may have replaced an earlier Licchavi assembly hall."
+  },
+  "timeline": [
+    {
+      "date": "1171 CE",
+      "sortYear": 1171,
+      "label": "Earliest explicit mention of a pati (\"pattika\") in an inscription",
+      "sources": [
+        "src-arch-033"
+      ]
+    },
+    {
+      "date": "1616 CE",
+      "sortYear": 1616,
+      "label": "Dated stone relief on a Patan pati",
+      "sources": [
+        "src-arch-033"
+      ]
+    },
+    {
+      "date": "1700 CE",
+      "sortYear": 1700,
+      "label": "Sundhara sattal built in Patan",
+      "sources": [
+        "src-arch-033"
+      ]
+    },
+    {
+      "date": "1701 CE",
+      "sortYear": 1701,
+      "label": "Mani Mandapa renovated by Yoganarendra Malla",
+      "sources": [
+        "src-arch-033"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "pimbahal-pokhari",
+      "relation": "surrounded by"
+    },
+    {
+      "id": "manga-hiti",
+      "relation": "beside"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "maintained by"
+    },
+    {
+      "id": "dapha-bhajan",
+      "relation": "used for"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "displays during"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "relation": "shares techniques with"
+    }
+  ],
+  "sources": [
+    "src-arch-033",
+    "src-arch-052",
+    "src-arch-054"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "rest-house",
+    "palette": [
+      "#8b2e1f",
+      "#5a3a22",
+      "#7d7a70",
+      "#d9c9a3"
+    ],
+    "features": [
+      "Raised brick platform 2–3 feet high",
+      "Solid brick back wall",
+      "Open front of widely spaced wooden posts on stone piers",
+      "Tiled roof with carved struts"
+    ],
+    "caption": "Artistic reconstruction of a Newar pati"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does the Nepal Bhasa word phale or phalacha mean?",
+      "options": [
+        "Platform",
+        "Window",
+        "Water"
+      ],
+      "answer": 0,
+      "explain": "Phale and phalacha mean \"platform\"."
+    },
+    {
+      "q": "How many columns does a mandapa usually have?",
+      "options": [
+        "Four",
+        "Sixteen",
+        "Thirty"
+      ],
+      "answer": 1,
+      "explain": "It is the \"sixteen-legged\" pavilion."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

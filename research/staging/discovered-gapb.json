@@ -1,0 +1,269 @@
+[
+  {
+    "topic": "Sikali Jatra (Khokana)",
+    "proposedId": "sikali-jatra",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapb-001",
+      "src-gapb-002",
+      "src-gapb-003"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Ghya Chaku Sanhu (Maghe Sankranti)",
+    "proposedId": "ghya-chaku-sanhu",
+    "category": "festivals",
+    "status": "merged",
+    "mergedInto": "ghya-chaku",
+    "reason": "The existing food entity ghya-chaku already covers Ghya Chaku Sanhu (altName and description: ghee and chaku eaten on the first day of Magh). The only source found for the day as a festival (Shanker Hotel blog) adds nothing beyond foods already described, so no separate festival entity.",
+    "sources": [
+      "src-gapb-023"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Sakimila Punhi (Sakimana Punhi)",
+    "proposedId": "sakimila-punhi",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapb-016",
+      "src-gapb-017",
+      "src-gapb-018",
+      "src-gapb-019",
+      "src-gapb-020"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Nag Panchami",
+    "proposedId": "nag-panchami",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Integrated with Kathmandu Valley focus (Chitrakar door pictures, valley-lake legend); pan-Hindu elements flagged.",
+    "sources": [
+      "src-gapb-027",
+      "src-gapb-028",
+      "src-gapb-029"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Holi in Newar tradition (Holi Punhi, Chir)",
+    "proposedId": "holi-in-newar-tradition",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapb-030",
+      "src-gapb-031",
+      "src-gapb-032",
+      "src-gapb-033"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Swasthani / Shree Panchami / Sila Chahre",
+    "proposedId": "swasthani-shree-panchami-sila-chahre",
+    "category": "festivals",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Integrated as one entity on the three observances of the Nepal Sambat month of Sila; each could later be split into its own entity.",
+    "sources": [
+      "src-gapb-022",
+      "src-gapb-024",
+      "src-gapb-025",
+      "src-gapb-026",
+      "src-gapb-023"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Navadurga dance (Thecho Navadurga, performed in Patan)",
+    "proposedId": "navadurga-dance",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Restricted Brindaban-hut rites of the 12-year jatra not described.",
+    "sources": [
+      "src-gapb-004",
+      "src-gapb-005",
+      "src-gapb-006",
+      "src-gapb-007"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Pulukisi (Indra's elephant dance)",
+    "proposedId": "pulukisi",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapb-008",
+      "src-gapb-009"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Halchowk Akash Bhairab dance (Sawa Bhakku)",
+    "proposedId": "halchowk-bhairab-dance",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapb-008",
+      "src-gapb-009",
+      "src-gapb-010",
+      "src-gapb-011"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Kumha Pyakhan (Kathmandu)",
+    "proposedId": "kumha-pyakhan",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Integrated as a discontinued (since 1997–98) tradition.",
+    "sources": [
+      "src-gapb-012",
+      "src-gapb-013"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Dyo Pyakhan of Bode (Thimi)",
+    "proposedId": "dyo-pyakhan-bode",
+    "category": "dances",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Published with openly performed aspects only; tantric rites not described. Outside Lalitpur (Madhyapur Thimi).",
+    "sources": [
+      "src-gapb-014",
+      "src-gapb-015"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Mwali / Muhali reed pipe",
+    "proposedId": "mwali",
+    "category": "instruments",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Construction details sourced from the Music Museum of Nepal (Kokil Muhaali) only.",
+    "sources": [
+      "src-gapb-035",
+      "src-gapb-036",
+      "src-gapb-037"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Kāhā funerary trumpet",
+    "proposedId": "kaha",
+    "category": "instruments",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only one source found (Bernède, Oral Tradition 2016): kāhā are funerary natural trumpets reserved to men, with apprenticeship rites before an uncooked-brick form of Nāsadyaḥ. Wikipedia lists \"Kaha\" only as unidentified. No construction, players or ritual-use details sourced; Heidelberg glossaries blocked automated access.",
+    "sources": [
+      "src-gapb-034",
+      "src-gapb-036"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Gyanmala Bhajan",
+    "proposedId": "gyanmala-bhajan",
+    "category": "music",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapb-038",
+      "src-gapb-039"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Rato Machhindranath Mridanga Bhajan (Patan)",
+    "proposedId": "mridanga-bhajan-patan",
+    "category": "music",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only a passing mention naming its chief guru (Kathmandu Post 2026) was found; no description of repertoire, history, membership or performance occasions.",
+    "sources": [
+      "src-gapb-040"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Halimali grain art",
+    "proposedId": "halimali",
+    "category": "arts",
+    "status": "merged",
+    "mergedInto": "sakimila-punhi",
+    "reason": "Ritual grain art made for Sakimila Punhi; described within that entity.",
+    "sources": [
+      "src-gapb-019",
+      "src-gapb-020"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Bhaktapur Navadurga (Gathu Pyakhan)",
+    "proposedId": "bhaktapur-navadurga-dance",
+    "category": "dances",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Single source opened (Onlinekhabar); recorded as a regional variation of navadurga-dance; could become its own entity.",
+    "sources": [
+      "src-gapb-007"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Udaaya Museum, Asan",
+    "proposedId": "udaaya-museum",
+    "category": "cultural-preservation",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Mentioned as holding Kumha Pyakhan costume; not researched.",
+    "sources": [
+      "src-gapb-012"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Madhav Narayan observance and Sali Nadi fair (Sankhu)",
+    "proposedId": "madhav-narayan-sankhu",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Overlaps Swasthani month in Sankhu; mentioned only.",
+    "sources": [
+      "src-gapb-026"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Pulukisi Jatra of Nagdesh (Swasthani story)",
+    "proposedId": "pulukisi-nagdesh",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Seen in search results only (eKantipur); not opened.",
+    "sources": [],
+    "round": 2
+  }
+]

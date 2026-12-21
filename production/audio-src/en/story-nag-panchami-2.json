@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "24c274c1e4cc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7761,
+ "text": "Some serpents are said to live on in holy ponds such as Taudaha and Nag Pokhari, which devotees visit on Nag Panchami.",
+ "seconds": 7.95,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

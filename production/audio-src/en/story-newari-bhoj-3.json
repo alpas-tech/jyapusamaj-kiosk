@@ -1,0 +1,18 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "6d08381efa2a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7503,
+ "text": "Spiced meat, vegetables, beans, potatoes and pickles arrive in turn. Meat gravy is poured over the rice, and potato with bamboo shoot comes in a leaf bowl.",
+ "seconds": 10.525,
+ "charsPerSec": 14.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

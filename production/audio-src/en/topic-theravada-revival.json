@@ -1,0 +1,18 @@
+{
+ "id": "topic-theravada-revival",
+ "hash": "124fd79cf829",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7669,
+ "text": "Theravada Buddhist Revival among the Newars. In the 20th century, Newar monks ordained in India, Burma and Sri Lanka brought Theravada Buddhism to the Kathmandu Valley. The Rana government expelled monks for preaching and writing in Nepal Bhasa, but after 1951 the movement spread, with monasteries in Kathmandu and Patan alongside traditional Newar Vajrayana. The movement was closely tied to the Nepal Bhasa literary revival: monks preached and published in the Newar language at a time when the Rana government discouraged it, and this was one of the reasons for their expulsion in 1944.",
+ "seconds": 40.7,
+ "charsPerSec": 14.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

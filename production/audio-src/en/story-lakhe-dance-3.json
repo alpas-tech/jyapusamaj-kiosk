@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-dance-3",
+ "hash": "afa0c52afd5a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7614,
+ "text": "At festival time the Lakhe mask is repainted, its yak-hair mane is brushed, and it is worshipped. Then, to thundering dhime drums and crashing cymbals, the Lakhe leaps through the streets.",
+ "seconds": 13.075,
+ "charsPerSec": 14.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

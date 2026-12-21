@@ -1,0 +1,18 @@
+{
+ "id": "story-bisket-jatra-4",
+ "hash": "4086d86bf9c4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7988,
+ "text": "A pole about 25 metres tall is raised, and on the eve of the New Year it is pulled down, marking the turn of the year.",
+ "seconds": 8.0,
+ "charsPerSec": 14.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

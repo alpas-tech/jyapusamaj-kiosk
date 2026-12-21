@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-system-4",
+ "hash": "06df05b443bf",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7173,
+ "text": "In 1964 the government created the Guthi Sansthan to manage guthi land. Land reform, land swaps and migration left many guthis poorer, and some disappeared altogether.",
+ "seconds": 13.35,
+ "charsPerSec": 12.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-pimbahal-pokhari-1",
+ "hash": "127bf6a25389",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7103,
+ "text": "Long ago in Patan lived Gaya Bajya, a Brahmin said to have great tantric powers.",
+ "seconds": 7.125,
+ "charsPerSec": 11.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

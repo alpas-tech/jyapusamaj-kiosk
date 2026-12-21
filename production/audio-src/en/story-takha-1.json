@@ -1,0 +1,18 @@
+{
+ "id": "story-takha-1",
+ "hash": "3c7c8cc8c023",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7399,
+ "text": "For Thecho Jatra, a Newar guthi lights its fire early in the morning under a pot of about 300 litres of water.",
+ "seconds": 7.45,
+ "charsPerSec": 14.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

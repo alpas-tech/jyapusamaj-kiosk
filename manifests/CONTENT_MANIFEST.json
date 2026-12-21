@@ -1,0 +1,3900 @@
+{
+  "entities": 197,
+  "published": 190,
+  "categories": 20,
+  "byCategory": {
+    "history": {
+      "total": 15,
+      "published": 14
+    },
+    "jyapu-community": {
+      "total": 5,
+      "published": 5
+    },
+    "community-institutions": {
+      "total": 3,
+      "published": 3
+    },
+    "festivals": {
+      "total": 27,
+      "published": 27
+    },
+    "food": {
+      "total": 23,
+      "published": 23
+    },
+    "clothing": {
+      "total": 12,
+      "published": 12
+    },
+    "architecture": {
+      "total": 6,
+      "published": 6
+    },
+    "heritage-sites": {
+      "total": 16,
+      "published": 15
+    },
+    "arts": {
+      "total": 4,
+      "published": 4
+    },
+    "craftsmanship": {
+      "total": 7,
+      "published": 7
+    },
+    "music": {
+      "total": 7,
+      "published": 7
+    },
+    "instruments": {
+      "total": 11,
+      "published": 9
+    },
+    "dances": {
+      "total": 11,
+      "published": 11
+    },
+    "rituals": {
+      "total": 9,
+      "published": 9
+    },
+    "spirituality": {
+      "total": 16,
+      "published": 15
+    },
+    "language": {
+      "total": 4,
+      "published": 4
+    },
+    "scripts": {
+      "total": 4,
+      "published": 4
+    },
+    "agriculture": {
+      "total": 5,
+      "published": 5
+    },
+    "folklore": {
+      "total": 6,
+      "published": 6
+    },
+    "cultural-preservation": {
+      "total": 6,
+      "published": 4
+    }
+  },
+  "items": [
+    {
+      "id": "jyapu-agriculture",
+      "file": "content/topics/agriculture/jyapu-agriculture.json",
+      "category": "agriculture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "patan-rajkulo",
+      "file": "content/topics/agriculture/patan-rajkulo.json",
+      "category": "agriculture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "rice-cultivation",
+      "file": "content/topics/agriculture/rice-cultivation.json",
+      "category": "agriculture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "rice-planting-rituals",
+      "file": "content/topics/agriculture/rice-planting-rituals.json",
+      "category": "agriculture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "ropain-transplanting",
+      "file": "content/topics/agriculture/ropain-transplanting.json",
+      "category": "agriculture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "bahal-courtyard",
+      "file": "content/topics/architecture/bahal-courtyard.json",
+      "category": "architecture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "chaitya",
+      "file": "content/topics/architecture/chaitya.json",
+      "category": "architecture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "hiti-water-system",
+      "file": "content/topics/architecture/hiti-water-system.json",
+      "category": "architecture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "file": "content/topics/architecture/newar-pagoda-architecture.json",
+      "category": "architecture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "pati-rest-house",
+      "file": "content/topics/architecture/pati-rest-house.json",
+      "category": "architecture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "tiki-jhya-window",
+      "file": "content/topics/architecture/tiki-jhya-window.json",
+      "category": "architecture",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "araniko",
+      "file": "content/topics/arts/araniko.json",
+      "category": "arts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "newar-mask-making",
+      "file": "content/topics/arts/newar-mask-making.json",
+      "category": "arts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "newar-mural-painting",
+      "file": "content/topics/arts/newar-mural-painting.json",
+      "category": "arts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "paubha-painting",
+      "file": "content/topics/arts/paubha-painting.json",
+      "category": "arts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "bhadgaule-topi",
+      "file": "content/topics/clothing/bhadgaule-topi.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "ga-shawl",
+      "file": "content/topics/clothing/ga-shawl.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "haku-patasi",
+      "file": "content/topics/clothing/haku-patasi.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "ihi-attire",
+      "file": "content/topics/clothing/ihi-attire.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "janku-attire",
+      "file": "content/topics/clothing/janku-attire.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "jyapu-attire-female",
+      "file": "content/topics/clothing/jyapu-attire-female.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "jyapu-attire-male",
+      "file": "content/topics/clothing/jyapu-attire-male.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "kalli-anklets",
+      "file": "content/topics/clothing/kalli-anklets.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "kumari-attire",
+      "file": "content/topics/clothing/kumari-attire.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "newar-bridal-attire",
+      "file": "content/topics/clothing/newar-bridal-attire.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "newar-jewellery",
+      "file": "content/topics/clothing/newar-jewellery.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "tayo-necklace",
+      "file": "content/topics/clothing/tayo-necklace.json",
+      "category": "clothing",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "guthi-system",
+      "file": "content/topics/community-institutions/guthi-system.json",
+      "category": "community-institutions",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 9,
+      "version": 1
+    },
+    {
+      "id": "jyapu-museum-lalitpur",
+      "file": "content/topics/community-institutions/jyapu-museum-lalitpur.json",
+      "category": "community-institutions",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "jyapu-samaj-lalitpur",
+      "file": "content/topics/community-institutions/jyapu-samaj-lalitpur.json",
+      "category": "community-institutions",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "kuber-singh",
+      "file": "content/topics/craftsmanship/kuber-singh.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "file": "content/topics/craftsmanship/lost-wax-metal-casting.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "newar-handloom-weaving",
+      "file": "content/topics/craftsmanship/newar-handloom-weaving.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "newar-pottery",
+      "file": "content/topics/craftsmanship/newar-pottery.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "newar-wood-carving",
+      "file": "content/topics/craftsmanship/newar-wood-carving.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "repousse-metalwork",
+      "file": "content/topics/craftsmanship/repousse-metalwork.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "stone-carving",
+      "file": "content/topics/craftsmanship/stone-carving.json",
+      "category": "craftsmanship",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "guthi-bill-movement-2019",
+      "file": "content/topics/cultural-preservation/guthi-bill-movement-2019.json",
+      "category": "cultural-preservation",
+      "status": "excluded",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 1,
+      "version": 2
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "file": "content/topics/cultural-preservation/jyapu-identity-movement.json",
+      "category": "cultural-preservation",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "khokana-fast-track",
+      "file": "content/topics/cultural-preservation/khokana-fast-track.json",
+      "category": "cultural-preservation",
+      "status": "pending-review",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "file": "content/topics/cultural-preservation/nepal-bhasa-revival.json",
+      "category": "cultural-preservation",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "file": "content/topics/cultural-preservation/newar-heritage-preservation.json",
+      "category": "cultural-preservation",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "saptapatal-pond",
+      "file": "content/topics/cultural-preservation/saptapatal-pond.json",
+      "category": "cultural-preservation",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "file": "content/topics/dances/asta-matrika-dance-patan.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "charya-nritya",
+      "file": "content/topics/dances/charya-nritya.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "devi-pyakhan",
+      "file": "content/topics/dances/devi-pyakhan.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "dyo-pyakhan-bode",
+      "file": "content/topics/dances/dyo-pyakhan-bode.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "halchowk-bhairab-dance",
+      "file": "content/topics/dances/halchowk-bhairab-dance.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "kartik-nach",
+      "file": "content/topics/dances/kartik-nach.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "kumha-pyakhan",
+      "file": "content/topics/dances/kumha-pyakhan.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "lakhe-dance",
+      "file": "content/topics/dances/lakhe-dance.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "file": "content/topics/dances/mahakali-pyakhan.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "navadurga-dance",
+      "file": "content/topics/dances/navadurga-dance.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "pulukisi",
+      "file": "content/topics/dances/pulukisi.json",
+      "category": "dances",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "bhoto-jatra",
+      "file": "content/topics/festivals/bhoto-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "bisket-jatra",
+      "file": "content/topics/festivals/bisket-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "buddha-jayanti",
+      "file": "content/topics/festivals/buddha-jayanti.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "file": "content/topics/festivals/gai-jatra-saparu.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "gathamuga-charhe",
+      "file": "content/topics/festivals/gathamuga-charhe.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "ghode-jatra",
+      "file": "content/topics/festivals/ghode-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "gunla",
+      "file": "content/topics/festivals/gunla.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "holi-in-newar-tradition",
+      "file": "content/topics/festivals/holi-in-newar-tradition.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "file": "content/topics/festivals/krishna-janmashtami-patan.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela",
+      "file": "content/topics/festivals/kumbheshwar-janai-purnima-mela.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "mataya",
+      "file": "content/topics/festivals/mataya.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "mha-puja",
+      "file": "content/topics/festivals/mha-puja.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "mohani-dashain",
+      "file": "content/topics/festivals/mohani-dashain.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 2
+    },
+    {
+      "id": "nag-panchami",
+      "file": "content/topics/festivals/nag-panchami.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "file": "content/topics/festivals/nepal-sambat-new-year.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "pahan-charhe",
+      "file": "content/topics/festivals/pahan-charhe.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "pancha-dan",
+      "file": "content/topics/festivals/pancha-dan.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "file": "content/topics/festivals/rato-machhindranath-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "sakimila-punhi",
+      "file": "content/topics/festivals/sakimila-punhi.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "samyak-mahadan",
+      "file": "content/topics/festivals/samyak-mahadan.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "seto-machhindranath-jatra",
+      "file": "content/topics/festivals/seto-machhindranath-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 1,
+      "version": 1
+    },
+    {
+      "id": "sikali-jatra",
+      "file": "content/topics/festivals/sikali-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "sithi-nakha",
+      "file": "content/topics/festivals/sithi-nakha.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "swanti-tihar",
+      "file": "content/topics/festivals/swanti-tihar.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre",
+      "file": "content/topics/festivals/swasthani-shree-panchami-sila-chahre.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "file": "content/topics/festivals/yenya-indra-jatra.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "yomari-punhi",
+      "file": "content/topics/festivals/yomari-punhi.json",
+      "category": "festivals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "gurumapa-legend",
+      "file": "content/topics/folklore/gurumapa-legend.json",
+      "category": "folklore",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "kumari-legend",
+      "file": "content/topics/folklore/kumari-legend.json",
+      "category": "folklore",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "lakhe-legend",
+      "file": "content/topics/folklore/lakhe-legend.json",
+      "category": "folklore",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "lalitpur-name-legend",
+      "file": "content/topics/folklore/lalitpur-name-legend.json",
+      "category": "folklore",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "file": "content/topics/folklore/newar-seasonal-folk-songs.json",
+      "category": "folklore",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "file": "content/topics/folklore/rato-machhindranath-legend.json",
+      "category": "folklore",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "aila",
+      "file": "content/topics/food/aila.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "alu-tama",
+      "file": "content/topics/food/alu-tama.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "bara-wo",
+      "file": "content/topics/food/bara-wo.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "beaten-rice-baji",
+      "file": "content/topics/food/beaten-rice-baji.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "chatamari",
+      "file": "content/topics/food/chatamari.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "choila",
+      "file": "content/topics/food/choila.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "dhau-baji",
+      "file": "content/topics/food/dhau-baji.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "ghya-chaku",
+      "file": "content/topics/food/ghya-chaku.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "gwaramari",
+      "file": "content/topics/food/gwaramari.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "juju-dhau",
+      "file": "content/topics/food/juju-dhau.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "kachila",
+      "file": "content/topics/food/kachila.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "kwati",
+      "file": "content/topics/food/kwati.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "lakhamari",
+      "file": "content/topics/food/lakhamari.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "lapte-leaf-plate",
+      "file": "content/topics/food/lapte-leaf-plate.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "newar-buffalo-dishes",
+      "file": "content/topics/food/newar-buffalo-dishes.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 8,
+      "version": 1
+    },
+    {
+      "id": "newari-bhoj",
+      "file": "content/topics/food/newari-bhoj.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "paun-kwa",
+      "file": "content/topics/food/paun-kwa.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "samay-baji",
+      "file": "content/topics/food/samay-baji.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "sapu-mhicha",
+      "file": "content/topics/food/sapu-mhicha.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "swan-puka",
+      "file": "content/topics/food/swan-puka.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "takha",
+      "file": "content/topics/food/takha.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "thwon",
+      "file": "content/topics/food/thwon.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "yomari",
+      "file": "content/topics/food/yomari.json",
+      "category": "food",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "bungamati",
+      "file": "content/topics/heritage-sites/bungamati.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "file": "content/topics/heritage-sites/golden-temple-hiranya-varna-mahavihar.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "file": "content/topics/heritage-sites/keshav-narayan-chowk-patan-museum.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "khokana",
+      "file": "content/topics/heritage-sites/khokana.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "kirtipur",
+      "file": "content/topics/heritage-sites/kirtipur.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 10,
+      "version": 1
+    },
+    {
+      "id": "krishna-mandir",
+      "file": "content/topics/heritage-sites/krishna-mandir.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "file": "content/topics/heritage-sites/kumbheshwar-temple.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "mahabouddha-temple",
+      "file": "content/topics/heritage-sites/mahabouddha-temple.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "manga-hiti",
+      "file": "content/topics/heritage-sites/manga-hiti.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "mul-chowk",
+      "file": "content/topics/heritage-sites/mul-chowk.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "nag-bahal",
+      "file": "content/topics/heritage-sites/nag-bahal.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "patan-durbar-square",
+      "file": "content/topics/heritage-sites/patan-durbar-square.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 8,
+      "version": 1
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "file": "content/topics/heritage-sites/pimbahal-pokhari.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "file": "content/topics/heritage-sites/rato-machhindranath-temple.json",
+      "category": "heritage-sites",
+      "status": "pending-review",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "sundari-chowk",
+      "file": "content/topics/heritage-sites/sundari-chowk.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "uku-bahal",
+      "file": "content/topics/heritage-sites/uku-bahal.json",
+      "category": "heritage-sites",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "file": "content/topics/history/2015-earthquake-and-recovery.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "file": "content/topics/history/ashoka-stupas-of-patan.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "guthi-bill-2019",
+      "file": "content/topics/history/guthi-bill-2019.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 2
+    },
+    {
+      "id": "history-of-lalitpur",
+      "file": "content/topics/history/history-of-lalitpur.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 10,
+      "version": 1
+    },
+    {
+      "id": "kathmandu-valley",
+      "file": "content/topics/history/kathmandu-valley.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "lalitpur-city",
+      "file": "content/topics/history/lalitpur-city.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "licchavi-period",
+      "file": "content/topics/history/licchavi-period.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "malla-period",
+      "file": "content/topics/history/malla-period.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "nepal-sambat-era",
+      "file": "content/topics/history/nepal-sambat-era.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "newar-caste-structure",
+      "file": "content/topics/history/newar-caste-structure.json",
+      "category": "history",
+      "status": "pending-review",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "newar-people",
+      "file": "content/topics/history/newar-people.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "rana-period",
+      "file": "content/topics/history/rana-period.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "shah-unification",
+      "file": "content/topics/history/shah-unification.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "file": "content/topics/history/siddhi-narasimha-malla.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "srinivasa-malla",
+      "file": "content/topics/history/srinivasa-malla.json",
+      "category": "history",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "bansuri",
+      "file": "content/topics/instruments/bansuri.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "bhusya",
+      "file": "content/topics/instruments/bhusya.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "dha",
+      "file": "content/topics/instruments/dha.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "dhime",
+      "file": "content/topics/instruments/dhime.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "jhyali",
+      "file": "content/topics/instruments/jhyali.json",
+      "category": "instruments",
+      "status": "pending-review",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "khin",
+      "file": "content/topics/instruments/khin.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "mwali",
+      "file": "content/topics/instruments/mwali.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "naykhin",
+      "file": "content/topics/instruments/naykhin.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "pashchima",
+      "file": "content/topics/instruments/pashchima.json",
+      "category": "instruments",
+      "status": "pending-review",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "ponga",
+      "file": "content/topics/instruments/ponga.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "ta",
+      "file": "content/topics/instruments/ta.json",
+      "category": "instruments",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "harisiddhi",
+      "file": "content/topics/jyapu-community/harisiddhi.json",
+      "category": "jyapu-community",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "jyapu-community",
+      "file": "content/topics/jyapu-community/jyapu-community.json",
+      "category": "jyapu-community",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 10,
+      "version": 1
+    },
+    {
+      "id": "jyapu-day",
+      "file": "content/topics/jyapu-community/jyapu-day.json",
+      "category": "jyapu-community",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "jyapu-livelihoods-today",
+      "file": "content/topics/jyapu-community/jyapu-livelihoods-today.json",
+      "category": "jyapu-community",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "thecho-village",
+      "file": "content/topics/jyapu-community/thecho-village.json",
+      "category": "jyapu-community",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 7,
+      "version": 1
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary",
+      "file": "content/topics/language/nepal-bhasa-basic-vocabulary.json",
+      "category": "language",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "nepal-bhasa",
+      "file": "content/topics/language/nepal-bhasa.json",
+      "category": "language",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "file": "content/topics/language/nepal-sambat-calendar.json",
+      "category": "language",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "newar-literature",
+      "file": "content/topics/language/newar-literature.json",
+      "category": "language",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "dapha-bhajan",
+      "file": "content/topics/music/dapha-bhajan.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "dhime-baja-groups",
+      "file": "content/topics/music/dhime-baja-groups.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "gunla-bajan",
+      "file": "content/topics/music/gunla-bajan.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "gyanmala-bhajan",
+      "file": "content/topics/music/gyanmala-bhajan.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "monsoon-music-rest",
+      "file": "content/topics/music/monsoon-music-rest.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "file": "content/topics/music/nasa-dyah-music-guild.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "newar-music-tradition",
+      "file": "content/topics/music/newar-music-tradition.json",
+      "category": "music",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "bahra-chuyegu",
+      "file": "content/topics/rituals/bahra-chuyegu.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "bare-chuyegu",
+      "file": "content/topics/rituals/bare-chuyegu.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "digu-dyah",
+      "file": "content/topics/rituals/digu-dyah.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "file": "content/topics/rituals/ihi-bel-bibaha.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "janku-ceremony",
+      "file": "content/topics/rituals/janku-ceremony.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "kayta-puja",
+      "file": "content/topics/rituals/kayta-puja.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "macha-janko",
+      "file": "content/topics/rituals/macha-janko.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "newar-death-rites",
+      "file": "content/topics/rituals/newar-death-rites.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "newar-wedding",
+      "file": "content/topics/rituals/newar-wedding.json",
+      "category": "rituals",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "bhujimol-script",
+      "file": "content/topics/scripts/bhujimol-script.json",
+      "category": "scripts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "file": "content/topics/scripts/nepal-scripts-revival.json",
+      "category": "scripts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "prachalit-script",
+      "file": "content/topics/scripts/prachalit-script.json",
+      "category": "scripts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "ranjana-script",
+      "file": "content/topics/scripts/ranjana-script.json",
+      "category": "scripts",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "agam-dyah",
+      "file": "content/topics/spirituality/agam-dyah.json",
+      "category": "spirituality",
+      "status": "restricted",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "file": "content/topics/spirituality/ajima-mother-goddesses.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "bhairav-worship",
+      "file": "content/topics/spirituality/bhairav-worship.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "chwasa",
+      "file": "content/topics/spirituality/chwasa.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 1,
+      "version": 1
+    },
+    {
+      "id": "dyah-chhen",
+      "file": "content/topics/spirituality/dyah-chhen.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "ganesh-worship",
+      "file": "content/topics/spirituality/ganesh-worship.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 9,
+      "version": 1
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "file": "content/topics/spirituality/hindu-buddhist-syncretism.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "kumari-of-patan",
+      "file": "content/topics/spirituality/kumari-of-patan.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 4,
+      "version": 1
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "file": "content/topics/spirituality/kumbheshwar-shiva.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "process-animation",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 6,
+      "version": 1
+    },
+    {
+      "id": "nasa-dyah",
+      "file": "content/topics/spirituality/nasa-dyah.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 3,
+      "version": 1
+    },
+    {
+      "id": "newar-buddhism",
+      "file": "content/topics/spirituality/newar-buddhism.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 8,
+      "version": 1
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "file": "content/topics/spirituality/rato-machhindranath-bunga-dyah.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "vocabulary",
+        "timeline",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "shakya-community",
+      "file": "content/topics/spirituality/shakya-community.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "taleju",
+      "file": "content/topics/spirituality/taleju.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    },
+    {
+      "id": "theravada-revival",
+      "file": "content/topics/spirituality/theravada-revival.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "story",
+        "quiz",
+        "timeline",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 2,
+      "version": 1
+    },
+    {
+      "id": "vajracharya-priests",
+      "file": "content/topics/spirituality/vajracharya-priests.json",
+      "category": "spirituality",
+      "status": "published",
+      "formats": [
+        "quick-summary",
+        "detailed",
+        "child",
+        "tourist",
+        "advanced",
+        "quiz",
+        "vocabulary",
+        "comparison",
+        "hotspots"
+      ],
+      "sources": 5,
+      "version": 1
+    }
+  ]
+}

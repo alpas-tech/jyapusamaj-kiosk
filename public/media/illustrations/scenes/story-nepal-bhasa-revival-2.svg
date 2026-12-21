@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="A language that refused to be silenced: The printing press (generated artistic reconstruction)">
+<title>A language that refused to be silenced: The printing press — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#200000" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#6e6451" opacity=".12"/>
+<rect x="110" y="120" width="580" height="360" rx="12" fill="#f5deb3" stroke="#ac9b7d" stroke-width="6"/><path d="M160 190 q60 -30 120 0 t120 0 t120 0 t100 0" stroke="#7f0000" stroke-width="6" fill="none"/><path d="M160 250 q60 -30 120 0 t120 0 t120 0 t100 0" stroke="#7f0000" stroke-width="6" fill="none"/><path d="M160 310 q60 -30 120 0 t120 0 t120 0 t100 0" stroke="#7f0000" stroke-width="6" fill="none"/><path d="M160 370 q60 -30 120 0 t120 0 t120 0 t100 0" stroke="#7f0000" stroke-width="6" fill="none"/><path d="M160 430 q60 -30 120 0 t120 0 t120 0 t100 0" stroke="#7f0000" stroke-width="6" fill="none"/><line x1="140" y1="180" x2="660" y2="180" stroke="#7f0000" stroke-width="4" opacity=".3"/>
+<rect x="0" y="594" width="800" height="6" fill="#7f0000"/>
+</svg>

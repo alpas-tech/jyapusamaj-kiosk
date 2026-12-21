@@ -1,0 +1,225 @@
+{
+  "id": "mataya",
+  "category": "festivals",
+  "subcategory": "buddhist-procession",
+  "title": {
+    "en": "Mataya (Festival of Lights of Patan)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Matayā",
+    "Matya",
+    "Neku Jatra",
+    "Sringabheri Jatra"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Mata",
+      "meaning": "Light or lamp"
+    },
+    {
+      "term": null,
+      "romanized": "Ya",
+      "meaning": "Procession, from yatra/jatra"
+    },
+    {
+      "term": null,
+      "romanized": "Neku",
+      "meaning": "Buffalo horn, blown at the head of the procession"
+    }
+  ],
+  "summary": "A day-long Buddhist procession unique to Patan, held the day after Gai Jatra in the holy month of Gunla, in which thousands walk to every stupa and chaitya in the city with lamps and offerings.",
+  "description": "Mataya, meaning procession of lights, is a Newar Buddhist festival of Lalitpur (Patan). It falls on the day after Gai Jatra, in the dark fortnight of the holy Buddhist month of Gunla (around August). Starting at dawn, devotees walk a set route that circles the old city and visits its Buddhist shrines. These include about 1,400 small chaityas in courtyards and lanes, by one count, and the four Ashoka stupas at the edges of Patan. At each shrine people leave lamps, rice, grains, vermilion, incense and coins, and a Vajracharya priest at the head asks the Buddha to be present. Many walk barefoot and fasting, and return to the start long after dark. Buffalo-horn trumpets (neku) and drums lead the way. Ten town quarters take turns organising the festival. Some participants dress as the demon army of Mara or as gods.",
+  "history": "Local belief links Mataya to the Buddha's victory over Mara, who tried to tempt and frighten him just before his enlightenment. ECS Nepal also records an account by the cultural expert Satya Mohan Joshi. In it, a queen reborn as a priest's daughter turns her dead husband's buffalo horns into a shrine pinnacle and a vessel, and blows the horn to reach him. This is offered as the reason horns are blown to reach the dead.",
+  "culturalSignificance": "Mataya traces the sacred Buddhist geography of Patan, visiting its courtyards and chaityas. Scholars describe it as a ritual that purifies the city.",
+  "religiousSignificance": "It honours the Buddha's enlightenment and earns merit for relatives who died in the past year. Mourners leave notes with the names and photos of the dead on chaityas.",
+  "socialSignificance": "Families who lost someone that year are expected to take part. Neighbours along the route help walkers with water, rice and first aid. It is often described as Patan's counterpart to Gai Jatra.",
+  "traditions": [
+    "Walking the full shrine circuit of Patan in one day",
+    "Lamp offerings at each chaitya",
+    "Mourners walking for relatives who died that year",
+    "Costumed participants as Mara's army and as gods",
+    "Neku (buffalo horn) music"
+  ],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Four Ashoka stupas of Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar Buddhists of Patan",
+    "Vajracharya priests",
+    "Ten rotating organising quarters of Patan",
+    "Maharjan participants (in traditional dress, per ECS Nepal)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Thecho (Godawari)",
+      "note": "A Mataya with satirical performances is also held in Thecho, on the day after Gai Jatra, according to Ekantipur."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Kathmandu does not hold Mataya; its Gai Jatra procession is larger than Patan's, according to Wikipedia."
+    }
+  ],
+  "practices": [
+    "Walking barefoot and fasting",
+    "Leaving lamps, rice, grains, vermilion, incense and coins at each shrine",
+    "Volunteers marking the route through the lanes with vermilion and rice beforehand",
+    "Nava bajan musicians playing on the nights before"
+  ],
+  "process": [
+    {
+      "step": "Marking the route",
+      "detail": "On several nights beforehand, a group walks the route and marks shrines and courtyards with vermilion, husked rice and coins so walkers will not get lost."
+    },
+    {
+      "step": "Dawn start",
+      "detail": "The procession leaves from the organising locality at dawn, led by horn players, drummers and a Vajracharya priest."
+    },
+    {
+      "step": "Shrine offerings",
+      "detail": "At each chaitya walkers leave lamps and offerings, and the priest invites the Buddha to be present."
+    },
+    {
+      "step": "Return after dark",
+      "detail": "Having circled the old city and the four Ashoka stupas, walkers return to the start late at night."
+    }
+  ],
+  "symbolism": [
+    "Lamps stand for the Buddha's enlightenment",
+    "Costumed Maras stand for the temptations the Buddha overcame"
+  ],
+  "events": [
+    "Gunla month",
+    "Day after Gai Jatra"
+  ],
+  "facts": [
+    "ECS Nepal reports about 1,400 shrines on the route.",
+    "Ten localities of Patan take turns organising Mataya.",
+    "Buffalo-horn trumpets called neku lead the procession."
+  ],
+  "audiences": {
+    "child": "On Mataya day, people in Patan walk all day long, visiting hundreds of little Buddhist shrines and lighting a lamp at each one. They remember family members who have died.",
+    "tourist": "Held in Patan the day after Gai Jatra (around August). The procession starts at dawn and winds through narrow lanes and courtyards all day. Join quietly along the edges, dress modestly, and expect large crowds.",
+    "advanced": "ISTB fieldwork (University of Vienna, 2008) records priestly invitations of the Buddha at each chaitya, Mara impersonators, and topical disguises. ECS Nepal recounts Mark Johnson's description of the festival as purifying the city."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "gunla",
+      "relation": "held during"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "held the day after"
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "relation": "route passes"
+    },
+    {
+      "id": "chaitya",
+      "relation": "offerings made at"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "led by"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "expression of"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "unique to"
+    }
+  ],
+  "sources": [
+    "src-fest-015",
+    "src-fest-016",
+    "src-fest-017",
+    "src-fest-012"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#f5c542",
+      "#e8e2d0",
+      "#7a1f1f",
+      "#3b3b3b"
+    ],
+    "features": [
+      "Walkers carrying oil lamps and candles",
+      "Small stone chaityas in courtyards",
+      "Buffalo-horn trumpets leading the line",
+      "Costumed figures of Mara's army"
+    ],
+    "caption": "Artistic reconstruction of the Mataya lamp procession in Patan"
+  },
+  "story": {
+    "title": "A day of a thousand lamps",
+    "scenes": [
+      {
+        "heading": "The holy month",
+        "narration": "In Gunla, the holiest Buddhist month for the Newars, the day after Gai Jatra is special in Patan. It is the day of Mataya, the procession of lights.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "Before dawn",
+        "narration": "Volunteers have already walked the lanes on earlier nights, marking each shrine with vermilion and rice. At dawn, horn players and drummers lead the walkers out.",
+        "visual": "musicians"
+      },
+      {
+        "heading": "Lamp after lamp",
+        "narration": "All day, people go from courtyard to courtyard and leave lamps, rice and coins at each small chaitya. Many walk barefoot and fast. A priest invites the Buddha to be present at every stop.",
+        "visual": "lamp"
+      },
+      {
+        "heading": "Remembering the dead",
+        "narration": "Families who lost someone this year walk for them, and some leave notes with names and photos on the shrines. People dressed as Mara's army recall the Buddha overcoming temptation.",
+        "visual": "stupa"
+      },
+      {
+        "heading": "Home after dark",
+        "narration": "After circling the old city and its four Ashoka stupas, the walkers return late at night, tired, their offerings left at about 1,400 shrines along the way.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"mata\" mean in Mataya?",
+      "options": [
+        "Mother",
+        "Light",
+        "Horn",
+        "Rain"
+      ],
+      "answer": 1,
+      "explain": "Mata means light or lamp, and ya means procession."
+    },
+    {
+      "q": "When is Mataya held?",
+      "options": [
+        "On Nepal Sambat New Year",
+        "The day after Gai Jatra",
+        "On Buddha Jayanti",
+        "During Dashain"
+      ],
+      "answer": 1,
+      "explain": "Mataya falls the day after Gai Jatra in Gunla."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

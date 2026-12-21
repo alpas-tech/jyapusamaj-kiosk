@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-shiva-3",
+ "hash": "8e08f21f05b9",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7826,
+ "text": "On the eve of the full moon of Janai Purnima, a golden linga is carried out and placed on a pedestal in the middle of the pond.",
+ "seconds": 7.725,
+ "charsPerSec": 16.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

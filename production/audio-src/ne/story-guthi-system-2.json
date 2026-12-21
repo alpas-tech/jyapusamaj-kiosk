@@ -1,0 +1,17 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "a568e38e9e8c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7903,
+ "text": "गुठीको जग्गाबाट आउने धान र कुतले मन्दिरको मर्मत, ढुङ्गेधारा, पाटीपौवा, भोज र चाडपर्वको खर्च धान्थ्यो। हरेक गुठीको नेतृत्व त्यसका सबैभन्दा जेठा सदस्यले गर्थे, जसलाई थकाली भनिन्छ।",
+ "seconds": 15.04,
+ "charsPerSec": 11.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

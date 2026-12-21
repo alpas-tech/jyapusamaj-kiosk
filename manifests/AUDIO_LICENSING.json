@@ -1,0 +1,129 @@
+{
+  "_note": "Every non-speech sound in the kiosk. Synthetic beds are original works. Recorded music/soundscapes are used only with a compatible licence and only in their own cultural context (never sacred/ceremonial music as generic background).",
+  "beds": [
+    {
+      "id": "bed-warm",
+      "mood": "warm",
+      "file": "media/beds/warm.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "original-synthetic-ambient",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)"
+    },
+    {
+      "id": "bed-dawn",
+      "mood": "dawn",
+      "file": "media/beds/dawn.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "original-synthetic-ambient",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)"
+    },
+    {
+      "id": "bed-legend",
+      "mood": "legend",
+      "file": "media/beds/legend.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "original-synthetic-ambient",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)"
+    },
+    {
+      "id": "bed-workshop",
+      "mood": "workshop",
+      "file": "media/beds/workshop.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "original-synthetic-ambient",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)"
+    }
+  ],
+  "licensedRecordings": [
+    {
+      "id": "rec-patan-thunderstorm-2014",
+      "entityIds": [
+        "lalitpur-city"
+      ],
+      "title": "Patan at the start of a thunderstorm",
+      "description": "Recorded from an open window in Patan: the first thunder of a storm, an aeroplane passing overhead and dogs barking.",
+      "kind": "field-recording",
+      "authenticity": "authentic-field-recording",
+      "place": "Patan (Lalitpur), Kathmandu Valley",
+      "recorded": "2014-03-22",
+      "recordist": "remyg1 (radio aporee ::: maps contributor)",
+      "equipment": "Zoom H1, 128 kb/s MP3 (as uploaded)",
+      "source": "Internet Archive — radio aporee ::: maps collection",
+      "sourceUrl": "https://archive.org/details/aporee_22200_25772",
+      "originalUrl": "https://archive.org/download/aporee_22200_25772/AirplaneandstorminPatan.MP3",
+      "aporeeUrl": "https://aporee.org/maps/?loc=22200",
+      "licence": "Public Domain Mark 1.0 (as published by the recordist on radio aporee ::: maps)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "permissions": {
+        "commercial": true,
+        "modification": true,
+        "redistribution": true,
+        "attributionRequired": false
+      },
+      "attribution": "“Patan, Kathmandu, Nepal – Beginning of a thunderstorm in Kathmandu” by remyg1, radio aporee ::: maps, via Internet Archive (Public Domain Mark).",
+      "downloaded": "2026-12-21",
+      "originalFile": "production/audio-src/recordings/aporee-22200-25772.mp3",
+      "originalSha256": "33afbe5addd6556b5c62d8a5066de315e2b9356066a10619ee24f1ce6ed659fa",
+      "consent": "Public environmental sound; no identifiable speech or persons.",
+      "culturalContext": "Everyday urban soundscape; no sacred or ceremonial content.",
+      "curatedBy": "research agent (directive 3 audio survey)",
+      "curationNote": "Licence is the recordist's own designation on radio aporee; the uploader account is radio@aporee.org (the project's official Internet Archive account). Recorded in March, so this is a pre-monsoon storm — not presented as monsoon or as agricultural sound.",
+      "file": "media/recordings/rec-patan-thunderstorm-2014.m4a",
+      "duration": 110.52,
+      "processing": {
+        "gainDb": 16.06,
+        "limiterCeilingDbTP": -1.5,
+        "inputLUFS": -44.06,
+        "inputTP": -10.51,
+        "outputLUFS": -28.27,
+        "outputTP": -1.38,
+        "measured": "delivered-file",
+        "codec": "AAC-LC 160 kb/s 48 kHz"
+      },
+      "modifications": [
+        "static gain 16.06 dB",
+        "true-peak limiter at −1.5 dBTP",
+        "resampled to 48 kHz",
+        "AAC re-encode"
+      ]
+    }
+  ],
+  "categoryMap": {
+    "festivals": "dawn",
+    "dances": "dawn",
+    "music": "dawn",
+    "food": "warm",
+    "clothing": "warm",
+    "jyapu-community": "warm",
+    "community-institutions": "warm",
+    "folklore": "legend",
+    "history": "legend",
+    "spirituality": "legend",
+    "rituals": "legend",
+    "heritage-sites": "legend",
+    "cultural-preservation": "legend",
+    "craftsmanship": "workshop",
+    "architecture": "workshop",
+    "arts": "workshop",
+    "agriculture": "workshop",
+    "language": "warm",
+    "scripts": "warm",
+    "instruments": "dawn"
+  }
+}

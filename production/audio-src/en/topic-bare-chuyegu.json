@@ -1,0 +1,18 @@
+{
+ "id": "topic-bare-chuyegu",
+ "hash": "0cebd4798201",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7480,
+ "text": "Bare Chuyegu. Bare chuyegu is the initiation in which Shakya and Vajracharya boys become monks of their father’s monastery for about four days, with shaved heads, robes, begging bowls and staffs, before returning to lay life. Recreates the memory of celibate monasticism within a married householder clergy; it is central to Shakya and Vajracharya identity.",
+ "seconds": 23.95,
+ "charsPerSec": 14.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

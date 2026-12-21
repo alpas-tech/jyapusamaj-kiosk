@@ -1,0 +1,955 @@
+{
+  "method": "Word timings from forced alignment of the actual narration audio (torchaudio MMS_FA; uroman for Devanagari). No estimated timings.",
+  "stats": {
+    "new": {
+      "aligned": 156,
+      "notYetAligned": 0
+    },
+    "ne": {
+      "aligned": 133,
+      "notYetAligned": 3
+    },
+    "en": {
+      "aligned": 563,
+      "notYetAligned": 0
+    }
+  },
+  "lowConfidence": [
+    {
+      "lang": "new",
+      "id": "term-00a60282c6ab",
+      "meanScore": 0.217,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-016652e180d0",
+      "meanScore": 0.5,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-02a66cef8412",
+      "meanScore": 0.515,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-06e2485a75bc",
+      "meanScore": 0.137,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-07b350e262ef",
+      "meanScore": 0.461,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-0b2c0651b172",
+      "meanScore": 0.291,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-0c347c78963a",
+      "meanScore": 0.283,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-0dd2aae02671",
+      "meanScore": 0.156,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-11c2e2fa4290",
+      "meanScore": 0.286,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-1455f6a182ec",
+      "meanScore": 0.191,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-21bfade65231",
+      "meanScore": 0.599,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-2667fbfcfc3a",
+      "meanScore": 0.122,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-26c125c8dafa",
+      "meanScore": 0.271,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-2f100dae528d",
+      "meanScore": 0.417,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-3621ae035998",
+      "meanScore": 0.174,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-3e41ff413d83",
+      "meanScore": 0.303,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-45bf4e953979",
+      "meanScore": 0.519,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-49715b4bad6e",
+      "meanScore": 0.177,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-4c3a3acfc976",
+      "meanScore": 0.202,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-4e407faf3456",
+      "meanScore": 0.111,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-50179e9e7c07",
+      "meanScore": 0.268,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-51eee1fdcb59",
+      "meanScore": 0.434,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-583478eff1ce",
+      "meanScore": 0.476,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-5c297f77306d",
+      "meanScore": 0.532,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-5fe1cc5345be",
+      "meanScore": 0.202,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-614245a79355",
+      "meanScore": 0.481,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-677213f646b1",
+      "meanScore": 0.496,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-6a99523e38dd",
+      "meanScore": 0.492,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-6f1dafb1cb66",
+      "meanScore": 0.41,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-7982d6650a7e",
+      "meanScore": 0.518,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-7f3faf26c2e6",
+      "meanScore": 0.595,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-7fe9ffc342e3",
+      "meanScore": 0.52,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-8221abadd539",
+      "meanScore": 0.328,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-82cf12eb54f2",
+      "meanScore": 0.497,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-8535c0c2f72c",
+      "meanScore": 0.313,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-8a75cec71198",
+      "meanScore": 0.526,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-8e1a8a5ba2dd",
+      "meanScore": 0.57,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-8f62c0464896",
+      "meanScore": 0.58,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-9300c1f897c6",
+      "meanScore": 0.174,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-95a16423db9f",
+      "meanScore": 0.47,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-95a68e6e78ef",
+      "meanScore": 0.301,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-9b48ec91d811",
+      "meanScore": 0.446,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-9ba006214409",
+      "meanScore": 0.17,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-9d5bce026130",
+      "meanScore": 0.34,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-9ed0acf97f40",
+      "meanScore": 0.374,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-a0c3d008bc1f",
+      "meanScore": 0.507,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-a1f8c64d388b",
+      "meanScore": 0.478,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-a50052955114",
+      "meanScore": 0.414,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-a6699cf8fea6",
+      "meanScore": 0.508,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-a7d95e4d7e00",
+      "meanScore": 0.421,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-a88c97090ced",
+      "meanScore": 0.3,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-ab84e943e7b0",
+      "meanScore": 0.376,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-ad85abcf1100",
+      "meanScore": 0.401,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-adc6414d2dfb",
+      "meanScore": 0.271,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-b00c2e8ab800",
+      "meanScore": 0.57,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-b05bfbdb9418",
+      "meanScore": 0.492,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-b44cf0949d51",
+      "meanScore": 0.347,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-b6935adc0462",
+      "meanScore": 0.412,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-ba255a11efcd",
+      "meanScore": 0.238,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-bd909dde40f1",
+      "meanScore": 0.55,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-bf56d89fc447",
+      "meanScore": 0.344,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-c174449ea050",
+      "meanScore": 0.538,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-c175779939fb",
+      "meanScore": 0.496,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-c3395c59e9fb",
+      "meanScore": 0.434,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-d001f77d415b",
+      "meanScore": 0.5,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-d72201579fed",
+      "meanScore": 0.376,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-d9a6c18fecf6",
+      "meanScore": 0.474,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-da341d1506fb",
+      "meanScore": 0.164,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-db6f37600d20",
+      "meanScore": 0.454,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-de4e26970eba",
+      "meanScore": 0.385,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-f2516e4990ba",
+      "meanScore": 0.256,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-f46ad64e7ea0",
+      "meanScore": 0.195,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-f52f1f72d932",
+      "meanScore": 0.023,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-f79db957bd48",
+      "meanScore": 0.167,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-f8112aae0b30",
+      "meanScore": 0.58,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-fbfc8800ee4f",
+      "meanScore": 0.542,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-fc034b14481d",
+      "meanScore": 0.17,
+      "weakWords": 1
+    },
+    {
+      "lang": "new",
+      "id": "term-fd893bb10f7e",
+      "meanScore": 0.341,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "term-ff632dcca48b",
+      "meanScore": 0.575,
+      "weakWords": 0
+    },
+    {
+      "lang": "new",
+      "id": "topic-bisket-jatra",
+      "meanScore": 0.699,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "story-araniko-1",
+      "meanScore": 0.554,
+      "weakWords": 12
+    },
+    {
+      "lang": "ne",
+      "id": "story-araniko-4",
+      "meanScore": 0.526,
+      "weakWords": 14
+    },
+    {
+      "lang": "ne",
+      "id": "story-newar-mask-making-1",
+      "meanScore": 0.804,
+      "weakWords": 4
+    },
+    {
+      "lang": "ne",
+      "id": "topic-2015-earthquake-and-recovery",
+      "meanScore": 0.294,
+      "weakWords": 34
+    },
+    {
+      "lang": "ne",
+      "id": "topic-araniko",
+      "meanScore": 0.782,
+      "weakWords": 9
+    },
+    {
+      "lang": "ne",
+      "id": "topic-bahal-courtyard",
+      "meanScore": 0.322,
+      "weakWords": 29
+    },
+    {
+      "lang": "ne",
+      "id": "topic-bara-wo",
+      "meanScore": 0.509,
+      "weakWords": 22
+    },
+    {
+      "lang": "ne",
+      "id": "topic-bhadgaule-topi",
+      "meanScore": 0.282,
+      "weakWords": 25
+    },
+    {
+      "lang": "ne",
+      "id": "topic-bisket-jatra",
+      "meanScore": 0.662,
+      "weakWords": 9
+    },
+    {
+      "lang": "ne",
+      "id": "topic-buddha-jayanti",
+      "meanScore": 0.65,
+      "weakWords": 8
+    },
+    {
+      "lang": "ne",
+      "id": "topic-chaitya",
+      "meanScore": 0.274,
+      "weakWords": 35
+    },
+    {
+      "lang": "ne",
+      "id": "topic-charya-nritya",
+      "meanScore": 0.61,
+      "weakWords": 11
+    },
+    {
+      "lang": "ne",
+      "id": "topic-devi-pyakhan",
+      "meanScore": 0.307,
+      "weakWords": 20
+    },
+    {
+      "lang": "ne",
+      "id": "topic-dyo-pyakhan-bode",
+      "meanScore": 0.543,
+      "weakWords": 13
+    },
+    {
+      "lang": "ne",
+      "id": "topic-gai-jatra-saparu",
+      "meanScore": 0.656,
+      "weakWords": 8
+    },
+    {
+      "lang": "ne",
+      "id": "topic-golden-temple-hiranya-varna-mahavihar",
+      "meanScore": 0.413,
+      "weakWords": 29
+    },
+    {
+      "lang": "ne",
+      "id": "topic-gunla",
+      "meanScore": 0.601,
+      "weakWords": 12
+    },
+    {
+      "lang": "ne",
+      "id": "topic-gurumapa-legend",
+      "meanScore": 0.459,
+      "weakWords": 17
+    },
+    {
+      "lang": "ne",
+      "id": "topic-guthi-bill-2019",
+      "meanScore": 0.366,
+      "weakWords": 37
+    },
+    {
+      "lang": "ne",
+      "id": "topic-guthi-system",
+      "meanScore": 0.38,
+      "weakWords": 24
+    },
+    {
+      "lang": "ne",
+      "id": "topic-haku-patasi",
+      "meanScore": 0.543,
+      "weakWords": 16
+    },
+    {
+      "lang": "ne",
+      "id": "topic-halchowk-bhairab-dance",
+      "meanScore": 0.523,
+      "weakWords": 17
+    },
+    {
+      "lang": "ne",
+      "id": "topic-hiti-water-system",
+      "meanScore": 0.38,
+      "weakWords": 26
+    },
+    {
+      "lang": "ne",
+      "id": "topic-holi-in-newar-tradition",
+      "meanScore": 0.431,
+      "weakWords": 19
+    },
+    {
+      "lang": "ne",
+      "id": "topic-ihi-attire",
+      "meanScore": 0.52,
+      "weakWords": 15
+    },
+    {
+      "lang": "ne",
+      "id": "topic-janku-attire",
+      "meanScore": 0.4,
+      "weakWords": 24
+    },
+    {
+      "lang": "ne",
+      "id": "topic-jyapu-agriculture",
+      "meanScore": 0.374,
+      "weakWords": 22
+    },
+    {
+      "lang": "ne",
+      "id": "topic-jyapu-attire-female",
+      "meanScore": 0.44,
+      "weakWords": 17
+    },
+    {
+      "lang": "ne",
+      "id": "topic-jyapu-attire-male",
+      "meanScore": 0.328,
+      "weakWords": 24
+    },
+    {
+      "lang": "ne",
+      "id": "topic-jyapu-identity-movement",
+      "meanScore": 0.613,
+      "weakWords": 14
+    },
+    {
+      "lang": "ne",
+      "id": "topic-jyapu-museum-lalitpur",
+      "meanScore": 0.346,
+      "weakWords": 22
+    },
+    {
+      "lang": "ne",
+      "id": "topic-jyapu-samaj-lalitpur",
+      "meanScore": 0.273,
+      "weakWords": 37
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kachila",
+      "meanScore": 0.491,
+      "weakWords": 14
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kartik-nach",
+      "meanScore": 0.277,
+      "weakWords": 27
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kathmandu-valley",
+      "meanScore": 0.437,
+      "weakWords": 14
+    },
+    {
+      "lang": "ne",
+      "id": "topic-khokana",
+      "meanScore": 0.59,
+      "weakWords": 17
+    },
+    {
+      "lang": "ne",
+      "id": "topic-krishna-mandir",
+      "meanScore": 0.349,
+      "weakWords": 27
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kuber-singh",
+      "meanScore": 0.299,
+      "weakWords": 32
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kumari-attire",
+      "meanScore": 0.472,
+      "weakWords": 17
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kumbheshwar-janai-purnima-mela",
+      "meanScore": 0.355,
+      "weakWords": 19
+    },
+    {
+      "lang": "ne",
+      "id": "topic-kumha-pyakhan",
+      "meanScore": 0.401,
+      "weakWords": 22
+    },
+    {
+      "lang": "ne",
+      "id": "topic-lakhamari",
+      "meanScore": 0.538,
+      "weakWords": 12
+    },
+    {
+      "lang": "ne",
+      "id": "topic-lakhe-dance",
+      "meanScore": 0.615,
+      "weakWords": 9
+    },
+    {
+      "lang": "ne",
+      "id": "topic-lost-wax-metal-casting",
+      "meanScore": 0.477,
+      "weakWords": 18
+    },
+    {
+      "lang": "ne",
+      "id": "topic-mahabouddha-temple",
+      "meanScore": 0.514,
+      "weakWords": 11
+    },
+    {
+      "lang": "ne",
+      "id": "topic-mataya",
+      "meanScore": 0.744,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "topic-mohani-dashain",
+      "meanScore": 0.632,
+      "weakWords": 12
+    },
+    {
+      "lang": "ne",
+      "id": "topic-nag-panchami",
+      "meanScore": 0.307,
+      "weakWords": 22
+    },
+    {
+      "lang": "ne",
+      "id": "topic-navadurga-dance",
+      "meanScore": 0.403,
+      "weakWords": 20
+    },
+    {
+      "lang": "ne",
+      "id": "topic-nepal-bhasa-revival",
+      "meanScore": 0.348,
+      "weakWords": 25
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-buffalo-dishes",
+      "meanScore": 0.379,
+      "weakWords": 30
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-handloom-weaving",
+      "meanScore": 0.66,
+      "weakWords": 9
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-heritage-preservation",
+      "meanScore": 0.23,
+      "weakWords": 37
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-jewellery",
+      "meanScore": 0.668,
+      "weakWords": 12
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-mask-making",
+      "meanScore": 0.392,
+      "weakWords": 26
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-pottery",
+      "meanScore": 0.438,
+      "weakWords": 25
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-seasonal-folk-songs",
+      "meanScore": 0.688,
+      "weakWords": 7
+    },
+    {
+      "lang": "ne",
+      "id": "topic-newar-wood-carving",
+      "meanScore": 0.264,
+      "weakWords": 33
+    },
+    {
+      "lang": "ne",
+      "id": "topic-pahan-charhe",
+      "meanScore": 0.706,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "topic-pancha-dan",
+      "meanScore": 0.716,
+      "weakWords": 8
+    },
+    {
+      "lang": "ne",
+      "id": "topic-patan-durbar-square",
+      "meanScore": 0.35,
+      "weakWords": 26
+    },
+    {
+      "lang": "ne",
+      "id": "topic-patan-rajkulo",
+      "meanScore": 0.272,
+      "weakWords": 30
+    },
+    {
+      "lang": "ne",
+      "id": "topic-paubha-painting",
+      "meanScore": 0.68,
+      "weakWords": 13
+    },
+    {
+      "lang": "ne",
+      "id": "topic-paun-kwa",
+      "meanScore": 0.739,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "topic-pulukisi",
+      "meanScore": 0.369,
+      "weakWords": 15
+    },
+    {
+      "lang": "ne",
+      "id": "topic-rato-machhindranath-jatra",
+      "meanScore": 0.697,
+      "weakWords": 6
+    },
+    {
+      "lang": "ne",
+      "id": "topic-repousse-metalwork",
+      "meanScore": 0.394,
+      "weakWords": 23
+    },
+    {
+      "lang": "ne",
+      "id": "topic-rice-cultivation",
+      "meanScore": 0.551,
+      "weakWords": 15
+    },
+    {
+      "lang": "ne",
+      "id": "topic-rice-planting-rituals",
+      "meanScore": 0.406,
+      "weakWords": 27
+    },
+    {
+      "lang": "ne",
+      "id": "topic-ropain-transplanting",
+      "meanScore": 0.589,
+      "weakWords": 13
+    },
+    {
+      "lang": "ne",
+      "id": "topic-sapu-mhicha",
+      "meanScore": 0.43,
+      "weakWords": 15
+    },
+    {
+      "lang": "ne",
+      "id": "topic-stone-carving",
+      "meanScore": 0.441,
+      "weakWords": 24
+    },
+    {
+      "lang": "ne",
+      "id": "topic-sundari-chowk",
+      "meanScore": 0.571,
+      "weakWords": 15
+    },
+    {
+      "lang": "ne",
+      "id": "topic-takha",
+      "meanScore": 0.378,
+      "weakWords": 26
+    },
+    {
+      "lang": "ne",
+      "id": "topic-tayo-necklace",
+      "meanScore": 0.662,
+      "weakWords": 10
+    },
+    {
+      "lang": "ne",
+      "id": "topic-tiki-jhya-window",
+      "meanScore": 0.432,
+      "weakWords": 22
+    }
+  ]
+}

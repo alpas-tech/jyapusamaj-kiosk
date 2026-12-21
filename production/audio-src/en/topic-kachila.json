@@ -1,0 +1,18 @@
+{
+ "id": "topic-kachila",
+ "hash": "562c68731424",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7277,
+ "text": "Kachila. Kachila is a Newar delicacy of raw minced buffalo meat marinated with spices, garlic and fenugreek-infused hot mustard oil. It is eaten with beaten rice or as a topping for wo, bara and chatamari. Described as a special meat delicacy of the Newars, and discussed in Per Löwdin's study of Newar food and ritual.",
+ "seconds": 22.675,
+ "charsPerSec": 14.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "story-bisket-jatra",
+  "entityId": "bisket-jatra",
+  "title": "The tug-of-war of Bhaktapur",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#8b0000",
+    "#6d4c41",
+    "#f4d03f",
+    "#2e7d32"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A princess and two serpents",
+      "narration": "A folk story tells of a princess whose bridegrooms kept dying, killed by two serpents. With the goddess Bhadrakali's help, a brave young man defeated them and founded the festival.",
+      "spoken": "A folk story tells of a princess whose bridegrooms kept dying, killed by two serpents. With the goddess Bhadrakali's help, a brave young man defeated them and founded the festival.",
+      "visual": "storyteller",
+      "audioId": "story-bisket-jatra-1",
+      "hash": "8dfe97360db8"
+    },
+    {
+      "n": 2,
+      "heading": "The chariot of Bhairav",
+      "narration": "Around the Nepali New Year in April, a pagoda-style chariot carrying Bhairavnath is brought out in Bhaktapur.",
+      "spoken": "Around the Nepali New Year in April, a pagoda-style chariot carrying Bhairavnath is brought out in Bhaktapur.",
+      "visual": "chariot",
+      "audioId": "story-bisket-jatra-2",
+      "hash": "c061adfd9f2b"
+    },
+    {
+      "n": 3,
+      "heading": "Upper town against lower town",
+      "narration": "People of the upper and lower halves of the town pull the chariot's ropes in opposite directions. The winners take it to their side.",
+      "spoken": "People of the upper and lower halves of the town pull the chariot's ropes in opposite directions. The winners take it to their side.",
+      "visual": "procession",
+      "audioId": "story-bisket-jatra-3",
+      "hash": "216c53ebb767"
+    },
+    {
+      "n": 4,
+      "heading": "The falling pole",
+      "narration": "A pole about 25 metres tall is raised, and on the eve of the New Year it is pulled down, marking the turn of the year.",
+      "spoken": "A pole about 25 metres tall is raised, and on the eve of the New Year it is pulled down, marking the turn of the year.",
+      "visual": "community-gathering",
+      "audioId": "story-bisket-jatra-4",
+      "hash": "76ac0787b07d"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-nag-bahal",
+ "hash": "bee8770ead37",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7342,
+ "text": "Nag Bahal. Nag Bahal is a large open courtyard in the heart of Patan, once a Buddhist monastery. It has Licchavi-era sculptures and an ancient stone water spout, and it is the venue of the five-yearly Samyak Mahadan festival. Its residents are one of Patan's two traditional Buddhist metal-casting communities. It is one of Patan's great Buddhist open spaces and the stage for Samyak Mahadan, which has been held there regularly for more than 200 years.",
+ "seconds": 28.75,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

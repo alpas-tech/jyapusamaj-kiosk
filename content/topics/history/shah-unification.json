@@ -1,0 +1,76 @@
+{
+  "id": "shah-unification",
+  "category": "history",
+  "subcategory": "historical-events",
+  "title": { "en": "The Gorkha Conquest of the Kathmandu Valley (1768–1769)", "ne": null, "new": null },
+  "altNames": ["Shah unification", "Unification of Nepal", "Gorkha conquest", "Battle of Lalitpur"],
+  "nepalBhasa": [],
+  "summary": "In 1768–69 Prithvi Narayan Shah of Gorkha conquered the three Malla kingdoms of the Kathmandu Valley: Kathmandu in September 1768, Lalitpur (Patan) later in 1768, and Bhaktapur in 1769. The conquest ended Newar royal rule and made Kathmandu the capital of a unified Nepal.",
+  "description": "Prithvi Narayan Shah, king of the small hill state of Gorkha, spent decades trying to take the rich Kathmandu Valley. On the night of 26 September 1768 his forces entered Kathmandu; its king, Jaya Prakash Malla, fled to Patan after finding that his nobles had betrayed him. Lalitpur fell in the months that followed, still in 1768. Accounts of how Patan was taken differ: the Lalitpur city article on Wikipedia describes the annexation as largely peaceful, while the Battle of Lalitpur article describes a siege, negotiations with Patan's nobles (the Pradhans), who were promised they could keep their property, and a surrender. According to that account the Pradhans were later invited to a meeting at the Teku riverbank and killed, and the city was plundered. The Malla kings of Kathmandu and Lalitpur took refuge in Bhaktapur, which fell in 1769, ending the Malla dynasty. The Shah dynasty that followed ruled Nepal until 2008.",
+  "history": "After the conquest Nepal Bhasa lost its place as the language of the state and Nepal Sambat ceased to be the official calendar. Newars lost much of their political and social standing, and Patan lost its autonomy and declined economically.",
+  "culturalSignificance": "The conquest marks the end of the Malla era of Newar royal patronage, though Newar festivals, guthis and crafts continued under the new state.",
+  "religiousSignificance": null,
+  "socialSignificance": "Under later Shah and Rana rule, the 1854 legal code (Muluki Ain) classed Newars together in a single caste category, and Newars were not admitted to the army until 1951.",
+  "traditions": [],
+  "geography": ["Kathmandu", "Lalitpur (Patan)", "Bhaktapur", "Teku", "Gorkha"],
+  "period": "1768–1769 CE",
+  "communities": ["Newar", "Gorkhali"],
+  "regionalVariations": [
+    { "place": "Lalitpur", "note": "Sources disagree on whether Patan's annexation was peaceful or followed a siege and the execution of its nobles." },
+    { "place": "Bhaktapur", "note": "Most sources date the fall of Bhaktapur to November 1769 (Wikipedia gives 25 November 1769); one Wikipedia article gives a battle date of 14 April 1769." }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": ["Capture of Kathmandu, 26 September 1768", "Annexation of Lalitpur, 1768", "Fall of Bhaktapur, November 1769"],
+  "facts": [
+    "Prithvi Narayan Shah's forces entered Kathmandu on the night of 26 September 1768.",
+    "Lalitpur was annexed by Gorkha in 1768.",
+    "The fall of Bhaktapur in 1769 ended the Malla dynasty.",
+    "The Shah dynasty ruled Nepal until 2008."
+  ],
+  "audiences": {
+    "child": "About 250 years ago, a king from the hills called Prithvi Narayan Shah took over Kathmandu, Patan and Bhaktapur. After that, the valley became part of one big country, Nepal.",
+    "tourist": "The conquest explains why Patan Durbar Square is a former royal palace without a king: the last Malla rulers lost their thrones in 1768–69.",
+    "advanced": "Narratives of the conquest remain contested between nationalist 'unification' framings and Newar perspectives emphasising loss of sovereignty, language and status. Wikipedia's account of the Pradhans' execution is partly unsourced."
+  },
+  "timeline": [
+    { "date": "26 September 1768", "sortYear": 1768.73, "label": "Gorkha forces enter Kathmandu; Jaya Prakash Malla flees to Patan", "sources": ["src-hist-041"] },
+    { "date": "1768 CE", "sortYear": 1768.8, "label": "Lalitpur (Patan) annexed by Prithvi Narayan Shah", "sources": ["src-hist-002", "src-hist-024", "src-hist-026"] },
+    { "date": "November 1769", "sortYear": 1769.9, "label": "Bhaktapur falls; end of the Malla dynasty", "sources": ["src-hist-022", "src-hist-026"] }
+  ],
+  "related": [
+    { "id": "malla-period", "relation": "ended" },
+    { "id": "history-of-lalitpur", "relation": "ended the kingdom in" },
+    { "id": "kathmandu-valley", "relation": "conquered" },
+    { "id": "nepal-sambat-era", "relation": "ended official use of" },
+    { "id": "newar-caste-structure", "relation": "changed status within" },
+    { "id": "nepal-bhasa", "relation": "displaced as state language" }
+  ],
+  "sources": ["src-hist-002", "src-hist-022", "src-hist-024", "src-hist-026", "src-hist-041", "src-hist-001", "src-hist-034"],
+  "confidence": "medium",
+  "verification": "conflicting-sources",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "map",
+    "palette": ["#5a3a22", "#8b2e16", "#3e6b48", "#efe3c8"],
+    "features": ["Valley map with Kathmandu, Patan and Bhaktapur", "Arrows of advance from Gorkha in the west", "Dates 1768 and 1769 marked at each city"],
+    "caption": "Artistic map reconstruction of the Gorkha conquest"
+  },
+  "story": {
+    "title": "The fall of the three kingdoms",
+    "scenes": [
+      { "heading": "A king from the hills", "narration": "Prithvi Narayan Shah, king of the hill state of Gorkha, spent many years trying to win the rich cities of the Kathmandu Valley.", "visual": "mountain-valley" },
+      { "heading": "Kathmandu falls", "narration": "On the night of 26 September 1768 his forces entered Kathmandu. King Jaya Prakash Malla, betrayed by his nobles, fled to Patan.", "visual": "palace" },
+      { "heading": "Patan surrenders", "narration": "Later in 1768 Patan was annexed. Accounts differ: some describe a peaceful takeover, others a siege and a deal with Patan's nobles, who were later killed.", "visual": "map" },
+      { "heading": "The last stronghold", "narration": "The Malla kings gathered in Bhaktapur, but it fell in 1769. The Malla age was over, and Kathmandu became the capital of a new, unified Nepal.", "visual": "timeline" }
+    ]
+  },
+  "quiz": [
+    { "q": "Who conquered the Kathmandu Valley in 1768–69?", "options": ["Prithvi Narayan Shah", "Jayasthiti Malla", "Manadeva", "Jang Bahadur Rana"], "answer": 0, "explain": "Prithvi Narayan Shah of Gorkha conquered the valley." },
+    { "q": "Which city was the last Malla stronghold?", "options": ["Kathmandu", "Patan", "Bhaktapur", "Kirtipur"], "answer": 2, "explain": "Bhaktapur fell last, in 1769." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,146 @@
+{
+  "id": "ghya-chaku",
+  "category": "food",
+  "subcategory": "festival sweet",
+  "title": {
+    "en": "Ghya Chaku (ghee and molasses)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Ghyo-chaku",
+    "Chaku",
+    "Ghya Chaku Sanhu"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "ghya / ghyo",
+      "meaning": "ghee (clarified butter)"
+    },
+    {
+      "term": null,
+      "romanized": "chaku",
+      "meaning": "jaggery taffy, cane molasses"
+    },
+    {
+      "term": null,
+      "romanized": "Ghya Chaku Sanhu",
+      "meaning": "the first day of Magh (Maghe Sankranti), when ghee and chaku are eaten"
+    }
+  ],
+  "summary": "Chaku is a glossy taffy made by boiling cane jaggery and pulling it hundreds of times. Eaten with ghee on Ghya Chaku Sanhu, the first day of Magh, it is believed to warm the body at the end of deep winter. Chaku also fills yomari.",
+  "description": "Chaku is made by boiling sugarcane jaggery until it caramelises, then pulling and stretching it hundreds of times until it becomes glossy, light and chewy. Tokha, north of Kathmandu, is known for making it. On the first day of the month of Magh (Maghe Sankranti), called Ghya Chaku Sanhu by Newars, families eat ghee and chaku, often with beaten rice, along with yams, sweet potatoes, spinach and sesame-molasses balls. The day marks the end of the most severe winter, and the rich, sweet food is believed to warm the body. Chaku is also the classic filling of yomari and is combined with sesame in sweets such as chakusala.",
+  "history": null,
+  "culturalSignificance": "Chaku is described by the Kathmandu Post as central to Newar culture.",
+  "religiousSignificance": null,
+  "socialSignificance": "On the same day people rub mustard oil on their bodies in the sun (Joshi 2022).",
+  "traditions": [
+    "Ghee and chaku eaten on the first day of Magh",
+    "Chaku used as yomari filling",
+    "Sesame and chaku balls for birthdays and Maghe Sankranti"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Tokha"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Tokha",
+      "note": "Tokha, north of Kathmandu, is known for making chaku."
+    }
+  ],
+  "practices": [
+    "Pulling the taffy by hand",
+    "Eaten with ghee and beaten rice"
+  ],
+  "process": [
+    {
+      "step": "Boil",
+      "detail": "Sugarcane jaggery is boiled until it caramelises."
+    },
+    {
+      "step": "Pull",
+      "detail": "The hot mass is pulled and stretched hundreds of times."
+    },
+    {
+      "step": "Finish",
+      "detail": "It becomes glossy, light and chewy chaku."
+    },
+    {
+      "step": "Serve",
+      "detail": "On Ghya Chaku Sanhu it is eaten with ghee, often with beaten rice."
+    }
+  ],
+  "symbolism": [
+    "Warmth at the end of severe winter"
+  ],
+  "events": [],
+  "facts": [
+    "Chaku is pulled hundreds of times to make it glossy.",
+    "Newars call Maghe Sankranti \"Ghya Chaku Sanhu\".",
+    "Chaku is the classic filling of yomari."
+  ],
+  "audiences": {
+    "child": "Chaku is a sticky, shiny sweet made by stretching hot molasses again and again. On a cold winter festival day, people eat it with ghee to feel warm.",
+    "tourist": "Chaku is sold in Newar markets around mid-January (Maghe Sankranti); Tokha is famous for it.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "yomari",
+      "relation": "used as filling of"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "eaten with ghee and chaku"
+    }
+  ],
+  "sources": [
+    "src-food-003",
+    "src-food-017",
+    "src-food-033"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#6B3A1E",
+      "#A0622D",
+      "#F2D27A",
+      "#EFE4C8"
+    ],
+    "features": [
+      "glossy dark-brown taffy pieces",
+      "pale golden ghee in a small bowl",
+      "beaten rice on the side"
+    ],
+    "caption": "Ghee and chaku for Ghya Chaku Sanhu (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "On which day do Newars eat ghee and chaku?",
+      "options": [
+        "The first day of Magh (Ghya Chaku Sanhu)",
+        "Gunhu Punhi",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "Ghee and chaku are eaten on the first day of Magh, Maghe Sankranti."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

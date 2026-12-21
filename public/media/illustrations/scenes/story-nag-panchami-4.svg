@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="The serpents of the lake: A picture over the door (generated artistic reconstruction)">
+<title>The serpents of the lake: A picture over the door — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#0c1f0d" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#591212" opacity=".12"/>
+<ellipse cx="400" cy="400" rx="260" ry="100" fill="#2e7d32"/><ellipse cx="400" cy="392" rx="240" ry="86" fill="#348c38"/><path d="M380 280 L420 280 L412 390 L388 390Z" fill="#d4a536"/><path d="M400 230 Q420 260 400 280 Q380 260 400 230Z" fill="#f6a623"/><circle cx="250" cy="400" r="15" fill="#f39c12"/><circle cx="293" cy="420" r="15" fill="#e74c3c"/><circle cx="336" cy="400" r="15" fill="#f1c40f"/><circle cx="379" cy="420" r="15" fill="#f39c12"/><circle cx="422" cy="400" r="15" fill="#e74c3c"/><circle cx="465" cy="420" r="15" fill="#f1c40f"/><circle cx="508" cy="400" r="15" fill="#f39c12"/><circle cx="551" cy="420" r="15" fill="#e74c3c"/><ellipse cx="300" cy="360" rx="34" ry="14" fill="#c62828"/><ellipse cx="500" cy="360" rx="34" ry="14" fill="#f5f0e1"/>
+<rect x="0" y="594" width="800" height="6" fill="#2e7d32"/>
+</svg>

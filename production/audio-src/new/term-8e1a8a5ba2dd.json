@@ -1,0 +1,17 @@
+{
+ "id": "term-8e1a8a5ba2dd",
+ "hash": "4a89b133f3a3",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7400,
+ "text": "पोंगा",
+ "seconds": 1.44,
+ "charsPerSec": 3.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

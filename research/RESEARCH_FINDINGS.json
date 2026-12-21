@@ -1,0 +1,3613 @@
+{
+  "count": 197,
+  "findings": [
+    {
+      "findingId": "finding-jyapu-agriculture",
+      "entityId": "jyapu-agriculture",
+      "category": "agriculture",
+      "title": "Jyapu farming",
+      "sources": [
+        "src-lang-008",
+        "src-gapa-031",
+        "src-hist-042",
+        "src-cloth-014",
+        "src-hist-003"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/agriculture/jyapu-agriculture.json"
+    },
+    {
+      "findingId": "finding-patan-rajkulo",
+      "entityId": "patan-rajkulo",
+      "category": "agriculture",
+      "title": "Patan Rajkulo (royal canal)",
+      "sources": [
+        "src-lang-034",
+        "src-lang-035"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/agriculture/patan-rajkulo.json"
+    },
+    {
+      "findingId": "finding-rice-cultivation",
+      "entityId": "rice-cultivation",
+      "category": "agriculture",
+      "title": "The rice year in the Kathmandu Valley",
+      "sources": [
+        "src-gapa-031",
+        "src-lang-011",
+        "src-lang-033",
+        "src-lang-041",
+        "src-lang-034",
+        "src-lang-045"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/agriculture/rice-cultivation.json"
+    },
+    {
+      "findingId": "finding-rice-planting-rituals",
+      "entityId": "rice-planting-rituals",
+      "category": "agriculture",
+      "title": "Rice-Planting Rituals and the Feeding of Frogs",
+      "sources": [
+        "src-gapc-012",
+        "src-gapc-035",
+        "src-gapc-036"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/agriculture/rice-planting-rituals.json"
+    },
+    {
+      "findingId": "finding-ropain-transplanting",
+      "entityId": "ropain-transplanting",
+      "category": "agriculture",
+      "title": "Rice transplanting and Sinajya",
+      "sources": [
+        "src-lang-011",
+        "src-lang-012",
+        "src-lang-043",
+        "src-lang-045"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/agriculture/ropain-transplanting.json"
+    },
+    {
+      "findingId": "finding-bahal-courtyard",
+      "entityId": "bahal-courtyard",
+      "category": "architecture",
+      "title": "Baha and Bahi: Newar Monastic Courtyards",
+      "sources": [
+        "src-arch-007",
+        "src-arch-046",
+        "src-arch-037",
+        "src-arch-031"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/architecture/bahal-courtyard.json"
+    },
+    {
+      "findingId": "finding-chaitya",
+      "entityId": "chaitya",
+      "category": "architecture",
+      "title": "Chaitya: Votive Stupas",
+      "sources": [
+        "src-arch-045",
+        "src-arch-046",
+        "src-arch-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/architecture/chaitya.json"
+    },
+    {
+      "findingId": "finding-hiti-water-system",
+      "entityId": "hiti-water-system",
+      "category": "architecture",
+      "title": "Hiti: Stone Water Spouts",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021",
+        "src-arch-022"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/architecture/hiti-water-system.json"
+    },
+    {
+      "findingId": "finding-newar-pagoda-architecture",
+      "entityId": "newar-pagoda-architecture",
+      "category": "architecture",
+      "title": "Newar Pagoda Architecture",
+      "sources": [
+        "src-arch-032",
+        "src-arch-033",
+        "src-arch-031",
+        "src-arch-051"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/architecture/newar-pagoda-architecture.json"
+    },
+    {
+      "findingId": "finding-pati-rest-house",
+      "entityId": "pati-rest-house",
+      "category": "architecture",
+      "title": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "sources": [
+        "src-arch-033",
+        "src-arch-052",
+        "src-arch-054"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/architecture/pati-rest-house.json"
+    },
+    {
+      "findingId": "finding-tiki-jhya-window",
+      "entityId": "tiki-jhya-window",
+      "category": "architecture",
+      "title": "Tiki Jhya and Newar Carved Windows",
+      "sources": [
+        "src-arch-034",
+        "src-arch-031",
+        "src-arch-001",
+        "src-arch-050"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/architecture/tiki-jhya-window.json"
+    },
+    {
+      "findingId": "finding-araniko",
+      "entityId": "araniko",
+      "category": "arts",
+      "title": "Araniko, the Newar Artist",
+      "sources": [
+        "src-gapa-001",
+        "src-gapa-002",
+        "src-gapa-003"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 4,
+      "file": "content/topics/arts/araniko.json"
+    },
+    {
+      "findingId": "finding-newar-mask-making",
+      "entityId": "newar-mask-making",
+      "category": "arts",
+      "title": "Newar Mask Making",
+      "sources": [
+        "src-gapa-033",
+        "src-gapa-034",
+        "src-gapa-035",
+        "src-gapa-036",
+        "src-gapa-020",
+        "src-gapa-023"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/arts/newar-mask-making.json"
+    },
+    {
+      "findingId": "finding-newar-mural-painting",
+      "entityId": "newar-mural-painting",
+      "category": "arts",
+      "title": "Newar Mural Painting",
+      "sources": [
+        "src-gapa-037",
+        "src-gapa-038",
+        "src-gapa-039",
+        "src-gapa-040",
+        "src-gapa-041"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/arts/newar-mural-painting.json"
+    },
+    {
+      "findingId": "finding-paubha-painting",
+      "entityId": "paubha-painting",
+      "category": "arts",
+      "title": "Paubha Painting",
+      "sources": [
+        "src-arch-043",
+        "src-arch-044"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/arts/paubha-painting.json"
+    },
+    {
+      "findingId": "finding-bhadgaule-topi",
+      "entityId": "bhadgaule-topi",
+      "category": "clothing",
+      "title": "Bhadgaule Topi (black Newa cap)",
+      "sources": [
+        "src-cloth-015",
+        "src-cloth-016",
+        "src-cloth-017"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/bhadgaule-topi.json"
+    },
+    {
+      "findingId": "finding-ga-shawl",
+      "entityId": "ga-shawl",
+      "category": "clothing",
+      "title": "Gā (Newa shawl)",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002",
+        "src-cloth-009"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/clothing/ga-shawl.json"
+    },
+    {
+      "findingId": "finding-haku-patasi",
+      "entityId": "haku-patasi",
+      "category": "clothing",
+      "title": "Haku Patasi (black sari with red border)",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002",
+        "src-cloth-003",
+        "src-cloth-018",
+        "src-cloth-019",
+        "src-cloth-020"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/clothing/haku-patasi.json"
+    },
+    {
+      "findingId": "finding-ihi-attire",
+      "entityId": "ihi-attire",
+      "category": "clothing",
+      "title": "Ihi and Bahra attire (girls' rite-of-passage dress)",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-004",
+        "src-cloth-006",
+        "src-cloth-009",
+        "src-cloth-010"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/ihi-attire.json"
+    },
+    {
+      "findingId": "finding-janku-attire",
+      "entityId": "janku-attire",
+      "category": "clothing",
+      "title": "Janku attire (dress for rice-feeding and old-age rites)",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-004",
+        "src-cloth-006",
+        "src-cloth-007",
+        "src-cloth-010",
+        "src-cloth-011"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/janku-attire.json"
+    },
+    {
+      "findingId": "finding-jyapu-attire-female",
+      "entityId": "jyapu-attire-female",
+      "category": "clothing",
+      "title": "Jyapu and Newa women's traditional attire",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002",
+        "src-cloth-003",
+        "src-cloth-018"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/jyapu-attire-female.json"
+    },
+    {
+      "findingId": "finding-jyapu-attire-male",
+      "entityId": "jyapu-attire-male",
+      "category": "clothing",
+      "title": "Newa men's traditional attire: tapālan and suruwā",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-014",
+        "src-cloth-015"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/jyapu-attire-male.json"
+    },
+    {
+      "findingId": "finding-kalli-anklets",
+      "entityId": "kalli-anklets",
+      "category": "clothing",
+      "title": "Kalli (silver anklets)",
+      "sources": [
+        "src-cloth-002",
+        "src-cloth-004",
+        "src-cloth-007",
+        "src-cloth-010"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/kalli-anklets.json"
+    },
+    {
+      "findingId": "finding-kumari-attire",
+      "entityId": "kumari-attire",
+      "category": "clothing",
+      "title": "Attire of the Kumari (living goddess)",
+      "sources": [
+        "src-cloth-013",
+        "src-cloth-012",
+        "src-cloth-006",
+        "src-cloth-008"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/clothing/kumari-attire.json"
+    },
+    {
+      "findingId": "finding-newar-bridal-attire",
+      "entityId": "newar-bridal-attire",
+      "category": "clothing",
+      "title": "Newa bridal attire",
+      "sources": [
+        "src-cloth-002",
+        "src-cloth-004",
+        "src-cloth-006",
+        "src-cloth-009",
+        "src-cloth-010"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/clothing/newar-bridal-attire.json"
+    },
+    {
+      "findingId": "finding-newar-jewellery",
+      "entityId": "newar-jewellery",
+      "category": "clothing",
+      "title": "Newa traditional jewellery",
+      "sources": [
+        "src-cloth-004",
+        "src-cloth-005",
+        "src-cloth-007",
+        "src-cloth-008",
+        "src-cloth-021"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/clothing/newar-jewellery.json"
+    },
+    {
+      "findingId": "finding-tayo-necklace",
+      "entityId": "tayo-necklace",
+      "category": "clothing",
+      "title": "Tayo (Newa ritual necklace)",
+      "sources": [
+        "src-cloth-006",
+        "src-cloth-004",
+        "src-cloth-002",
+        "src-cloth-012",
+        "src-cloth-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/clothing/tayo-necklace.json"
+    },
+    {
+      "findingId": "finding-guthi-system",
+      "entityId": "guthi-system",
+      "category": "community-institutions",
+      "title": "The Guthi System",
+      "sources": [
+        "src-hist-013",
+        "src-hist-014",
+        "src-hist-015",
+        "src-hist-016",
+        "src-hist-017",
+        "src-hist-018",
+        "src-hist-019",
+        "src-hist-004",
+        "src-hist-040"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/community-institutions/guthi-system.json"
+    },
+    {
+      "findingId": "finding-jyapu-museum-lalitpur",
+      "entityId": "jyapu-museum-lalitpur",
+      "category": "community-institutions",
+      "title": "Jyapu Museum (Ethnic Community Museum), Lalitpur",
+      "sources": [
+        "src-hist-004",
+        "src-hist-007",
+        "src-hist-042"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/community-institutions/jyapu-museum-lalitpur.json"
+    },
+    {
+      "findingId": "finding-jyapu-samaj-lalitpur",
+      "entityId": "jyapu-samaj-lalitpur",
+      "category": "community-institutions",
+      "title": "Jyapu Samaj, Lalitpur (Yala)",
+      "sources": [
+        "src-hist-004",
+        "src-hist-004",
+        "src-hist-004",
+        "src-hist-007",
+        "src-hist-010",
+        "src-gapa-030"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/community-institutions/jyapu-samaj-lalitpur.json"
+    },
+    {
+      "findingId": "finding-kuber-singh",
+      "entityId": "kuber-singh",
+      "category": "craftsmanship",
+      "title": "Kuber Singh Shakya",
+      "sources": [
+        "src-gapc-033",
+        "src-arch-037",
+        "src-gapc-034"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/craftsmanship/kuber-singh.json"
+    },
+    {
+      "findingId": "finding-lost-wax-metal-casting",
+      "entityId": "lost-wax-metal-casting",
+      "category": "craftsmanship",
+      "title": "Lost-Wax Metal Casting",
+      "sources": [
+        "src-arch-035",
+        "src-arch-038",
+        "src-arch-036",
+        "src-arch-037",
+        "src-arch-040",
+        "src-arch-029",
+        "src-arch-051"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/craftsmanship/lost-wax-metal-casting.json"
+    },
+    {
+      "findingId": "finding-newar-handloom-weaving",
+      "entityId": "newar-handloom-weaving",
+      "category": "craftsmanship",
+      "title": "Newa handloom weaving and dyeing",
+      "sources": [
+        "src-cloth-001",
+        "src-cloth-002",
+        "src-cloth-003",
+        "src-cloth-009"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/craftsmanship/newar-handloom-weaving.json"
+    },
+    {
+      "findingId": "finding-newar-pottery",
+      "entityId": "newar-pottery",
+      "category": "craftsmanship",
+      "title": "Newar Pottery",
+      "sources": [
+        "src-arch-047",
+        "src-arch-048"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/craftsmanship/newar-pottery.json"
+    },
+    {
+      "findingId": "finding-newar-wood-carving",
+      "entityId": "newar-wood-carving",
+      "category": "craftsmanship",
+      "title": "Newar Wood Carving",
+      "sources": [
+        "src-arch-041",
+        "src-arch-042",
+        "src-arch-034",
+        "src-arch-056",
+        "src-arch-014"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/craftsmanship/newar-wood-carving.json"
+    },
+    {
+      "findingId": "finding-repousse-metalwork",
+      "entityId": "repousse-metalwork",
+      "category": "craftsmanship",
+      "title": "Repoussé Metalwork",
+      "sources": [
+        "src-arch-039",
+        "src-arch-040",
+        "src-arch-029",
+        "src-arch-025",
+        "src-arch-023",
+        "src-arch-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/craftsmanship/repousse-metalwork.json"
+    },
+    {
+      "findingId": "finding-stone-carving",
+      "entityId": "stone-carving",
+      "category": "craftsmanship",
+      "title": "Newar Stone Carving",
+      "sources": [
+        "src-arch-049",
+        "src-arch-050",
+        "src-arch-003",
+        "src-arch-023",
+        "src-arch-051"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/craftsmanship/stone-carving.json"
+    },
+    {
+      "findingId": "finding-guthi-bill-movement-2019",
+      "entityId": "guthi-bill-movement-2019",
+      "category": "cultural-preservation",
+      "title": "The 2019 movement against the Guthi Bill",
+      "sources": [
+        "src-hist-014"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "excluded",
+      "statusReason": "Duplicate finding: same event as history/guthi-bill-2019, which has broader sourcing (5 sources) and a story. Merged there; this file kept for traceability.",
+      "factChecks": 1,
+      "file": "content/topics/cultural-preservation/guthi-bill-movement-2019.json"
+    },
+    {
+      "findingId": "finding-jyapu-identity-movement",
+      "entityId": "jyapu-identity-movement",
+      "category": "cultural-preservation",
+      "title": "Jyapu identity and cultural pride",
+      "sources": [
+        "src-hist-042",
+        "src-cloth-014",
+        "src-hist-011",
+        "src-lang-025",
+        "src-gapb-034",
+        "src-lang-047",
+        "src-hist-003"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/cultural-preservation/jyapu-identity-movement.json"
+    },
+    {
+      "findingId": "finding-khokana-fast-track",
+      "entityId": "khokana-fast-track",
+      "category": "cultural-preservation",
+      "title": "Khokana, Bungamati and the Fast Track Dispute",
+      "sources": [
+        "src-gapc-027",
+        "src-gapc-028",
+        "src-gapc-029",
+        "src-gapc-030",
+        "src-gapc-031",
+        "src-gapc-032"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "pending-review",
+      "statusReason": "Live, politically contested dispute. The entry is current to 20 December 2026 and should be checked for updates before display, especially after the three-month negotiation period.",
+      "factChecks": 3,
+      "file": "content/topics/cultural-preservation/khokana-fast-track.json"
+    },
+    {
+      "findingId": "finding-nepal-bhasa-revival",
+      "entityId": "nepal-bhasa-revival",
+      "category": "cultural-preservation",
+      "title": "The Nepal Bhasa movement",
+      "sources": [
+        "src-gapa-005",
+        "src-lang-001",
+        "src-lang-007",
+        "src-lang-025",
+        "src-lang-029"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/cultural-preservation/nepal-bhasa-revival.json"
+    },
+    {
+      "findingId": "finding-newar-heritage-preservation",
+      "entityId": "newar-heritage-preservation",
+      "category": "cultural-preservation",
+      "title": "Preserving Patan's built heritage",
+      "sources": [
+        "src-lang-020",
+        "src-arch-025",
+        "src-lang-022",
+        "src-lang-023",
+        "src-lang-036"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/cultural-preservation/newar-heritage-preservation.json"
+    },
+    {
+      "findingId": "finding-saptapatal-pond",
+      "entityId": "saptapatal-pond",
+      "category": "cultural-preservation",
+      "title": "Saptapatal Pond (Saptapatal Pokhari) Revival",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-025",
+        "src-gapc-026"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/cultural-preservation/saptapatal-pond.json"
+    },
+    {
+      "findingId": "finding-asta-matrika-dance-patan",
+      "entityId": "asta-matrika-dance-patan",
+      "category": "dances",
+      "title": "Asta Matrika Dance of Patan (Gaan Pyakhan)",
+      "sources": [
+        "src-music-028",
+        "src-music-027",
+        "src-music-026"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/dances/asta-matrika-dance-patan.json"
+    },
+    {
+      "findingId": "finding-charya-nritya",
+      "entityId": "charya-nritya",
+      "category": "dances",
+      "title": "Charya Nritya (Charya dance)",
+      "sources": [
+        "src-music-012",
+        "src-music-029",
+        "src-music-038"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": "Only the publicly presented form is described; the esoteric shrine form is intentionally excluded.",
+      "factChecks": 1,
+      "file": "content/topics/dances/charya-nritya.json"
+    },
+    {
+      "findingId": "finding-devi-pyakhan",
+      "entityId": "devi-pyakhan",
+      "category": "dances",
+      "title": "Devi Pyakhan (Devi Naach, Kathmandu)",
+      "sources": [
+        "src-gapb-008",
+        "src-music-031"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/dances/devi-pyakhan.json"
+    },
+    {
+      "findingId": "finding-dyo-pyakhan-bode",
+      "entityId": "dyo-pyakhan-bode",
+      "category": "dances",
+      "title": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "sources": [
+        "src-gapb-014",
+        "src-gapb-015"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": "Published with openly performed aspects only; tantric rites guiding the performers are deliberately not described.",
+      "factChecks": 2,
+      "file": "content/topics/dances/dyo-pyakhan-bode.json"
+    },
+    {
+      "findingId": "finding-halchowk-bhairab-dance",
+      "entityId": "halchowk-bhairab-dance",
+      "category": "dances",
+      "title": "Halchowk Akash Bhairab Dance (Sawa Bhakku)",
+      "sources": [
+        "src-gapb-008",
+        "src-fest-009",
+        "src-gapb-010",
+        "src-gapb-011"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/dances/halchowk-bhairab-dance.json"
+    },
+    {
+      "findingId": "finding-kartik-nach",
+      "entityId": "kartik-nach",
+      "category": "dances",
+      "title": "Kartik Nach (Kartik Naach)",
+      "sources": [
+        "src-fest-051",
+        "src-music-005",
+        "src-music-006",
+        "src-music-007",
+        "src-fest-050",
+        "src-gapb-040"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/dances/kartik-nach.json"
+    },
+    {
+      "findingId": "finding-kumha-pyakhan",
+      "entityId": "kumha-pyakhan",
+      "category": "dances",
+      "title": "Kumha Pyakhan (Kathmandu)",
+      "sources": [
+        "src-gapb-012",
+        "src-gapb-013"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/dances/kumha-pyakhan.json"
+    },
+    {
+      "findingId": "finding-lakhe-dance",
+      "entityId": "lakhe-dance",
+      "category": "dances",
+      "title": "Lakhe dance",
+      "sources": [
+        "src-lang-014",
+        "src-music-030",
+        "src-music-023",
+        "src-gapb-008",
+        "src-music-033"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/dances/lakhe-dance.json"
+    },
+    {
+      "findingId": "finding-mahakali-pyakhan",
+      "entityId": "mahakali-pyakhan",
+      "category": "dances",
+      "title": "Mahakali Pyakhan",
+      "sources": [
+        "src-music-033",
+        "src-gapb-008"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/dances/mahakali-pyakhan.json"
+    },
+    {
+      "findingId": "finding-navadurga-dance",
+      "entityId": "navadurga-dance",
+      "category": "dances",
+      "title": "Navadurga Dance (Thecho, Lalitpur)",
+      "sources": [
+        "src-gapb-004",
+        "src-gapa-023",
+        "src-gapa-022",
+        "src-gapb-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/dances/navadurga-dance.json"
+    },
+    {
+      "findingId": "finding-pulukisi",
+      "entityId": "pulukisi",
+      "category": "dances",
+      "title": "Pulukisi (Indra's elephant dance)",
+      "sources": [
+        "src-gapb-008",
+        "src-fest-009"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/dances/pulukisi.json"
+    },
+    {
+      "findingId": "finding-bhoto-jatra",
+      "entityId": "bhoto-jatra",
+      "category": "festivals",
+      "title": "Bhoto Jatra",
+      "sources": [
+        "src-fest-001",
+        "src-fest-002",
+        "src-fest-006",
+        "src-fest-008"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/bhoto-jatra.json"
+    },
+    {
+      "findingId": "finding-bisket-jatra",
+      "entityId": "bisket-jatra",
+      "category": "festivals",
+      "title": "Bisket Jatra (Bhaktapur)",
+      "sources": [
+        "src-fest-041",
+        "src-fest-042"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/bisket-jatra.json"
+    },
+    {
+      "findingId": "finding-buddha-jayanti",
+      "entityId": "buddha-jayanti",
+      "category": "festivals",
+      "title": "Buddha Jayanti (Swanya Punhi)",
+      "sources": [
+        "src-fest-043",
+        "src-fest-052"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/buddha-jayanti.json"
+    },
+    {
+      "findingId": "finding-gai-jatra-saparu",
+      "entityId": "gai-jatra-saparu",
+      "category": "festivals",
+      "title": "Gai Jatra (Sa Paru)",
+      "sources": [
+        "src-fest-012",
+        "src-fest-013",
+        "src-fest-014"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/gai-jatra-saparu.json"
+    },
+    {
+      "findingId": "finding-gathamuga-charhe",
+      "entityId": "gathamuga-charhe",
+      "category": "festivals",
+      "title": "Gathamuga Charhe (Ghantakarna)",
+      "sources": [
+        "src-fest-047",
+        "src-fest-048"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/gathamuga-charhe.json"
+    },
+    {
+      "findingId": "finding-ghode-jatra",
+      "entityId": "ghode-jatra",
+      "category": "festivals",
+      "title": "Ghode Jatra",
+      "sources": [
+        "src-fest-039",
+        "src-fest-040",
+        "src-fest-037"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/ghode-jatra.json"
+    },
+    {
+      "findingId": "finding-gunla",
+      "entityId": "gunla",
+      "category": "festivals",
+      "title": "Gunla (Holy Buddhist Month)",
+      "sources": [
+        "src-fest-017",
+        "src-fest-018"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/gunla.json"
+    },
+    {
+      "findingId": "finding-holi-in-newar-tradition",
+      "entityId": "holi-in-newar-tradition",
+      "category": "festivals",
+      "title": "Holi in Newar tradition (Holi Punhi and the Chir)",
+      "sources": [
+        "src-gapb-030",
+        "src-gapb-031",
+        "src-gapb-032",
+        "src-gapb-033",
+        "src-gapb-023",
+        "src-fest-052"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/holi-in-newar-tradition.json"
+    },
+    {
+      "findingId": "finding-krishna-janmashtami-patan",
+      "entityId": "krishna-janmashtami-patan",
+      "category": "festivals",
+      "title": "Krishna Janmashtami at Krishna Mandir, Patan",
+      "sources": [
+        "src-fest-022",
+        "src-fest-023",
+        "src-arch-003",
+        "src-arch-002",
+        "src-fest-017"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/krishna-janmashtami-patan.json"
+    },
+    {
+      "findingId": "finding-kumbheshwar-janai-purnima-mela",
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "category": "festivals",
+      "title": "Janai Purnima at Kumbheshwar, Patan (Gun Punhi)",
+      "sources": [
+        "src-fest-044",
+        "src-fest-045",
+        "src-arch-011",
+        "src-fest-017"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/kumbheshwar-janai-purnima-mela.json"
+    },
+    {
+      "findingId": "finding-mataya",
+      "entityId": "mataya",
+      "category": "festivals",
+      "title": "Mataya (Festival of Lights of Patan)",
+      "sources": [
+        "src-fest-015",
+        "src-fest-016",
+        "src-fest-017",
+        "src-fest-012"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/mataya.json"
+    },
+    {
+      "findingId": "finding-mha-puja",
+      "entityId": "mha-puja",
+      "category": "festivals",
+      "title": "Mha Puja",
+      "sources": [
+        "src-fest-029",
+        "src-fest-030",
+        "src-fest-032"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/mha-puja.json"
+    },
+    {
+      "findingId": "finding-mohani-dashain",
+      "entityId": "mohani-dashain",
+      "category": "festivals",
+      "title": "Mohani (Newar Dashain)",
+      "sources": [
+        "src-fest-026",
+        "src-fest-027"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/festivals/mohani-dashain.json"
+    },
+    {
+      "findingId": "finding-nag-panchami",
+      "entityId": "nag-panchami",
+      "category": "festivals",
+      "title": "Nag Panchami in the Kathmandu Valley",
+      "sources": [
+        "src-gapb-027",
+        "src-gapb-028",
+        "src-gapb-029"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/nag-panchami.json"
+    },
+    {
+      "findingId": "finding-nepal-sambat-new-year",
+      "entityId": "nepal-sambat-new-year",
+      "category": "festivals",
+      "title": "Nepal Sambat New Year",
+      "sources": [
+        "src-fest-031",
+        "src-fest-032",
+        "src-fest-030"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/nepal-sambat-new-year.json"
+    },
+    {
+      "findingId": "finding-pahan-charhe",
+      "entityId": "pahan-charhe",
+      "category": "festivals",
+      "title": "Pahan Charhe",
+      "sources": [
+        "src-fest-037",
+        "src-fest-038",
+        "src-fest-040"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/pahan-charhe.json"
+    },
+    {
+      "findingId": "finding-pancha-dan",
+      "entityId": "pancha-dan",
+      "category": "festivals",
+      "title": "Pancha Dan (Panjaran)",
+      "sources": [
+        "src-fest-021",
+        "src-fest-017"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/pancha-dan.json"
+    },
+    {
+      "findingId": "finding-rato-machhindranath-jatra",
+      "entityId": "rato-machhindranath-jatra",
+      "category": "festivals",
+      "title": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+      "sources": [
+        "src-fest-001",
+        "src-fest-003",
+        "src-fest-004",
+        "src-fest-005",
+        "src-fest-006",
+        "src-fest-007",
+        "src-fest-008"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 5,
+      "file": "content/topics/festivals/rato-machhindranath-jatra.json"
+    },
+    {
+      "findingId": "finding-sakimila-punhi",
+      "entityId": "sakimila-punhi",
+      "category": "festivals",
+      "title": "Sakimila Punhi (Sakimana Punhi)",
+      "sources": [
+        "src-gapb-016",
+        "src-gapb-017",
+        "src-gapb-018",
+        "src-gapb-019",
+        "src-gapb-020"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/sakimila-punhi.json"
+    },
+    {
+      "findingId": "finding-samyak-mahadan",
+      "entityId": "samyak-mahadan",
+      "category": "festivals",
+      "title": "Samyak Mahadan (Patan)",
+      "sources": [
+        "src-fest-019",
+        "src-fest-020",
+        "src-fest-021"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/samyak-mahadan.json"
+    },
+    {
+      "findingId": "finding-seto-machhindranath-jatra",
+      "entityId": "seto-machhindranath-jatra",
+      "category": "festivals",
+      "title": "Seto Machhindranath Jatra (Jana Baha Dyah Jatra)",
+      "sources": [
+        "src-fest-049"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/seto-machhindranath-jatra.json"
+    },
+    {
+      "findingId": "finding-sikali-jatra",
+      "entityId": "sikali-jatra",
+      "category": "festivals",
+      "title": "Sikali Jatra (Khokana)",
+      "sources": [
+        "src-gapb-001",
+        "src-gapb-002",
+        "src-gapb-003"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/festivals/sikali-jatra.json"
+    },
+    {
+      "findingId": "finding-sithi-nakha",
+      "entityId": "sithi-nakha",
+      "category": "festivals",
+      "title": "Sithi Nakha (Kumar Shashthi)",
+      "sources": [
+        "src-fest-033",
+        "src-fest-034",
+        "src-fest-047"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/sithi-nakha.json"
+    },
+    {
+      "findingId": "finding-swanti-tihar",
+      "entityId": "swanti-tihar",
+      "category": "festivals",
+      "title": "Swanti (Newar Tihar)",
+      "sources": [
+        "src-fest-028",
+        "src-fest-030"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/swanti-tihar.json"
+    },
+    {
+      "findingId": "finding-swasthani-shree-panchami-sila-chahre",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "category": "festivals",
+      "title": "Swasthani, Shree Panchami and Sila Chahre (festivals of Sila)",
+      "sources": [
+        "src-gapb-022",
+        "src-gapb-023",
+        "src-gapb-024",
+        "src-gapb-025",
+        "src-gapb-026",
+        "src-fest-052"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/swasthani-shree-panchami-sila-chahre.json"
+    },
+    {
+      "findingId": "finding-yenya-indra-jatra",
+      "entityId": "yenya-indra-jatra",
+      "category": "festivals",
+      "title": "Yenya (Indra Jatra)",
+      "sources": [
+        "src-fest-009",
+        "src-fest-010",
+        "src-fest-011"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/festivals/yenya-indra-jatra.json"
+    },
+    {
+      "findingId": "finding-yomari-punhi",
+      "entityId": "yomari-punhi",
+      "category": "festivals",
+      "title": "Yomari Punhi",
+      "sources": [
+        "src-fest-035",
+        "src-fest-036"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/festivals/yomari-punhi.json"
+    },
+    {
+      "findingId": "finding-gurumapa-legend",
+      "entityId": "gurumapa-legend",
+      "category": "folklore",
+      "title": "Gurumapa, the ogre of Itum Bahal",
+      "sources": [
+        "src-lang-015",
+        "src-lang-018"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/folklore/gurumapa-legend.json"
+    },
+    {
+      "findingId": "finding-kumari-legend",
+      "entityId": "kumari-legend",
+      "category": "folklore",
+      "title": "Legend of the Kumari, the living goddess",
+      "sources": [
+        "src-lang-016",
+        "src-lang-038",
+        "src-lang-039"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/folklore/kumari-legend.json"
+    },
+    {
+      "findingId": "finding-lakhe-legend",
+      "entityId": "lakhe-legend",
+      "category": "folklore",
+      "title": "Lakhe, the demon protector",
+      "sources": [
+        "src-lang-014",
+        "src-lang-019"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/folklore/lakhe-legend.json"
+    },
+    {
+      "findingId": "finding-lalitpur-name-legend",
+      "entityId": "lalitpur-name-legend",
+      "category": "folklore",
+      "title": "How Lalitpur got its name",
+      "sources": [
+        "src-arch-012",
+        "src-hist-002",
+        "src-lang-001",
+        "src-gapb-034"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/folklore/lalitpur-name-legend.json"
+    },
+    {
+      "findingId": "finding-newar-seasonal-folk-songs",
+      "entityId": "newar-seasonal-folk-songs",
+      "category": "folklore",
+      "title": "Newar seasonal and folk songs",
+      "sources": [
+        "src-lang-043",
+        "src-lang-044",
+        "src-cloth-014",
+        "src-lang-011"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/folklore/newar-seasonal-folk-songs.json"
+    },
+    {
+      "findingId": "finding-rato-machhindranath-legend",
+      "entityId": "rato-machhindranath-legend",
+      "category": "folklore",
+      "title": "How Rato Machhindranath brought the rain",
+      "sources": [
+        "src-lang-013",
+        "src-lang-017",
+        "src-lang-041"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/folklore/rato-machhindranath-legend.json"
+    },
+    {
+      "findingId": "finding-aila",
+      "entityId": "aila",
+      "category": "food",
+      "title": "Aila (Newar distilled spirit)",
+      "sources": [
+        "src-food-011",
+        "src-food-010",
+        "src-food-035",
+        "src-food-012",
+        "src-cloth-014"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/aila.json"
+    },
+    {
+      "findingId": "finding-alu-tama",
+      "entityId": "alu-tama",
+      "category": "food",
+      "title": "Alu Tama (potato and bamboo shoot curry)",
+      "sources": [
+        "src-food-005",
+        "src-food-001",
+        "src-food-017",
+        "src-food-038",
+        "src-food-012",
+        "src-food-033"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/alu-tama.json"
+    },
+    {
+      "findingId": "finding-bara-wo",
+      "entityId": "bara-wo",
+      "category": "food",
+      "title": "Wo and Bara (Newar lentil cakes)",
+      "sources": [
+        "src-food-017",
+        "src-food-033",
+        "src-food-008",
+        "src-food-021",
+        "src-food-002",
+        "src-food-001",
+        "src-food-024"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/food/bara-wo.json"
+    },
+    {
+      "findingId": "finding-beaten-rice-baji",
+      "entityId": "beaten-rice-baji",
+      "category": "food",
+      "title": "Baji (beaten rice)",
+      "sources": [
+        "src-food-029",
+        "src-food-030",
+        "src-food-002",
+        "src-food-017",
+        "src-food-012"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/food/beaten-rice-baji.json"
+    },
+    {
+      "findingId": "finding-chatamari",
+      "entityId": "chatamari",
+      "category": "food",
+      "title": "Chatamari",
+      "sources": [
+        "src-food-022",
+        "src-food-008",
+        "src-food-017",
+        "src-food-024",
+        "src-food-001"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/chatamari.json"
+    },
+    {
+      "findingId": "finding-choila",
+      "entityId": "choila",
+      "category": "food",
+      "title": "Choila (Chhoyala)",
+      "sources": [
+        "src-food-007",
+        "src-food-016",
+        "src-food-008",
+        "src-food-005",
+        "src-food-021",
+        "src-food-001",
+        "src-food-019"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/choila.json"
+    },
+    {
+      "findingId": "finding-dhau-baji",
+      "entityId": "dhau-baji",
+      "category": "food",
+      "title": "Dhau Baji (curd with beaten rice)",
+      "sources": [
+        "src-food-014",
+        "src-food-029",
+        "src-food-017",
+        "src-food-012"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/dhau-baji.json"
+    },
+    {
+      "findingId": "finding-ghya-chaku",
+      "entityId": "ghya-chaku",
+      "category": "food",
+      "title": "Ghya Chaku (ghee and molasses)",
+      "sources": [
+        "src-fest-036",
+        "src-food-017",
+        "src-food-033"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/ghya-chaku.json"
+    },
+    {
+      "findingId": "finding-gwaramari",
+      "entityId": "gwaramari",
+      "category": "food",
+      "title": "Gwaramari",
+      "sources": [
+        "src-food-020",
+        "src-food-027",
+        "src-food-001"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/gwaramari.json"
+    },
+    {
+      "findingId": "finding-juju-dhau",
+      "entityId": "juju-dhau",
+      "category": "food",
+      "title": "Juju Dhau (Bhaktapur)",
+      "sources": [
+        "src-food-014",
+        "src-food-034",
+        "src-food-037",
+        "src-food-008",
+        "src-food-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/food/juju-dhau.json"
+    },
+    {
+      "findingId": "finding-kachila",
+      "entityId": "kachila",
+      "category": "food",
+      "title": "Kachila",
+      "sources": [
+        "src-food-026",
+        "src-food-008",
+        "src-food-021",
+        "src-food-019",
+        "src-food-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/kachila.json"
+    },
+    {
+      "findingId": "finding-kwati",
+      "entityId": "kwati",
+      "category": "food",
+      "title": "Kwati (mixed sprouted bean soup)",
+      "sources": [
+        "src-food-004",
+        "src-food-025",
+        "src-food-017",
+        "src-food-033",
+        "src-food-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/food/kwati.json"
+    },
+    {
+      "findingId": "finding-lakhamari",
+      "entityId": "lakhamari",
+      "category": "food",
+      "title": "Lakhamari",
+      "sources": [
+        "src-food-015",
+        "src-food-017",
+        "src-food-008",
+        "src-food-020",
+        "src-food-002",
+        "src-food-001"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/food/lakhamari.json"
+    },
+    {
+      "findingId": "finding-lapte-leaf-plate",
+      "entityId": "lapte-leaf-plate",
+      "category": "food",
+      "title": "Lapte (leaf plate)",
+      "sources": [
+        "src-food-009",
+        "src-food-036",
+        "src-food-012",
+        "src-food-038",
+        "src-food-039",
+        "src-food-007"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/lapte-leaf-plate.json"
+    },
+    {
+      "findingId": "finding-newar-buffalo-dishes",
+      "entityId": "newar-buffalo-dishes",
+      "category": "food",
+      "title": "Newar Buffalo Dishes: Using the Whole Animal",
+      "sources": [
+        "src-food-019",
+        "src-gapc-002",
+        "src-gapc-003",
+        "src-food-018",
+        "src-gapc-005",
+        "src-food-001",
+        "src-gapc-007",
+        "src-gapc-012"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/food/newar-buffalo-dishes.json"
+    },
+    {
+      "findingId": "finding-newari-bhoj",
+      "entityId": "newari-bhoj",
+      "category": "food",
+      "title": "Newar Feast (Bhwey)",
+      "sources": [
+        "src-food-012",
+        "src-food-038",
+        "src-food-009",
+        "src-food-007",
+        "src-food-039"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/newari-bhoj.json"
+    },
+    {
+      "findingId": "finding-paun-kwa",
+      "entityId": "paun-kwa",
+      "category": "food",
+      "title": "Paun Kwa (hog plum sour soup)",
+      "sources": [
+        "src-food-017",
+        "src-food-001",
+        "src-food-005",
+        "src-food-038",
+        "src-food-009"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/paun-kwa.json"
+    },
+    {
+      "findingId": "finding-samay-baji",
+      "entityId": "samay-baji",
+      "category": "food",
+      "title": "Samay Baji",
+      "sources": [
+        "src-food-002",
+        "src-food-005",
+        "src-food-024",
+        "src-food-017",
+        "src-food-012",
+        "src-food-033",
+        "src-food-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/food/samay-baji.json"
+    },
+    {
+      "findingId": "finding-sapu-mhicha",
+      "entityId": "sapu-mhicha",
+      "category": "food",
+      "title": "Sapu Mhicha",
+      "sources": [
+        "src-food-028",
+        "src-food-008",
+        "src-food-021",
+        "src-food-020",
+        "src-food-001",
+        "src-food-019"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/sapu-mhicha.json"
+    },
+    {
+      "findingId": "finding-swan-puka",
+      "entityId": "swan-puka",
+      "category": "food",
+      "title": "Swan Puka",
+      "sources": [
+        "src-food-023",
+        "src-food-001",
+        "src-food-019"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/swan-puka.json"
+    },
+    {
+      "findingId": "finding-takha",
+      "entityId": "takha",
+      "category": "food",
+      "title": "Takha and Sanyakhuna (jellied meat broths)",
+      "sources": [
+        "src-food-018",
+        "src-food-001",
+        "src-food-019",
+        "src-food-020"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/takha.json"
+    },
+    {
+      "findingId": "finding-thwon",
+      "entityId": "thwon",
+      "category": "food",
+      "title": "Thwon (Newar rice beer)",
+      "sources": [
+        "src-food-013",
+        "src-food-012",
+        "src-cloth-014",
+        "src-food-020",
+        "src-food-001"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/food/thwon.json"
+    },
+    {
+      "findingId": "finding-yomari",
+      "entityId": "yomari",
+      "category": "food",
+      "title": "Yomari",
+      "sources": [
+        "src-fest-036",
+        "src-food-006",
+        "src-food-017",
+        "src-cloth-014",
+        "src-food-032",
+        "src-food-008",
+        "src-food-033"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 4,
+      "file": "content/topics/food/yomari.json"
+    },
+    {
+      "findingId": "finding-bungamati",
+      "entityId": "bungamati",
+      "category": "heritage-sites",
+      "title": "Bungamati",
+      "sources": [
+        "src-arch-014",
+        "src-arch-016",
+        "src-arch-015",
+        "src-arch-042"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/heritage-sites/bungamati.json"
+    },
+    {
+      "findingId": "finding-golden-temple-hiranya-varna-mahavihar",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "category": "heritage-sites",
+      "title": "Golden Temple (Hiranya Varna Mahavihar)",
+      "sources": [
+        "src-arch-005",
+        "src-arch-006",
+        "src-arch-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/golden-temple-hiranya-varna-mahavihar.json"
+    },
+    {
+      "findingId": "finding-keshav-narayan-chowk-patan-museum",
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "category": "heritage-sites",
+      "title": "Keshav Narayan Chowk and the Patan Museum",
+      "sources": [
+        "src-arch-025",
+        "src-arch-026",
+        "src-arch-027"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/keshav-narayan-chowk-patan-museum.json"
+    },
+    {
+      "findingId": "finding-khokana",
+      "entityId": "khokana",
+      "category": "heritage-sites",
+      "title": "Khokana",
+      "sources": [
+        "src-arch-018",
+        "src-arch-019"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/heritage-sites/khokana.json"
+    },
+    {
+      "findingId": "finding-kirtipur",
+      "entityId": "kirtipur",
+      "category": "heritage-sites",
+      "title": "Kirtipur",
+      "sources": [
+        "src-gapa-010",
+        "src-gapa-011",
+        "src-gapa-012",
+        "src-gapa-013",
+        "src-gapa-014",
+        "src-gapa-015",
+        "src-gapa-016",
+        "src-gapa-017",
+        "src-gapa-018",
+        "src-gapa-034"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/heritage-sites/kirtipur.json"
+    },
+    {
+      "findingId": "finding-krishna-mandir",
+      "entityId": "krishna-mandir",
+      "category": "heritage-sites",
+      "title": "Krishna Mandir, Patan",
+      "sources": [
+        "src-arch-002",
+        "src-arch-003",
+        "src-arch-004",
+        "src-arch-001",
+        "src-arch-024"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/heritage-sites/krishna-mandir.json"
+    },
+    {
+      "findingId": "finding-kumbheshwar-temple",
+      "entityId": "kumbheshwar-temple",
+      "category": "heritage-sites",
+      "title": "Kumbheshwar Temple",
+      "sources": [
+        "src-arch-011",
+        "src-arch-012",
+        "src-arch-013"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/heritage-sites/kumbheshwar-temple.json"
+    },
+    {
+      "findingId": "finding-mahabouddha-temple",
+      "entityId": "mahabouddha-temple",
+      "category": "heritage-sites",
+      "title": "Mahabouddha Temple",
+      "sources": [
+        "src-arch-008",
+        "src-arch-009",
+        "src-arch-010",
+        "src-arch-037",
+        "src-arch-057"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/mahabouddha-temple.json"
+    },
+    {
+      "findingId": "finding-manga-hiti",
+      "entityId": "manga-hiti",
+      "category": "heritage-sites",
+      "title": "Manga Hiti",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021",
+        "src-arch-033"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/heritage-sites/manga-hiti.json"
+    },
+    {
+      "findingId": "finding-mul-chowk",
+      "entityId": "mul-chowk",
+      "category": "heritage-sites",
+      "title": "Mul Chowk",
+      "sources": [
+        "src-arch-028",
+        "src-arch-029",
+        "src-arch-030",
+        "src-arch-001",
+        "src-arch-026"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/heritage-sites/mul-chowk.json"
+    },
+    {
+      "findingId": "finding-nag-bahal",
+      "entityId": "nag-bahal",
+      "category": "heritage-sites",
+      "title": "Nag Bahal",
+      "sources": [
+        "src-gapc-020",
+        "src-gapc-021",
+        "src-arch-037",
+        "src-gapc-023"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/nag-bahal.json"
+    },
+    {
+      "findingId": "finding-patan-durbar-square",
+      "entityId": "patan-durbar-square",
+      "category": "heritage-sites",
+      "title": "Patan Durbar Square",
+      "sources": [
+        "src-arch-001",
+        "src-arch-058",
+        "src-arch-003",
+        "src-arch-028",
+        "src-arch-025",
+        "src-arch-027",
+        "src-arch-004",
+        "src-arch-023"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/heritage-sites/patan-durbar-square.json"
+    },
+    {
+      "findingId": "finding-pimbahal-pokhari",
+      "entityId": "pimbahal-pokhari",
+      "category": "heritage-sites",
+      "title": "Pimbahal Pokhari",
+      "sources": [
+        "src-arch-053",
+        "src-arch-054",
+        "src-arch-055"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/pimbahal-pokhari.json"
+    },
+    {
+      "findingId": "finding-rato-machhindranath-temple",
+      "entityId": "rato-machhindranath-temple",
+      "category": "heritage-sites",
+      "title": "Rato Machhindranath Temples (Ta Bahal, Patan and Bungamati)",
+      "sources": [
+        "src-arch-016",
+        "src-arch-015",
+        "src-arch-014",
+        "src-arch-017"
+      ],
+      "confidence": "low",
+      "verification": "single-source",
+      "status": "pending-review",
+      "statusReason": "The Patan (Ta Bahal) temple's construction date, patron and roof description rest on a single student architecture report, and travel sources disagree with it. The Bungamati facts are well sourced, but the Patan temple details need verification against Department of Archaeology, DANAM or scholarly sources before publication.",
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/rato-machhindranath-temple.json"
+    },
+    {
+      "findingId": "finding-sundari-chowk",
+      "entityId": "sundari-chowk",
+      "category": "heritage-sites",
+      "title": "Sundari Chowk and Tusha Hiti",
+      "sources": [
+        "src-arch-023",
+        "src-arch-024",
+        "src-arch-025",
+        "src-arch-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/sundari-chowk.json"
+    },
+    {
+      "findingId": "finding-uku-bahal",
+      "entityId": "uku-bahal",
+      "category": "heritage-sites",
+      "title": "Uku Bahal (Rudravarna Mahavihar)",
+      "sources": [
+        "src-arch-056",
+        "src-arch-057",
+        "src-arch-010",
+        "src-arch-037"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/heritage-sites/uku-bahal.json"
+    },
+    {
+      "findingId": "finding-2015-earthquake-and-recovery",
+      "entityId": "2015-earthquake-and-recovery",
+      "category": "history",
+      "title": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "sources": [
+        "src-hist-031",
+        "src-hist-032",
+        "src-hist-033",
+        "src-hist-002"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/2015-earthquake-and-recovery.json"
+    },
+    {
+      "findingId": "finding-ashoka-stupas-of-patan",
+      "entityId": "ashoka-stupas-of-patan",
+      "category": "history",
+      "title": "The Four Ashoka Stupas of Patan",
+      "sources": [
+        "src-hist-029",
+        "src-hist-030",
+        "src-hist-002",
+        "src-hist-038"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/ashoka-stupas-of-patan.json"
+    },
+    {
+      "findingId": "finding-guthi-bill-2019",
+      "entityId": "guthi-bill-2019",
+      "category": "history",
+      "title": "The 2019 Guthi Bill Protests",
+      "sources": [
+        "src-hist-013",
+        "src-hist-014",
+        "src-hist-015",
+        "src-hist-016",
+        "src-hist-017",
+        "src-hist-014"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/history/guthi-bill-2019.json"
+    },
+    {
+      "findingId": "finding-history-of-lalitpur",
+      "entityId": "history-of-lalitpur",
+      "category": "history",
+      "title": "History of Lalitpur (Patan)",
+      "sources": [
+        "src-hist-002",
+        "src-hist-022",
+        "src-hist-023",
+        "src-hist-024",
+        "src-hist-026",
+        "src-hist-032",
+        "src-hist-037",
+        "src-hist-038",
+        "src-hist-039",
+        "src-hist-040"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/history-of-lalitpur.json"
+    },
+    {
+      "findingId": "finding-kathmandu-valley",
+      "entityId": "kathmandu-valley",
+      "category": "history",
+      "title": "The Kathmandu Valley",
+      "sources": [
+        "src-arch-058",
+        "src-hist-037",
+        "src-hist-038",
+        "src-hist-040"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/history/kathmandu-valley.json"
+    },
+    {
+      "findingId": "finding-lalitpur-city",
+      "entityId": "lalitpur-city",
+      "category": "history",
+      "title": "Lalitpur (Patan, Yala)",
+      "sources": [
+        "src-hist-002",
+        "src-arch-058",
+        "src-hist-037",
+        "src-hist-038",
+        "src-hist-033"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/history/lalitpur-city.json"
+    },
+    {
+      "findingId": "finding-licchavi-period",
+      "entityId": "licchavi-period",
+      "category": "history",
+      "title": "The Licchavi Period",
+      "sources": [
+        "src-hist-021",
+        "src-hist-038",
+        "src-hist-037",
+        "src-gapa-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/history/licchavi-period.json"
+    },
+    {
+      "findingId": "finding-malla-period",
+      "entityId": "malla-period",
+      "category": "history",
+      "title": "The Malla Period",
+      "sources": [
+        "src-hist-022",
+        "src-hist-039",
+        "src-hist-040",
+        "src-gapa-007",
+        "src-hist-001",
+        "src-hist-045"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/malla-period.json"
+    },
+    {
+      "findingId": "finding-nepal-sambat-era",
+      "entityId": "nepal-sambat-era",
+      "category": "history",
+      "title": "Nepal Sambat Era",
+      "sources": [
+        "src-fest-031",
+        "src-hist-028",
+        "src-hist-044",
+        "src-hist-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/nepal-sambat-era.json"
+    },
+    {
+      "findingId": "finding-newar-caste-structure",
+      "entityId": "newar-caste-structure",
+      "category": "history",
+      "title": "Newar Social Structure",
+      "sources": [
+        "src-gapa-007",
+        "src-hist-045",
+        "src-gapa-030",
+        "src-hist-001"
+      ],
+      "confidence": "medium",
+      "verification": "requires-cultural-review",
+      "status": "pending-review",
+      "statusReason": "Caste and social hierarchy is a sensitive subject. The main detailed source is Wikipedia's Newar caste system article (supported by Gellner & Adhikari 2019 and Toffin 2014 on specific points); group rankings and terminology should be reviewed by community members and a specialist before publication.",
+      "factChecks": 1,
+      "file": "content/topics/history/newar-caste-structure.json"
+    },
+    {
+      "findingId": "finding-newar-people",
+      "entityId": "newar-people",
+      "category": "history",
+      "title": "The Newar (Newa) People",
+      "sources": [
+        "src-hist-001",
+        "src-hist-021",
+        "src-gapa-007",
+        "src-arch-058",
+        "src-hist-040"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/newar-people.json"
+    },
+    {
+      "findingId": "finding-rana-period",
+      "entityId": "rana-period",
+      "category": "history",
+      "title": "The Rana Period and the Newars (1846–1951)",
+      "sources": [
+        "src-gapa-004",
+        "src-gapa-005",
+        "src-gapa-006",
+        "src-gapa-007",
+        "src-gapa-008",
+        "src-gapa-009",
+        "src-gapa-040"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 4,
+      "file": "content/topics/history/rana-period.json"
+    },
+    {
+      "findingId": "finding-shah-unification",
+      "entityId": "shah-unification",
+      "category": "history",
+      "title": "The Gorkha Conquest of the Kathmandu Valley (1768–1769)",
+      "sources": [
+        "src-hist-002",
+        "src-hist-022",
+        "src-hist-024",
+        "src-hist-026",
+        "src-hist-041",
+        "src-hist-001",
+        "src-gapa-007"
+      ],
+      "confidence": "medium",
+      "verification": "conflicting-sources",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/shah-unification.json"
+    },
+    {
+      "findingId": "finding-siddhi-narasimha-malla",
+      "entityId": "siddhi-narasimha-malla",
+      "category": "history",
+      "title": "Siddhi Narasimha Malla",
+      "sources": [
+        "src-hist-023",
+        "src-hist-024",
+        "src-hist-025",
+        "src-hist-002"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/history/siddhi-narasimha-malla.json"
+    },
+    {
+      "findingId": "finding-srinivasa-malla",
+      "entityId": "srinivasa-malla",
+      "category": "history",
+      "title": "Shrinivasa Malla",
+      "sources": [
+        "src-hist-025",
+        "src-hist-024"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/history/srinivasa-malla.json"
+    },
+    {
+      "findingId": "finding-bansuri",
+      "entityId": "bansuri",
+      "category": "instruments",
+      "title": "Bansuri (bamboo flute)",
+      "sources": [
+        "src-gapb-036",
+        "src-music-016",
+        "src-music-018",
+        "src-music-014",
+        "src-gapb-034",
+        "src-music-025",
+        "src-music-002"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/instruments/bansuri.json"
+    },
+    {
+      "findingId": "finding-bhusya",
+      "entityId": "bhusya",
+      "category": "instruments",
+      "title": "Bhusya cymbals",
+      "sources": [
+        "src-gapb-034",
+        "src-music-020",
+        "src-gapb-036",
+        "src-music-030",
+        "src-music-031"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/instruments/bhusya.json"
+    },
+    {
+      "findingId": "finding-dha",
+      "entityId": "dha",
+      "category": "instruments",
+      "title": "Dha (Dhaa) drum",
+      "sources": [
+        "src-music-022",
+        "src-music-011",
+        "src-music-037",
+        "src-gapb-034",
+        "src-gapb-036",
+        "src-music-025"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/instruments/dha.json"
+    },
+    {
+      "findingId": "finding-dhime",
+      "entityId": "dhime",
+      "category": "instruments",
+      "title": "Dhime (Dhimay) drum",
+      "sources": [
+        "src-music-001",
+        "src-gapb-034",
+        "src-music-013",
+        "src-gapb-036",
+        "src-music-035",
+        "src-music-025"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/instruments/dhime.json"
+    },
+    {
+      "findingId": "finding-jhyali",
+      "entityId": "jhyali",
+      "category": "instruments",
+      "title": "Jhyali cymbals",
+      "sources": [
+        "src-music-021",
+        "src-gapb-036",
+        "src-music-030"
+      ],
+      "confidence": "low",
+      "verification": "conflicting-sources",
+      "status": "pending-review",
+      "statusReason": "Sources conflict on size and on whether the Newar jhyali matches the Damai Panche baja instrument; Newar-specific construction and use need expert confirmation.",
+      "factChecks": 1,
+      "file": "content/topics/instruments/jhyali.json"
+    },
+    {
+      "findingId": "finding-khin",
+      "entityId": "khin",
+      "category": "instruments",
+      "title": "Khin drum (Dapha khin / Lala khin)",
+      "sources": [
+        "src-music-018",
+        "src-gapb-034",
+        "src-music-014",
+        "src-gapb-040",
+        "src-music-037",
+        "src-gapb-036",
+        "src-music-016"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/instruments/khin.json"
+    },
+    {
+      "findingId": "finding-mwali",
+      "entityId": "mwali",
+      "category": "instruments",
+      "title": "Mwali (Muhali)",
+      "sources": [
+        "src-gapb-035",
+        "src-gapb-036",
+        "src-gapb-037"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/instruments/mwali.json"
+    },
+    {
+      "findingId": "finding-naykhin",
+      "entityId": "naykhin",
+      "category": "instruments",
+      "title": "Naykhin drum",
+      "sources": [
+        "src-music-010",
+        "src-gapb-036",
+        "src-gapb-034",
+        "src-music-002"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/instruments/naykhin.json"
+    },
+    {
+      "findingId": "finding-pashchima",
+      "entityId": "pashchima",
+      "category": "instruments",
+      "title": "Pashchima drum",
+      "sources": [
+        "src-music-002",
+        "src-music-016",
+        "src-music-018",
+        "src-gapb-034",
+        "src-music-033"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "pending-review",
+      "statusReason": "Ensemble role and legend are sourced, but the drum's physical construction and playing technique could not be verified from accessible sources (the main scholarly source, Wegner 2023, was not reachable). Needs construction details before publication with an illustration.",
+      "factChecks": 2,
+      "file": "content/topics/instruments/pashchima.json"
+    },
+    {
+      "findingId": "finding-ponga",
+      "entityId": "ponga",
+      "category": "instruments",
+      "title": "Ponga trumpet",
+      "sources": [
+        "src-gapb-034",
+        "src-gapb-036",
+        "src-gapb-013"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/instruments/ponga.json"
+    },
+    {
+      "findingId": "finding-ta",
+      "entityId": "ta",
+      "category": "instruments",
+      "title": "Ta (Tah) cymbals",
+      "sources": [
+        "src-gapb-036",
+        "src-music-016",
+        "src-music-011",
+        "src-music-029",
+        "src-music-037",
+        "src-music-018"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/instruments/ta.json"
+    },
+    {
+      "findingId": "finding-harisiddhi",
+      "entityId": "harisiddhi",
+      "category": "jyapu-community",
+      "title": "Harisiddhi (Jala)",
+      "sources": [
+        "src-gapa-026",
+        "src-gapa-027",
+        "src-gapa-028",
+        "src-gapa-033"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/jyapu-community/harisiddhi.json"
+    },
+    {
+      "findingId": "finding-jyapu-community",
+      "entityId": "jyapu-community",
+      "category": "jyapu-community",
+      "title": "The Jyapu Community",
+      "sources": [
+        "src-hist-003",
+        "src-hist-007",
+        "src-gapa-030",
+        "src-cloth-014",
+        "src-hist-010",
+        "src-hist-017",
+        "src-gapa-007",
+        "src-hist-035",
+        "src-hist-043",
+        "src-hist-004",
+        "src-hist-004"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/jyapu-community/jyapu-community.json"
+    },
+    {
+      "findingId": "finding-jyapu-day",
+      "entityId": "jyapu-day",
+      "category": "jyapu-community",
+      "title": "Jyapu Day (Jyapu Diwas)",
+      "sources": [
+        "src-gapa-030",
+        "src-hist-011",
+        "src-hist-012"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/jyapu-community/jyapu-day.json"
+    },
+    {
+      "findingId": "finding-jyapu-livelihoods-today",
+      "entityId": "jyapu-livelihoods-today",
+      "category": "jyapu-community",
+      "title": "Jyapu Livelihoods: From Fields to City",
+      "sources": [
+        "src-cloth-014",
+        "src-gapa-030",
+        "src-gapa-031",
+        "src-gapa-014",
+        "src-gapa-032",
+        "src-gapa-016"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/jyapu-community/jyapu-livelihoods-today.json"
+    },
+    {
+      "findingId": "finding-thecho-village",
+      "entityId": "thecho-village",
+      "category": "jyapu-community",
+      "title": "Thecho",
+      "sources": [
+        "src-gapa-019",
+        "src-gapa-020",
+        "src-gapa-021",
+        "src-gapa-022",
+        "src-gapa-023",
+        "src-gapa-024",
+        "src-gapa-025"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/jyapu-community/thecho-village.json"
+    },
+    {
+      "findingId": "finding-nepal-bhasa-basic-vocabulary",
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "category": "language",
+      "title": "First words in Nepal Bhasa",
+      "sources": [
+        "src-lang-027",
+        "src-lang-028",
+        "src-lang-029"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/language/nepal-bhasa-basic-vocabulary.json"
+    },
+    {
+      "findingId": "finding-nepal-bhasa",
+      "entityId": "nepal-bhasa",
+      "category": "language",
+      "title": "Nepal Bhasa (Newar language)",
+      "sources": [
+        "src-lang-001",
+        "src-gapa-005",
+        "src-lang-007",
+        "src-lang-028"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/language/nepal-bhasa.json"
+    },
+    {
+      "findingId": "finding-nepal-sambat-calendar",
+      "entityId": "nepal-sambat-calendar",
+      "category": "language",
+      "title": "Nepal Sambat calendar",
+      "sources": [
+        "src-fest-031",
+        "src-lang-001"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/language/nepal-sambat-calendar.json"
+    },
+    {
+      "findingId": "finding-newar-literature",
+      "entityId": "newar-literature",
+      "category": "language",
+      "title": "Newar literature",
+      "sources": [
+        "src-lang-007",
+        "src-gapa-005",
+        "src-lang-001"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/language/newar-literature.json"
+    },
+    {
+      "findingId": "finding-dapha-bhajan",
+      "entityId": "dapha-bhajan",
+      "category": "music",
+      "title": "Dapha bhajan",
+      "sources": [
+        "src-music-016",
+        "src-music-018",
+        "src-gapb-040",
+        "src-music-002",
+        "src-gapb-034"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/music/dapha-bhajan.json"
+    },
+    {
+      "findingId": "finding-dhime-baja-groups",
+      "entityId": "dhime-baja-groups",
+      "category": "music",
+      "title": "Dhime baja groups",
+      "sources": [
+        "src-gapb-034",
+        "src-music-013",
+        "src-music-035",
+        "src-music-001"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/music/dhime-baja-groups.json"
+    },
+    {
+      "findingId": "finding-gunla-bajan",
+      "entityId": "gunla-bajan",
+      "category": "music",
+      "title": "Gunla Bajan",
+      "sources": [
+        "src-music-011",
+        "src-music-025",
+        "src-music-037",
+        "src-music-008",
+        "src-music-002"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/music/gunla-bajan.json"
+    },
+    {
+      "findingId": "finding-gyanmala-bhajan",
+      "entityId": "gyanmala-bhajan",
+      "category": "music",
+      "title": "Gyanmala Bhajan",
+      "sources": [
+        "src-gapb-038",
+        "src-gapb-039"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/music/gyanmala-bhajan.json"
+    },
+    {
+      "findingId": "finding-monsoon-music-rest",
+      "entityId": "monsoon-music-rest",
+      "category": "music",
+      "title": "Monsoon rest from instruments (Sithi Nakha to Gathamuga)",
+      "sources": [
+        "src-music-014",
+        "src-gapb-034",
+        "src-music-016"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/music/monsoon-music-rest.json"
+    },
+    {
+      "findingId": "finding-nasa-dyah-music-guild",
+      "entityId": "nasa-dyah-music-guild",
+      "category": "music",
+      "title": "Nasa Dyah music guilds and apprenticeship",
+      "sources": [
+        "src-gapb-034",
+        "src-music-008",
+        "src-music-013",
+        "src-music-025",
+        "src-music-035",
+        "src-music-002"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": "Published as a public outline only; secret initiation details are deliberately excluded.",
+      "factChecks": 1,
+      "file": "content/topics/music/nasa-dyah-music-guild.json"
+    },
+    {
+      "findingId": "finding-newar-music-tradition",
+      "entityId": "newar-music-tradition",
+      "category": "music",
+      "title": "Newar music tradition",
+      "sources": [
+        "src-music-002",
+        "src-music-008",
+        "src-gapb-034",
+        "src-music-016",
+        "src-music-025"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/music/newar-music-tradition.json"
+    },
+    {
+      "findingId": "finding-bahra-chuyegu",
+      "entityId": "bahra-chuyegu",
+      "category": "rituals",
+      "title": "Bahra Chuyegu (Girls’ Seclusion Rite)",
+      "sources": [
+        "src-cloth-010",
+        "src-rit-002",
+        "src-rit-036",
+        "src-cloth-009",
+        "src-rit-042",
+        "src-rit-041"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/bahra-chuyegu.json"
+    },
+    {
+      "findingId": "finding-bare-chuyegu",
+      "entityId": "bare-chuyegu",
+      "category": "rituals",
+      "title": "Bare Chuyegu (Monastic Initiation)",
+      "sources": [
+        "src-rit-057",
+        "src-rit-058",
+        "src-rit-059",
+        "src-rit-043",
+        "src-rit-042",
+        "src-rit-054"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/bare-chuyegu.json"
+    },
+    {
+      "findingId": "finding-digu-dyah",
+      "entityId": "digu-dyah",
+      "category": "rituals",
+      "title": "Digu Dyah (Lineage Deity Worship)",
+      "sources": [
+        "src-rit-005",
+        "src-arch-007"
+      ],
+      "confidence": "high",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/rituals/digu-dyah.json"
+    },
+    {
+      "findingId": "finding-ihi-bel-bibaha",
+      "entityId": "ihi-bel-bibaha",
+      "category": "rituals",
+      "title": "Ihi (Bel Bibaha)",
+      "sources": [
+        "src-cloth-010",
+        "src-rit-003",
+        "src-rit-036",
+        "src-rit-040",
+        "src-rit-041",
+        "src-cloth-009"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/rituals/ihi-bel-bibaha.json"
+    },
+    {
+      "findingId": "finding-janku-ceremony",
+      "entityId": "janku-ceremony",
+      "category": "rituals",
+      "title": "Janku (Old-Age Ceremonies)",
+      "sources": [
+        "src-cloth-010",
+        "src-rit-004",
+        "src-cloth-011",
+        "src-rit-050",
+        "src-rit-048"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/janku-ceremony.json"
+    },
+    {
+      "findingId": "finding-kayta-puja",
+      "entityId": "kayta-puja",
+      "category": "rituals",
+      "title": "Kayta Puja (Boys’ Loincloth Rite)",
+      "sources": [
+        "src-cloth-010",
+        "src-rit-043",
+        "src-rit-045",
+        "src-cloth-001"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/kayta-puja.json"
+    },
+    {
+      "findingId": "finding-macha-janko",
+      "entityId": "macha-janko",
+      "category": "rituals",
+      "title": "Macha Janko (First Rice Feeding)",
+      "sources": [
+        "src-cloth-010",
+        "src-rit-042",
+        "src-rit-049",
+        "src-rit-051"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/macha-janko.json"
+    },
+    {
+      "findingId": "finding-newar-death-rites",
+      "entityId": "newar-death-rites",
+      "category": "rituals",
+      "title": "Newar Death Rites",
+      "sources": [
+        "src-rit-037",
+        "src-hist-019",
+        "src-rit-042",
+        "src-rit-046",
+        "src-rit-005",
+        "src-fest-012"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/newar-death-rites.json"
+    },
+    {
+      "findingId": "finding-newar-wedding",
+      "entityId": "newar-wedding",
+      "category": "rituals",
+      "title": "Newar Wedding (Ihipa)",
+      "sources": [
+        "src-cloth-010",
+        "src-cloth-009",
+        "src-rit-044"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/rituals/newar-wedding.json"
+    },
+    {
+      "findingId": "finding-bhujimol-script",
+      "entityId": "bhujimol-script",
+      "category": "scripts",
+      "title": "Bhujimol script",
+      "sources": [
+        "src-lang-005",
+        "src-lang-007"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/scripts/bhujimol-script.json"
+    },
+    {
+      "findingId": "finding-nepal-scripts-revival",
+      "entityId": "nepal-scripts-revival",
+      "category": "scripts",
+      "title": "Reviving Ranjana and Nepal Lipi",
+      "sources": [
+        "src-lang-024",
+        "src-lang-026",
+        "src-lang-002",
+        "src-lang-004"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/scripts/nepal-scripts-revival.json"
+    },
+    {
+      "findingId": "finding-prachalit-script",
+      "entityId": "prachalit-script",
+      "category": "scripts",
+      "title": "Prachalit (Nepal Lipi) script",
+      "sources": [
+        "src-lang-004",
+        "src-lang-024",
+        "src-lang-026"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/scripts/prachalit-script.json"
+    },
+    {
+      "findingId": "finding-ranjana-script",
+      "entityId": "ranjana-script",
+      "category": "scripts",
+      "title": "Ranjana script",
+      "sources": [
+        "src-lang-002",
+        "src-lang-024",
+        "src-lang-026"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/scripts/ranjana-script.json"
+    },
+    {
+      "findingId": "finding-agam-dyah",
+      "entityId": "agam-dyah",
+      "category": "spirituality",
+      "title": "Agam (Secret Tantric Shrines)",
+      "sources": [
+        "src-arch-007",
+        "src-rit-059",
+        "src-rit-024"
+      ],
+      "confidence": "medium",
+      "verification": "requires-cultural-review",
+      "status": "restricted",
+      "statusReason": "Agam shrines and tantric initiation (diksha) are secret by tradition: access is limited to initiated members and initiates vow not to disclose teachings. Only the existence and public framing are documented; deity identities beyond published museum statements, rites and procedures are deliberately withheld pending cultural review.",
+      "factChecks": 1,
+      "file": "content/topics/spirituality/agam-dyah.json"
+    },
+    {
+      "findingId": "finding-ajima-mother-goddesses",
+      "entityId": "ajima-mother-goddesses",
+      "category": "spirituality",
+      "title": "Ajima (Mother Goddesses) and Harati",
+      "sources": [
+        "src-rit-013",
+        "src-rit-020",
+        "src-rit-025",
+        "src-cloth-010",
+        "src-rit-019",
+        "src-arch-012"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/ajima-mother-goddesses.json"
+    },
+    {
+      "findingId": "finding-bhairav-worship",
+      "entityId": "bhairav-worship",
+      "category": "spirituality",
+      "title": "Bhairav Worship",
+      "sources": [
+        "src-gapc-008",
+        "src-gapc-009",
+        "src-gapc-010",
+        "src-gapc-011",
+        "src-gapc-012"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 3,
+      "file": "content/topics/spirituality/bhairav-worship.json"
+    },
+    {
+      "findingId": "finding-chwasa",
+      "entityId": "chwasa",
+      "category": "spirituality",
+      "title": "Chwasa (Crossroads Offering Place)",
+      "sources": [
+        "src-rit-019"
+      ],
+      "confidence": "medium",
+      "verification": "single-source",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/spirituality/chwasa.json"
+    },
+    {
+      "findingId": "finding-dyah-chhen",
+      "entityId": "dyah-chhen",
+      "category": "spirituality",
+      "title": "Dyah Chhen (God House)",
+      "sources": [
+        "src-rit-024",
+        "src-arch-007"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/spirituality/dyah-chhen.json"
+    },
+    {
+      "findingId": "finding-ganesh-worship",
+      "entityId": "ganesh-worship",
+      "category": "spirituality",
+      "title": "Ganesh Worship among Newars",
+      "sources": [
+        "src-rit-023",
+        "src-hist-001",
+        "src-rit-033",
+        "src-rit-034",
+        "src-rit-027",
+        "src-rit-028",
+        "src-rit-029",
+        "src-rit-030",
+        "src-cloth-010"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/ganesh-worship.json"
+    },
+    {
+      "findingId": "finding-hindu-buddhist-syncretism",
+      "entityId": "hindu-buddhist-syncretism",
+      "category": "spirituality",
+      "title": "Hindu–Buddhist Coexistence among Newars",
+      "sources": [
+        "src-gapa-007",
+        "src-hist-001",
+        "src-rit-062",
+        "src-cloth-013",
+        "src-gapc-017",
+        "src-rit-057"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/hindu-buddhist-syncretism.json"
+    },
+    {
+      "findingId": "finding-kumari-of-patan",
+      "entityId": "kumari-of-patan",
+      "category": "spirituality",
+      "title": "Kumari of Patan",
+      "sources": [
+        "src-cloth-013",
+        "src-lang-016",
+        "src-rit-011",
+        "src-gapc-017"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/kumari-of-patan.json"
+    },
+    {
+      "findingId": "finding-kumbheshwar-shiva",
+      "entityId": "kumbheshwar-shiva",
+      "category": "spirituality",
+      "title": "Kumbheshwar Shiva and Janai Purnima",
+      "sources": [
+        "src-arch-011",
+        "src-arch-012",
+        "src-fest-044",
+        "src-rit-022",
+        "src-rit-017",
+        "src-cloth-017"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/kumbheshwar-shiva.json"
+    },
+    {
+      "findingId": "finding-nasa-dyah",
+      "entityId": "nasa-dyah",
+      "category": "spirituality",
+      "title": "Nasa Dyah (God of Music and Dance)",
+      "sources": [
+        "src-gapb-034",
+        "src-music-015",
+        "src-lang-043"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/nasa-dyah.json"
+    },
+    {
+      "findingId": "finding-newar-buddhism",
+      "entityId": "newar-buddhism",
+      "category": "spirituality",
+      "title": "Newar Buddhism (Vajrayana)",
+      "sources": [
+        "src-rit-008",
+        "src-arch-007",
+        "src-rit-057",
+        "src-rit-059",
+        "src-hist-001",
+        "src-gapa-007",
+        "src-rit-060",
+        "src-rit-061"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/newar-buddhism.json"
+    },
+    {
+      "findingId": "finding-rato-machhindranath-bunga-dyah",
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "category": "spirituality",
+      "title": "Bunga Dyah (Rato Machhindranath / Karunamaya)",
+      "sources": [
+        "src-rit-062",
+        "src-rit-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/rato-machhindranath-bunga-dyah.json"
+    },
+    {
+      "findingId": "finding-shakya-community",
+      "entityId": "shakya-community",
+      "category": "spirituality",
+      "title": "Shakya Community",
+      "sources": [
+        "src-rit-054",
+        "src-gapa-007",
+        "src-rit-058",
+        "src-rit-057",
+        "src-arch-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/spirituality/shakya-community.json"
+    },
+    {
+      "findingId": "finding-taleju",
+      "entityId": "taleju",
+      "category": "spirituality",
+      "title": "Taleju Bhawani",
+      "sources": [
+        "src-gapc-013",
+        "src-gapc-014",
+        "src-arch-001",
+        "src-gapc-016",
+        "src-gapc-017"
+      ],
+      "confidence": "medium",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": "Only publicly documented aspects are included. Taleju's image and tantric worship are restricted, so their details are deliberately left out.",
+      "factChecks": 3,
+      "file": "content/topics/spirituality/taleju.json"
+    },
+    {
+      "findingId": "finding-theravada-revival",
+      "entityId": "theravada-revival",
+      "category": "spirituality",
+      "title": "Theravada Buddhist Revival among the Newars",
+      "sources": [
+        "src-gapc-018",
+        "src-gapc-019"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 2,
+      "file": "content/topics/spirituality/theravada-revival.json"
+    },
+    {
+      "findingId": "finding-vajracharya-priests",
+      "entityId": "vajracharya-priests",
+      "category": "spirituality",
+      "title": "Vajracharya Priests (Gubhaju)",
+      "sources": [
+        "src-rit-054",
+        "src-gapa-007",
+        "src-rit-057",
+        "src-rit-059",
+        "src-arch-007"
+      ],
+      "confidence": "high",
+      "verification": "corroborated",
+      "status": "published",
+      "statusReason": null,
+      "factChecks": 1,
+      "file": "content/topics/spirituality/vajracharya-priests.json"
+    }
+  ]
+}

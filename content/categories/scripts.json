@@ -1,0 +1,15 @@
+{
+  "id": "scripts",
+  "order": 16,
+  "title": {
+    "en": "Scripts",
+    "ne": "लिपि",
+    "new": null
+  },
+  "blurb": "Ranjana, Prachalit and other scripts.",
+  "icon": "script",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

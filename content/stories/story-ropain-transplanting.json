@@ -1,0 +1,51 @@
+{
+  "id": "story-ropain-transplanting",
+  "entityId": "ropain-transplanting",
+  "title": "Sinajya: the work that cannot wait",
+  "category": "agriculture",
+  "status": "published",
+  "palette": [
+    "#7aa83b",
+    "#4e3b2a",
+    "#dfe9c3",
+    "#ffffff"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The rains arrive",
+      "narration": "When the monsoon reaches the valley, the young rice seedlings in the nursery beds are ready. Now they must be moved quickly into the flooded fields.",
+      "spoken": "When the monsoon reaches the valley, the young rice seedlings in the nursery beds are ready. Now they must be moved quickly into the flooded fields.",
+      "visual": "rice-field",
+      "audioId": "story-ropain-transplanting-1",
+      "hash": "47a0a2d21af9"
+    },
+    {
+      "n": 2,
+      "heading": "Do-or-die work",
+      "narration": "Jyapu farmers call this season sinajya, which people understand as hard work in a do-or-die situation. It is said that during sinajya they set aside even festivals and mourning to finish the planting.",
+      "spoken": "Jyapu farmers call this season sinajya, which people understand as hard work in a do-or-die situation. It is said that during sinajya they set aside even festivals and mourning to finish the planting.",
+      "visual": "storyteller",
+      "audioId": "story-ropain-transplanting-2",
+      "hash": "151011aa7673"
+    },
+    {
+      "n": 3,
+      "heading": "Asar fifteen",
+      "narration": "Around the fifteenth day of Asar, at the end of June, people plant seedlings, play in the mud and sing. The day is now celebrated as National Paddy Day.",
+      "spoken": "Around the fifteenth day of Asar, at the end of June, people plant seedlings, play in the mud and sing. The day is now celebrated as National Paddy Day.",
+      "visual": "rice-field",
+      "audioId": "story-ropain-transplanting-3",
+      "hash": "2896c91c94b3"
+    },
+    {
+      "n": 4,
+      "heading": "A strengthening meal",
+      "narration": "Elders hand out curd mixed with beaten rice to the tired planters. It is believed to restore their strength after a long day in the fields.",
+      "spoken": "Elders hand out curd mixed with beaten rice to the tired planters. It is believed to restore their strength after a long day in the fields.",
+      "visual": "food-plate",
+      "audioId": "story-ropain-transplanting-4",
+      "hash": "3c4c49ea72af"
+    }
+  ]
+}

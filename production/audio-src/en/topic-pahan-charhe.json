@@ -1,0 +1,18 @@
+{
+ "id": "topic-pahan-charhe",
+ "hash": "5826d3d8e52d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7075,
+ "text": "Pahan Charhe. A three-day spring festival of Kathmandu beginning on the fourteenth day of the dark fortnight of Chilla, when mother goddesses are carried in palanquins to meet, families feast with guests, and married daughters return home. Its melancholy seasonal song is played by bands in the processions, and neighbourhood bearers wear red, blue or yellow caps.",
+ "seconds": 22.5,
+ "charsPerSec": 16.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "story-nag-panchami",
+  "entityId": "nag-panchami",
+  "title": "The serpents of the lake",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#2e7d32",
+    "#c62828",
+    "#f9a825",
+    "#1565c0"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A valley of water",
+      "narration": "Legend says the Kathmandu Valley was once a lake full of serpents, until Manjushree cut the Chobhar ridge and the water drained away.",
+      "spoken": "Legend says the Kathmandu Valley was once a lake full of serpents, until Manjushree cut the Chobhar ridge and the water drained away.",
+      "visual": "mountain-valley",
+      "audioId": "story-nag-panchami-1",
+      "hash": "9def92066973"
+    },
+    {
+      "n": 2,
+      "heading": "Ponds for the nagas",
+      "narration": "Some serpents are said to live on in holy ponds such as Taudaha and Nag Pokhari, which devotees visit on Nag Panchami.",
+      "spoken": "Some serpents are said to live on in holy ponds such as Taudaha and Nag Pokhari, which devotees visit on Nag Panchami.",
+      "visual": "water-spout",
+      "audioId": "story-nag-panchami-2",
+      "hash": "78841435ec1f"
+    },
+    {
+      "n": 3,
+      "heading": "The painter at work",
+      "narration": "Chitrakar painters print serpent outlines with wooden blocks and colour them by hand, ready for the festival.",
+      "spoken": "Chitrakar painters print serpent outlines with wooden blocks and colour them by hand, ready for the festival.",
+      "visual": "painting",
+      "audioId": "story-nag-panchami-3",
+      "hash": "9be438c2edf3"
+    },
+    {
+      "n": 4,
+      "heading": "A picture over the door",
+      "narration": "On the fifth day of the bright half of Shrawan, the head of each household pastes the picture above the main door and offers milk and grass to the snake gods.",
+      "spoken": "On the fifth day of the bright half of Shrawan, the head of each household pastes the picture above the main door and offers milk and grass to the snake gods.",
+      "visual": "ritual-offering",
+      "audioId": "story-nag-panchami-4",
+      "hash": "ba6cce88e440"
+    }
+  ]
+}

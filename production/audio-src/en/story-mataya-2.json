@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-2",
+ "hash": "4e7958bbd44e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7508,
+ "text": "Volunteers have already walked the lanes on earlier nights, marking each shrine with vermilion and rice. At dawn, horn players and drummers lead the walkers out.",
+ "seconds": 10.325,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-gathamuga-charhe-3",
+ "hash": "324d1478de38",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7635,
+ "text": "At dusk a man painted as the demon goes round begging for food, followed by torch bearers, and circles the effigy three times.",
+ "seconds": 8.65,
+ "charsPerSec": 14.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,187 @@
+{
+  "id": "newar-buddhism",
+  "category": "spirituality",
+  "subcategory": "religious tradition",
+  "title": {
+    "en": "Newar Buddhism (Vajrayana)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newa Buddhism",
+    "Newar Vajrayana",
+    "Buddhamarga"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "baha / bahal",
+      "meaning": "Buddhist monastic courtyard"
+    },
+    {
+      "term": null,
+      "romanized": "bahi",
+      "meaning": "monastery type associated with the celibate tradition"
+    },
+    {
+      "term": null,
+      "romanized": "kvahpah dyah",
+      "meaning": "main public shrine deity of a monastery"
+    },
+    {
+      "term": null,
+      "romanized": "agam",
+      "meaning": "secret tantric shrine"
+    }
+  ],
+  "summary": "Newar Buddhism is the Vajrayana Buddhism of the Newars, kept alive by married householder clergy, Vajracharyas and Shakyas, in monastic courtyards (baha). Patan is the most Buddhist of the valley’s three old cities.",
+  "description": "Newar Buddhism is a form of Vajrayana (tantric Mahayana) Buddhism practised by the Newar people of the Kathmandu Valley. It is notable as a living Buddhist tradition that uses Sanskrit for ritual and study and has preserved many Sanskrit manuscripts, including nine key Mahayana texts (the navagrantha). Its clergy are not celibate: Vajracharyas serve as family priests for others, while Shakyas mostly perform rituals within their own families; both belong to hereditary monastery communities. Patron castes (Uray) and many Jyapu families support them. Every baha has a stupa (chaitya), a public shrine deity (kvahpah dyah) and a secret tantric shrine (agam) open only to initiated elders. Patan, with its many monasteries such as Kwa Baha (the Golden Temple) and Ha Baha, is regarded as the most Buddhist of the three historic cities. Major Buddhist festivals include Samyak, Gunla and the Bunga Dyah chariot festival. Today traditional Newar Buddhism faces competition from Theravada Buddhism.",
+  "history": "The distinctive Newar form seems to have taken shape by the 15th century; Valley scholarship grew after Indian monasteries were destroyed in the 12th century. Kwa Baha in Patan is traditionally said to have been founded in the 11th century by King Bhaskaradeva.",
+  "culturalSignificance": "Source of much of Patan’s art: paubha painting, metal sculpture, charya dance and gunla bajan music.",
+  "religiousSignificance": "Combines Mahayana devotion with tantric (Vajrayana) ritual; esoteric initiations are kept secret.",
+  "socialSignificance": "Organised around caste and patrilineal monastery membership rather than celibate monasticism.",
+  "traditions": [
+    "Married householder clergy",
+    "Daily worship in monasteries",
+    "Monastic initiation of boys (bare chuyegu)",
+    "Sanskrit liturgy"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": "Distinctive form from about the 15th century; roots far older.",
+  "communities": [
+    "Vajracharya",
+    "Shakya",
+    "Uray",
+    "Jyapu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Described as the most Buddhist of the three cities; Bajracharya.org lists 18 main bahals (sources disagree on the exact count)."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Mainly Hindu; Jyapu families there usually invite Brahman priests rather than Vajracharyas."
+    }
+  ],
+  "practices": [
+    "Daily liturgy (e.g. at Kwa Baha)",
+    "Gunla month observances",
+    "Samyak giving festival",
+    "Paubha and mandala making"
+  ],
+  "process": null,
+  "symbolism": [
+    "Chaitya as the Buddha’s presence",
+    "Vajra as the diamond-like nature of enlightenment"
+  ],
+  "events": [],
+  "facts": [
+    "Newar Buddhism is called the only living Buddhist tradition using Sanskrit.",
+    "Every baha has a stupa, a public shrine and a secret tantric shrine.",
+    "At Kwa Baha the chief priest is a young boy who serves for one month."
+  ],
+  "audiences": {
+    "child": "In Patan, many Buddhists worship in beautiful courtyards called bahals. Their priests can marry and have families, and their sons become little monks for a few days.",
+    "tourist": "Visit Kwa Baha (Golden Temple) near Patan Durbar Square to see a living Newar monastery that still keeps a full daily ritual schedule; follow the rules posted for visitors.",
+    "advanced": "Gellner’s Monk, Householder and Tantric Priest (1992) is the standard study; Hartmann and Min Bahadur Shakya discuss the replacement of ordination by initiation."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "vajrayana",
+      "relation": "form of"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "priests of"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "members of"
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "major monastery"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "monastic architecture"
+    },
+    {
+      "id": "samyak-mahadan",
+      "relation": "festival of"
+    },
+    {
+      "id": "gunla",
+      "relation": "sacred month of"
+    },
+    {
+      "id": "charya-nritya",
+      "relation": "ritual dance of"
+    }
+  ],
+  "sources": [
+    "src-rit-008",
+    "src-rit-015",
+    "src-rit-057",
+    "src-rit-059",
+    "src-rit-056",
+    "src-rit-055",
+    "src-rit-060",
+    "src-rit-061"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#D4AF37",
+      "#7B1E1E",
+      "#4A3B2A",
+      "#F5E6C8"
+    ],
+    "features": [
+      "monastery courtyard with central chaitya",
+      "gilded pagoda roof of main shrine",
+      "devotees making offerings"
+    ],
+    "caption": "Artistic reconstruction of a Patan monastery courtyard (baha)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which city is described as the most Buddhist in the valley?",
+      "options": [
+        "Patan",
+        "Bhaktapur",
+        "Pokhara",
+        "Birgunj"
+      ],
+      "answer": 0,
+      "explain": "Patan is described as the most Buddhist of the three cities."
+    },
+    {
+      "q": "What language is used for Newar Buddhist ritual?",
+      "options": [
+        "Sanskrit",
+        "English",
+        "Hindi",
+        "Tibetan only"
+      ],
+      "answer": 0,
+      "explain": "Sanskrit is the sacred language of Newar Buddhism."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

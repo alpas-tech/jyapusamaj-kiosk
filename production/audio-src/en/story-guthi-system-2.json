@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "86dc9e88dad6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7896,
+ "text": "The rice and rent from guthi land paid for temple repairs, water spouts, rest houses, feasts and festivals. Each guthi was led by its eldest member, called the thakali.",
+ "seconds": 12.475,
+ "charsPerSec": 13.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

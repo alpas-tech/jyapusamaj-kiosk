@@ -1,0 +1,349 @@
+[
+  {
+    "topic": "Haku Patasi",
+    "proposedId": "haku-patasi",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-002",
+      "src-cloth-003"
+    ]
+  },
+  {
+    "topic": "Jyapu women's full attire",
+    "proposedId": "jyapu-attire-female",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-002",
+      "src-cloth-001"
+    ]
+  },
+  {
+    "topic": "Jyapu men's attire (tapalan/suruwa)",
+    "proposedId": "jyapu-attire-male",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Integrated as Newa men's attire; no source describes a distinct Jyapu-only men's costume in Lalitpur, stated in entity text.",
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-014"
+    ]
+  },
+  {
+    "topic": "Bhaju topi / Jyapu cap",
+    "proposedId": "bhaju-topi",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "bhadgaule-topi",
+    "reason": "No source found using the term 'bhaju topi'. The sourced black Newa cap is the Bhadgaule topi; Jyapu coloured caps are covered in jyapu-attire-male.",
+    "sources": [
+      "src-cloth-015",
+      "src-cloth-014"
+    ]
+  },
+  {
+    "topic": "Bhadgaule topi (black cap)",
+    "proposedId": "bhadgaule-topi",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-015",
+      "src-cloth-016",
+      "src-cloth-017"
+    ]
+  },
+  {
+    "topic": "Gā shawl",
+    "proposedId": "ga-shawl",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-002",
+      "src-cloth-009"
+    ]
+  },
+  {
+    "topic": "Bhulaya ga (wedding shawl)",
+    "proposedId": "bhulaya-ga",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "ga-shawl",
+    "reason": "Single academic mention; folded into ga-shawl.",
+    "sources": [
+      "src-cloth-009"
+    ]
+  },
+  {
+    "topic": "Newar jewellery",
+    "proposedId": "newar-jewellery",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-004",
+      "src-cloth-005",
+      "src-cloth-008"
+    ]
+  },
+  {
+    "topic": "Tisa ornaments",
+    "proposedId": "tisa-ornaments",
+    "category": "clothing",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only a blog post title mentions 'Tisha (तिसा)' without any description; no reliable description found.",
+    "sources": [
+      "src-cloth-007"
+    ]
+  },
+  {
+    "topic": "Nyaykan",
+    "proposedId": "nyaykan",
+    "category": "clothing",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Term not found in any source consulted; may be a misspelling.",
+    "sources": []
+  },
+  {
+    "topic": "Tayo necklace",
+    "proposedId": "tayo-necklace",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-006",
+      "src-cloth-004",
+      "src-cloth-012"
+    ]
+  },
+  {
+    "topic": "Kalli anklets / tutibaggi",
+    "proposedId": "kalli-anklets",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-002",
+      "src-cloth-004"
+    ]
+  },
+  {
+    "topic": "Lunswan head ornament",
+    "proposedId": "lunswan",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "newar-jewellery",
+    "reason": "Covered within newar-jewellery and newar-bridal-attire.",
+    "sources": [
+      "src-cloth-004",
+      "src-cloth-007"
+    ]
+  },
+  {
+    "topic": "Tuki ear studs",
+    "proposedId": "tuki",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "newar-jewellery",
+    "reason": "Covered within newar-jewellery and janku-attire.",
+    "sources": [
+      "src-cloth-004",
+      "src-cloth-008"
+    ]
+  },
+  {
+    "topic": "Makashi, nyapu sikha, bhimpumaa, tikmaa, pyaakhan angu, ghau, kantha, tilhari, bulaki, sinkhwa chura",
+    "proposedId": "newar-jewellery-items",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "newar-jewellery",
+    "reason": "Individual items described inside newar-jewellery.",
+    "sources": [
+      "src-cloth-004",
+      "src-cloth-005",
+      "src-cloth-008"
+    ]
+  },
+  {
+    "topic": "Ihi / Bahra attire",
+    "proposedId": "ihi-attire",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-009",
+      "src-cloth-010",
+      "src-cloth-001"
+    ]
+  },
+  {
+    "topic": "Janku attire",
+    "proposedId": "janku-attire",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-010",
+      "src-cloth-001",
+      "src-cloth-004"
+    ]
+  },
+  {
+    "topic": "Kumari attire",
+    "proposedId": "kumari-attire",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Public appearance only; selection and private rites deliberately omitted.",
+    "sources": [
+      "src-cloth-013",
+      "src-cloth-012"
+    ]
+  },
+  {
+    "topic": "Newa bridal attire",
+    "proposedId": "newar-bridal-attire",
+    "category": "clothing",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-010",
+      "src-cloth-004",
+      "src-cloth-009"
+    ]
+  },
+  {
+    "topic": "Newar handloom weaving and dyeing (Chhipa/Ranjitkar)",
+    "proposedId": "newar-handloom-weaving",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-003"
+    ]
+  },
+  {
+    "topic": "Kayta puja loincloth / monk's robe (boys' rite attire)",
+    "proposedId": "kayta-puja-attire",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "jyapu-attire-male",
+    "reason": "Only brief mentions (loincloth, monk's robe, 'dressed as monks for the day'); too thin for an entity. Better covered by the rituals domain entity kayta-puja.",
+    "sources": [
+      "src-cloth-001",
+      "src-cloth-010",
+      "src-cloth-014"
+    ]
+  },
+  {
+    "topic": "Sayn kaytā silk trousers",
+    "proposedId": "sayn-kayta",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "jyapu-attire-male",
+    "reason": "Single encyclopedia source; mentioned in men's attire history.",
+    "sources": [
+      "src-cloth-001"
+    ]
+  },
+  {
+    "topic": "Parsi (long pleated sari) and bhāntānlan (girls' gown)",
+    "proposedId": "historic-newar-garments",
+    "category": "clothing",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Single Wikipedia mention without detail; needs further sources.",
+    "sources": [
+      "src-cloth-001"
+    ]
+  },
+  {
+    "topic": "Guniyo cholo worn with haku patasi in Thecho",
+    "proposedId": "guniyo-cholo",
+    "category": "clothing",
+    "status": "merged",
+    "mergedInto": "haku-patasi",
+    "reason": "Mentioned as a regional variation only.",
+    "sources": [
+      "src-cloth-018"
+    ]
+  },
+  {
+    "topic": "Haku Patasi Day / dress revival events by Jyapu Samaj",
+    "proposedId": "haku-patasi-day",
+    "category": "cultural-preservation",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "No source found for a dedicated Haku Patasi Day or Jyapu Samaj Lalitpur dress campaign; Jyapu Day (Yomari Punhi) dress rallies found only for Kathmandu (belongs to festivals domain).",
+    "sources": []
+  },
+  {
+    "topic": "Haku patasi colour symbolism (black = fertile soil, red = shakti) and widow/red-border rules",
+    "proposedId": "haku-patasi-symbolism",
+    "category": "clothing",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Appeared only in a search snippet from a travel site whose page returned 404; not verified, so not published.",
+    "sources": []
+  },
+  {
+    "topic": "Modern fashion reuse of haku patasi and Newar motifs",
+    "proposedId": "newar-fashion-revival",
+    "category": "cultural-preservation",
+    "status": "merged",
+    "mergedInto": "haku-patasi",
+    "reason": "Covered in haku-patasi timeline and newar-jewellery advanced note.",
+    "sources": [
+      "src-cloth-019",
+      "src-cloth-021"
+    ]
+  },
+  {
+    "topic": "Sukul straw mats of Siddhipur",
+    "proposedId": "sukul-weaving",
+    "category": "craftsmanship",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Mat weaving, not clothing; suggest arts/crafts domain.",
+    "sources": []
+  },
+  {
+    "topic": "Lalitpur Metropolitan City 'Report on Intangible Heritage of Lalitpur'",
+    "proposedId": "lmc-intangible-heritage-report",
+    "category": "clothing",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Government PDF did not respond (timeouts); should be checked for Lalitpur-specific dress data.",
+    "sources": []
+  },
+  {
+    "topic": "Jyapu Day 'Astamatrika' costume rallies",
+    "proposedId": "jyapu-day-costumes",
+    "category": "festivals",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Festival domain; Kathmandu-based reports only.",
+    "sources": []
+  }
+]

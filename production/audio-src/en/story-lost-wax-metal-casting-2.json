@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-2",
+ "hash": "52317e5c8619",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7737,
+ "text": "The wax figure is covered with fine clay mixed with cow dung, then thicker clay with rice husk. Each layer must dry before the next.",
+ "seconds": 8.375,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

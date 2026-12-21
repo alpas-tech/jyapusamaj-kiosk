@@ -1,0 +1,18 @@
+{
+ "id": "story-araniko-5",
+ "hash": "b29ddf11fdfa",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7834,
+ "text": "Araniko died in China in 1306. Nepal remembers him with stamps and with the Araniko Highway, and he is honoured as one of the country's national icons.",
+ "seconds": 9.975,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

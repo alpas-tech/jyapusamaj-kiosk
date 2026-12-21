@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "ea867e5e4152",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7001,
+ "text": "When a Newar baby is about five or six months old, the family asks a priest or astrologer to choose a lucky day for the first rice feeding, called Macha Janko.",
+ "seconds": 10.25,
+ "charsPerSec": 15.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

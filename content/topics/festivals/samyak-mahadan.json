@@ -1,0 +1,199 @@
+{
+  "id": "samyak-mahadan",
+  "category": "festivals",
+  "subcategory": "buddhist-almsgiving",
+  "title": {
+    "en": "Samyak Mahadan (Patan)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Samyak",
+    "Samyak Mahadana",
+    "Itilhana Samyak Mahadan"
+  ],
+  "nepalBhasa": [],
+  "summary": "A Newar Buddhist almsgiving festival held once every five years at Nag Bahal in Patan, where well over a hundred images of Dipankara Buddha are gathered and devotees give alms to their keepers and to the Buddhist community.",
+  "description": "Samyak Mahadan is a great almsgiving festival of Newar Buddhism. In Patan it is held every five years over two days in the courtyard of Nag Bahal. Images of Dipankara, a Buddha of the past, are brought from monasteries and households across Patan. The Kathmandu Post counted 127 of them. Images of Vasundhara, Arya Tara and other Buddhas and bodhisattvas are gathered too. Devotees give rice, sweets, money and other gifts to the images, their keepers, monks and the Buddhist community. The festival is organised by Hiranya Varna Mahavihar (the Golden Temple) through its Samyak committee. Rajkarnikars make the sweets and Chitrakars paint and decorate the images. Two days before, elders walk through the bahals and bahis of Patan, Kathmandu, Kirtipur and Bhaktapur, carrying umbrellas and accompanied by music, to read out invitations.",
+  "history": "The first Samyak Mahadan is said to have been held in Nepal Sambat 135 (1015 CE). One legend credits Bharibharo, son of King Bhaskar Dev, whose faith turned cow dung to gold, which he then shared. The Kathmandu Post reports that it was held every year until 1805, then moved to every five years when the Samyak guthis struggled to cover its costs.",
+  "culturalSignificance": "It is one of the largest gatherings of Newar Buddhist art and community, with each Dipankara image cared for by a hereditary group.",
+  "religiousSignificance": "Giving (dana) is a core Buddhist virtue. Dipankara is the Buddha linked with the tradition of almsgiving in Newar Buddhism.",
+  "socialSignificance": "Only registered monastic families and communities that bring their Dipankara images may sit to receive alms, and many see this as an inherited duty. Recipients may hold community feasts or donate what they receive.",
+  "traditions": [
+    "Assembling Dipankara images at Nag Bahal",
+    "Almsgiving to image keepers and monks",
+    "Invitation walk by elders under umbrellas",
+    "Lingo pole marking the start"
+  ],
+  "geography": [
+    "Nag Bahal, Patan",
+    "Hiranya Varna Mahavihar (Golden Temple), Patan"
+  ],
+  "period": "Said to date from Nepal Sambat 135 (1015 CE)",
+  "communities": [
+    "Newar Buddhists",
+    "Bajracharya and Shakya monastic families",
+    "Rajkarnikar (sweet makers)",
+    "Chitrakar (painters)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Held every five years at Nag Bahal."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Held every 12 years, at Durbar Square and at Bhuikhel near Swayambhu."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Held every year."
+    }
+  ],
+  "practices": [
+    "Offering rice (jaki) and sweets (mari)",
+    "Commoners give first, then organisers distribute offerings",
+    "Elders deliver invitations to monasteries across the valley"
+  ],
+  "process": null,
+  "symbolism": [
+    "Dipankara Buddha as the patron of giving"
+  ],
+  "events": [
+    "Pancha Dan (yearly almsgiving related to Samyak)"
+  ],
+  "facts": [
+    "The Kathmandu Post reported 127 Dipankara images at Nag Bahal.",
+    "Organisers packed about 2,500 rice packets for one festival.",
+    "The Kathmandu Post cited over a million visitors in 2016."
+  ],
+  "audiences": {
+    "child": "Every five years, Buddhist families in Patan carry their big statues of the Buddha Dipankara to one courtyard. Everyone comes to share food and gifts, because giving is an important Buddhist value.",
+    "tourist": "Held every five years over two days at Nag Bahal, Patan, near the Golden Temple. The courtyard is filled with richly dressed Dipankara images, and the crowds are huge.",
+    "advanced": "Its yearly counterpart, Pancha Dan in Gunla, shares the Dipankara iconography. The move from yearly to five-yearly in 1805 reflects how guthi resources shrank."
+  },
+  "timeline": [
+    {
+      "date": "Nepal Sambat 135 (1015 CE)",
+      "sortYear": 1015,
+      "label": "First Samyak Mahadan said to be held",
+      "sources": [
+        "src-fest-019",
+        "src-fest-020"
+      ]
+    },
+    {
+      "date": "1805 CE",
+      "sortYear": 1805,
+      "label": "Changed from a yearly to a five-yearly festival",
+      "sources": [
+        "src-fest-019"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "relation": "organised by"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "expression of"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "monastic families receive alms"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "monastic families receive alms"
+    },
+    {
+      "id": "pancha-dan",
+      "relation": "yearly counterpart"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "held in"
+    }
+  ],
+  "sources": [
+    "src-fest-019",
+    "src-fest-020",
+    "src-fest-021"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#d4a017",
+      "#8b0000",
+      "#f5f0e1",
+      "#2f4f4f"
+    ],
+    "features": [
+      "Rows of large Dipankara Buddha images",
+      "Images dressed in rich cloth and crowns",
+      "Devotees offering rice and sweets",
+      "Brick monastery courtyard"
+    ],
+    "caption": "Artistic reconstruction of Samyak Mahadan at Nag Bahal"
+  },
+  "story": {
+    "title": "The great giving",
+    "scenes": [
+      {
+        "heading": "A thousand years of giving",
+        "narration": "Tradition says the first Samyak Mahadan was held in Nepal Sambat 135, or 1015 CE. A legend tells of a prince whose faith turned cow dung into gold, which he then shared with everyone.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The invitation",
+        "narration": "Two days before the festival, elders carrying umbrellas walk through the monasteries of Patan, Kathmandu, Kirtipur and Bhaktapur, reading invitations to the sound of drums.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Buddhas gather",
+        "narration": "Images of Dipankara Buddha are carried from across Patan to the courtyard of Nag Bahal, where they sit in rows, dressed in rich cloth.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "Every five years",
+        "narration": "Devotees give rice, sweets and money. The festival was held every year until 1805, and today Patan holds it every five years.",
+        "visual": "ritual-offering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "How often is Samyak Mahadan held in Patan?",
+      "options": [
+        "Every year",
+        "Every five years",
+        "Every twelve years",
+        "Every hundred years"
+      ],
+      "answer": 1,
+      "explain": "Patan holds it every five years; Kathmandu every 12; Bhaktapur yearly."
+    },
+    {
+      "q": "Which Buddha's images are gathered for Samyak?",
+      "options": [
+        "Dipankara",
+        "Maitreya",
+        "Amitabha",
+        "Vairochana"
+      ],
+      "answer": 0,
+      "explain": "Images of Dipankara Buddha are assembled at Nag Bahal."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

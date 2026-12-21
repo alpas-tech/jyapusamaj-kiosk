@@ -1,0 +1,51 @@
+{
+  "id": "story-swanti-tihar",
+  "entityId": "swanti-tihar",
+  "title": "Five days of Swanti",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#f39c12",
+    "#c0392b",
+    "#f7dc6f",
+    "#1c2833"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Crows and dogs",
+      "narration": "Swanti begins by honouring animals linked with death. Food is left on the roof for crows, and the next day dogs are garlanded and fed.",
+      "spoken": "Swanti begins by honouring animals linked with death. Food is left on the roof for crows, and the next day dogs are garlanded and fed.",
+      "visual": "ritual-offering",
+      "audioId": "story-swanti-tihar-1",
+      "hash": "206e229c40ff"
+    },
+    {
+      "n": 2,
+      "heading": "Welcoming Lakshmi",
+      "narration": "On the third day cows are honoured, and at night families install a new painting of Lakshmi, draw a sand mandala and offer coins for prosperity.",
+      "spoken": "On the third day cows are honoured, and at night families install a new painting of Lakshmi, draw a sand mandala and offer coins for prosperity.",
+      "visual": "lamp",
+      "audioId": "story-swanti-tihar-2",
+      "hash": "a2a88c0883c0"
+    },
+    {
+      "n": 3,
+      "heading": "Worship of the self",
+      "narration": "On the fourth day, Mha Puja, each person sits before their own mandala and is honoured as sacred. It is also the first day of the Nepal Sambat New Year.",
+      "spoken": "On the fourth day, Mha Puja, each person sits before their own mandala and is honoured as sacred. It is also the first day of the Nepal Sambat New Year.",
+      "visual": "ritual-offering",
+      "audioId": "story-swanti-tihar-3",
+      "hash": "6c0d1f717754"
+    },
+    {
+      "n": 4,
+      "heading": "Brothers and sisters",
+      "narration": "On the fifth day, Kija Puja, sisters worship their brothers with long wicks, sacred threads and fruit, and brothers give gifts in return.",
+      "spoken": "On the fifth day, Kija Puja, sisters worship their brothers with long wicks, sacred threads and fruit, and brothers give gifts in return.",
+      "visual": "community-gathering",
+      "audioId": "story-swanti-tihar-4",
+      "hash": "b673b3d8b4b1"
+    }
+  ]
+}

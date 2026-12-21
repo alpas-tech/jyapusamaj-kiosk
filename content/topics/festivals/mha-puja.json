@@ -1,0 +1,215 @@
+{
+  "id": "mha-puja",
+  "category": "festivals",
+  "subcategory": "household-ritual",
+  "title": {
+    "en": "Mha Puja",
+    "ne": null,
+    "new": "म्हपुजा"
+  },
+  "altNames": [
+    "Worship of the Self",
+    "Mhapuja"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "म्हपुजा",
+      "romanized": "Mha Puja",
+      "meaning": "Worship of the self or body"
+    },
+    {
+      "term": null,
+      "romanized": "Sagan Biyegu",
+      "meaning": "Giving the auspicious sagan offering"
+    },
+    {
+      "term": "खेलु इता:",
+      "romanized": "khelu itah",
+      "meaning": "Long burning wick"
+    },
+    {
+      "term": "क्वखा",
+      "romanized": "kwakha",
+      "meaning": "Sacred thread"
+    },
+    {
+      "term": "त:सिब्व",
+      "romanized": "tahsibwa",
+      "meaning": "Citron, symbol of long life"
+    }
+  ],
+  "summary": "A Newar ritual of worshipping one's own body and self, held on the evening of the first day of the Nepal Sambat year during Swanti, with a mandala drawn for each family member.",
+  "description": "Mha Puja, meaning worship of the self or body, is held on Kartik Shukla Pratipada, the day after Laxmi Puja and the first day of the Nepal Sambat year. Each family member sits cross-legged, in order from eldest to youngest, before a mandala drawn on the floor. The mandala is a lotus of eight petals made from limestone powder, with a small circle of mustard oil at its centre. Around it are rings of rice, black lentils, soybeans, unhusked rice and puffed rice, which vary by family. Two extra mandalas are drawn for the messengers of death, and others for the water pitcher, winnowing tray and broom. The woman of the house gives each person tika, a long burning wick, a sacred thread and a basket of fruit including citron. Then comes sagan: a dab of yoghurt, followed by boiled egg, smoked fish and rice wine. A feast follows, served on a plate arranged as a mandala, with beaten rice in the centre and eight side dishes for the eight mother goddesses.",
+  "history": "The Kathmandu Post notes that the origin of Mha Puja is undocumented and that it has been passed down within Newa families.",
+  "culturalSignificance": "It is a uniquely Newar ritual that puts the living self at the centre, rather than gods or ancestors.",
+  "religiousSignificance": "It purifies body, speech and mind before the new year and seeks long life and freedom from danger. The mandala is read as a map of the self and the cosmos.",
+  "socialSignificance": "The whole family sits together in order of age. Today many urban families shorten the ritual or use brass or copper mandala plates, and migration means many relatives now celebrate abroad.",
+  "traditions": [
+    "Drawing a mandala for each person",
+    "Tika, wick, thread and fruit given by the woman of the house",
+    "Sagan offering",
+    "Mandala-arranged feast"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Newar diaspora"
+  ],
+  "period": null,
+  "communities": [
+    "Newar families (Hindu and Buddhist)"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Seating from eldest to youngest",
+    "Lighting long wicks",
+    "Receiving sagan with rice wine poured three times",
+    "Leaving the plates overnight and sweeping the next day"
+  ],
+  "process": [
+    {
+      "step": "Cleaning",
+      "detail": "The house is cleaned and the ritual area prepared."
+    },
+    {
+      "step": "Drawing mandalas",
+      "detail": "A mandala is drawn for each family member, two for the messengers of death, and others for household objects."
+    },
+    {
+      "step": "Worship of the mandala",
+      "detail": "Each person offers food, thread, coloured paste, incense, wicks and flowers to their own mandala."
+    },
+    {
+      "step": "Blessing",
+      "detail": "The woman of the house gives tika, a long wick, sacred thread and a fruit basket with citron."
+    },
+    {
+      "step": "Sagan",
+      "detail": "Yoghurt, boiled egg, smoked fish and rice wine are given."
+    },
+    {
+      "step": "Feast",
+      "detail": "A meal is served on a mandala-arranged plate. The plates are left overnight."
+    }
+  ],
+  "symbolism": [
+    "Citron for long life",
+    "Mandala as a microcosm of the self",
+    "Eight side dishes for the Astamatrika (Ajima)"
+  ],
+  "events": [
+    "Nepal Sambat New Year",
+    "Swanti"
+  ],
+  "facts": [
+    "Mha Puja is held on the first day of the Nepal Sambat year.",
+    "Two extra mandalas are drawn for the messengers of death.",
+    "Rice wine in the sagan is refilled three times."
+  ],
+  "audiences": {
+    "child": "On Mha Puja, every person in the family sits in front of their own beautiful floor drawing, called a mandala, and is treated as special. It is a way of saying thank you to your own body and wishing for a long life.",
+    "tourist": "Held on the evening of the Nepal Sambat New Year (October–November) inside family homes. It is private, so visitors see it only if invited.",
+    "advanced": "Practice is adapting, for example with stencils, metal mandala plates and shortened rites. Elders interviewed by The Kathmandu Post accept shortening only if the key steps are kept."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "swanti-tihar",
+      "relation": "fourth day of"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "relation": "held on"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "feast dishes honour"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "served at feast"
+    },
+    {
+      "id": "aila",
+      "relation": "rice spirit offered in sagan"
+    }
+  ],
+  "sources": [
+    "src-fest-029",
+    "src-fest-030",
+    "src-fest-032"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#f5f5f5",
+      "#c0392b",
+      "#f1c40f",
+      "#6d4c41"
+    ],
+    "features": [
+      "Eight-petalled lotus mandala on the floor",
+      "Rings of rice, lentils and puffed rice",
+      "Long burning cotton wick",
+      "Basket of fruit with citron"
+    ],
+    "caption": "Artistic reconstruction of a Mha Puja mandala"
+  },
+  "story": {
+    "title": "Honouring the self",
+    "scenes": [
+      {
+        "heading": "A new year evening",
+        "narration": "On the first evening of the Nepal Sambat year, Newar families clean their homes and prepare a row of mandalas on the floor.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "A mandala for each",
+        "narration": "Each mandala is a lotus of eight petals drawn in white powder, with a circle of oil at the centre and rings of rice and lentils. Two extra mandalas are drawn for the messengers of death.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Gifts of long life",
+        "narration": "Sitting from eldest to youngest, each person receives tika, a long burning wick, a sacred thread and a basket of fruit with citron for long life.",
+        "visual": "lamp"
+      },
+      {
+        "heading": "Sagan and feast",
+        "narration": "The woman of the house gives sagan of yoghurt, egg, fish and rice wine. A feast follows, its plate arranged like a mandala with eight dishes for the mother goddesses.",
+        "visual": "food-plate"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"Mha Puja\" mean?",
+      "options": [
+        "Worship of the moon",
+        "Worship of the self",
+        "Worship of crows",
+        "Worship of brothers"
+      ],
+      "answer": 1,
+      "explain": "Mha Puja means worship of the self or body."
+    },
+    {
+      "q": "Which fruit in the basket symbolises long life?",
+      "options": [
+        "Banana",
+        "Citron",
+        "Apple",
+        "Pomegranate"
+      ],
+      "answer": 1,
+      "explain": "Citron (tahsibwa) symbolises long life."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

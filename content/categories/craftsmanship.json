@@ -1,0 +1,15 @@
+{
+  "id": "craftsmanship",
+  "order": 9,
+  "title": {
+    "en": "Craftsmanship",
+    "ne": "शिल्पकला",
+    "new": null
+  },
+  "blurb": "Metal casting, carving, pottery and other crafts.",
+  "icon": "metal-craft",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

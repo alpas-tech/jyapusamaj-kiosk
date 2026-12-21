@@ -1,0 +1,17 @@
+{
+ "id": "topic-newar-handloom-weaving",
+ "hash": "c0893639fb73",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7550,
+ "text": "नेवा हाते तान बुनाइ र रंगाइ। बुनाइ कुनै बेला काठमाडौँ उपत्यकाको प्रमुख घरेलु उद्योग थियो। धेरै नेवा घरमा हाते तान हुन्थ्यो, ज्यापु परिवारहरूले आफ्नै कालो पतासि बुन्थे, र छिपा, रञ्जितकार, रंगरेजहरूले कपडा रंगाउँथे।",
+ "seconds": 19.48,
+ "charsPerSec": 10.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

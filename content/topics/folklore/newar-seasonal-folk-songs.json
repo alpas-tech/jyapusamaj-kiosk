@@ -1,0 +1,163 @@
+{
+  "id": "newar-seasonal-folk-songs",
+  "category": "folklore",
+  "subcategory": "folk song",
+  "title": {
+    "en": "Newar seasonal and folk songs",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Newa folk songs",
+    "Jyapu folk songs"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Sinājyā",
+      "meaning": "summer song type, associated with rice transplanting"
+    },
+    {
+      "term": null,
+      "romanized": "Tukājyā",
+      "meaning": "monsoon song type"
+    },
+    {
+      "term": null,
+      "romanized": "Silu mye",
+      "meaning": "autumn song type"
+    },
+    {
+      "term": null,
+      "romanized": "Holi mye",
+      "meaning": "late-winter (Shishir) song type"
+    },
+    {
+      "term": null,
+      "romanized": "Dāphā",
+      "meaning": "devotional songs based on classical ragas, sung by dapha groups"
+    },
+    {
+      "term": null,
+      "romanized": "Sitalā Māju",
+      "meaning": "early-19th-century winter lament, one of the six seasonal songs"
+    }
+  ],
+  "summary": "Newar folk song follows the seasons and the farming year, from rice-transplanting songs to devotional dapha hymns, laments such as Sitala Maju and the beloved ballad Rajamati. Many are sung by Jyapu farmer groups.",
+  "description": "Traditional Newar songs include hymns to deities, songs of love and marriage, ballads, historical narratives and songs of rice transplanting. Newar music assigns song types to the six seasons: sinajya in summer, tukajya in the monsoon, silu mye in autumn, the Malshree melody in early winter at Mohani (Dashain), holi mye in late winter and vasanta in spring. Devotional dapha songs are based on classical ragas sung according to season and time of day, and are performed by dapha groups, among them groups of farmers; keeping these groups going from one generation to the next is a recognised challenge. Some songs remember history: Sitala Maju, a winter lament from the early 19th century by an unknown composer, mourns the expulsion of children from the valley ordered by King Rana Bahadur Shah, who feared they would spread smallpox. The best-known Newar ballad, Rajamati, tells of a young man's unsuccessful love for a girl named Rajamati; it was recorded on a gramophone disc in Kolkata in 1908. Music is central to Jyapu life, which is why many of these songs are associated with farmer neighbourhoods, though detailed sources on specifically Jyapu song repertoires in Lalitpur are still limited.",
+  "history": null,
+  "culturalSignificance": "The seasonal song cycle mirrors the agricultural and festival year of the valley.",
+  "religiousSignificance": null,
+  "socialSignificance": "Song and music groups, often linked to guthis, bind neighbourhoods together; continuity among younger generations is a concern.",
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)"
+  ],
+  "period": null,
+  "communities": [
+    "Newar people",
+    "Jyapu community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Seasonal singing",
+    "Dapha group singing",
+    "Singing in the fields at planting time"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Newar music matches different song types to six seasons.",
+    "Sitala Maju is an early-19th-century lament sung in winter.",
+    "The ballad Rajamati was recorded on gramophone in Kolkata in 1908.",
+    "Dapha songs are based on classical ragas."
+  ],
+  "audiences": {
+    "child": "Newar people have special songs for every season – songs for planting rice, songs for the rains, and songs for winter. Some tell sad stories from long ago.",
+    "tourist": "Listen for devotional dapha singing and seasonal songs at festivals in Patan and other Newar towns; the ballad Rajamati is widely known and often performed.",
+    "advanced": "Sources disagree on Rajamati's origin (a 1908 composition/recording by Seturam Shrestha vs an early-19th-century folk origin). Detailed Jyapu-specific song ethnography is not yet integrated here."
+  },
+  "timeline": [
+    {
+      "date": "1908",
+      "sortYear": 1908,
+      "label": "Rajamati recorded on gramophone disc in Kolkata",
+      "sources": [
+        "src-lang-043"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "devotional genre"
+    },
+    {
+      "id": "newar-music-tradition",
+      "relation": "part of"
+    },
+    {
+      "id": "ropain-transplanting",
+      "relation": "sung at"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "related seasonal music"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "sung by"
+    },
+    {
+      "id": "mohani-dashain",
+      "relation": "Malshree melody of"
+    }
+  ],
+  "sources": [
+    "src-lang-043",
+    "src-lang-044",
+    "src-lang-031",
+    "src-lang-011"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "musicians",
+    "palette": [
+      "#8b4513",
+      "#f4a460",
+      "#556b2f",
+      "#fdf5e6"
+    ],
+    "features": [
+      "group of singers seated in a rest house",
+      "harmonium and drum",
+      "rice fields in the background",
+      "seasonal wheel of six seasons"
+    ],
+    "caption": "Artistic impression of a Newar song group."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is Sitala Maju about?",
+      "options": [
+        "Children expelled from the valley for fear of smallpox",
+        "A rice harvest",
+        "A royal wedding",
+        "Building a temple"
+      ],
+      "answer": 0,
+      "explain": "It mourns the expulsion of children ordered by King Rana Bahadur Shah, who feared smallpox."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

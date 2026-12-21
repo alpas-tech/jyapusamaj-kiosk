@@ -1,0 +1,51 @@
+{
+  "id": "story-nepal-sambat-new-year",
+  "entityId": "nepal-sambat-new-year",
+  "title": "The year that cleared all debts",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#8b0000",
+    "#000000",
+    "#f4d03f",
+    "#ffffff"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A merchant's gift",
+      "narration": "Folklore tells of the merchant Sankhadhar Sakhwa, who is said to have turned sand into gold and used it to pay off the debts of all the people of the valley.",
+      "spoken": "Folklore tells of the merchant Sankhadhar Sakhwa, who is said to have turned sand into gold and used it to pay off the debts of all the people of the valley.",
+      "visual": "storyteller",
+      "audioId": "story-nepal-sambat-new-year-1",
+      "hash": "632af4358c07"
+    },
+    {
+      "n": 2,
+      "heading": "A new era",
+      "narration": "The Nepal Sambat era began in 879 CE. It became the calendar of the valley's kingdoms and stayed in state use until the time of Prithvi Narayan Shah.",
+      "spoken": "The Nepal Sambat era began in 879 CE. It became the calendar of the valley's kingdoms and stayed in state use until the time of Prithvi Narayan Shah.",
+      "visual": "calendar",
+      "audioId": "story-nepal-sambat-new-year-2",
+      "hash": "17a22d0aa0b0"
+    },
+    {
+      "n": 3,
+      "heading": "New Year at home",
+      "narration": "Each year the New Year falls during Swanti. In the evening, families sit before their mandalas for Mha Puja, the worship of the self.",
+      "spoken": "Each year the New Year falls during Swanti. In the evening, families sit before their mandalas for Mha Puja, the worship of the self.",
+      "visual": "ritual-offering",
+      "audioId": "story-nepal-sambat-new-year-3",
+      "hash": "be8ddb5527a4"
+    },
+    {
+      "n": 4,
+      "heading": "Bhintuna in the streets",
+      "narration": "By day, Newa communities fill the streets with Bhintuna rallies in traditional dress, with drums and dances, celebrating the new year.",
+      "spoken": "By day, Newa communities fill the streets with Bhintuna rallies in traditional dress, with drums and dances, celebrating the new year.",
+      "visual": "procession",
+      "audioId": "story-nepal-sambat-new-year-4",
+      "hash": "8e21689c26dc"
+    }
+  ]
+}

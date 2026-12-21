@@ -1,0 +1,4256 @@
+{
+  "count": 345,
+  "events": [
+    {
+      "date": "c. 400 CE",
+      "sortYear": 400,
+      "label": "Licchavi dynasty rules the Kathmandu Valley",
+      "sources": [
+        "src-hist-021"
+      ],
+      "entityId": "licchavi-period",
+      "entityTitle": "The Licchavi Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "c. 400–879 CE",
+      "sortYear": 400,
+      "label": "Licchavi inscriptions already contain Newar words",
+      "sources": [
+        "src-hist-001",
+        "src-hist-021"
+      ],
+      "entityId": "newar-people",
+      "entityTitle": "The Newar (Newa) People",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "c. 400–425 CE",
+      "sortYear": 412,
+      "label": "Earliest recorded water system, attributed to King Vrishadeva",
+      "sources": [
+        "src-arch-020"
+      ],
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "5th century CE",
+      "sortYear": 450,
+      "label": "Earliest traces of the guthi system in Licchavi Nepal",
+      "sources": [
+        "src-hist-016",
+        "src-hist-018"
+      ],
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions",
+      "status": "published"
+    },
+    {
+      "date": "464 CE",
+      "sortYear": 464,
+      "label": "Manadeva I's inscription at Changu Narayan, the earliest known Licchavi record",
+      "sources": [
+        "src-hist-021",
+        "src-hist-038"
+      ],
+      "entityId": "licchavi-period",
+      "entityTitle": "The Licchavi Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "c. 550 CE",
+      "sortYear": 550,
+      "label": "First known hiti at Hadigaon, Kathmandu",
+      "sources": [
+        "src-arch-020"
+      ],
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "570 CE",
+      "sortYear": 570,
+      "label": "Manga Hiti built in Patan",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021"
+      ],
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "570 CE",
+      "sortYear": 570,
+      "label": "Built, according to its foundation inscription",
+      "sources": [
+        "src-arch-020",
+        "src-arch-021"
+      ],
+      "entityId": "manga-hiti",
+      "entityTitle": "Manga Hiti",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "c. 400–750 CE",
+      "sortYear": 575,
+      "label": "Licchavi period: roots of Newar architecture",
+      "sources": [
+        "src-arch-031"
+      ],
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "6th century CE",
+      "sortYear": 600,
+      "label": "Bhasa Vamsavali dates yomari-making to the time of Amshuverma",
+      "sources": [
+        "src-fest-036"
+      ],
+      "entityId": "yomari-punhi",
+      "entityTitle": "Yomari Punhi",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "6th–7th century (traditional)",
+      "sortYear": 600,
+      "label": "Founded by King Shivadeva according to tradition",
+      "sources": [
+        "src-arch-056",
+        "src-arch-057"
+      ],
+      "entityId": "uku-bahal",
+      "entityTitle": "Uku Bahal (Rudravarna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "6th century CE (chronicle claim)",
+      "sortYear": 605,
+      "label": "Bhasa Vamsavali states yomari were made from the time of King Amshuverma",
+      "sources": [
+        "src-fest-036",
+        "src-food-006"
+      ],
+      "entityId": "yomari",
+      "entityTitle": "Yomari",
+      "category": "food",
+      "status": "published"
+    },
+    {
+      "date": "605 CE",
+      "sortYear": 605,
+      "label": "Stele of Licchavi king Amshuverma",
+      "sources": [
+        "src-arch-014"
+      ],
+      "entityId": "bungamati",
+      "entityTitle": "Bungamati",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "c. 605–641 CE",
+      "sortYear": 605,
+      "label": "Amshuverma holds the throne",
+      "sources": [
+        "src-hist-021",
+        "src-hist-038"
+      ],
+      "entityId": "licchavi-period",
+      "entityTitle": "The Licchavi Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "640–683 CE",
+      "sortYear": 640,
+      "label": "Reign of Narendra Deva, to which tradition dates the start of the chariot procession",
+      "sources": [
+        "src-fest-001",
+        "src-fest-006"
+      ],
+      "entityId": "rato-machhindranath-jatra",
+      "entityTitle": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "6th–8th century",
+      "sortYear": 650,
+      "label": "Licchavi period: 105 surviving Patan chaityas",
+      "sources": [
+        "src-arch-046"
+      ],
+      "entityId": "chaitya",
+      "entityTitle": "Chaitya: Votive Stupas",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "733 CE",
+      "sortYear": 733,
+      "label": "Last known Licchavi inscription",
+      "sources": [
+        "src-hist-038"
+      ],
+      "entityId": "licchavi-period",
+      "entityTitle": "The Licchavi Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "8th century",
+      "sortYear": 750,
+      "label": "Stele with Buddhist sculptures placed (Licchavi period)",
+      "sources": [
+        "src-gapc-020",
+        "src-gapc-021"
+      ],
+      "entityId": "nag-bahal",
+      "entityTitle": "Nag Bahal",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "7th–9th century",
+      "sortYear": 800,
+      "label": "Earliest dated struts at Yetakha Baha",
+      "sources": [
+        "src-arch-041"
+      ],
+      "entityId": "newar-wood-carving",
+      "entityTitle": "Newar Wood Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "8th–9th century",
+      "sortYear": 850,
+      "label": "Standing Buddha relief at Bhinche Baha, Patan",
+      "sources": [
+        "src-arch-049"
+      ],
+      "entityId": "stone-carving",
+      "entityTitle": "Newar Stone Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "20 October 879 CE",
+      "sortYear": 879,
+      "label": "Start of the Nepal Sambat era",
+      "sources": [
+        "src-fest-031"
+      ],
+      "entityId": "nepal-sambat-new-year",
+      "entityTitle": "Nepal Sambat New Year",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "20 October 879 CE",
+      "sortYear": 879,
+      "label": "Nepal Sambat era begins",
+      "sources": [
+        "src-fest-031",
+        "src-hist-028",
+        "src-hist-044"
+      ],
+      "entityId": "nepal-sambat-era",
+      "entityTitle": "Nepal Sambat Era",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "908 CE",
+      "sortYear": 908,
+      "label": "Earliest known Prachalit manuscript (Lankavatara Sutra)",
+      "sources": [
+        "src-lang-004"
+      ],
+      "entityId": "prachalit-script",
+      "entityTitle": "Prachalit (Nepal Lipi) script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "920 CE",
+      "sortYear": 920,
+      "label": "First inscription in Prachalit",
+      "sources": [
+        "src-lang-004"
+      ],
+      "entityId": "prachalit-script",
+      "entityTitle": "Prachalit (Nepal Lipi) script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "c. 10th century",
+      "sortYear": 950,
+      "label": "Gunakamadeva credited with founding the festival",
+      "sources": [
+        "src-fest-009"
+      ],
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "900–1030 CE",
+      "sortYear": 965,
+      "label": "Yetakha Baha torana, oldest known wooden torana",
+      "sources": [
+        "src-arch-041"
+      ],
+      "entityId": "newar-wood-carving",
+      "entityTitle": "Newar Wood Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1005 CE",
+      "sortYear": 1005,
+      "label": "King Nirbhayadeva's inscription at Taumadhi, Bhaktapur",
+      "sources": [
+        "src-lang-005"
+      ],
+      "entityId": "bhujimol-script",
+      "entityTitle": "Bhujimol script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "Nepal Sambat 135 (1015 CE)",
+      "sortYear": 1015,
+      "label": "First Samyak Mahadan said to be held",
+      "sources": [
+        "src-fest-019",
+        "src-fest-020"
+      ],
+      "entityId": "samyak-mahadan",
+      "entityTitle": "Samyak Mahadan (Patan)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "c. 1045–1048 CE",
+      "sortYear": 1046,
+      "label": "Founded by King Bhaskara Deva according to the Rubin Museum",
+      "sources": [
+        "src-arch-007"
+      ],
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "11th century (NS 485)",
+      "sortYear": 1065,
+      "label": "Earliest known paubha (Amitabha Buddha, LACMA)",
+      "sources": [
+        "src-arch-043"
+      ],
+      "entityId": "paubha-painting",
+      "entityTitle": "Paubha Painting",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "c. 1100 CE",
+      "sortYear": 1100,
+      "label": "Ranjana script develops",
+      "sources": [
+        "src-lang-002"
+      ],
+      "entityId": "ranjana-script",
+      "entityTitle": "Ranjana script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "1114 CE",
+      "sortYear": 1114,
+      "label": "Oldest dated Nepal Bhasa document, a palm-leaf from Uku Bahal, Lalitpur",
+      "sources": [
+        "src-lang-001",
+        "src-lang-007"
+      ],
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1171 CE",
+      "sortYear": 1171,
+      "label": "Earliest explicit mention of a pati (\"pattika\") in an inscription",
+      "sources": [
+        "src-arch-033"
+      ],
+      "entityId": "pati-rest-house",
+      "entityTitle": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1173 CE (NS 293)",
+      "sortYear": 1173,
+      "label": "Earliest dated stone inscription in Nepal Bhasa",
+      "sources": [
+        "src-lang-001",
+        "src-lang-007"
+      ],
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1200 CE",
+      "sortYear": 1200,
+      "label": "Arimalla becomes the first Malla king",
+      "sources": [
+        "src-hist-022",
+        "src-hist-039"
+      ],
+      "entityId": "malla-period",
+      "entityTitle": "The Malla Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1215 CE (NS 345)",
+      "sortYear": 1215,
+      "label": "Gold-ink Prajnaparamita manuscript in Ranjana",
+      "sources": [
+        "src-lang-002"
+      ],
+      "entityId": "ranjana-script",
+      "entityTitle": "Ranjana script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "Nepal Sambat 336 (1217 CE)",
+      "sortYear": 1217,
+      "label": "Reported start of continuous celebration (Kathmandu Post)",
+      "sources": [
+        "src-gapb-002"
+      ],
+      "entityId": "sikali-jatra",
+      "entityTitle": "Sikali Jatra (Khokana)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1260 CE",
+      "sortYear": 1260,
+      "label": "Leads Nepali artists to Tibet to build a golden stupa for Phagpa (Rubin Museum dates his invitation to 1261)",
+      "sources": [
+        "src-gapa-002",
+        "src-gapa-003",
+        "src-gapa-001"
+      ],
+      "entityId": "araniko",
+      "entityTitle": "Araniko, the Newar Artist",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1271 CE",
+      "sortYear": 1271,
+      "label": "Kublai Khan orders the White Stupa to be built in Dadu (Beijing)",
+      "sources": [
+        "src-gapa-001"
+      ],
+      "entityId": "araniko",
+      "entityTitle": "Araniko, the Newar Artist",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1273 CE",
+      "sortYear": 1273,
+      "label": "Named director of all artisan classes",
+      "sources": [
+        "src-gapa-003"
+      ],
+      "entityId": "araniko",
+      "entityTitle": "Araniko, the Newar Artist",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1278 CE",
+      "sortYear": 1278,
+      "label": "Araniko leads Newar craftsmen to Tibet and later to Kublai Khan's court",
+      "sources": [
+        "src-arch-051"
+      ],
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1279 CE",
+      "sortYear": 1279,
+      "label": "White Stupa consecrated (Wikipedia gives construction as 1279–1288)",
+      "sources": [
+        "src-gapa-001",
+        "src-gapa-003"
+      ],
+      "entityId": "araniko",
+      "entityTitle": "Araniko, the Newar Artist",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1280 CE",
+      "sortYear": 1280,
+      "label": "Earliest recorded reference to Kumari worship (inscription of Ananta Malla's reign)",
+      "sources": [
+        "src-lang-016"
+      ],
+      "entityId": "kumari-legend",
+      "entityTitle": "Legend of the Kumari, the living goddess",
+      "category": "folklore",
+      "status": "published"
+    },
+    {
+      "date": "1306 CE",
+      "sortYear": 1306,
+      "label": "Death of Araniko",
+      "sources": [
+        "src-gapa-001",
+        "src-gapa-002",
+        "src-gapa-003"
+      ],
+      "entityId": "araniko",
+      "entityTitle": "Araniko, the Newar Artist",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "Early 14th century",
+      "sortYear": 1310,
+      "label": "Struts and torana at Uku Bahal, Patan",
+      "sources": [
+        "src-arch-056"
+      ],
+      "entityId": "newar-wood-carving",
+      "entityTitle": "Newar Wood Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "Early 14th century",
+      "sortYear": 1310,
+      "label": "Struts and main-door torana carved",
+      "sources": [
+        "src-arch-056"
+      ],
+      "entityId": "uku-bahal",
+      "entityTitle": "Uku Bahal (Rudravarna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1320s",
+      "sortYear": 1325,
+      "label": "Harisimha Deva flees Simraungadh with the goddess's yantra (by tradition)",
+      "sources": [
+        "src-gapc-013"
+      ],
+      "entityId": "taleju",
+      "entityTitle": "Taleju Bhawani",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "Mid-14th century",
+      "sortYear": 1350,
+      "label": "Multi-tiered temples begin to appear under the Mallas",
+      "sources": [
+        "src-arch-032"
+      ],
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "14th century",
+      "sortYear": 1350,
+      "label": "Pond attributed to this period; stupa damaged during the Bengal sultan's invasion",
+      "sources": [
+        "src-arch-053",
+        "src-arch-055"
+      ],
+      "entityId": "pimbahal-pokhari",
+      "entityTitle": "Pimbahal Pokhari",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1370 CE",
+      "sortYear": 1370,
+      "label": "Jayasthiti Malla controls Patan",
+      "sources": [
+        "src-hist-039"
+      ],
+      "entityId": "history-of-lalitpur",
+      "entityTitle": "History of Lalitpur (Patan)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1374",
+      "sortYear": 1374,
+      "label": "Haramekhala, medical manual, among the first Newar books",
+      "sources": [
+        "src-lang-007"
+      ],
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "14th century",
+      "sortYear": 1380,
+      "label": "Gopal Raj Vamshavali describes beaten rice at a feast held by Jayasthiti Malla for building a royal canal (as reported by Om Dhaubhadel)",
+      "sources": [
+        "src-food-029"
+      ],
+      "entityId": "beaten-rice-baji",
+      "entityTitle": "Baji (beaten rice)",
+      "category": "food",
+      "status": "published"
+    },
+    {
+      "date": "1382–1395 CE",
+      "sortYear": 1382,
+      "label": "Reign of Jayasthiti Malla, believed to have created Durga Saptashati dance-dramas",
+      "sources": [
+        "src-music-033"
+      ],
+      "entityId": "mahakali-pyakhan",
+      "entityTitle": "Mahakali Pyakhan",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1382–1395 CE",
+      "sortYear": 1382,
+      "label": "Jayasthiti Malla rules the whole valley and codifies laws",
+      "sources": [
+        "src-hist-022",
+        "src-hist-039"
+      ],
+      "entityId": "malla-period",
+      "entityTitle": "The Malla Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1382–1395 CE",
+      "sortYear": 1382,
+      "label": "Reign of Jayasthiti Malla, traditionally credited with codifying caste",
+      "sources": [
+        "src-gapa-007",
+        "src-hist-045"
+      ],
+      "entityId": "newar-caste-structure",
+      "entityTitle": "Newar Social Structure",
+      "category": "history",
+      "status": "pending-review"
+    },
+    {
+      "date": "1380s CE",
+      "sortYear": 1385,
+      "label": "The Gopal Raj Vamshavali is cited as an early reference to the festival",
+      "sources": [
+        "src-fest-012"
+      ],
+      "entityId": "gai-jatra-saparu",
+      "entityTitle": "Gai Jatra (Sa Paru)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1389",
+      "sortYear": 1389,
+      "label": "Gopalaraja Vamshavali, a chronicle of Nepal",
+      "sources": [
+        "src-lang-007"
+      ],
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1389",
+      "sortYear": 1389,
+      "label": "Gopalaraja Vamshavali written in Bhujimol",
+      "sources": [
+        "src-lang-005",
+        "src-lang-007"
+      ],
+      "entityId": "bhujimol-script",
+      "entityTitle": "Bhujimol script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "c. 1392 CE",
+      "sortYear": 1392,
+      "label": "Kumbheshwar temple built by Jayasthiti Malla",
+      "sources": [
+        "src-arch-011"
+      ],
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "entityTitle": "Janai Purnima at Kumbheshwar, Patan (Gun Punhi)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "c. 1392 CE",
+      "sortYear": 1392,
+      "label": "Built by King Jayasthiti Malla",
+      "sources": [
+        "src-arch-011",
+        "src-arch-013"
+      ],
+      "entityId": "kumbheshwar-temple",
+      "entityTitle": "Kumbheshwar Temple",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "c. 1392 CE",
+      "sortYear": 1392,
+      "label": "Temple founded by Jayasthiti Malla",
+      "sources": [
+        "src-arch-011",
+        "src-arch-012"
+      ],
+      "entityId": "kumbheshwar-shiva",
+      "entityTitle": "Kumbheshwar Shiva and Janai Purnima",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1428–1769",
+      "sortYear": 1428,
+      "label": "Described as the golden age of Newar literature",
+      "sources": [
+        "src-lang-001"
+      ],
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1440 CE",
+      "sortYear": 1440,
+      "label": "Dish named irhamadhe in a stone inscription at Pashupati",
+      "sources": [
+        "src-food-006"
+      ],
+      "entityId": "yomari",
+      "entityTitle": "Yomari",
+      "category": "food",
+      "status": "published"
+    },
+    {
+      "date": "15th century",
+      "sortYear": 1450,
+      "label": "Inscription on the Malla palace wall in Bhaktapur requires cleaning of water sources before Sithi Nakha",
+      "sources": [
+        "src-lang-033"
+      ],
+      "entityId": "rice-cultivation",
+      "entityTitle": "The rice year in the Kathmandu Valley",
+      "category": "agriculture",
+      "status": "published"
+    },
+    {
+      "date": "1455 CE",
+      "sortYear": 1455,
+      "label": "Buddha images in place on the western (Pulchowk) stupa, per inscription",
+      "sources": [
+        "src-hist-029"
+      ],
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "Nepal Sambat 580 (1460 CE)",
+      "sortYear": 1460,
+      "label": "Amar Malla credited with starting the palanquin procession",
+      "sources": [
+        "src-fest-037"
+      ],
+      "entityId": "pahan-charhe",
+      "entityTitle": "Pahan Charhe",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1482 CE",
+      "sortYear": 1482,
+      "label": "Valley divided after Yaksha Malla's death; Lalitpur becomes a separate kingdom",
+      "sources": [
+        "src-hist-022",
+        "src-hist-040"
+      ],
+      "entityId": "history-of-lalitpur",
+      "entityTitle": "History of Lalitpur (Patan)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1482 CE",
+      "sortYear": 1482,
+      "label": "Valley divided into the kingdoms of Bhaktapur, Kathmandu and Lalitpur",
+      "sources": [
+        "src-hist-022",
+        "src-hist-040"
+      ],
+      "entityId": "malla-period",
+      "entityTitle": "The Malla Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "c. 1513 CE",
+      "sortYear": 1513,
+      "label": "Rudrayani temple rebuilt under Amar Malla",
+      "sources": [
+        "src-arch-018"
+      ],
+      "entityId": "khokana",
+      "entityTitle": "Khokana",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1514",
+      "sortYear": 1514,
+      "label": "King Subarna Malla commissions related dances (earliest record)",
+      "sources": [
+        "src-gapb-015"
+      ],
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "16th century",
+      "sortYear": 1550,
+      "label": "Large chaityas built again after a long gap",
+      "sources": [
+        "src-arch-046"
+      ],
+      "entityId": "chaitya",
+      "entityTitle": "Chaitya: Votive Stupas",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1563 CE",
+      "sortYear": 1563,
+      "label": "Construction of Char Narayan temple begins in Patan",
+      "sources": [
+        "src-hist-032"
+      ],
+      "entityId": "2015-earthquake-and-recovery",
+      "entityTitle": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1564 CE",
+      "sortYear": 1564,
+      "label": "Mahendra Malla credited with building the Kathmandu Taleju temple",
+      "sources": [
+        "src-gapc-014"
+      ],
+      "entityId": "taleju",
+      "entityTitle": "Taleju Bhawani",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "16th century",
+      "sortYear": 1570,
+      "label": "Abhayaraja founds the first shrine after his pilgrimage to Bodh Gaya",
+      "sources": [
+        "src-arch-009"
+      ],
+      "entityId": "mahabouddha-temple",
+      "entityTitle": "Mahabouddha Temple",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1597 CE",
+      "sortYear": 1597,
+      "label": "Sivasimha Malla of Kathmandu conquers Patan",
+      "sources": [
+        "src-hist-040"
+      ],
+      "entityId": "history-of-lalitpur",
+      "entityTitle": "History of Lalitpur (Patan)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "27 July 1606",
+      "sortYear": 1606,
+      "label": "Birth of Siddhi Narasimha Malla in Lalitpur",
+      "sources": [
+        "src-hist-023"
+      ],
+      "entityId": "siddhi-narasimha-malla",
+      "entityTitle": "Siddhi Narasimha Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "Early 17th century",
+      "sortYear": 1610,
+      "label": "Consecrated after Jivaraja's expansion",
+      "sources": [
+        "src-arch-009"
+      ],
+      "entityId": "mahabouddha-temple",
+      "entityTitle": "Mahabouddha Temple",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1616 CE",
+      "sortYear": 1616,
+      "label": "Dated stone relief on a Patan pati",
+      "sources": [
+        "src-arch-033"
+      ],
+      "entityId": "pati-rest-house",
+      "entityTitle": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1619 CE",
+      "sortYear": 1619,
+      "label": "Siddhi Narasimha Malla declares Patan independent",
+      "sources": [
+        "src-hist-023",
+        "src-hist-024"
+      ],
+      "entityId": "history-of-lalitpur",
+      "entityTitle": "History of Lalitpur (Patan)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "26 October 1627",
+      "sortYear": 1627,
+      "label": "Birth of Shrinivasa Malla",
+      "sources": [
+        "src-hist-025"
+      ],
+      "entityId": "srinivasa-malla",
+      "entityTitle": "Shrinivasa Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1633 CE",
+      "sortYear": 1633,
+      "label": "Ekadashivrata Pyakhan, the first known Newar-language drama",
+      "sources": [
+        "src-hist-023"
+      ],
+      "entityId": "siddhi-narasimha-malla",
+      "entityTitle": "Siddhi Narasimha Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1633",
+      "sortYear": 1633,
+      "label": "Siddhi Narasimha Malla writes Ekadashivrata, the first one-act play",
+      "sources": [
+        "src-lang-007"
+      ],
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1636–1637 CE",
+      "sortYear": 1636,
+      "label": "Krishna Mandir built in Patan Durbar Square",
+      "sources": [
+        "src-hist-023",
+        "src-hist-002"
+      ],
+      "entityId": "siddhi-narasimha-malla",
+      "entityTitle": "Siddhi Narasimha Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Stone Krishna Mandir completed",
+      "sources": [
+        "src-arch-003"
+      ],
+      "entityId": "stone-carving",
+      "entityTitle": "Newar Stone Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Krishna Mandir completed by Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-003",
+        "src-arch-002"
+      ],
+      "entityId": "krishna-janmashtami-patan",
+      "entityTitle": "Krishna Janmashtami at Krishna Mandir, Patan",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Completed under King Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-003",
+        "src-arch-004",
+        "src-arch-002"
+      ],
+      "entityId": "krishna-mandir",
+      "entityTitle": "Krishna Mandir, Patan",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Krishna Mandir completed under Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-003",
+        "src-arch-004"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1640 CE",
+      "sortYear": 1640,
+      "label": "Siddhi Narasimha Malla builds the Patan Taleju temple (per one source)",
+      "sources": [
+        "src-arch-001"
+      ],
+      "entityId": "taleju",
+      "entityTitle": "Taleju Bhawani",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1641 CE (NS 761)",
+      "sortYear": 1641,
+      "label": "King Siddhi Narasimha Malla begins Kartik Nach in Patan",
+      "sources": [
+        "src-fest-051",
+        "src-music-007",
+        "src-fest-050"
+      ],
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1641–1671 CE",
+      "sortYear": 1641,
+      "label": "Reign of Pratap Malla, whom popular tradition credits with the festival",
+      "sources": [
+        "src-fest-012",
+        "src-fest-013"
+      ],
+      "entityId": "gai-jatra-saparu",
+      "entityTitle": "Gai Jatra (Sa Paru)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1641 CE",
+      "sortYear": 1641,
+      "label": "Kartik Pyakhan (Kartik Nach) begun in Patan",
+      "sources": [
+        "src-hist-023"
+      ],
+      "entityId": "siddhi-narasimha-malla",
+      "entityTitle": "Siddhi Narasimha Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1641",
+      "sortYear": 1641,
+      "label": "Kartika Pyakhan by Siddhi Narasimha Malla",
+      "sources": [
+        "src-lang-007"
+      ],
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1642 CE",
+      "sortYear": 1642,
+      "label": "Sundhara in Patan commissioned by a daughter of Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-021"
+      ],
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1647 CE",
+      "sortYear": 1647,
+      "label": "Tusha Hiti with 72 carved deities",
+      "sources": [
+        "src-arch-023"
+      ],
+      "entityId": "stone-carving",
+      "entityTitle": "Newar Stone Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1647 CE",
+      "sortYear": 1647,
+      "label": "Tusha Hiti stepwell commissioned in Sundari Chowk",
+      "sources": [
+        "src-arch-023"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1647 CE",
+      "sortYear": 1647,
+      "label": "Tusha Hiti commissioned by Siddhi Narasimha Malla (KVPT date)",
+      "sources": [
+        "src-arch-023"
+      ],
+      "entityId": "sundari-chowk",
+      "entityTitle": "Sundari Chowk and Tusha Hiti",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "17th century",
+      "sortYear": 1650,
+      "label": "Valley kings build long-distance royal canals",
+      "sources": [
+        "src-lang-035"
+      ],
+      "entityId": "patan-rajkulo",
+      "entityTitle": "Patan Rajkulo (royal canal)",
+      "category": "agriculture",
+      "status": "published"
+    },
+    {
+      "date": "17th century",
+      "sortYear": 1650,
+      "label": "Three roofs added under Srinivas Malla",
+      "sources": [
+        "src-arch-012"
+      ],
+      "entityId": "kumbheshwar-shiva",
+      "entityTitle": "Kumbheshwar Shiva and Janai Purnima",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "c. 17th century",
+      "sortYear": 1650,
+      "label": "Association with the Nath yogi Matsyendranath becomes established (Alsop)",
+      "sources": [
+        "src-rit-062"
+      ],
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "entityTitle": "Bunga Dyah (Rato Machhindranath / Karunamaya)",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1653 CE",
+      "sortYear": 1653,
+      "label": "Five Buddha figures donated for the first-roof struts",
+      "sources": [
+        "src-arch-056"
+      ],
+      "entityId": "uku-bahal",
+      "entityTitle": "Uku Bahal (Rudravarna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1655 CE",
+      "sortYear": 1655,
+      "label": "Uma Maheshwar temple built",
+      "sources": [
+        "src-gapa-010"
+      ],
+      "entityId": "kirtipur",
+      "entityTitle": "Kirtipur",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1657 CE",
+      "sortYear": 1657,
+      "label": "Siddhi Narasimha renounces the throne for religious exile",
+      "sources": [
+        "src-hist-023",
+        "src-hist-025"
+      ],
+      "entityId": "siddhi-narasimha-malla",
+      "entityTitle": "Siddhi Narasimha Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1661 CE (NS 781)",
+      "sortYear": 1661,
+      "label": "Karya Binayak temple built",
+      "sources": [
+        "src-arch-014"
+      ],
+      "entityId": "bungamati",
+      "entityTitle": "Bungamati",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1661 CE",
+      "sortYear": 1661,
+      "label": "Shrinivasa Malla formally crowned king of Patan",
+      "sources": [
+        "src-hist-025",
+        "src-hist-024"
+      ],
+      "entityId": "srinivasa-malla",
+      "entityTitle": "Shrinivasa Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1661 CE (NS 781)",
+      "sortYear": 1661,
+      "label": "Karya Binayak temple at Bungamati dedicated",
+      "sources": [
+        "src-rit-027"
+      ],
+      "entityId": "ganesh-worship",
+      "entityTitle": "Ganesh Worship among Newars",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1663 CE",
+      "sortYear": 1663,
+      "label": "Chandeshwari temple built",
+      "sources": [
+        "src-arch-053"
+      ],
+      "entityId": "pimbahal-pokhari",
+      "entityTitle": "Pimbahal Pokhari",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1666 CE",
+      "sortYear": 1666,
+      "label": "Established by Srinivasa Malla",
+      "sources": [
+        "src-arch-028"
+      ],
+      "entityId": "mul-chowk",
+      "entityTitle": "Mul Chowk",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1666 CE",
+      "sortYear": 1666,
+      "label": "Srinivasa Malla establishes Mul Chowk",
+      "sources": [
+        "src-arch-028"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1667 CE",
+      "sortYear": 1667,
+      "label": "Patan Taleju temple rebuilt by Srinivasa Malla after a fire (per one source)",
+      "sources": [
+        "src-arch-001"
+      ],
+      "entityId": "taleju",
+      "entityTitle": "Taleju Bhawani",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "17th century",
+      "sortYear": 1670,
+      "label": "Three upper storeys added by Srinivasa Malla",
+      "sources": [
+        "src-arch-012"
+      ],
+      "entityId": "kumbheshwar-temple",
+      "entityTitle": "Kumbheshwar Temple",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "Nepal Sambat 790 (c. 1670 CE)",
+      "sortYear": 1670,
+      "label": "Balkumari temple established, per The Kathmandu Post (Wikipedia gives 1793 CE)",
+      "sources": [
+        "src-gapa-020",
+        "src-gapa-019"
+      ],
+      "entityId": "thecho-village",
+      "entityTitle": "Thecho",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "1671 CE",
+      "sortYear": 1671,
+      "label": "North Taleju temple consecrated",
+      "sources": [
+        "src-arch-030"
+      ],
+      "entityId": "mul-chowk",
+      "entityTitle": "Mul Chowk",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1680 CE",
+      "sortYear": 1680,
+      "label": "Bhimsen temple built by Srinivasa Malla",
+      "sources": [
+        "src-arch-001"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1685 CE",
+      "sortYear": 1685,
+      "label": "Shrinivasa Malla abdicates for his son Yoganarendra (1687 in some sources)",
+      "sources": [
+        "src-hist-025",
+        "src-hist-024"
+      ],
+      "entityId": "srinivasa-malla",
+      "entityTitle": "Shrinivasa Malla",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1689 CE (Nepal Sambat 818)",
+      "sortYear": 1689,
+      "label": "Inscription at Malati Chowk, Bhaktapur, records offerings to frogs",
+      "sources": [
+        "src-gapc-035"
+      ],
+      "entityId": "rice-planting-rituals",
+      "entityTitle": "Rice-Planting Rituals and the Feeding of Frogs",
+      "category": "agriculture",
+      "status": "published"
+    },
+    {
+      "date": "1693 CE",
+      "sortYear": 1693,
+      "label": "Pillar with statue of King Yoganarendra Malla erected in Patan Durbar Square",
+      "sources": [
+        "src-hist-032"
+      ],
+      "entityId": "history-of-lalitpur",
+      "entityTitle": "History of Lalitpur (Patan)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "17th–18th century",
+      "sortYear": 1700,
+      "label": "Hundreds of new chaityas under Malla patronage; new Patan types",
+      "sources": [
+        "src-arch-046",
+        "src-arch-045"
+      ],
+      "entityId": "chaitya",
+      "entityTitle": "Chaitya: Votive Stupas",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1700 CE",
+      "sortYear": 1700,
+      "label": "Sundhara sattal built in Patan",
+      "sources": [
+        "src-arch-033"
+      ],
+      "entityId": "pati-rest-house",
+      "entityTitle": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1701 CE",
+      "sortYear": 1701,
+      "label": "Mani Mandapa renovated by Yoganarendra Malla",
+      "sources": [
+        "src-arch-033"
+      ],
+      "entityId": "pati-rest-house",
+      "entityTitle": "Pati, Mandapa and Sattal: Public Rest Houses",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1701 CE",
+      "sortYear": 1701,
+      "label": "Yoganarendra Malla renovates the adjacent Mani Mandapa",
+      "sources": [
+        "src-arch-033"
+      ],
+      "entityId": "manga-hiti",
+      "entityTitle": "Manga Hiti",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1706 CE",
+      "sortYear": 1706,
+      "label": "Harishankar temple built in Patan Durbar Square",
+      "sources": [
+        "src-hist-032"
+      ],
+      "entityId": "2015-earthquake-and-recovery",
+      "entityTitle": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1718",
+      "sortYear": 1718,
+      "label": "King Bhupatindra Malla grants a sceptre and land for the ritual",
+      "sources": [
+        "src-gapb-015"
+      ],
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1721 CE",
+      "sortYear": 1721,
+      "label": "Ippolito Desideri describes the dress of ordinary Newars",
+      "sources": [
+        "src-cloth-001"
+      ],
+      "entityId": "jyapu-attire-male",
+      "entityTitle": "Newa men's traditional attire: tapālan and suruwā",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "1734 CE",
+      "sortYear": 1734,
+      "label": "Keshav Narayan Chowk takes its present form",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ],
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "entityTitle": "Keshav Narayan Chowk and the Patan Museum",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "Mid-18th century",
+      "sortYear": 1750,
+      "label": "Peak of Newar window design and carving",
+      "sources": [
+        "src-arch-034"
+      ],
+      "entityId": "tiki-jhya-window",
+      "entityTitle": "Tiki Jhya and Newar Carved Windows",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "Mid-18th century",
+      "sortYear": 1750,
+      "label": "Peak of Newar window carving",
+      "sources": [
+        "src-arch-034"
+      ],
+      "entityId": "newar-wood-carving",
+      "entityTitle": "Newar Wood Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1756 CE",
+      "sortYear": 1756,
+      "label": "Kumari Jatra begun under Jaya Prakash Malla",
+      "sources": [
+        "src-fest-009"
+      ],
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1757 CE",
+      "sortYear": 1757,
+      "label": "First Gorkhali assault repulsed; Kalu Pande killed",
+      "sources": [
+        "src-gapa-012",
+        "src-gapa-011"
+      ],
+      "entityId": "kirtipur",
+      "entityTitle": "Kirtipur",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1764 CE",
+      "sortYear": 1764,
+      "label": "Second Gorkhali assault repulsed",
+      "sources": [
+        "src-gapa-012"
+      ],
+      "entityId": "kirtipur",
+      "entityTitle": "Kirtipur",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1767 CE",
+      "sortYear": 1767,
+      "label": "Kirtipur surrenders to Prithvi Narayan Shah",
+      "sources": [
+        "src-gapa-010",
+        "src-gapa-012",
+        "src-gapa-013"
+      ],
+      "entityId": "kirtipur",
+      "entityTitle": "Kirtipur",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1768 CE",
+      "sortYear": 1768,
+      "label": "Missionary describes stone pillars and Bungamati's marble pavement",
+      "sources": [
+        "src-arch-050"
+      ],
+      "entityId": "stone-carving",
+      "entityTitle": "Newar Stone Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1768 CE",
+      "sortYear": 1768,
+      "label": "Prithvi Narayan Shah annexes Lalitpur",
+      "sources": [
+        "src-hist-002",
+        "src-hist-024",
+        "src-hist-026"
+      ],
+      "entityId": "history-of-lalitpur",
+      "entityTitle": "History of Lalitpur (Patan)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "26 September 1768",
+      "sortYear": 1768.73,
+      "label": "Gorkha forces enter Kathmandu; Jaya Prakash Malla flees to Patan",
+      "sources": [
+        "src-hist-041"
+      ],
+      "entityId": "shah-unification",
+      "entityTitle": "The Gorkha Conquest of the Kathmandu Valley (1768–1769)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1768 CE",
+      "sortYear": 1768.8,
+      "label": "Lalitpur (Patan) annexed by Prithvi Narayan Shah",
+      "sources": [
+        "src-hist-002",
+        "src-hist-024",
+        "src-hist-026"
+      ],
+      "entityId": "shah-unification",
+      "entityTitle": "The Gorkha Conquest of the Kathmandu Valley (1768–1769)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1769 CE",
+      "sortYear": 1769,
+      "label": "Nepal Sambat loses official status after the Gorkha conquest",
+      "sources": [
+        "src-fest-031",
+        "src-hist-028"
+      ],
+      "entityId": "nepal-sambat-era",
+      "entityTitle": "Nepal Sambat Era",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1769 CE",
+      "sortYear": 1769,
+      "label": "Nepal Bhasa ceases to be the state language after the Gorkha conquest",
+      "sources": [
+        "src-hist-001"
+      ],
+      "entityId": "newar-people",
+      "entityTitle": "The Newar (Newa) People",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1769",
+      "sortYear": 1769,
+      "label": "End of Malla rule; Nepal Sambat ceases to be the official calendar",
+      "sources": [
+        "src-fest-031"
+      ],
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "25 November 1769",
+      "sortYear": 1769.9,
+      "label": "Fall of Bhaktapur ends the Malla dynasty",
+      "sources": [
+        "src-hist-022"
+      ],
+      "entityId": "malla-period",
+      "entityTitle": "The Malla Period",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "November 1769",
+      "sortYear": 1769.9,
+      "label": "Bhaktapur falls; end of the Malla dynasty",
+      "sources": [
+        "src-hist-022",
+        "src-hist-026"
+      ],
+      "entityId": "shah-unification",
+      "entityTitle": "The Gorkha Conquest of the Kathmandu Valley (1768–1769)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1805 CE",
+      "sortYear": 1805,
+      "label": "Changed from a yearly to a five-yearly festival",
+      "sources": [
+        "src-fest-019"
+      ],
+      "entityId": "samyak-mahadan",
+      "entityTitle": "Samyak Mahadan (Patan)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1829 CE",
+      "sortYear": 1829,
+      "label": "Sundhara in Kathmandu, considered the last hiti built",
+      "sources": [
+        "src-arch-020"
+      ],
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1836 CE",
+      "sortYear": 1836,
+      "label": "A. Campbell publishes notes on cotton spinning and weaving in Nepal",
+      "sources": [
+        "src-cloth-001"
+      ],
+      "entityId": "newar-handloom-weaving",
+      "entityTitle": "Newa handloom weaving and dyeing",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1846 CE",
+      "sortYear": 1846,
+      "label": "Buddha niches added to the eastern (Teta) stupa",
+      "sources": [
+        "src-hist-029"
+      ],
+      "entityId": "ashoka-stupas-of-patan",
+      "entityTitle": "The Four Ashoka Stupas of Patan",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1846 CE",
+      "sortYear": 1846,
+      "label": "Kot massacre; Jang Bahadur seizes power",
+      "sources": [
+        "src-gapa-004"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "c. 19th century",
+      "sortYear": 1850,
+      "label": "Date of the tayo-bizakani now in the Los Angeles County Museum of Art",
+      "sources": [
+        "src-cloth-006"
+      ],
+      "entityId": "tayo-necklace",
+      "entityTitle": "Tayo (Newa ritual necklace)",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "1850 CE",
+      "sortYear": 1850,
+      "label": "Court painter Bhajuman Chitrakar visits Europe",
+      "sources": [
+        "src-gapa-040"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1853 CE",
+      "sortYear": 1853,
+      "label": "Bhusya depicted with dhimay drums in a dated paubha painting",
+      "sources": [
+        "src-gapb-034"
+      ],
+      "entityId": "bhusya",
+      "entityTitle": "Bhusya cymbals",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "1853 CE",
+      "sortYear": 1853,
+      "label": "Paubha painting (Rubin Museum) shows two dhimay with bhusya cymbals and a bamboo pole",
+      "sources": [
+        "src-gapb-034"
+      ],
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "1854 CE",
+      "sortYear": 1854,
+      "label": "Large gate set into the façade",
+      "sources": [
+        "src-arch-028"
+      ],
+      "entityId": "mul-chowk",
+      "entityTitle": "Mul Chowk",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1854 CE",
+      "sortYear": 1854,
+      "label": "Muluki Ain legal code issued under Jang Bahadur Rana",
+      "sources": [
+        "src-gapa-007",
+        "src-hist-045"
+      ],
+      "entityId": "newar-caste-structure",
+      "entityTitle": "Newar Social Structure",
+      "category": "history",
+      "status": "pending-review"
+    },
+    {
+      "date": "1854 CE",
+      "sortYear": 1854,
+      "label": "Muluki Ain legal code classes all Newars as one caste",
+      "sources": [
+        "src-gapa-007"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1863 CE",
+      "sortYear": 1863,
+      "label": "Most Newar groups reclassified as non-enslavable",
+      "sources": [
+        "src-gapa-007"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "c. 1881",
+      "sortYear": 1881,
+      "label": "Born in the Uku Bahal quarter of Patan",
+      "sources": [
+        "src-gapc-033"
+      ],
+      "entityId": "kuber-singh",
+      "entityTitle": "Kuber Singh Shakya",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1885 CE",
+      "sortYear": 1885,
+      "label": "Shumsher branch of the Rana family takes power",
+      "sources": [
+        "src-gapa-004"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1891 CE",
+      "sortYear": 1891,
+      "label": "Piped water introduced under Rana rule",
+      "sources": [
+        "src-arch-020"
+      ],
+      "entityId": "hiti-water-system",
+      "entityTitle": "Hiti: Stone Water Spouts",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "late 19th century",
+      "sortYear": 1895,
+      "label": "Thirteenth Dalai Lama bars Newar jewellers from Tibetan state workshops",
+      "sources": [
+        "src-cloth-008"
+      ],
+      "entityId": "newar-jewellery",
+      "entityTitle": "Newa traditional jewellery",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "1881–1911 CE",
+      "sortYear": 1900,
+      "label": "Silver torana replaces the gilt copper original",
+      "sources": [
+        "src-arch-005"
+      ],
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1905/1906",
+      "sortYear": 1905,
+      "label": "Rana government bans Nepal Bhasa in courts and official documents (sources differ on the year)",
+      "sources": [
+        "src-lang-001",
+        "src-gapa-005"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1905–1906 CE",
+      "sortYear": 1906,
+      "label": "Nepal Bhasa banned from courts and official use (sources differ on the year)",
+      "sources": [
+        "src-gapa-005",
+        "src-gapa-008"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1908",
+      "sortYear": 1908,
+      "label": "Rajamati recorded on gramophone disc in Kolkata",
+      "sources": [
+        "src-lang-043"
+      ],
+      "entityId": "newar-seasonal-folk-songs",
+      "entityTitle": "Newar seasonal and folk songs",
+      "category": "folklore",
+      "status": "published"
+    },
+    {
+      "date": "1908 CE",
+      "sortYear": 1908,
+      "label": "Seturam Shrestha records the Newar song Rajamati on gramophone in Kolkata",
+      "sources": [
+        "src-music-002"
+      ],
+      "entityId": "newar-music-tradition",
+      "entityTitle": "Newar music tradition",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1909",
+      "sortYear": 1909,
+      "label": "First Nepal Bhasa book printed with movable type, by Nisthananda Bajracharya",
+      "sources": [
+        "src-gapa-005",
+        "src-lang-007"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1909",
+      "sortYear": 1909,
+      "label": "First printed Newar book, by Nisthananda Bajracharya",
+      "sources": [
+        "src-lang-007",
+        "src-gapa-005"
+      ],
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1911 CE",
+      "sortYear": 1911,
+      "label": "Among the first villages in Nepal to be electrified",
+      "sources": [
+        "src-arch-018"
+      ],
+      "entityId": "khokana",
+      "entityTitle": "Khokana",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1903–1944",
+      "sortYear": 1920,
+      "label": "Anandamuni Shakya brings a contemporary touch to paubha",
+      "sources": [
+        "src-arch-043"
+      ],
+      "entityId": "paubha-painting",
+      "entityTitle": "Paubha Painting",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1925",
+      "sortYear": 1925,
+      "label": "First Nepal Bhasa magazine launched in Kolkata",
+      "sources": [
+        "src-gapa-005"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1926",
+      "sortYear": 1926,
+      "label": "First expulsion of monks, according to one account",
+      "sources": [
+        "src-gapc-018"
+      ],
+      "entityId": "theravada-revival",
+      "entityTitle": "Theravada Buddhist Revival among the Newars",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1928",
+      "sortYear": 1928,
+      "label": "Mahaprajna receives novice ordination at Kushinagar",
+      "sources": [
+        "src-gapc-019"
+      ],
+      "entityId": "theravada-revival",
+      "entityTitle": "Theravada Buddhist Revival among the Newars",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1931 CE",
+      "sortYear": 1931,
+      "label": "Photographs of a Bhaktapur masked goddess-dance troupe taken in Kathmandu, later studied by Toffin",
+      "sources": [
+        "src-gapa-034"
+      ],
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Bihar–Nepal earthquake destroys many temples",
+      "sources": [
+        "src-arch-032"
+      ],
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Earthquake destroys the east wing",
+      "sources": [
+        "src-arch-025"
+      ],
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "entityTitle": "Keshav Narayan Chowk and the Patan Museum",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Earthquake weakens the cornerstones",
+      "sources": [
+        "src-arch-003"
+      ],
+      "entityId": "krishna-mandir",
+      "entityTitle": "Krishna Mandir, Patan",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Destroyed in the earthquake and rebuilt",
+      "sources": [
+        "src-arch-008",
+        "src-arch-009"
+      ],
+      "entityId": "mahabouddha-temple",
+      "entityTitle": "Mahabouddha Temple",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Earthquake damages the roof; Taleju's top tiers collapse",
+      "sources": [
+        "src-arch-028",
+        "src-arch-030"
+      ],
+      "entityId": "mul-chowk",
+      "entityTitle": "Mul Chowk",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Pond devastated by the earthquake and later rebuilt",
+      "sources": [
+        "src-arch-053"
+      ],
+      "entityId": "pimbahal-pokhari",
+      "entityTitle": "Pimbahal Pokhari",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "After the great earthquake, fired brick replaces sun-dried mud brick in house building",
+      "sources": [
+        "src-gapa-026"
+      ],
+      "entityId": "harisiddhi",
+      "entityTitle": "Harisiddhi (Jala)",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "1930s",
+      "sortYear": 1935,
+      "label": "Silk sayn kaytā trousers fall out of use among merchants and courtiers",
+      "sources": [
+        "src-cloth-001"
+      ],
+      "entityId": "jyapu-attire-male",
+      "entityTitle": "Newa men's traditional attire: tapālan and suruwā",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "After 1934",
+      "sortYear": 1935,
+      "label": "Juddha Shumsher funds repairs after the earthquake",
+      "sources": [
+        "src-arch-010",
+        "src-arch-057"
+      ],
+      "entityId": "uku-bahal",
+      "entityTitle": "Uku Bahal (Rudravarna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1930s",
+      "sortYear": 1935,
+      "label": "Decline of naykhin playing begins, according to teacher Ratna Lal Shahi",
+      "sources": [
+        "src-music-010"
+      ],
+      "entityId": "naykhin",
+      "entityTitle": "Naykhin drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "1937 (1994 BS)",
+      "sortYear": 1937,
+      "label": "Gyanmala Bhajan Khala formed in Kathmandu",
+      "sources": [
+        "src-gapb-038",
+        "src-gapb-039"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "c. 1938–39",
+      "sortYear": 1938,
+      "label": "Makes a Maitreya over three metres tall for Bhutan",
+      "sources": [
+        "src-gapc-033"
+      ],
+      "entityId": "kuber-singh",
+      "entityTitle": "Kuber Singh Shakya",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1940",
+      "sortYear": 1940,
+      "label": "Rana crackdown jails Nepal Bhasa writers",
+      "sources": [
+        "src-gapa-005"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1940 CE",
+      "sortYear": 1940,
+      "label": "Crackdown jails Nepal Bhasa writers and democracy activists",
+      "sources": [
+        "src-gapa-005",
+        "src-gapa-008"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1941–1945",
+      "sortYear": 1941,
+      "label": "Chittadhar Hridaya writes Sugata Saurabha in prison",
+      "sources": [
+        "src-lang-007"
+      ],
+      "entityId": "newar-literature",
+      "entityTitle": "Newar literature",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1942–43",
+      "sortYear": 1942,
+      "label": "Works in Nubri on prayer wheels and a Padmasambhava image",
+      "sources": [
+        "src-gapc-033"
+      ],
+      "entityId": "kuber-singh",
+      "entityTitle": "Kuber Singh Shakya",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1943",
+      "sortYear": 1943,
+      "label": "Hymns and groups begin to be called Gyanmala",
+      "sources": [
+        "src-gapb-038"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1944",
+      "sortYear": 1944,
+      "label": "Eight Buddhist monks expelled for writing in Nepal Bhasa",
+      "sources": [
+        "src-gapa-005",
+        "src-lang-001"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1944 CE",
+      "sortYear": 1944,
+      "label": "Eight Theravada monks expelled for teaching Buddhism and writing in Nepal Bhasa",
+      "sources": [
+        "src-gapa-005"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1944",
+      "sortYear": 1944,
+      "label": "Police stop a hymn procession from Swayambhu to Jana Baha",
+      "sources": [
+        "src-gapb-038"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1944",
+      "sortYear": 1944,
+      "label": "Eight monks expelled; Dharmodaya Sabha founded at Sarnath",
+      "sources": [
+        "src-gapc-018",
+        "src-gapc-019"
+      ],
+      "entityId": "theravada-revival",
+      "entityTitle": "Theravada Buddhist Revival among the Newars",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1945",
+      "sortYear": 1945,
+      "label": "Police break up a session at the Swayambhu rest house",
+      "sources": [
+        "src-gapb-038"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1946 CE",
+      "sortYear": 1946,
+      "label": "Ban on writing in Nepal Bhasa lifted",
+      "sources": [
+        "src-gapa-005"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1946",
+      "sortYear": 1946,
+      "label": "Ban lifted after a Sri Lankan goodwill mission; monks return",
+      "sources": [
+        "src-gapc-018",
+        "src-gapc-019"
+      ],
+      "entityId": "theravada-revival",
+      "entityTitle": "Theravada Buddhist Revival among the Newars",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1951 CE",
+      "sortYear": 1951,
+      "label": "After democracy, the performance is reduced to two days for about 31 years",
+      "sources": [
+        "src-music-005"
+      ],
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1951 CE",
+      "sortYear": 1951,
+      "label": "Newars admitted to the army",
+      "sources": [
+        "src-gapa-007"
+      ],
+      "entityId": "newar-caste-structure",
+      "entityTitle": "Newar Social Structure",
+      "category": "history",
+      "status": "pending-review"
+    },
+    {
+      "date": "1951 CE",
+      "sortYear": 1951,
+      "label": "End of Rana rule; Newars admitted to the army",
+      "sources": [
+        "src-gapa-004",
+        "src-gapa-007"
+      ],
+      "entityId": "rana-period",
+      "entityTitle": "The Rana Period and the Newars (1846–1951)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1951 CE",
+      "sortYear": 1951,
+      "label": "Jyapu begin organising and joining political parties for their rights",
+      "sources": [
+        "src-hist-010"
+      ],
+      "entityId": "jyapu-community",
+      "entityTitle": "The Jyapu Community",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "1951",
+      "sortYear": 1951,
+      "label": "Formally organised after the fall of the Ranas",
+      "sources": [
+        "src-gapb-038"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1951",
+      "sortYear": 1951,
+      "label": "End of Rana rule ends open persecution",
+      "sources": [
+        "src-gapc-018",
+        "src-gapc-019"
+      ],
+      "entityId": "theravada-revival",
+      "entityTitle": "Theravada Buddhist Revival among the Newars",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1953",
+      "sortYear": 1953,
+      "label": "An earlier 12-year festival recalled by the Kathmandu Post",
+      "sources": [
+        "src-gapb-010"
+      ],
+      "entityId": "halchowk-bhairab-dance",
+      "entityTitle": "Halchowk Akash Bhairab Dance (Sawa Bhakku)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1953",
+      "sortYear": 1953,
+      "label": "Marwadi community takes over burning the Chir",
+      "sources": [
+        "src-gapb-030"
+      ],
+      "entityId": "holi-in-newar-tradition",
+      "entityTitle": "Holi in Newar tradition (Holi Punhi and the Chir)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "1953 CE",
+      "sortYear": 1953,
+      "label": "Dhana Kumari Bajracharya begins her long tenure",
+      "sources": [
+        "src-lang-016"
+      ],
+      "entityId": "kumari-of-patan",
+      "entityTitle": "Kumari of Patan",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "1950s",
+      "sortYear": 1955,
+      "label": "State maintenance of Patan's canal ends",
+      "sources": [
+        "src-lang-034"
+      ],
+      "entityId": "patan-rajkulo",
+      "entityTitle": "Patan Rajkulo (royal canal)",
+      "category": "agriculture",
+      "status": "published"
+    },
+    {
+      "date": "1956 CE",
+      "sortYear": 1956,
+      "label": "Land acquisition for Tribhuvan University begins",
+      "sources": [
+        "src-gapa-014"
+      ],
+      "entityId": "kirtipur",
+      "entityTitle": "Kirtipur",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1957",
+      "sortYear": 1957,
+      "label": "Dies; his sons complete the Karmaraja Shakyamuni",
+      "sources": [
+        "src-gapc-033"
+      ],
+      "entityId": "kuber-singh",
+      "entityTitle": "Kuber Singh Shakya",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1958",
+      "sortYear": 1958,
+      "label": "Current group of dancers begins performing",
+      "sources": [
+        "src-gapb-015"
+      ],
+      "entityId": "dyo-pyakhan-bode",
+      "entityTitle": "Nil Barahi Dyo Pyakhan of Bode (Thimi)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1964 CE",
+      "sortYear": 1964,
+      "label": "Government creates the Guthi Sansthan to manage guthi land",
+      "sources": [
+        "src-hist-016",
+        "src-hist-018"
+      ],
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions",
+      "status": "published"
+    },
+    {
+      "date": "c. 1960s",
+      "sortYear": 1965,
+      "label": "Household hand-weaving in the Kathmandu Valley declines",
+      "sources": [
+        "src-cloth-001"
+      ],
+      "entityId": "haku-patasi",
+      "entityTitle": "Haku Patasi (black sari with red border)",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "c. 1960s",
+      "sortYear": 1965,
+      "label": "Household weaving in the valley declines",
+      "sources": [
+        "src-cloth-001"
+      ],
+      "entityId": "newar-handloom-weaving",
+      "entityTitle": "Newa handloom weaving and dyeing",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1965",
+      "sortYear": 1965,
+      "label": "Nepal Bhasa banned from Radio Nepal; protests follow",
+      "sources": [
+        "src-gapa-005",
+        "src-lang-001"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1965",
+      "sortYear": 1965,
+      "label": "Namuna Machhindra school established; part of the pond's land later registered to it",
+      "sources": [
+        "src-gapc-025"
+      ],
+      "entityId": "saptapatal-pond",
+      "entityTitle": "Saptapatal Pond (Saptapatal Pokhari) Revival",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1965",
+      "sortYear": 1965,
+      "label": "An earlier 12-year festival recalled by the Kathmandu Post",
+      "sources": [
+        "src-gapb-010"
+      ],
+      "entityId": "halchowk-bhairab-dance",
+      "entityTitle": "Halchowk Akash Bhairab Dance (Sawa Bhakku)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1960s–1970s",
+      "sortYear": 1965,
+      "label": "Land reforms give tenant farmers greater security",
+      "sources": [
+        "src-gapa-030"
+      ],
+      "entityId": "jyapu-livelihoods-today",
+      "entityTitle": "Jyapu Livelihoods: From Fields to City",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "1967 CE",
+      "sortYear": 1967,
+      "label": "Residents stop a plan to build a market on the pond",
+      "sources": [
+        "src-arch-053"
+      ],
+      "entityId": "pimbahal-pokhari",
+      "entityTitle": "Pimbahal Pokhari",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1973",
+      "sortYear": 1973,
+      "label": "Study records casting families in Nag Bahal and Uku Bahal",
+      "sources": [
+        "src-arch-037"
+      ],
+      "entityId": "nag-bahal",
+      "entityTitle": "Nag Bahal",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1970s",
+      "sortYear": 1975,
+      "label": "Sweets such as lakhamari and nimki reportedly added to the platter after Rajkarnikar confectioners brought mari and Indian sweets from Banaras",
+      "sources": [
+        "src-food-002"
+      ],
+      "entityId": "samay-baji",
+      "entityTitle": "Samay Baji",
+      "category": "food",
+      "status": "published"
+    },
+    {
+      "date": "1970s",
+      "sortYear": 1975,
+      "label": "Young people lose interest; tradition threatened",
+      "sources": [
+        "src-music-011"
+      ],
+      "entityId": "gunla-bajan",
+      "entityTitle": "Gunla Bajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1979 CE",
+      "sortYear": 1979,
+      "label": "Inscribed as part of the Kathmandu Valley World Heritage Site",
+      "sources": [
+        "src-arch-001",
+        "src-arch-058"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1979 CE",
+      "sortYear": 1979,
+      "label": "Kathmandu Valley inscribed on the UNESCO World Heritage List",
+      "sources": [
+        "src-arch-058"
+      ],
+      "entityId": "kathmandu-valley",
+      "entityTitle": "The Kathmandu Valley",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1979 CE",
+      "sortYear": 1979,
+      "label": "Patan Durbar Square inscribed as part of the Kathmandu Valley World Heritage Site",
+      "sources": [
+        "src-arch-058",
+        "src-hist-033"
+      ],
+      "entityId": "lalitpur-city",
+      "entityTitle": "Lalitpur (Patan, Yala)",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "1980 CE",
+      "sortYear": 1980,
+      "label": "Glazing introduced in Thimi",
+      "sources": [
+        "src-arch-047"
+      ],
+      "entityId": "newar-pottery",
+      "entityTitle": "Newar Pottery",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1980",
+      "sortYear": 1980,
+      "label": "Nepal Lipi Guthi founded in Kathmandu",
+      "sources": [
+        "src-lang-024"
+      ],
+      "entityId": "nepal-scripts-revival",
+      "entityTitle": "Reviving Ranjana and Nepal Lipi",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "1981 CE",
+      "sortYear": 1981,
+      "label": "Kartik Naach Management Committee formed to restore the tradition",
+      "sources": [
+        "src-music-006"
+      ],
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1982",
+      "sortYear": 1982,
+      "label": "Lele river flash flood damages the canal",
+      "sources": [
+        "src-lang-034"
+      ],
+      "entityId": "patan-rajkulo",
+      "entityTitle": "Patan Rajkulo (royal canal)",
+      "category": "agriculture",
+      "status": "published"
+    },
+    {
+      "date": "1982 CE",
+      "sortYear": 1982,
+      "label": "Austrian–Nepalese restoration begins",
+      "sources": [
+        "src-arch-026"
+      ],
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "entityTitle": "Keshav Narayan Chowk and the Patan Museum",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1984 CE",
+      "sortYear": 1984,
+      "label": "Survey counts over 200 active music and dance groups in Bhaktapur",
+      "sources": [
+        "src-music-008"
+      ],
+      "entityId": "newar-music-tradition",
+      "entityTitle": "Newar music tradition",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1985 CE",
+      "sortYear": 1985,
+      "label": "Thimi Ceramics founded",
+      "sources": [
+        "src-arch-047"
+      ],
+      "entityId": "newar-pottery",
+      "entityTitle": "Newar Pottery",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "1990",
+      "sortYear": 1990,
+      "label": "End of the Panchayat era ends the requirement to wear the cap in government offices",
+      "sources": [
+        "src-cloth-015"
+      ],
+      "entityId": "bhadgaule-topi",
+      "entityTitle": "Bhadgaule Topi (black Newa cap)",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "1990",
+      "sortYear": 1990,
+      "label": "Last Kumha, Dibesh Tuladhar, begins his service",
+      "sources": [
+        "src-gapb-012"
+      ],
+      "entityId": "kumha-pyakhan",
+      "entityTitle": "Kumha Pyakhan (Kathmandu)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1990",
+      "sortYear": 1990,
+      "label": "Restructured as a national organisation",
+      "sources": [
+        "src-gapb-038"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1991",
+      "sortYear": 1991,
+      "label": "Jagat Sundar Bwane Kuthi, first Nepal Bhasa-medium school, opens",
+      "sources": [
+        "src-gapa-005"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1991–1996",
+      "sortYear": 1991,
+      "label": "KVPT Band-Aid Fund stabilises more than a dozen Patan monuments",
+      "sources": [
+        "src-lang-022"
+      ],
+      "entityId": "newar-heritage-preservation",
+      "entityTitle": "Preserving Patan's built heritage",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "10 September 1994",
+      "sortYear": 1994,
+      "label": "Jyapu Samaj founded in Lalitpur (25 Bhadra 2051 BS, NS 1114)",
+      "sources": [
+        "src-hist-004",
+        "src-hist-010"
+      ],
+      "entityId": "jyapu-samaj-lalitpur",
+      "entityTitle": "Jyapu Samaj, Lalitpur (Yala)",
+      "category": "community-institutions",
+      "status": "published"
+    },
+    {
+      "date": "1994 CE",
+      "sortYear": 1994,
+      "label": "Jyapu Samaj founded in Lalitpur",
+      "sources": [
+        "src-hist-004",
+        "src-hist-010"
+      ],
+      "entityId": "jyapu-community",
+      "entityTitle": "The Jyapu Community",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "1994 CE",
+      "sortYear": 1994,
+      "label": "Down To Earth reports the decline of traditional Jyapu farming practices",
+      "sources": [
+        "src-gapa-031"
+      ],
+      "entityId": "jyapu-livelihoods-today",
+      "entityTitle": "Jyapu Livelihoods: From Fields to City",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Peeling lime reveals colours of the Patan palace murals",
+      "sources": [
+        "src-gapa-037"
+      ],
+      "entityId": "newar-mural-painting",
+      "entityTitle": "Newar Mural Painting",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Women first play dha in a Gunla procession to Swayambhu (Nyata Tuladhar Gunla Bajan Khala)",
+      "sources": [
+        "src-music-025"
+      ],
+      "entityId": "dha",
+      "entityTitle": "Dha (Dhaa) drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "The smaller yalepvaḥ dhimay is among the first Newar instruments taught to young women in Kathmandu",
+      "sources": [
+        "src-gapb-034"
+      ],
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "1995",
+      "sortYear": 1995,
+      "label": "Government adopts the name \"Nepal Bhasa\" instead of \"Newari\"",
+      "sources": [
+        "src-lang-001",
+        "src-gapa-005"
+      ],
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Women first play instruments in the Gunla procession to Swayambhu",
+      "sources": [
+        "src-music-025"
+      ],
+      "entityId": "gunla-bajan",
+      "entityTitle": "Gunla Bajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Young women begin learning the yalepvaḥ dhimay in Kathmandu",
+      "sources": [
+        "src-gapb-034"
+      ],
+      "entityId": "nasa-dyah-music-guild",
+      "entityTitle": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1996 CE",
+      "sortYear": 1996,
+      "label": "Nominated for the UNESCO World Heritage list",
+      "sources": [
+        "src-arch-019"
+      ],
+      "entityId": "khokana",
+      "entityTitle": "Khokana",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1997",
+      "sortYear": 1997,
+      "label": "Patan Museum inaugurated in Keshav Narayan Chowk",
+      "sources": [
+        "src-arch-025"
+      ],
+      "entityId": "newar-heritage-preservation",
+      "entityTitle": "Preserving Patan's built heritage",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "1997–1998",
+      "sortYear": 1997,
+      "label": "Dance ends for lack of a successor",
+      "sources": [
+        "src-gapb-012",
+        "src-gapb-013"
+      ],
+      "entityId": "kumha-pyakhan",
+      "entityTitle": "Kumha Pyakhan (Kathmandu)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "1997 CE",
+      "sortYear": 1997,
+      "label": "Patan Museum inaugurated",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ],
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "entityTitle": "Keshav Narayan Chowk and the Patan Museum",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1997 CE",
+      "sortYear": 1997,
+      "label": "Patan Museum opens in Keshav Narayan Chowk",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "1997 CE",
+      "sortYear": 1997,
+      "label": "45 dhime groups counted in Kathmandu, 34 in Patan and 11 in Bhaktapur",
+      "sources": [
+        "src-gapb-034"
+      ],
+      "entityId": "dhime-baja-groups",
+      "entityTitle": "Dhime baja groups",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "1999 CE",
+      "sortYear": 1999,
+      "label": "UNESCO begins uncovering and conserving the Patan murals",
+      "sources": [
+        "src-gapa-037"
+      ],
+      "entityId": "newar-mural-painting",
+      "entityTitle": "Newar Mural Painting",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "1 June 1999",
+      "sortYear": 1999,
+      "label": "Supreme Court rules municipal use of Nepal Bhasa unconstitutional",
+      "sources": [
+        "src-gapa-005"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "18 November 1999",
+      "sortYear": 1999,
+      "label": "Sankhadhar Sakhwa declared a national hero",
+      "sources": [
+        "src-fest-031"
+      ],
+      "entityId": "nepal-sambat-new-year",
+      "entityTitle": "Nepal Sambat New Year",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "2000 CE",
+      "sortYear": 2000,
+      "label": "Lubhoo Dhaa Khala founded in Lubhu, Lalitpur",
+      "sources": [
+        "src-music-037"
+      ],
+      "entityId": "dha",
+      "entityTitle": "Dha (Dhaa) drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "2001–2010",
+      "sortYear": 2001,
+      "label": "Chanira Bajracharya serves as Patan Kumari",
+      "sources": [
+        "src-lang-016",
+        "src-cloth-013"
+      ],
+      "entityId": "kumari-of-patan",
+      "entityTitle": "Kumari of Patan",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "early 2000s",
+      "sortYear": 2002,
+      "label": "Youth and women's participation returns",
+      "sources": [
+        "src-music-011"
+      ],
+      "entityId": "gunla-bajan",
+      "entityTitle": "Gunla Bajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "2004/05 (2061 BS)",
+      "sortYear": 2004,
+      "label": "Jyapu cultural campaign for social harmony launched",
+      "sources": [
+        "src-hist-011"
+      ],
+      "entityId": "jyapu-identity-movement",
+      "entityTitle": "Jyapu identity and cultural pride",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2004 (2061 BS)",
+      "sortYear": 2004,
+      "label": "Residents petition the Supreme Court",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-025"
+      ],
+      "entityId": "saptapatal-pond",
+      "entityTitle": "Saptapatal Pond (Saptapatal Pokhari) Revival",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2061 BS (c. 2004 CE)",
+      "sortYear": 2004,
+      "label": "Cultural campaign linked to Jyapu Day launched",
+      "sources": [
+        "src-hist-011"
+      ],
+      "entityId": "jyapu-day",
+      "entityTitle": "Jyapu Day (Jyapu Diwas)",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "2005",
+      "sortYear": 2005,
+      "label": "Restoration of the upper canal under way",
+      "sources": [
+        "src-lang-034"
+      ],
+      "entityId": "patan-rajkulo",
+      "entityTitle": "Patan Rajkulo (royal canal)",
+      "category": "agriculture",
+      "status": "published"
+    },
+    {
+      "date": "2005 CE",
+      "sortYear": 2005,
+      "label": "Jyapu women play dhime publicly in a competition at Thecho, Lalitpur",
+      "sources": [
+        "src-music-035"
+      ],
+      "entityId": "dhime",
+      "entityTitle": "Dhime (Dhimay) drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "2005 CE",
+      "sortYear": 2005,
+      "label": "Thecho Misa Dhime Khala holds a dhime competition with Jyapu women players",
+      "sources": [
+        "src-music-035"
+      ],
+      "entityId": "dhime-baja-groups",
+      "entityTitle": "Dhime baja groups",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "2005 CE",
+      "sortYear": 2005,
+      "label": "Thecho resident says women are now allowed to play the instrument",
+      "sources": [
+        "src-music-035"
+      ],
+      "entityId": "nasa-dyah-music-guild",
+      "entityTitle": "Nasa Dyah music guilds and apprenticeship",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "2006",
+      "sortYear": 2006,
+      "label": "Fast Track project first initiated",
+      "sources": [
+        "src-gapc-030"
+      ],
+      "entityId": "khokana-fast-track",
+      "entityTitle": "Khokana, Bungamati and the Fast Track Dispute",
+      "category": "cultural-preservation",
+      "status": "pending-review"
+    },
+    {
+      "date": "2006",
+      "sortYear": 2006,
+      "label": "Ten-year restoration of Sundari Chowk begins",
+      "sources": [
+        "src-lang-023"
+      ],
+      "entityId": "newar-heritage-preservation",
+      "entityTitle": "Preserving Patan's built heritage",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2008",
+      "sortYear": 2008,
+      "label": "Chirs reduced from four sites to two after the monarchy ends",
+      "sources": [
+        "src-gapb-030",
+        "src-gapb-033"
+      ],
+      "entityId": "holi-in-newar-tradition",
+      "entityTitle": "Holi in Newar tradition (Holi Punhi and the Chir)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "September 2008",
+      "sortYear": 2008,
+      "label": "Nagbahal Hiti restoration completed",
+      "sources": [
+        "src-gapc-021"
+      ],
+      "entityId": "nag-bahal",
+      "entityTitle": "Nag Bahal",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2008–2010 CE",
+      "sortYear": 2009,
+      "label": "KVPT restoration of the stepwell",
+      "sources": [
+        "src-arch-023",
+        "src-arch-024"
+      ],
+      "entityId": "sundari-chowk",
+      "entityTitle": "Sundari Chowk and Tusha Hiti",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2009",
+      "sortYear": 2009,
+      "label": "First Unicode proposal for Ranjana",
+      "sources": [
+        "src-lang-002"
+      ],
+      "entityId": "ranjana-script",
+      "entityTitle": "Ranjana script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "2010",
+      "sortYear": 2010,
+      "label": "State funding of the Chir ritual begins",
+      "sources": [
+        "src-gapb-030"
+      ],
+      "entityId": "holi-in-newar-tradition",
+      "entityTitle": "Holi in Newar tradition (Holi Punhi and the Chir)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "25 October 2011",
+      "sortYear": 2011,
+      "label": "Government decides to bring Nepal Sambat into national use",
+      "sources": [
+        "src-fest-031"
+      ],
+      "entityId": "nepal-sambat-new-year",
+      "entityTitle": "Nepal Sambat New Year",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "2010–2012 CE",
+      "sortYear": 2011,
+      "label": "KVPT restoration",
+      "sources": [
+        "src-arch-028",
+        "src-arch-029"
+      ],
+      "entityId": "mul-chowk",
+      "entityTitle": "Mul Chowk",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "March 2011",
+      "sortYear": 2011,
+      "label": "Replica of the stolen spout installed",
+      "sources": [
+        "src-arch-023"
+      ],
+      "entityId": "sundari-chowk",
+      "entityTitle": "Sundari Chowk and Tusha Hiti",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "October 2012",
+      "sortYear": 2012,
+      "label": "Jyapu Samaj opens the Ethnic Community Museum",
+      "sources": [
+        "src-hist-007"
+      ],
+      "entityId": "jyapu-museum-lalitpur",
+      "entityTitle": "Jyapu Museum (Ethnic Community Museum), Lalitpur",
+      "category": "community-institutions",
+      "status": "published"
+    },
+    {
+      "date": "2012 CE",
+      "sortYear": 2012,
+      "label": "Patan artisans cast replicas of stolen Golden Doorway figurines",
+      "sources": [
+        "src-arch-029"
+      ],
+      "entityId": "lost-wax-metal-casting",
+      "entityTitle": "Lost-Wax Metal Casting",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "2012 CE",
+      "sortYear": 2012,
+      "label": "Golden Doorway of Mul Chowk repaired and re-gilded",
+      "sources": [
+        "src-arch-029"
+      ],
+      "entityId": "repousse-metalwork",
+      "entityTitle": "Repoussé Metalwork",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "2012 CE",
+      "sortYear": 2012,
+      "label": "An all-women team first pulls the Kumari chariot",
+      "sources": [
+        "src-fest-009"
+      ],
+      "entityId": "yenya-indra-jatra",
+      "entityTitle": "Yenya (Indra Jatra)",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "2013 CE",
+      "sortYear": 2013,
+      "label": "Kartik Nach Preservation Committee takes over; US Ambassadors Fund supports the event",
+      "sources": [
+        "src-fest-051",
+        "src-music-006"
+      ],
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "2014 CE",
+      "sortYear": 2014,
+      "label": "Unika Bajracharya selected",
+      "sources": [
+        "src-lang-016",
+        "src-cloth-013"
+      ],
+      "entityId": "kumari-of-patan",
+      "entityTitle": "Kumari of Patan",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Hidden mural found at Hanuman Dhoka during post-earthquake restoration",
+      "sources": [
+        "src-gapa-037",
+        "src-gapa-038"
+      ],
+      "entityId": "newar-mural-painting",
+      "entityTitle": "Newar Mural Painting",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "2015",
+      "sortYear": 2015,
+      "label": "Kathmandu Post reports young Newa men reviving the cap",
+      "sources": [
+        "src-cloth-015"
+      ],
+      "entityId": "bhadgaule-topi",
+      "entityTitle": "Bhadgaule Topi (black Newa cap)",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "April 2015",
+      "sortYear": 2015,
+      "label": "Gorkha earthquake; Patan Durbar Earthquake Response Campaign launched",
+      "sources": [
+        "src-lang-023",
+        "src-lang-036"
+      ],
+      "entityId": "newar-heritage-preservation",
+      "entityTitle": "Preserving Patan's built heritage",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Performed for 10 nights in the earthquake-damaged square",
+      "sources": [
+        "src-fest-051"
+      ],
+      "entityId": "kartik-nach",
+      "entityTitle": "Kartik Nach (Kartik Naach)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake damages the upper floors",
+      "sources": [
+        "src-arch-003"
+      ],
+      "entityId": "krishna-janmashtami-patan",
+      "entityTitle": "Krishna Janmashtami at Krishna Mandir, Patan",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake devastates the town and its temple",
+      "sources": [
+        "src-arch-014",
+        "src-arch-016"
+      ],
+      "entityId": "bungamati",
+      "entityTitle": "Bungamati",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake damages the courtyard buildings",
+      "sources": [
+        "src-arch-005"
+      ],
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Jitapur Mandap destroyed in the earthquake",
+      "sources": [
+        "src-arch-018"
+      ],
+      "entityId": "khokana",
+      "entityTitle": "Khokana",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Serious structural damage in the Gorkha earthquake",
+      "sources": [
+        "src-arch-003",
+        "src-arch-002"
+      ],
+      "entityId": "krishna-mandir",
+      "entityTitle": "Krishna Mandir, Patan",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Gorkha earthquake heavily damages the square",
+      "sources": [
+        "src-arch-001"
+      ],
+      "entityId": "patan-durbar-square",
+      "entityTitle": "Patan Durbar Square",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Bungamati temple nearly destroyed in the earthquake",
+      "sources": [
+        "src-arch-015",
+        "src-arch-016"
+      ],
+      "entityId": "rato-machhindranath-temple",
+      "entityTitle": "Rato Machhindranath Temples (Ta Bahal, Patan and Bungamati)",
+      "category": "heritage-sites",
+      "status": "pending-review"
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake damages Thecho's temples",
+      "sources": [
+        "src-gapa-020"
+      ],
+      "entityId": "thecho-village",
+      "entityTitle": "Thecho",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "25 April 2015",
+      "sortYear": 2015.31,
+      "label": "Earthquake destroys and damages monuments in Patan Durbar Square",
+      "sources": [
+        "src-hist-002",
+        "src-hist-032",
+        "src-hist-033"
+      ],
+      "entityId": "2015-earthquake-and-recovery",
+      "entityTitle": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "2016 CE",
+      "sortYear": 2016,
+      "label": "Reconstruction contract signed for the Bungamati temple",
+      "sources": [
+        "src-arch-016"
+      ],
+      "entityId": "rato-machhindranath-temple",
+      "entityTitle": "Rato Machhindranath Temples (Ta Bahal, Patan and Bungamati)",
+      "category": "heritage-sites",
+      "status": "pending-review"
+    },
+    {
+      "date": "2016 CE",
+      "sortYear": 2016,
+      "label": "Yoganarendra Malla's pillar re-erected",
+      "sources": [
+        "src-hist-032"
+      ],
+      "entityId": "2015-earthquake-and-recovery",
+      "entityTitle": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "2016",
+      "sortYear": 2016,
+      "label": "Nepal Lipi becomes typeable through Unicode",
+      "sources": [
+        "src-lang-004",
+        "src-lang-026"
+      ],
+      "entityId": "nepal-scripts-revival",
+      "entityTitle": "Reviving Ranjana and Nepal Lipi",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "June 2016",
+      "sortYear": 2016,
+      "label": "Newa block added in Unicode 9.0",
+      "sources": [
+        "src-lang-004",
+        "src-lang-026"
+      ],
+      "entityId": "prachalit-script",
+      "entityTitle": "Prachalit (Nepal Lipi) script",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "2017",
+      "sortYear": 2017,
+      "label": "Nepal Army awarded construction",
+      "sources": [
+        "src-gapc-030"
+      ],
+      "entityId": "khokana-fast-track",
+      "entityTitle": "Khokana, Bungamati and the Fast Track Dispute",
+      "category": "cultural-preservation",
+      "status": "pending-review"
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Patan's Mi Pwa Lakhe fire ritual revived",
+      "sources": [
+        "src-music-023"
+      ],
+      "entityId": "lakhe-dance",
+      "entityTitle": "Lakhe dance",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Sundari Chowk added to the museum",
+      "sources": [
+        "src-arch-025"
+      ],
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "entityTitle": "Keshav Narayan Chowk and the Patan Museum",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Post-earthquake repair, paving and rainwater harvesting",
+      "sources": [
+        "src-arch-053",
+        "src-arch-054"
+      ],
+      "entityId": "pimbahal-pokhari",
+      "entityTitle": "Pimbahal Pokhari",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Restored courtyard added to the Patan Museum",
+      "sources": [
+        "src-arch-025"
+      ],
+      "entityId": "sundari-chowk",
+      "entityTitle": "Sundari Chowk and Tusha Hiti",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Lubhoo Dhaa Khala begins recruiting all-female batches",
+      "sources": [
+        "src-music-037"
+      ],
+      "entityId": "dha",
+      "entityTitle": "Dha (Dhaa) drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "2017",
+      "sortYear": 2017,
+      "label": "Callijatra founded to preserve Ranjana and Nepal Lipi",
+      "sources": [
+        "src-lang-024"
+      ],
+      "entityId": "nepal-scripts-revival",
+      "entityTitle": "Reviving Ranjana and Nepal Lipi",
+      "category": "scripts",
+      "status": "published"
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Krishna Mandir's stonework restored after the earthquake",
+      "sources": [
+        "src-arch-003"
+      ],
+      "entityId": "stone-carving",
+      "entityTitle": "Newar Stone Carving",
+      "category": "craftsmanship",
+      "status": "published"
+    },
+    {
+      "date": "December 2018",
+      "sortYear": 2018,
+      "label": "Government tells Parliament the route will not change",
+      "sources": [
+        "src-gapc-029"
+      ],
+      "entityId": "khokana-fast-track",
+      "entityTitle": "Khokana, Bungamati and the Fast Track Dispute",
+      "category": "cultural-preservation",
+      "status": "pending-review"
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Temple reopens after KVPT restoration",
+      "sources": [
+        "src-arch-003",
+        "src-arch-002"
+      ],
+      "entityId": "krishna-janmashtami-patan",
+      "entityTitle": "Krishna Janmashtami at Krishna Mandir, Patan",
+      "category": "festivals",
+      "status": "published"
+    },
+    {
+      "date": "2018",
+      "sortYear": 2018,
+      "label": "Nihira Bajracharya selected as Kumari of Patan",
+      "sources": [
+        "src-lang-038",
+        "src-lang-039"
+      ],
+      "entityId": "kumari-legend",
+      "entityTitle": "Legend of the Kumari, the living goddess",
+      "category": "folklore",
+      "status": "published"
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Reopens to pilgrims after KVPT restoration",
+      "sources": [
+        "src-arch-003",
+        "src-arch-002"
+      ],
+      "entityId": "krishna-mandir",
+      "entityTitle": "Krishna Mandir, Patan",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Conservation of Krishna Mandir completed",
+      "sources": [
+        "src-hist-032"
+      ],
+      "entityId": "2015-earthquake-and-recovery",
+      "entityTitle": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Nepal Rastriya Khadgi Samaj begins searching for gurus to systematise training",
+      "sources": [
+        "src-music-010"
+      ],
+      "entityId": "naykhin",
+      "entityTitle": "Naykhin drum",
+      "category": "instruments",
+      "status": "published"
+    },
+    {
+      "date": "February 2018",
+      "sortYear": 2018,
+      "label": "Nihira Bajracharya selected at Ratnakar Mahavihar",
+      "sources": [
+        "src-rit-011",
+        "src-lang-016"
+      ],
+      "entityId": "kumari-of-patan",
+      "entityTitle": "Kumari of Patan",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "29 April 2019",
+      "sortYear": 2019,
+      "label": "Guthi Bill tabled in the National Assembly",
+      "sources": [
+        "src-hist-014",
+        "src-hist-016"
+      ],
+      "entityId": "guthi-system",
+      "entityTitle": "The Guthi System",
+      "category": "community-institutions",
+      "status": "published"
+    },
+    {
+      "date": "18 June 2019",
+      "sortYear": 2019,
+      "label": "Government withdraws the bill",
+      "sources": [
+        "src-hist-014"
+      ],
+      "entityId": "guthi-bill-movement-2019",
+      "entityTitle": "The 2019 movement against the Guthi Bill",
+      "category": "cultural-preservation",
+      "status": "excluded"
+    },
+    {
+      "date": "19 June 2019",
+      "sortYear": 2019,
+      "label": "Mass protest at Maitighar Mandala",
+      "sources": [
+        "src-hist-014"
+      ],
+      "entityId": "guthi-bill-movement-2019",
+      "entityTitle": "The 2019 movement against the Guthi Bill",
+      "category": "cultural-preservation",
+      "status": "excluded"
+    },
+    {
+      "date": "8 July 2019",
+      "sortYear": 2019,
+      "label": "Supreme Court rules the land belongs to the pond",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-025"
+      ],
+      "entityId": "saptapatal-pond",
+      "entityTitle": "Saptapatal Pond (Saptapatal Pokhari) Revival",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2019 CE",
+      "sortYear": 2019,
+      "label": "Palanquin return to Bungamati documented by the Kathmandu Post",
+      "sources": [
+        "src-rit-007"
+      ],
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "entityTitle": "Bunga Dyah (Rato Machhindranath / Karunamaya)",
+      "category": "spirituality",
+      "status": "published"
+    },
+    {
+      "date": "29 April 2019",
+      "sortYear": 2019.3,
+      "label": "Guthi Bill tabled in the National Assembly",
+      "sources": [
+        "src-hist-014",
+        "src-hist-016"
+      ],
+      "entityId": "guthi-bill-2019",
+      "entityTitle": "The 2019 Guthi Bill Protests",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "18 June 2019",
+      "sortYear": 2019.46,
+      "label": "Government announces withdrawal of the Guthi Bill",
+      "sources": [
+        "src-hist-014",
+        "src-hist-015",
+        "src-hist-017"
+      ],
+      "entityId": "guthi-bill-2019",
+      "entityTitle": "The 2019 Guthi Bill Protests",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "19 June 2019",
+      "sortYear": 2019.47,
+      "label": "Mass rally at Maitighar Mandala against the Guthi Bill",
+      "sources": [
+        "src-hist-014",
+        "src-hist-015"
+      ],
+      "entityId": "guthi-bill-2019",
+      "entityTitle": "The 2019 Guthi Bill Protests",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "October 2019",
+      "sortYear": 2019.8,
+      "label": "Rebuilding of Char Narayan temple completed",
+      "sources": [
+        "src-hist-031"
+      ],
+      "entityId": "2015-earthquake-and-recovery",
+      "entityTitle": "The 2015 Earthquake and Patan's Heritage Recovery",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "2020",
+      "sortYear": 2020,
+      "label": "Residents file writ petitions in the Supreme Court",
+      "sources": [
+        "src-gapc-028",
+        "src-gapc-030"
+      ],
+      "entityId": "khokana-fast-track",
+      "entityTitle": "Khokana, Bungamati and the Fast Track Dispute",
+      "category": "cultural-preservation",
+      "status": "pending-review"
+    },
+    {
+      "date": "2020 CE",
+      "sortYear": 2020,
+      "label": "Rebuilt Balkumari temple completed (10 July)",
+      "sources": [
+        "src-gapa-020"
+      ],
+      "entityId": "thecho-village",
+      "entityTitle": "Thecho",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "July 2021",
+      "sortYear": 2021,
+      "label": "Restoration begins",
+      "sources": [
+        "src-arch-005"
+      ],
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2021 CE",
+      "sortYear": 2021,
+      "label": "Census of Nepal counts 1,341,363 Newars",
+      "sources": [
+        "src-hist-001"
+      ],
+      "entityId": "newar-people",
+      "entityTitle": "The Newar (Newa) People",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "2021 CE",
+      "sortYear": 2021,
+      "label": "Rebuilt Navadurga temple completed (4 November)",
+      "sources": [
+        "src-gapa-020"
+      ],
+      "entityId": "thecho-village",
+      "entityTitle": "Thecho",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "2021",
+      "sortYear": 2021,
+      "label": "Rebuilt rest house at Swayambhu reopened after earthquake damage",
+      "sources": [
+        "src-gapb-039"
+      ],
+      "entityId": "gyanmala-bhajan",
+      "entityTitle": "Gyanmala Bhajan",
+      "category": "music",
+      "status": "published"
+    },
+    {
+      "date": "2021 CE",
+      "sortYear": 2021,
+      "label": "Bhimaratha of Sunil Chitrakar’s parents documented by the Rubin Museum",
+      "sources": [
+        "src-rit-004"
+      ],
+      "entityId": "janku-ceremony",
+      "entityTitle": "Janku (Old-Age Ceremonies)",
+      "category": "rituals",
+      "status": "published"
+    },
+    {
+      "date": "2022 CE",
+      "sortYear": 2022,
+      "label": "Thecho replaces its Navadurga masks and costumes for the twelve-year jatra",
+      "sources": [
+        "src-gapa-023"
+      ],
+      "entityId": "newar-mask-making",
+      "entityTitle": "Newar Mask Making",
+      "category": "arts",
+      "status": "published"
+    },
+    {
+      "date": "2022",
+      "sortYear": 2022,
+      "label": "19th National Jyapu Day celebrated with Yomari Punhi at Basantapur",
+      "sources": [
+        "src-hist-011"
+      ],
+      "entityId": "jyapu-identity-movement",
+      "entityTitle": "Jyapu identity and cultural pride",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "July 2022",
+      "sortYear": 2022,
+      "label": "More than 90% of Patan Darbar's built heritage restored",
+      "sources": [
+        "src-lang-036"
+      ],
+      "entityId": "newar-heritage-preservation",
+      "entityTitle": "Preserving Patan's built heritage",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2022",
+      "sortYear": 2022,
+      "label": "12-year Barabarse Navadurga Jatra held in Thecho; new masks made",
+      "sources": [
+        "src-gapa-023",
+        "src-gapa-022"
+      ],
+      "entityId": "navadurga-dance",
+      "entityTitle": "Navadurga Dance (Thecho, Lalitpur)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "December 2022",
+      "sortYear": 2022,
+      "label": "19th National Jyapu Day held at Basantapur on Yomari Punhi",
+      "sources": [
+        "src-hist-011"
+      ],
+      "entityId": "jyapu-day",
+      "entityTitle": "Jyapu Day (Jyapu Diwas)",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "2022 CE",
+      "sortYear": 2022,
+      "label": "Twelve-year Navadurga Jatra held",
+      "sources": [
+        "src-gapa-022",
+        "src-gapa-023",
+        "src-gapa-021"
+      ],
+      "entityId": "thecho-village",
+      "entityTitle": "Thecho",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "September 2023",
+      "sortYear": 2023,
+      "label": "Guthi restores the gold-lettered Prajnaparamita manuscript",
+      "sources": [
+        "src-arch-006"
+      ],
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "entityTitle": "Golden Temple (Hiranya Varna Mahavihar)",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "11 November 2023",
+      "sortYear": 2023,
+      "label": "Nepal Sambat included in official government documents",
+      "sources": [
+        "src-fest-031"
+      ],
+      "entityId": "nepal-sambat-era",
+      "entityTitle": "Nepal Sambat Era",
+      "category": "history",
+      "status": "published"
+    },
+    {
+      "date": "11 November 2023",
+      "sortYear": 2023,
+      "label": "Official documents begin carrying Nepal Sambat alongside Vikram Sambat",
+      "sources": [
+        "src-fest-031"
+      ],
+      "entityId": "nepal-sambat-calendar",
+      "entityTitle": "Nepal Sambat calendar",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "6 May 2024",
+      "sortYear": 2024,
+      "label": "Nepal Bhasa declared an official language of Bagmati Province",
+      "sources": [
+        "src-lang-001"
+      ],
+      "entityId": "nepal-bhasa-revival",
+      "entityTitle": "The Nepal Bhasa movement",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "2024",
+      "sortYear": 2024,
+      "label": "Thecho Navadurga dance performed at Mul Chowk, Patan, on Bijaya Dashami",
+      "sources": [
+        "src-gapb-004"
+      ],
+      "entityId": "navadurga-dance",
+      "entityTitle": "Navadurga Dance (Thecho, Lalitpur)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "March 2024",
+      "sortYear": 2024,
+      "label": "Samyak Mahadan held with images from 18 Patan monasteries",
+      "sources": [
+        "src-gapc-023"
+      ],
+      "entityId": "nag-bahal",
+      "entityTitle": "Nag Bahal",
+      "category": "heritage-sites",
+      "status": "published"
+    },
+    {
+      "date": "2024 CE",
+      "sortYear": 2024,
+      "label": "Harisiddhi Art Mela celebrates the town's heritage",
+      "sources": [
+        "src-gapa-026"
+      ],
+      "entityId": "harisiddhi",
+      "entityTitle": "Harisiddhi (Jala)",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "6 May 2024",
+      "sortYear": 2024,
+      "label": "Declared an official language of Bagmati Province",
+      "sources": [
+        "src-lang-001"
+      ],
+      "entityId": "nepal-bhasa",
+      "entityTitle": "Nepal Bhasa (Newar language)",
+      "category": "language",
+      "status": "published"
+    },
+    {
+      "date": "2025",
+      "sortYear": 2025,
+      "label": "Women in haku patasi lead part of the Mataya procession in Thecho, Lalitpur",
+      "sources": [
+        "src-cloth-018"
+      ],
+      "entityId": "haku-patasi",
+      "entityTitle": "Haku Patasi (black sari with red border)",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "2025",
+      "sortYear": 2025,
+      "label": "12-year festival in Halchok begins on Baisakh 1",
+      "sources": [
+        "src-gapb-010"
+      ],
+      "entityId": "halchowk-bhairab-dance",
+      "entityTitle": "Halchowk Akash Bhairab Dance (Sawa Bhakku)",
+      "category": "dances",
+      "status": "published"
+    },
+    {
+      "date": "December 2025",
+      "sortYear": 2025,
+      "label": "22nd Jyapu Day held at Basantapur",
+      "sources": [
+        "src-hist-012"
+      ],
+      "entityId": "jyapu-day",
+      "entityTitle": "Jyapu Day (Jyapu Diwas)",
+      "category": "jyapu-community",
+      "status": "published"
+    },
+    {
+      "date": "2026",
+      "sortYear": 2026,
+      "label": "Young designers turn haku patasi fabric into everyday, gender-neutral clothing",
+      "sources": [
+        "src-cloth-019"
+      ],
+      "entityId": "haku-patasi",
+      "entityTitle": "Haku Patasi (black sari with red border)",
+      "category": "clothing",
+      "status": "published"
+    },
+    {
+      "date": "February 2026",
+      "sortYear": 2026,
+      "label": "Prime Minister directs the project to proceed with the Khokana dispute on hold",
+      "sources": [
+        "src-gapc-031"
+      ],
+      "entityId": "khokana-fast-track",
+      "entityTitle": "Khokana, Bungamati and the Fast Track Dispute",
+      "category": "cultural-preservation",
+      "status": "pending-review"
+    },
+    {
+      "date": "August 2026",
+      "sortYear": 2026,
+      "label": "Restored pond inaugurated by Lalitpur Metropolitan City",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-026"
+      ],
+      "entityId": "saptapatal-pond",
+      "entityTitle": "Saptapatal Pond (Saptapatal Pokhari) Revival",
+      "category": "cultural-preservation",
+      "status": "published"
+    },
+    {
+      "date": "December 2026",
+      "sortYear": 2026.9,
+      "label": "Supreme Court orders a negotiated settlement within three months",
+      "sources": [
+        "src-gapc-027",
+        "src-gapc-028"
+      ],
+      "entityId": "khokana-fast-track",
+      "entityTitle": "Khokana, Bungamati and the Fast Track Dispute",
+      "category": "cultural-preservation",
+      "status": "pending-review"
+    }
+  ]
+}

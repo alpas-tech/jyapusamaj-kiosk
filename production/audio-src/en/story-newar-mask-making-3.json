@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-mask-making-3",
+ "hash": "c6c5ce701ece",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7858,
+ "text": "Each deity has its own colour. White shows a calm god, black a demon, and red a fierce and powerful one. Most gods receive a third eye painted on the forehead.",
+ "seconds": 9.95,
+ "charsPerSec": 15.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

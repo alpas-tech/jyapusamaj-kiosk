@@ -1,0 +1,244 @@
+[
+  {
+    "entityId": "araniko",
+    "claim": "Araniko designed/supervised the White Stupa in Beijing for Kublai Khan",
+    "sources": [
+      "src-gapa-001",
+      "src-gapa-002",
+      "src-gapa-003"
+    ],
+    "result": "corroborated",
+    "note": "All three agree"
+  },
+  {
+    "entityId": "araniko",
+    "claim": "Araniko travelled with 80 Nepali artists in 1260",
+    "sources": [
+      "src-gapa-002",
+      "src-gapa-003",
+      "src-gapa-001"
+    ],
+    "result": "conflicting",
+    "note": "Nepali Times and Wikipedia say 80 in 1260; Rubin Museum says invited in 1261 with 24 other Himalayan artisans"
+  },
+  {
+    "entityId": "araniko",
+    "claim": "White Stupa construction dates",
+    "sources": [
+      "src-gapa-001",
+      "src-gapa-003"
+    ],
+    "result": "conflicting",
+    "note": "Rubin: supervised 1270–1279, consecrated 1279; Wikipedia: built 1279–1288"
+  },
+  {
+    "entityId": "araniko",
+    "claim": "Araniko died in 1306",
+    "sources": [
+      "src-gapa-001",
+      "src-gapa-002",
+      "src-gapa-003"
+    ],
+    "result": "corroborated",
+    "note": "Birth year differs: 1244 (Rubin, Nepali Times implied) vs 1245 (Wikipedia)"
+  },
+  {
+    "entityId": "newar-mask-making",
+    "claim": "Masks are normally made by Chitrakar painters",
+    "sources": [
+      "src-gapa-034",
+      "src-gapa-035",
+      "src-gapa-036"
+    ],
+    "result": "corroborated",
+    "note": "Toffin; Purna Chitrakar profiles"
+  },
+  {
+    "entityId": "newar-mask-making",
+    "claim": "Newars regard the mask as the god itself and consecrate it",
+    "sources": [
+      "src-gapa-033",
+      "src-gapa-034"
+    ],
+    "result": "corroborated",
+    "note": "Alsop and Toffin"
+  },
+  {
+    "entityId": "newar-mask-making",
+    "claim": "Metal masks are common in Patan, rare in Bhaktapur",
+    "sources": [
+      "src-gapa-034",
+      "src-gapa-033"
+    ],
+    "result": "corroborated",
+    "note": "Toffin states it directly; Alsop documents repoussé metal masks"
+  },
+  {
+    "entityId": "newar-mural-painting",
+    "claim": "Patan palace murals date to the 17th–18th centuries and were whitewashed",
+    "sources": [
+      "src-gapa-037"
+    ],
+    "result": "single-source",
+    "note": "Nepali Times only"
+  },
+  {
+    "entityId": "newar-mural-painting",
+    "claim": "A hidden mural was found at Hanuman Dhoka during post-2015 restoration",
+    "sources": [
+      "src-gapa-037",
+      "src-gapa-038"
+    ],
+    "result": "corroborated",
+    "note": "Nepali Times and Madan Chitrakar"
+  },
+  {
+    "entityId": "thecho-village",
+    "claim": "Thecho is a Jyapu/Malakar settlement",
+    "sources": [
+      "src-gapa-021",
+      "src-gapa-025"
+    ],
+    "result": "corroborated",
+    "note": "Toffin (KP) and a local blog; KP 2024 and 2026 articles show Maharjan and Mali residents"
+  },
+  {
+    "entityId": "thecho-village",
+    "claim": "Date of the Balkumari temple",
+    "sources": [
+      "src-gapa-020",
+      "src-gapa-019"
+    ],
+    "result": "conflicting",
+    "note": "KP: NS 790 (c. 1670 CE); Wikipedia: 1793 CE"
+  },
+  {
+    "entityId": "thecho-village",
+    "claim": "The twelve-year Navadurga jatra has 28 celebrations",
+    "sources": [
+      "src-gapa-022",
+      "src-gapa-023"
+    ],
+    "result": "corroborated",
+    "note": "KP calls it year-long; Onlinekhabar says about eight months"
+  },
+  {
+    "entityId": "harisiddhi",
+    "claim": "Jala Pyakhan is performed by 29 hereditary Jyapu priest-performers",
+    "sources": [
+      "src-gapa-027"
+    ],
+    "result": "single-source",
+    "note": "Iltis; Onlinekhabar confirms Maharjan/Jyapu majority"
+  },
+  {
+    "entityId": "harisiddhi",
+    "claim": "Harisiddhi temple is four-tiered/four-storey",
+    "sources": [
+      "src-gapa-027",
+      "src-gapa-026"
+    ],
+    "result": "corroborated",
+    "note": "Iltis: one of two four-tiered pagodas in Nepal"
+  },
+  {
+    "entityId": "harisiddhi",
+    "claim": "Number and dates of annual performances",
+    "sources": [
+      "src-gapa-027",
+      "src-gapa-026"
+    ],
+    "result": "conflicting",
+    "note": "Iltis: twice (Mangsir and Phagun full moons); Onlinekhabar: three times incl. Dashain Navami"
+  },
+  {
+    "entityId": "jyapu-livelihoods-today",
+    "claim": "Land reform, land prices and education transformed Jyapu livelihoods since the 1960s",
+    "sources": [
+      "src-gapa-030",
+      "src-gapa-014"
+    ],
+    "result": "corroborated",
+    "note": "Toffin and Maharjan"
+  },
+  {
+    "entityId": "jyapu-livelihoods-today",
+    "claim": "Jyapu farmers grew most of Kathmandu's fresh vegetables and dug with a hoe",
+    "sources": [
+      "src-gapa-031"
+    ],
+    "result": "single-source",
+    "note": "Down To Earth 1994"
+  },
+  {
+    "entityId": "kirtipur",
+    "claim": "Kirtipur fell to Prithvi Narayan Shah in 1767 on his third attempt",
+    "sources": [
+      "src-gapa-010",
+      "src-gapa-012",
+      "src-gapa-013",
+      "src-gapa-011"
+    ],
+    "result": "corroborated",
+    "note": "All agree on 1767"
+  },
+  {
+    "entityId": "kirtipur",
+    "claim": "Many Kirtipur residents are Jyapu farmers",
+    "sources": [
+      "src-gapa-013",
+      "src-gapa-014",
+      "src-gapa-015"
+    ],
+    "result": "corroborated",
+    "note": "Rough Guides; Maharjan fieldwork with Jyapu families; Gautam et al."
+  },
+  {
+    "entityId": "kirtipur",
+    "claim": "About 6,500 ropani acquired for Tribhuvan University from 1956",
+    "sources": [
+      "src-gapa-014"
+    ],
+    "result": "single-source",
+    "note": "Acharya 2023 confirms forced land acquisition without figures"
+  },
+  {
+    "entityId": "rana-period",
+    "claim": "Rana rule lasted 1846–1951",
+    "sources": [
+      "src-gapa-004",
+      "src-gapa-008"
+    ],
+    "result": "corroborated",
+    "note": ""
+  },
+  {
+    "entityId": "rana-period",
+    "claim": "Nepal Bhasa writers were jailed by the Ranas around 1940",
+    "sources": [
+      "src-gapa-005",
+      "src-gapa-008"
+    ],
+    "result": "corroborated",
+    "note": "Wikipedia and KP"
+  },
+  {
+    "entityId": "rana-period",
+    "claim": "Year of Nepal Bhasa ban in courts",
+    "sources": [
+      "src-gapa-005",
+      "src-gapa-008"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia: 1906; KP 2018: 1905 printing ban"
+  },
+  {
+    "entityId": "rana-period",
+    "claim": "1854 Muluki Ain classed all Newars as one caste",
+    "sources": [
+      "src-gapa-007"
+    ],
+    "result": "single-source",
+    "note": "Also in existing newar-caste-structure entity"
+  }
+]

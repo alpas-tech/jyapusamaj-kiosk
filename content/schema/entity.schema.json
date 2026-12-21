@@ -1,0 +1,178 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://culture-kiosk.local/schema/entity.schema.json",
+  "title": "Cultural knowledge entity",
+  "description": "One cultural topic. Every key is required. A value of null means the information could not be reliably established from public sources (shown in the app as 'Not yet documented'). Never fabricate to fill a field.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "category", "subcategory", "title", "altNames", "nepalBhasa", "summary", "description",
+    "history", "culturalSignificance", "religiousSignificance", "socialSignificance", "traditions",
+    "geography", "period", "communities", "regionalVariations", "practices", "process", "symbolism",
+    "events", "facts", "audiences", "timeline", "related", "sources", "confidence", "verification",
+    "translationStatus", "visual", "story", "quiz", "status", "statusReason", "version"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "category": { "$ref": "#/definitions/category" },
+    "subcategory": { "type": "string", "minLength": 2 },
+    "title": {
+      "type": "object", "additionalProperties": false, "required": ["en", "ne", "new"],
+      "properties": {
+        "en": { "type": "string", "minLength": 2 },
+        "ne": { "type": ["string", "null"], "description": "Nepali (Devanagari) name as found in sources" },
+        "new": { "type": ["string", "null"], "description": "Nepal Bhasa name (Devanagari) as found in sources" }
+      }
+    },
+    "altNames": { "type": "array", "items": { "type": "string" } },
+    "nepalBhasa": {
+      "type": "array",
+      "description": "Nepal Bhasa terminology connected to this topic, sourced only",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["term", "romanized", "meaning"],
+        "properties": {
+          "term": { "type": ["string", "null"] },
+          "romanized": { "type": "string" },
+          "meaning": { "type": "string" }
+        }
+      }
+    },
+    "summary": { "type": "string", "minLength": 40, "maxLength": 400 },
+    "description": { "type": "string", "minLength": 150 },
+    "history": { "type": ["string", "null"] },
+    "culturalSignificance": { "type": ["string", "null"] },
+    "religiousSignificance": { "type": ["string", "null"] },
+    "socialSignificance": { "type": ["string", "null"] },
+    "traditions": { "$ref": "#/definitions/strings" },
+    "geography": { "$ref": "#/definitions/strings" },
+    "period": { "type": ["string", "null"] },
+    "communities": { "$ref": "#/definitions/strings" },
+    "regionalVariations": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["place", "note"],
+        "properties": { "place": { "type": "string" }, "note": { "type": "string" } }
+      }
+    },
+    "practices": { "$ref": "#/definitions/strings" },
+    "process": {
+      "type": ["array", "null"],
+      "description": "Ordered preparation / construction / ritual-sequence steps, if documented",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["step", "detail"],
+        "properties": { "step": { "type": "string" }, "detail": { "type": "string" } }
+      }
+    },
+    "symbolism": { "$ref": "#/definitions/strings" },
+    "events": { "$ref": "#/definitions/strings" },
+    "facts": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+    "audiences": {
+      "type": "object", "additionalProperties": false, "required": ["child", "tourist", "advanced"],
+      "properties": {
+        "child": { "type": "string", "minLength": 30 },
+        "tourist": { "type": "string", "minLength": 30 },
+        "advanced": { "type": ["string", "null"] }
+      }
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["date", "sortYear", "label", "sources"],
+        "properties": {
+          "date": { "type": "string", "description": "Human-readable date, e.g. '1637 CE' or 'c. 7th century'" },
+          "sortYear": { "type": "number", "description": "Approximate CE year for ordering" },
+          "label": { "type": "string" },
+          "sources": { "$ref": "#/definitions/sourceIds" }
+        }
+      }
+    },
+    "related": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "relation"],
+        "properties": {
+          "id": { "type": "string" },
+          "relation": { "type": "string", "description": "e.g. 'eaten during', 'played in', 'worn at', 'located at', 'honours', 'part of'" }
+        }
+      }
+    },
+    "sources": { "allOf": [{ "$ref": "#/definitions/sourceIds" }, { "type": "array", "minItems": 1 }] },
+    "confidence": { "enum": ["high", "medium", "low"] },
+    "verification": { "enum": ["corroborated", "single-source", "requires-cultural-review", "conflicting-sources"] },
+    "translationStatus": {
+      "type": "object", "additionalProperties": false, "required": ["ne", "new"],
+      "properties": {
+        "ne": { "enum": ["title-only", "draft-needs-review", "reviewed", "not-started"] },
+        "new": { "enum": ["title-only", "draft-needs-review", "reviewed", "not-started"] }
+      }
+    },
+    "visual": {
+      "type": "object", "additionalProperties": false, "required": ["template", "palette", "features", "caption"],
+      "properties": {
+        "template": { "$ref": "#/definitions/visualTemplate" },
+        "palette": { "type": "array", "items": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }, "minItems": 2, "maxItems": 5 },
+        "features": { "type": "array", "items": { "type": "string" }, "minItems": 1, "maxItems": 6, "description": "Researched visual characteristics drawn as labelled callouts" },
+        "caption": { "type": "string" }
+      }
+    },
+    "story": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["title", "scenes"],
+      "properties": {
+        "title": { "type": "string" },
+        "scenes": {
+          "type": "array", "minItems": 3, "maxItems": 8,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["heading", "narration", "visual"],
+            "properties": {
+              "heading": { "type": "string" },
+              "narration": { "type": "string", "minLength": 40, "maxLength": 600 },
+              "visual": { "$ref": "#/definitions/visualTemplate" }
+            }
+          }
+        }
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["q", "options", "answer", "explain"],
+        "properties": {
+          "q": { "type": "string" },
+          "options": { "type": "array", "items": { "type": "string" }, "minItems": 3, "maxItems": 4 },
+          "answer": { "type": "integer", "minimum": 0, "maximum": 3 },
+          "explain": { "type": "string" }
+        }
+      }
+    },
+    "status": { "enum": ["published", "pending-review", "restricted", "insufficient-evidence", "excluded"] },
+    "statusReason": { "type": ["string", "null"] },
+    "version": { "type": "integer", "minimum": 1 }
+  },
+  "definitions": {
+    "strings": { "type": "array", "items": { "type": "string" } },
+    "sourceIds": { "type": "array", "items": { "type": "string", "pattern": "^src-[a-z]+-[0-9]{3}$" } },
+    "category": {
+      "enum": [
+        "history", "jyapu-community", "festivals", "food", "clothing", "architecture", "heritage-sites",
+        "music", "instruments", "dances", "language", "scripts", "arts", "craftsmanship", "agriculture",
+        "rituals", "spirituality", "community-institutions", "folklore", "cultural-preservation"
+      ]
+    },
+    "visualTemplate": {
+      "enum": [
+        "pagoda-temple", "shikhara-temple", "stupa", "courtyard", "palace", "water-spout", "rest-house", "carved-window",
+        "drum", "cymbals", "wind-instrument", "string-instrument",
+        "food-plate", "food-item", "drink",
+        "garment-female", "garment-male", "ornament",
+        "procession", "chariot", "masked-dance", "dancers", "musicians",
+        "deity-shrine", "ritual-offering", "fire-ritual", "lamp",
+        "rice-field", "farming-tools", "harvest",
+        "script", "manuscript", "calendar",
+        "metal-craft", "wood-craft", "painting", "pottery", "textile",
+        "community-gathering", "map", "timeline", "storyteller", "mountain-valley"
+      ]
+    }
+  }
+}

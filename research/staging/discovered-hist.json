@@ -1,0 +1,594 @@
+[
+  {
+    "topic": "Newar people",
+    "proposedId": "newar-people",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-001",
+      "src-hist-034"
+    ]
+  },
+  {
+    "topic": "Jyapu community",
+    "proposedId": "jyapu-community",
+    "category": "jyapu-community",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-008",
+      "src-hist-009"
+    ]
+  },
+  {
+    "topic": "Jyapu Samaj Lalitpur",
+    "proposedId": "jyapu-samaj-lalitpur",
+    "category": "community-institutions",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-004",
+      "src-hist-010"
+    ]
+  },
+  {
+    "topic": "Jyapu Day / Jyapu Diwas",
+    "proposedId": "jyapu-day",
+    "category": "jyapu-community",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-011",
+      "src-hist-012"
+    ]
+  },
+  {
+    "topic": "Jyapu Museum / Ethnic Community Museum, Lalitpur",
+    "proposedId": "jyapu-museum-lalitpur",
+    "category": "community-institutions",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-007",
+      "src-hist-042"
+    ]
+  },
+  {
+    "topic": "Guthi system",
+    "proposedId": "guthi-system",
+    "category": "community-institutions",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-013",
+      "src-hist-016"
+    ]
+  },
+  {
+    "topic": "Sana guthi",
+    "proposedId": "sana-guthi",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "guthi-system",
+    "reason": "Sources opened describe its funeral role only briefly and do not clearly distinguish it from si guthi; merged as a section of guthi-system until a dedicated ethnographic source is read.",
+    "sources": [
+      "src-hist-019",
+      "src-hist-020",
+      "src-hist-017"
+    ]
+  },
+  {
+    "topic": "Si guthi",
+    "proposedId": "si-guthi",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "guthi-system",
+    "reason": "Only one source with concrete detail (Annapurna Express on a Kathmandu Jyapu si guthi); merged into guthi-system.",
+    "sources": [
+      "src-hist-017",
+      "src-hist-019"
+    ]
+  },
+  {
+    "topic": "Bichaa guthi (death-rite guthi)",
+    "proposedId": "bichaa-guthi",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "guthi-system",
+    "reason": "Named only in an abstract; functions not described.",
+    "sources": [
+      "src-hist-019"
+    ]
+  },
+  {
+    "topic": "Guthi Sansthan (Guthi Corporation)",
+    "proposedId": "guthi-sansthan",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "guthi-system",
+    "reason": "Covered within guthi-system history; founding legislation (1964 vs Guthi Corporation Act 2033 BS/1976) not fully verified from primary text.",
+    "sources": [
+      "src-hist-016",
+      "src-hist-018"
+    ]
+  },
+  {
+    "topic": "2019 Guthi Bill protests",
+    "proposedId": "guthi-bill-2019",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-014",
+      "src-hist-015",
+      "src-hist-016"
+    ]
+  },
+  {
+    "topic": "Jyapu Maha Guthi (Kathmandu)",
+    "proposedId": "jyapu-maha-guthi",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": "Founding date not found; facts (60 guthis, ~200,000 members) merged into jyapu-community and guthi-system.",
+    "sources": [
+      "src-hist-017",
+      "src-hist-043"
+    ]
+  },
+  {
+    "topic": "Nardevi Guthi (Kathmandu Jyapu festival guthi)",
+    "proposedId": "nardevi-guthi",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "guthi-system",
+    "reason": "Single source; Kathmandu-specific; mentioned as regional variation.",
+    "sources": [
+      "src-hist-017"
+    ]
+  },
+  {
+    "topic": "Jyapu Culture Development Trust",
+    "proposedId": "jyapu-culture-development-trust",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "jyapu-day",
+    "reason": "Only known as organiser of Jyapu Day; founding details not found.",
+    "sources": [
+      "src-hist-011",
+      "src-hist-012"
+    ]
+  },
+  {
+    "topic": "Lalitpur city",
+    "proposedId": "lalitpur-city",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-002",
+      "src-hist-037"
+    ]
+  },
+  {
+    "topic": "History of Lalitpur / Kingdom of Lalitpur",
+    "proposedId": "history-of-lalitpur",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-024",
+      "src-hist-040"
+    ]
+  },
+  {
+    "topic": "Kathmandu Valley",
+    "proposedId": "kathmandu-valley",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-036"
+    ]
+  },
+  {
+    "topic": "Licchavi period",
+    "proposedId": "licchavi-period",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-021",
+      "src-hist-038"
+    ]
+  },
+  {
+    "topic": "Malla period",
+    "proposedId": "malla-period",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-022",
+      "src-hist-039",
+      "src-hist-040"
+    ]
+  },
+  {
+    "topic": "Siddhi Narasimha Malla",
+    "proposedId": "siddhi-narasimha-malla",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-023"
+    ]
+  },
+  {
+    "topic": "Shrinivasa Malla",
+    "proposedId": "srinivasa-malla",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-025"
+    ]
+  },
+  {
+    "topic": "Yoganarendra Malla",
+    "proposedId": "yoganarendra-malla",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "history-of-lalitpur",
+    "reason": "Only pillar date (1693) and reign span found in sources opened; merged into history-of-lalitpur and earthquake entity.",
+    "sources": [
+      "src-hist-024",
+      "src-hist-032"
+    ]
+  },
+  {
+    "topic": "Six Pradhans of Patan / Pradhan nobles",
+    "proposedId": "pradhans-of-patan",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "history-of-lalitpur",
+    "reason": "Sources are a partly unsourced Wikipedia article; mentioned cautiously in history-of-lalitpur and shah-unification.",
+    "sources": [
+      "src-hist-026",
+      "src-hist-002"
+    ]
+  },
+  {
+    "topic": "Tej Narasimha Malla, last king of Patan",
+    "proposedId": "tej-narasimha-malla",
+    "category": "history",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only mentioned in partly unsourced Wikipedia article.",
+    "sources": [
+      "src-hist-026"
+    ]
+  },
+  {
+    "topic": "Jayasthiti Malla",
+    "proposedId": "jayasthiti-malla",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "malla-period",
+    "reason": "Covered in malla-period and newar-caste-structure; could become its own entity with more sources.",
+    "sources": [
+      "src-hist-039",
+      "src-hist-045"
+    ]
+  },
+  {
+    "topic": "Yaksha Malla and the 1482 division",
+    "proposedId": "yaksha-malla",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "malla-period",
+    "reason": null,
+    "sources": [
+      "src-hist-022",
+      "src-hist-039"
+    ]
+  },
+  {
+    "topic": "Sivasimha Malla conquest of Patan 1597",
+    "proposedId": "sivasimha-malla",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "history-of-lalitpur",
+    "reason": null,
+    "sources": [
+      "src-hist-040"
+    ]
+  },
+  {
+    "topic": "Gorkha conquest 1768–69",
+    "proposedId": "shah-unification",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-026",
+      "src-hist-041"
+    ]
+  },
+  {
+    "topic": "Nepal Sambat era",
+    "proposedId": "nepal-sambat-era",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-027",
+      "src-hist-028"
+    ]
+  },
+  {
+    "topic": "Sankhadhar Sakhwa",
+    "proposedId": "sankhadhar-sakhwa",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "nepal-sambat-era",
+    "reason": "Legendary figure; historicity debated; covered within nepal-sambat-era.",
+    "sources": [
+      "src-hist-027",
+      "src-hist-028"
+    ]
+  },
+  {
+    "topic": "Ashoka stupas of Patan",
+    "proposedId": "ashoka-stupas-of-patan",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-029",
+      "src-hist-030"
+    ]
+  },
+  {
+    "topic": "Charumati stupa (Chabahil)",
+    "proposedId": "charumati-stupa",
+    "category": "history",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "In Kathmandu, not Lalitpur; mentioned only as Ashoka legend context.",
+    "sources": [
+      "src-hist-029",
+      "src-hist-037"
+    ]
+  },
+  {
+    "topic": "2015 earthquake and recovery in Patan",
+    "proposedId": "2015-earthquake-and-recovery",
+    "category": "history",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-hist-031",
+      "src-hist-032",
+      "src-hist-033"
+    ]
+  },
+  {
+    "topic": "Kathmandu Valley Preservation Trust",
+    "proposedId": "kathmandu-valley-preservation-trust",
+    "category": "cultural-preservation",
+    "status": "merged",
+    "mergedInto": "2015-earthquake-and-recovery",
+    "reason": "Organisation profile (founding year etc.) not researched; role covered in earthquake entity.",
+    "sources": [
+      "src-hist-031",
+      "src-hist-032"
+    ]
+  },
+  {
+    "topic": "Newar social structure / caste",
+    "proposedId": "newar-caste-structure",
+    "category": "history",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "Integrated as entity but held at pending-review: sensitive topic relying mainly on Wikipedia; needs community/specialist review.",
+    "sources": [
+      "src-hist-034",
+      "src-hist-045"
+    ]
+  },
+  {
+    "topic": "Muluki Ain 1854 and Newars",
+    "proposedId": "muluki-ain-1854",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "newar-caste-structure",
+    "reason": null,
+    "sources": [
+      "src-hist-034",
+      "src-hist-045"
+    ]
+  },
+  {
+    "topic": "Maharjan surname/sub-group",
+    "proposedId": "maharjan",
+    "category": "jyapu-community",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": null,
+    "sources": [
+      "src-hist-035",
+      "src-hist-009"
+    ]
+  },
+  {
+    "topic": "Dangol sub-group (Amin, land measurement)",
+    "proposedId": "dangol",
+    "category": "jyapu-community",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": null,
+    "sources": [
+      "src-hist-003",
+      "src-hist-009"
+    ]
+  },
+  {
+    "topic": "Jyapu land loss under the Ranas (Singha Durbar)",
+    "proposedId": "jyapu-land-loss-rana-era",
+    "category": "jyapu-community",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": "Single community-oriented source (Indigenous Voice); mentioned as community account.",
+    "sources": [
+      "src-hist-043"
+    ]
+  },
+  {
+    "topic": "Miss Jyapu contest",
+    "proposedId": "miss-jyapu",
+    "category": "jyapu-community",
+    "status": "merged",
+    "mergedInto": "jyapu-day",
+    "reason": "Only one passing mention (Toffin 2014).",
+    "sources": [
+      "src-hist-008"
+    ]
+  },
+  {
+    "topic": "Jyapu coloured festival caps",
+    "proposedId": "jyapu-festival-caps",
+    "category": "jyapu-community",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": "Single source (ECS); clothing domain may expand.",
+    "sources": [
+      "src-hist-009"
+    ]
+  },
+  {
+    "topic": "Dhunjey procession",
+    "proposedId": "dhunjey-procession",
+    "category": "festivals",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Only one passing mention (ECS Nepal); no detail on place or date.",
+    "sources": [
+      "src-hist-009"
+    ]
+  },
+  {
+    "topic": "Kartik Nach (founded by Siddhi Narasimha Malla)",
+    "proposedId": "kartik-nach",
+    "category": "dances",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Belongs to music/dance domain (ID kartik-nach); founding facts recorded in siddhi-narasimha-malla.",
+    "sources": [
+      "src-hist-023"
+    ]
+  },
+  {
+    "topic": "Krishna Mandir, Patan",
+    "proposedId": "krishna-mandir",
+    "category": "heritage-sites",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Owned by architecture domain; dates cross-referenced.",
+    "sources": [
+      "src-hist-023",
+      "src-hist-002"
+    ]
+  },
+  {
+    "topic": "Char Narayan and Harishankar temples",
+    "proposedId": "char-narayan-temple",
+    "category": "heritage-sites",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Architecture domain; dates (1563, 1706) recorded in earthquake entity.",
+    "sources": [
+      "src-hist-032"
+    ]
+  },
+  {
+    "topic": "Arniko (born in Yala)",
+    "proposedId": "arniko",
+    "category": "history",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Only one passing mention found; deserves dedicated research.",
+    "sources": [
+      "src-hist-037"
+    ]
+  },
+  {
+    "topic": "Kirtipur and the Gorkha siege",
+    "proposedId": "kirtipur",
+    "category": "history",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Not researched within time; Kirtipur is a major Jyapu town.",
+    "sources": []
+  },
+  {
+    "topic": "Rana period and Newars",
+    "proposedId": "rana-period",
+    "category": "history",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": null,
+    "sources": []
+  },
+  {
+    "topic": "Lalitpur Metropolitan City (2017 status, administration)",
+    "proposedId": "lalitpur-metropolitan-city",
+    "category": "history",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Official LMC site timed out; metropolitan date only from a travel blog in search results.",
+    "sources": []
+  },
+  {
+    "topic": "Founding of Patan by King Varadeva (290 CE) / Yalamber legend",
+    "proposedId": "patan-founding-legends",
+    "category": "history",
+    "status": "merged",
+    "mergedInto": "history-of-lalitpur",
+    "reason": "Legends conflict and lack scholarly support; noted as regional variation.",
+    "sources": [
+      "src-hist-002",
+      "src-hist-037"
+    ]
+  },
+  {
+    "topic": "Jyapu political organising since 1951",
+    "proposedId": "jyapu-identity-movement",
+    "category": "cultural-preservation",
+    "status": "merged",
+    "mergedInto": "jyapu-community",
+    "reason": "Shared ID owned by lang domain; facts recorded in jyapu-community and jyapu-samaj-lalitpur.",
+    "sources": [
+      "src-hist-010"
+    ]
+  }
+]

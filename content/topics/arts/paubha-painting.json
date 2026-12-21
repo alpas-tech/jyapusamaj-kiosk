@@ -1,0 +1,221 @@
+{
+  "id": "paubha-painting",
+  "category": "arts",
+  "subcategory": "religious scroll painting",
+  "title": {
+    "en": "Paubha Painting",
+    "ne": null,
+    "new": "पौभा"
+  },
+  "altNames": [
+    "Paubhā",
+    "Newar scroll painting"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "पौभा",
+      "romanized": "paubha",
+      "meaning": "Newar religious painting on cloth"
+    },
+    {
+      "term": "पुं",
+      "romanized": "Pun",
+      "meaning": "Nepal Bhasa name for the Chitrakar painter caste"
+    },
+    {
+      "term": null,
+      "romanized": "mikha chayekegu",
+      "meaning": "ritual \"opening of the eyes\", when the deity's eyes are painted last"
+    }
+  ],
+  "summary": "Paubha are sacred Newar paintings on cloth showing Hindu and Buddhist deities and mandalas, used for worship and meditation. Painted with mineral and plant colours and gold to strict rules, they are the ancestors of Tibetan thangka. The oldest known examples are from the 11th century.",
+  "description": "A paubha is painted on a rectangular cloth canvas coated with buffalo glue and white clay, then rubbed smooth with a stone. Before painting, the artist chooses the deity and studies it in Sanskrit texts, because the figures must follow strict rules of proportion and iconography. Lok Chitrakar calls the iconography the \"soul\" of the painting. A large central figure sits in a shrine, surrounded by rows of smaller figures, with rocks and natural elements in stylised patterns behind. Colours come from crushed minerals, plants and powdered metal, including gold and silver. The deity's eyes are painted last, in a ritual called mikha chayekegu, \"opening the eyes\". Finally a brocade border is sewn on for display. The traditional painters are the Chitrakar caste, called Pun in Nepal Bhasa. Unlike the purely Buddhist Tibetan thangka, paubha serve both Hindu and Buddhist worship. One painting can take months or even years.",
+  "history": "Some writers trace the art back more than 1,300 years. A paubha of Amitabha Buddha at the Los Angeles County Museum of Art, in an 11th-century style (Nepal Sambat 485), is believed to be the earliest surviving example. Tradition says Princess Bhrikuti took paubha scrolls to Tibet when she married Songtsen Gampo, and Newar artists and merchants carried the art north, where the thangka developed. In the 20th century, Anandamuni Shakya (1903–1944) brought a contemporary touch. Lok Chitrakar, described by Nepali Times as Nepal's most celebrated paubha artist, has worked on a single painting for more than a decade.",
+  "culturalSignificance": "Paubha is one of the great classical arts of the Newars and the root of Tibetan thangka painting.",
+  "religiousSignificance": "Paubha are aids to meditation and objects of worship, and the eye-opening ritual brings the deity to life in the painting. Painters describe the work as a form of prayer.",
+  "socialSignificance": "Paubha and Dipankara images are displayed each year in sacred courtyards during Gunla. These displays have become fewer and shorter because of fear of theft.",
+  "traditions": [
+    "Gunla exhibitions of paubha in monastery courtyards",
+    "Eye-opening ritual (mikha chayekegu)"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": "11th century (earliest surviving) to today",
+  "communities": [
+    "Chitrakar (Pun)",
+    "Newar Buddhists and Hindus"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Tibet",
+      "note": "The Tibetan thangka developed from paubha but is purely Buddhist and traditionally painted by monks, according to Lok Chitrakar."
+    }
+  ],
+  "practices": [
+    "Iconometric drawing",
+    "Mineral pigment preparation",
+    "Gold painting"
+  ],
+  "process": [
+    {
+      "step": "Choose and study the deity",
+      "detail": "The artist selects a deity or theme and studies it in Sanskrit texts so that every attribute is correct."
+    },
+    {
+      "step": "Prepare the canvas",
+      "detail": "Cloth is coated with buffalo glue and white clay, then rubbed smooth with a stone."
+    },
+    {
+      "step": "Draw to the rules",
+      "detail": "The figure, its symbols and attributes are drawn following fixed proportions and iconography."
+    },
+    {
+      "step": "Paint the colours",
+      "detail": "Colours ground from minerals and plants, along with gold and silver, are applied in layers."
+    },
+    {
+      "step": "Open the eyes",
+      "detail": "The deity's eyes are painted last in the ritual of mikha chayekegu."
+    },
+    {
+      "step": "Mount in brocade",
+      "detail": "A brocade border is sewn on so the painting can be hung and displayed."
+    }
+  ],
+  "symbolism": [
+    "Mandalas as maps of the sacred cosmos",
+    "Central deity enthroned in a shrine"
+  ],
+  "events": [
+    "Gunla courtyard exhibitions"
+  ],
+  "facts": [
+    "The earliest known paubha shows Amitabha Buddha and is in an 11th-century style.",
+    "Paubha depict both Hindu and Buddhist deities.",
+    "Lok Chitrakar has worked on a single paubha for more than a decade."
+  ],
+  "audiences": {
+    "child": "Paubha are holy paintings full of gods and patterns. The artist paints the god's eyes last of all, and then the painting is ready to be prayed to!",
+    "tourist": "Look for paubha in the Patan Museum and in painting studios in the Kathmandu Valley. During Gunla (around August), some courtyards display old paubha for a short time.",
+    "advanced": "The Bhrikuti story is traditional. The earliest secure evidence of the art is the 11th-century Amitabha paubha at LACMA."
+  },
+  "timeline": [
+    {
+      "date": "11th century (NS 485)",
+      "sortYear": 1065,
+      "label": "Earliest known paubha (Amitabha Buddha, LACMA)",
+      "sources": [
+        "src-arch-043"
+      ]
+    },
+    {
+      "date": "1903–1944",
+      "sortYear": 1920,
+      "label": "Anandamuni Shakya brings a contemporary touch to paubha",
+      "sources": [
+        "src-arch-043"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "newar-buddhism",
+      "relation": "sacred art of"
+    },
+    {
+      "id": "gunla",
+      "relation": "displayed during"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "depicts both traditions"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "exhibited in"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "shares iconography with"
+    }
+  ],
+  "sources": [
+    "src-arch-043",
+    "src-arch-044"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "painting",
+    "palette": [
+      "#8b1a1a",
+      "#1f4e79",
+      "#d4a017",
+      "#2e5e3e",
+      "#f2e8cf"
+    ],
+    "features": [
+      "Large central deity seated in a shrine",
+      "Rows of smaller attendant figures",
+      "Stylised rocks and landscape background",
+      "Gold detailing",
+      "Brocade border"
+    ],
+    "caption": "Artistic reconstruction of a paubha painting"
+  },
+  "story": {
+    "title": "Opening the eyes",
+    "scenes": [
+      {
+        "heading": "Study first",
+        "narration": "Before any paint touches cloth, the painter chooses a deity and studies it in old Sanskrit texts, so every hand, colour and symbol is right.",
+        "visual": "manuscript"
+      },
+      {
+        "heading": "A white canvas",
+        "narration": "Cloth is coated with buffalo glue and white clay, then rubbed smooth with a stone until the surface is ready for paint.",
+        "visual": "textile"
+      },
+      {
+        "heading": "Colours from the earth",
+        "narration": "Colours are ground from stones and plants, and gold is used for the brightest details. The painter follows strict rules of proportion.",
+        "visual": "painting"
+      },
+      {
+        "heading": "The eyes come last",
+        "narration": "At the very end the deity's eyes are painted in a ritual called mikha chayekegu. Now the painting can be worshipped.",
+        "visual": "painting"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which part of the deity is painted last?",
+      "options": [
+        "The eyes",
+        "The feet",
+        "The crown"
+      ],
+      "answer": 0,
+      "explain": "The eyes are painted last in the ritual of mikha chayekegu."
+    },
+    {
+      "q": "Which caste traditionally paints paubha?",
+      "options": [
+        "Chitrakar",
+        "Prajapati",
+        "Shilpakar"
+      ],
+      "answer": 0,
+      "explain": "The Chitrakar caste (Pun in Nepal Bhasa) are the traditional painters."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

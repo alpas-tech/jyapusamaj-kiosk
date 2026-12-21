@@ -1,0 +1,51 @@
+{
+  "id": "story-krishna-janmashtami-patan",
+  "entityId": "krishna-janmashtami-patan",
+  "title": "A night at the stone temple",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#b8a88a",
+    "#6b5b45",
+    "#e0b84c",
+    "#7b2d26"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A king's temple",
+      "narration": "In 1637 King Siddhi Narasimha Malla completed a temple to Krishna in Patan, built of carved stone rather than brick and wood.",
+      "spoken": "In 1637 King Siddhi Narasimha Malla completed a temple to Krishna in Patan, built of carved stone rather than brick and wood.",
+      "visual": "shikhara-temple",
+      "audioId": "story-krishna-janmashtami-patan-1",
+      "hash": "10f5c4c2b89f"
+    },
+    {
+      "n": 2,
+      "heading": "The birthday dawn",
+      "narration": "Each year on the eighth day of the dark fortnight of Bhadra, devotees begin queuing before sunrise. Women line up on one side and men on the other.",
+      "spoken": "Each year on the eighth day of the dark fortnight of Bhadra, devotees begin queuing before sunrise. Women line up on one side and men on the other.",
+      "visual": "community-gathering",
+      "audioId": "story-krishna-janmashtami-patan-2",
+      "hash": "04e863c9e643"
+    },
+    {
+      "n": 3,
+      "heading": "Songs through the night",
+      "narration": "Many women fast and sing on the temple steps. Some stay awake until midnight, the hour Krishna is said to have been born.",
+      "spoken": "Many women fast and sing on the temple steps. Some stay awake until midnight, the hour Krishna is said to have been born.",
+      "visual": "lamp",
+      "audioId": "story-krishna-janmashtami-patan-3",
+      "hash": "765d7b2a67a1"
+    },
+    {
+      "n": 4,
+      "heading": "The procession",
+      "narration": "The next day a Krishna procession sets out from Sundhara and passes the great temple. Households along the way open their own Krishna images to visitors.",
+      "spoken": "The next day a Krishna procession sets out from Sundhara and passes the great temple. Households along the way open their own Krishna images to visitors.",
+      "visual": "procession",
+      "audioId": "story-krishna-janmashtami-patan-4",
+      "hash": "e2f242243ddd"
+    }
+  ]
+}

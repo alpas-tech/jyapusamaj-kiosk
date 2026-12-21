@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-bill-2019-3",
+ "hash": "5b4fc9169b2d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7686,
+ "text": "On 18 June 2019, after widespread criticism, the government announced that it would withdraw the bill from the National Assembly.",
+ "seconds": 10.375,
+ "charsPerSec": 12.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

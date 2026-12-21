@@ -1,0 +1,18 @@
+{
+ "id": "story-buddha-jayanti-3",
+ "hash": "1aa651cb5538",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7229,
+ "text": "In the Kathmandu Valley, people visit Swayambhu and Boudhanath, which glow with butter lamps, and Newar Buddhists celebrate the day as Swanya Punhi.",
+ "seconds": 9.35,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

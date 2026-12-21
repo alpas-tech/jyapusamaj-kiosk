@@ -1,0 +1,18 @@
+{
+ "id": "story-history-of-lalitpur-2",
+ "hash": "53f7ba1c146e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7456,
+ "text": "After King Yaksha Malla died in 1482, the Kathmandu Valley was divided. Patan became a kingdom of its own, competing with Kathmandu and Bhaktapur.",
+ "seconds": 12.275,
+ "charsPerSec": 11.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

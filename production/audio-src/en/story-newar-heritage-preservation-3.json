@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-heritage-preservation-3",
+ "hash": "f1d626eae838",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7774,
+ "text": "Citizens worked beside soldiers, police and experts to clear rubble and rescue hundreds of carved and cast objects, so that original pieces could be used again.",
+ "seconds": 12.625,
+ "charsPerSec": 12.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

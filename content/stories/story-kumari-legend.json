@@ -1,0 +1,51 @@
+{
+  "id": "story-kumari-legend",
+  "entityId": "kumari-legend",
+  "title": "The goddess and the game of dice",
+  "category": "folklore",
+  "status": "published",
+  "palette": [
+    "#b30000",
+    "#ffcc00",
+    "#000000",
+    "#f5f5dc"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A secret game",
+      "narration": "The legend says that the goddess Taleju came to a Malla king every night to play a dice game called tripasa. Her one condition was that he tell no one.",
+      "spoken": "The legend says that the goddess Taleju came to a Malla king every night to play a dice game called tripasa. Her one condition was that he tell no one.",
+      "visual": "palace",
+      "audioId": "story-kumari-legend-1",
+      "hash": "9076c824a3b2"
+    },
+    {
+      "n": 2,
+      "heading": "Seen!",
+      "narration": "One night someone from the king's household followed him and saw the goddess. Angry that the secret was broken, she vanished.",
+      "spoken": "One night someone from the king's household followed him and saw the goddess. Angry that the secret was broken, she vanished.",
+      "visual": "storyteller",
+      "audioId": "story-kumari-legend-2",
+      "hash": "34512d4c58ef"
+    },
+    {
+      "n": 3,
+      "heading": "A dream",
+      "narration": "Later the goddess came to the king in a dream. She told him to look for a young girl, in whom she would dwell, and to worship her.",
+      "spoken": "Later the goddess came to the king in a dream. She told him to look for a young girl, in whom she would dwell, and to worship her.",
+      "visual": "storyteller",
+      "audioId": "story-kumari-legend-3",
+      "hash": "45c0968cf849"
+    },
+    {
+      "n": 4,
+      "heading": "Living goddesses today",
+      "narration": "Since then, young girls from Newar Bajracharya and Shakya families have been chosen as Kumari. Patan has its own Kumari, chosen from Bajracharya families.",
+      "spoken": "Since then, young girls from Newar Bajracharya and Shakya families have been chosen as Kumari. Patan has its own Kumari, chosen from Bajracharya families.",
+      "visual": "deity-shrine",
+      "audioId": "story-kumari-legend-4",
+      "hash": "d364ff64e96c"
+    }
+  ]
+}

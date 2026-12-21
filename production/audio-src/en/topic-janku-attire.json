@@ -1,0 +1,18 @@
+{
+ "id": "topic-janku-attire",
+ "hash": "77b8c2620ffd",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7635,
+ "text": "Janku attire. Janku names both a baby's first rice feeding and the old-age rites from 77 years, 7 months and 7 days. Babies receive new clothes and a gold cloth or brocade cap; elders are honoured, and widows regain red clothing and gold. Long life was once rare, so the rite and its dress celebrate the elder for the whole family and community, and restore ornaments and colours to widows.",
+ "seconds": 26.225,
+ "charsPerSec": 14.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

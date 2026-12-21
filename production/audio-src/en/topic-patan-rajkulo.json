@@ -1,0 +1,18 @@
+{
+ "id": "topic-patan-rajkulo",
+ "hash": "4660bae55568",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7686,
+ "text": "Patan Rajkulo. The Rajkulo or \"royal canal\" of Patan carried water from the Lele river at Tika Bhairab about 11 km to Patan Durbar Square, irrigating rice fields, filling ponds and feeding stone spouts along the way. Long neglected, parts of it have been restored. The canal fed the water spouts and ponds at the heart of Patan's ritual and daily life.",
+ "seconds": 23.425,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

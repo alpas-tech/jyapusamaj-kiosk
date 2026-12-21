@@ -1,0 +1,18 @@
+{
+ "id": "topic-sikali-jatra",
+ "hash": "010c111eeb03",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7889,
+ "text": "Sikali Jatra. Sikali Jatra is the festival of Khokana, a Newar village in Lalitpur, held during the Dashain period instead of Dashain. It honours the goddess Sikali with a chariot procession and the dance of 14 masked deities. The Kathmandu Post calls Sikali Jatra the town's substitute for Dashain and an essential part of Khokana's communal identity.",
+ "seconds": 24.175,
+ "charsPerSec": 14.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

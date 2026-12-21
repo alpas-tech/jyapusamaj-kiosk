@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-2",
+ "hash": "f8bc06bc358b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7886,
+ "text": "They shaped the rice flour into a dumpling, filled it with sweet molasses and sesame, and steamed it. They shared it with their neighbours, who loved it.",
+ "seconds": 9.0,
+ "charsPerSec": 17.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

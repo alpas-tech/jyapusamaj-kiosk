@@ -1,0 +1,18 @@
+{
+ "id": "story-kartik-nach-2",
+ "hash": "c326dc2b44ba",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7616,
+ "text": "In 1641 the king began a dance-drama in the month of Kartik. Actors would tell the stories of the gods on a stone stage in Patan Durbar Square, and the performance itself would protect the kingdom.",
+ "seconds": 15.025,
+ "charsPerSec": 13.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

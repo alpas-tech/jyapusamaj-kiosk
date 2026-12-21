@@ -1,0 +1,18 @@
+{
+ "id": "topic-chatamari",
+ "hash": "979c0b5b3b97",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7917,
+ "text": "Chatamari. Chatamari is a thin crepe of rice-flour batter, cooked on a flat pan and often topped with minced meat or egg. Nicknamed the \"Newa pizza\", it is eaten at festivals and special occasions in the Kathmandu Valley. Chatamari is one of the best-known Newar dishes and is generally eaten during festivals and other special occasions.",
+ "seconds": 22.325,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

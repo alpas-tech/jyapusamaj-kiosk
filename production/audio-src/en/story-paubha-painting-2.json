@@ -1,0 +1,18 @@
+{
+ "id": "story-paubha-painting-2",
+ "hash": "16199001109f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7774,
+ "text": "Cloth is coated with buffalo glue and white clay, then rubbed smooth with a stone until the surface is ready for paint.",
+ "seconds": 7.25,
+ "charsPerSec": 16.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

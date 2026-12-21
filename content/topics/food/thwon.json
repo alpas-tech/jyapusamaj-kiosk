@@ -1,0 +1,128 @@
+{
+  "id": "thwon",
+  "category": "food",
+  "subcategory": "traditional drink",
+  "title": {
+    "en": "Thwon (Newar rice beer)",
+    "ne": null,
+    "new": "थ्वं"
+  },
+  "altNames": [
+    "Thon",
+    "Tho:",
+    "Chhyang",
+    "Jaad"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "taku thwon",
+      "meaning": "brown thwon, generally made from maize and drunk in winter"
+    }
+  ],
+  "summary": "Thwon is a home-brewed rice beer, milky and sweet-sour, prepared by Newars for festivals and special occasions. It is served at feasts alongside aila and is known in Nepali as chhyang or jaad. Presented here as cultural information, not encouragement to drink.",
+  "description": "Thwon is a fermented rice beer brewed in Newar homes for festivals and special occasions. It is usually served fresh and unfiltered, so it looks cloudy or milky, and it ranges from sweet to sour. Sources describe white thwon (thicker, sometimes very sweet), a red type closer to wine, and a brown type, taku thwon, generally made from maize and drunk only in winter. At feasts it is poured from an anti into earthen bowls alongside aila. In Patan, Newar eateries serve it with dishes such as sanyakhuna and beaten rice. Jyapu households traditionally brew their own, and it is described as essential at their occasions.",
+  "history": null,
+  "culturalSignificance": "Thwon is described as an indispensable part of Newar rituals and festivals, and homemade thwon is essential at Jyapu occasions (ECS Nepal).",
+  "religiousSignificance": null,
+  "socialSignificance": "Jyapu households, described by ECS Nepal as known for lavish feasts, brew their own thwon for their occasions.",
+  "traditions": [
+    "Brewed at home before festivals",
+    "Served at feasts from an anti into earthen bowls"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Jyapu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Valley",
+      "note": "Sources differ on varieties: white, red and brown (taku) thwon; brown is generally made from maize."
+    }
+  ],
+  "practices": [
+    "Home brewing",
+    "Served fresh and unfiltered"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Thwon is brewed from rice.",
+    "Brown thwon, made from maize, is called taku thwon and drunk in winter.",
+    "In Nepali it is known as chhyang or jaad."
+  ],
+  "audiences": {
+    "child": "Thwon is a milky rice drink for grown-ups that Newar families brew at home for festivals. It is not for children.",
+    "tourist": "Thwon (chhyang) is served in Newar eateries in Patan and elsewhere, often in a small bowl. It contains alcohol: if you try it, drink responsibly and only if of legal drinking age.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "aila",
+      "relation": "companion drink"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "takha",
+      "relation": "served with sanyakhuna in Patan eateries"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "brewed in Jyapu homes"
+    }
+  ],
+  "sources": [
+    "src-food-013",
+    "src-food-012",
+    "src-food-031",
+    "src-food-020",
+    "src-food-001"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "drink",
+    "palette": [
+      "#F2EEDF",
+      "#D8CDA8",
+      "#8C5A3C",
+      "#5B3A1E"
+    ],
+    "features": [
+      "cloudy milky-white rice beer",
+      "served in a small earthen bowl",
+      "unfiltered with fine sediment"
+    ],
+    "caption": "Thwon, Newar rice beer (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is thwon mainly brewed from?",
+      "options": [
+        "Rice",
+        "Apples",
+        "Barley only"
+      ],
+      "answer": 0,
+      "explain": "Thwon is a rice beer; the brown winter variety is made from maize."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

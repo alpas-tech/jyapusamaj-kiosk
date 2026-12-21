@@ -1,0 +1,18 @@
+{
+ "id": "story-holi-in-newar-tradition-2",
+ "hash": "2f6f1815cc7b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7114,
+ "text": "A long bamboo is wrapped in yellow cloth and topped with a three-tier umbrella of coloured cloth and a branch of the pomegranate tree.",
+ "seconds": 8.275,
+ "charsPerSec": 16.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

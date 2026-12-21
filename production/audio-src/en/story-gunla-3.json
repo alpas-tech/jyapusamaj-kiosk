@@ -1,0 +1,18 @@
+{
+ "id": "story-gunla-3",
+ "hash": "5e01bf4460df",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7996,
+ "text": "Devotees press black clay into moulds to make small stupas, and monasteries display great Buddha images and paintings in their courtyards.",
+ "seconds": 8.75,
+ "charsPerSec": 15.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

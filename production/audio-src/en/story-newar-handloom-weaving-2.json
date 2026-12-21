@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-handloom-weaving-2",
+ "hash": "f582b0014e21",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7621,
+ "text": "Women stretched long warp threads along the street, a common sight in valley towns until the middle of the twentieth century.",
+ "seconds": 7.575,
+ "charsPerSec": 16.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

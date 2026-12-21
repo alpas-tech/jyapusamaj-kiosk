@@ -1,0 +1,18 @@
+{
+ "id": "topic-kumbheshwar-janai-purnima-mela",
+ "hash": "bac4ead87ae0",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7876,
+ "text": "Janai Purnima at Kumbheshwar, Patan. On the August full moon, crowds gather at Patan's Kumbheshwar temple, where a golden linga is set in the temple pond, whose water is believed to come from the sacred lake of Gosainkunda. One of the main fairs of Patan, centred on one of only two free-standing five-storey temples in the valley.",
+ "seconds": 21.8,
+ "charsPerSec": 15.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

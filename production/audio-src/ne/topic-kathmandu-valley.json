@@ -1,0 +1,18 @@
+{
+ "id": "topic-kathmandu-valley",
+ "hash": "be6cb585eabe",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7590,
+ "text": "काठमाडौँ उपत्यका। मध्य नेपालमा रहेको कचौराको आकारको उपत्यका, जसको प्रशासन काठमाडौँ, ललितपुर र भक्तपुर जिल्लामार्फत हुन्छ। नेवारहरूको यो थातथलोमा पाटन दरबार क्षेत्रसहित युनेस्को विश्व सम्पदाका सातवटा स्मारक क्षेत्र छन्।",
+ "seconds": 20.6,
+ "charsPerSec": 10.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 2,
+ "generated": "2026-12-21"
+}

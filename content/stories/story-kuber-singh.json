@@ -1,0 +1,51 @@
+{
+  "id": "story-kuber-singh",
+  "entityId": "kuber-singh",
+  "title": "The Hammer of Patan",
+  "category": "craftsmanship",
+  "status": "published",
+  "palette": [
+    "#B87333",
+    "#D4AF37",
+    "#C0C0C0",
+    "#4A3B2A"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A family craft",
+      "narration": "Around 1881 a boy named Kuber Singh was born near the Mahabouddha temple in Patan. His family had made sacred metal images for generations.",
+      "spoken": "Around 1881 a boy named Kuber Singh was born near the Mahabouddha temple in Patan. His family had made sacred metal images for generations.",
+      "visual": "courtyard",
+      "audioId": "story-kuber-singh-1",
+      "hash": "18949eea6203"
+    },
+    {
+      "n": 2,
+      "heading": "Learning",
+      "narration": "In his father's workshop he learned repoussé: hammering sheets of copper and silver from the front and back until gods and Buddhas rose out of the metal.",
+      "spoken": "In his father's workshop he learned repoussé: hammering sheets of copper and silver from the front and back until gods and Buddhas rose out of the metal.",
+      "visual": "metal-craft",
+      "audioId": "story-kuber-singh-2",
+      "hash": "1fcdd82d439b"
+    },
+    {
+      "n": 3,
+      "heading": "Over the mountains",
+      "narration": "His fame spread. He travelled to Nubri in the high Himalaya to make giant prayer wheels, and sent images to Tibet and Bhutan.",
+      "spoken": "His fame spread. He travelled to Nubri in the high Himalaya to make giant prayer wheels, and sent images to Tibet and Bhutan.",
+      "visual": "mountain-valley",
+      "audioId": "story-kuber-singh-3",
+      "hash": "5f23dc093e26"
+    },
+    {
+      "n": 4,
+      "heading": "The last Buddha",
+      "narration": "His final work was a golden Shakyamuni Buddha more than three metres tall near Swayambhu. He died in 1957, and his sons finished it.",
+      "spoken": "His final work was a golden Shakyamuni Buddha more than three metres tall near Swayambhu. He died in 1957, and his sons finished it.",
+      "visual": "metal-craft",
+      "audioId": "story-kuber-singh-4",
+      "hash": "bfec1952f612"
+    }
+  ]
+}

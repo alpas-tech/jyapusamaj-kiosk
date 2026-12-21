@@ -1,0 +1,18 @@
+{
+ "id": "story-saptapatal-pond-3",
+ "hash": "7a25b0fae4cb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7830,
+ "text": "In 2004 local resident Purna Sthapit went to the Supreme Court. Hearings were delayed again and again, but in 2019 the court ruled that the land belonged to the pond.",
+ "seconds": 14.5,
+ "charsPerSec": 11.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "topic-paun-kwa",
+ "hash": "1eaab659dc41",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7960,
+ "text": "पाउँ क्वाः, लप्सीको अमिलो झोल। पाउँ क्वाः नेपाली लप्सीको गुदीबाट बनाइने गुलियो अमिलो झोल वा अचार हो। पाचनमा सहयोग गर्न यसलाई नेवार भोजको पछिल्लो चरणमा पस्किन्छ।",
+ "seconds": 14.96,
+ "charsPerSec": 10.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

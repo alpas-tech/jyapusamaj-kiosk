@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-5",
+ "hash": "357a70639b31",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7067,
+ "text": "In 1768 and 1769, Prithvi Narayan Shah of Gorkha conquered the three cities, ending more than five centuries of Malla rule.",
+ "seconds": 11.975,
+ "charsPerSec": 10.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-4",
+ "hash": "ae1b674e5d50",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7297,
+ "text": "Devotees give rice, sweets and money. The festival was held every year until 1805, and today Patan holds it every five years.",
+ "seconds": 9.575,
+ "charsPerSec": 13.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

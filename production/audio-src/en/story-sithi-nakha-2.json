@@ -1,0 +1,18 @@
+{
+ "id": "story-sithi-nakha-2",
+ "hash": "2a2d277332d2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7915,
+ "text": "Together they clean wells, ponds and old stone spouts, removing mud and leaves so that the coming rains will fill them with clean water.",
+ "seconds": 8.65,
+ "charsPerSec": 15.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

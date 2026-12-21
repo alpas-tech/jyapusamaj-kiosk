@@ -1,0 +1,18 @@
+{
+ "id": "topic-sithi-nakha",
+ "hash": "b7ca3b0efe55",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7875,
+ "text": "Sithi Nakha. A Newar festival on the sixth day of the bright fortnight of Jestha, when communities clean wells, ponds and stone spouts before the monsoon and honour Kumar, the son of Shiva and Parvati. Sithi Nakha is often described as a Newar environmental festival because it keeps the valley's historic water system working.",
+ "seconds": 21.5,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

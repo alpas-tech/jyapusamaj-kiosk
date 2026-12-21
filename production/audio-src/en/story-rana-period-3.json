@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-3",
+ "hash": "fb02e4df8f70",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7734,
+ "text": "In the early twentieth century, Nepal Bhasa documents were no longer accepted in court. When Newar writers began printing books and magazines in their language, the rulers grew suspicious.",
+ "seconds": 13.6,
+ "charsPerSec": 13.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

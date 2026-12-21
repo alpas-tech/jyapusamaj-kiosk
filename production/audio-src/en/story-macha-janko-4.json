@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-4",
+ "hash": "879d81e177c3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7438,
+ "text": "A pen, a book, a lump of clay and some gold are placed in front of the baby. Everyone watches to see which one the baby grabs first, and laughs about what it might mean.",
+ "seconds": 10.425,
+ "charsPerSec": 16.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,171 @@
+{
+  "id": "bisket-jatra",
+  "category": "festivals",
+  "subcategory": "chariot-festival",
+  "title": {
+    "en": "Bisket Jatra (Bhaktapur)",
+    "ne": "बिस्का जात्रा",
+    "new": null
+  },
+  "altNames": [
+    "Biska Jatra",
+    "Biskah Jatra"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Yoh si Dyo / Yosin Dya",
+      "meaning": "Tall ceremonial pole raised and pulled down at the new year"
+    },
+    {
+      "term": null,
+      "romanized": "Thane and Kwane",
+      "meaning": "Upper and lower halves of Bhaktapur that compete to pull the chariot"
+    }
+  ],
+  "summary": "Bhaktapur's nine-day new-year festival around the Nepali solar new year in mid-April, with a tug-of-war over Bhairav's chariot between the upper and lower town and the felling of a tall pole. It is a Bhaktapur tradition, not a Lalitpur one.",
+  "description": "Bisket Jatra is the great festival of Bhaktapur and of nearby towns that once belonged to the Bhaktapur kingdom, such as Thimi. Unlike most Newar festivals, it follows the solar calendar and centres on the Nepali New Year (Baishakh 1, around 14 April). The Kathmandu Post describes it as lasting eight nights and nine days. A three-tiered, pagoda-style chariot carrying Bhairavnath and Betaal is pulled in a tug-of-war between the upper (Thane) and lower (Kwane) parts of town, and the winning side takes it to its own quarter. A pole about 25 metres tall (the Yoh si Dyo) is raised and then pulled down on the eve of the New Year. In Thimi, people throw vermilion powder (sindoor jatra) to dhime music. In Bode, a tongue-piercing rite is performed.",
+  "history": "A folk story tells of a princess whose bridegrooms were killed by two serpents that came from her nostrils. With the help of the goddess Bhadrakali, a young man defeated the serpents and later founded the festival. Historians say the red banners, rather than serpents, are the festival's oldest element.",
+  "culturalSignificance": "It is the main civic festival of Bhaktapur, showing the town's old division into upper and lower halves.",
+  "religiousSignificance": "It honours Bhairav and Bhadrakali, and Balkumari in Thimi.",
+  "socialSignificance": "The tug-of-war between halves of the town is a strong local rivalry, and youths pull the chariot towards Thimi.",
+  "traditions": [
+    "Bhairav chariot tug-of-war",
+    "Raising and felling the pole",
+    "Sindoor jatra in Thimi",
+    "Tongue piercing in Bode"
+  ],
+  "geography": [
+    "Bhaktapur",
+    "Madhyapur Thimi",
+    "Bode"
+  ],
+  "period": null,
+  "communities": [
+    "Newars of Bhaktapur and Thimi"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Thimi",
+      "note": "Vermilion powder throwing with dhime music, and palanquin processions to the Balkumari temple."
+    },
+    {
+      "place": "Bode",
+      "note": "A tongue-piercing ceremony in which the participant carries fiery torches."
+    }
+  ],
+  "practices": [
+    "Tug-of-war over the chariot",
+    "Pulling the pole down at the year's end",
+    "Throwing vermilion powder"
+  ],
+  "process": null,
+  "symbolism": [
+    "Felling the pole marks the turn of the solar year"
+  ],
+  "events": [
+    "Nepali (Bikram Sambat) New Year"
+  ],
+  "facts": [
+    "It follows the solar calendar, not the lunar Nepal Sambat calendar.",
+    "The pole is about 25 metres tall.",
+    "The chariot carries images of Bhairavnath and Betaal."
+  ],
+  "audiences": {
+    "child": "In Bhaktapur, people from the top and bottom of the town have a giant tug-of-war with a huge chariot to see who can pull it to their side.",
+    "tourist": "Held in Bhaktapur for about nine days around 14 April. The chariot tug-of-war and the pole felling are very crowded, so watch from a safe distance.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "kathmandu-valley",
+      "relation": "celebrated in"
+    },
+    {
+      "id": "dhime",
+      "relation": "played in Thimi"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "another great Newar chariot festival"
+    }
+  ],
+  "sources": [
+    "src-fest-041",
+    "src-fest-042"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "chariot",
+    "palette": [
+      "#8b0000",
+      "#6d4c41",
+      "#f4d03f",
+      "#2e7d32"
+    ],
+    "features": [
+      "Three-tiered pagoda-style chariot",
+      "Thick ropes pulled from both ends",
+      "Tall pole with long banners"
+    ],
+    "caption": "Artistic reconstruction of Bisket Jatra in Bhaktapur"
+  },
+  "story": {
+    "title": "The tug-of-war of Bhaktapur",
+    "scenes": [
+      {
+        "heading": "A princess and two serpents",
+        "narration": "A folk story tells of a princess whose bridegrooms kept dying, killed by two serpents. With the goddess Bhadrakali's help, a brave young man defeated them and founded the festival.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The chariot of Bhairav",
+        "narration": "Around the Nepali New Year in April, a pagoda-style chariot carrying Bhairavnath is brought out in Bhaktapur.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "Upper town against lower town",
+        "narration": "People of the upper and lower halves of the town pull the chariot's ropes in opposite directions. The winners take it to their side.",
+        "visual": "procession"
+      },
+      {
+        "heading": "The falling pole",
+        "narration": "A pole about 25 metres tall is raised, and on the eve of the New Year it is pulled down, marking the turn of the year.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which calendar does Bisket Jatra follow?",
+      "options": [
+        "Lunar Nepal Sambat",
+        "Solar calendar",
+        "Chinese calendar",
+        "Tibetan calendar"
+      ],
+      "answer": 1,
+      "explain": "It follows the solar calendar and marks the solar New Year."
+    },
+    {
+      "q": "In which city is Bisket Jatra mainly held?",
+      "options": [
+        "Lalitpur",
+        "Bhaktapur",
+        "Kirtipur",
+        "Kathmandu"
+      ],
+      "answer": 1,
+      "explain": "It is Bhaktapur's festival."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

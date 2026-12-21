@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-1",
+ "hash": "f5282b42b22a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7783,
+ "text": "In Itum Bahal in old Kathmandu lived a gambler named Kesh Chandra. He lost everything, even his plate, so his sister served his rice on the floor.",
+ "seconds": 11.625,
+ "charsPerSec": 12.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

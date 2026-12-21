@@ -1,0 +1,179 @@
+[
+  {
+    "entityId": "jyapu-community",
+    "topic": "Choice of family priest among Jyapu",
+    "variants": [
+      {
+        "place": "Bhaktapur",
+        "practice": "Generally Rajopadhyaya Brahmin priests",
+        "sources": [
+          "src-hist-034"
+        ]
+      },
+      {
+        "place": "Kathmandu and Lalitpur",
+        "practice": "Many families use Vajracharya priests",
+        "sources": [
+          "src-hist-034"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "guthi-system",
+    "topic": "Jyapu guthi organisation",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Jyapu Maha Guthi coordinates ~60 guthis (~200,000 members); Nardevi Guthi handles 24 Jyapu festivals",
+        "sources": [
+          "src-hist-017"
+        ]
+      },
+      {
+        "place": "Lalitpur (Mikhabahal Tole)",
+        "practice": "Degu Puja Guthi (825 members), Sana Guthi of eldest male of each family, Manka Guthi",
+        "sources": [
+          "src-hist-005"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "guthi-system",
+    "topic": "Death-rite guthis",
+    "variants": [
+      {
+        "place": "Newar communities generally",
+        "practice": "Sanaa, Sii and Bichaa guthis named for death rites; division of duties not specified",
+        "sources": [
+          "src-hist-019"
+        ]
+      },
+      {
+        "place": "Kathmandu (Jyapu)",
+        "practice": "Si guthi holds feasts on Yomari Punhi and six months later; reserve used for members' death rituals",
+        "sources": [
+          "src-hist-017"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "history-of-lalitpur",
+    "topic": "Founding and naming legends",
+    "variants": [
+      {
+        "place": "Wikipedia account",
+        "practice": "Founded by King Varadeva in 290 CE",
+        "sources": [
+          "src-hist-002"
+        ]
+      },
+      {
+        "place": "Nepali Times account",
+        "practice": "Name Lalitpur linked to farmer Lalit who brought Karunamaya to the valley",
+        "sources": [
+          "src-hist-037"
+        ]
+      },
+      {
+        "place": "Library of Congress study",
+        "practice": "Early Sanskrit name Yupagrama, local name Yala",
+        "sources": [
+          "src-hist-038"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "shah-unification",
+    "topic": "How Patan fell in 1768",
+    "variants": [
+      {
+        "place": "Wikipedia: Lalitpur, Nepal",
+        "practice": "Annexation reportedly peaceful",
+        "sources": [
+          "src-hist-002"
+        ]
+      },
+      {
+        "place": "Wikipedia: Battle of Lalitpur",
+        "practice": "Siege, deal with Pradhans, later execution at Teku and plunder",
+        "sources": [
+          "src-hist-026"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "ashoka-stupas-of-patan",
+    "topic": "Names and locations of the stupas",
+    "variants": [
+      {
+        "place": "East",
+        "practice": "Teta Thura, placed at Imadol (OnlineKhabar) or Teta",
+        "sources": [
+          "src-hist-029",
+          "src-hist-030"
+        ]
+      },
+      {
+        "place": "North",
+        "practice": "Ibahi Thura (OnlineKhabar: Sankhamul) or Yampi Thura (Ranjitkar), near the Bagmati",
+        "sources": [
+          "src-hist-029",
+          "src-hist-030"
+        ]
+      },
+      {
+        "place": "West",
+        "practice": "Pucho/Phucho Thura at Pulchowk",
+        "sources": [
+          "src-hist-029",
+          "src-hist-030"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "nepal-sambat-era",
+    "topic": "Date of national-calendar recognition",
+    "variants": [
+      {
+        "place": "nepalsambat.com",
+        "practice": "2007",
+        "sources": [
+          "src-hist-028"
+        ]
+      },
+      {
+        "place": "Wikipedia",
+        "practice": "Government decision 25 October 2011; in official documents from 11 November 2023",
+        "sources": [
+          "src-hist-027"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "jyapu-day",
+    "topic": "Name of Jyapu Day organiser",
+    "variants": [
+      {
+        "place": "CollegeNP 2022",
+        "practice": "Jyapu Culture Development Fund",
+        "sources": [
+          "src-hist-011"
+        ]
+      },
+      {
+        "place": "Khabarhub 2025",
+        "practice": "Jyapu Culture Development Trust",
+        "sources": [
+          "src-hist-012"
+        ]
+      }
+    ]
+  }
+]

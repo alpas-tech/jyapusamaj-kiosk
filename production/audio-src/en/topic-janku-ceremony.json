@@ -1,0 +1,18 @@
+{
+ "id": "topic-janku-ceremony",
+ "hash": "cba27763b62b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7660,
+ "text": "Janku. Janku is a series of Newar old-age ceremonies. The first, Bhimaratha, is held when an elder reaches 77 years, 7 months and 7 days; the elder rides a decorated chariot pulled or carried by the family and is honoured as divine. Honours elders and raises a family’s prestige; the public chariot procession is one of the most visible Newar household rituals.",
+ "seconds": 26.05,
+ "charsPerSec": 13.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

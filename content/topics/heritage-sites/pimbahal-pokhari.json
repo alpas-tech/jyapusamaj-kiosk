@@ -1,0 +1,225 @@
+{
+  "id": "pimbahal-pokhari",
+  "category": "heritage-sites",
+  "subcategory": "historic pond",
+  "title": {
+    "en": "Pimbahal Pokhari",
+    "ne": "पिम्बहाल पोखरी",
+    "new": null
+  },
+  "altNames": [
+    "Pimbahal Pond",
+    "Jagamadu Pukhu",
+    "Pimbahaa Pukhoo"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "pukhu",
+      "meaning": "pond"
+    },
+    {
+      "term": null,
+      "romanized": "phalcha",
+      "meaning": "rest platform / pavilion"
+    }
+  ],
+  "summary": "A large historic pond in western Patan, overlooked by a three-roofed pagoda temple to the goddess Chandeshwari (1663) and an ancient white stupa. Legend says the Lakhe demons dug it at the command of a tantric master, Gaya Bajya.",
+  "description": "Pimbahal Pokhari, also called Jagamadu Pukhu, is one of Patan's best-loved public spaces. On its north side stands a three-storey medieval pagoda to the goddess Chandeshwari, the lineage deity of the Patravamsha Shrestha clans. Nearby is the old Cilan chaitya, a stupa some believe dates to Ashokan times; DANAM suggests about 250 BCE, though its date is disputed. Twelve phalchas (rest platforms) and several shrines and monastic courtyards surround the pond. For centuries the pond was an important water source and was used to fight fires. The neighbourhood is home to many communities, including Shresthas, Rajopadhyayas, Maharjans and Shakyas.",
+  "history": "Wikipedia dates the pond to the 14th century. The stupa beside it was damaged during the invasion of the Bengal sultan Shamsuddin Ilyas Shah in the mid-14th century; Wikipedia gives 1357 and another source gives 1349. The Chandeshwari temple was built in 1663. The pond was devastated in the 1934 earthquake and rebuilt using a 19th-century painting by Henry Ambrose Oldfield as a model. In 1967 residents resisted a government plan to build a market on it. After the 2015 earthquake, a local committee working with Lalitpur Metropolitan City and the World Bank repaired the pond, paved its banks and added rainwater harvesting, completing the work in 2017.",
+  "culturalSignificance": "It is a living example of how ponds, shrines, stupas and rest platforms come together in a Newar neighbourhood.",
+  "religiousSignificance": "The goddess Chandeshwari is worshipped as a lineage deity by the Patravamsha Shrestha sub-clans, who hold annual worship here. During Indra Jatra, figures of Yama dyah (Indra) are displayed in many of the phalchas.",
+  "socialSignificance": "The pond is a popular gathering place, and residents defended it from development in 1967.",
+  "traditions": [
+    "Annual lineage-deity worship of Chandeshwari",
+    "Display of Indra figures in phalchas during Indra Jatra",
+    "Distribution of samay baji as prasad"
+  ],
+  "geography": [
+    "Pimbahal, western old Patan, Lalitpur"
+  ],
+  "period": "Pond attributed to the 14th century; Chandeshwari temple 1663",
+  "communities": [
+    "Shrestha (Patravamsha)",
+    "Rajopadhyaya",
+    "Maharjan",
+    "Shakya",
+    "Kapali",
+    "Bharati"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "The stupa's damage is dated to 1357 by Wikipedia and to 1349 by another account. Legends of the pond's creation also vary: dug over many nights, or in a single night."
+    }
+  ],
+  "practices": [
+    "Lineage-deity worship",
+    "Community gatherings around the pond"
+  ],
+  "process": null,
+  "symbolism": [
+    "Lakhe demons tamed by tantric power",
+    "Water as community lifeline"
+  ],
+  "events": [
+    "Indra Jatra displays"
+  ],
+  "facts": [
+    "DANAM documents 12 phalchas around the Pimbahal area.",
+    "Residents successfully opposed a 1967 plan to build a market on the pond.",
+    "The 2017 repairs included rainwater harvesting."
+  ],
+  "audiences": {
+    "child": "An old story says this big pond was dug by Lakhe demons, who worked all night because a clever magician told them to!",
+    "tourist": "Pimbahal Pokhari is in western old Patan. It is a quiet place to sit by the water with the Chandeshwari temple and white stupa in view.",
+    "advanced": "The Ashokan attribution of the Cilan chaitya and the 14th-century date of the pond rest on tradition and secondary sources. The Chandeshwari temple date of 1663 is better supported."
+  },
+  "timeline": [
+    {
+      "date": "14th century",
+      "sortYear": 1350,
+      "label": "Pond attributed to this period; stupa damaged during the Bengal sultan's invasion",
+      "sources": [
+        "src-arch-053",
+        "src-arch-055"
+      ]
+    },
+    {
+      "date": "1663 CE",
+      "sortYear": 1663,
+      "label": "Chandeshwari temple built",
+      "sources": [
+        "src-arch-053"
+      ]
+    },
+    {
+      "date": "1934 CE",
+      "sortYear": 1934,
+      "label": "Pond devastated by the earthquake and later rebuilt",
+      "sources": [
+        "src-arch-053"
+      ]
+    },
+    {
+      "date": "1967 CE",
+      "sortYear": 1967,
+      "label": "Residents stop a plan to build a market on the pond",
+      "sources": [
+        "src-arch-053"
+      ]
+    },
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Post-earthquake repair, paving and rainwater harvesting",
+      "sources": [
+        "src-arch-053",
+        "src-arch-054"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "lakhe-legend",
+      "relation": "legend of"
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "relation": "nearby ancient stupa"
+    },
+    {
+      "id": "pati-rest-house",
+      "relation": "surrounded by phalchas"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "part of the water network"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "displays during"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "distributed as prasad"
+    }
+  ],
+  "sources": [
+    "src-arch-053",
+    "src-arch-054",
+    "src-arch-055"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#5f7f7a",
+      "#8b2e1f",
+      "#f2efe6",
+      "#5a3a22"
+    ],
+    "features": [
+      "Large rectangular pond with stone banks",
+      "Three-roofed Chandeshwari pagoda on the north side",
+      "White-domed stupa nearby",
+      "Phalcha rest platforms around the edge"
+    ],
+    "caption": "Artistic reconstruction of Pimbahal Pokhari"
+  },
+  "story": {
+    "title": "The pond the Lakhes dug",
+    "scenes": [
+      {
+        "heading": "A tantric master",
+        "narration": "Long ago in Patan lived Gaya Bajya, a Brahmin said to have great tantric powers.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "The demons' task",
+        "narration": "The legend says he summoned the Lakhe demons and made them dig a pond. Some say they dug night after night; others say it was finished in a single night.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "A goddess stays",
+        "narration": "Later, the temple of the goddess Chandeshwari was built on the north side of the pond in 1663.",
+        "visual": "pagoda-temple"
+      },
+      {
+        "heading": "Saved by the people",
+        "narration": "Earthquakes damaged the pond, and in 1967 there was a plan to build a market over it. Residents refused, and today the pond is again a place to gather by the water.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Who, according to legend, dug Pimbahal Pokhari?",
+      "options": [
+        "Lakhe demons",
+        "Malla soldiers",
+        "British engineers"
+      ],
+      "answer": 0,
+      "explain": "Folklore says the Lakhes dug it at Gaya Bajya's command."
+    },
+    {
+      "q": "Which goddess has a temple on the pond's north side?",
+      "options": [
+        "Taleju",
+        "Chandeshwari",
+        "Harati"
+      ],
+      "answer": 1,
+      "explain": "The Chandeshwari temple, built in 1663, stands on the north side."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

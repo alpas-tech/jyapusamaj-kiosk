@@ -1,0 +1,17 @@
+{
+ "id": "story-rice-cultivation-1",
+ "hash": "75edfc30d4c5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7323,
+ "text": "वसन्तको अन्त्यतिर, मनसुन लाग्नुअघि, नेवार छिमेकीहरू सिठी नखःका लागि इनार, पोखरी र ढुङ्गेधारामा भेला हुन्छन्। मनसुन आउँदा पानी शुद्ध रहोस् भनेर उनीहरू यिनलाई सफा गर्छन्।",
+ "seconds": 13.44,
+ "charsPerSec": 12.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,223 @@
+[
+  {
+    "entityId": "newar-buffalo-dishes",
+    "claim": "Newar cooking uses virtually every part of the buffalo.",
+    "sources": [
+      "src-gapc-001",
+      "src-gapc-003",
+      "src-gapc-004",
+      "src-gapc-005"
+    ],
+    "result": "corroborated",
+    "note": "Four independent outlets."
+  },
+  {
+    "entityId": "newar-buffalo-dishes",
+    "claim": "Bhuttan is stir-fried buffalo intestines.",
+    "sources": [
+      "src-gapc-001",
+      "src-gapc-002",
+      "src-gapc-007"
+    ],
+    "result": "corroborated",
+    "note": "Honacha review adds liver."
+  },
+  {
+    "entityId": "newar-buffalo-dishes",
+    "claim": "Senla is a buffalo liver dish.",
+    "sources": [
+      "src-gapc-001",
+      "src-gapc-006"
+    ],
+    "result": "conflicting",
+    "note": "Agree on liver; disagree on raw vs cooked."
+  },
+  {
+    "entityId": "bhairav-worship",
+    "claim": "Batuk Bhairav temple is at Lagankhel, Lalitpur.",
+    "sources": [
+      "src-gapc-008",
+      "src-gapc-011"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bhairav-worship",
+    "claim": "Bhairav is a fierce form of Shiva who protects devotees.",
+    "sources": [
+      "src-gapc-008",
+      "src-gapc-009",
+      "src-gapc-010"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bhairav-worship",
+    "claim": "Hayagriva Bhairav shrine at Bungamati built by Siddhi Narasimha Malla in the 16th century.",
+    "sources": [
+      "src-gapc-008"
+    ],
+    "result": "single-source",
+    "note": "Note Siddhi Narasimha reigned 1619–60 per other kiosk sources, which conflicts with '16th century'; flagged for review."
+  },
+  {
+    "entityId": "taleju",
+    "claim": "Taleju was the tutelary goddess of the Malla kings.",
+    "sources": [
+      "src-gapc-013",
+      "src-gapc-014",
+      "src-gapc-017"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "taleju",
+    "claim": "The Kathmandu Taleju temple opens to the public only on Maha Navami.",
+    "sources": [
+      "src-gapc-013",
+      "src-gapc-014",
+      "src-gapc-016"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "taleju",
+    "claim": "Patan's Taleju temple is open to the public on Navami.",
+    "sources": [
+      "src-gapc-015"
+    ],
+    "result": "conflicting",
+    "note": "Wikipedia says the Patan temple is not open to the public; other kiosk entities (mohani-dashain) say all three open on Navami. Not asserted in taleju entity."
+  },
+  {
+    "entityId": "theravada-revival",
+    "claim": "Eight monks were expelled in 1944 and founded the Dharmodaya Sabha at Sarnath.",
+    "sources": [
+      "src-gapc-018",
+      "src-gapc-019"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "theravada-revival",
+    "claim": "Earlier expulsion date.",
+    "sources": [
+      "src-gapc-018",
+      "src-gapc-019"
+    ],
+    "result": "conflicting",
+    "note": "1926 (Wikipedia) vs 1937 (Bechert and Hartmann)."
+  },
+  {
+    "entityId": "nag-bahal",
+    "claim": "Nag Bahal is one of Patan's two Buddhist casting centres.",
+    "sources": [
+      "src-gapc-022"
+    ],
+    "result": "single-source",
+    "note": "Also stated in existing uku-bahal entity from the same article."
+  },
+  {
+    "entityId": "nag-bahal",
+    "claim": "Samyak Mahadan is held at Nag Bahal every five years.",
+    "sources": [
+      "src-gapc-020",
+      "src-gapc-023"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "saptapatal-pond",
+    "claim": "Supreme Court ruled the land belonged to the pond in July 2019 (Asar 23, 2076 BS).",
+    "sources": [
+      "src-gapc-024",
+      "src-gapc-025"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "saptapatal-pond",
+    "claim": "Pond inaugurated in August 2026 after reconstruction costing about Rs 47.2 million.",
+    "sources": [
+      "src-gapc-024",
+      "src-gapc-026"
+    ],
+    "result": "corroborated",
+    "note": "Cost only in src-gapc-026."
+  },
+  {
+    "entityId": "khokana-fast-track",
+    "claim": "Supreme Court ordered a negotiated settlement within three months (Dec 2026).",
+    "sources": [
+      "src-gapc-027",
+      "src-gapc-028"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "khokana-fast-track",
+    "claim": "Length of the expressway.",
+    "sources": [
+      "src-gapc-028",
+      "src-gapc-029",
+      "src-gapc-030"
+    ],
+    "result": "conflicting",
+    "note": "71 km, 76 km and 72.5 km in different sources."
+  },
+  {
+    "entityId": "khokana-fast-track",
+    "claim": "Department of Archaeology's view of heritage impact.",
+    "sources": [
+      "src-gapc-029",
+      "src-gapc-030"
+    ],
+    "result": "conflicting",
+    "note": "2018: government cited a DoA study finding nothing of archaeological importance; 2021: DoA told NHRC both routes would cause irreversible damage."
+  },
+  {
+    "entityId": "kuber-singh",
+    "claim": "Kuber Singh Shakya (c.1881–1957) was a Patan repoussé master from the Oku Bahal quarter.",
+    "sources": [
+      "src-gapc-033",
+      "src-gapc-022"
+    ],
+    "result": "single-source",
+    "note": "Alsop and Charlton confirm only that he made a beaten-copper image; biography from Slusser and Giambrone."
+  },
+  {
+    "entityId": "rice-planting-rituals",
+    "claim": "Newar farmers feed frogs in the fields on the Gunla/Shrawan full moon.",
+    "sources": [
+      "src-gapc-012",
+      "src-gapc-035",
+      "src-gapc-036"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "rice-planting-rituals",
+    "claim": "Sons-in-law invited to transplanting at Sithi Nakha.",
+    "sources": [
+      "src-gapc-012"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "mohani-dashain",
+    "claim": "The Patan Taleju temple opens to the public on Navami",
+    "sources": [],
+    "result": "conflicting",
+    "note": "Round-1 festival sources say all three Durbar Square Taleju temples open on Navami; round-2 research (taleju entity) found a source stating the Patan temple is not open to the public. Text hedged pending cultural review."
+  }
+]

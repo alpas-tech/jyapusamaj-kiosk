@@ -1,0 +1,233 @@
+{
+  "id": "kumbheshwar-shiva",
+  "category": "spirituality",
+  "subcategory": "deity and pilgrimage",
+  "title": {
+    "en": "Kumbheshwar Shiva and Janai Purnima",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Kumbheshwar",
+    "Kumbheshvara",
+    "Gunhu Punhi (Janai Purnima in Nepal Bhasa)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Gunhu Punhi",
+      "meaning": "Newar name for the full-moon day of Janai Purnima"
+    },
+    {
+      "term": null,
+      "romanized": "kwati",
+      "meaning": "soup of sprouted beans eaten that day"
+    }
+  ],
+  "summary": "Kumbheshwar is the form of Shiva worshipped at Patan’s oldest temple. At Janai Purnima thousands bathe in its pond, believed to be fed from the holy lake of Gosainkunda, while a golden linga is set in the water and shamans dance.",
+  "description": "The Kumbheshwar temple, about 200 metres north of Patan Durbar Square, is dedicated to Shiva as Kumbheshwar. It was founded by King Jayasthiti Malla around 1392, making it Patan’s oldest temple, and later raised to five roofs. Its two ponds are fed by a spring that popular belief traces to Gosainkunda, the sacred Himalayan lake; another legend says Ram brought the water with an arrow. On the full moon of Janai Purnima (called Gunhu Punhi by Newars), bathing here is believed to equal bathing at Gosainkunda. According to the University of Vienna’s documentation, on the eve of the festival a pedestal is raised in the water and one of the temple’s golden linga icons, used only once a year, is carried in procession and installed there; Wikipedia describes devotees worshipping a silver-sheathed linga in the pond. Brahmans renew their sacred thread (janai) and others have protective threads tied on. Shamans (jhankri) from the valley and beyond gather to dance and perform rites. Newars eat kwati, a soup of sprouted beans, on this day. The complex also contains shrines of Bagalamukhi, Unmatta Bhairava and Harati.",
+  "history": "Built as a two-roofed shrine by Jayasthiti Malla around 1392; three more roofs were added in the 17th century under Srinivas Malla.",
+  "culturalSignificance": "One of the main pilgrimage events of Patan’s year and a meeting place of Newar, Brahman and shamanic traditions.",
+  "religiousSignificance": "Shiva as Kumbheshwar; ritual bathing equated with pilgrimage to Gosainkunda.",
+  "socialSignificance": "Draws villagers from around Lalitpur, such as Chapagaun, Harisiddhi, Thaiba, Bungamati, Khokana and Godawari.",
+  "traditions": [
+    "Janai Purnima bathing",
+    "Thread renewal",
+    "Jhankri dances",
+    "Eating kwati"
+  ],
+  "geography": [
+    "Kumbheshwar, Patan",
+    "Gosainkunda (believed source)"
+  ],
+  "period": "From c. 1392 CE",
+  "communities": [
+    "Newar and non-Newar Hindus of Lalitpur",
+    "Jhankri shamans",
+    "Brahmans"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kumbheshwar vs Gosainkunda",
+      "note": "Pilgrims who cannot travel to Gosainkunda bathe at Kumbheshwar, believed to share its water."
+    },
+    {
+      "place": "Sources on the linga",
+      "note": "The University of Vienna describes a golden snake-coiled linga; Wikipedia a silver sheath; both may refer to the festival icon."
+    }
+  ],
+  "practices": [
+    "Bathing in the pond and spouts",
+    "Worship of the linga in the pond",
+    "Tying protective threads",
+    "Shaman dances"
+  ],
+  "process": [
+    {
+      "step": "Eve of the festival",
+      "detail": "A pedestal is raised in the water basin."
+    },
+    {
+      "step": "Installing the linga",
+      "detail": "A golden linga icon used only once a year is carried in procession and placed on the pedestal."
+    },
+    {
+      "step": "Full-moon bathing",
+      "detail": "Devotees bathe in the pond and spouts and worship the linga."
+    },
+    {
+      "step": "Sacred threads",
+      "detail": "Brahmans renew their janai; others have protective threads tied on."
+    },
+    {
+      "step": "Shamans dance",
+      "detail": "Jhankri shamans perform dances and rites in the temple area."
+    },
+    {
+      "step": "Return",
+      "detail": "After sunset the linga is returned to its niche, perhaps symbolising Shiva’s return from Gosainkunda."
+    }
+  ],
+  "symbolism": [
+    "Pond water as Gosainkunda water",
+    "Sacred thread renewal"
+  ],
+  "events": [],
+  "facts": [
+    "Kumbheshwar is considered the oldest temple in Patan.",
+    "Its pond is believed to be fed by the holy lake Gosainkunda.",
+    "It is one of only two free-standing five-roofed temples in the valley."
+  ],
+  "audiences": {
+    "child": "At Kumbheshwar temple in Patan there is a pond that people believe is connected to a holy lake high in the mountains. On a special full-moon day, everyone comes to bathe and watch shamans dance.",
+    "tourist": "Visit Kumbheshwar north of Patan Durbar Square; on the full moon of Janai Purnima the pond area fills with bathers, thread-tying and jhankri dancers.",
+    "advanced": "Descriptions of the festival linga differ (golden snake-coiled linga vs silver sheath); the HAV database gives the most detailed procedure."
+  },
+  "timeline": [
+    {
+      "date": "c. 1392 CE",
+      "sortYear": 1392,
+      "label": "Temple founded by Jayasthiti Malla",
+      "sources": [
+        "src-rit-012",
+        "src-rit-026"
+      ]
+    },
+    {
+      "date": "17th century",
+      "sortYear": 1650,
+      "label": "Three roofs added under Srinivas Malla",
+      "sources": [
+        "src-rit-026"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "kumbheshwar-temple",
+      "relation": "temple of"
+    },
+    {
+      "id": "kwati",
+      "relation": "eaten on Gunhu Punhi"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "Harati shrine in complex"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "pond and spouts"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "Lalitpur villagers attend"
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "relation": "five-roofed pagoda"
+    }
+  ],
+  "sources": [
+    "src-rit-012",
+    "src-rit-026",
+    "src-rit-016",
+    "src-rit-022",
+    "src-rit-017",
+    "src-rit-021"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "pagoda-temple",
+    "palette": [
+      "#8B3A1E",
+      "#D4AF37",
+      "#2E5E4E",
+      "#C8102E"
+    ],
+    "features": [
+      "five-roofed pagoda",
+      "stone pond with linga on a pedestal in the water",
+      "bathers with sacred threads",
+      "jhankri shamans with drums"
+    ],
+    "caption": "Artistic reconstruction of Janai Purnima at Kumbheshwar"
+  },
+  "story": {
+    "title": "The lake that flows to Patan",
+    "scenes": [
+      {
+        "heading": "Patan’s oldest temple",
+        "narration": "Around 1392, King Jayasthiti Malla founded a temple to Shiva as Kumbheshwar in Patan. Later it grew to five roofs.",
+        "visual": "pagoda-temple"
+      },
+      {
+        "heading": "A hidden spring",
+        "narration": "People believe the temple pond is fed by Gosainkunda, a holy lake far away in the mountains. So bathing here is like making that long pilgrimage.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "Gold in the water",
+        "narration": "On the eve of the full moon of Janai Purnima, a golden linga is carried out and placed on a pedestal in the middle of the pond.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "Threads and drums",
+        "narration": "Next day crowds bathe, tie sacred threads, and watch jhankri shamans dance to their drums. Newar families go home to eat kwati, a soup of sprouted beans.",
+        "visual": "dancers"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which holy lake is believed to feed the Kumbheshwar pond?",
+      "options": [
+        "Gosainkunda",
+        "Phewa",
+        "Rara",
+        "Begnas"
+      ],
+      "answer": 0,
+      "explain": "Popular belief traces the spring to Gosainkunda."
+    },
+    {
+      "q": "What soup do Newars eat on Gunhu Punhi?",
+      "options": [
+        "Kwati",
+        "Tomato soup",
+        "Thukpa",
+        "Dal only"
+      ],
+      "answer": 0,
+      "explain": "Kwati is a soup of sprouted beans."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

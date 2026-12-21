@@ -1,0 +1,212 @@
+{
+  "id": "gunla",
+  "category": "festivals",
+  "subcategory": "holy-month",
+  "title": {
+    "en": "Gunla (Holy Buddhist Month)",
+    "ne": null,
+    "new": "गुंला"
+  },
+  "altNames": [
+    "Gumla",
+    "Gunlā"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "गुंला",
+      "romanized": "Gunla",
+      "meaning": "Tenth month of Nepal Sambat; from gum (virtue, merit) and la (month)"
+    },
+    {
+      "term": null,
+      "romanized": "Gunla Bajan",
+      "meaning": "Devotional music played on pilgrimages during the month"
+    },
+    {
+      "term": null,
+      "romanized": "Dyah Thayegu",
+      "meaning": "Making small clay stupas from moulds"
+    },
+    {
+      "term": null,
+      "romanized": "Bahidyah Bwayegu",
+      "meaning": "Display of Buddha images and paubha paintings in courtyards"
+    },
+    {
+      "term": null,
+      "romanized": "Bwo-gi",
+      "meaning": "Pre-dawn circuit of Patan's four stupas"
+    }
+  ],
+  "summary": "The holiest month for Newar Buddhists, the tenth month of Nepal Sambat (around August), filled with devotional music, pilgrimages to Swayambhu, fasting, Buddha displays and, in Patan, Bwo-gi and Mataya.",
+  "description": "Gunla is the tenth month of the lunar Nepal Sambat calendar and falls around August. ISTB fieldwork describes it as beginning two weeks before the full moon of Shrawan and ending at the following new moon, Gokarna Aunsi. It continues the rains retreat (vassa) of the Buddha's time, when monks stayed in one place. Newar Buddhists recite scriptures, fast, take vows and make early-morning pilgrimages to Swayambhu with Gunla Bajan music, with each band representing a neighbourhood. Devotees make small clay stupas (Dyah Thayegu). On the first day of the second fortnight, monasteries display large Dipankara Buddha images and paubha paintings (Bahidyah Bwayegu). Panjaran almsgiving is also held, when Bajracharya and Shakya men collect rice and money. Lalitpur has two special Gunla observances. Bwo-gi is a pre-dawn walk over four days around Patan's four stupas with four kinds of bands. Mataya is the city-wide procession of lights. Gai Jatra and Krishna Janmashtami also fall in this month.",
+  "history": "Gunla descends from the Buddha-era rains retreat. A traditional explanation holds that people went to Swayambhu with music to lift their spirits and seek protection from floods and landslides during the heavy rains.",
+  "culturalSignificance": "Gunla Bajan bands keep a distinctive Newar devotional music tradition alive.",
+  "religiousSignificance": "Devotees earn merit through daily pilgrimage, vows and giving. Buddhist priests link the month's name to virtue and new life.",
+  "socialSignificance": "Neighbourhood music groups and courtyard displays bring Buddhist communities together for a whole month.",
+  "traditions": [
+    "Gunla Bajan pilgrimages to Swayambhu",
+    "Dyah Thayegu (clay stupa making)",
+    "Bahidyah Bwayegu (Buddha displays)",
+    "Panjaran almsgiving",
+    "Bwo-gi (Patan)",
+    "Mataya (Patan)"
+  ],
+  "geography": [
+    "Swayambhu",
+    "Kathmandu",
+    "Lalitpur (Patan)"
+  ],
+  "period": null,
+  "communities": [
+    "Newar Buddhists",
+    "Shakya and Vajracharya",
+    "Buddhacharya priests of Swayambhu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur (Patan)",
+      "note": "Bwo-gi: a walk starting around 1:30 a.m. over four days around the Lagankhya, Pucha, Bagmati and Teta stupas with four kinds of bands, with about 400–500 participants. Mataya follows the day after Gai Jatra."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Pilgrimage focuses on the Swayambhu stupa."
+    }
+  ],
+  "practices": [
+    "Scripture recitation",
+    "Fasting and vows",
+    "Early-morning pilgrimage with music",
+    "Making clay stupas from moulds"
+  ],
+  "process": null,
+  "symbolism": [
+    "A season of merit-making during the monsoon"
+  ],
+  "events": [
+    "Gai Jatra",
+    "Mataya",
+    "Pancha Dan",
+    "Krishna Janmashtami",
+    "Gun Punhi (Janai Purnima)"
+  ],
+  "facts": [
+    "Gunla is the tenth month of Nepal Sambat.",
+    "Each Gunla Bajan band represents a neighbourhood.",
+    "The full moon of Gunla is called Gun Punhi, the same day as Janai Purnima."
+  ],
+  "audiences": {
+    "child": "Gunla is a special month for Newar Buddhists. Early in the morning, music bands walk to the hilltop stupa of Swayambhu, and families make tiny stupas out of clay.",
+    "tourist": "Around August. Go early in the morning to hear Gunla Bajan bands at Swayambhu. In Patan, look for Buddha images displayed in monastery courtyards and for the Mataya procession.",
+    "advanced": "ISTB scholars connect Gunla to the Pali vassavasa and to the Svayambhu Purana's sacred geography, a mandala-shaped set of paths across the former lake valley."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "mataya",
+      "relation": "includes"
+    },
+    {
+      "id": "pancha-dan",
+      "relation": "includes"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "includes"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "music of"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "holy month of"
+    },
+    {
+      "id": "chaitya",
+      "relation": "clay stupas made"
+    },
+    {
+      "id": "paubha-painting",
+      "relation": "displayed during"
+    }
+  ],
+  "sources": [
+    "src-fest-017",
+    "src-fest-018"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "musicians",
+    "palette": [
+      "#5d4037",
+      "#ffd54f",
+      "#e0e0e0",
+      "#1b5e20"
+    ],
+    "features": [
+      "Neighbourhood band with drums and cymbals",
+      "Pilgrims climbing towards a white stupa",
+      "Small black clay stupas from moulds",
+      "Buddha images displayed in a courtyard"
+    ],
+    "caption": "Artistic reconstruction of Gunla devotions"
+  },
+  "story": {
+    "title": "A month of merit",
+    "scenes": [
+      {
+        "heading": "The rains retreat",
+        "narration": "In the Buddha's time, monks stayed in one place during the rains. Newar Buddhists continue this season as Gunla, the tenth month of their calendar.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Music before dawn",
+        "narration": "Every morning neighbourhood bands play Gunla Bajan as they walk to Swayambhu. Tradition says the music lifted people's spirits during the heavy rains.",
+        "visual": "musicians"
+      },
+      {
+        "heading": "Little clay stupas",
+        "narration": "Devotees press black clay into moulds to make small stupas, and monasteries display great Buddha images and paintings in their courtyards.",
+        "visual": "stupa"
+      },
+      {
+        "heading": "Patan's own rites",
+        "narration": "In Patan, walkers circle the four ancient stupas before dawn in Bwo-gi, and later the whole city joins Mataya, the procession of lights.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which stupa do Gunla Bajan bands visit?",
+      "options": [
+        "Boudhanath",
+        "Swayambhu",
+        "Chabahil",
+        "Mahabouddha"
+      ],
+      "answer": 1,
+      "explain": "Early-morning pilgrimages with Gunla Bajan go to Swayambhu."
+    },
+    {
+      "q": "What is Dyah Thayegu?",
+      "options": [
+        "A horse race",
+        "Making small clay stupas",
+        "A chariot pull",
+        "A feast"
+      ],
+      "answer": 1,
+      "explain": "Dyah Thayegu is making small stupas from black clay with a mould."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

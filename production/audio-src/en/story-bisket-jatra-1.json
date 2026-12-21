@@ -1,0 +1,18 @@
+{
+ "id": "story-bisket-jatra-1",
+ "hash": "92fc93b24a13",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7318,
+ "text": "A folk story tells of a princess whose bridegrooms kept dying, killed by two serpents. With the goddess Bhadrakali's help, a brave young man defeated them and founded the festival.",
+ "seconds": 11.6,
+ "charsPerSec": 15.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

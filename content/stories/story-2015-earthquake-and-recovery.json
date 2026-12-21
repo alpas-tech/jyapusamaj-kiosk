@@ -1,0 +1,51 @@
+{
+  "id": "story-2015-earthquake-and-recovery",
+  "entityId": "2015-earthquake-and-recovery",
+  "title": "Rebuilding Patan's temples",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#8b2e16",
+    "#6b4423",
+    "#c9a227",
+    "#d9d4c7"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Forty-five seconds",
+      "narration": "On the afternoon of 25 April 2015, a strong earthquake shook Nepal. In about forty-five seconds, centuries-old temples in Patan Durbar Square fell.",
+      "spoken": "On the afternoon of 25 April 2015, a strong earthquake shook Nepal. In about forty-five seconds, centuries-old temples in Patan Durbar Square fell.",
+      "visual": "pagoda-temple",
+      "audioId": "story-2015-earthquake-and-recovery-1",
+      "hash": "c3378501f41e"
+    },
+    {
+      "n": 2,
+      "heading": "Saving every piece",
+      "narration": "Within a week, local volunteers gathered the carved wooden and stone pieces from the rubble and stored them safely in the Patan Museum courtyard.",
+      "spoken": "Within a week, local volunteers gathered the carved wooden and stone pieces from the rubble and stored them safely in the Patan Museum courtyard.",
+      "visual": "community-gathering",
+      "audioId": "story-2015-earthquake-and-recovery-2",
+      "hash": "c7077ba3c3bf"
+    },
+    {
+      "n": 3,
+      "heading": "Old skills, new work",
+      "narration": "Carvers, metalworkers and masons repaired thousands of parts. For the Harishankar temple, about ninety percent of the original recovered material was used again.",
+      "spoken": "Carvers, metalworkers and masons repaired thousands of parts. For the Harishankar temple, about ninety percent of the original recovered material was used again.",
+      "visual": "wood-craft",
+      "audioId": "story-2015-earthquake-and-recovery-3",
+      "hash": "24dc52900599"
+    },
+    {
+      "n": 4,
+      "heading": "Temples return",
+      "narration": "The king's pillar statue rose again in 2016 and 2017, Krishna Mandir's conservation finished in 2018, and Char Narayan was rebuilt by October 2019.",
+      "spoken": "The king's pillar statue rose again in 2016 and 2017, Krishna Mandir's conservation finished in 2018, and Char Narayan was rebuilt by October 2019.",
+      "visual": "timeline",
+      "audioId": "story-2015-earthquake-and-recovery-4",
+      "hash": "bfe4eebc0eba"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-1",
+ "hash": "1f1a09620a4c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7224,
+ "text": "Around the year 1200, King Arimalla became the first ruler to use the name malla, which means wrestler in Sanskrit. Trade revived and the valley's towns grew.",
+ "seconds": 12.15,
+ "charsPerSec": 13.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

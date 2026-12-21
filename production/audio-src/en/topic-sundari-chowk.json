@@ -1,0 +1,18 @@
+{
+ "id": "topic-sundari-chowk",
+ "hash": "0116e61957f1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7059,
+ "text": "Sundari Chowk and Tusha Hiti. A royal courtyard of the Patan palace, built under King Siddhi Narasimha Malla, around a sunken stepwell called the Tusha Hiti. The stepwell is lined with 72 carved stone deities and crowned by a miniature stone temple thought to be the model for Krishna Mandir. Nepali Times called it the crown jewel of Malla-period stone art in the Kathmandu Valley. Its miniature temple is older than Krishna Mandir and is thought to have been the model for it.",
+ "seconds": 29.75,
+ "charsPerSec": 16.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

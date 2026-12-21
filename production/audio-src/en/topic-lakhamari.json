@@ -1,0 +1,18 @@
+{
+ "id": "topic-lakhamari",
+ "hash": "6bc8032899fa",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7036,
+ "text": "Lakhamari. Lakhamari is a large, crisp Newar sweet of fried dough coated in sugar, made in many shapes. It is best known as a wedding sweet: the groom's family sends it to the bride's family with the wedding invitation. Lakhamari is the sweet of the Newar marriage ceremony.",
+ "seconds": 18.375,
+ "charsPerSec": 14.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-swanti-tihar",
+ "hash": "a196935808d7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7353,
+ "text": "Swanti. The Newar festival of lights, the counterpart of Tihar, honouring crows, dogs, cows, the goddess Lakshmi, the self and brothers. Swanti contains the Newar New Year, so it marks the turn of the Nepal Sambat calendar.",
+ "seconds": 15.4,
+ "charsPerSec": 14.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "story-sithi-nakha",
+  "entityId": "sithi-nakha",
+  "title": "Getting ready for the rains",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#4a6b5d",
+    "#8d6e63",
+    "#90caf9",
+    "#c62828"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The sixth day",
+      "narration": "On the sixth day of the bright fortnight of Jestha, just before the monsoon, Newar neighbourhoods wake early for Sithi Nakha.",
+      "spoken": "On the sixth day of the bright fortnight of Jestha, just before the monsoon, Newar neighbourhoods wake early for Sithi Nakha.",
+      "visual": "calendar",
+      "audioId": "story-sithi-nakha-1",
+      "hash": "2231ef52bac3"
+    },
+    {
+      "n": 2,
+      "heading": "Cleaning the spouts",
+      "narration": "Together they clean wells, ponds and old stone spouts, removing mud and leaves so that the coming rains will fill them with clean water.",
+      "spoken": "Together they clean wells, ponds and old stone spouts, removing mud and leaves so that the coming rains will fill them with clean water.",
+      "visual": "water-spout",
+      "audioId": "story-sithi-nakha-2",
+      "hash": "268dbc5b3a62"
+    },
+    {
+      "n": 3,
+      "heading": "The rain baby",
+      "narration": "The day is also the birthday of Kumar, son of Shiva and Parvati, honoured as the rain baby. Families worship him and their ancestral deity.",
+      "spoken": "The day is also the birthday of Kumar, son of Shiva and Parvati, honoured as the rain baby. Families worship him and their ancestral deity.",
+      "visual": "deity-shrine",
+      "audioId": "story-sithi-nakha-3",
+      "hash": "83e1fb0d21d4"
+    },
+    {
+      "n": 4,
+      "heading": "A quiet season",
+      "narration": "After the feast, a quiet season begins. For about seven weeks, until Gathamuga, musical instruments are put away.",
+      "spoken": "After the feast, a quiet season begins. For about seven weeks, until Gathamuga, musical instruments are put away.",
+      "visual": "musicians",
+      "audioId": "story-sithi-nakha-4",
+      "hash": "df3ea91beac4"
+    }
+  ]
+}

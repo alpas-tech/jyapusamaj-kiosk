@@ -1,0 +1,18 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "832c42e562ec",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7330,
+ "text": "When the monsoon reaches the valley, the young rice seedlings in the nursery beds are ready. Now they must be moved quickly into the flooded fields.",
+ "seconds": 9.45,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

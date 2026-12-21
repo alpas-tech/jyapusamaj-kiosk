@@ -1,0 +1,18 @@
+{
+ "id": "topic-nepal-bhasa-basic-vocabulary",
+ "hash": "a3210a90bd5f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7708,
+ "text": "First words in Nepal Bhasa. A starter set of everyday Nepal Bhasa words and phrases, from the greeting \"jwajalapa\" to \"subhay\", collected from published phrase lists so visitors can greet people in Patan in their own language. Greetings such as \"taremam\" and \"bhagwan sarana\" show how religious devotion is woven into everyday Newar speech.",
+ "seconds": 22.9,
+ "charsPerSec": 14.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

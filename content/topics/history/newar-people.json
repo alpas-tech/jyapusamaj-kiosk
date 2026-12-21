@@ -1,0 +1,72 @@
+{
+  "id": "newar-people",
+  "category": "history",
+  "subcategory": "peoples-and-identity",
+  "title": { "en": "The Newar (Newa) People", "ne": "नेवार", "new": "नेवाः" },
+  "altNames": ["Newa", "Newah", "Nepami", "Newar"],
+  "nepalBhasa": [
+    { "term": "नेवाः", "romanized": "Newa", "meaning": "The community's own name for itself (endonym)" },
+    { "term": null, "romanized": "Swaniga", "meaning": "Collective Newar name for the three historic cities of the Kathmandu Valley" }
+  ],
+  "summary": "The Newar are the indigenous people of the Kathmandu Valley and its surroundings. Their towns, temples, crafts, festivals and language, Nepal Bhasa, form much of the historic heritage of Nepal, including the city of Lalitpur (Patan).",
+  "description": "The Newar, who call themselves Newa, are recognised as the indigenous inhabitants of the Kathmandu Valley and the surrounding area, and as the creators of much of the valley's historic civilisation. Their mother tongue is Nepal Bhasa (also called Newar or Newari), a Tibeto-Burman language. Newar society grew from a mixture of peoples: indigenous groups were joined over many centuries by groups from the north Indian plains, such as the Licchavis and the Mallas, who intermarried with local people and adopted the local language. Newar religious life includes both Hindu and Buddhist traditions, and both are tantric in character. Newar society is organised into many hereditary occupational groups, the largest of which is the Jyapu farming community. In the 2021 census of Nepal, 1,341,363 people identified as Newar, about 4.6 percent of the population.",
+  "history": "Newar words already appear in Sanskrit inscriptions of the Licchavi period (c. 400 to 879 CE). Nepal Bhasa held a leading place under the early Malla kings (c. 1200 to 1400 CE) and was a literary language by the fourteenth century. Newar rule over the valley ended with the Gorkha conquest of 1768 to 1769. Nepal Bhasa had been the state language until 1769, after which it was replaced by Nepali, and the language faced official suppression from the 1840s until democratisation.",
+  "culturalSignificance": "Newar builders, artisans and patrons created the palace squares, pagoda temples, monasteries, water spouts and crafts that make up much of the Kathmandu Valley World Heritage Site. The Newar calendar, Nepal Sambat, and a dense cycle of festivals and life-cycle rites remain central to community life.",
+  "religiousSignificance": "In the 2021 census, Newars identified as 89.1 percent Hindu, 9.0 percent Buddhist and 1.9 percent Christian. Newar Hinduism and Newar Buddhism are both tantric traditions and are closely interwoven in practice.",
+  "socialSignificance": "Newar society is divided into hereditary, mostly endogamous occupational groups, shaped mainly during the Malla period. Community trusts called guthi have long organised festivals, temple care and funerals.",
+  "traditions": ["Life-cycle rites such as Ihi and Bahra for girls and Kayta Puja for boys", "Festivals organised through guthi trusts", "Use of the Nepal Sambat lunar calendar", "Mha Puja on Nepal Sambat New Year"],
+  "geography": ["Kathmandu Valley", "Kathmandu", "Lalitpur (Patan)", "Bhaktapur", "Kirtipur", "Newar trading towns outside the valley", "India (Newar diaspora)"],
+  "period": "Present in the valley since at least the Licchavi period (from c. 400 CE); continuing today",
+  "communities": ["Newar", "Jyapu", "Vajracharya", "Shakya", "Shrestha", "Uray"],
+  "regionalVariations": [
+    { "place": "Kathmandu, Lalitpur and Bhaktapur", "note": "The three historic royal cities developed distinct traditions; for example, Jyapu families in Bhaktapur generally use Rajopadhyaya Brahmin priests, while many in Kathmandu and Lalitpur use Vajracharya priests (per Wikipedia's Newar caste system article)." }
+  ],
+  "practices": ["Speaking Nepal Bhasa", "Maintaining guthi trusts", "Observing the Nepal Sambat festival calendar"],
+  "process": null,
+  "symbolism": [],
+  "events": ["Licchavi period", "Malla period", "Gorkha conquest of 1768 to 1769", "2015 earthquake"],
+  "facts": [
+    "The 2021 census of Nepal counted 1,341,363 Newars, about 4.6 percent of the population.",
+    "Nepal Bhasa had about 846,000 native speakers in 2011.",
+    "Newar words appear in inscriptions from the Licchavi period, written in Sanskrit.",
+    "The Jyapu farming community is the largest group within Newar society."
+  ],
+  "audiences": {
+    "child": "The Newar are the people who have lived in the Kathmandu Valley for a very long time. They built beautiful temples and palaces, and they speak their own language called Nepal Bhasa.",
+    "tourist": "Newar heritage is visible all around Patan: the Durbar Square, the courtyards (bahal), the stone water spouts and the many street festivals. Listen for Nepal Bhasa spoken in the old neighbourhoods.",
+    "advanced": "Scholars describe Newar society as a product of long interaction between indigenous valley populations and Indo-Aryan groups from the plains. It is unusual among South Asian societies in giving Buddhist and Brahmanical priestly lineages comparable standing, and it is a classic case in the study of caste."
+  },
+  "timeline": [
+    { "date": "c. 400–879 CE", "sortYear": 400, "label": "Licchavi inscriptions already contain Newar words", "sources": ["src-hist-001", "src-hist-021"] },
+    { "date": "1769 CE", "sortYear": 1769, "label": "Nepal Bhasa ceases to be the state language after the Gorkha conquest", "sources": ["src-hist-001"] },
+    { "date": "2021 CE", "sortYear": 2021, "label": "Census of Nepal counts 1,341,363 Newars", "sources": ["src-hist-001"] }
+  ],
+  "related": [
+    { "id": "jyapu-community", "relation": "largest group within" },
+    { "id": "nepal-bhasa", "relation": "speaks" },
+    { "id": "kathmandu-valley", "relation": "indigenous to" },
+    { "id": "newar-caste-structure", "relation": "social organisation" },
+    { "id": "guthi-system", "relation": "community institution of" },
+    { "id": "nepal-sambat-era", "relation": "calendar of" },
+    { "id": "newar-buddhism", "relation": "religious tradition of" },
+    { "id": "malla-period", "relation": "flourished under" }
+  ],
+  "sources": ["src-hist-001", "src-hist-021", "src-hist-034", "src-hist-036", "src-hist-040"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "title-only" },
+  "visual": {
+    "template": "community-gathering",
+    "palette": ["#7a1f1f", "#c9a227", "#1f1f1f", "#e8d8b0"],
+    "features": ["Brick-and-timber houses around a courtyard", "Pagoda temple roofs in the background", "People in traditional black and red dress", "Musicians with drums"],
+    "caption": "Artistic reconstruction of a Newar neighbourhood gathering"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "What do the Newar call themselves?", "options": ["Newa", "Gurkha", "Sherpa", "Tharu"], "answer": 0, "explain": "The community's own name is Newa (नेवाः)." },
+    { "q": "What is the mother tongue of the Newar?", "options": ["Hindi", "Nepal Bhasa", "Tibetan", "Sanskrit"], "answer": 1, "explain": "Newars speak Nepal Bhasa, a Tibeto-Burman language." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

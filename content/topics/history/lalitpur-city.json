@@ -1,0 +1,66 @@
+{
+  "id": "lalitpur-city",
+  "category": "history",
+  "subcategory": "cities",
+  "title": { "en": "Lalitpur (Patan, Yala)", "ne": "ललितपुर", "new": null },
+  "altNames": ["Patan", "Yala", "Lalitpur Metropolitan City", "Yupagrama"],
+  "nepalBhasa": [
+    { "term": null, "romanized": "Yala", "meaning": "The city's original Nepal Bhasa name" },
+    { "term": null, "romanized": "Swaniga", "meaning": "Collective name for the three historic cities of the valley, of which Yala is one" }
+  ],
+  "summary": "Lalitpur, also called Patan and in Nepal Bhasa Yala, is one of the three historic royal cities of the Kathmandu Valley, just south of Kathmandu across the Bagmati River. It is renowned for its Buddhist monasteries, Durbar Square and metal, stone and wood crafts.",
+  "description": "Lalitpur is known by three names: Lalitpur (Nepali, often explained as 'city of fine art'), Patan (from the Sanskrit name) and Yala, its original name in Nepal Bhasa. An early Sanskrit name recorded for the settlement is Yupagrama, 'village of the sacrificial post'. The city grew on higher ground with farmland on the slopes below, a pattern that supported a large Jyapu farming population. Its four ancient stupas and long Buddhist tradition led the US Library of Congress country study of Nepal to suggest that Patan 'probably can claim to be the oldest true center in the nation'. Patan became a famous centre of metal, stone and wood craft; the sculptor Arniko is said to have been born here. Patan Durbar Square, the former royal palace complex, is one of the seven monument zones of the Kathmandu Valley World Heritage Site, listed in 1979. The 2021 census counted about 300,000 people in the city.",
+  "history": "Patan was an important centre in the Licchavi period, and from 1482 to 1768 it was the capital of the independent Malla kingdom of Lalitpur. It was annexed by the Gorkha kingdom of Prithvi Narayan Shah in 1768. See the History of Lalitpur entry for details.",
+  "culturalSignificance": "Patan is known as a city of monasteries (bahal and bahi) where Buddhist and Hindu forms blend, and as home to the Rato Machhindranath (Karunamaya) chariot festival, one of the longest festivals in the valley. Its historic water supply system of stone spouts still functions.",
+  "religiousSignificance": "The city has a strong Buddhist tradition alongside major Hindu temples. A legend connects the name Lalitpur to a farmer named Lalit who helped bring the rain deity Karunamaya (Rato Machhindranath) to the valley during a drought.",
+  "socialSignificance": "Patan's old neighbourhoods are home to many Jyapu (Maharjan) families as well as Buddhist artisan communities such as Shakya and Vajracharya; Jyapu Samaj Yala is based here.",
+  "traditions": ["Rato Machhindranath Jatra", "Metal casting and repoussé", "Wood and stone carving", "Monastic courtyard life"],
+  "geography": ["South of Kathmandu across the Bagmati River", "Kathmandu Valley", "Lalitpur District"],
+  "period": "Ancient to present",
+  "communities": ["Newar", "Jyapu", "Shakya", "Vajracharya"],
+  "regionalVariations": [],
+  "practices": ["Traditional crafts", "Festival processions", "Courtyard-based neighbourhood life"],
+  "process": null,
+  "symbolism": [],
+  "events": ["Kingdom of Lalitpur 1482–1768", "Gorkha annexation 1768", "UNESCO listing 1979", "2015 earthquake"],
+  "facts": [
+    "Yala is the original Nepal Bhasa name of Lalitpur.",
+    "Lalitpur is often said to mean 'city of fine art'.",
+    "Patan Durbar Square is one of seven monument zones of the Kathmandu Valley World Heritage Site, listed in 1979.",
+    "The sculptor Arniko is said to have been born in Yala."
+  ],
+  "audiences": {
+    "child": "Lalitpur has three names: Lalitpur, Patan and Yala. It is a city full of golden temples, carved windows and clever metal workers.",
+    "tourist": "Start at Patan Durbar Square, then wander the lanes to the Golden Temple (Kwa Baha), Mahabouddha and Kumbheshwar. The city's craft shops sell cast metal statues made in local workshops.",
+    "advanced": "Patan's name and its four archaic stupas have encouraged claims of great antiquity; historians caution that the Ashoka attribution is traditional and that the stupas may relate to the city's foundation in the late 4th century CE or be even older cult mounds."
+  },
+  "timeline": [
+    { "date": "1979 CE", "sortYear": 1979, "label": "Patan Durbar Square inscribed as part of the Kathmandu Valley World Heritage Site", "sources": ["src-hist-036", "src-hist-033"] }
+  ],
+  "related": [
+    { "id": "history-of-lalitpur", "relation": "history of" },
+    { "id": "patan-durbar-square", "relation": "royal centre of" },
+    { "id": "ashoka-stupas-of-patan", "relation": "marked by" },
+    { "id": "jyapu-community", "relation": "home of" },
+    { "id": "rato-machhindranath-jatra", "relation": "main festival" },
+    { "id": "kathmandu-valley", "relation": "located in" },
+    { "id": "khwapa-lalitpur-yala-names", "relation": "names" }
+  ],
+  "sources": ["src-hist-002", "src-hist-036", "src-hist-037", "src-hist-038", "src-hist-033"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "not-started" },
+  "visual": {
+    "template": "map",
+    "palette": ["#8b2e16", "#c9a227", "#3e6b48", "#efe3c8"],
+    "features": ["Compact old city on a raised plateau", "Durbar Square at the centre", "Four stupas marking the edges", "Bagmati River to the north"],
+    "caption": "Artistic map-style reconstruction of historic Patan"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "What is Lalitpur's original Nepal Bhasa name?", "options": ["Yen", "Khwopa", "Yala", "Kirtipur"], "answer": 2, "explain": "Yala is the Nepal Bhasa name of Lalitpur." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

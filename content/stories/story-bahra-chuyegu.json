@@ -1,0 +1,51 @@
+{
+  "id": "story-bahra-chuyegu",
+  "entityId": "bahra-chuyegu",
+  "title": "Twelve days in the cave",
+  "category": "rituals",
+  "status": "published",
+  "palette": [
+    "#3B2F2F",
+    "#C8102E",
+    "#D4AF37",
+    "#F2A900"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Before growing up",
+      "narration": "Before a Newar girl reaches puberty she goes through Bahra. For about twelve days she stays in a shaded room that people call the cave.",
+      "spoken": "Before a Newar girl reaches puberty she goes through Bahra. For about twelve days she stays in a shaded room that people call the cave.",
+      "visual": "courtyard",
+      "audioId": "story-bahra-chuyegu-1",
+      "hash": "9f3af4085bf0"
+    },
+    {
+      "n": 2,
+      "heading": "Quiet days",
+      "narration": "She must not see the sun or any man, not even her father. In the first days she eats no salt and does not look in a mirror. A small spirit doll sits in the corner.",
+      "spoken": "She must not see the sun or any man, not even her father. In the first days she eats no salt and does not look in a mirror. A small spirit doll sits in the corner.",
+      "visual": "lamp",
+      "audioId": "story-bahra-chuyegu-2",
+      "hash": "52497ba6bf07"
+    },
+    {
+      "n": 3,
+      "heading": "Friends arrive",
+      "narration": "After a few days her aunts, cousins and friends visit, bringing tasty foods, playing games and helping her with beauty treatments.",
+      "spoken": "After a few days her aunts, cousins and friends visit, bringing tasty foods, playing games and helping her with beauty treatments.",
+      "visual": "community-gathering",
+      "audioId": "story-bahra-chuyegu-3",
+      "hash": "a1df29e7b0fe"
+    },
+    {
+      "n": 4,
+      "heading": "Greeting the sun",
+      "narration": "On the last morning she bathes before dawn and dresses as a bride. She first sees the sun reflected in water, then looks up at it, and the family celebrates.",
+      "spoken": "On the last morning she bathes before dawn and dresses as a bride. She first sees the sun reflected in water, then looks up at it, and the family celebrates.",
+      "visual": "ritual-offering",
+      "audioId": "story-bahra-chuyegu-4",
+      "hash": "4d94c3530681"
+    }
+  ]
+}

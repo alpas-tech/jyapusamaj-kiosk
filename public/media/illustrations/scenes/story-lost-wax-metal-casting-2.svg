@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="From wax to gold: A coat of clay (generated artistic reconstruction)">
+<title>From wax to gold: A coat of clay — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#2e1d0d" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#5a4912" opacity=".12"/>
+<ellipse cx="300" cy="470" rx="120" ry="26" fill="#555"/><path d="M240 460 Q220 360 270 330 L330 330 Q380 360 360 460Z" fill="#b87333"/><path d="M470 500 Q450 390 500 370 L540 370 Q590 390 570 500Z" fill="#b87333"/><path d="M580 500 Q564 412 604 396 L636 396 Q676 412 660 500Z" fill="#b47132"/><path d="M540 500 Q528 434 558 422 L582 422 Q612 434 600 500Z" fill="#b16e31"/>
+<rect x="0" y="594" width="800" height="6" fill="#b87333"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+ "id": "story-patan-durbar-square-2",
+ "hash": "b08e6ef0b5b3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7169,
+ "text": "In the 1600s King Siddhi Narasimha Malla and his son Srinivasa Malla rebuilt the palace and filled the square with temples. In 1637 the stone Krishna Mandir was completed.",
+ "seconds": 14.925,
+ "charsPerSec": 11.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

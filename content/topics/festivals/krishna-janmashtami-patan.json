@@ -1,0 +1,220 @@
+{
+  "id": "krishna-janmashtami-patan",
+  "category": "festivals",
+  "subcategory": "temple-festival",
+  "title": {
+    "en": "Krishna Janmashtami at Krishna Mandir, Patan",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Krishna Jayanti",
+    "Krishnashtami",
+    "Krishna Jatra (Patan)"
+  ],
+  "nepalBhasa": [],
+  "summary": "Krishna's birthday, celebrated on the eighth day of the dark fortnight of Bhadra, when thousands queue at the 17th-century stone Krishna Mandir in Patan Durbar Square and a Krishna procession passes through the city.",
+  "description": "Krishna Janmashtami marks the birth of Krishna at midnight on the eighth day (ashtami) of the dark fortnight of Bhadra, usually in August or September. In Lalitpur its centre is the stone Krishna Mandir in Patan Durbar Square, built in the shikhara style by King Siddhi Narasimha Malla. From early morning, devotees queue, with women and men in separate lines. Many women fast, sing and dance in the temple. Some stay up all night to mark Krishna's birth at midnight, which is considered very meritorious. Offerings include peacock feathers. The next day a Krishna Jatra procession is held, which begins and ends at Sundhara. Fieldwork in 2008 recorded 217 Krishna temples, shrines and sites on its route. In recent years the President of Nepal has visited the temple on the day.",
+  "history": "Krishna Mandir was completed in 1637 by Siddhi Narasimha Malla, according to Wikipedia and Onlinekhabar. A Tribune India report gives 1667 instead. It was damaged in the 2015 earthquake. The Kathmandu Valley Preservation Trust restored it, with local artisans, without taking it down. It reopened in 2018.",
+  "culturalSignificance": "The festival brings people from across the valley to one of Patan's best-known monuments, whose carvings show scenes from the Mahabharata and Ramayana.",
+  "religiousSignificance": "Devotees fast and keep vigil to honour Krishna's birth. The temple houses Krishna with his consorts on the ground floor, Shiva on the floor above, and Lokeshwor (Avalokiteshvara) on the top floor.",
+  "socialSignificance": "Volunteers, local businesses and the community help run the festival. In 2025 the queue reportedly stretched about 1.4 km to Kumbheshwar.",
+  "traditions": [
+    "Queueing for darshan at Krishna Mandir",
+    "Fasting",
+    "Night vigil with devotional songs and dancing",
+    "Krishna Jatra procession the next day"
+  ],
+  "geography": [
+    "Krishna Mandir, Patan Durbar Square",
+    "Sundhara, Patan",
+    "Kathmandu Valley"
+  ],
+  "period": "Krishna Mandir completed in 1637 CE",
+  "communities": [
+    "Hindu devotees of the Kathmandu Valley",
+    "Rajopadhyaya Brahmins (Krishna Jatra rituals)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "The Gai Jatra stick dance (Ghintang Ghisi) continues until Krishna Janmashtami."
+    }
+  ],
+  "practices": [
+    "Separate queues for women and men",
+    "Fasting on fruit and milk",
+    "Offering peacock feathers",
+    "Lighting oil lamps and singing through the night"
+  ],
+  "process": [
+    {
+      "step": "Morning queues",
+      "detail": "Devotees line up from early morning to enter the temple, women on one side and men on the other."
+    },
+    {
+      "step": "Day of fasting and worship",
+      "detail": "Many fast and make offerings, and women sing and dance on the temple platform."
+    },
+    {
+      "step": "Midnight birth",
+      "detail": "Some stay awake through the night to mark Krishna's birth at midnight."
+    },
+    {
+      "step": "Krishna Jatra",
+      "detail": "The next day a procession goes from Sundhara past the Krishna Mandir, after a purification by Rajopadhyaya Brahmins, and ends at the Sundhara Krishna temple."
+    }
+  ],
+  "symbolism": [
+    "Peacock feathers associated with Krishna"
+  ],
+  "events": [
+    "Gunla month (dark fortnight)"
+  ],
+  "facts": [
+    "Krishna Mandir is built of stone in the shikhara style.",
+    "The Tribune India report describes 21 pinnacles (gajur) on the temple.",
+    "Restoration after 2015 took 18 months and cost Rs 5.7 million, according to Onlinekhabar.",
+    "More than 3,000 people joined the Krishna Jatra in 2008, according to ISTB fieldwork."
+  ],
+  "audiences": {
+    "child": "On Krishna's birthday, so many people come to the beautiful stone temple in Patan that the line stretches down the street. Some people sing and stay awake all night to welcome baby Krishna.",
+    "tourist": "Held on Bhadra Krishna Ashtami (August–September) at Krishna Mandir, Patan Durbar Square. Expect very long queues. The square is lively through the evening and night.",
+    "advanced": "Founding dates disagree (1637 in most sources, 1667 in one press report). The temple's Krishna, Shiva and Lokeshwor floors show Patan's Hindu–Buddhist layering."
+  },
+  "timeline": [
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Krishna Mandir completed by Siddhi Narasimha Malla",
+      "sources": [
+        "src-fest-024",
+        "src-fest-025"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Earthquake damages the upper floors",
+      "sources": [
+        "src-fest-024"
+      ]
+    },
+    {
+      "date": "2018 CE",
+      "sortYear": 2018,
+      "label": "Temple reopens after KVPT restoration",
+      "sources": [
+        "src-fest-024",
+        "src-fest-025"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "krishna-mandir",
+      "relation": "celebrated at"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "located in"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "relation": "temple built by"
+    },
+    {
+      "id": "gunla",
+      "relation": "falls in"
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "relation": "follows"
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "relation": "temple restored after"
+    }
+  ],
+  "sources": [
+    "src-fest-022",
+    "src-fest-023",
+    "src-fest-024",
+    "src-fest-025",
+    "src-fest-017"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "shikhara-temple",
+    "palette": [
+      "#b8a88a",
+      "#6b5b45",
+      "#e0b84c",
+      "#7b2d26"
+    ],
+    "features": [
+      "Stone shikhara temple with many small pinnacles",
+      "Carved stone pillars and beams",
+      "Devotees queueing in two lines",
+      "Oil lamps on the platform"
+    ],
+    "caption": "Artistic reconstruction of Krishna Mandir on Janmashtami"
+  },
+  "story": {
+    "title": "A night at the stone temple",
+    "scenes": [
+      {
+        "heading": "A king's temple",
+        "narration": "In 1637 King Siddhi Narasimha Malla completed a temple to Krishna in Patan, built of carved stone rather than brick and wood.",
+        "visual": "shikhara-temple"
+      },
+      {
+        "heading": "The birthday dawn",
+        "narration": "Each year on the eighth day of the dark fortnight of Bhadra, devotees begin queuing before sunrise. Women line up on one side and men on the other.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Songs through the night",
+        "narration": "Many women fast and sing on the temple steps. Some stay awake until midnight, the hour Krishna is said to have been born.",
+        "visual": "lamp"
+      },
+      {
+        "heading": "The procession",
+        "narration": "The next day a Krishna procession sets out from Sundhara and passes the great temple. Households along the way open their own Krishna images to visitors.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Who built Krishna Mandir in Patan?",
+      "options": [
+        "Pratap Malla",
+        "Siddhi Narasimha Malla",
+        "Jayasthiti Malla",
+        "Narendra Deva"
+      ],
+      "answer": 1,
+      "explain": "Most sources say Siddhi Narasimha Malla completed it in 1637."
+    },
+    {
+      "q": "At what time is Krishna believed to have been born?",
+      "options": [
+        "Sunrise",
+        "Noon",
+        "Midnight",
+        "Sunset"
+      ],
+      "answer": 2,
+      "explain": "Krishna is said to have been born at midnight, which is why some keep vigil."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

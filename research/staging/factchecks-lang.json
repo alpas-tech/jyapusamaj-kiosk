@@ -1,0 +1,297 @@
+[
+  {
+    "entityId": "nepal-bhasa",
+    "claim": "Oldest dated Nepal Bhasa document is the 1114 CE Uku Bahal palm-leaf",
+    "sources": [
+      "src-lang-001",
+      "src-lang-007"
+    ],
+    "result": "corroborated",
+    "note": "Both Wikipedia articles cite it; not independent of each other"
+  },
+  {
+    "entityId": "nepal-bhasa",
+    "claim": "Official language of Bagmati Province since 6 May 2024",
+    "sources": [
+      "src-lang-001"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "nepal-bhasa-basic-vocabulary",
+    "claim": "jwajalapa = hello, subhay = thank you, lasakusa = welcome (Devanagari ज्वजलपा, सुभाय्, लसकुस)",
+    "sources": [
+      "src-lang-027",
+      "src-lang-028",
+      "src-lang-029"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "nepal-bhasa-basic-vocabulary",
+    "claim": "Jwajalapa popularised on Good Night FM in 1996",
+    "sources": [
+      "src-lang-029"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "nepal-sambat-calendar",
+    "claim": "Era begins 20 October 879 CE; official documents carry NS since 11 Nov 2023",
+    "sources": [
+      "src-lang-003"
+    ],
+    "result": "single-source",
+    "note": "Brief stated 880 option; source gives 879"
+  },
+  {
+    "entityId": "newar-literature",
+    "claim": "Siddhi Narasimha Malla wrote Ekadashivrata (1633) and Kartika Pyakhan (1641)",
+    "sources": [
+      "src-lang-007"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "ranjana-script",
+    "claim": "Ranjana used on municipal signage in Kathmandu, Lalitpur, Bhaktapur",
+    "sources": [
+      "src-lang-002",
+      "src-lang-024"
+    ],
+    "result": "corroborated",
+    "note": "Al Jazeera confirms Kathmandu signboards; Lalitpur from Wikipedia"
+  },
+  {
+    "entityId": "prachalit-script",
+    "claim": "Newa block added in Unicode 9.0 (2016)",
+    "sources": [
+      "src-lang-004",
+      "src-lang-026"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "bhujimol-script",
+    "claim": "Earliest dated Bhujimol inscription 1005 CE at Taumadhi",
+    "sources": [
+      "src-lang-005"
+    ],
+    "result": "single-source",
+    "note": "Chabahil brick 3rd c. BCE dating tentative; presented as such"
+  },
+  {
+    "entityId": "nepal-scripts-revival",
+    "claim": "Nepal Lipi Guthi founded 1980; Callijatra 2017",
+    "sources": [
+      "src-lang-024"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "jyapu-agriculture",
+    "claim": "Jyapus dig fields with a crooked hoe called ku (kodali)",
+    "sources": [
+      "src-lang-008",
+      "src-lang-009"
+    ],
+    "result": "corroborated",
+    "note": "Two Down To Earth articles from the same 1994 issue"
+  },
+  {
+    "entityId": "rice-cultivation",
+    "claim": "Sithi Nakha cleaning of water sources precedes planting; Kumar's birth marks planting season",
+    "sources": [
+      "src-lang-033"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "ropain-transplanting",
+    "claim": "Asar 15 National Paddy Day since 2004",
+    "sources": [
+      "src-lang-045",
+      "src-lang-011"
+    ],
+    "result": "corroborated",
+    "note": "Onlinekhabar says 'recently'; KP gives 2004"
+  },
+  {
+    "entityId": "ropain-transplanting",
+    "claim": "Jyapu call planting season sinajya and abstain from festivals and mourning",
+    "sources": [
+      "src-lang-011"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "patan-rajkulo",
+    "claim": "Canal 11.2 km from Tika Bhairab to Patan Durbar Square",
+    "sources": [
+      "src-lang-034"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "rato-machhindranath-legend",
+    "claim": "Gorakhnath sat on rain serpents causing drought until Machhindranath arrived",
+    "sources": [
+      "src-lang-013",
+      "src-lang-017",
+      "src-lang-041"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "rato-machhindranath-legend",
+    "claim": "Origin of god: Assam vs Bungamati",
+    "sources": [
+      "src-lang-017",
+      "src-lang-041"
+    ],
+    "result": "conflicting",
+    "note": "Both versions presented"
+  },
+  {
+    "entityId": "lakhe-legend",
+    "claim": "Majipa Lakhe spared on condition he protect children",
+    "sources": [
+      "src-lang-019",
+      "src-lang-014"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "gurumapa-legend",
+    "claim": "Gurumapa moved to Tundikhel in exchange for yearly feast of rice and buffalo meat",
+    "sources": [
+      "src-lang-015",
+      "src-lang-018"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "gurumapa-legend",
+    "claim": "Timing of the feast",
+    "sources": [
+      "src-lang-015"
+    ],
+    "result": "conflicting",
+    "note": "Holi night vs full moon in March vs new moon in early spring"
+  },
+  {
+    "entityId": "kumari-legend",
+    "claim": "Taleju dice legend with Jaya Prakash Malla; Trailokya Malla variant",
+    "sources": [
+      "src-lang-016"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "kumari-legend",
+    "claim": "Nihira Bajracharya selected as Patan Kumari in 2018",
+    "sources": [
+      "src-lang-038",
+      "src-lang-039"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "lalitpur-name-legend",
+    "claim": "Farmer renamed Lalit; place named Lalitpur",
+    "sources": [
+      "src-lang-042"
+    ],
+    "result": "single-source",
+    "note": "Source itself calls it legend"
+  },
+  {
+    "entityId": "newar-seasonal-folk-songs",
+    "claim": "Sitala Maju laments expulsion of children over smallpox under Rana Bahadur Shah",
+    "sources": [
+      "src-lang-044"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "nepal-bhasa-revival",
+    "claim": "Year of Rana ban on Nepal Bhasa in courts/offices",
+    "sources": [
+      "src-lang-001",
+      "src-lang-006"
+    ],
+    "result": "conflicting",
+    "note": "1905 vs 1906"
+  },
+  {
+    "entityId": "nepal-bhasa-revival",
+    "claim": "Supreme Court ruling 1 June 1999 against municipal use",
+    "sources": [
+      "src-lang-006",
+      "src-lang-001"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "newar-heritage-preservation",
+    "claim": "More than 90% of Patan Darbar heritage restored by July 2022",
+    "sources": [
+      "src-lang-036"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "newar-heritage-preservation",
+    "claim": "Sundari Chowk restored wings survived 2015; unrestored east wing collapsed",
+    "sources": [
+      "src-lang-023",
+      "src-lang-020"
+    ],
+    "result": "corroborated",
+    "note": null
+  },
+  {
+    "entityId": "guthi-bill-movement-2019",
+    "claim": "Bill withdrawn 18 June 2019",
+    "sources": [
+      "src-lang-037"
+    ],
+    "result": "conflicting",
+    "note": "Cultural Survival (seen in search) gives 26 June"
+  },
+  {
+    "entityId": "jyapu-identity-movement",
+    "claim": "National Jyapu Day held with Yomari Punhi, 19th edition 2022",
+    "sources": [
+      "src-lang-046"
+    ],
+    "result": "single-source",
+    "note": null
+  },
+  {
+    "entityId": "jyapu-identity-movement",
+    "claim": "Jyapu Samaj has over 40,000 members (2017)",
+    "sources": [
+      "src-lang-010"
+    ],
+    "result": "single-source",
+    "note": null
+  }
+]

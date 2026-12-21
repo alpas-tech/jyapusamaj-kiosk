@@ -1,0 +1,18 @@
+{
+ "id": "topic-pimbahal-pokhari",
+ "hash": "19b599ce5c31",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7048,
+ "text": "Pimbahal Pokhari. A large historic pond in western Patan, overlooked by a three-roofed pagoda temple to the goddess Chandeshwari and an ancient white stupa. Legend says the Lakhe demons dug it at the command of a tantric master, Gaya Bajya. It is a living example of how ponds, shrines, stupas and rest platforms come together in a Newar neighbourhood.",
+ "seconds": 23.275,
+ "charsPerSec": 15.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

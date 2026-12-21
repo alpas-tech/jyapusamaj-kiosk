@@ -1,0 +1,18 @@
+{
+ "id": "story-kumha-pyakhan-4",
+ "hash": "603d36696cc5",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7619,
+ "text": "The last Kumha began in 1990. When no new boy came forward, the dance stopped in the late 1990s. Today his costume can be seen at a museum in Asan.",
+ "seconds": 12.75,
+ "charsPerSec": 11.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

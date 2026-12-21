@@ -1,0 +1,128 @@
+{
+  "id": "gwaramari",
+  "category": "food",
+  "subcategory": "breakfast bread",
+  "title": {
+    "en": "Gwaramari",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Gwamari"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "gwara",
+      "meaning": "round"
+    },
+    {
+      "term": null,
+      "romanized": "mari",
+      "meaning": "bread"
+    }
+  ],
+  "summary": "Gwaramari (\"round bread\") is a small, puffy, deep-fried dough ball, crisp outside and soft inside. It is a morning food of Patan and Kathmandu, eaten hot with milk tea, and sold out early.",
+  "description": "Gwaramari is made from a seasoned flour batter or dough that is deep-fried in small portions until the outside is crisp and golden and the inside stays soft. It is eaten hot, usually with milk tea, as a simple breakfast. The Kathmandu Post describes it as a doughnut-like fried morsel sold by some Patan shops in the morning, available only to those who come early.",
+  "history": null,
+  "culturalSignificance": "A traditional Newar breakfast snack of the Kathmandu Valley.",
+  "religiousSignificance": null,
+  "socialSignificance": "Bought from neighbourhood shops early in the morning and eaten with tea.",
+  "traditions": [
+    "Eaten for breakfast with milk tea"
+  ],
+  "geography": [
+    "Patan",
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Sold fresh early in the morning"
+  ],
+  "process": [
+    {
+      "step": "Mix",
+      "detail": "Flour is mixed with water, a raising agent and spices such as cumin."
+    },
+    {
+      "step": "Portion",
+      "detail": "The dough is divided into small portions."
+    },
+    {
+      "step": "Deep-fry",
+      "detail": "The portions are deep-fried until crisp and golden outside and soft inside."
+    },
+    {
+      "step": "Serve hot",
+      "detail": "Gwaramari is eaten hot, usually with milk tea."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Gwaramari means \"round bread\".",
+    "In Patan it is sold early in the morning and often runs out."
+  ],
+  "audiences": {
+    "child": "Gwaramari is a little round fried bread, crunchy outside and soft inside. People in Patan eat it hot with tea in the morning.",
+    "tourist": "Go early: Patan shops sell fresh gwaramari in the morning, often with milk tea.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "lalitpur-city",
+      "relation": "morning food of"
+    },
+    {
+      "id": "lakhamari",
+      "relation": "another Newar mari (bread)"
+    }
+  ],
+  "sources": [
+    "src-food-020",
+    "src-food-027",
+    "src-food-001"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#D9A441",
+      "#A0662B",
+      "#F5DEB3",
+      "#6B4226"
+    ],
+    "features": [
+      "small round puffy fried dough balls",
+      "crisp golden-brown surface",
+      "served with a cup of milk tea"
+    ],
+    "caption": "Gwaramari with milk tea (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What does \"gwaramari\" mean?",
+      "options": [
+        "Round bread",
+        "Hot soup",
+        "Black meat"
+      ],
+      "answer": 0,
+      "explain": "Gwara means round and mari means bread."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

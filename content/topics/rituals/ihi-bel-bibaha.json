@@ -1,0 +1,224 @@
+{
+  "id": "ihi-bel-bibaha",
+  "category": "rituals",
+  "subcategory": "life-cycle ceremony (girls)",
+  "title": {
+    "en": "Ihi (Bel Bibaha)",
+    "ne": null,
+    "new": "ईही"
+  },
+  "altNames": [
+    "Ehee",
+    "Bel Bibaha",
+    "Bel Vivaha",
+    "Bael marriage",
+    "Ihipa (for later human marriage, distinct)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "ईही",
+      "romanized": "Ihi",
+      "meaning": "symbolic marriage of a young girl"
+    },
+    {
+      "term": null,
+      "romanized": "ihi parsi",
+      "meaning": "sari given to the girl for Ihi (Jyapu usage)"
+    }
+  ],
+  "summary": "Ihi is a Newar ceremony in which young girls, usually aged five to nine, are symbolically married to a divine groom represented by a bel (wood apple) fruit. It makes the girl a full member of her family and caste.",
+  "description": "Ihi, called Bel Bibaha in Nepali, is a two-day rite for pre-pubescent Newar girls, often held for groups of girls together. In it, the father gives his daughter, seated on his lap, to a divine groom. Sources name the groom differently: Vishnu or Suvarna Kumar in Hindu practice, Sudhana Kumara in Buddhist practice, and Shiva in some accounts. The bel fruit (Aegle marmelos) represents or witnesses this divine marriage; accounts disagree on whether the fruit is the groom itself or a witness. The rite is led by a Brahman or Buddhist Vajracharya priest and includes seven symbolic steps. Because the girl is understood to be married to an immortal god, a popular explanation says a Newar woman is never truly a widow. A light-hearted Patan saying holds that the size of bel chosen predicts the size of the future husband. Ihi is still widely performed, including mass ceremonies in Bhaktapur and Kathmandu and diaspora ceremonies abroad.",
+  "history": null,
+  "culturalSignificance": "A defining Newar rite that has no exact equivalent in other Nepali communities; it is one of three “marriages” in a traditional Newar girl’s life: Ihi, Bahra and the human wedding.",
+  "religiousSignificance": "A symbolic marriage to a deity (Vishnu or Suvarna Kumar for Hindus; Buddhist practice identifies the bel with Bodhi Chitta). Officiated by Brahman or Vajracharya priests.",
+  "socialSignificance": "Grants the girl full membership of her father’s lineage and caste; traditionally a girl may only marry after Ihi. Newly initiated girls are introduced at lineage-deity worship (Digu Puja).",
+  "traditions": [
+    "Group ceremonies for several girls",
+    "Father gives daughter to the divine groom",
+    "Seven symbolic steps",
+    "Belief that the girl will never be a widow"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Kathmandu",
+    "Lalitpur",
+    "Newar diaspora (e.g. Australia)"
+  ],
+  "period": "Recorded in early 20th-century photographs; still performed today.",
+  "communities": [
+    "Newar Hindu and Buddhist families",
+    "Jyapu (Maharjan) families"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Jyapu families (Kathmandu Valley)",
+      "note": "Shrestha (2026) records that Jyapu girls fast, receive an ihi parsi sari and perform a thread-making rite (ka wayekegu)."
+    },
+    {
+      "place": "Hindu vs Buddhist households",
+      "note": "Hinduism Today names the divine groom as Vishnu or Suvarna Kumar in Hindu practice and Sudhana Kumara in Buddhist practice; SBS reports the bel is linked to Bodhi Chitta."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Mass Bel Bibaha ceremonies are regularly photographed in Bhaktapur."
+    }
+  ],
+  "practices": [
+    "Fasting by the girls",
+    "Father seats daughter on his lap for the giving",
+    "Offering of bel fruit",
+    "Seven steps",
+    "Group feasting"
+  ],
+  "process": [
+    {
+      "step": "Preparation",
+      "detail": "Girls aged about five to nine are prepared; in Jyapu families they fast and receive a special sari."
+    },
+    {
+      "step": "First day",
+      "detail": "The priest begins the rites, which run over two days."
+    },
+    {
+      "step": "The giving",
+      "detail": "Each father holds his daughter on his lap and gives her to the divine groom represented by the bel fruit."
+    },
+    {
+      "step": "Seven steps",
+      "detail": "The girl takes seven symbolic steps."
+    },
+    {
+      "step": "Completion",
+      "detail": "The rite ends with blessings and a family feast; the girl is now a full member of her caste."
+    }
+  ],
+  "symbolism": [
+    "Bel fruit as a symbol of Vishnu (or of Bodhi Chitta in Buddhist interpretation)",
+    "Marriage to an immortal god protecting against widowhood"
+  ],
+  "events": [],
+  "facts": [
+    "Ihi is often performed for many girls together in a single ceremony.",
+    "A Patan grandmother told Hinduism Today she chose a medium-sized bel so her granddaughters’ husbands would be just right.",
+    "Ihi has also been performed by Newar families in Australia."
+  ],
+  "audiences": {
+    "child": "In the Ihi ceremony, young Newar girls have a pretend wedding to a god, using a round bel fruit as a symbol. It is a big, happy day with new clothes and family.",
+    "tourist": "Mass Ihi ceremonies are held for groups of girls at temples and squares, for example in Bhaktapur. Watch respectfully from the side and ask before photographing children.",
+    "advanced": "Accounts conflict about the groom (Vishnu, Suvarna Kumar, Shiva or, for Buddhists, Sudhana Kumara) and whether the bel is groom or witness. The widowhood explanation is a popular interpretation; scholars such as Allen treat Ihi as a group marriage of pre-pubertal girls to a non-mortal spouse."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "bahra-chuyegu",
+      "relation": "followed by"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "precedes the human wedding"
+    },
+    {
+      "id": "ihi-attire",
+      "relation": "worn at"
+    },
+    {
+      "id": "digu-dyah",
+      "relation": "girls introduced to lineage deity after"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "may be officiated by"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "performed in both Hindu and Buddhist forms"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "practised by"
+    }
+  ],
+  "sources": [
+    "src-rit-001",
+    "src-rit-003",
+    "src-rit-036",
+    "src-rit-040",
+    "src-rit-041",
+    "src-rit-035"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#C8102E",
+      "#D4AF37",
+      "#7A9A3B",
+      "#F5E6C8"
+    ],
+    "features": [
+      "young girls in red saris and ornaments",
+      "round green-yellow bel (wood apple) fruit",
+      "father seating daughter on his lap",
+      "priest with ritual vessels"
+    ],
+    "caption": "Artistic reconstruction of an Ihi (Bel Bibaha) ceremony"
+  },
+  "story": {
+    "title": "The bel fruit wedding",
+    "scenes": [
+      {
+        "heading": "A girl’s first marriage",
+        "narration": "Newar girls traditionally have three marriages. The first is Ihi, held when a girl is about five, seven or nine years old.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "A divine groom",
+        "narration": "In Ihi the girl is married to a god. A round bel fruit, also called wood apple, stands for the divine groom or witnesses the marriage.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "The father’s gift",
+        "narration": "Over two days the priest leads the rites. Each father holds his daughter on his lap and gives her to the god, and the girl takes seven symbolic steps.",
+        "visual": "fire-ritual"
+      },
+      {
+        "heading": "Never a widow",
+        "narration": "Because her first husband is an immortal god, many people say a Newar woman is never truly a widow. After Ihi she is a full member of her family and caste.",
+        "visual": "storyteller"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which fruit is used in the Ihi ceremony?",
+      "options": [
+        "Mango",
+        "Bel (wood apple)",
+        "Banana",
+        "Pomegranate"
+      ],
+      "answer": 1,
+      "explain": "Ihi is also called Bel Bibaha, marriage with the bel fruit."
+    },
+    {
+      "q": "About how old are girls at Ihi?",
+      "options": [
+        "1 to 2",
+        "5 to 9",
+        "15 to 18",
+        "Over 20"
+      ],
+      "answer": 1,
+      "explain": "Ihi is usually held at ages five, seven or nine."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

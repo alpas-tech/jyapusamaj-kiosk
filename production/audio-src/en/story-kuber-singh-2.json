@@ -1,0 +1,18 @@
+{
+ "id": "story-kuber-singh-2",
+ "hash": "2b62f3ec4dc8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7564,
+ "text": "In his father's workshop he learned repoussé: hammering sheets of copper and silver from the front and back until gods and Buddhas rose out of the metal.",
+ "seconds": 9.225,
+ "charsPerSec": 16.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

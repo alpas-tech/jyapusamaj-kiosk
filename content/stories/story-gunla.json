@@ -1,0 +1,51 @@
+{
+  "id": "story-gunla",
+  "entityId": "gunla",
+  "title": "A month of merit",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#5d4037",
+    "#ffd54f",
+    "#e0e0e0",
+    "#1b5e20"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The rains retreat",
+      "narration": "In the Buddha's time, monks stayed in one place during the rains. Newar Buddhists continue this season as Gunla, the tenth month of their calendar.",
+      "spoken": "In the Buddha's time, monks stayed in one place during the rains. Newar Buddhists continue this season as Gunla, the tenth month of their calendar.",
+      "visual": "storyteller",
+      "audioId": "story-gunla-1",
+      "hash": "8dae0eea4cb6"
+    },
+    {
+      "n": 2,
+      "heading": "Music before dawn",
+      "narration": "Every morning neighbourhood bands play Gunla Bajan as they walk to Swayambhu. Tradition says the music lifted people's spirits during the heavy rains.",
+      "spoken": "Every morning neighbourhood bands play Gunla Bajan as they walk to Swayambhu. Tradition says the music lifted people's spirits during the heavy rains.",
+      "visual": "musicians",
+      "audioId": "story-gunla-2",
+      "hash": "f1dc2ee2aa87"
+    },
+    {
+      "n": 3,
+      "heading": "Little clay stupas",
+      "narration": "Devotees press black clay into moulds to make small stupas, and monasteries display great Buddha images and paintings in their courtyards.",
+      "spoken": "Devotees press black clay into moulds to make small stupas, and monasteries display great Buddha images and paintings in their courtyards.",
+      "visual": "stupa",
+      "audioId": "story-gunla-3",
+      "hash": "4df9cb289ca9"
+    },
+    {
+      "n": 4,
+      "heading": "Patan's own rites",
+      "narration": "In Patan, walkers circle the four ancient stupas before dawn in Bwo-gi, and later the whole city joins Mataya, the procession of lights.",
+      "spoken": "In Patan, walkers circle the four ancient stupas before dawn in Bwo-gi, and later the whole city joins Mataya, the procession of lights.",
+      "visual": "procession",
+      "audioId": "story-gunla-4",
+      "hash": "22ac661732b3"
+    }
+  ]
+}

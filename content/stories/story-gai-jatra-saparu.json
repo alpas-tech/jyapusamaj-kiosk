@@ -1,0 +1,51 @@
+{
+  "id": "story-gai-jatra-saparu",
+  "entityId": "gai-jatra-saparu",
+  "title": "Walking with the cows",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#c0392b",
+    "#f1c40f",
+    "#ecf0f1",
+    "#27ae60"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A year of loss",
+      "narration": "When someone in a Newar family dies, the family prepares for Sa Paru, held on the day after the full moon of Gunla.",
+      "spoken": "When someone in a Newar family dies, the family prepares for Sa Paru, held on the day after the full moon of Gunla.",
+      "visual": "calendar",
+      "audioId": "story-gai-jatra-saparu-1",
+      "hash": "d62e323d3ea0"
+    },
+    {
+      "n": 2,
+      "heading": "The cow leads the way",
+      "narration": "A child dresses as a cow, or the family builds a tall bamboo cow. People believe the dead will hold the cow's tail to cross the river of the underworld.",
+      "spoken": "A child dresses as a cow, or the family builds a tall bamboo cow. People believe the dead will hold the cow's tail to cross the river of the underworld.",
+      "visual": "garment-male",
+      "audioId": "story-gai-jatra-saparu-2",
+      "hash": "c8042753f6c3"
+    },
+    {
+      "n": 3,
+      "heading": "A grieving queen",
+      "narration": "A popular story says King Pratap Malla sent such processions past his palace so his grieving queen could see that others had lost loved ones too. Historians say the festival is older than his reign.",
+      "spoken": "A popular story says King Pratap Malla sent such processions past his palace so his grieving queen could see that others had lost loved ones too. Historians say the festival is older than his reign.",
+      "visual": "palace",
+      "audioId": "story-gai-jatra-saparu-3",
+      "hash": "9f3944574daa"
+    },
+    {
+      "n": 4,
+      "heading": "Laughter in the streets",
+      "narration": "Musicians and stick dancers join in, and in the evening comedians make fun of leaders and society. In Patan the procession is quieter, and the next day belongs to Mataya.",
+      "spoken": "Musicians and stick dancers join in, and in the evening comedians make fun of leaders and society. In Patan the procession is quieter, and the next day belongs to Mataya.",
+      "visual": "dancers",
+      "audioId": "story-gai-jatra-saparu-4",
+      "hash": "6950a938422e"
+    }
+  ]
+}

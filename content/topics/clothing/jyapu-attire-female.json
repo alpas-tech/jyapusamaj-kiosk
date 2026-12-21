@@ -1,0 +1,218 @@
+{
+  "id": "jyapu-attire-female",
+  "category": "clothing",
+  "subcategory": "women's ensemble",
+  "title": {
+    "en": "Jyapu and Newa women's traditional attire",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Haku patasi ensemble",
+    "Newa women's dress"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "मिसालं",
+      "romanized": "misālan",
+      "meaning": "blouse fastened with cloth ties, worn with the patasi"
+    },
+    {
+      "term": "गा",
+      "romanized": "gā",
+      "meaning": "shawl wrapped around the upper body"
+    },
+    {
+      "term": null,
+      "romanized": "jani / patuka",
+      "meaning": "long white cloth tied around the waist like a belt"
+    },
+    {
+      "term": null,
+      "romanized": "sachika",
+      "meaning": "three-part red thread braided into the hair"
+    },
+    {
+      "term": null,
+      "romanized": "chakti laakan",
+      "meaning": "red velvet slippers"
+    },
+    {
+      "term": null,
+      "romanized": "bhamcha laakan",
+      "meaning": "more decorated slippers worn by brides"
+    }
+  ],
+  "summary": "The full traditional outfit of Jyapu and other Newa women layers a black-and-red haku patasi, a white waist cloth, a tie-fastened blouse, a diagonal shawl, a red hair thread, red slippers and silver and coral jewellery.",
+  "description": "Around the haku patasi, the black sari with a red border, Newa women traditionally wear several other pieces. A white cloth called jani or patuka is wound around the waist like a belt to hold the sari in place. The blouse, called bhoto in Nepali and misālan (misha lan) in Nepal Bhasa, has full sleeves and two overlapping front flaps tied at four points; it is usually plain or dotted black cotton. A shawl, the gā, is wrapped diagonally across the chest with one arm, usually the right, left outside. A three-part red thread, the sachika, is braided into the hair to make it look longer, and the outfit is finished with locally made red slippers. Depending on the occasion, women add jewellery such as a red coral necklace (bhimpumaa), chunky silver anklets (kalli), gold head ornaments and the tayo pendant. The order of steps below is a natural layering of these documented pieces; the sources list the components rather than a fixed dressing ritual.",
+  "history": "Wikipedia's survey of Newar clothing describes the hāku patāsi with gā and misālan as the everyday wear of farmer women, and today as the most popular festive dress.",
+  "culturalSignificance": "The complete ensemble is worn to represent Newa culture at festivals such as the Nepal Sambat new year and Mha Puja.",
+  "religiousSignificance": null,
+  "socialSignificance": "Pieces of the outfit carry social meaning: decorated bhamcha slippers mark a bride, and some ornaments are tied to life stages such as Ihi or the Janku old-age rite.",
+  "traditions": [
+    "Nepal Sambat New Year parade",
+    "Mha Puja",
+    "Wedding processions",
+    "Village festivals of Lalitpur such as Mataya in Thecho"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Thecho"
+  ],
+  "period": "Traditional; now mainly festive wear",
+  "communities": [
+    "Jyapu (Maharjan) community",
+    "Newa women"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Thecho, Lalitpur",
+      "note": "Women in the Mataya procession combine haku patasi with guniyo cholo, silver chains and pauju anklets (Kathmandu Post, 2025)."
+    }
+  ],
+  "practices": [
+    "Blouse tied at four front corners",
+    "Shawl worn diagonally with the right arm free",
+    "Red thread braided into the hair",
+    "Jewellery chosen according to the occasion"
+  ],
+  "process": [
+    {
+      "step": "Blouse",
+      "detail": "Put on the misālan (bhoto): a full-sleeved black cotton blouse whose two overlapping front flaps are tied at four corners."
+    },
+    {
+      "step": "Haku patasi",
+      "detail": "Wrap the black, red-bordered patasi around the lower body without a petticoat, making pleats in front and back, so that it ends just past the knee."
+    },
+    {
+      "step": "Waist cloth",
+      "detail": "Wind the long white jani or patuka around the waist like a belt to hold the patasi in place."
+    },
+    {
+      "step": "Shawl",
+      "detail": "Drape the gā diagonally across the chest, leaving one arm, usually the right, outside."
+    },
+    {
+      "step": "Hair",
+      "detail": "Braid the hair with the sachika, a three-part red thread, from the middle of the braid to make it look longer."
+    },
+    {
+      "step": "Slippers and jewellery",
+      "detail": "Add red velvet chakti slippers and, depending on the occasion, a coral bhimpumaa necklace, silver kalli anklets and gold ornaments."
+    }
+  ],
+  "symbolism": [
+    "Identification with Newa culture and community"
+  ],
+  "events": [
+    "nepal-sambat-new-year",
+    "mha-puja",
+    "mataya",
+    "newar-wedding"
+  ],
+  "facts": [
+    "The blouse is called misālan or misha lan in Nepal Bhasa.",
+    "Because the patasi ends just past the knee, silver anklets are an essential part of the outfit.",
+    "Brides wear more decorated slippers called bhamcha laakan."
+  ],
+  "audiences": {
+    "child": "A Jyapu woman's festival outfit has many parts: a black sari with a red border, a white belt cloth, a tied blouse, a shawl, a red hair thread, red slippers and shiny silver anklets.",
+    "tourist": "The full outfit is easiest to see during the Nepal Sambat new year parade and Mha Puja in Tihar, and at festival processions in Lalitpur villages. Notice the shawl worn across the chest and the silver anklets.",
+    "advanced": "Terminology varies between sources (bhoto in Nepali, misālan in Nepal Bhasa; jani or patuka for the waist cloth). Sources describe the components but do not prescribe a fixed dressing order."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "haku-patasi",
+      "relation": "main garment"
+    },
+    {
+      "id": "ga-shawl",
+      "relation": "includes"
+    },
+    {
+      "id": "kalli-anklets",
+      "relation": "includes"
+    },
+    {
+      "id": "newar-jewellery",
+      "relation": "accessorised with"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "worn by"
+    },
+    {
+      "id": "jyapu-attire-male",
+      "relation": "counterpart of"
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "relation": "worn during"
+    },
+    {
+      "id": "mataya",
+      "relation": "worn during"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-002",
+    "src-cloth-003",
+    "src-cloth-018"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "garment-female",
+    "palette": [
+      "#1c1a1a",
+      "#b3202a",
+      "#f2efe6",
+      "#c4c4cc",
+      "#d9503c"
+    ],
+    "features": [
+      "Black tie-fastened blouse with full sleeves",
+      "Black patasi with red border to just past the knee",
+      "White waist cloth (jani)",
+      "Shawl (gā) draped diagonally, right arm free",
+      "Red hair thread (sachika) and silver anklets (kalli)"
+    ],
+    "caption": "The layered festival dress of a Jyapu woman. Artistic reconstruction based on documented components."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What holds the haku patasi in place at the waist?",
+      "options": [
+        "A leather belt",
+        "A white cloth called jani or patuka",
+        "A silver chain",
+        "Safety pins"
+      ],
+      "answer": 1,
+      "explain": "A long white cloth, the jani or patuka, is wrapped around the waist like a belt."
+    },
+    {
+      "q": "How is the gā shawl worn?",
+      "options": [
+        "Over the head",
+        "Diagonally across the chest",
+        "Around the waist",
+        "Folded on one shoulder only"
+      ],
+      "answer": 1,
+      "explain": "It is draped diagonally across the chest with one arm, usually the right, outside."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

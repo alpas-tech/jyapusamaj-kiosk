@@ -1,0 +1,182 @@
+{
+  "id": "kumari-legend",
+  "category": "folklore",
+  "subcategory": "legend",
+  "title": {
+    "en": "Legend of the Kumari, the living goddess",
+    "ne": "कुमारी",
+    "new": null
+  },
+  "altNames": [
+    "Kumari",
+    "Living goddess",
+    "Kumhaḥ"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "kumhaḥ",
+      "meaning": "Newar rendering of Kumari, \"young girl / unmarried girl\""
+    }
+  ],
+  "summary": "The most popular legend of the Kumari tells how the goddess Taleju played dice with a Malla king every night until she was seen, then commanded him to worship her in a young girl. Patan has its own Kumari, chosen from Bajracharya families.",
+  "description": "The Kumari tradition worships a young Newar girl as a living embodiment of the goddess. Its best-known origin legend is set in the Malla period. The goddess Taleju is said to have visited King Jaya Prakash Malla of Kathmandu every night to play a dice game called tripasa, on the condition that he tell no one. When someone from his household (in the most common telling, his daughter) followed him and saw the goddess, she vanished in anger. Later she appeared to the king in a dream and told him to seek a young girl in whom she would manifest. Other chronicles instead credit King Trailokya Malla (c. 1560–1590), and the custom itself is older: it is first recorded in a 1280 inscription, with oral traditions pointing to the Licchavi period. Kumaris are chosen from Newar Buddhist Bajracharya and Shakya families, must be in excellent health and free of scars, and serve until puberty. Patan has its own Kumari, chosen from the Bajracharya clan; in 2018 five-year-old Nihira Bajracharya was selected by a committee in Hakha Bahal and brought to Ratnakar Mahavihar. The legend explains how a Buddhist girl became the vessel of a Hindu royal goddess, a key example of Newar religious blending. Only openly public aspects of the tradition are described here.",
+  "history": "Earliest record in a 1280 inscription of King Ananta Malla's reign; formalised under Malla kings according to differing chronicles (Trailokya Malla or Jaya Prakash Malla).",
+  "culturalSignificance": "The Kumari is one of the most recognisable Newar institutions; Patan, Kathmandu and Bhaktapur each maintain Kumari traditions.",
+  "religiousSignificance": "The Kumari is worshipped as a manifestation of Taleju, a royal Hindu goddess, while being chosen from Buddhist Bajracharya or Shakya families.",
+  "socialSignificance": "Fewer families now put forward candidates in Patan; only two girls appeared for selection in 2014, partly because families feel the state gives little support.",
+  "traditions": [],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Kathmandu",
+    "Kathmandu Valley"
+  ],
+  "period": "Recorded from 1280; legend set in the Malla period",
+  "communities": [
+    "Bajracharya",
+    "Shakya",
+    "Newar people"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur (Patan)",
+      "note": "Patan's Kumari is chosen from the Bajracharya clan; one report says a selection committee meets at Hakha Bahal."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "The dice legend is set at the court of Kathmandu, where Taleju is said to have asked for a young Shakya girl."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [
+    "The dice game as a secret bond between king and goddess",
+    "The girl as a pure vessel of the goddess"
+  ],
+  "events": [
+    "Kumari Jatra"
+  ],
+  "facts": [
+    "In the popular legend, Taleju played dice with King Jaya Prakash Malla.",
+    "The Kumari tradition is first recorded in a 1280 inscription.",
+    "Patan's Kumari is chosen from Bajracharya families.",
+    "Nihira Bajracharya was selected as Patan's Kumari in 2018 at the age of five."
+  ],
+  "audiences": {
+    "child": "A story says a goddess played dice with a king every night. When she was seen, she told the king to honour her in a little girl instead. That girl is the Kumari!",
+    "tourist": "Patan has its own Kumari, separate from the better-known Kumari of Kathmandu. Kumaris appear in public at certain festivals; please treat them with the respect due to a revered figure.",
+    "advanced": "The variant attributions (Jaya Prakash Malla vs Trailokya Malla) and the 1280 inscription suggest a Malla-era royal formalisation of an older cult of virgin worship. Restricted ritual details are deliberately omitted."
+  },
+  "timeline": [
+    {
+      "date": "1280 CE",
+      "sortYear": 1280,
+      "label": "Earliest recorded reference to Kumari worship (inscription of Ananta Malla's reign)",
+      "sources": [
+        "src-lang-016"
+      ]
+    },
+    {
+      "date": "2018",
+      "sortYear": 2018,
+      "label": "Nihira Bajracharya selected as Kumari of Patan",
+      "sources": [
+        "src-lang-038",
+        "src-lang-039"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "kumari-of-patan",
+      "relation": "legend of"
+    },
+    {
+      "id": "kumari-jatra",
+      "relation": "festival of"
+    },
+    {
+      "id": "kumari-attire",
+      "relation": "dress of"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "example of"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "Patan Kumari chosen from"
+    },
+    {
+      "id": "malla-period",
+      "relation": "set in"
+    }
+  ],
+  "sources": [
+    "src-lang-016",
+    "src-lang-038",
+    "src-lang-039"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "storyteller",
+    "palette": [
+      "#b30000",
+      "#ffcc00",
+      "#000000",
+      "#f5f5dc"
+    ],
+    "features": [
+      "king and goddess at a dice board",
+      "young girl in red with a painted third eye",
+      "palace courtyard at night"
+    ],
+    "caption": "Artistic reconstruction of the Kumari legend."
+  },
+  "story": {
+    "title": "The goddess and the game of dice",
+    "scenes": [
+      {
+        "heading": "A secret game",
+        "narration": "The legend says that the goddess Taleju came to a Malla king every night to play a dice game called tripasa. Her one condition was that he tell no one.",
+        "visual": "palace"
+      },
+      {
+        "heading": "Seen!",
+        "narration": "One night someone from the king's household followed him and saw the goddess. Angry that the secret was broken, she vanished.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A dream",
+        "narration": "Later the goddess came to the king in a dream. She told him to look for a young girl, in whom she would dwell, and to worship her.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "Living goddesses today",
+        "narration": "Since then, young girls from Newar Bajracharya and Shakya families have been chosen as Kumari. Patan has its own Kumari, chosen from Bajracharya families.",
+        "visual": "deity-shrine"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "In the popular legend, what game did Taleju play with the king?",
+      "options": [
+        "Dice (tripasa)",
+        "Chess",
+        "Cards",
+        "Kite fighting"
+      ],
+      "answer": 0,
+      "explain": "She played the dice game tripasa with him each night."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

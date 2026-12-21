@@ -1,0 +1,138 @@
+{
+  "id": "janku-attire",
+  "category": "clothing",
+  "subcategory": "ritual attire",
+  "title": {
+    "en": "Janku attire (dress for rice-feeding and old-age rites)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Janko dress",
+    "Bura janko attire"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "tuki",
+      "meaning": "ear studs worn by women after the Janku old-age procession"
+    }
+  ],
+  "summary": "Janku names both a baby's first rice feeding and the old-age rites from 77 years, 7 months and 7 days. Babies receive new clothes and a gold cloth or brocade cap; elders are honoured, and widows regain red clothing and gold.",
+  "description": "The Newa word janku (janko) is used for two rites, and each has its own dress. At a baby's first rice feeding the child is dressed in new clothes, often with a gold cloth cap or a brocade vest and cap, heavy silver anklets and bracelets and gold earrings; poorer families may give new clothes and silver anklets only. The old-age Janku begins at 77 years, 7 months and 7 days, and is repeated at later milestones, with the elder carried through town on a decorated chariot pulled by grandchildren. Hinduism Today reports that at the old-age rite widows regain the right to wear gold ornaments, red clothing and red tika that they had set aside after their husbands' deaths. The tayo necklace is worn at this rite, by women only, and women may begin to wear tuki ear studs only after their Janku procession.",
+  "history": null,
+  "culturalSignificance": "Long life was once rare, so the rite and its dress celebrate the elder for the whole family and community, and restore ornaments and colours to widows.",
+  "religiousSignificance": null,
+  "socialSignificance": "New clothes, coral and ornaments are gifts from the family that honour the elder's long life.",
+  "traditions": [
+    "First rice feeding (janku of a baby)",
+    "Bhimratharohan at 77 years, 7 months, 7 days",
+    "Later chariot rites at 82, 88, 99 and 105 years"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newa people"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Second Janku date",
+      "note": "Nepali Times gives 82 years, 4 months, 4 days; other sources give 83 years, 4 months, 4 days."
+    }
+  ],
+  "practices": [
+    "Baby dressed in new clothes with a gold or brocade cap",
+    "Widows resume red clothing and gold at the old-age rite",
+    "Tuki ear studs worn after the rite"
+  ],
+  "process": null,
+  "symbolism": [
+    "Return of auspicious colour to widows",
+    "Honour for long life"
+  ],
+  "events": [
+    "janku-ceremony"
+  ],
+  "facts": [
+    "The first old-age Janku is held at 77 years, 7 months and 7 days.",
+    "Babies may wear a gold cloth cap at their first rice feeding.",
+    "Women traditionally start wearing tuki ear studs only after their Janku procession."
+  ],
+  "audiences": {
+    "child": "Janku is a party for a baby's first rice and also for very old grandparents. Babies get new clothes and a shiny cap, and grandparents ride in a decorated chariot.",
+    "tourist": "Old-age Janku processions with decorated chariots pulled by grandchildren pass through Kathmandu Valley towns; dates depend on each family's birth records.",
+    "advanced": "Wikipedia uses janku for the baby's rice feeding, while news sources mostly use janku/janko for the old-age rites; dress details for elders are thinly documented beyond the restoration of red and gold for widows."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "janku-ceremony",
+      "relation": "worn at"
+    },
+    {
+      "id": "tayo-necklace",
+      "relation": "worn by women at"
+    },
+    {
+      "id": "newar-jewellery",
+      "relation": "tuki worn after"
+    },
+    {
+      "id": "kalli-anklets",
+      "relation": "silver anklets given at rice feeding"
+    },
+    {
+      "id": "macha-janko",
+      "relation": "baby rice feeding"
+    }
+  ],
+  "sources": [
+    "src-cloth-001",
+    "src-cloth-004",
+    "src-cloth-006",
+    "src-cloth-007",
+    "src-cloth-010",
+    "src-cloth-011"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "garment-male",
+    "palette": [
+      "#d4a537",
+      "#b3202a",
+      "#f2efe6",
+      "#c4c4cc"
+    ],
+    "features": [
+      "Brocade vest and gold cloth cap for a baby",
+      "Red clothing restored to elder women",
+      "Gold tuki ear studs",
+      "Tayo necklace for elder women"
+    ],
+    "caption": "Dress for the Janku rites. Artistic reconstruction."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "At what age is the first old-age Janku held?",
+      "options": [
+        "50 years",
+        "77 years, 7 months, 7 days",
+        "60 years exactly",
+        "100 years"
+      ],
+      "answer": 1,
+      "explain": "The first old-age rite falls at 77 years, 7 months and 7 days."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

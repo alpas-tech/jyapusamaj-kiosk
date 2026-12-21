@@ -1,0 +1,245 @@
+{
+  "id": "janku-ceremony",
+  "category": "rituals",
+  "subcategory": "life-cycle ceremony (old age)",
+  "title": {
+    "en": "Janku (Old-Age Ceremonies)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Janko",
+    "Jyatha Janko",
+    "Bura Janko",
+    "Buda Pasni",
+    "Bhimaratha",
+    "Bhim Ratharohan",
+    "Ratharohana"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "jyatha janko",
+      "meaning": "old-age celebration"
+    },
+    {
+      "term": null,
+      "romanized": "ratharohana",
+      "meaning": "mounting the chariot"
+    },
+    {
+      "term": null,
+      "romanized": "gubaju",
+      "meaning": "Vajracharya ritual master who sets the date and leads the rites"
+    },
+    {
+      "term": null,
+      "romanized": "thakali",
+      "meaning": "eldest; title for the honoured elder"
+    }
+  ],
+  "summary": "Janku is a series of Newar old-age ceremonies. The first, Bhimaratha, is held when an elder reaches 77 years, 7 months and 7 days; the elder rides a decorated chariot pulled or carried by the family and is honoured as divine.",
+  "description": "Janku (also janko or bura janko) celebrates long life. It is not compulsory but highly prized and can be as elaborate as a wedding. According to Newar texts cited by Hinduism Today and the Rubin Museum, up to five ceremonies may be held at set ages: Bhimaratha at 77 years, 7 months and 7 days; Chandraratha when the elder has lived a thousand months and “seen a thousand moons” (about 81 to 84 years); Devaratha at 88 years, 8 months and 8 days; Divyaratha at 99 years, 9 months and 9 days; and Mahadivyaratha at 110 years, 10 months and 10 days (some sources give 105 years). A couple celebrates together, timed by the husband’s age. The rites propitiate the planetary deities and remove negative influences. The Rubin Museum describes a four-day sequence led by the ritual master (gubaju) with Chitrakar painters and Kumale potters preparing painted pots, a clay stupa and a janko paubha painting. On the main day the elder mounts a wooden chariot, painted with protective eyes, and is pulled or carried through town by grandchildren in a procession resembling a deity’s festival. Afterwards the elder blesses relatives and receives gifts.",
+  "history": null,
+  "culturalSignificance": "Honours elders and raises a family’s prestige; the public chariot procession is one of the most visible Newar household rituals.",
+  "religiousSignificance": "Propitiates the nine planets and longevity deities; Buddhist versions include a Vajradhatu mandala, a homa fire offering and a janko paubha with Ushnishavijaya at the centre. At bura janko a widow may again wear red and gold.",
+  "socialSignificance": "Sponsored by the sons; grandchildren carry or pull the chariot and the extended family receives the elder’s blessing. Nepali Times reports the ceremonies are becoming rarer.",
+  "traditions": [
+    "Ceremonies at symbolic ages",
+    "Chariot procession",
+    "Blessing of relatives",
+    "Gifts to the elder"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kathmandu",
+    "Lalitpur",
+    "Bhaktapur",
+    "Newar diaspora"
+  ],
+  "period": null,
+  "communities": [
+    "Newar families",
+    "Chitrakar painters",
+    "Kumale potters",
+    "Vajracharya ritual masters"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources on the second Janku",
+      "note": "Nepali Times gives 82 years 4 months 4 days; another account gives 83 years 4 months 4 days; the Rubin Museum describes it as 1,000 months."
+    },
+    {
+      "place": "Sources on the fifth Janku",
+      "note": "Given as 110 years 10 months 10 days (Rubin, Hinduism Today) or 105 years 8 months 8 days (Nepali Times)."
+    },
+    {
+      "place": "Third and fourth Janku",
+      "note": "At the 88-year rite the elder enters the house through an upper window; at 99 the elder is symbolically reborn from a large clay pot (Hinduism Today)."
+    }
+  ],
+  "practices": [
+    "Purifying ritual items",
+    "Installing decorations and painted pots",
+    "Homa fire offering",
+    "Chariot ride",
+    "Blessing and gift-giving"
+  ],
+  "process": [
+    {
+      "step": "Day 1: preparation",
+      "detail": "Ritual items are gathered and purified with the gubaju."
+    },
+    {
+      "step": "Day 2: installation",
+      "detail": "The gubaju and Chitrakar artists install ritual items and decorations."
+    },
+    {
+      "step": "Day 3: main ceremony",
+      "detail": "Rites including a homa are performed and the elder mounts the decorated chariot, pulled or carried by family through town; in the evening the elder blesses relatives and receives gifts."
+    },
+    {
+      "step": "Day 4: closing",
+      "detail": "Ritual items are removed and distributed to relatives."
+    }
+  ],
+  "symbolism": [
+    "Chariot linking the elder with a deity",
+    "Thousand moons as the measure of a long life",
+    "Eyes on the chariot wheels for protection"
+  ],
+  "events": [],
+  "facts": [
+    "The first Janku falls at 77 years, 7 months and 7 days.",
+    "A married couple celebrates Janku together, timed by the husband’s age.",
+    "At 99 the elder may be symbolically reborn by emerging from a large clay pot."
+  ],
+  "audiences": {
+    "child": "When a Newar grandparent turns 77 years, 7 months and 7 days old, the family throws a huge celebration. Grandchildren pull the grandparent through town on a decorated chariot like a god!",
+    "tourist": "Janku chariot processions pass through the old streets of Patan, Kathmandu and Bhaktapur on auspicious days, with music and family members in their best clothes.",
+    "advanced": "Ages for later ceremonies differ across handbooks and accounts. The Rubin Museum documents the Buddhist iconographic programme (Ushnishavijaya, Vajradhatu and graha mandalas)."
+  },
+  "timeline": [
+    {
+      "date": "2021 CE",
+      "sortYear": 2021,
+      "label": "Bhimaratha of Sunil Chitrakar’s parents documented by the Rubin Museum",
+      "sources": [
+        "src-rit-004"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "janku-attire",
+      "relation": "worn at"
+    },
+    {
+      "id": "macha-janko",
+      "relation": "shares the name janko"
+    },
+    {
+      "id": "paubha-painting",
+      "relation": "janko paubha painted for"
+    },
+    {
+      "id": "newar-pottery",
+      "relation": "painted pots made for"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "led by"
+    },
+    {
+      "id": "newar-music-tradition",
+      "relation": "kabaja musicians with ka trumpets accompany"
+    }
+  ],
+  "sources": [
+    "src-rit-001",
+    "src-rit-004",
+    "src-rit-039",
+    "src-rit-050",
+    "src-rit-048"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "chariot",
+    "palette": [
+      "#E87722",
+      "#C8102E",
+      "#D4AF37",
+      "#2E5E4E"
+    ],
+    "features": [
+      "small four-wheeled wooden chariot",
+      "protective eyes painted on the wheels",
+      "elderly couple seated in the chariot",
+      "orange flower garlands",
+      "grandchildren pulling"
+    ],
+    "caption": "Artistic reconstruction of a Bhimaratha Janku chariot procession"
+  },
+  "story": {
+    "title": "A chariot for grandmother",
+    "scenes": [
+      {
+        "heading": "A special birthday",
+        "narration": "When a Newar elder reaches 77 years, 7 months and 7 days, the family prepares the first Janku, called Bhimaratha.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "Artists at work",
+        "narration": "A ritual master, Chitrakar painters and potters prepare painted pots, a little clay stupa and a special painting for the ceremony.",
+        "visual": "painting"
+      },
+      {
+        "heading": "Mounting the chariot",
+        "narration": "On the main day the elder climbs into a decorated wooden chariot with protective eyes on its wheels.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "Through the streets",
+        "narration": "Grandchildren pull or carry the chariot through town, with music and a sweeper clearing the path, just like a festival for a god.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Blessings for all",
+        "narration": "In the evening the elder blesses the whole family and receives gifts. More Janku may follow at older ages.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "At what age is the first Janku held?",
+      "options": [
+        "50 years",
+        "77 years, 7 months, 7 days",
+        "60 years",
+        "100 years"
+      ],
+      "answer": 1,
+      "explain": "Bhimaratha is held at 77 years, 7 months and 7 days."
+    },
+    {
+      "q": "Who often pulls the Janku chariot?",
+      "options": [
+        "Grandchildren",
+        "Soldiers",
+        "Monks",
+        "Tourists"
+      ],
+      "answer": 0,
+      "explain": "Grandchildren pull or carry the chariot."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

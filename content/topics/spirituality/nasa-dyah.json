@@ -1,0 +1,187 @@
+{
+  "id": "nasa-dyah",
+  "category": "spirituality",
+  "subcategory": "deity (music and dance)",
+  "title": {
+    "en": "Nasa Dyah (God of Music and Dance)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nasah Dyah",
+    "Nasadyah",
+    "Nrityanath",
+    "Nateshwara",
+    "Natyeshvara",
+    "Nrityeshvara",
+    "Padmanrityeshvara"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "nasah pvah",
+      "meaning": "wall cavities that form the shrine of Nasa Dyah"
+    },
+    {
+      "term": null,
+      "romanized": "nasah salegu",
+      "meaning": "rite bringing the god’s presence to the house where music is taught"
+    },
+    {
+      "term": null,
+      "romanized": "kisli",
+      "meaning": "clay saucer of rice, coin and betel nut worshipped during apprenticeship"
+    }
+  ],
+  "summary": "Nasa Dyah is the Newar god of music, dance and the performing arts. Almost every Newar neighbourhood has his shrine, usually not a statue but one, three or five triangular openings in a wall, and musicians worship him before learning or performing.",
+  "description": "Nasa Dyah (Nasah Dyah) is regarded as the god of music, dance and performing arts, and his name has been linked to charm or inspiration. He is identified as an aspect of Shiva (Nrityanath, Nateshwara) or, by Buddhists, with the bodhisattva Padmanrityeshvara; older illustrations show him with three eyes and many arms holding a trident and a small drum. Remarkably, he is usually worshipped without an image. His shrines are cavities in house or temple walls: a single triangular slit, or three or five openings, which ethnomusicologist Franck Bernède explains as the god with his musicians Nandi and Bhringi, and sometimes Ganesh and Kumara. There is hardly a Newar locality without such a shrine, often tucked into a narrow alley. Every course of lessons on Newar instruments and every dance rehearsal begins by worshipping him. In the apprenticeship of the dhime drum, a rite called nasah salegu carries the god’s energy from his neighbourhood shrine to the house of learning, and students worship a clay saucer (kisli) twice a day. Today his public worship is maintained mainly by Jyapu farmers, for whom the dhime drum is his sound made audible. In Patan, an image of the god can be seen at Sundari Chowk in the royal palace.",
+  "history": null,
+  "culturalSignificance": "Central to Newar music education and to the identity of Jyapu musical groups.",
+  "religiousSignificance": "An aspect of Shiva for Hindus and of a dancing bodhisattva for Buddhists; worshipped through music and dance offerings.",
+  "socialSignificance": "Musical apprenticeships and guilds are organised around his worship.",
+  "traditions": [
+    "Worship before lessons and rehearsals",
+    "Dhime apprenticeship rites"
+  ],
+  "geography": [
+    "Newar localities throughout the Kathmandu Valley",
+    "Sundari Chowk, Patan Royal Palace"
+  ],
+  "period": null,
+  "communities": [
+    "Jyapu (Maharjan) farmers and musicians",
+    "Newar musicians and dancers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Bernède notes that in Patan the ksama puja stage of dhime apprenticeship is optional."
+    },
+    {
+      "place": "Origins",
+      "note": "Some people hold that Nasa Dyah is a purely local god unrelated to other deities; scholars link him to Shiva and to Buddhist traditions."
+    }
+  ],
+  "practices": [
+    "Offering music and dance",
+    "Worshipping a kisli during apprenticeship"
+  ],
+  "process": null,
+  "symbolism": [
+    "Triangular wall openings as the aniconic presence of the god",
+    "Dhime drum as his sonic form"
+  ],
+  "events": [],
+  "facts": [
+    "Nasa Dyah is usually worshipped through openings in a wall, not a statue.",
+    "Three openings can represent the god with his musicians Nandi and Bhringi.",
+    "Every new course of music lessons begins with his worship."
+  ],
+  "audiences": {
+    "child": "Nasa Dyah is the Newar god of music and dance. His shrine is often just little triangle-shaped holes in a wall, and young drummers say hello to him before they practise.",
+    "tourist": "Look for small triangular openings in walls along old alleys, and visit Sundari Chowk in the Patan palace to see an image of the god.",
+    "advanced": "Bernède (2016) gives detailed terminology for apprenticeship rites among Jyapu farmers; Wegner derives nasah from charm or inspiration."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "nasa-dyah-music-guild",
+      "relation": "worshipped by"
+    },
+    {
+      "id": "dhime",
+      "relation": "drum treated as his sonic form"
+    },
+    {
+      "id": "newar-music-tradition",
+      "relation": "patron god of"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "image located at"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "worship maintained by"
+    }
+  ],
+  "sources": [
+    "src-rit-014",
+    "src-rit-006",
+    "src-rit-032"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#8B3A1E",
+      "#C8102E",
+      "#F2A900",
+      "#4A3B2A"
+    ],
+    "features": [
+      "three triangular openings in a brick wall",
+      "small offerings of flowers",
+      "dhime drum placed before the shrine",
+      "narrow alley setting"
+    ],
+    "caption": "Artistic reconstruction of a Nasa Dyah wall shrine"
+  },
+  "story": {
+    "title": "The god in the wall",
+    "scenes": [
+      {
+        "heading": "A god without a statue",
+        "narration": "Walk down an old alley in a Newar town and you may find small triangle-shaped holes in a wall. This is a shrine to Nasa Dyah, god of music and dance.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "God and musicians",
+        "narration": "Sometimes there are three holes: one for the god and two for his musicians. Sometimes there are five.",
+        "visual": "musicians"
+      },
+      {
+        "heading": "Before the first lesson",
+        "narration": "When young drummers begin to learn, their teacher brings the god’s blessing from his shrine to the house of learning, and the students worship a small clay saucer every day.",
+        "visual": "drum"
+      },
+      {
+        "heading": "The sound of the god",
+        "narration": "For Jyapu farmers who keep this tradition alive, the beat of the dhime drum is the voice of Nasa Dyah himself.",
+        "visual": "dancers"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is Nasa Dyah the god of?",
+      "options": [
+        "Music and dance",
+        "Rain",
+        "Wealth",
+        "War"
+      ],
+      "answer": 0,
+      "explain": "Nasa Dyah is the god of music, dance and performing arts."
+    },
+    {
+      "q": "What does a Nasa Dyah shrine usually look like?",
+      "options": [
+        "Triangular openings in a wall",
+        "A tall golden statue",
+        "A big tree",
+        "A pond"
+      ],
+      "answer": 0,
+      "explain": "His shrines are usually wall cavities."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

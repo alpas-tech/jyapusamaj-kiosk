@@ -1,0 +1,18 @@
+{
+ "id": "topic-jyapu-museum-lalitpur",
+ "hash": "450bfd4fddc1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7160,
+ "text": "Jyapu Museum, Lalitpur. A community museum opened by Jyapu Samaj in October 2012 in the Jyapu Academy building at Bhola Ganesh, Lalitpur. It displays everyday farming and cooking tools, musical instruments, clothing and festival objects of the Jyapu and wider Newar community. The museum is an example of a community documenting its own heritage, preserving objects of everyday farm and household life that larger museums rarely collect.",
+ "seconds": 29.675,
+ "charsPerSec": 14.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

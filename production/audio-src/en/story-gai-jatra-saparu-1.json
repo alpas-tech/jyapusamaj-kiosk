@@ -1,0 +1,18 @@
+{
+ "id": "story-gai-jatra-saparu-1",
+ "hash": "79a0003509ae",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7224,
+ "text": "When someone in a Newar family dies, the family prepares for Sa Paru, held on the day after the full moon of Gunla.",
+ "seconds": 7.75,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

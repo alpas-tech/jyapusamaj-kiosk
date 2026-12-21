@@ -1,0 +1,18 @@
+{
+ "id": "topic-tayo-necklace",
+ "hash": "89ab23b79c3a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7935,
+ "text": "Tayo. The tayo is a gilded ritual necklace unique to the Newa people. Its hollow pendant, crowned by naga heads, is worn by girls at Ihi and Bahra, by brides, by elders at the Janku rite, by the Kumari and even by deity images. Wearing the tayo marks a temporary elevation of the wearer during rites of passage and festivals.",
+ "seconds": 22.075,
+ "charsPerSec": 14.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

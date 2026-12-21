@@ -1,0 +1,18 @@
+{
+ "id": "story-bisket-jatra-3",
+ "hash": "cc4921afd63c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7303,
+ "text": "People of the upper and lower halves of the town pull the chariot's ropes in opposite directions. The winners take it to their side.",
+ "seconds": 8.025,
+ "charsPerSec": 16.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

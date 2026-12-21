@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Twelve days in the cave: Quiet days (generated artistic reconstruction)">
+<title>Twelve days in the cave: Quiet days — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#0f0c0c" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#5a0715" opacity=".12"/>
+<path d="M330 420 Q400 470 470 420 L460 400 L340 400Z" fill="#3B2F2F"/><rect x="384" y="420" width="32" height="90" fill="#3B2F2F"/><ellipse cx="400" cy="515" rx="70" ry="16" fill="#3B2F2F"/><path d="M400 300 Q430 360 400 400 Q370 360 400 300Z" fill="#f6a623"/><path d="M400 340 Q414 370 400 396 Q386 370 400 340Z" fill="#fff3b0"/><circle cx="400" cy="360" r="110" fill="url(#glow)"/>
+<rect x="0" y="594" width="800" height="6" fill="#3B2F2F"/>
+</svg>

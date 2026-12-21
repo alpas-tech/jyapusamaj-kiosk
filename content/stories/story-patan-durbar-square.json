@@ -1,0 +1,51 @@
+{
+  "id": "story-patan-durbar-square",
+  "entityId": "patan-durbar-square",
+  "title": "A square built by kings",
+  "category": "heritage-sites",
+  "status": "published",
+  "palette": [
+    "#8b2e1f",
+    "#c9a227",
+    "#5a3a22",
+    "#a9a9a9"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A crossroads city",
+      "narration": "Long before the palace, this spot in the middle of Lalitpur was a crossroads. Over many centuries people built shrines, water spouts and houses around it.",
+      "spoken": "Long before the palace, this spot in the middle of Lalitpur was a crossroads. Over many centuries people built shrines, water spouts and houses around it.",
+      "visual": "map",
+      "audioId": "story-patan-durbar-square-1",
+      "hash": "d7f970934dd8"
+    },
+    {
+      "n": 2,
+      "heading": "The Malla kings",
+      "narration": "In the 1600s King Siddhi Narasimha Malla and his son Srinivasa Malla rebuilt the palace and filled the square with temples. In 1637 the stone Krishna Mandir was completed.",
+      "spoken": "In the 1600s King Siddhi Narasimha Malla and his son Srinivasa Malla rebuilt the palace and filled the square with temples. In 1637 the stone Krishna Mandir was completed.",
+      "visual": "palace",
+      "audioId": "story-patan-durbar-square-2",
+      "hash": "d6258b8e5132"
+    },
+    {
+      "n": 3,
+      "heading": "Courtyards of the palace",
+      "narration": "The palace was built around courtyards called chowks. Mul Chowk was the ritual heart, Sundari Chowk held a carved royal stepwell, and Keshav Narayan Chowk now holds the Patan Museum.",
+      "spoken": "The palace was built around courtyards called chowks. Mul Chowk was the ritual heart, Sundari Chowk held a carved royal stepwell, and Keshav Narayan Chowk now holds the Patan Museum.",
+      "visual": "courtyard",
+      "audioId": "story-patan-durbar-square-3",
+      "hash": "8cf4293a5bb6"
+    },
+    {
+      "n": 4,
+      "heading": "Earthquakes and care",
+      "narration": "Earthquakes in 1934 and 2015 brought down roofs and whole temples. Local craftspeople and preservation groups rebuilt them with traditional brick, timber and stone.",
+      "spoken": "Earthquakes in 1934 and 2015 brought down roofs and whole temples. Local craftspeople and preservation groups rebuilt them with traditional brick, timber and stone.",
+      "visual": "pagoda-temple",
+      "audioId": "story-patan-durbar-square-4",
+      "hash": "aa59aa1b8d82"
+    }
+  ]
+}

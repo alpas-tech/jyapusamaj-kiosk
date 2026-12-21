@@ -1,0 +1,345 @@
+[
+  {
+    "topic": "Bhuttan (stir-fried buffalo offal)",
+    "proposedId": "bhuttan",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "newar-buffalo-dishes",
+    "reason": "Sources give only a line or two each (stir-fried intestines, with or without liver; a pan-Nepali dish made with goat outside Newar kitchens). Too thin for a stand-alone entry, so covered with its variations in the whole-buffalo overview.",
+    "sources": [
+      "src-gapc-001",
+      "src-gapc-002",
+      "src-gapc-007"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Senla (buffalo liver dish)",
+    "proposedId": "senla",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "newar-buffalo-dishes",
+    "reason": "Only brief, conflicting descriptions (raw ground liver vs. liver cooked with mustard oil and garlic). Merged into the overview with the conflict noted.",
+    "sources": [
+      "src-gapc-001",
+      "src-gapc-006"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Newar buffalo dishes / whole-animal cuisine",
+    "proposedId": "newar-buffalo-dishes",
+    "category": "food",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapc-001",
+      "src-gapc-002",
+      "src-gapc-003",
+      "src-gapc-004",
+      "src-gapc-005",
+      "src-gapc-006",
+      "src-gapc-007"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Bhairav worship",
+    "proposedId": "bhairav-worship",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapc-008",
+      "src-gapc-009",
+      "src-gapc-010",
+      "src-gapc-011",
+      "src-gapc-012"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Taleju (public aspects)",
+    "proposedId": "taleju",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Published with public aspects only. The image and tantric cult are described by scholars as strictly secretive, so they are deliberately not described.",
+    "sources": [
+      "src-gapc-013",
+      "src-gapc-014",
+      "src-gapc-015",
+      "src-gapc-016",
+      "src-gapc-017"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Theravada revival among Newars",
+    "proposedId": "theravada-revival",
+    "category": "spirituality",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapc-018",
+      "src-gapc-019"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Harati temple",
+    "proposedId": "harati-temple",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "ajima-mother-goddesses",
+    "reason": "No dedicated Harati temple in Patan is documented in sources; the well-documented Harati temple is at Swayambhu (Kathmandu) and is already covered by ajima-mother-goddesses, while the Patan shrine in the Kumbheshwar complex is already mentioned there and in kumbheshwar-temple. New detail found (Kuber Singh Shakya made the Hariti temple roof and torana; his grandson repaired its gilt roof) is recorded in kuber-singh.",
+    "sources": [
+      "src-gapc-033"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Nag Bahal, Patan",
+    "proposedId": "nag-bahal",
+    "category": "heritage-sites",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapc-020",
+      "src-gapc-021",
+      "src-gapc-022",
+      "src-gapc-023"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Itum Bahal Rajamati legend",
+    "proposedId": "itum-bahal-rajamati",
+    "category": "folklore",
+    "status": "out-of-scope",
+    "mergedInto": null,
+    "reason": "Not in Lalitpur scope: Rajamati is from Taha Nani, Itum Bahal, in central Kathmandu, and no source links her or the song to Patan. The Rajamati song itself (the best-known Nepal Bhasa song) could be a Newa-wide music topic in future.",
+    "sources": [
+      "src-gapc-037"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Saptapatal Pond revival, Lagankhel",
+    "proposedId": "saptapatal-pond",
+    "category": "cultural-preservation",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": null,
+    "sources": [
+      "src-gapc-024",
+      "src-gapc-025",
+      "src-gapc-026"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Khokana–Bungamati Fast Track dispute",
+    "proposedId": "khokana-fast-track",
+    "category": "cultural-preservation",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Entity written with government, army, court and residents' viewpoints, set to pending-review because the dispute is live (Supreme Court three-month negotiation order of Dec 2026).",
+    "sources": [
+      "src-gapc-027",
+      "src-gapc-028",
+      "src-gapc-029",
+      "src-gapc-030",
+      "src-gapc-031",
+      "src-gapc-032"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Kuber Singh Shakya, Patan repoussé master",
+    "proposedId": "kuber-singh",
+    "category": "craftsmanship",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "Published as single-source: the main source is the scholarly Slusser and Giambrone study. The Alsop and Charlton article confirms only that he made a beaten-copper image at a Swayambhu gompa.",
+    "sources": [
+      "src-gapc-033",
+      "src-gapc-022",
+      "src-gapc-034"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Rice-planting rituals (land worship, sons-in-law invited, feeding frogs)",
+    "proposedId": "rice-planting-rituals",
+    "category": "agriculture",
+    "status": "integrated",
+    "mergedInto": null,
+    "reason": "The CUHK QUEST paper loaded this round.",
+    "sources": [
+      "src-gapc-012",
+      "src-gapc-035",
+      "src-gapc-036"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Lalitpur Metropolitan City 'Report on Intangible Heritage of Lalitpur'",
+    "proposedId": "lmc-intangible-heritage-report",
+    "category": "clothing",
+    "status": "insufficient-evidence",
+    "mergedInto": null,
+    "reason": "Retried 20 Dec 2026 with WebFetch (no data after 30 s) and curl (could not connect to lalitpurmun.gov.np after 75 s); the archive.org fallback is blocked for this tool. The URL appears in search results, but the content could not be read, so nothing from it is used.",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Batuk Bhairav temple, Lagankhel",
+    "proposedId": "batuk-bhairav-lagankhel",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "bhairav-worship",
+    "reason": "Only travel and blog detail beyond two Onlinekhabar items; covered within bhairav-worship.",
+    "sources": [
+      "src-gapc-008",
+      "src-gapc-011"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Bagh Bhairab temple, Kirtipur",
+    "proposedId": "bagh-bhairab-kirtipur",
+    "category": "heritage-sites",
+    "status": "pending-review",
+    "mergedInto": null,
+    "reason": "A 2025 journal study exists, but Kirtipur is outside Lalitpur; it could become a Newa-wide heritage-site entry.",
+    "sources": [
+      "src-gapc-010"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Hayagriva Bhairav, Bungamati",
+    "proposedId": "hayagriva-bhairav-bungamati",
+    "category": "spirituality",
+    "status": "merged",
+    "mergedInto": "bhairav-worship",
+    "reason": "Single popular source; mentioned in bhairav-worship.",
+    "sources": [
+      "src-gapc-008"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Sumangala Vihara, Patan (Theravada monastery)",
+    "proposedId": "sumangala-vihara",
+    "category": "heritage-sites",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Patan Theravada monastery with an ordination sima; only one academic mention found this round.",
+    "sources": [
+      "src-gapc-019"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Dharmodaya Sabha",
+    "proposedId": "dharmodaya-sabha",
+    "category": "community-institutions",
+    "status": "merged",
+    "mergedInto": "theravada-revival",
+    "reason": "Covered within theravada-revival.",
+    "sources": [
+      "src-gapc-018",
+      "src-gapc-019"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Raj Kumar Shakya (repoussé artist, 1967–2021)",
+    "proposedId": "raj-kumar-shakya",
+    "category": "craftsmanship",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Grandson of Kuber Singh per Slusser and Giambrone; a Nepali Times obituary exists. Could become a separate entry.",
+    "sources": [
+      "src-gapc-033",
+      "src-gapc-034"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Dipankha Yatra",
+    "proposedId": "dipankha-yatra",
+    "category": "festivals",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Pilgrimage said to start at Nag Bahal; only an encyclopedic mention seen.",
+    "sources": [
+      "src-gapc-020"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Nagbahal Hiti",
+    "proposedId": "nagbahal-hiti",
+    "category": "architecture",
+    "status": "merged",
+    "mergedInto": "nag-bahal",
+    "reason": "Covered within nag-bahal.",
+    "sources": [
+      "src-gapc-021"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Degu Taleju / Degutalle temple, Patan",
+    "proposedId": "degutalle-patan",
+    "category": "heritage-sites",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Seen only in search snippets; dates and location conflict.",
+    "sources": [],
+    "round": 2
+  },
+  {
+    "topic": "Sanyakhuna (spicy takha)",
+    "proposedId": "sanyakhuna",
+    "category": "food",
+    "status": "merged",
+    "mergedInto": "newar-buffalo-dishes",
+    "reason": "Mentioned as the spicy form of takha; takha already exists as an entity.",
+    "sources": [
+      "src-gapc-004"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Paleswo Pond, Lagankhel",
+    "proposedId": "paleswo-pond",
+    "category": "heritage-sites",
+    "status": "merged",
+    "mergedInto": "saptapatal-pond",
+    "reason": "Mentioned only as linked by footbridge to Saptapatal.",
+    "sources": [
+      "src-gapc-026"
+    ],
+    "round": 2
+  },
+  {
+    "topic": "Rajamati (song)",
+    "proposedId": "rajamati-song",
+    "category": "music",
+    "status": "not-researched-time",
+    "mergedInto": null,
+    "reason": "Kathmandu-origin Nepal Bhasa song; could be a Newa-wide music entry.",
+    "sources": [
+      "src-gapc-037"
+    ],
+    "round": 2
+  }
+]

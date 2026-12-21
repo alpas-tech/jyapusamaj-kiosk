@@ -1,0 +1,18 @@
+{
+ "id": "topic-buddha-jayanti",
+ "hash": "a49c5ff9dd29",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7496,
+ "text": "Buddha Jayanti. The full moon of Vaisakha, when Buddhists in Nepal, including Newar Buddhists who call it Swanya Punhi, commemorate the Buddha's birth, enlightenment and passing. For Nepal it celebrates the Buddha as born on Nepali soil.",
+ "seconds": 16.075,
+ "charsPerSec": 14.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

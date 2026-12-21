@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-2",
+ "hash": "2bc5d0666bd2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7482,
+ "text": "Each year on the eighth day of the dark fortnight of Bhadra, devotees begin queuing before sunrise. Women line up on one side and men on the other.",
+ "seconds": 9.375,
+ "charsPerSec": 15.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,222 @@
+{
+  "id": "lakhe-dance",
+  "category": "dances",
+  "subcategory": "masked dance",
+  "title": {
+    "en": "Lakhe dance",
+    "ne": null,
+    "new": "लाखे"
+  },
+  "altNames": [
+    "Lakhey",
+    "Lākhe",
+    "Majipa Lakhey",
+    "Mi Pwa Lakhe",
+    "Mipwa Lakhey",
+    "Lakhe Nach"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "लाखे",
+      "romanized": "lākhe",
+      "meaning": "Demon figure who became a protector"
+    },
+    {
+      "term": "झ्यालिंचा",
+      "romanized": "jhyālinchā",
+      "meaning": "The small boy who teases the Lakhe"
+    },
+    {
+      "term": null,
+      "romanized": "Mi Pwa Lakhe",
+      "meaning": "Patan's fire-blowing Lakhe"
+    }
+  ],
+  "summary": "The Lakhe is a fierce red-faced demon with fangs and a mane of yak hair who dances through the streets to protect the town. Kathmandu's Majipa Lakhe dances at Indra Jatra; Patan has its own fire-blowing Mi Pwa Lakhe.",
+  "description": "Lakhes are said to have been demons of the forest who became protectors of the townspeople, and the Lakhe is worshipped as a deity. The masked dancer wears a papier-mâché mask with a ferocious face, protruding fangs and a mane of red, white or black hair made from yak tails, with a colourful costume. Accompanied by loud, continuous dhime drumming and bhusya cymbals, the Lakhe performs wild movements and leaps at crossroads and squares. A small boy, Jhyalincha, teases him into chasing, then slips back into the crowd; the boy is said to represent the epidemics that the Lakhe drives away. The most famous is the Majipa Lakhe of Kathmandu, who dances during Indra Jatra (Yenya). In Patan, the Mi Pwa Lakhe performs a fire-blowing ritual to shield the town from negative energies, starting at Gathemangal from Saugal and ending at Mangal Bazar in Patan Durbar Square, joined by a playful companion called Teenpakucha, a form described as found nowhere else in the valley.",
+  "history": "Accounts of the Lakhe's origin vary. One says it came from South India in the 11th century and followed the first Malla king's footprints in search of the goddess Taleju, later walking beside the chariot of the Kumari. In Kathmandu the Jyapu originally cared for the Majipa Lakhe before handing the responsibility to the Ranjitkar clan. Patan's Mi Pwa Lakhe lapsed for decades and was revived in 2017.",
+  "culturalSignificance": "One of the most recognisable figures of Newar festivals and a popular symbol of Newar identity.",
+  "religiousSignificance": "Though demonic in appearance, the Lakhe is worshipped as a protective deity believed to ward off evil and epidemic disease.",
+  "socialSignificance": "Mask guardianship passes within particular clans; performers need great stamina and often retire early.",
+  "traditions": [
+    "Jhyalincha teasing the Lakhe",
+    "Leaps at crossroads",
+    "Offerings of samay baji to the Lakhe"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Kathmandu Valley",
+    "Other Newar settlements"
+  ],
+  "period": "Centuries-old living tradition",
+  "communities": [
+    "Ranjitkar (Majipa Lakhe, Kathmandu)",
+    "Jyapu (earlier custodians in Kathmandu)",
+    "Newar people of Patan"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "Mi Pwa Lakhe blows real fire as a protective ritual at Gathemangal, from Saugal to Mangal Bazar, with the companion Teenpakucha; revived in 2017."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Majipa Lakhe dances for eight days during Indra Jatra, with jumps at Jaisidewal, Kumari House and Hanuman Dhoka."
+    },
+    {
+      "place": "Gunla",
+      "note": "A Gunla Lakhe appears during the month of Gunla."
+    }
+  ],
+  "practices": [
+    "Mask is repainted and worshipped before the festival",
+    "Several performers take turns",
+    "Accompanied by dhime and bhusya"
+  ],
+  "process": null,
+  "symbolism": [
+    "A demon turned protector",
+    "Jhyalincha as the diseases the Lakhe chases away"
+  ],
+  "events": [
+    "Indra Jatra (Yenya)",
+    "Gathemangal (Patan Mi Pwa Lakhe)",
+    "Gunla"
+  ],
+  "facts": [
+    "The Lakhe's mane is made from yak tails.",
+    "Patan's Mi Pwa Lakhe blows real fire.",
+    "The boy Jhyalincha helps children overcome their fear of the Lakhe."
+  ],
+  "audiences": {
+    "child": "The Lakhe looks scary, with a red face, big teeth and wild hair, but he is a good demon who protects the town. A little boy called Jhyalincha teases him and runs away!",
+    "tourist": "See Patan's fire-blowing Mi Pwa Lakhe at Gathemangal (around August) moving from Saugal to Mangal Bazar, or the Majipa Lakhe in Kathmandu during Indra Jatra in September.",
+    "advanced": "Origin narratives differ (forest-demon convert, Taleju's follower from the south, a lover pardoned by the king); custodianship and performer communities differ by city."
+  },
+  "timeline": [
+    {
+      "date": "2017 CE",
+      "sortYear": 2017,
+      "label": "Patan's Mi Pwa Lakhe fire ritual revived",
+      "sources": [
+        "src-music-023"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "lakhe-legend",
+      "relation": "enacts"
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "performed during"
+    },
+    {
+      "id": "dhime",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "bhusya",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "Mi Pwa Lakhe ends at"
+    },
+    {
+      "id": "kumari-jatra",
+      "relation": "walks with"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "offered"
+    }
+  ],
+  "sources": [
+    "src-music-004",
+    "src-music-030",
+    "src-music-023",
+    "src-music-032",
+    "src-music-033"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#c0392b",
+      "#f5f5f5",
+      "#111111",
+      "#f1c40f"
+    ],
+    "features": [
+      "Red papier-mâché mask with a ferocious face",
+      "Protruding fangs",
+      "Mane of red, white or black yak-tail hair",
+      "Colourful costume",
+      "Small boy Jhyalincha teasing nearby"
+    ],
+    "caption": "Lakhe dancer: artistic reconstruction"
+  },
+  "story": {
+    "title": "The Lakhe: the demon who protects the town",
+    "scenes": [
+      {
+        "heading": "Demons of the forest",
+        "narration": "Long ago, people say, the Lakhes were demons who lived in the forests around the valley. Over time they became protectors of the townspeople instead of their enemies.",
+        "visual": "mountain-valley"
+      },
+      {
+        "heading": "Following the goddess",
+        "narration": "One legend tells that a Lakhe followed the footprints of the first Malla king to find the goddess Taleju. When Taleju appeared as the living goddess Kumari, the Lakhe stayed to walk beside her chariot.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "The dance begins",
+        "narration": "At festival time the Lakhe mask is repainted, its yak-hair mane is brushed, and it is worshipped. Then, to thundering dhime drums and crashing cymbals, the Lakhe leaps through the streets.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Jhyalincha the tease",
+        "narration": "A small boy called Jhyalincha teases the Lakhe and runs. The Lakhe chases him, but the boy always escapes into the crowd. People say the boy stands for the diseases the Lakhe chases out of town.",
+        "visual": "dancers"
+      },
+      {
+        "heading": "Patan's fire Lakhe",
+        "narration": "In Patan, the Mi Pwa Lakhe blows real fire as it moves from Saugal to Mangal Bazar at Gathemangal, a ritual to shield the town. After decades of silence, it was revived in 2017.",
+        "visual": "fire-ritual"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is the Lakhe's mane made from?",
+      "options": [
+        "Yak tails",
+        "Rice straw",
+        "Paper strips"
+      ],
+      "answer": 0,
+      "explain": "The Lakhe's hair is typically made from yak tails."
+    },
+    {
+      "q": "What is special about Patan's Mi Pwa Lakhe?",
+      "options": [
+        "It blows real fire",
+        "It dances on stilts",
+        "It never wears a mask"
+      ],
+      "answer": 0,
+      "explain": "Patan's Mi Pwa Lakhe performs a fire-blowing ritual of protection."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

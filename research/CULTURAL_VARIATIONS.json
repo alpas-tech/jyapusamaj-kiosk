@@ -1,0 +1,3652 @@
+{
+  "count": 156,
+  "variations": [
+    {
+      "entityId": "krishna-mandir",
+      "topic": "Construction date",
+      "variants": [
+        {
+          "place": "Most sources",
+          "practice": "1637 CE",
+          "sources": [
+            "src-arch-002",
+            "src-arch-003",
+            "src-arch-004"
+          ]
+        },
+        {
+          "place": "Wikipedia (Patan Durbar Square article)",
+          "practice": "1667 CE",
+          "sources": [
+            "src-arch-001"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "topic": "Founding date and founder",
+      "variants": [
+        {
+          "place": "Rubin Museum",
+          "practice": "Mid-11th century, Bhaskara Deva (r. 1045–1048)",
+          "sources": [
+            "src-arch-007"
+          ]
+        },
+        {
+          "place": "Kathmandu Post / Wikipedia",
+          "practice": "12th century, King Bhaskar Varman",
+          "sources": [
+            "src-arch-006",
+            "src-arch-005"
+          ]
+        },
+        {
+          "place": "Wikipedia infobox",
+          "practice": "1409",
+          "sources": [
+            "src-arch-005"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "mahabouddha-temple",
+      "topic": "Construction dates",
+      "variants": [
+        {
+          "place": "Wikipedia",
+          "practice": "1585",
+          "sources": [
+            "src-arch-008"
+          ]
+        },
+        {
+          "place": "Tricycle",
+          "practice": "16th century founding, consecrated early 17th century",
+          "sources": [
+            "src-arch-009"
+          ]
+        },
+        {
+          "place": "Mandalas Life",
+          "practice": "Begun late 16th c., completed 17th c. under Siddhi Narasimha Malla",
+          "sources": [
+            "src-arch-010"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "kumbheshwar-temple",
+      "topic": "Builder of the five storeys",
+      "variants": [
+        {
+          "place": "Wikipedia (temple), Spotlight Nepal",
+          "practice": "Built by Jayasthiti Malla c. 1392",
+          "sources": [
+            "src-arch-011",
+            "src-arch-013"
+          ]
+        },
+        {
+          "place": "Wikipedia (complex)",
+          "practice": "Two storeys by Jayasthiti Malla; three added by Srinivasa Malla in 17th c.",
+          "sources": [
+            "src-arch-012"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "kumbheshwar-temple",
+      "topic": "Five-storey temples in the Valley",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Kumbheshwar",
+          "sources": [
+            "src-arch-011"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Nyatapola",
+          "sources": [
+            "src-arch-011"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "sundari-chowk",
+      "topic": "Date of Tusha Hiti / Sundari Chowk",
+      "variants": [
+        {
+          "place": "KVPT",
+          "practice": "1647",
+          "sources": [
+            "src-arch-023"
+          ]
+        },
+        {
+          "place": "Nepali Times",
+          "practice": "1642",
+          "sources": [
+            "src-arch-024"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "sundari-chowk",
+      "topic": "Function of Tusha Hiti",
+      "variants": [
+        {
+          "place": "Common/tour-guide account",
+          "practice": "Royal bath",
+          "sources": [
+            "src-arch-025"
+          ]
+        },
+        {
+          "place": "Nepali Times",
+          "practice": "Bathing considered implausible in a shrine crowded with deities",
+          "sources": [
+            "src-arch-024"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "mul-chowk",
+      "topic": "Founding sequence",
+      "variants": [
+        {
+          "place": "KVPT",
+          "practice": "Established 1666 by Srinivasa Malla",
+          "sources": [
+            "src-arch-028"
+          ]
+        },
+        {
+          "place": "Patan Durbar Square (Wikipedia)",
+          "practice": "Taleju temple built 1640, rebuilt 1667 after fire",
+          "sources": [
+            "src-arch-001"
+          ]
+        },
+        {
+          "place": "KVPT Taleju",
+          "practice": "Taleju consecrated 1671",
+          "sources": [
+            "src-arch-030"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "pimbahal-pokhari",
+      "topic": "Date of stupa damage by Bengal sultan",
+      "variants": [
+        {
+          "place": "Wikipedia",
+          "practice": "1357",
+          "sources": [
+            "src-arch-053"
+          ]
+        },
+        {
+          "place": "Mandalas Life",
+          "practice": "1349",
+          "sources": [
+            "src-arch-055"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "rato-machhindranath-temple",
+      "topic": "Two homes of the deity",
+      "variants": [
+        {
+          "place": "Patan (Ta Bahal)",
+          "practice": "Tiered temple in the Ta Bahal courtyard",
+          "sources": [
+            "src-arch-017"
+          ]
+        },
+        {
+          "place": "Bungamati",
+          "practice": "16th-century shikhara in the village square",
+          "sources": [
+            "src-arch-016",
+            "src-arch-014"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "lost-wax-metal-casting",
+      "topic": "Casting methods compared",
+      "variants": [
+        {
+          "place": "Patan (Newar)",
+          "practice": "Beeswax-resin wax, ~90% copper/10% zinc, moulds kept for replicas",
+          "sources": [
+            "src-arch-036"
+          ]
+        },
+        {
+          "place": "Dhamrai, Bangladesh",
+          "practice": "Beeswax with paraffin, ~70% copper, no moulds kept",
+          "sources": [
+            "src-arch-036"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "tiki-jhya-window",
+      "topic": "Famous windows by city",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Lunjhya (golden window), Patan Durbar",
+          "sources": [
+            "src-arch-034"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Desay Madu Jhya",
+          "sources": [
+            "src-arch-034"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Mhaykha Jhya (peacock window)",
+          "sources": [
+            "src-arch-034"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "newar-pottery",
+      "topic": "Caste name of potters",
+      "variants": [
+        {
+          "place": "Thimi (Nepali Times)",
+          "practice": "Newar Prajapati",
+          "sources": [
+            "src-arch-047"
+          ]
+        },
+        {
+          "place": "Bhaktapur (Kathmandu Post)",
+          "practice": "Prajapati community",
+          "sources": [
+            "src-arch-048"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "paubha-painting",
+      "topic": "Paubha vs thangka",
+      "variants": [
+        {
+          "place": "Kathmandu Valley",
+          "practice": "Paubha: Hindu and Buddhist, painted by Chitrakar",
+          "sources": [
+            "src-arch-043",
+            "src-arch-044"
+          ]
+        },
+        {
+          "place": "Tibet",
+          "practice": "Thangka: purely Buddhist, traditionally painted by monks",
+          "sources": [
+            "src-arch-044"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "hiti-water-system",
+      "topic": "Oldest spout",
+      "variants": [
+        {
+          "place": "Hadigaon, Kathmandu",
+          "practice": "First known hiti c. 550 CE",
+          "sources": [
+            "src-arch-020"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Manga Hiti 570 CE, oldest working on record",
+          "sources": [
+            "src-arch-020",
+            "src-arch-021"
+          ]
+        }
+      ],
+      "domain": "arch"
+    },
+    {
+      "entityId": "haku-patasi",
+      "topic": "Border colours by village",
+      "variants": [
+        {
+          "place": "Lalitpur villages",
+          "practice": "Red kinara with orange stripe, sometimes yellow or green; subtle differences identify villages",
+          "sources": [
+            "src-cloth-003"
+          ]
+        },
+        {
+          "place": "Thecho, Lalitpur",
+          "practice": "Haku patasi combined with guniyo cholo, silver chains and pauju in Mataya",
+          "sources": [
+            "src-cloth-018"
+          ]
+        }
+      ],
+      "domain": "cloth"
+    },
+    {
+      "entityId": "ihi-attire",
+      "topic": "Ihi garment",
+      "variants": [
+        {
+          "place": "Kathmandu Jyapu community",
+          "practice": "Ihi parsi in black, yellow and red with red stripe; ka wayekegu thread making",
+          "sources": [
+            "src-cloth-009"
+          ]
+        },
+        {
+          "place": "General Newa accounts",
+          "practice": "Bridal red brocade or gold cloth",
+          "sources": [
+            "src-cloth-010",
+            "src-cloth-001"
+          ]
+        }
+      ],
+      "domain": "cloth"
+    },
+    {
+      "entityId": "janku-attire",
+      "topic": "Meaning of janku and later milestones",
+      "variants": [
+        {
+          "place": "Wikipedia usage",
+          "practice": "Janku = baby's first rice feeding (brocade vest and cap)",
+          "sources": [
+            "src-cloth-001"
+          ]
+        },
+        {
+          "place": "Kathmandu Valley news usage",
+          "practice": "Janku = old-age chariot rites; second at 82y 4m 4d (Nepali Times) vs 83y 4m 4d elsewhere",
+          "sources": [
+            "src-cloth-011"
+          ]
+        }
+      ],
+      "domain": "cloth"
+    },
+    {
+      "entityId": "kumari-attire",
+      "topic": "Kumari lineage and ornaments",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Chosen from Buddhist lineage of Hakha Bahal; lives with family",
+          "sources": [
+            "src-cloth-013"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Shakya caste; golden naga chain and tayo from late Malla period",
+          "sources": [
+            "src-cloth-008",
+            "src-cloth-012"
+          ]
+        }
+      ],
+      "domain": "cloth"
+    },
+    {
+      "entityId": "jyapu-attire-male",
+      "topic": "Jyapu cap colours",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Red (Kankeshori devotees), yellow (Bhadra Kali), green (Wotu area) at Ghode Jatra",
+          "sources": [
+            "src-cloth-014"
+          ]
+        }
+      ],
+      "domain": "cloth"
+    },
+    {
+      "entityId": "newar-jewellery",
+      "topic": "Traditional jewellery-making castes",
+      "variants": [
+        {
+          "place": "Historic (Gabriel 1999 via Hejzlarová)",
+          "practice": "Buddhist Bajracharya",
+          "sources": [
+            "src-cloth-008"
+          ]
+        },
+        {
+          "place": "Contemporary (Annapurna Express)",
+          "practice": "Shakya and Sunar artisans",
+          "sources": [
+            "src-cloth-005"
+          ]
+        }
+      ],
+      "domain": "cloth"
+    },
+    {
+      "entityId": "rato-machhindranath-jatra",
+      "topic": "Chariot building location and route",
+      "variants": [
+        {
+          "place": "Pulchowk, Patan (normal years)",
+          "practice": "Chariot built at Pulchowk, pulled Gabahal–Sundhara–Lagankhel–Jawalakhel",
+          "sources": [
+            "src-fest-001"
+          ]
+        },
+        {
+          "place": "Bungamati (every 12 years)",
+          "practice": "Chariot built at Bungamati and pulled via Bhaisepati, Nakhu, Jhamsikhel to Pulchowk",
+          "sources": [
+            "src-fest-001",
+            "src-fest-003"
+          ]
+        },
+        {
+          "place": "Kirtipur link",
+          "practice": "Kirtipur people pull from Lagankhel to Jawalakhel",
+          "sources": [
+            "src-fest-006"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "gai-jatra-saparu",
+      "topic": "City practices",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Largest procession through Hanuman Dhoka",
+          "sources": [
+            "src-fest-012",
+            "src-fest-013"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Quieter; Mataya next day gets more participation",
+          "sources": [
+            "src-fest-012",
+            "src-fest-013"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Taha-macha chariots and week-long Ghintang Ghisi dance",
+          "sources": [
+            "src-fest-012",
+            "src-fest-013"
+          ]
+        },
+        {
+          "place": "Kirtipur",
+          "practice": "Participants dress as gods rather than cows",
+          "sources": [
+            "src-fest-012"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "samyak-mahadan",
+      "topic": "Frequency by city",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Every five years at Nag Bahal",
+          "sources": [
+            "src-fest-019",
+            "src-fest-020"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Every 12 years",
+          "sources": [
+            "src-fest-019",
+            "src-fest-020"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Every year",
+          "sources": [
+            "src-fest-019",
+            "src-fest-020"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "mohani-dashain",
+      "topic": "Town-specific Mohani events",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Astamatrika (Ga Pyakhan) masked dance at Mul Chowk",
+          "sources": [
+            "src-fest-026",
+            "src-fest-027"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Pachali Bhairav Jatra organised by Jyapu community; Asan Paya",
+          "sources": [
+            "src-fest-026",
+            "src-fest-027"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Nava Durga dance; Khadga Jatra",
+          "sources": [
+            "src-fest-026",
+            "src-fest-027"
+          ]
+        },
+        {
+          "place": "Khokana",
+          "practice": "Sikali masked dance",
+          "sources": [
+            "src-fest-026"
+          ]
+        },
+        {
+          "place": "Bungamati",
+          "practice": "Manakamana procession with hobby-horse dance",
+          "sources": [
+            "src-fest-026"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "yenya-indra-jatra",
+      "topic": "Indra Jatra outside Kathmandu",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Yosin pole, Kumari Jatra, Lakhey and Pulu Kisi",
+          "sources": [
+            "src-fest-009",
+            "src-fest-010"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Yama Dyah poles, Yamata sky lamp, Indrayani Jatra, Mupatra",
+          "sources": [
+            "src-fest-009"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Observed with different traditions; details not documented in sources consulted",
+          "sources": [
+            "src-fest-009"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "gunla",
+      "topic": "Gunla observances",
+      "variants": [
+        {
+          "place": "Lalitpur",
+          "practice": "Bwo-gi four-stupa pre-dawn circuit; Mataya",
+          "sources": [
+            "src-fest-017"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Daily pilgrimage to Swayambhu",
+          "sources": [
+            "src-fest-017",
+            "src-fest-018"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "pahan-charhe",
+      "topic": "Second-day observances",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Dyah Lwakegu at Tundikhel; Ghode Jatra",
+          "sources": [
+            "src-fest-037"
+          ]
+        },
+        {
+          "place": "Lalitpur",
+          "practice": "Single-horse race at Bal Kumari",
+          "sources": [
+            "src-fest-037",
+            "src-fest-040"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "swanti-tihar",
+      "topic": "Length of Swanti",
+      "variants": [
+        {
+          "place": "Encyclopedic description",
+          "practice": "Five days from Kwah Puja to Kija Puja",
+          "sources": [
+            "src-fest-028"
+          ]
+        },
+        {
+          "place": "Many Newa households",
+          "practice": "Three days: Laxmi, Mha and Kija Puja",
+          "sources": [
+            "src-fest-030"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "gathamuga-charhe",
+      "topic": "Legends of the demon",
+      "variants": [
+        {
+          "place": "Kathmandu city",
+          "practice": "Bell-eared demon Gathamuga",
+          "sources": [
+            "src-fest-047"
+          ]
+        },
+        {
+          "place": "Itumbahal",
+          "practice": "Gurumapa drowned in swamp by frogs",
+          "sources": [
+            "src-fest-047"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Gathamuga as a Robin-Hood-like man",
+          "sources": [
+            "src-fest-047"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "bisket-jatra",
+      "topic": "Bhaktapur and satellite towns",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Bhairav chariot tug-of-war; pole felling",
+          "sources": [
+            "src-fest-041",
+            "src-fest-042"
+          ]
+        },
+        {
+          "place": "Thimi",
+          "practice": "Sindoor jatra; Balkumari palanquins",
+          "sources": [
+            "src-fest-041",
+            "src-fest-042"
+          ]
+        },
+        {
+          "place": "Bode",
+          "practice": "Tongue piercing",
+          "sources": [
+            "src-fest-041"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "seto-machhindranath-jatra",
+      "topic": "Karunamaya chariot festivals",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Jana Baha Dyah, three days in Chaula",
+          "sources": [
+            "src-fest-049"
+          ]
+        },
+        {
+          "place": "Lalitpur",
+          "practice": "Bunga Dyah, about a month from Bachhala",
+          "sources": [
+            "src-fest-001"
+          ]
+        }
+      ],
+      "domain": "fest"
+    },
+    {
+      "entityId": "kwati",
+      "topic": "Kwati ingredients and the number of beans",
+      "variants": [
+        {
+          "place": "Lalitpur District",
+          "practice": "Lalichha (Allium wallichii) leaves added.",
+          "sources": [
+            "src-food-017"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Priest links nine to eating kwati nine times and visiting nine bahis.",
+          "sources": [
+            "src-food-004"
+          ]
+        },
+        {
+          "place": "Kathmandu Valley (general)",
+          "practice": "Nine legumes listed (lists differ); elders say no fixed count.",
+          "sources": [
+            "src-food-025",
+            "src-food-004"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "bara-wo",
+      "topic": "Wo versus bara",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Dense lentil patty with egg cracked into the centre.",
+          "sources": [
+            "src-food-002"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Crisp fermented black-lentil bara, plain or with egg/buff mince (Honacha).",
+          "sources": [
+            "src-food-021"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Onlinekhabar distinguishes flat wo from doughnut-shaped bara.",
+          "sources": [
+            "src-food-033",
+            "src-food-008"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "yomari",
+      "topic": "Fillings and ritual uses of yomari",
+      "variants": [
+        {
+          "place": "General",
+          "practice": "Chaku and sesame, or khuwa and coconut; mayo (black lentil) and bayo (chaku) forms.",
+          "sources": [
+            "src-food-003"
+          ]
+        },
+        {
+          "place": "Machhindranath Jatra and birthdays",
+          "practice": "Rice is filled instead of molasses paste.",
+          "sources": [
+            "src-food-017"
+          ]
+        },
+        {
+          "place": "Sankhu / Harisiddhi",
+          "practice": "Ganesh procession and masked dance on Yomari Punhi.",
+          "sources": [
+            "src-food-003"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "choila",
+      "topic": "Meat and cooking styles of choila",
+      "variants": [
+        {
+          "place": "Traditional",
+          "practice": "Buffalo; haku (straw-charred) or mana (boiled).",
+          "sources": [
+            "src-food-016",
+            "src-food-007"
+          ]
+        },
+        {
+          "place": "Contemporary restaurants",
+          "practice": "Chicken, duck, mutton and mushroom versions.",
+          "sources": [
+            "src-food-016"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "lakhamari",
+      "topic": "Lakhamari ingredients and distribution",
+      "variants": [
+        {
+          "place": "Source A",
+          "practice": "Wheat flour, sugar and ghee; marriage sweet.",
+          "sources": [
+            "src-food-017"
+          ]
+        },
+        {
+          "place": "Source B",
+          "practice": "Gram flour, sugar and butter; only close relatives receive it in some subcultures.",
+          "sources": [
+            "src-food-015"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "swan-puka",
+      "topic": "Animal used for swan puka",
+      "variants": [
+        {
+          "place": "Kathmandu Valley (Wikipedia)",
+          "practice": "Goat lungs.",
+          "sources": [
+            "src-food-023",
+            "src-food-001"
+          ]
+        },
+        {
+          "place": "Annapurna Express list",
+          "practice": "Buffalo lungs.",
+          "sources": [
+            "src-food-019"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "juju-dhau",
+      "topic": "Origin of Juju Dhau",
+      "variants": [
+        {
+          "place": "Bhaktapur (Nepali Times)",
+          "practice": "Originated in the 13th century, Malla era.",
+          "sources": [
+            "src-food-014"
+          ]
+        },
+        {
+          "place": "Bhaktapur (Wikipedia, oral tradition)",
+          "practice": "Malla king preferred Bhaktapur curd in a comparison or competition; no written record.",
+          "sources": [
+            "src-food-037"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "newari-bhoj",
+      "topic": "Feast serving sequence",
+      "variants": [
+        {
+          "place": "Kathmandu Valley (Kathmandu Post 2015)",
+          "practice": "Meat stew first round, appetisers incl. samay baji, mains, dahubaji, sisapusa.",
+          "sources": [
+            "src-food-012"
+          ]
+        },
+        {
+          "place": "Kirtipur",
+          "practice": "Baji, greens/salads, choila and bhuttan, pickles, gravy and alu tama, drinks, paun kwa, yogurt, fruit; women in haku patasi serve.",
+          "sources": [
+            "src-food-038"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "takha",
+      "topic": "Takha cooking duration",
+      "variants": [
+        {
+          "place": "Guthi kitchens",
+          "practice": "12-14 hours boiling in large batches.",
+          "sources": [
+            "src-food-018"
+          ]
+        },
+        {
+          "place": "Homes and eateries",
+          "practice": "Shorter boiling, less rich.",
+          "sources": [
+            "src-food-018"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "thwon",
+      "topic": "Thwon varieties",
+      "variants": [
+        {
+          "place": "Kathmandu Valley",
+          "practice": "White, red and brown (taku) thwon; taku made from maize and drunk in winter.",
+          "sources": [
+            "src-food-013"
+          ]
+        }
+      ],
+      "domain": "food"
+    },
+    {
+      "entityId": "araniko",
+      "topic": "Birthplace",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Historian Baburam Acharya suggested Patan",
+          "sources": [
+            "src-gapa-003"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Nepali Times says he came from Kathmandu",
+          "sources": [
+            "src-gapa-002"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "araniko",
+      "topic": "Size of group travelling to Tibet/Yuan court",
+      "variants": [
+        {
+          "place": "Nepal (1260)",
+          "practice": "80 artists sent by King Jayabhimadeva",
+          "sources": [
+            "src-gapa-002",
+            "src-gapa-003"
+          ]
+        },
+        {
+          "place": "Yuan court (1261)",
+          "practice": "Invited with 24 other Himalayan artisans",
+          "sources": [
+            "src-gapa-001"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mask-making",
+      "topic": "Materials and makers",
+      "variants": [
+        {
+          "place": "Lalitpur (Patan)",
+          "practice": "Copper/brass masks common; Shakyas made their own Gana pyakhan masks",
+          "sources": [
+            "src-gapa-034"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Clay masks; metal masks almost unknown; potter and farmer castes also make masks",
+          "sources": [
+            "src-gapa-034",
+            "src-gapa-035"
+          ]
+        },
+        {
+          "place": "Thecho",
+          "practice": "Masks repainted yearly by artists from Tangal, Patan; full set replaced each twelve-year jatra",
+          "sources": [
+            "src-gapa-020",
+            "src-gapa-023"
+          ]
+        },
+        {
+          "place": "Kirtipur",
+          "practice": "Navadurga dancers burn their discarded masks on a pyre outside town",
+          "sources": [
+            "src-gapa-034"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "newar-mural-painting",
+      "topic": "State of surviving palace murals",
+      "variants": [
+        {
+          "place": "Lalitpur (Patan)",
+          "practice": "Fragmentary after repeated whitewashing",
+          "sources": [
+            "src-gapa-037"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Largely intact, faded",
+          "sources": [
+            "src-gapa-037"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Badly abraded, rediscovered after 2015",
+          "sources": [
+            "src-gapa-037",
+            "src-gapa-038"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "thecho-village",
+      "topic": "Date of Balkumari temple",
+      "variants": [
+        {
+          "place": "Thecho",
+          "practice": "NS 790 (c. 1670 CE)",
+          "sources": [
+            "src-gapa-020"
+          ]
+        },
+        {
+          "place": "Thecho",
+          "practice": "1793 CE",
+          "sources": [
+            "src-gapa-019"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "harisiddhi",
+      "topic": "Jala Pyakhan performance calendar",
+      "variants": [
+        {
+          "place": "Harisiddhi",
+          "practice": "Two full performances, Mangsir and Phagun full moons",
+          "sources": [
+            "src-gapa-027"
+          ]
+        },
+        {
+          "place": "Harisiddhi",
+          "practice": "Three times: Yomari Punhi, Fagu Purnima, Dashain Navami",
+          "sources": [
+            "src-gapa-026"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "harisiddhi",
+      "topic": "Distance from Patan",
+      "variants": [
+        {
+          "place": "Harisiddhi",
+          "practice": "About one mile south of Patan",
+          "sources": [
+            "src-gapa-027"
+          ]
+        },
+        {
+          "place": "Harisiddhi",
+          "practice": "About five km from Patan Durbar Square",
+          "sources": [
+            "src-gapa-026"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "kirtipur",
+      "topic": "Founding date",
+      "variants": [
+        {
+          "place": "Kirtipur",
+          "practice": "History dated from 1099",
+          "sources": [
+            "src-gapa-010"
+          ]
+        },
+        {
+          "place": "Kirtipur",
+          "practice": "Founded in the 12th century as an outpost of Patan",
+          "sources": [
+            "src-gapa-013",
+            "src-gapa-015"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "jyapu-livelihoods-today",
+      "topic": "Land tenure in the 1960s–70s",
+      "variants": [
+        {
+          "place": "Urban Kathmandu",
+          "practice": "Jyapu mostly tenants of higher castes/guthi",
+          "sources": [
+            "src-gapa-030",
+            "src-gapa-031"
+          ]
+        },
+        {
+          "place": "Villages",
+          "practice": "Jyapu often landowners and locally dominant",
+          "sources": [
+            "src-gapa-030"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "rana-period",
+      "topic": "Nepal Bhasa ban year",
+      "variants": [
+        {
+          "place": "Kathmandu Valley",
+          "practice": "1906: documents inadmissible in court",
+          "sources": [
+            "src-gapa-005"
+          ]
+        },
+        {
+          "place": "Kathmandu Valley",
+          "practice": "1905: printing of literary works banned",
+          "sources": [
+            "src-gapa-008"
+          ]
+        }
+      ],
+      "domain": "gapa"
+    },
+    {
+      "entityId": "sikali-jatra",
+      "topic": "Length of the festival",
+      "variants": [
+        {
+          "place": "Khokana (Kathmandu Post)",
+          "practice": "Seven days, Ghatasthapana to Fulpati",
+          "sources": [
+            "src-gapb-002"
+          ]
+        },
+        {
+          "place": "Khokana (Wikipedia, Nepali Times)",
+          "practice": "Five days",
+          "sources": [
+            "src-gapb-001",
+            "src-gapb-003"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "sakimila-punhi",
+      "topic": "Grain art",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Daf Bhajan groups display grain paintings; idols of deities from cereals and fruits",
+          "sources": [
+            "src-gapb-016",
+            "src-gapb-018"
+          ]
+        },
+        {
+          "place": "Lalitpur, Thecho, Sunakothi",
+          "practice": "Halimali made at temples",
+          "sources": [
+            "src-gapb-019"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "holi-in-newar-tradition",
+      "topic": "Chir and its end",
+      "variants": [
+        {
+          "place": "Kathmandu (Basantapur)",
+          "practice": "Chir raised by Manandhars; burned at Tundikhel",
+          "sources": [
+            "src-gapb-030"
+          ]
+        },
+        {
+          "place": "Kathmandu (Kathmandu Post)",
+          "practice": "Chir carried to a river for immersion",
+          "sources": [
+            "src-gapb-031"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Coloured cloth hung at Krishna Temple instead of a Chir",
+          "sources": [
+            "src-gapb-032"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "navadurga-dance",
+      "topic": "Navadurga dance traditions",
+      "variants": [
+        {
+          "place": "Thecho, Lalitpur",
+          "practice": "Annual dances at Dashain and Yomari Punhi; 12-year jatra; performs at Mul Chowk, Patan",
+          "sources": [
+            "src-gapb-004",
+            "src-gapb-005",
+            "src-gapb-006"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Nine-month dance cycle by Gathu (Banmala) performers, 13 deities incl. Sima and Duma",
+          "sources": [
+            "src-gapb-007"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "pulukisi",
+      "topic": "Pulukisi processions",
+      "variants": [
+        {
+          "place": "Kathmandu (Kilagal)",
+          "practice": "Two dancers during Indra Jatra and Kumari chariot",
+          "sources": [
+            "src-gapb-008",
+            "src-gapb-009"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Procession from Lakulachhen toward Dattatraya Square",
+          "sources": [
+            "src-gapb-009"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "halchowk-bhairab-dance",
+      "topic": "Annual vs 12-year performance",
+      "variants": [
+        {
+          "place": "Kathmandu, Indra Jatra",
+          "practice": "Three deities (Akash Bhairab, Chandi Kumar, Chandi Kumari) lead the Kumari chariot",
+          "sources": [
+            "src-gapb-010",
+            "src-gapb-011"
+          ]
+        },
+        {
+          "place": "Halchok, Baisakh",
+          "practice": "12-year festival with more deities including Akash Devi",
+          "sources": [
+            "src-gapb-010",
+            "src-gapb-011"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "dyo-pyakhan-bode",
+      "topic": "Timing relative to Gai Jatra",
+      "variants": [
+        {
+          "place": "Bode (Kathmandu Post)",
+          "practice": "Three days after Gai Jatra",
+          "sources": [
+            "src-gapb-014"
+          ]
+        },
+        {
+          "place": "Bode (Nepali Times)",
+          "practice": "Begins four days before Gai Jatra; four nights and three days",
+          "sources": [
+            "src-gapb-015"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "kumha-pyakhan",
+      "topic": "Clan of the Kumha and end date",
+      "variants": [
+        {
+          "place": "Kathmandu (Wikipedia)",
+          "practice": "Kansakars of Jana Baha; not performed since 1998",
+          "sources": [
+            "src-gapb-013"
+          ]
+        },
+        {
+          "place": "Kathmandu (Onlinekhabar)",
+          "practice": "Kansakars of Keltole; ended 1997",
+          "sources": [
+            "src-gapb-012"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "mwali",
+      "topic": "Instrument classification",
+      "variants": [
+        {
+          "place": "Music Museum of Nepal / Wikipedia instrument list",
+          "practice": "Reed instrument with metal bell, straight and curved styles",
+          "sources": [
+            "src-gapb-035",
+            "src-gapb-036"
+          ]
+        },
+        {
+          "place": "Wikipedia, Kapali caste",
+          "practice": "\"Myali\" described as flute-like",
+          "sources": [
+            "src-gapb-037"
+          ]
+        }
+      ],
+      "domain": "gapb"
+    },
+    {
+      "entityId": "newar-buffalo-dishes",
+      "topic": "Bhutan/bhuttan ingredients",
+      "variants": [
+        {
+          "place": "Nepal (general)",
+          "practice": "Goat tripe, other digestive parts, liver and kidneys",
+          "sources": [
+            "src-gapc-007"
+          ]
+        },
+        {
+          "place": "Newar kitchens",
+          "practice": "Buffalo digestive organs",
+          "sources": [
+            "src-gapc-007",
+            "src-gapc-001"
+          ]
+        },
+        {
+          "place": "Honacha, Patan",
+          "practice": "Stir-fried intestines and liver, mainly cumin",
+          "sources": [
+            "src-gapc-002"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "newar-buffalo-dishes",
+      "topic": "Senla preparation",
+      "variants": [
+        {
+          "place": "Reference description",
+          "practice": "Raw ground buffalo liver seasoned with spices",
+          "sources": [
+            "src-gapc-006"
+          ]
+        },
+        {
+          "place": "Food writer's list",
+          "practice": "Liver prepared with mustard oil and garlic",
+          "sources": [
+            "src-gapc-001"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "bhairav-worship",
+      "topic": "Local forms of Bhairav",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Aakash and Swet Bhairav masks displayed at Indra Jatra",
+          "sources": [
+            "src-gapc-008"
+          ]
+        },
+        {
+          "place": "Kirtipur",
+          "practice": "Tiger-form Bagh Bhairab, called Ajudyo",
+          "sources": [
+            "src-gapc-010"
+          ]
+        },
+        {
+          "place": "Lagankhel, Lalitpur",
+          "practice": "Batuk Bhairav as a boy with a dog; dogs fed",
+          "sources": [
+            "src-gapc-008",
+            "src-gapc-011"
+          ]
+        },
+        {
+          "place": "Bungamati, Lalitpur",
+          "practice": "Hayagriva Bhairav linked to Rato Machhindranath chariot",
+          "sources": [
+            "src-gapc-008"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "taleju",
+      "topic": "Taleju temples and public access",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Hanuman Dhoka temple (1564) opens on Maha Navami",
+          "sources": [
+            "src-gapc-014",
+            "src-gapc-016"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Two temples; Wikipedia says not open to the public; built 1640, rebuilt 1667",
+          "sources": [
+            "src-gapc-013",
+            "src-gapc-015"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Described as the oldest; Golden Gate 1753–54",
+          "sources": [
+            "src-gapc-013"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "theravada-revival",
+      "topic": "Expulsion dates",
+      "variants": [
+        {
+          "place": "Wikipedia account",
+          "practice": "1926 and 1944",
+          "sources": [
+            "src-gapc-018"
+          ]
+        },
+        {
+          "place": "Bechert and Hartmann 1988",
+          "practice": "1937 and 1944",
+          "sources": [
+            "src-gapc-019"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "khokana-fast-track",
+      "topic": "Viewpoints on the expressway at Khokana",
+      "variants": [
+        {
+          "place": "Government / Nepal Army",
+          "practice": "National pride project; realignment not justified after work began; harm to heritage to be minimised; delay is costly",
+          "sources": [
+            "src-gapc-029",
+            "src-gapc-031",
+            "src-gapc-032"
+          ]
+        },
+        {
+          "place": "Khokana–Bungamati residents",
+          "practice": "Loss of farmland, guthi land and sacred sites; inadequate consultation; struggle 'not about compensation'; alternative zero point at Dukuchhap",
+          "sources": [
+            "src-gapc-030",
+            "src-gapc-032"
+          ]
+        },
+        {
+          "place": "Supreme Court (Dec 2026)",
+          "practice": "Project must not drag on but heritage must be protected via negotiated alternatives",
+          "sources": [
+            "src-gapc-027",
+            "src-gapc-028"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "rice-planting-rituals",
+      "topic": "Explanations for feeding frogs",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Frogs as rain messengers; atonement for creatures killed during planting",
+          "sources": [
+            "src-gapc-036"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Frog killed the demon Ghantakarna (or Sambar Bhairav in another version); pest control",
+          "sources": [
+            "src-gapc-035"
+          ]
+        },
+        {
+          "place": "Valley-wide (scholarly)",
+          "practice": "Ecological repair of the paddy after transplanting; frogs' croaking pleases the rain god",
+          "sources": [
+            "src-gapc-012"
+          ]
+        }
+      ],
+      "domain": "gapc"
+    },
+    {
+      "entityId": "jyapu-community",
+      "topic": "Choice of family priest among Jyapu",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Generally Rajopadhyaya Brahmin priests",
+          "sources": [
+            "src-hist-034"
+          ]
+        },
+        {
+          "place": "Kathmandu and Lalitpur",
+          "practice": "Many families use Vajracharya priests",
+          "sources": [
+            "src-hist-034"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "guthi-system",
+      "topic": "Jyapu guthi organisation",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Jyapu Maha Guthi coordinates ~60 guthis (~200,000 members); Nardevi Guthi handles 24 Jyapu festivals",
+          "sources": [
+            "src-hist-017"
+          ]
+        },
+        {
+          "place": "Lalitpur (Mikhabahal Tole)",
+          "practice": "Degu Puja Guthi (825 members), Sana Guthi of eldest male of each family, Manka Guthi",
+          "sources": [
+            "src-hist-005"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "guthi-system",
+      "topic": "Death-rite guthis",
+      "variants": [
+        {
+          "place": "Newar communities generally",
+          "practice": "Sanaa, Sii and Bichaa guthis named for death rites; division of duties not specified",
+          "sources": [
+            "src-hist-019"
+          ]
+        },
+        {
+          "place": "Kathmandu (Jyapu)",
+          "practice": "Si guthi holds feasts on Yomari Punhi and six months later; reserve used for members' death rituals",
+          "sources": [
+            "src-hist-017"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "history-of-lalitpur",
+      "topic": "Founding and naming legends",
+      "variants": [
+        {
+          "place": "Wikipedia account",
+          "practice": "Founded by King Varadeva in 290 CE",
+          "sources": [
+            "src-hist-002"
+          ]
+        },
+        {
+          "place": "Nepali Times account",
+          "practice": "Name Lalitpur linked to farmer Lalit who brought Karunamaya to the valley",
+          "sources": [
+            "src-hist-037"
+          ]
+        },
+        {
+          "place": "Library of Congress study",
+          "practice": "Early Sanskrit name Yupagrama, local name Yala",
+          "sources": [
+            "src-hist-038"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "shah-unification",
+      "topic": "How Patan fell in 1768",
+      "variants": [
+        {
+          "place": "Wikipedia: Lalitpur, Nepal",
+          "practice": "Annexation reportedly peaceful",
+          "sources": [
+            "src-hist-002"
+          ]
+        },
+        {
+          "place": "Wikipedia: Battle of Lalitpur",
+          "practice": "Siege, deal with Pradhans, later execution at Teku and plunder",
+          "sources": [
+            "src-hist-026"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "ashoka-stupas-of-patan",
+      "topic": "Names and locations of the stupas",
+      "variants": [
+        {
+          "place": "East",
+          "practice": "Teta Thura, placed at Imadol (OnlineKhabar) or Teta",
+          "sources": [
+            "src-hist-029",
+            "src-hist-030"
+          ]
+        },
+        {
+          "place": "North",
+          "practice": "Ibahi Thura (OnlineKhabar: Sankhamul) or Yampi Thura (Ranjitkar), near the Bagmati",
+          "sources": [
+            "src-hist-029",
+            "src-hist-030"
+          ]
+        },
+        {
+          "place": "West",
+          "practice": "Pucho/Phucho Thura at Pulchowk",
+          "sources": [
+            "src-hist-029",
+            "src-hist-030"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "nepal-sambat-era",
+      "topic": "Date of national-calendar recognition",
+      "variants": [
+        {
+          "place": "nepalsambat.com",
+          "practice": "2007",
+          "sources": [
+            "src-hist-028"
+          ]
+        },
+        {
+          "place": "Wikipedia",
+          "practice": "Government decision 25 October 2011; in official documents from 11 November 2023",
+          "sources": [
+            "src-hist-027"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "jyapu-day",
+      "topic": "Name of Jyapu Day organiser",
+      "variants": [
+        {
+          "place": "CollegeNP 2022",
+          "practice": "Jyapu Culture Development Fund",
+          "sources": [
+            "src-hist-011"
+          ]
+        },
+        {
+          "place": "Khabarhub 2025",
+          "practice": "Jyapu Culture Development Trust",
+          "sources": [
+            "src-hist-012"
+          ]
+        }
+      ],
+      "domain": "hist"
+    },
+    {
+      "entityId": "nepal-bhasa",
+      "topic": "Dialects",
+      "variants": [
+        {
+          "place": "Kathmandu and Lalitpur",
+          "practice": "Yeṃ-Yala Bhāy, the standard dialect",
+          "sources": [
+            "src-lang-001"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Khvapa Bhāy",
+          "sources": [
+            "src-lang-001"
+          ]
+        },
+        {
+          "place": "Dolakha",
+          "practice": "Dvālkhā Bhāy",
+          "sources": [
+            "src-lang-001"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "rato-machhindranath-legend",
+      "topic": "Where the god was found",
+      "variants": [
+        {
+          "place": "Bungamati",
+          "practice": "Born into a family of demons in Bungamati; fetched by king of Bhaktapur, shaman of Kathmandu, farmer of Patan",
+          "sources": [
+            "src-lang-017"
+          ]
+        },
+        {
+          "place": "Assam (Kamarupa)",
+          "practice": "Reborn as 108th son of King Sashi in Assam; inscriptions credit Narendradeva",
+          "sources": [
+            "src-lang-041",
+            "src-lang-013"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "gurumapa-legend",
+      "topic": "Feast timing",
+      "variants": [
+        {
+          "place": "Kathmandu (source A)",
+          "practice": "Night of Holi",
+          "sources": [
+            "src-lang-015"
+          ]
+        },
+        {
+          "place": "Kathmandu (source B)",
+          "practice": "No date given; whole buffalo and one muri of rice",
+          "sources": [
+            "src-lang-018"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "kumari-legend",
+      "topic": "Clan of the Kumari",
+      "variants": [
+        {
+          "place": "Lalitpur (Patan)",
+          "practice": "Chosen from the Bajracharya clan only",
+          "sources": [
+            "src-lang-038"
+          ]
+        },
+        {
+          "place": "Kathmandu Valley generally",
+          "practice": "Chosen from Bajracharya and Shakya clans",
+          "sources": [
+            "src-lang-039",
+            "src-lang-016"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "kumari-legend",
+      "topic": "Origin legend king",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Jaya Prakash Malla (most popular)",
+          "sources": [
+            "src-lang-016"
+          ]
+        },
+        {
+          "place": "Chronicles",
+          "practice": "Trailokya Malla (c. 1560–1590)",
+          "sources": [
+            "src-lang-016"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "lakhe-legend",
+      "topic": "Lakhe traditions by town",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Majipa Lakhey at Indra Jatra, Ranjitkar dancers",
+          "sources": [
+            "src-lang-014",
+            "src-lang-019"
+          ]
+        },
+        {
+          "place": "Lalitpur",
+          "practice": "Mipwa Lakhey (caption mention only)",
+          "sources": [
+            "src-lang-014"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "jyapu-identity-movement",
+      "topic": "Music emphasis",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "34 dhimay groups for 45 Jyapu neighbourhoods (1997); daphā-khiṃ especially valued",
+          "sources": [
+            "src-lang-032"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Pacimā drum renowned",
+          "sources": [
+            "src-lang-032"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Dhunyā pole acrobatics with dhimay",
+          "sources": [
+            "src-lang-032"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "newar-seasonal-folk-songs",
+      "topic": "Season of sinajya songs",
+      "variants": [
+        {
+          "place": "Newa music article",
+          "practice": "Sinajya listed as the summer (Grishma) song",
+          "sources": [
+            "src-lang-043"
+          ]
+        },
+        {
+          "place": "Agricultural practice",
+          "practice": "Associated with rice transplanting at the onset of monsoon",
+          "sources": [
+            "src-lang-011"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "patan-rajkulo",
+      "topic": "Builder of the canal",
+      "variants": [
+        {
+          "place": "Nepali Times 2005",
+          "practice": "Builders unknown; commissioned by Malla kings of Patan",
+          "sources": [
+            "src-lang-034"
+          ]
+        },
+        {
+          "place": "Wikipedia",
+          "practice": "17th-century kings of the three cities commissioned canals",
+          "sources": [
+            "src-lang-035"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "nepal-bhasa-revival",
+      "topic": "Year of Rana ban",
+      "variants": [
+        {
+          "place": "Wikipedia Newar language",
+          "practice": "1905",
+          "sources": [
+            "src-lang-001"
+          ]
+        },
+        {
+          "place": "Wikipedia Nepal Bhasa movement",
+          "practice": "1906",
+          "sources": [
+            "src-lang-006"
+          ]
+        }
+      ],
+      "domain": "lang"
+    },
+    {
+      "entityId": "dhime",
+      "topic": "Dhime types, symbolism and teaching by city",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Two types (mū and yalepvaḥ dhimay); right head identified with Nasa Dyah; teaching every 12 years in summer; pole acrobatics in northern quarters.",
+          "sources": [
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Heads linked to tāṇḍava and lāsya aspects of Shiva's dance; liberal teaching not tied to ritual calendar; stick called tāḥkutsa; kṣamā pūjā optional.",
+          "sources": [
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Left head called haima, associated with Haimādyaḥ.",
+          "sources": [
+            "src-music-001",
+            "src-music-009"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "dhime-baja-groups",
+      "topic": "Idiophones used with dhime",
+      "variants": [
+        {
+          "place": "Kathmandu upper quarters",
+          "practice": "kẽpuī discs",
+          "sources": [
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Kathmandu lower quarters, Patan, Bhaktapur",
+          "practice": "ghau plates (higher pitched)",
+          "sources": [
+            "src-music-009"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "newar-music-tradition",
+      "topic": "Signature instrument by city",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Pashchima drum renowned",
+          "sources": [
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "Dapha khin appreciated above all",
+          "sources": [
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Dhimay acrobatics (dhunyā)",
+          "sources": [
+            "src-music-009"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "monsoon-music-rest",
+      "topic": "End of instrument rest",
+      "variants": [
+        {
+          "place": "Kathmandu Valley generally",
+          "practice": "Rest from Sithi Nakha until Gathemangal (Gathamuga).",
+          "sources": [
+            "src-music-014"
+          ]
+        },
+        {
+          "place": "Lalitpur",
+          "practice": "Depends on Rato Machhindranath chariot: stops if deity reaches Bungamati before Gathemangal, otherwise played only for the festival.",
+          "sources": [
+            "src-music-014"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "kartik-nach",
+      "topic": "Founding details and duration",
+      "variants": [
+        {
+          "place": "Wikipedia",
+          "practice": "Began as two-day show; Srinivas Malla added 7 days, Yog Narendra Malla 15.",
+          "sources": [
+            "src-music-003"
+          ]
+        },
+        {
+          "place": "Nepali Times",
+          "practice": "Originally five days; grandson Yog Narendra Malla extended to a month.",
+          "sources": [
+            "src-music-006"
+          ]
+        },
+        {
+          "place": "OnlineKhabar",
+          "practice": "Began with eight days; Srinivasa added seven; Yog Narendra added Ushaharan (5 days) and Madhavanal (7 days).",
+          "sources": [
+            "src-music-005"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "lakhe-dance",
+      "topic": "Lakhe traditions by place",
+      "variants": [
+        {
+          "place": "Kathmandu (Majipa)",
+          "practice": "Indra Jatra; Jyapu once cared for the mask, later the Ranjitkar clan.",
+          "sources": [
+            "src-music-004",
+            "src-music-030"
+          ]
+        },
+        {
+          "place": "Patan (Mi Pwa)",
+          "practice": "Fire-blowing protective ritual at Gathemangal, Saugal to Mangal Bazar, with Teenpakucha.",
+          "sources": [
+            "src-music-023"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "gunla-bajan",
+      "topic": "Gunla processional music",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Dawn processions around Swayambhu by locality/caste khalas.",
+          "sources": [
+            "src-music-011"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Shakya artisans and Saymi oil-pressers have distinct instruments, repertoire and routes.",
+          "sources": [
+            "src-music-008"
+          ]
+        },
+        {
+          "place": "Lubhu (Lalitpur)",
+          "practice": "Lubhoo Dhaa Khala, formerly Shrestha men only, now mixed.",
+          "sources": [
+            "src-music-037"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "asta-matrika-dance-patan",
+      "topic": "Lists of deities",
+      "variants": [
+        {
+          "place": "Kathmandu Post 2024",
+          "practice": "Brahmani, Mahesvari, Bal Kumari, Vaishnavi, Varahi, Indrayani, Mahakali, Mahalaxmi plus Bhairav, Simhini, Byangrini, Ganesh, Kumar.",
+          "sources": [
+            "src-music-028"
+          ]
+        },
+        {
+          "place": "Himalayan Times 2016 / Wikipedia",
+          "practice": "Kumari, Indirayeni, Bhramayani, Maheswor, Barahi, Ganesh, Chamunda, Mahalaxmi (and originally Bhairav, Kumar, Simhini, Vhyagrihi, Vaishnavi).",
+          "sources": [
+            "src-music-027",
+            "src-music-026"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "mahakali-pyakhan",
+      "topic": "Origin account",
+      "variants": [
+        {
+          "place": "IGNCA",
+          "practice": "Royal dream; Jayasthiti Malla created Durga Saptashati dramas; temples since 13th century.",
+          "sources": [
+            "src-music-033"
+          ]
+        },
+        {
+          "place": "Himalayan Times",
+          "practice": "Groups invited to Indra Jatra by kings to add fun; an unofficial dance.",
+          "sources": [
+            "src-music-032"
+          ]
+        }
+      ],
+      "domain": "music"
+    },
+    {
+      "entityId": "macha-janko",
+      "topic": "Age of first rice feeding",
+      "variants": [
+        {
+          "place": "Kathmandu Valley (Hinduism Today)",
+          "practice": "Girls 5 months, boys 7 months",
+          "sources": [
+            "src-rit-001"
+          ]
+        },
+        {
+          "place": "Kathmandu Valley (ECS Nepal)",
+          "practice": "Girls about 5 months, boys about 6 months",
+          "sources": [
+            "src-rit-042"
+          ]
+        },
+        {
+          "place": "Diaspora (Portland)",
+          "practice": "Daughters 5, sons 6 months; Gurumandala puja first",
+          "sources": [
+            "src-rit-051"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "ihi-bel-bibaha",
+      "topic": "Divine groom",
+      "variants": [
+        {
+          "place": "Hindu households",
+          "practice": "Vishnu or Suvarna Kumar",
+          "sources": [
+            "src-rit-001",
+            "src-rit-040"
+          ]
+        },
+        {
+          "place": "Buddhist households",
+          "practice": "Sudhana Kumara; bel as Bodhi Chitta",
+          "sources": [
+            "src-rit-001",
+            "src-rit-041"
+          ]
+        },
+        {
+          "place": "Jyapu families",
+          "practice": "Vishnu or Shiva; ihi parsi sari; thread-making",
+          "sources": [
+            "src-rit-035"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "bahra-chuyegu",
+      "topic": "Duration",
+      "variants": [
+        {
+          "place": "Allen / Shrestha",
+          "practice": "11 days in the room, emergence on the 12th",
+          "sources": [
+            "src-rit-036",
+            "src-rit-035"
+          ]
+        },
+        {
+          "place": "ECS / Wikipedia / Hinduism Today",
+          "practice": "12 days",
+          "sources": [
+            "src-rit-042",
+            "src-rit-002",
+            "src-rit-001"
+          ]
+        },
+        {
+          "place": "Modern urban practice",
+          "practice": "Shortened, or a few days at a Theravada vihar",
+          "sources": [
+            "src-rit-001"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "kayta-puja",
+      "topic": "Form by caste",
+      "variants": [
+        {
+          "place": "Most Newar castes",
+          "practice": "One-day Keta/Kayta Puja",
+          "sources": [
+            "src-rit-043"
+          ]
+        },
+        {
+          "place": "Shakya and Vajracharya",
+          "practice": "Replaced by multi-day monastic initiation",
+          "sources": [
+            "src-rit-043",
+            "src-rit-057"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "bare-chuyegu",
+      "topic": "Number of days",
+      "variants": [
+        {
+          "place": "Most accounts",
+          "practice": "About four days",
+          "sources": [
+            "src-rit-057",
+            "src-rit-058",
+            "src-rit-059"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-wedding",
+      "topic": "Jyapu vs other Newar sequence",
+      "variants": [
+        {
+          "place": "Jyapu (Shrestha 2026)",
+          "practice": "Groom traditionally does not fetch bride; khwa swayegu before wanjala",
+          "sources": [
+            "src-rit-035"
+          ]
+        },
+        {
+          "place": "Other Newars",
+          "practice": "Wanjala before khwa swayegu",
+          "sources": [
+            "src-rit-035"
+          ]
+        },
+        {
+          "place": "Farmer castes historically",
+          "practice": "No swayamvar or kanyadan two generations ago",
+          "sources": [
+            "src-rit-001"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "janku-ceremony",
+      "topic": "Ages of later Janku",
+      "variants": [
+        {
+          "place": "Rubin / Hinduism Today",
+          "practice": "Chandraratha at 1000 months; fifth at 110y10m10d",
+          "sources": [
+            "src-rit-004",
+            "src-rit-001"
+          ]
+        },
+        {
+          "place": "Nepali Times",
+          "practice": "Second at 82y4m4d; fifth at 105y8m8d",
+          "sources": [
+            "src-rit-039"
+          ]
+        },
+        {
+          "place": "nepaliaustralian blog",
+          "practice": "Second at 83y4m4d",
+          "sources": [
+            "src-rit-050"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "newar-death-rites",
+      "topic": "Women at cremation",
+      "variants": [
+        {
+          "place": "Shakya and Vajracharya families",
+          "practice": "Women do not go to the cremation site",
+          "sources": [
+            "src-rit-042"
+          ]
+        },
+        {
+          "place": "Other Newar groups",
+          "practice": "Women may join or lead the procession",
+          "sources": [
+            "src-rit-042"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "vajracharya-priests",
+      "topic": "Priest of Jyapu families",
+      "variants": [
+        {
+          "place": "Kathmandu and Patan",
+          "practice": "Vajracharya",
+          "sources": [
+            "src-rit-055"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Rajopadhyaya Brahman",
+          "sources": [
+            "src-rit-055"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "kumari-of-patan",
+      "topic": "Kumari caste by city",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Bajracharya girls of Hakha Bahal",
+          "sources": [
+            "src-rit-010",
+            "src-rit-009"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Shakya girls",
+          "sources": [
+            "src-rit-009"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Shakya and Bajracharya",
+          "sources": [
+            "src-rit-009"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "ganesh-worship",
+      "topic": "The four Binayaks",
+      "variants": [
+        {
+          "place": "Most lists",
+          "practice": "Ashok, Surya, Jal, Chandra",
+          "sources": [
+            "src-rit-023",
+            "src-rit-028",
+            "src-rit-029"
+          ]
+        },
+        {
+          "place": "Karyabinayak article",
+          "practice": "Karya Binayak in place of Chandra",
+          "sources": [
+            "src-rit-027"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "topic": "Name usage",
+      "variants": [
+        {
+          "place": "Bungamati",
+          "practice": "Bungadyah",
+          "sources": [
+            "src-rit-062"
+          ]
+        },
+        {
+          "place": "Elsewhere in the valley",
+          "practice": "Karunamaya; Hindus Rato Machhindranath",
+          "sources": [
+            "src-rit-062"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "kumbheshwar-shiva",
+      "topic": "Festival linga",
+      "variants": [
+        {
+          "place": "HAV database",
+          "practice": "Golden snake-coiled linga used once a year",
+          "sources": [
+            "src-rit-016"
+          ]
+        },
+        {
+          "place": "Wikipedia",
+          "practice": "Silver sheath on linga in pond pavilion",
+          "sources": [
+            "src-rit-026"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "ajima-mother-goddesses",
+      "topic": "Harati temple location at Swayambhu",
+      "variants": [
+        {
+          "place": "Republica",
+          "practice": "Right behind the stupa",
+          "sources": [
+            "src-rit-020"
+          ]
+        },
+        {
+          "place": "swoyambhustupa.com",
+          "practice": "Northwest of the stupa",
+          "sources": [
+            "src-rit-025"
+          ]
+        }
+      ],
+      "domain": "rit"
+    },
+    {
+      "entityId": "ropain-transplanting",
+      "topic": "Rice transplanting and Sinajya",
+      "variants": [
+        {
+          "place": "Nepal generally",
+          "practice": "Asar 15 is celebrated nationwide with dahi-chiura and Asare songs; the Newar Jyapu term for the planting season is sinajya.",
+          "sources": [
+            "src-lang-011",
+            "src-lang-012",
+            "src-lang-043",
+            "src-lang-045"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "bahal-courtyard",
+      "topic": "Baha and Bahi: Newar Monastic Courtyards",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Patan has an especially dense concentration of monastic courtyards: 185 within the four ancient stupas, according to the Patan Museum.",
+          "sources": [
+            "src-arch-007",
+            "src-arch-046",
+            "src-arch-037",
+            "src-arch-031"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "chaitya",
+      "topic": "Chaitya: Votive Stupas",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Over two centuries Patan craftsmen designed completely new chaitya types, which were then copied in the neighbouring capitals.",
+          "sources": [
+            "src-arch-045",
+            "src-arch-046",
+            "src-arch-007"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-pagoda-architecture",
+      "topic": "Newar Pagoda Architecture",
+      "variants": [
+        {
+          "place": "Patan and Bhaktapur",
+          "practice": "Only two free-standing five-roofed temples exist: Kumbheshwar in Patan and Nyatapola in Bhaktapur.",
+          "sources": [
+            "src-arch-032",
+            "src-arch-033",
+            "src-arch-031",
+            "src-arch-051"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "jyapu-attire-female",
+      "topic": "Jyapu and Newa women's traditional attire",
+      "variants": [
+        {
+          "place": "Thecho, Lalitpur",
+          "practice": "Women in the Mataya procession combine haku patasi with guniyo cholo, silver chains and pauju anklets (Kathmandu Post, 2025).",
+          "sources": [
+            "src-cloth-001",
+            "src-cloth-002",
+            "src-cloth-003",
+            "src-cloth-018"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-bridal-attire",
+      "topic": "Newa bridal attire",
+      "variants": [
+        {
+          "place": "Kathmandu Jyapu community",
+          "practice": "Red dufanga cloth covers the bride's vehicle and the groom's patriarch wears a bhulaya ga (Shrestha, 2026).",
+          "sources": [
+            "src-cloth-002",
+            "src-cloth-004",
+            "src-cloth-006",
+            "src-cloth-009",
+            "src-cloth-010"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "tayo-necklace",
+      "topic": "Tayo (Newa ritual necklace)",
+      "variants": [
+        {
+          "place": "Interpretations",
+          "practice": "Onlinekhabar says it symbolises the Kathmandu Valley, the Five Buddhas and the universe; the Rubin Museum essay stresses that conflicting Hindu and Buddhist readings all coexist.",
+          "sources": [
+            "src-cloth-006",
+            "src-cloth-004",
+            "src-cloth-002",
+            "src-cloth-012",
+            "src-cloth-007"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "jyapu-samaj-lalitpur",
+      "topic": "Jyapu Samaj, Lalitpur (Yala)",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "In Kathmandu the comparable body is Jyapu Maha Guthi, which coordinates around 60 guthis; Jyapu Day in Kathmandu is organised by the Jyapu Culture Development Trust.",
+          "sources": [
+            "src-hist-004",
+            "src-hist-005",
+            "src-hist-006",
+            "src-hist-007",
+            "src-hist-010",
+            "src-hist-008"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-handloom-weaving",
+      "topic": "Newa handloom weaving and dyeing",
+      "variants": [
+        {
+          "place": "Lalitpur",
+          "practice": "Jyapu weavers and Ranjitkar dyers made the black patasi locally (Global InCH).",
+          "sources": [
+            "src-cloth-001",
+            "src-cloth-002",
+            "src-cloth-003",
+            "src-cloth-009"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-wood-carving",
+      "topic": "Newar Wood Carving",
+      "variants": [
+        {
+          "place": "Bungamati",
+          "practice": "Widely described as the valley's centre of woodcarving.",
+          "sources": [
+            "src-arch-041",
+            "src-arch-042",
+            "src-arch-034",
+            "src-arch-056",
+            "src-arch-014"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Shilpakar families have carved replicas of masterpieces in Bhaktapur and Patan Durbar Squares.",
+          "sources": [
+            "src-arch-041",
+            "src-arch-042",
+            "src-arch-034",
+            "src-arch-056",
+            "src-arch-014"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "ghode-jatra",
+      "topic": "Ghode Jatra",
+      "variants": [
+        {
+          "place": "Lalitpur",
+          "practice": "A one-horse race at Bal Kumari, described by Onlinekhabar as racing a one-eyed horse.",
+          "sources": [
+            "src-fest-039",
+            "src-fest-040",
+            "src-fest-037"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "State horse parade at Tundikhel.",
+          "sources": [
+            "src-fest-039",
+            "src-fest-040",
+            "src-fest-037"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "krishna-janmashtami-patan",
+      "topic": "Krishna Janmashtami at Krishna Mandir, Patan",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "The Gai Jatra stick dance (Ghintang Ghisi) continues until Krishna Janmashtami.",
+          "sources": [
+            "src-fest-022",
+            "src-fest-023",
+            "src-fest-024",
+            "src-fest-025",
+            "src-fest-017"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "mataya",
+      "topic": "Mataya (Festival of Lights of Patan)",
+      "variants": [
+        {
+          "place": "Thecho (Godawari)",
+          "practice": "A Mataya with satirical performances is also held in Thecho, on the day after Gai Jatra, according to Ekantipur.",
+          "sources": [
+            "src-fest-015",
+            "src-fest-016",
+            "src-fest-017",
+            "src-fest-012"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Kathmandu does not hold Mataya; its Gai Jatra procession is larger than Patan's, according to Wikipedia.",
+          "sources": [
+            "src-fest-015",
+            "src-fest-016",
+            "src-fest-017",
+            "src-fest-012"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "nag-panchami",
+      "topic": "Nag Panchami in the Kathmandu Valley",
+      "variants": [
+        {
+          "place": "Kathmandu (Nag Pokhari, Naxal)",
+          "practice": "A bronze serpent head on a pedestal in the pond is ceremonially bathed in milk (Nepali Times).",
+          "sources": [
+            "src-gapb-027",
+            "src-gapb-028",
+            "src-gapb-029"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "pancha-dan",
+      "topic": "Pancha Dan (Panjaran)",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Dipankara figures gather at the end of the procession at Nag Bahal.",
+          "sources": [
+            "src-fest-021",
+            "src-fest-017"
+          ]
+        },
+        {
+          "place": "Kathmandu and Lalitpur",
+          "practice": "Dates of Panjaran vary between towns.",
+          "sources": [
+            "src-fest-021",
+            "src-fest-017"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "topic": "Swasthani, Shree Panchami and Sila Chahre (festivals of Sila)",
+      "variants": [
+        {
+          "place": "Sankhu",
+          "practice": "The Swasthani observance overlaps with the Madhav Narayan observance and the Sali Nadi fair; Onlinekhabar explains that Madhav Narayan and Swasthani are names of Vishnu and Bajrayogini for the month of Magh.",
+          "sources": [
+            "src-gapb-022",
+            "src-gapb-023",
+            "src-gapb-024",
+            "src-gapb-025",
+            "src-gapb-026",
+            "src-gapb-021"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "yomari-punhi",
+      "topic": "Yomari Punhi",
+      "variants": [
+        {
+          "place": "Harisiddhi and Thecho",
+          "practice": "Sacred masked dances are performed at these villages at the southern end of the valley.",
+          "sources": [
+            "src-fest-035",
+            "src-fest-036"
+          ]
+        },
+        {
+          "place": "Sankhu",
+          "practice": "A procession for Ganesh is held.",
+          "sources": [
+            "src-fest-035",
+            "src-fest-036"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "lalitpur-name-legend",
+      "topic": "How Lalitpur got its name",
+      "variants": [
+        {
+          "place": "Lalitpur",
+          "practice": "Several naming stories exist; another links Kumbheshwar (\"lord of the water pot\") to a pilgrim who recovered his lost vessel there.",
+          "sources": [
+            "src-lang-042",
+            "src-lang-040",
+            "src-lang-001",
+            "src-lang-032"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "aila",
+      "topic": "Aila (Newar distilled spirit)",
+      "variants": [
+        {
+          "place": "Households",
+          "practice": "Some families flavour aila with fruits, flowers or herbs; millet gives a stronger taste than rice.",
+          "sources": [
+            "src-food-011",
+            "src-food-010",
+            "src-food-035",
+            "src-food-012",
+            "src-food-031"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "alu-tama",
+      "topic": "Alu Tama (potato and bamboo shoot curry)",
+      "variants": [
+        {
+          "place": "Kathmandu Valley",
+          "practice": "Ingredients vary: some versions add beans, soybeans or dried radish.",
+          "sources": [
+            "src-food-005",
+            "src-food-001",
+            "src-food-017",
+            "src-food-038",
+            "src-food-012",
+            "src-food-033"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "beaten-rice-baji",
+      "topic": "Baji (beaten rice)",
+      "variants": [
+        {
+          "place": "Madhyapur Thimi",
+          "practice": "Om Dhaubhadel names beaten rice from Tigani in Madhyapur Thimi as the best, especially with Bhaktapur's Juju Dhau.",
+          "sources": [
+            "src-food-029",
+            "src-food-030",
+            "src-food-002",
+            "src-food-017",
+            "src-food-012"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "dhau-baji",
+      "topic": "Dhau Baji (curd with beaten rice)",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Juju Dhau is a favoured curd; Om Dhaubhadel pairs it with beaten rice from Tigani, Madhyapur Thimi.",
+          "sources": [
+            "src-food-014",
+            "src-food-029",
+            "src-food-017",
+            "src-food-012"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "ghya-chaku",
+      "topic": "Ghya Chaku (ghee and molasses)",
+      "variants": [
+        {
+          "place": "Tokha",
+          "practice": "Tokha, north of Kathmandu, is known for making chaku.",
+          "sources": [
+            "src-food-003",
+            "src-food-017",
+            "src-food-033"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "kachila",
+      "topic": "Kachila",
+      "variants": [
+        {
+          "place": "Kathmandu Valley",
+          "practice": "Usually buffalo; lamb is also used.",
+          "sources": [
+            "src-food-026",
+            "src-food-008",
+            "src-food-021",
+            "src-food-019",
+            "src-food-001"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "samay-baji",
+      "topic": "Samay Baji",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Large samay mounds are displayed and distributed during Yenya (Indra Jatra); the Lakhey is said to spread the food on Upaku day.",
+          "sources": [
+            "src-food-002",
+            "src-food-005",
+            "src-food-024",
+            "src-food-017",
+            "src-food-012",
+            "src-food-033",
+            "src-food-001"
+          ]
+        },
+        {
+          "place": "Households across the valley",
+          "practice": "Components vary by family: some add chatamari, fried fish, egg, radish and potato pickles, aila, or sweets; the core of beaten rice, soybeans and ginger stays constant.",
+          "sources": [
+            "src-food-002",
+            "src-food-005",
+            "src-food-024",
+            "src-food-017",
+            "src-food-012",
+            "src-food-033",
+            "src-food-001"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "keshav-narayan-chowk-patan-museum",
+      "topic": "Keshav Narayan Chowk and the Patan Museum",
+      "variants": [
+        {
+          "place": "Sources",
+          "practice": "Wikipedia's infobox gives 1982 as the museum's founding year (when restoration began); the opening year is 1997.",
+          "sources": [
+            "src-arch-025",
+            "src-arch-026",
+            "src-arch-027"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "manga-hiti",
+      "topic": "Manga Hiti",
+      "variants": [
+        {
+          "place": "Hadigaon, Kathmandu",
+          "practice": "A spout at Hadigaon is recorded around 550 CE, but Manga Hiti is the oldest still working on record.",
+          "sources": [
+            "src-arch-020",
+            "src-arch-021",
+            "src-arch-033"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "uku-bahal",
+      "topic": "Uku Bahal (Rudravarna Mahavihar)",
+      "variants": [
+        {
+          "place": "Sources",
+          "practice": "The 6th–7th century founding by Shivadeva is a tradition. Other sources date the present building to the 17th century or later.",
+          "sources": [
+            "src-arch-056",
+            "src-arch-057",
+            "src-arch-010",
+            "src-arch-037"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "kathmandu-valley",
+      "topic": "The Kathmandu Valley",
+      "variants": [
+        {
+          "place": "Origin legend",
+          "practice": "The Buddhist Swayambhu Purana credits Manjushri with draining the lake; a Hindu account credits Krishna, after which the Gopals settled the valley.",
+          "sources": [
+            "src-hist-036",
+            "src-hist-037",
+            "src-hist-038",
+            "src-hist-040"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "licchavi-period",
+      "topic": "The Licchavi Period",
+      "variants": [
+        {
+          "place": "Dating",
+          "practice": "Sources differ on the end date: some give the last inscription (733 CE), others the start of Nepal Sambat and the Thakuri era (879 CE).",
+          "sources": [
+            "src-hist-021",
+            "src-hist-038",
+            "src-hist-037",
+            "src-hist-034"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "malla-period",
+      "topic": "The Malla Period",
+      "variants": [
+        {
+          "place": "Kathmandu, Lalitpur, Bhaktapur",
+          "practice": "Each kingdom had its own territory: Bhaktapur reached east to the Dudh Kosi, Kathmandu north and west to Nuwakot, and Patan south to Makwanpur.",
+          "sources": [
+            "src-hist-022",
+            "src-hist-039",
+            "src-hist-040",
+            "src-hist-034",
+            "src-hist-001",
+            "src-hist-045"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-caste-structure",
+      "topic": "Newar Social Structure",
+      "variants": [
+        {
+          "place": "Bhaktapur vs Kathmandu and Lalitpur",
+          "practice": "Choice of family priest for Jyapu differs: Rajopadhyaya in Bhaktapur, often Vajracharya in Kathmandu and Lalitpur.",
+          "sources": [
+            "src-hist-034",
+            "src-hist-045",
+            "src-hist-008",
+            "src-hist-001"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-people",
+      "topic": "The Newar (Newa) People",
+      "variants": [
+        {
+          "place": "Kathmandu, Lalitpur and Bhaktapur",
+          "practice": "The three historic royal cities developed distinct traditions; for example, Jyapu families in Bhaktapur generally use Rajopadhyaya Brahmin priests, while many in Kathmandu and Lalitpur use Vajracharya priests (per Wikipedia's Newar caste system article).",
+          "sources": [
+            "src-hist-001",
+            "src-hist-021",
+            "src-hist-034",
+            "src-hist-036",
+            "src-hist-040"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "bhusya",
+      "topic": "Bhusya cymbals",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "In theory not used to accompany the ritual mū dhimay in the lower part of the city, but required by yalepvaḥ dhimay groups and dhime groups elsewhere in the valley.",
+          "sources": [
+            "src-music-009",
+            "src-music-020",
+            "src-music-024",
+            "src-music-030",
+            "src-music-031"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "dha",
+      "topic": "Dha (Dhaa) drum",
+      "variants": [
+        {
+          "place": "Lubhu (Lalitpur)",
+          "practice": "The Lubhoo Dhaa Khala plays dha and khin with tah and bhusya cymbals; once restricted to Shrestha men, now about half women.",
+          "sources": [
+            "src-music-022",
+            "src-music-011",
+            "src-music-037",
+            "src-music-009",
+            "src-music-024",
+            "src-music-025"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Gunla groups such as the Tamrakar Gunla Baajan Khala teach dha baja for the dawn procession to Swayambhu.",
+          "sources": [
+            "src-music-022",
+            "src-music-011",
+            "src-music-037",
+            "src-music-009",
+            "src-music-024",
+            "src-music-025"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "khin",
+      "topic": "Khin drum (Dapha khin / Lala khin)",
+      "variants": [
+        {
+          "place": "Patan (Lalitpur)",
+          "practice": "The dapha khin is appreciated above all other drums.",
+          "sources": [
+            "src-music-018",
+            "src-music-009",
+            "src-music-014",
+            "src-music-017",
+            "src-music-037",
+            "src-music-024",
+            "src-music-016"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Bhaktapur is better known for the pashchima drum; the lala khin is central to its dapha groups.",
+          "sources": [
+            "src-music-018",
+            "src-music-009",
+            "src-music-014",
+            "src-music-017",
+            "src-music-037",
+            "src-music-024",
+            "src-music-016"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "naykhin",
+      "topic": "Naykhin drum",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "The practice has died out; the Swa Bigu procession during Gai Jatra has revived some temple-visiting music.",
+          "sources": [
+            "src-music-010",
+            "src-music-024",
+            "src-music-009",
+            "src-music-002"
+          ]
+        },
+        {
+          "place": "Patan, Kathmandu and Bhaktapur",
+          "practice": "Monthly training offered by the Nepal Rastriya Khadgi Samaj.",
+          "sources": [
+            "src-music-010",
+            "src-music-024",
+            "src-music-009",
+            "src-music-002"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "pashchima",
+      "topic": "Pashchima drum",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "Bhaktapur is renowned for pashchima playing.",
+          "sources": [
+            "src-music-002",
+            "src-music-016",
+            "src-music-018",
+            "src-music-009",
+            "src-music-033"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "ponga",
+      "topic": "Ponga trumpet",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Played with dhime groups in the southern neighbourhoods; the mā dhimay is associated with ponga in northern neighbourhoods according to one informant.",
+          "sources": [
+            "src-music-009",
+            "src-music-024",
+            "src-music-034"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "nepal-bhasa-basic-vocabulary",
+      "topic": "First words in Nepal Bhasa",
+      "variants": [
+        {
+          "place": "Kathmandu Buddhist neighbourhoods",
+          "practice": "\"Taremam\" is described as a morning greeting used mainly in Buddhist areas of Kathmandu.",
+          "sources": [
+            "src-lang-027",
+            "src-lang-028",
+            "src-lang-029"
+          ]
+        },
+        {
+          "place": "Dolakha",
+          "practice": "A different greeting, \"syaudai\", is recorded for the Dolakha dialect.",
+          "sources": [
+            "src-lang-027",
+            "src-lang-028",
+            "src-lang-029"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "dapha-bhajan",
+      "topic": "Dapha bhajan",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "The traditional home of dapha, studied in detail by Richard Widdess.",
+          "sources": [
+            "src-music-016",
+            "src-music-018",
+            "src-music-017",
+            "src-music-002",
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Lalitpur",
+          "practice": "The Bhimsen Mandir Dapha Bhajan is active in Patan; the Lubhu Mahalaxmi Dapha Khalah was revived in Lubhu.",
+          "sources": [
+            "src-music-016",
+            "src-music-018",
+            "src-music-017",
+            "src-music-002",
+            "src-music-009"
+          ]
+        },
+        {
+          "place": "Various khalas",
+          "practice": "Rules vary between different dapha groups.",
+          "sources": [
+            "src-music-016",
+            "src-music-018",
+            "src-music-017",
+            "src-music-002",
+            "src-music-009"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "nasa-dyah-music-guild",
+      "topic": "Nasa Dyah music guilds and apprenticeship",
+      "variants": [
+        {
+          "place": "Kathmandu",
+          "practice": "Strictest rules: teaching in principle every twelve years, in the three summer months, in a dedicated house; includes bamboo-pole acrobatics in northern quarters.",
+          "sources": [
+            "src-music-009",
+            "src-music-008",
+            "src-music-013",
+            "src-music-025",
+            "src-music-035",
+            "src-music-002"
+          ]
+        },
+        {
+          "place": "Patan (Lalitpur)",
+          "practice": "More liberal rules; teaching not bound to a ritual calendar; an intermediate atonement rite (kṣamā pūjā) is optional.",
+          "sources": [
+            "src-music-009",
+            "src-music-008",
+            "src-music-013",
+            "src-music-025",
+            "src-music-035",
+            "src-music-002"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Apprenticeships require offerings to Ganesh, Kumar, Nasa Dyah and Haimādyaḥ.",
+          "sources": [
+            "src-music-009",
+            "src-music-008",
+            "src-music-013",
+            "src-music-025",
+            "src-music-035",
+            "src-music-002"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "digu-dyah",
+      "topic": "Digu Dyah (Lineage Deity Worship)",
+      "variants": [
+        {
+          "place": "Newar vs non-Newar",
+          "practice": "Newars hold Digu Puja yearly; non-Newar Dewali puja is held once in three, five or twelve years.",
+          "sources": [
+            "src-rit-005",
+            "src-rit-015"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "dyah-chhen",
+      "topic": "Dyah Chhen (God House)",
+      "variants": [
+        {
+          "place": "Bhaktapur",
+          "practice": "The Tachapal Aagam Dyo Chhen is linked with the Salan Ganesh.",
+          "sources": [
+            "src-rit-024",
+            "src-rit-015"
+          ]
+        },
+        {
+          "place": "Patan",
+          "practice": "At Kwa Baha the secret shrine is located directly above the public shrine.",
+          "sources": [
+            "src-rit-024",
+            "src-rit-015"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "hindu-buddhist-syncretism",
+      "topic": "Hindu–Buddhist Coexistence among Newars",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Described as the most Buddhist of the three cities.",
+          "sources": [
+            "src-rit-055",
+            "src-rit-056",
+            "src-rit-062",
+            "src-rit-010",
+            "src-rit-063",
+            "src-rit-057"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Mainly Hindu; Jyapus invite Brahman priests.",
+          "sources": [
+            "src-rit-055",
+            "src-rit-056",
+            "src-rit-062",
+            "src-rit-010",
+            "src-rit-063",
+            "src-rit-057"
+          ]
+        },
+        {
+          "place": "Kathmandu",
+          "practice": "Mixed.",
+          "sources": [
+            "src-rit-055",
+            "src-rit-056",
+            "src-rit-062",
+            "src-rit-010",
+            "src-rit-063",
+            "src-rit-057"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "nasa-dyah",
+      "topic": "Nasa Dyah (God of Music and Dance)",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Bernède notes that in Patan the ksama puja stage of dhime apprenticeship is optional.",
+          "sources": [
+            "src-rit-014",
+            "src-rit-006",
+            "src-rit-032"
+          ]
+        },
+        {
+          "place": "Origins",
+          "practice": "Some people hold that Nasa Dyah is a purely local god unrelated to other deities; scholars link him to Shiva and to Buddhist traditions.",
+          "sources": [
+            "src-rit-014",
+            "src-rit-006",
+            "src-rit-032"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    },
+    {
+      "entityId": "newar-buddhism",
+      "topic": "Newar Buddhism (Vajrayana)",
+      "variants": [
+        {
+          "place": "Patan",
+          "practice": "Described as the most Buddhist of the three cities; Bajracharya.org lists 18 main bahals (sources disagree on the exact count).",
+          "sources": [
+            "src-rit-008",
+            "src-rit-015",
+            "src-rit-057",
+            "src-rit-059",
+            "src-rit-056",
+            "src-rit-055",
+            "src-rit-060",
+            "src-rit-061"
+          ]
+        },
+        {
+          "place": "Bhaktapur",
+          "practice": "Mainly Hindu; Jyapu families there usually invite Brahman priests rather than Vajracharyas.",
+          "sources": [
+            "src-rit-008",
+            "src-rit-015",
+            "src-rit-057",
+            "src-rit-059",
+            "src-rit-056",
+            "src-rit-055",
+            "src-rit-060",
+            "src-rit-061"
+          ]
+        }
+      ],
+      "domain": "entity-file"
+    }
+  ]
+}

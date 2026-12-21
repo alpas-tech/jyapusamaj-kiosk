@@ -1,0 +1,18 @@
+{
+ "id": "topic-pancha-dan",
+ "hash": "5466ef17b5ba",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7806,
+ "text": "Pancha Dan. A yearly Newar Buddhist almsgiving festival in the holy month of Gunla, when the Buddhist community gives grain, salt and money to Vajracharya and Shakya, and Dipankara Buddha images are displayed. It is the annual form of Samyak. It keeps alive the giving relationship between Newar Buddhist householders and the hereditary monastic castes.",
+ "seconds": 23.25,
+ "charsPerSec": 15.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

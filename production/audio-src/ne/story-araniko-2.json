@@ -1,0 +1,17 @@
+{
+ "id": "story-araniko-2",
+ "hash": "d71e059788b0",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7996,
+ "text": "तिब्बतमा अरनिकोले स्तूप निर्माणको रेखदेख गरे। फाग्पा यति प्रभावित भए कि उनले अरनिकोलाई आफ्नो शिष्य बनाए र चीनमा सम्राटको दरबारतर्फ पठाए।",
+ "seconds": 11.76,
+ "charsPerSec": 11.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-punhi-4",
+ "hash": "409fcf1779e7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7500,
+ "text": "The yomari are offered to Annapurna, goddess of grain, and placed in the grain basket. In the evening children go door to door asking for yomari.",
+ "seconds": 9.475,
+ "charsPerSec": 15.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "topic-mataya",
+ "hash": "b87eebafcb83",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7317,
+ "text": "मतया, पाटनको बत्तीको चाड। पाटनमा मात्र हुने दिनभरिको बौद्ध जात्रा, जुन पवित्र गुंला महिनामा गाईजात्राको भोलिपल्ट हुन्छ। यसमा हजारौँ मानिस बत्ती र पूजा सामग्री लिएर सहरका हरेक स्तूप र चैत्यसम्म पैदल जान्छन्।",
+ "seconds": 15.6,
+ "charsPerSec": 13.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

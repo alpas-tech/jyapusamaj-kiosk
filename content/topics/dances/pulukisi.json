@@ -1,0 +1,175 @@
+{
+  "id": "pulukisi",
+  "category": "dances",
+  "subcategory": "processional animal dance",
+  "title": {
+    "en": "Pulukisi (Indra's elephant dance)",
+    "ne": null,
+    "new": "पुलु किसि"
+  },
+  "altNames": [
+    "Pulu Kisi",
+    "Pulu Kishi",
+    "Tana Kisi"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "पुलुकिसि",
+      "romanized": "Pulukisi",
+      "meaning": "Spelling used for the Bhaktapur elephant figure (Wikipedia)"
+    }
+  ],
+  "summary": "Pulukisi is the white elephant of the god Indra, brought to life by two dancers during Kathmandu's Indra Jatra. Performed by residents of Kilagal, it charges through the crowds as if searching for its captured master.",
+  "description": "Pulukisi represents Indra's white elephant, his vehicle. Two dancers inside the elephant figure move through the crowd as if the elephant were dancing or searching for someone. The Himalayan Times lists it among the official dances of Kathmandu's Indra Jatra (Yenya), performed in Basantapur Durbar Square and in front of the Living Goddess Kumari during her three-day chariot procession. Wikipedia records the belief that the elephant searches the streets for its imprisoned master, sometimes knocking people over. It is accompanied by a musical band and a torch carrier; the Himalayan Times mentions the beats of dhime and bhusya, bells and the chanting of onlookers. Residents of Kilagal tole perform it, and along with Majipa Lakhey it helps clear the way before the chariot procession.",
+  "history": null,
+  "culturalSignificance": "One of the most popular figures of Indra Jatra in Kathmandu.",
+  "religiousSignificance": "Performed in honour of Indra, the king of heaven, whose elephant it represents.",
+  "socialSignificance": "A neighbourhood duty of Kilagal tole in Kathmandu.",
+  "traditions": [
+    "Elephant figure danced by two performers",
+    "Accompanied by a band and torch carrier",
+    "Performed before the Kumari chariot"
+  ],
+  "geography": [
+    "Kilagal tole, Kathmandu",
+    "Basantapur Durbar Square",
+    "Bhaktapur (separate procession)"
+  ],
+  "period": "Living tradition",
+  "communities": [
+    "Residents of Kilagal tole, Kathmandu"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Wikipedia records a Pulukisi procession in Bhaktapur that begins at Lakulachhen and moves toward Dattatraya Square."
+    }
+  ],
+  "practices": [
+    "Two dancers form the elephant",
+    "Crowd control with Majipa Lakhey before the chariot"
+  ],
+  "process": null,
+  "symbolism": [
+    "The elephant searching for its imprisoned master Indra"
+  ],
+  "events": [
+    "Indra Jatra (Yenya)",
+    "Kumari chariot procession"
+  ],
+  "facts": [
+    "Two dancers form the body of the elephant.",
+    "Pulukisi is performed by residents of Kilagal tole.",
+    "The elephant is said to be searching for its master, Indra."
+  ],
+  "audiences": {
+    "child": "During Indra Jatra, a big white elephant runs through the crowds in Kathmandu. Two dancers are hiding inside it! The elephant is looking for its master, the god Indra.",
+    "tourist": "See Pulukisi during Indra Jatra (September) around Basantapur Durbar Square and the Kumari chariot route. It moves fast and into the crowd, so keep some space.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "yenya-indra-jatra",
+      "relation": "performed during"
+    },
+    {
+      "id": "lakhe-dance",
+      "relation": "clears the way alongside Majipa Lakhey"
+    },
+    {
+      "id": "devi-pyakhan",
+      "relation": "also from Kilagal"
+    },
+    {
+      "id": "halchowk-bhairab-dance",
+      "relation": "fellow official Indra Jatra dance"
+    },
+    {
+      "id": "dhime",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "bhusya",
+      "relation": "accompanied by"
+    }
+  ],
+  "sources": [
+    "src-gapb-008",
+    "src-gapb-009"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "masked-dance",
+    "palette": [
+      "#f5f5f5",
+      "#9e9e9e",
+      "#c62828",
+      "#f9a825"
+    ],
+    "features": [
+      "White elephant figure",
+      "Two dancers inside",
+      "Torch carrier and musicians",
+      "Crowded festival street"
+    ],
+    "caption": "Artistic reconstruction of Pulukisi at Indra Jatra"
+  },
+  "story": {
+    "title": "The elephant who lost his master",
+    "scenes": [
+      {
+        "heading": "A captured god",
+        "narration": "The festival story tells that the god Indra was captured and imprisoned in the Kathmandu Valley.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A lonely elephant",
+        "narration": "His white elephant, Pulukisi, was left alone and began to roam the streets, searching for his master.",
+        "visual": "masked-dance"
+      },
+      {
+        "heading": "Into the crowd",
+        "narration": "During Indra Jatra, two dancers from Kilagal tole become the elephant and charge through the crowds, sometimes knocking people over.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Before the goddess",
+        "narration": "With drums, cymbals and a torch carrier, Pulukisi dances before the chariot of the Living Goddess Kumari and helps clear the way.",
+        "visual": "musicians"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "How many dancers form Pulukisi?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Eight"
+      ],
+      "answer": 1,
+      "explain": "Two dancers form the elephant."
+    },
+    {
+      "q": "Whose elephant is Pulukisi?",
+      "options": [
+        "Shiva's",
+        "Indra's",
+        "Ganesh's",
+        "The king's"
+      ],
+      "answer": 1,
+      "explain": "Pulukisi is the white elephant of Indra."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,87 @@
+{
+  "id": "guthi-system",
+  "category": "community-institutions",
+  "subcategory": "community-trusts",
+  "title": { "en": "The Guthi System", "ne": "गुठी", "new": "गुथि" },
+  "altNames": ["Guthi", "Gosthi", "Goṣṭhī", "Sana Guthi", "Si Guthi", "Guthi Sansthan"],
+  "nepalBhasa": [
+    { "term": "गुथि", "romanized": "guthi", "meaning": "Community trust or association, usually endowed with land" },
+    { "term": null, "romanized": "guthiyar", "meaning": "A member of a guthi" },
+    { "term": null, "romanized": "thakali", "meaning": "The eldest member and head of a guthi, whose consent is needed for most decisions" },
+    { "term": null, "romanized": "sana guthi", "meaning": "Association whose members help a bereaved family carry out funeral and death rites" },
+    { "term": null, "romanized": "si guthi", "meaning": "Death-rite association; members pool funds to cover funerals of member families" }
+  ],
+  "summary": "Guthis are Newar community trusts, often endowed with land, that fund and run festivals, temple care, rest houses, water spouts and funerals. Traced back to the fifth century, they still organise many of the Kathmandu Valley's great processions, including Patan's Rato Machhindranath (Bunga Dyah) chariot festival.",
+  "description": "A guthi is a socio-economic institution of the Newar community that meets its religious and social obligations from the income of land it owns or leases. Land donated to a guthi is held in trust and used to restore temples, maintain rest houses (pati), priests' houses (math) and stone water spouts (hiti), and to pay for festivals and rituals. Each guthi is led by its thakali, the eldest member, and its members are called guthiyar; membership is often based on caste, lineage or neighbourhood. There are many kinds of guthi. Private guthis serve only members of one lineage, while public guthis serve wider communities. Named types include sana guthi and si guthi for death rites, as well as guthis for festivals (jatra), worship (puja), music (baja) and dance (nach). Death-rite guthis are described as among the most important: when a member dies, the other members help the family organise the funeral and the rites that follow. One Jyapu si guthi in Kathmandu, for example, holds a feast twice a year, on Yomari Punhi and six months later, and keeps surplus funds to cover death rituals for member families. Guthis primarily run the valley's major processions, such as the Bunga Dyah (Rato Machhindranath) and Jana Baha Dyah jatras. Smaller guthis carry specific duties, such as supplying drinking water during the Rato Machhindranath Jatra in Patan.",
+  "history": "Guthis can be traced back to fifth-century Nepal; one account credits the Licchavi king Manadeva with starting the practice by donating private property. Malla-period guthi endowments preserved the valley's art, architecture and religious literature. Under the Ranas, guthi land was taken for palaces, government buildings including Singha Durbar, and hospitals, which wiped out many guthis. In 1964 the government set up a corporation, the Guthi Sansthan, to bring guthi land under state management; after the 1964 land reform, amendments allowed guthi land to be sold and land-swapping rules led to the loss of fertile guthi land. Today the Guthi Sansthan oversees about 1.45 million ropanis of land and some 2,335 public guthis. Private guthis are not recorded by the state.",
+  "culturalSignificance": "Guthis are the backbone of Newar festival life: they pay for and organise chariot processions, masked dances, music groups and temple rituals, and they own ritual assets such as chariots, images and jewellery. Lineage deities (kuladevata) are usually maintained by guthis.",
+  "religiousSignificance": "Guthis fund daily and annual worship at temples and monasteries and ensure that death rites are performed correctly so that, in Newar belief, the soul can rest in peace.",
+  "socialSignificance": "Guthis were founded for social harmony, mutual cooperation and collaboration. Membership of a funeral guthi has also acted as a marker and guardian of social status; people excluded from their old funeral guthi have sometimes formed new ones. Modernisation, migration, falling land income and nationalisation have caused many guthis to shrink or disappear; one Kathmandu guthi fell from 64 member families to five.",
+  "traditions": ["Annual guthi feasts (bhoj)", "Funeral assistance by sana guthi members", "Festival organisation by jatra guthis", "Music and dance guthis"],
+  "geography": ["Kathmandu Valley", "Lalitpur (Patan)", "Kathmandu", "Bhaktapur"],
+  "period": "From c. 5th century CE to present",
+  "communities": ["Newar", "Jyapu", "All Newar castes"],
+  "regionalVariations": [
+    { "place": "Kathmandu", "note": "Jyapu Maha Guthi oversees about 60 Jyapu guthis with about 200,000 members; Nardevi Guthi deals with the government for 24 Jyapu festivals." },
+    { "place": "Lalitpur (Mikhabahal Tole)", "note": "Jyapu Samaj describes a Degu Puja Guthi of 825 members, a Sana Guthi of the eldest male member of each family, and a Manka Guthi in this neighbourhood." },
+    { "place": "Newar death rites generally", "note": "A 2022 study names three death-rite bodies: Sanaa Guthi, Sii Guthi and Bichaa Guthi. Sources consulted do not give a single, consistent division of duties between them." }
+  ],
+  "practices": ["Holding land in trust", "Funding festivals and temple maintenance", "Organising funerals", "Holding communal feasts"],
+  "process": null,
+  "symbolism": [],
+  "events": ["Guthi Sansthan created 1964", "2019 Guthi Bill controversy"],
+  "facts": [
+    "The word guthi comes from the Sanskrit goṣṭhī (गोष्ठी), meaning an association.",
+    "The Guthi Sansthan oversees about 1.45 million ropanis of land and some 2,335 public guthis.",
+    "Guthis primarily run major valley processions such as the Bunga Dyah (Rato Machhindranath) Jatra.",
+    "Each guthi is headed by its eldest member, the thakali."
+  ],
+  "audiences": {
+    "child": "A guthi is like a neighbourhood team. Families join together, share land and money, and use it to look after temples, hold festivals and help each other when someone dies.",
+    "tourist": "When you see a chariot procession, masked dance or temple festival in Patan, a guthi is usually behind it, paying for it and organising the volunteers.",
+    "advanced": "The guthi is a classic example of a land-endowed corporate trust in South Asia. Scholars and activists debate the effects of the 1964 Guthi Sansthan, land reform and land-swapping on guthi solvency; a government study committee under Pabitra Bajracharya reportedly recommended returning guthi assets to the Newar community."
+  },
+  "timeline": [
+    { "date": "5th century CE", "sortYear": 450, "label": "Earliest traces of the guthi system in Licchavi Nepal", "sources": ["src-hist-016", "src-hist-018"] },
+    { "date": "1964 CE", "sortYear": 1964, "label": "Government creates the Guthi Sansthan to manage guthi land", "sources": ["src-hist-016", "src-hist-018"] },
+    { "date": "29 April 2019", "sortYear": 2019, "label": "Guthi Bill tabled in the National Assembly", "sources": ["src-hist-014", "src-hist-016"] }
+  ],
+  "related": [
+    { "id": "guthi-bill-2019", "relation": "threatened by" },
+    { "id": "jyapu-community", "relation": "organised by" },
+    { "id": "rato-machhindranath-jatra", "relation": "organises" },
+    { "id": "newar-death-rites", "relation": "carries out" },
+    { "id": "hiti-water-system", "relation": "maintains" },
+    { "id": "pati-rest-house", "relation": "maintains" },
+    { "id": "licchavi-period", "relation": "originated in" },
+    { "id": "newar-people", "relation": "institution of" }
+  ],
+  "sources": ["src-hist-013", "src-hist-014", "src-hist-015", "src-hist-016", "src-hist-017", "src-hist-018", "src-hist-019", "src-hist-005", "src-hist-040"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "title-only" },
+  "visual": {
+    "template": "community-gathering",
+    "palette": ["#7a1f1f", "#c9a227", "#3b3b3b", "#efe3c8"],
+    "features": ["Guthi members seated in rows for a communal feast", "Leaf plates on the ground", "Eldest member (thakali) at the head", "Temple courtyard setting"],
+    "caption": "Artistic reconstruction of a guthi feast"
+  },
+  "story": {
+    "title": "How a guthi keeps a festival alive",
+    "scenes": [
+      { "heading": "A gift of land", "narration": "Long ago, kings and wealthy families gave land to community trusts called guthis. Giving land was a meritorious act, and taking guthi land was considered a great crime.", "visual": "rice-field" },
+      { "heading": "The harvest pays for the festival", "narration": "The rice and rent from guthi land paid for temple repairs, water spouts, rest houses, feasts and festivals. Each guthi was led by its eldest member, called the thakali.", "visual": "harvest" },
+      { "heading": "Neighbours help in hard times", "narration": "When a member died, fellow guthi members came to help the family organise the funeral and the rites that followed. Funeral guthis are found in every Newar caste.", "visual": "community-gathering" },
+      { "heading": "Changing times", "narration": "In 1964 the government created the Guthi Sansthan to manage guthi land. Land reform, land swaps and migration left many guthis poorer, and some disappeared altogether.", "visual": "timeline" },
+      { "heading": "Still at work today", "narration": "Even so, guthis still run many of the valley's great processions, including Patan's Rato Machhindranath chariot festival. In 2019, thousands rallied in Kathmandu to defend them.", "visual": "chariot" }
+    ]
+  },
+  "quiz": [
+    { "q": "What is a guthi?", "options": ["A type of temple roof", "A Newar community trust", "A kind of drum", "A royal title"], "answer": 1, "explain": "A guthi is a Newar community trust, often endowed with land." },
+    { "q": "Who leads a guthi?", "options": ["The youngest member", "The thakali, the eldest member", "A government officer", "The king"], "answer": 1, "explain": "Each guthi is headed by its thakali, the eldest member." },
+    { "q": "In which year was the Guthi Sansthan created?", "options": ["1768", "1964", "1994", "2015"], "answer": 1, "explain": "The government created the Guthi Sansthan in 1964." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

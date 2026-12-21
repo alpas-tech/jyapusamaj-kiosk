@@ -1,0 +1,219 @@
+[
+  {
+    "entityId": "nepal-bhasa",
+    "topic": "Dialects",
+    "variants": [
+      {
+        "place": "Kathmandu and Lalitpur",
+        "practice": "Yeṃ-Yala Bhāy, the standard dialect",
+        "sources": [
+          "src-lang-001"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Khvapa Bhāy",
+        "sources": [
+          "src-lang-001"
+        ]
+      },
+      {
+        "place": "Dolakha",
+        "practice": "Dvālkhā Bhāy",
+        "sources": [
+          "src-lang-001"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "rato-machhindranath-legend",
+    "topic": "Where the god was found",
+    "variants": [
+      {
+        "place": "Bungamati",
+        "practice": "Born into a family of demons in Bungamati; fetched by king of Bhaktapur, shaman of Kathmandu, farmer of Patan",
+        "sources": [
+          "src-lang-017"
+        ]
+      },
+      {
+        "place": "Assam (Kamarupa)",
+        "practice": "Reborn as 108th son of King Sashi in Assam; inscriptions credit Narendradeva",
+        "sources": [
+          "src-lang-041",
+          "src-lang-013"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "gurumapa-legend",
+    "topic": "Feast timing",
+    "variants": [
+      {
+        "place": "Kathmandu (source A)",
+        "practice": "Night of Holi",
+        "sources": [
+          "src-lang-015"
+        ]
+      },
+      {
+        "place": "Kathmandu (source B)",
+        "practice": "No date given; whole buffalo and one muri of rice",
+        "sources": [
+          "src-lang-018"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumari-legend",
+    "topic": "Clan of the Kumari",
+    "variants": [
+      {
+        "place": "Lalitpur (Patan)",
+        "practice": "Chosen from the Bajracharya clan only",
+        "sources": [
+          "src-lang-038"
+        ]
+      },
+      {
+        "place": "Kathmandu Valley generally",
+        "practice": "Chosen from Bajracharya and Shakya clans",
+        "sources": [
+          "src-lang-039",
+          "src-lang-016"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "kumari-legend",
+    "topic": "Origin legend king",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Jaya Prakash Malla (most popular)",
+        "sources": [
+          "src-lang-016"
+        ]
+      },
+      {
+        "place": "Chronicles",
+        "practice": "Trailokya Malla (c. 1560–1590)",
+        "sources": [
+          "src-lang-016"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "lakhe-legend",
+    "topic": "Lakhe traditions by town",
+    "variants": [
+      {
+        "place": "Kathmandu",
+        "practice": "Majipa Lakhey at Indra Jatra, Ranjitkar dancers",
+        "sources": [
+          "src-lang-014",
+          "src-lang-019"
+        ]
+      },
+      {
+        "place": "Lalitpur",
+        "practice": "Mipwa Lakhey (caption mention only)",
+        "sources": [
+          "src-lang-014"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "jyapu-identity-movement",
+    "topic": "Music emphasis",
+    "variants": [
+      {
+        "place": "Patan",
+        "practice": "34 dhimay groups for 45 Jyapu neighbourhoods (1997); daphā-khiṃ especially valued",
+        "sources": [
+          "src-lang-032"
+        ]
+      },
+      {
+        "place": "Bhaktapur",
+        "practice": "Pacimā drum renowned",
+        "sources": [
+          "src-lang-032"
+        ]
+      },
+      {
+        "place": "Kathmandu",
+        "practice": "Dhunyā pole acrobatics with dhimay",
+        "sources": [
+          "src-lang-032"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "newar-seasonal-folk-songs",
+    "topic": "Season of sinajya songs",
+    "variants": [
+      {
+        "place": "Newa music article",
+        "practice": "Sinajya listed as the summer (Grishma) song",
+        "sources": [
+          "src-lang-043"
+        ]
+      },
+      {
+        "place": "Agricultural practice",
+        "practice": "Associated with rice transplanting at the onset of monsoon",
+        "sources": [
+          "src-lang-011"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "patan-rajkulo",
+    "topic": "Builder of the canal",
+    "variants": [
+      {
+        "place": "Nepali Times 2005",
+        "practice": "Builders unknown; commissioned by Malla kings of Patan",
+        "sources": [
+          "src-lang-034"
+        ]
+      },
+      {
+        "place": "Wikipedia",
+        "practice": "17th-century kings of the three cities commissioned canals",
+        "sources": [
+          "src-lang-035"
+        ]
+      }
+    ]
+  },
+  {
+    "entityId": "nepal-bhasa-revival",
+    "topic": "Year of Rana ban",
+    "variants": [
+      {
+        "place": "Wikipedia Newar language",
+        "practice": "1905",
+        "sources": [
+          "src-lang-001"
+        ]
+      },
+      {
+        "place": "Wikipedia Nepal Bhasa movement",
+        "practice": "1906",
+        "sources": [
+          "src-lang-006"
+        ]
+      }
+    ]
+  }
+]

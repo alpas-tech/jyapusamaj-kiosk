@@ -1,0 +1,17 @@
+{
+ "id": "topic-krishna-janmashtami-patan",
+ "hash": "9d3a9d1a9343",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7129,
+ "text": "पाटनको कृष्ण मन्दिरमा कृष्ण जन्माष्टमी। भदौ कृष्ण अष्टमीमा मनाइने कृष्णको जन्मदिन, जुन दिन हजारौँ मानिस पाटन दरबार क्षेत्रको सत्रौँ शताब्दीको ढुङ्गाको कृष्ण मन्दिरमा लाम लाग्छन् र सहरभरि कृष्णको जात्रा निस्कन्छ।",
+ "seconds": 17.84,
+ "charsPerSec": 11.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

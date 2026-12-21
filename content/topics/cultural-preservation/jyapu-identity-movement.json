@@ -1,0 +1,172 @@
+{
+  "id": "jyapu-identity-movement",
+  "category": "cultural-preservation",
+  "subcategory": "community identity",
+  "title": {
+    "en": "Jyapu identity and cultural pride",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Jyapu Day",
+    "National Jyapu Day",
+    "Jyapu Diwas",
+    "Jyapu Samaj"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "ज्यापू",
+      "romanized": "Jyapu",
+      "meaning": "Newar farmer; explained as from jya (work), \"one who can work\""
+    },
+    {
+      "term": null,
+      "romanized": "Dhimey Baja",
+      "meaning": "traditional ensemble of drums, cymbals and flute historically played by Jyapus"
+    }
+  ],
+  "summary": "Jyapus, the Newar farming community of Kathmandu, Lalitpur and Bhaktapur, have organised to counter old social stigma and celebrate their heritage through Jyapu Samaj, a Jyapu museum and an annual National Jyapu Day held at Yomari Punhi.",
+  "description": "Jyapus are the farmers of Newar society and, by many accounts, its most active cultural community, known for farming, pottery, music and festivals. The community includes the Maharjan, Dangol and Singh groups. The name is explained by a Patan scholar as coming from \"jya\", work: a Jyapu is someone who can work. Historically Jyapus also faced social stigma attached to their caste. To uplift the community, Jyapu Samaj, described in 2017 as an organisation of over 40,000 Jyapus, runs a Jyapu museum displaying pottery, looms, wood and metal household objects and musical instruments. In Lalitpur in 2017, Jyapu Samaj ran a desk with a translator at the metropolitan office for residents more comfortable in Nepal Bhasa. A cultural campaign begun in 2061 BS (2004/05) aims to promote harmony between Jyapu and other Newar communities, and the Jyapu Culture Development Fund organises National Jyapu Day, celebrated with Yomari Punhi; the 19th edition in 2022 included a cultural rally to Basantapur attended by the prime minister and the chief of Lalitpur Metropolitan City. Music is central to Jyapu pride: in 1997 Patan alone had 34 dhimay drum groups for its 45 Jyapu neighbourhoods. At the same time, urbanisation, rising land prices and festival costs are pushing many Jyapu families away from farming and old neighbourhoods.",
+  "history": "Cultural campaign launched in 2061 BS (2004/05); National Jyapu Day held annually, reaching its 19th edition in 2022.",
+  "culturalSignificance": "Jyapus sustain many Newar festivals, music groups (dhimay, dapha) and crafts, and are often described as preservers of Newar culture.",
+  "religiousSignificance": null,
+  "socialSignificance": "Organisations such as Jyapu Samaj address caste stigma and promote the community's dignity and interests.",
+  "traditions": [
+    "National Jyapu Day at Yomari Punhi",
+    "Dhimay drumming",
+    "Neighbourhood festivals"
+  ],
+  "geography": [
+    "Lalitpur (Patan)",
+    "Kathmandu",
+    "Bhaktapur",
+    "Kathmandu Valley"
+  ],
+  "period": "Contemporary (organisations active since at least the 2000s)",
+  "communities": [
+    "Jyapu community",
+    "Maharjan",
+    "Dangol",
+    "Singh"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "In 1997 Patan had 34 dhimay groups for 45 Jyapu neighbourhoods, and the dapha drum (daphā-khiṃ) is especially valued there."
+    }
+  ],
+  "practices": [
+    "Cultural rallies",
+    "Honouring tradition-bearers (gurus)",
+    "Running a community museum"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "National Jyapu Day",
+    "Yomari Punhi"
+  ],
+  "facts": [
+    "Jyapu Samaj was described in 2017 as having over 40,000 members.",
+    "National Jyapu Day is celebrated together with Yomari Punhi.",
+    "In 1997 Patan had 34 dhimay drum groups for 45 Jyapu neighbourhoods.",
+    "The Jyapu community includes the Maharjan, Dangol and Singh groups."
+  ],
+  "audiences": {
+    "child": "Jyapu means \"one who can work\". Jyapu farmers are proud of their music, festivals and food, and every year they hold a big celebration called Jyapu Day.",
+    "tourist": "National Jyapu Day coincides with Yomari Punhi, with cultural rallies and music. Dhimay drum groups from Patan's Jyapu neighbourhoods play at many festivals.",
+    "advanced": "Jyapu activism combines caste-dignity politics, indigenous-identity claims and heritage promotion; sources vary on the names of the organising bodies (Jyapu Culture Development Fund/Trust)."
+  },
+  "timeline": [
+    {
+      "date": "2004/05 (2061 BS)",
+      "sortYear": 2004,
+      "label": "Jyapu cultural campaign for social harmony launched",
+      "sources": [
+        "src-lang-046"
+      ]
+    },
+    {
+      "date": "2022",
+      "sortYear": 2022,
+      "label": "19th National Jyapu Day celebrated with Yomari Punhi at Basantapur",
+      "sources": [
+        "src-lang-046"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "jyapu-community",
+      "relation": "identity of"
+    },
+    {
+      "id": "jyapu-samaj-lalitpur",
+      "relation": "led by"
+    },
+    {
+      "id": "yomari-punhi",
+      "relation": "Jyapu Day held at"
+    },
+    {
+      "id": "dhime-baja-groups",
+      "relation": "music of"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "heritage of"
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "relation": "allied with"
+    }
+  ],
+  "sources": [
+    "src-lang-010",
+    "src-lang-031",
+    "src-lang-046",
+    "src-lang-025",
+    "src-lang-032",
+    "src-lang-047",
+    "src-lang-030"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "community-gathering",
+    "palette": [
+      "#000000",
+      "#c0392b",
+      "#f1c40f",
+      "#ecf0f1"
+    ],
+    "features": [
+      "rally of people in traditional Newar dress",
+      "dhimay drummers",
+      "banners",
+      "yomari dumplings"
+    ],
+    "caption": "Artistic impression of a National Jyapu Day rally."
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "National Jyapu Day is celebrated together with which festival?",
+      "options": [
+        "Yomari Punhi",
+        "Holi",
+        "Gai Jatra",
+        "Sithi Nakha"
+      ],
+      "answer": 0,
+      "explain": "National Jyapu Day is held with Yomari Punhi."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

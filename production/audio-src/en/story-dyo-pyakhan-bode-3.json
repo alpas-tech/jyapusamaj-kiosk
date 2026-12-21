@@ -1,0 +1,18 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "fd7a71075dc6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7564,
+ "text": "While they perform, the dancers do not eat, speak or sit. Helpers carry them and massage their feet, and a lamp burns throughout.",
+ "seconds": 9.15,
+ "charsPerSec": 14.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

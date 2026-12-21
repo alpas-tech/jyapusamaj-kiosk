@@ -1,0 +1,18 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "bae38b7e1740",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7929,
+ "text": "In the farming villages of Lalitpur, families bought white cotton yarn that had already been dyed blue. It was the first step towards a black sari.",
+ "seconds": 9.4,
+ "charsPerSec": 15.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

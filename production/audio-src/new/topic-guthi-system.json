@@ -1,0 +1,17 @@
+{
+ "id": "topic-guthi-system",
+ "hash": "cf7c0d500aea",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7993,
+ "text": "नेवाः गुथि। गुथि नेवाः समाजया छगू मंका इकाइ ख। नेवाः समाजय् गुथिया यक्व महत्त्व दु।",
+ "seconds": 7.248,
+ "charsPerSec": 11.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-1",
+ "hash": "5f7ac0e8132f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7272,
+ "text": "In 1846, after a bloody night remembered as the Kot massacre, Jang Bahadur Rana took power. For more than a hundred years his family ruled Nepal as prime ministers, while the kings had little say.",
+ "seconds": 15.5,
+ "charsPerSec": 12.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

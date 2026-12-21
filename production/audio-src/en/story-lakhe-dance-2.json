@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-dance-2",
+ "hash": "f88f170cca43",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7315,
+ "text": "One legend tells that a Lakhe followed the footprints of the first Malla king to find the goddess Taleju. When Taleju appeared as the living goddess Kumari, the Lakhe stayed to walk beside her chariot.",
+ "seconds": 13.45,
+ "charsPerSec": 14.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

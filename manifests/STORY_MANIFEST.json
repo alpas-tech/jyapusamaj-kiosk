@@ -1,0 +1,1382 @@
+{
+  "count": 86,
+  "heldBack": 0,
+  "stories": [
+    {
+      "id": "story-rice-cultivation",
+      "entityId": "rice-cultivation",
+      "title": "A year in the rice fields",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 5,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-rice-cultivation"
+    },
+    {
+      "id": "story-ropain-transplanting",
+      "entityId": "ropain-transplanting",
+      "title": "Sinajya: the work that cannot wait",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 4,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-ropain-transplanting"
+    },
+    {
+      "id": "story-araniko",
+      "entityId": "araniko",
+      "title": "Araniko's journey",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 5,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-araniko"
+    },
+    {
+      "id": "story-newar-mask-making",
+      "entityId": "newar-mask-making",
+      "title": "How a god's face is made",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 5,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-newar-mask-making"
+    },
+    {
+      "id": "story-paubha-painting",
+      "entityId": "paubha-painting",
+      "title": "Opening the eyes",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 4,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-paubha-painting"
+    },
+    {
+      "id": "story-haku-patasi",
+      "entityId": "haku-patasi",
+      "title": "From kafal bark to black sari",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 5,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-haku-patasi"
+    },
+    {
+      "id": "story-guthi-system",
+      "entityId": "guthi-system",
+      "title": "How a guthi keeps a festival alive",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 5,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-guthi-system"
+    },
+    {
+      "id": "story-kuber-singh",
+      "entityId": "kuber-singh",
+      "title": "The Hammer of Patan",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 1,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kuber-singh"
+    },
+    {
+      "id": "story-lost-wax-metal-casting",
+      "entityId": "lost-wax-metal-casting",
+      "title": "From wax to gold",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-lost-wax-metal-casting"
+    },
+    {
+      "id": "story-newar-handloom-weaving",
+      "entityId": "newar-handloom-weaving",
+      "title": "A loom in every home",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-newar-handloom-weaving"
+    },
+    {
+      "id": "story-nepal-bhasa-revival",
+      "entityId": "nepal-bhasa-revival",
+      "title": "A language that refused to be silenced",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-nepal-bhasa-revival"
+    },
+    {
+      "id": "story-newar-heritage-preservation",
+      "entityId": "newar-heritage-preservation",
+      "title": "Rebuilding Patan after the earthquake",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-newar-heritage-preservation"
+    },
+    {
+      "id": "story-saptapatal-pond",
+      "entityId": "saptapatal-pond",
+      "title": "The Pond That Came Back",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-saptapatal-pond"
+    },
+    {
+      "id": "story-asta-matrika-dance-patan",
+      "entityId": "asta-matrika-dance-patan",
+      "title": "The king's dream of the goddesses",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-asta-matrika-dance-patan"
+    },
+    {
+      "id": "story-dyo-pyakhan-bode",
+      "entityId": "dyo-pyakhan-bode",
+      "title": "The dance taught by a goddess",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-dyo-pyakhan-bode"
+    },
+    {
+      "id": "story-halchowk-bhairab-dance",
+      "entityId": "halchowk-bhairab-dance",
+      "title": "The gods from Halchok",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-halchowk-bhairab-dance"
+    },
+    {
+      "id": "story-kartik-nach",
+      "entityId": "kartik-nach",
+      "title": "The King's Dance: Kartik Nach",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kartik-nach"
+    },
+    {
+      "id": "story-kumha-pyakhan",
+      "entityId": "kumha-pyakhan",
+      "title": "The boy who guarded the goddess",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kumha-pyakhan"
+    },
+    {
+      "id": "story-lakhe-dance",
+      "entityId": "lakhe-dance",
+      "title": "The Lakhe: the demon who protects the town",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-lakhe-dance"
+    },
+    {
+      "id": "story-mahakali-pyakhan",
+      "entityId": "mahakali-pyakhan",
+      "title": "The goddesses' battle",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-mahakali-pyakhan"
+    },
+    {
+      "id": "story-navadurga-dance",
+      "entityId": "navadurga-dance",
+      "title": "The goddesses come to Patan",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-navadurga-dance"
+    },
+    {
+      "id": "story-pulukisi",
+      "entityId": "pulukisi",
+      "title": "The elephant who lost his master",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-pulukisi"
+    },
+    {
+      "id": "story-bhoto-jatra",
+      "entityId": "bhoto-jatra",
+      "title": "The farmer and the serpent's vest",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-bhoto-jatra"
+    },
+    {
+      "id": "story-bisket-jatra",
+      "entityId": "bisket-jatra",
+      "title": "The tug-of-war of Bhaktapur",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-bisket-jatra"
+    },
+    {
+      "id": "story-buddha-jayanti",
+      "entityId": "buddha-jayanti",
+      "title": "One day, three great moments",
+      "published": true,
+      "scenes": 3,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 3
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-buddha-jayanti"
+    },
+    {
+      "id": "story-gai-jatra-saparu",
+      "entityId": "gai-jatra-saparu",
+      "title": "Walking with the cows",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-gai-jatra-saparu"
+    },
+    {
+      "id": "story-gathamuga-charhe",
+      "entityId": "gathamuga-charhe",
+      "title": "Chasing away Ghantakarna",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-gathamuga-charhe"
+    },
+    {
+      "id": "story-ghode-jatra",
+      "entityId": "ghode-jatra",
+      "title": "Horses against the demon",
+      "published": true,
+      "scenes": 3,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 3
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-ghode-jatra"
+    },
+    {
+      "id": "story-gunla",
+      "entityId": "gunla",
+      "title": "A month of merit",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-gunla"
+    },
+    {
+      "id": "story-holi-in-newar-tradition",
+      "entityId": "holi-in-newar-tradition",
+      "title": "The pole that opens Holi",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-holi-in-newar-tradition"
+    },
+    {
+      "id": "story-krishna-janmashtami-patan",
+      "entityId": "krishna-janmashtami-patan",
+      "title": "A night at the stone temple",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-krishna-janmashtami-patan"
+    },
+    {
+      "id": "story-kumbheshwar-janai-purnima-mela",
+      "entityId": "kumbheshwar-janai-purnima-mela",
+      "title": "Gosainkunda in Patan",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kumbheshwar-janai-purnima-mela"
+    },
+    {
+      "id": "story-mataya",
+      "entityId": "mataya",
+      "title": "A day of a thousand lamps",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-mataya"
+    },
+    {
+      "id": "story-mha-puja",
+      "entityId": "mha-puja",
+      "title": "Honouring the self",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-mha-puja"
+    },
+    {
+      "id": "story-mohani-dashain",
+      "entityId": "mohani-dashain",
+      "title": "Fifteen days of Mohani",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-mohani-dashain"
+    },
+    {
+      "id": "story-nag-panchami",
+      "entityId": "nag-panchami",
+      "title": "The serpents of the lake",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-nag-panchami"
+    },
+    {
+      "id": "story-nepal-sambat-new-year",
+      "entityId": "nepal-sambat-new-year",
+      "title": "The year that cleared all debts",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-nepal-sambat-new-year"
+    },
+    {
+      "id": "story-pahan-charhe",
+      "entityId": "pahan-charhe",
+      "title": "When the goddess sisters meet",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-pahan-charhe"
+    },
+    {
+      "id": "story-pancha-dan",
+      "entityId": "pancha-dan",
+      "title": "The five gifts",
+      "published": true,
+      "scenes": 3,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 3
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-pancha-dan"
+    },
+    {
+      "id": "story-rato-machhindranath-jatra",
+      "entityId": "rato-machhindranath-jatra",
+      "title": "The chariot of the rain god",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-rato-machhindranath-jatra"
+    },
+    {
+      "id": "story-sakimila-punhi",
+      "entityId": "sakimila-punhi",
+      "title": "Pictures made of grain",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-sakimila-punhi"
+    },
+    {
+      "id": "story-samyak-mahadan",
+      "entityId": "samyak-mahadan",
+      "title": "The great giving",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-samyak-mahadan"
+    },
+    {
+      "id": "story-seto-machhindranath-jatra",
+      "entityId": "seto-machhindranath-jatra",
+      "title": "The white Karunamaya rides",
+      "published": true,
+      "scenes": 3,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 3
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-seto-machhindranath-jatra"
+    },
+    {
+      "id": "story-sikali-jatra",
+      "entityId": "sikali-jatra",
+      "title": "Khokana's own festival",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-sikali-jatra"
+    },
+    {
+      "id": "story-sithi-nakha",
+      "entityId": "sithi-nakha",
+      "title": "Getting ready for the rains",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-sithi-nakha"
+    },
+    {
+      "id": "story-swanti-tihar",
+      "entityId": "swanti-tihar",
+      "title": "Five days of Swanti",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-swanti-tihar"
+    },
+    {
+      "id": "story-swasthani-shree-panchami-sila-chahre",
+      "entityId": "swasthani-shree-panchami-sila-chahre",
+      "title": "A month of stories, letters and lamps",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-swasthani-shree-panchami-sila-chahre"
+    },
+    {
+      "id": "story-yenya-indra-jatra",
+      "entityId": "yenya-indra-jatra",
+      "title": "Indra in the marketplace",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-yenya-indra-jatra"
+    },
+    {
+      "id": "story-yomari-punhi",
+      "entityId": "yomari-punhi",
+      "title": "The sweet of the harvest moon",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-yomari-punhi"
+    },
+    {
+      "id": "story-gurumapa-legend",
+      "entityId": "gurumapa-legend",
+      "title": "The gambler and the ogre",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-gurumapa-legend"
+    },
+    {
+      "id": "story-kumari-legend",
+      "entityId": "kumari-legend",
+      "title": "The goddess and the game of dice",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kumari-legend"
+    },
+    {
+      "id": "story-lakhe-legend",
+      "entityId": "lakhe-legend",
+      "title": "The Lakhe who fell in love",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-lakhe-legend"
+    },
+    {
+      "id": "story-lalitpur-name-legend",
+      "entityId": "lalitpur-name-legend",
+      "title": "The farmer named Lalit",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-lalitpur-name-legend"
+    },
+    {
+      "id": "story-rato-machhindranath-legend",
+      "entityId": "rato-machhindranath-legend",
+      "title": "The yogi, the serpents and the rain",
+      "published": true,
+      "scenes": 6,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 6
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-rato-machhindranath-legend"
+    },
+    {
+      "id": "story-kwati",
+      "entityId": "kwati",
+      "title": "Why kwati? A soup for the rainy season",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kwati"
+    },
+    {
+      "id": "story-newari-bhoj",
+      "entityId": "newari-bhoj",
+      "title": "The order of a Newar feast",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-newari-bhoj"
+    },
+    {
+      "id": "story-samay-baji",
+      "entityId": "samay-baji",
+      "title": "A platter for the gods at Indra Jatra",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-samay-baji"
+    },
+    {
+      "id": "story-takha",
+      "entityId": "takha",
+      "title": "A guthi cooks takha",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-takha"
+    },
+    {
+      "id": "story-yomari",
+      "entityId": "yomari",
+      "title": "The couple of Panauti and the god of wealth",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-yomari"
+    },
+    {
+      "id": "story-golden-temple-hiranya-varna-mahavihar",
+      "entityId": "golden-temple-hiranya-varna-mahavihar",
+      "title": "Where the rat chased the cat",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-golden-temple-hiranya-varna-mahavihar"
+    },
+    {
+      "id": "story-kirtipur",
+      "entityId": "kirtipur",
+      "title": "The siege of Kirtipur",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kirtipur"
+    },
+    {
+      "id": "story-krishna-mandir",
+      "entityId": "krishna-mandir",
+      "title": "The king's dream",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-krishna-mandir"
+    },
+    {
+      "id": "story-mahabouddha-temple",
+      "entityId": "mahabouddha-temple",
+      "title": "A pilgrim brings home Bodh Gaya",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-mahabouddha-temple"
+    },
+    {
+      "id": "story-patan-durbar-square",
+      "entityId": "patan-durbar-square",
+      "title": "A square built by kings",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-patan-durbar-square"
+    },
+    {
+      "id": "story-pimbahal-pokhari",
+      "entityId": "pimbahal-pokhari",
+      "title": "The pond the Lakhes dug",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-pimbahal-pokhari"
+    },
+    {
+      "id": "story-2015-earthquake-and-recovery",
+      "entityId": "2015-earthquake-and-recovery",
+      "title": "Rebuilding Patan's temples",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-2015-earthquake-and-recovery"
+    },
+    {
+      "id": "story-guthi-bill-2019",
+      "entityId": "guthi-bill-2019",
+      "title": "When the valley marched for its guthis",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-guthi-bill-2019"
+    },
+    {
+      "id": "story-history-of-lalitpur",
+      "entityId": "history-of-lalitpur",
+      "title": "The kingdom of Yala",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-history-of-lalitpur"
+    },
+    {
+      "id": "story-malla-period",
+      "entityId": "malla-period",
+      "title": "Three kingdoms in one valley",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-malla-period"
+    },
+    {
+      "id": "story-nepal-sambat-era",
+      "entityId": "nepal-sambat-era",
+      "title": "The sand that turned to gold",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-nepal-sambat-era"
+    },
+    {
+      "id": "story-rana-period",
+      "entityId": "rana-period",
+      "title": "Writing in the dark",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-rana-period"
+    },
+    {
+      "id": "story-shah-unification",
+      "entityId": "shah-unification",
+      "title": "The fall of the three kingdoms",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-shah-unification"
+    },
+    {
+      "id": "story-siddhi-narasimha-malla",
+      "entityId": "siddhi-narasimha-malla",
+      "title": "The king who gave up his crown",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-siddhi-narasimha-malla"
+    },
+    {
+      "id": "story-nepal-sambat-calendar",
+      "entityId": "nepal-sambat-calendar",
+      "title": "The year that began with paying everyone's debts",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-nepal-sambat-calendar"
+    },
+    {
+      "id": "story-bahra-chuyegu",
+      "entityId": "bahra-chuyegu",
+      "title": "Twelve days in the cave",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-bahra-chuyegu"
+    },
+    {
+      "id": "story-bare-chuyegu",
+      "entityId": "bare-chuyegu",
+      "title": "Four days as a monk",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-bare-chuyegu"
+    },
+    {
+      "id": "story-ihi-bel-bibaha",
+      "entityId": "ihi-bel-bibaha",
+      "title": "The bel fruit wedding",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-ihi-bel-bibaha"
+    },
+    {
+      "id": "story-janku-ceremony",
+      "entityId": "janku-ceremony",
+      "title": "A chariot for grandmother",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-janku-ceremony"
+    },
+    {
+      "id": "story-kayta-puja",
+      "entityId": "kayta-puja",
+      "title": "The boy who almost left home",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kayta-puja"
+    },
+    {
+      "id": "story-macha-janko",
+      "entityId": "macha-janko",
+      "title": "A first taste of rice",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-macha-janko"
+    },
+    {
+      "id": "story-newar-wedding",
+      "entityId": "newar-wedding",
+      "title": "From betel nuts to the house key",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-newar-wedding"
+    },
+    {
+      "id": "story-ajima-mother-goddesses",
+      "entityId": "ajima-mother-goddesses",
+      "title": "How Harati became a protector",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-ajima-mother-goddesses"
+    },
+    {
+      "id": "story-kumbheshwar-shiva",
+      "entityId": "kumbheshwar-shiva",
+      "title": "The lake that flows to Patan",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-kumbheshwar-shiva"
+    },
+    {
+      "id": "story-nasa-dyah",
+      "entityId": "nasa-dyah",
+      "title": "The god in the wall",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-nasa-dyah"
+    },
+    {
+      "id": "story-rato-machhindranath-bunga-dyah",
+      "entityId": "rato-machhindranath-bunga-dyah",
+      "title": "The god with two homes",
+      "published": true,
+      "scenes": 5,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 5
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-rato-machhindranath-bunga-dyah"
+    },
+    {
+      "id": "story-theravada-revival",
+      "entityId": "theravada-revival",
+      "title": "Monks Who Came Home",
+      "published": true,
+      "scenes": 4,
+      "scenesWithAudio": {
+        "new": 0,
+        "ne": 0,
+        "en": 4
+      },
+      "films": [
+        "en"
+      ],
+      "route": "#/story/story-theravada-revival"
+    }
+  ]
+}

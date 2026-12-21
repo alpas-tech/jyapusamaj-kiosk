@@ -1,0 +1,146 @@
+{
+  "id": "hindu-buddhist-syncretism",
+  "category": "spirituality",
+  "subcategory": "religious coexistence",
+  "title": {
+    "en": "Hindu–Buddhist Coexistence among Newars",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Shivamarga and Buddhamarga",
+    "Newar religious syncretism"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Shivamargi",
+      "meaning": "Hindu Newar castes"
+    },
+    {
+      "term": null,
+      "romanized": "Buddhamargi",
+      "meaning": "Buddhist Newar castes"
+    }
+  ],
+  "summary": "Newar religion weaves Hindu and Buddhist practice together. Separate Hindu and Buddhist priesthoods exist, yet most Newars, including Jyapu farmers, worship at both, and gods such as Bunga Dyah and the Kumari are honoured by both faiths.",
+  "description": "Among the Newars, Buddhamarga (the Buddhist path) and Shivamarga (the Hindu path) have coexisted for centuries. Gellner describes a double-headed caste system: Rajopadhyaya Brahmans head the Hindu side and Vajracharya priests the Buddhist side. Only some higher castes claim an exclusively Hindu or Buddhist identity; Jyapu and many other castes largely follow both. Many life-cycle rites are structurally similar whether a Brahman or a Vajracharya officiates, and both Hindus and Buddhists worship Ganesh first in every ritual. Shared deities show this most clearly. Bunga Dyah of Patan is Karunamaya (Avalokiteshvara) for Buddhists and Rato Machhindranath for Hindus, and his festival is run by Buddhist officiants but celebrated by all. The Kumari, chosen from Buddhist Vajracharya or Shakya families, is worshipped by Hindus as the goddess Taleju and by Buddhists as Vajradevi. Ihi is performed in both Hindu and Buddhist forms. In census figures most Newars identify as Hindu, but such categories do not capture the shared practice of everyday worship.",
+  "history": null,
+  "culturalSignificance": "A defining feature of Newar civilisation and of Patan’s religious landscape.",
+  "religiousSignificance": "Deities and rites move between traditions with different interpretations.",
+  "socialSignificance": "Families choose Brahman or Vajracharya priests by tradition; in Patan most Jyapu families invite Vajracharyas.",
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan (Lalitpur)"
+  ],
+  "period": null,
+  "communities": [
+    "All Newar castes"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "Described as the most Buddhist of the three cities."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Mainly Hindu; Jyapus invite Brahman priests."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "Mixed."
+    }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Bunga Dyah is Karunamaya to Buddhists and Rato Machhindranath to Hindus.",
+    "The Kumari is Taleju for Hindus and Vajradevi for Buddhists.",
+    "Both Hindu and Buddhist Newars worship Ganesh before any ritual."
+  ],
+  "audiences": {
+    "child": "In Patan, Hindus and Buddhists often pray to the same gods, just using different names. The red rain god Bunga Dyah is loved by both!",
+    "tourist": "At many Patan temples you will see Hindus and Buddhists worshipping side by side; Kumbheshwar and Ta Baha are good examples.",
+    "advanced": "Gellner (1986) analyses the double-headed caste hierarchy. In the 2021 census most Newars (about 89 percent) identified as Hindu and about 9 percent as Buddhist, figures that do not capture shared everyday practice."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "relation": "shared deity"
+    },
+    {
+      "id": "kumari-of-patan",
+      "relation": "shared deity"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "Buddhist side"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "Buddhist priesthood"
+    },
+    {
+      "id": "ganesh-worship",
+      "relation": "Ganesh worshipped first by both"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "Hindu and Buddhist forms"
+    },
+    {
+      "id": "newar-caste-structure",
+      "relation": "double-headed hierarchy"
+    }
+  ],
+  "sources": [
+    "src-rit-055",
+    "src-rit-056",
+    "src-rit-062",
+    "src-rit-010",
+    "src-rit-063",
+    "src-rit-057"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#C8102E",
+      "#D4AF37",
+      "#7B1E1E",
+      "#2E5E4E"
+    ],
+    "features": [
+      "Hindu shikhara and Buddhist chaitya side by side",
+      "worshippers of both faiths",
+      "shared offering of flowers and lamps"
+    ],
+    "caption": "Artistic reconstruction of Hindu and Buddhist shrines sharing a Patan square"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What do Hindus call the deity Buddhists know as Karunamaya?",
+      "options": [
+        "Rato Machhindranath",
+        "Ganesh",
+        "Indra",
+        "Bhairav"
+      ],
+      "answer": 0,
+      "explain": "Bunga Dyah is Rato Machhindranath to Hindus."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

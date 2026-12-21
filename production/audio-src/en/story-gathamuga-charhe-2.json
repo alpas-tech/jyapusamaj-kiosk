@@ -1,0 +1,18 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "2cb68a84955a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7711,
+ "text": "Children stretch ropes across the road and ask passers-by for coins. At home, families carry smoking herbs through the rooms and nail charms above the doors.",
+ "seconds": 10.225,
+ "charsPerSec": 15.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-4",
+ "hash": "0b053e13b00c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7762,
+ "text": "All day, Brahmins renew their sacred threads, others tie threads on their wrists, and devotees bathe. After sunset the linga goes back into the temple.",
+ "seconds": 9.975,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

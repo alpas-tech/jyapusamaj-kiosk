@@ -1,0 +1,142 @@
+{
+  "id": "monsoon-music-rest",
+  "category": "music",
+  "subcategory": "seasonal practice",
+  "title": {
+    "en": "Monsoon rest from instruments (Sithi Nakha to Gathamuga)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Musical silence of the monsoon"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Dyo Lhyau",
+      "meaning": "Tune played in honour of Nasa Dyah at Sithi Nakha"
+    },
+    {
+      "term": null,
+      "romanized": "Sinaa jya kusaa",
+      "meaning": "Farming umbrella once placed on the dead during this period"
+    }
+  ],
+  "summary": "For about seven weeks from Sithi Nakha to Gathamuga, Newar musicians traditionally put away their instruments because Nasa Dyah, the god of music, is believed to rest. The period coincides with rice planting.",
+  "description": "Newar musicians regard Nasa Dyah as their chief teacher. At Sithi Nakha, which marks the start of the monsoon and farming season, a tune called Dyo Lhyau is played in his honour, and then most instruments are not played or touched until Gathamuga, because the god is said to rest. No jatras are held in this period. Practical reasons are also given: rain can damage instruments and change their tone, and the custom may have helped focus attention on farm work. Experienced players of complex drums like the khin follow the rule strictly, while the flute and dholak are said to be the only instruments played. In Kathmandu, dhime teaching traditionally starts just after Gathamuga. In Lalitpur, the timing follows the Rato Machhindranath chariot festival: if the deity reaches Bungamati before Gathamuga, instruments stop; otherwise they may be played solely for the festival, according to the president of Jyapu Samaj.",
+  "history": "The strictness of the rule has eased over time.",
+  "culturalSignificance": "Shows how Newar music follows the agricultural and ritual calendar.",
+  "religiousSignificance": "Instruments rest because Nasa Dyah is believed to rest.",
+  "socialSignificance": "Ties musicians' activity to the farming season of the Jyapu.",
+  "traditions": [
+    "Dyo Lhyau tune at Sithi Nakha",
+    "Silence until Gathamuga",
+    "Dhime teaching begins after Gathamuga (Kathmandu)"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Bungamati"
+  ],
+  "period": "Living tradition (relaxed today)",
+  "communities": [
+    "Newar musicians",
+    "Jyapu farmers"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lalitpur",
+      "note": "The Rato Machhindranath chariot festival sets the timing: instruments stop if the deity reaches Bungamati before Gathamuga; otherwise they may be played only for the festival."
+    }
+  ],
+  "practices": [
+    "Most instruments put away",
+    "Flute and dholak still played"
+  ],
+  "process": null,
+  "symbolism": [
+    "The god of music resting during the rains"
+  ],
+  "events": [
+    "Sithi Nakha",
+    "Gathamuga",
+    "Rato Machhindranath Jatra"
+  ],
+  "facts": [
+    "The rest lasts about seven weeks.",
+    "Only the flute and dholak are said to be played in this period.",
+    "In Lalitpur, the Rato Machhindranath festival affects when instruments stop."
+  ],
+  "audiences": {
+    "child": "When the rainy season starts, Newar musicians put their drums away for about seven weeks, because the god of music is resting and farmers are busy planting rice.",
+    "tourist": "If you visit Patan in early monsoon (roughly June–July), you may notice festival drums are quiet until Gathamuga.",
+    "advanced": "Bernède (2016) dates the start of Kathmandu dhime apprenticeships to the Thursday or Sunday after Gathamugaḥ, consistent with this seasonal rule."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "sithi-nakha",
+      "relation": "begins at"
+    },
+    {
+      "id": "nasa-dyah",
+      "relation": "observed for"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "timing in Lalitpur set by"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "coincides with"
+    },
+    {
+      "id": "bansuri",
+      "relation": "exception"
+    },
+    {
+      "id": "khin",
+      "relation": "strictly observed by players of"
+    }
+  ],
+  "sources": [
+    "src-music-014",
+    "src-music-009",
+    "src-music-016"
+  ],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "rice-field",
+    "palette": [
+      "#4caf50",
+      "#6d4c41",
+      "#90a4ae"
+    ],
+    "features": [
+      "Monsoon rice fields",
+      "Drums resting indoors"
+    ],
+    "caption": "Monsoon season: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Why are most Newar instruments put away during the early monsoon?",
+      "options": [
+        "Nasa Dyah, the god of music, is believed to rest",
+        "Instruments are sold",
+        "It is too hot"
+      ],
+      "answer": 0,
+      "explain": "Musicians believe the god of instrumental music rests during this time; rain and farm work are also reasons."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

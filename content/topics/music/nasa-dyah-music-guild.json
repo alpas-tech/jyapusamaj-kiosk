@@ -1,0 +1,210 @@
+{
+  "id": "nasa-dyah-music-guild",
+  "category": "music",
+  "subcategory": "music guilds and apprenticeship",
+  "title": {
+    "en": "Nasa Dyah music guilds and apprenticeship",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Nāsadyaḥ guṭhi",
+    "Dhimay syanegu",
+    "Ākhāḥ cheṃ",
+    "Music guthi"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Nāsadyaḥ guṭhi",
+      "meaning": "Neighbourhood association devoted to the god of music, which owns instruments and organises teaching"
+    },
+    {
+      "term": null,
+      "romanized": "ākhāḥ cheṃ",
+      "meaning": "\"House of letters\": the house where drumming is taught"
+    },
+    {
+      "term": null,
+      "romanized": "dhimay syanegu",
+      "meaning": "Dhime drum teaching"
+    },
+    {
+      "term": null,
+      "romanized": "guru bhet",
+      "meaning": "An offering of respect to a teacher"
+    }
+  ],
+  "summary": "Newar music is traditionally passed on through neighbourhood guthis devoted to Nasa Dyah, the god of music. Teaching begins and ends with worship, follows the farming calendar, and for Jyapu drummers has been a rite of passage.",
+  "description": "Traditional Newar musicians learn within a community framework under the patronage of Nasa Dyah, the god of music and dance. Every new session of lessons or rehearsal begins with his worship. Among the Jyapu, dhime teaching is organised by the neighbourhood Nasa Dyah guthi, which owns the instruments; students learn from a college of masters, receive the god's black mark on their foreheads for the period of training, and return it at the end. Teaching is largely oral: students first memorise drum syllables (bol), understood as the voice of the god, before applying them on the drum. Apprenticeship is marked by a series of rituals with offerings and community feasts, from an opening rite to a concluding rite before the first public performance. In Kathmandu teaching takes place in principle every twelve years, in the summer months after Gathamuga, in a \"house of letters\"; in Patan and Bhaktapur the rules are more liberal and not tied to a fixed ritual calendar. Gurus generally teach without fees, accepting a guru bhet. Only the public outline of these rites is given here.",
+  "history": "Women were long excluded, partly because of beliefs that they should not approach Nasa Dyah's shrine. From 1995 women began learning in Kathmandu, and in 2005 Jyapu women in Thecho, Lalitpur, played dhime publicly. Newer teaching takes place in colleges such as Padma Kanya Campus, and Tribhuvan University has included dhime music in its courses.",
+  "culturalSignificance": "For young Jyapu men, dhime apprenticeship has been a major life event that binds them to their neighbourhood.",
+  "religiousSignificance": "Music is understood as a gift of Nasa Dyah; teaching is a ritual relationship between master, student and god. His destructive aspect, Haimādyaḥ, is blamed for musical mistakes in Bhaktapur.",
+  "socialSignificance": "Teachers form a hierarchy within the guthi; institutional and mixed-gender teaching now exist alongside the guthi system, sometimes seen as less authentic.",
+  "traditions": [
+    "Worship of Nasa Dyah before lessons",
+    "Oral teaching through drum syllables",
+    "Rituals at the start, middle and end of training",
+    "First public performance as completion"
+  ],
+  "geography": [
+    "Kathmandu",
+    "Patan (Lalitpur)",
+    "Bhaktapur",
+    "Kirtipur",
+    "Thecho (Lalitpur)"
+  ],
+  "period": "Living tradition with ancient roots",
+  "communities": [
+    "Jyapu farmers",
+    "Newar musicians generally"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu",
+      "note": "Strictest rules: teaching in principle every twelve years, in the three summer months, in a dedicated house; includes bamboo-pole acrobatics in northern quarters."
+    },
+    {
+      "place": "Patan (Lalitpur)",
+      "note": "More liberal rules; teaching not bound to a ritual calendar; an intermediate atonement rite (kṣamā pūjā) is optional."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Apprenticeships require offerings to Ganesh, Kumar, Nasa Dyah and Haimādyaḥ."
+    }
+  ],
+  "practices": [
+    "Students worship Nasa Dyah before lessons",
+    "Instruments belong to the guthi",
+    "Teachers receive a guru bhet rather than fees"
+  ],
+  "process": [
+    {
+      "step": "Opening rite",
+      "detail": "Master and students worship Nasa Dyah to begin the apprenticeship; students receive the god's mark."
+    },
+    {
+      "step": "Learning syllables",
+      "detail": "Students memorise the drum syllables that make up the repertoire."
+    },
+    {
+      "step": "Mid-point rite",
+      "detail": "A rite marks the move from syllables to playing the drum."
+    },
+    {
+      "step": "Playing",
+      "detail": "Students apply the syllables on the instrument with their masters."
+    },
+    {
+      "step": "Completion",
+      "detail": "A concluding rite and the first public performance end the apprenticeship; the god's mark is returned."
+    }
+  ],
+  "symbolism": [
+    "Drum syllables as the voice of Nasa Dyah",
+    "Teaching house called the \"house of letters\""
+  ],
+  "events": [
+    "Gathamuga (start of Kathmandu dhime teaching)",
+    "Mohani (Dashain)"
+  ],
+  "facts": [
+    "In Kathmandu, dhime teaching traditionally begins after the Gathamuga festival.",
+    "Drum students first learn spoken syllables before playing.",
+    "The instruments belong to the guthi, not to the players."
+  ],
+  "audiences": {
+    "child": "Young drummers learn from their teachers in a special house. Before every lesson they pray to Nasa Dyah, the god of music, and they learn the drum sounds as words first.",
+    "tourist": "Teaching itself is private, but you may see the first public performances of new drummers around Dashain and Tihar in Kathmandu neighbourhoods.",
+    "advanced": "Bernède (2016) details the Kathmandu Jyapu apprenticeship and its variations; Wegner (2011) records blood and musical offerings to Nasa Dyah in Bhaktapur apprenticeships. Initiation specifics are omitted here as they are community-internal."
+  },
+  "timeline": [
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Young women begin learning the yalepvaḥ dhimay in Kathmandu",
+      "sources": [
+        "src-music-009"
+      ]
+    },
+    {
+      "date": "2005 CE",
+      "sortYear": 2005,
+      "label": "Thecho resident says women are now allowed to play the instrument",
+      "sources": [
+        "src-music-035"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "nasa-dyah",
+      "relation": "devoted to"
+    },
+    {
+      "id": "dhime",
+      "relation": "teaches"
+    },
+    {
+      "id": "dhime-baja-groups",
+      "relation": "trains members of"
+    },
+    {
+      "id": "guthi-system",
+      "relation": "a form of"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "institution of"
+    },
+    {
+      "id": "monsoon-music-rest",
+      "relation": "timed around"
+    }
+  ],
+  "sources": [
+    "src-music-009",
+    "src-music-008",
+    "src-music-013",
+    "src-music-025",
+    "src-music-035",
+    "src-music-002"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "musicians",
+    "palette": [
+      "#3e2723",
+      "#d7a86e",
+      "#111111",
+      "#b22222"
+    ],
+    "features": [
+      "Master teaching young drummers",
+      "Students seated with drums",
+      "Triangular wall niche of Nasa Dyah"
+    ],
+    "caption": "Music apprenticeship: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Who owns the drums in a traditional Jyapu dhime group?",
+      "options": [
+        "Each player",
+        "The neighbourhood guthi",
+        "The king"
+      ],
+      "answer": 1,
+      "explain": "Instruments belong to the Nasa Dyah guthi, not to the musicians."
+    }
+  ],
+  "status": "published",
+  "statusReason": "Published as a public outline only; secret initiation details are deliberately excluded.",
+  "version": 1
+}

@@ -1,0 +1,51 @@
+{
+  "id": "story-pimbahal-pokhari",
+  "entityId": "pimbahal-pokhari",
+  "title": "The pond the Lakhes dug",
+  "category": "heritage-sites",
+  "status": "published",
+  "palette": [
+    "#5f7f7a",
+    "#8b2e1f",
+    "#f2efe6",
+    "#5a3a22"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A tantric master",
+      "narration": "Long ago in Patan lived Gaya Bajya, a Brahmin said to have great tantric powers.",
+      "spoken": "Long ago in Patan lived Gaya Bajya, a Brahmin said to have great tantric powers.",
+      "visual": "storyteller",
+      "audioId": "story-pimbahal-pokhari-1",
+      "hash": "55ac24f06c5d"
+    },
+    {
+      "n": 2,
+      "heading": "The demons' task",
+      "narration": "The legend says he summoned the Lakhe demons and made them dig a pond. Some say they dug night after night; others say it was finished in a single night.",
+      "spoken": "The legend says he summoned the Lakhe demons and made them dig a pond. Some say they dug night after night; others say it was finished in a single night.",
+      "visual": "masked-dance",
+      "audioId": "story-pimbahal-pokhari-2",
+      "hash": "0835ba81fd2b"
+    },
+    {
+      "n": 3,
+      "heading": "A goddess stays",
+      "narration": "Later, the temple of the goddess Chandeshwari was built on the north side of the pond in 1663.",
+      "spoken": "Later, the temple of the goddess Chandeshwari was built on the north side of the pond in 1663.",
+      "visual": "pagoda-temple",
+      "audioId": "story-pimbahal-pokhari-3",
+      "hash": "f24672235b6d"
+    },
+    {
+      "n": 4,
+      "heading": "Saved by the people",
+      "narration": "Earthquakes damaged the pond, and in 1967 there was a plan to build a market over it. Residents refused, and today the pond is again a place to gather by the water.",
+      "spoken": "Earthquakes damaged the pond, and in 1967 there was a plan to build a market over it. Residents refused, and today the pond is again a place to gather by the water.",
+      "visual": "community-gathering",
+      "audioId": "story-pimbahal-pokhari-4",
+      "hash": "4dbbc7a400da"
+    }
+  ]
+}

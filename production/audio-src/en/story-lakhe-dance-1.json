@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-dance-1",
+ "hash": "8180746d9088",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7320,
+ "text": "Long ago, people say, the Lakhes were demons who lived in the forests around the valley. Over time they became protectors of the townspeople instead of their enemies.",
+ "seconds": 11.65,
+ "charsPerSec": 14.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,202 @@
+{
+  "id": "sakimila-punhi",
+  "category": "festivals",
+  "subcategory": "full-moon festival",
+  "title": {
+    "en": "Sakimila Punhi (Sakimana Punhi)",
+    "ne": null,
+    "new": "सकि मिला पुन्हि"
+  },
+  "altNames": [
+    "Sakimana Punhi",
+    "Sakimana Puni",
+    "Kartik Purnima",
+    "Shakima Purnima"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "सकि मना पुन्हि",
+      "romanized": "Saki Mana Punhi",
+      "meaning": "Alternative form of the festival name (Wikipedia)"
+    },
+    {
+      "term": null,
+      "romanized": "saki",
+      "meaning": "Taro (Nepal News)"
+    },
+    {
+      "term": null,
+      "romanized": "Halimali",
+      "meaning": "Pictures of deities and temples made from roasted grains and boiled roots"
+    },
+    {
+      "term": "कछला",
+      "romanized": "Kachhala",
+      "meaning": "First month of the Nepal Sambat calendar, whose full moon this is"
+    }
+  ],
+  "summary": "Sakimila Punhi is the Newar name for the full moon of Kachhala (Kartik Purnima). Families eat boiled taro, sweet potato and roasted grains, and communities make Halimali, pictures of gods and temples built from grains, in front of temples.",
+  "description": "Sakimila or Sakimana Punhi falls on the full moon of Kachhala, the first month of the Nepal Sambat calendar, which coincides with Kartik Purnima (October–November). Its name comes from saki, taro: families boil taro, sweet potato and jaggery, offer them to their family deities and then eat them, believing the food strengthens the body for winter. On the evening before, communities arrange Halimali in front of temples, courtyards and chaityas: pictures of deities, temples and auspicious symbols made from roasted maize, soybeans, wheat, peanuts, peas and chickpeas together with boiled roots. Afterwards the grains are shared as prasad. Dapha Bhajan groups sing in the evening, and Wikipedia notes that the Halimali mark the end of a month-long season of hymn singing. Many people also visit Narayan temples such as Changu Narayan and Bishankhu Narayan on this day.",
+  "history": null,
+  "culturalSignificance": "The Nepal Weekly describes Halimali as a ritual art that expresses gratitude for the harvest and hopes for future abundance; Nepal News calls it a rare form of artistry.",
+  "religiousSignificance": "Seasonal produce is offered to family deities. Kartik Purnima is a day for visiting Narayan temples, including Ichangu, Shesh Narayan, Bishankhu and Changu Narayan.",
+  "socialSignificance": "Halimali are prepared by local groups, often Dapha Bhajan groups, and the grains are distributed to devotees afterwards.",
+  "traditions": [
+    "Eating boiled taro, sweet potato and roasted grains",
+    "Making Halimali grain pictures before temples",
+    "Evening Dapha Bhajan singing",
+    "Visiting Narayan temples"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Lalitpur temples, Thecho and Sunakothi (Nepal Weekly)",
+    "Swayambhu, Asan and Itumbahal, Kathmandu"
+  ],
+  "period": "Annual, on the full moon of Kachhala (Kartik Purnima)",
+  "communities": [
+    "Newar Hindus and Buddhists of the Kathmandu Valley",
+    "Dapha Bhajan groups"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Dapha Bhajan groups in Bhaktapur display paintings made from roasted corn, soybeans and wheat (eKantipur 2025); the Himalayan Times notes idols of deities made from cereals, roots and fruits."
+    },
+    {
+      "place": "Lalitpur",
+      "note": "The Nepal Weekly lists various temples in Lalitpur, and the villages of Thecho and Sunakothi, among places where Halimali are made."
+    }
+  ],
+  "practices": [
+    "Offering boiled taro, jaggery and sweet potato to family deities",
+    "Distributing Halimali grains as prasad"
+  ],
+  "process": null,
+  "symbolism": [
+    "Root vegetables and grains as warming food for winter",
+    "Halimali as thanks for the harvest"
+  ],
+  "events": [
+    "Kartik Purnima",
+    "End of the Kachhala hymn-singing season"
+  ],
+  "facts": [
+    "\"Saki\" means taro, the root vegetable eaten on this day.",
+    "Halimali are pictures of gods and temples made from roasted grains.",
+    "It is the first full moon of the Nepal Sambat year."
+  ],
+  "audiences": {
+    "child": "On Sakimila Punhi, Newar families eat warm boiled taro and sweet potato. People also make big pictures of gods and temples out of roasted corn, beans and wheat, and then share the grains.",
+    "tourist": "Held on the full moon of Kartik (October–November). Visit temple squares in Bhaktapur, Kathmandu or Lalitpur the evening before or on the day to see Halimali grain art and hear Dapha Bhajan singing.",
+    "advanced": "Spellings vary (Sakimila, Sakimana, Shakima). Wikipedia links the Halimali to the close of a month of hymn singing; other sources describe them simply as harvest offerings."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "hymn groups sing and make grain art"
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "relation": "first full moon of the year"
+    },
+    {
+      "id": "mha-puja",
+      "relation": "falls in the same month (Kachhala)"
+    },
+    {
+      "id": "swanti-tihar",
+      "relation": "comes about two weeks after"
+    },
+    {
+      "id": "yomari-punhi",
+      "relation": "next Newar full-moon festival"
+    },
+    {
+      "id": "kathmandu-valley",
+      "relation": "celebrated in"
+    }
+  ],
+  "sources": [
+    "src-gapb-016",
+    "src-gapb-017",
+    "src-gapb-018",
+    "src-gapb-019",
+    "src-gapb-020"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#e0a030",
+      "#6d4c41",
+      "#f5deb3",
+      "#2e7d32"
+    ],
+    "features": [
+      "Picture of a deity made from roasted grains",
+      "Maize, soybeans and wheat in patterns",
+      "Boiled taro and sweet potato",
+      "Temple steps as setting"
+    ],
+    "caption": "Artistic reconstruction of Halimali grain art"
+  },
+  "story": {
+    "title": "Pictures made of grain",
+    "scenes": [
+      {
+        "heading": "The first full moon",
+        "narration": "Sakimila Punhi falls on the full moon of Kachhala, the first month of the Nepal Sambat year, at the same time as Kartik Purnima.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "A taro feast",
+        "narration": "Saki means taro. Families boil taro, sweet potato and jaggery, offer them to their family gods, and then eat them to stay strong for the coming winter.",
+        "visual": "food-plate"
+      },
+      {
+        "heading": "Making Halimali",
+        "narration": "On the evening before, groups arrange roasted maize, soybeans, wheat and peas into pictures of gods and temples in front of shrines.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Songs and sharing",
+        "narration": "Hymn groups sing Dapha Bhajan in the evening, and afterwards the grains of the pictures are shared with devotees as blessed food.",
+        "visual": "musicians"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does \"saki\" mean?",
+      "options": [
+        "Rice",
+        "Taro",
+        "Moon",
+        "Temple"
+      ],
+      "answer": 1,
+      "explain": "Saki means taro, the root vegetable boiled and eaten on this day."
+    },
+    {
+      "q": "What are Halimali made of?",
+      "options": [
+        "Clay",
+        "Roasted grains",
+        "Flowers",
+        "Cloth"
+      ],
+      "answer": 1,
+      "explain": "Halimali are pictures made from roasted grains such as maize, soybeans and wheat."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "688400fd45d2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7494,
+ "text": "Grandchildren pull or carry the chariot through town, with music and a sweeper clearing the path, just like a festival for a god.",
+ "seconds": 8.275,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

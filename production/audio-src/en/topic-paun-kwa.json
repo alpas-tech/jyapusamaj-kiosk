@@ -1,0 +1,18 @@
+{
+ "id": "topic-paun-kwa",
+ "hash": "1c54198ce5bf",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7627,
+ "text": "Paun Kwa. Paun kwa is a sweet-sour soup or relish made from the pulp of lapsi, the Nepalese hog plum. It is served late in a Newar feast to aid digestion. A regular course of Newar feasts.",
+ "seconds": 13.45,
+ "charsPerSec": 13.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

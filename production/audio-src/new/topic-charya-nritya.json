@@ -1,0 +1,17 @@
+{
+ "id": "topic-charya-nritya",
+ "hash": "481116bd8fdb",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7252,
+ "text": "चर्या। चर्या छगु कथंया प्याखँ ख।",
+ "seconds": 2.912,
+ "charsPerSec": 10.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

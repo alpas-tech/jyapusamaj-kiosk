@@ -1,0 +1,15 @@
+{
+  "id": "architecture",
+  "order": 6,
+  "title": {
+    "en": "Architecture",
+    "ne": "वास्तुकला",
+    "new": null
+  },
+  "blurb": "Pagodas, courtyards, carved windows and water spouts.",
+  "icon": "pagoda-temple",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

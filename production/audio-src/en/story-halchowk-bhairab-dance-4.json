@@ -1,0 +1,18 @@
+{
+ "id": "story-halchowk-bhairab-dance-4",
+ "hash": "5acf4e0ceb26",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7879,
+ "text": "Each Indra Jatra, Putuwar men of Halchok bathe, fast and put on the masks, then walk to Kilagal to dance and lead the Kumari's chariot through Kathmandu.",
+ "seconds": 11.65,
+ "charsPerSec": 13.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,17 @@
+{
+ "id": "topic-bhoto-jatra",
+ "hash": "a664eb46e16c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7044,
+ "text": "भोटो जात्रा। ललितपुरको जावलाखेलमा हुने रातो मच्छिन्द्रनाथ जात्राको समापन समारोह, जहाँ राष्ट्र प्रमुख र जनताका अगाडि रथबाट रत्नजडित कालो भोटो उचालेर देखाइन्छ।",
+ "seconds": 13.76,
+ "charsPerSec": 11.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-21"
+}

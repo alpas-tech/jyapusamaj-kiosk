@@ -1,0 +1,18 @@
+{
+ "id": "topic-mul-chowk",
+ "hash": "92d47eaf45e6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7608,
+ "text": "Mul Chowk. The largest and most sacred courtyard of the Patan royal palace, established by King Srinivasa Malla in 1666. It holds a small gilded shrine to Yantaju, the Malla kings' personal goddess, and a gilt copper Golden Doorway flanked by the river goddesses Ganga and Yamuna. It is a showcase of palace architecture, gilt copper repoussé and Newar carved timber.",
+ "seconds": 25.475,
+ "charsPerSec": 14.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "saptapatal-pond",
+  "category": "cultural-preservation",
+  "subcategory": "water heritage restoration",
+  "title": {
+    "en": "Saptapatal Pond (Saptapatal Pokhari) Revival",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Saptapatal Pokhari",
+    "Saptapatala Pokhari"
+  ],
+  "nepalBhasa": [],
+  "summary": "Saptapatal Pokhari is a historic pond at Lagankhel in Lalitpur, linked by sources to the Licchavi era and Patan's old water system. After it was almost lost to encroachment, residents fought a legal battle of about 15 years, and Lalitpur Metropolitan City restored the pond and opened it in August 2026.",
+  "description": "Saptapatal Pokhari stands beside the Ashoka Stupa near the Lagankhel bus park. Sources describe it as a pond of the Licchavi era and part of Patan's traditional water management system, once fed by a royal canal (rajkulo) from Tika Bhairav near Lele. As roads and the ring road cut the canal, the pond dried up, filled with grass and rubbish, and its land was gradually taken over. Part of it was registered in the name of the Namuna Machhindra school. Local resident Purna Sthapit filed a case in the Supreme Court in 2004 (2061 BS), and in July 2019 the court ruled that the land belonged to the pond. Lalitpur Metropolitan City removed the school building and rebuilt the pond together with a local environment committee. The finished project, inaugurated in August 2026, covers about 13 ropanis, with a pond of about 6.7 ropanis holding about 1.9 million litres, a walkway, gardens, three rest platforms (pati), low lighting to protect birds, and a footbridge to the neighbouring Paleswo pond. The city is also working with Godawari Municipality to gradually revive the roughly 14 km rajkulo from Nallu–Tika Bhairav to recharge the pond.",
+  "history": "The pond is said to have once covered more than 200 ropanis. Sources date it to the Licchavi era but do not name a builder. The Namuna Machhindra school was established in 1965, and part of the pond's land was registered in its name by 1978. The pond has been described as lifeless since the 1990s. Locals petitioned the Supreme Court in 2004, and hearings were postponed many times before the court's ruling on 8 July 2019 (Asar 23, 2076 BS). Reconstruction cost about Rs 47.2 million, and the pond was inaugurated by Mayor Chiribabu Maharjan and Deputy Mayor Manjali Shakya Bajracharya in August 2026. The city has also begun reclaiming a further 32 ropanis used by an army battalion.",
+  "culturalSignificance": "The revival is an example of residents and local government recovering Patan's traditional water heritage, alongside the restoration of stone spouts and other ponds in the city.",
+  "religiousSignificance": "News reports describe the pond as having major religious significance. Officials had hoped to finish it before the Rato Machhindranath Jatra.",
+  "socialSignificance": "The campaign was led by local residents. Purna Sthapit, founder president of a Lagankhel environment group, was reported to have attended court nearly 100 times. The case showed how hard it can be to reclaim public heritage land once it has been registered to other users.",
+  "traditions": [],
+  "geography": [
+    "Lagankhel, Lalitpur, beside the Ashoka Stupa",
+    "Rajkulo from Nallu–Tika Bhairav (Godawari)"
+  ],
+  "period": "Traditionally dated to the Licchavi era; restored 2019–2026",
+  "communities": [
+    "Lagankhel residents",
+    "Lalitpur Metropolitan City"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Community legal campaign to reclaim heritage land",
+    "Reviving a royal canal to recharge the pond"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "The pond once covered more than 200 ropanis, but had shrunk to a small dry patch.",
+    "The legal battle to recover it lasted about 15 years.",
+    "The restored pond holds about 1.9 million litres of water.",
+    "Low-intensity lights were chosen to protect birds and other wildlife."
+  ],
+  "audiences": {
+    "child": "Saptapatal Pond in Lalitpur had almost disappeared under buildings and rubbish. Local people never gave up, and now the pond is full of water again!",
+    "tourist": "The restored pond and park are at Lagankhel, next to the Ashoka Stupa and close to the Lagankhel bus park. A footbridge links it to Paleswo pond.",
+    "advanced": "The Licchavi dating is reported by news sources without detailed evidence. The project is part of a wider Lalitpur effort to restore ponds, spouts and the rajkulo network."
+  },
+  "timeline": [
+    {
+      "date": "1965",
+      "sortYear": 1965,
+      "label": "Namuna Machhindra school established; part of the pond's land later registered to it",
+      "sources": [
+        "src-gapc-025"
+      ]
+    },
+    {
+      "date": "2004 (2061 BS)",
+      "sortYear": 2004,
+      "label": "Residents petition the Supreme Court",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-025"
+      ]
+    },
+    {
+      "date": "8 July 2019",
+      "sortYear": 2019,
+      "label": "Supreme Court rules the land belongs to the pond",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-025"
+      ]
+    },
+    {
+      "date": "August 2026",
+      "sortYear": 2026,
+      "label": "Restored pond inaugurated by Lalitpur Metropolitan City",
+      "sources": [
+        "src-gapc-024",
+        "src-gapc-026"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "ashoka-stupas-of-patan",
+      "relation": "stands beside the Lagankhel Ashoka stupa"
+    },
+    {
+      "id": "patan-rajkulo",
+      "relation": "fed by"
+    },
+    {
+      "id": "hiti-water-system",
+      "relation": "part of Patan's traditional water system"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "example of"
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "relation": "another historic pond of Patan"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "hoped to finish before"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "traditionally dated to"
+    }
+  ],
+  "sources": [
+    "src-gapc-024",
+    "src-gapc-025",
+    "src-gapc-026"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "water-spout",
+    "palette": [
+      "#3C6E8F",
+      "#8C4A2F",
+      "#6B8E4E",
+      "#E8E2D0"
+    ],
+    "features": [
+      "rectangular brick-edged pond full of water",
+      "white dome of the Ashoka stupa nearby",
+      "walkway and rest platforms around the edge",
+      "footbridge to a neighbouring pond"
+    ],
+    "caption": "Restored Saptapatal Pond, Lagankhel (artistic reconstruction)"
+  },
+  "story": {
+    "title": "The Pond That Came Back",
+    "scenes": [
+      {
+        "heading": "An old pond",
+        "narration": "Beside a white Ashoka stupa in Lagankhel lay a great pond, said to date from the Licchavi era. A royal canal brought it water from the hills to the south.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "Lost",
+        "narration": "Roads cut the canal, and the pond dried up. Over the years, buildings rose on its land, and it shrank to a patch of grass and rubbish.",
+        "visual": "map"
+      },
+      {
+        "heading": "The long fight",
+        "narration": "In 2004 local resident Purna Sthapit went to the Supreme Court. Hearings were delayed again and again, but in 2019 the court ruled that the land belonged to the pond.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Water again",
+        "narration": "Lalitpur Metropolitan City rebuilt the pond with a walkway, gardens and rest platforms. It opened in August 2026, and the city is now reviving the old canal.",
+        "visual": "water-spout"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which monument stands beside Saptapatal Pond?",
+      "options": [
+        "An Ashoka stupa",
+        "The Krishna Mandir",
+        "The Golden Temple"
+      ],
+      "answer": 0,
+      "explain": "The pond lies beside the Ashoka Stupa at Lagankhel."
+    },
+    {
+      "q": "About how long did the legal battle to recover the pond last?",
+      "options": [
+        "15 years",
+        "1 year",
+        "100 years"
+      ],
+      "answer": 0,
+      "explain": "Residents fought for about 15 years, from a 2004 petition to the 2019 Supreme Court ruling."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

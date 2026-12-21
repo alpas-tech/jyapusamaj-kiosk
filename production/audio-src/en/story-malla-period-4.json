@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-4",
+ "hash": "4ea7e013a035",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7600,
+ "text": "The related royal families competed with temples and palaces as much as with armies. Their Durbar Squares took shape, and guthis kept art and religious texts alive.",
+ "seconds": 12.375,
+ "charsPerSec": 13.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

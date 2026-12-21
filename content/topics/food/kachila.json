@@ -1,0 +1,134 @@
+{
+  "id": "kachila",
+  "category": "food",
+  "subcategory": "meat dish",
+  "title": {
+    "en": "Kachila",
+    "ne": null,
+    "new": "कचिला"
+  },
+  "altNames": [
+    "Kachilaa"
+  ],
+  "nepalBhasa": [],
+  "summary": "Kachila is a Newar delicacy of raw minced buffalo meat marinated with spices, garlic and fenugreek-infused hot mustard oil. It is eaten with beaten rice or as a topping for wo, bara and chatamari.",
+  "description": "Kachila is made from finely minced meat, usually water buffalo, mixed with garlic, coriander leaves, chilli, salt and turmeric. Mustard oil heated with fenugreek seeds is poured over the mixture, which is then mixed again. In Patan, Honacha seasons it with cumin, coriander and fenugreek and tops it with onion and chilli, and diners eat beaten rice between bites. It is popular locally, though many people do not eat raw meat. Kachila is also spread on wo, bara and chatamari.",
+  "history": null,
+  "culturalSignificance": "Described as a special meat delicacy of the Newars, and discussed in Per Löwdin's study of Newar food and ritual.",
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": [
+    "Eaten with beaten rice",
+    "Used as a topping for wo, bara and chatamari"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Valley",
+      "note": "Usually buffalo; lamb is also used."
+    }
+  ],
+  "practices": [
+    "Fenugreek-infused hot mustard oil poured over raw meat"
+  ],
+  "process": [
+    {
+      "step": "Mince",
+      "detail": "Buffalo meat is finely minced."
+    },
+    {
+      "step": "Spice",
+      "detail": "Garlic, coriander leaves, chilli, salt and turmeric are mixed in."
+    },
+    {
+      "step": "Temper",
+      "detail": "Mustard oil is heated with fenugreek seeds and poured over the meat."
+    },
+    {
+      "step": "Mix and serve",
+      "detail": "The mixture is mixed again and served with beaten rice."
+    }
+  ],
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Kachila is made from raw minced meat.",
+    "Hot mustard oil with fenugreek is poured over it."
+  ],
+  "audiences": {
+    "child": "Kachila is a spicy Newar dish made from minced meat and eaten with beaten rice. It is a grown-up taste!",
+    "tourist": "Served in Newar eateries such as Honacha in Patan. The meat is raw, so choose a trusted place.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "choila",
+      "relation": "related buffalo dish"
+    },
+    {
+      "id": "bara-wo",
+      "relation": "used as a topping for"
+    },
+    {
+      "id": "chatamari",
+      "relation": "used as a topping for"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "eaten with"
+    }
+  ],
+  "sources": [
+    "src-food-026",
+    "src-food-008",
+    "src-food-021",
+    "src-food-019",
+    "src-food-001"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#A23B2A",
+      "#D9B36C",
+      "#4F7A2E",
+      "#F2C94C"
+    ],
+    "features": [
+      "finely minced red meat mixture",
+      "chopped onion and green chilli on top",
+      "glistening mustard oil",
+      "beaten rice beside it"
+    ],
+    "caption": "Kachila with beaten rice (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is poured over kachila while it is prepared?",
+      "options": [
+        "Hot mustard oil with fenugreek",
+        "Sugar syrup",
+        "Yogurt"
+      ],
+      "answer": 0,
+      "explain": "Mustard oil heated with fenugreek seeds is poured over the minced meat."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-4",
+ "hash": "0a38a3010ba0",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7330,
+ "text": "Families who lost someone this year walk for them, and some leave notes with names and photos on the shrines. People dressed as Mara's army recall the Buddha overcoming temptation.",
+ "seconds": 11.175,
+ "charsPerSec": 16.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

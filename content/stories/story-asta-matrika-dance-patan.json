@@ -1,0 +1,52 @@
+{
+  "id": "story-asta-matrika-dance-patan",
+  "entityId": "asta-matrika-dance-patan",
+  "title": "The king's dream of the goddesses",
+  "category": "dances",
+  "status": "published",
+  "palette": [
+    "#c0392b",
+    "#f1c40f",
+    "#2980b9",
+    "#27ae60",
+    "#ffffff"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A dream in the palace",
+      "narration": "About 350 years ago, Srinivasa Malla, king of Lalitpur, dreamed that the mother goddesses were dancing in his palace courtyard at Mul Chowk.",
+      "spoken": "About 350 years ago, Srinivasa Malla, king of Lalitpur, dreamed that the mother goddesses were dancing in his palace courtyard at Mul Chowk.",
+      "visual": "palace",
+      "audioId": "story-asta-matrika-dance-patan-1",
+      "hash": "e84a3ec5b3f3"
+    },
+    {
+      "n": 2,
+      "heading": "The gurus' advice",
+      "narration": "His gurus said the dream was a warning. To protect the city from the eight great fears, such as fire, floods, snakes and thieves, the goddesses' dance had to be performed for the people.",
+      "spoken": "His gurus said the dream was a warning. To protect the city from the eight great fears, such as fire, floods, snakes and thieves, the goddesses' dance had to be performed for the people.",
+      "visual": "storyteller",
+      "audioId": "story-asta-matrika-dance-patan-2",
+      "hash": "79cdd98c39c3"
+    },
+    {
+      "n": 3,
+      "heading": "Choosing the dancers",
+      "narration": "The king is said to have chosen Shakya and Bajracharya families for their knowledge of ritual. Before dancing, the performers shave their heads, fast and keep themselves pure.",
+      "spoken": "The king is said to have chosen Shakya and Bajracharya families for their knowledge of ritual. Before dancing, the performers shave their heads, fast and keep themselves pure.",
+      "visual": "community-gathering",
+      "audioId": "story-asta-matrika-dance-patan-3",
+      "hash": "8b70a33ea2f4"
+    },
+    {
+      "n": 4,
+      "heading": "Eleven days of Dashain",
+      "narration": "Every Dashain, from Ghatasthapana for eleven days, the masked goddesses dance at Mul Chowk and Mangal Bazar. On the final day they all dance together.",
+      "spoken": "Every Dashain, from Ghatasthapana for eleven days, the masked goddesses dance at Mul Chowk and Mangal Bazar. On the final day they all dance together.",
+      "visual": "masked-dance",
+      "audioId": "story-asta-matrika-dance-patan-4",
+      "hash": "3979bf1348bd"
+    }
+  ]
+}

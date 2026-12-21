@@ -1,0 +1,63 @@
+{
+  "id": "srinivasa-malla",
+  "category": "history",
+  "subcategory": "rulers",
+  "title": { "en": "Shrinivasa Malla", "ne": null, "new": null },
+  "altNames": ["Srinivasa Malla", "Shrinivas Malla"],
+  "nepalBhasa": [],
+  "summary": "King of Patan, son of Siddhi Narasimha Malla. He shared rule with his father from 1641, was crowned in 1661 and abdicated in favour of his son Yoganarendra in the 1680s. He made alliances and wars with Kathmandu and Bhaktapur and added to Patan's Kartik dance-drama.",
+  "description": "Shrinivasa Malla was born in Lalitpur on 26 October 1627, the son of King Siddhi Narasimha Malla, who trained him to rule from an early age. He shared administrative duties with his father from 1641 and was recognised as joint ruler in 1649. When his father left for religious exile in 1657, Shrinivasa was recognised as king, and he was formally crowned in 1661. His reign was marked by the shifting alliances of the three Malla kingdoms: around 1658 he joined Jagat Prakash Malla of Bhaktapur in attacking Kantipur (Kathmandu), then made peace with Kathmandu the same year; in 1660 Patan and Kathmandu jointly defeated Bhaktapur; and in 1662 he mediated peace between Kathmandu and Bhaktapur. Like his father he was a patron of Newar drama: he composed the Dashavatara Nataka and added seven days to the Kartik Pyakhan with his Bathah Pyakhan. Facing growing public resentment of his son Yoganarendra Malla, he abdicated in his son's favour.",
+  "history": "Sources disagree on the year of abdication: Wikipedia's biography gives 1685, while its Kingdom of Lalitpur article gives 1687. His mother died in 1679 and one of his wives in 1681.",
+  "culturalSignificance": "His additions to the Kartik Pyakhan helped make it one of Patan's longest dance-drama traditions.",
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": ["Kartik Nach (Kartik Pyakhan)"],
+  "geography": ["Lalitpur (Patan)"],
+  "period": "1627–1687 CE (king 1657/1661 to 1685/1687)",
+  "communities": ["Newar"],
+  "regionalVariations": [],
+  "practices": [],
+  "process": null,
+  "symbolism": [],
+  "events": ["Joint ruler 1649", "Crowned 1661", "Wars and treaties with Kathmandu and Bhaktapur 1658–1662", "Abdication 1685/1687"],
+  "facts": [
+    "Shrinivasa Malla was the son of Siddhi Narasimha Malla.",
+    "He was formally crowned king of Patan in 1661.",
+    "He composed the Newar drama Dashavatara Nataka.",
+    "He added seven days to Patan's Kartik dance-drama."
+  ],
+  "audiences": {
+    "child": "Shrinivasa Malla learned to be king from his father. He made friends and fought wars with the kings of Kathmandu and Bhaktapur, and he also wrote plays.",
+    "tourist": "Shrinivasa Malla ruled during the 17th-century building boom at Patan Durbar Square; his family's dance-drama tradition, the Kartik Nach, is still performed there in autumn.",
+    "advanced": "His career illustrates the long co-regency practices of the Patan court and the fluid alliances among the three Malla kingdoms. Reign dates differ across sources because of co-rule (1641/1649), recognition (1657), coronation (1661) and abdication (1685/1687)."
+  },
+  "timeline": [
+    { "date": "26 October 1627", "sortYear": 1627, "label": "Birth of Shrinivasa Malla", "sources": ["src-hist-025"] },
+    { "date": "1661 CE", "sortYear": 1661, "label": "Shrinivasa Malla formally crowned king of Patan", "sources": ["src-hist-025", "src-hist-024"] },
+    { "date": "1685 CE", "sortYear": 1685, "label": "Shrinivasa Malla abdicates for his son Yoganarendra (1687 in some sources)", "sources": ["src-hist-025", "src-hist-024"] }
+  ],
+  "related": [
+    { "id": "siddhi-narasimha-malla", "relation": "son of" },
+    { "id": "history-of-lalitpur", "relation": "king in" },
+    { "id": "malla-period", "relation": "ruler of" },
+    { "id": "kartik-nach", "relation": "expanded" },
+    { "id": "patan-durbar-square", "relation": "royal seat" }
+  ],
+  "sources": ["src-hist-025", "src-hist-024"],
+  "confidence": "medium",
+  "verification": "single-source",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "palace",
+    "palette": ["#8b2e16", "#c9a227", "#5a3a22", "#efe3c8"],
+    "features": ["Malla king seated in a palace courtyard", "Carved wooden struts and windows", "Courtiers and musicians"],
+    "caption": "Artistic reconstruction of King Shrinivasa Malla's court"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "Who was Shrinivasa Malla's father?", "options": ["Yaksha Malla", "Siddhi Narasimha Malla", "Prithvi Narayan Shah", "Pratap Malla"], "answer": 1, "explain": "He was the son of Siddhi Narasimha Malla." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

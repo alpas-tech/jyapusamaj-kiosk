@@ -1,0 +1,65 @@
+{
+  "id": "kathmandu-valley",
+  "category": "history",
+  "subcategory": "geography-and-legend",
+  "title": { "en": "The Kathmandu Valley", "ne": "काठमाडौँ उपत्यका", "new": null },
+  "altNames": ["Nepal Valley", "Nepa Valley", "Nepal Mandala", "Swaniga"],
+  "nepalBhasa": [
+    { "term": null, "romanized": "Swaniga", "meaning": "Collective Newar name for the valley's three historic cities" },
+    { "term": null, "romanized": "Nagahrada", "meaning": "Name of the lake that, in the Swayambhu Purana, once filled the valley" }
+  ],
+  "summary": "A bowl-shaped valley in central Nepal, administered through Kathmandu, Lalitpur and Bhaktapur districts. Homeland of the Newar, it holds seven UNESCO World Heritage monument zones, including Patan Durbar Square.",
+  "description": "The Kathmandu Valley is a bowl-shaped valley in the hills of central Nepal, in Bagmati Province, covering roughly 900 square kilometres across Kathmandu, Lalitpur and Bhaktapur districts. It is the homeland of the Newar, its indigenous people and the creators of its historic civilisation. A Buddhist text, the Swayambhu Purana, tells that the valley was once a lake called Nagahrada, home to serpent spirits (nagas), until the bodhisattva Manjushri cut a gorge at Chobhar to drain it and make it habitable; a Hindu account credits Krishna instead. Historically the valley itself was called Nepal, and its three royal cities, Kathmandu, Lalitpur (Patan) and Bhaktapur, are collectively known in Nepal Bhasa as Swaniga. In 1979 the valley was inscribed as a UNESCO World Heritage Site with seven monument zones: the Durbar Squares of Kathmandu, Patan and Bhaktapur, Swayambhunath, Boudhanath, Pashupatinath and Changu Narayan. The 2021 census counted about three million people in the valley.",
+  "history": "The valley was the core of the Licchavi state (c. 400–879 CE) and of the Malla kingdoms (c. 1200–1769). Until the 15th century Bhaktapur was the leading capital; after 1482 the valley was divided into the kingdoms of Kathmandu, Lalitpur and Bhaktapur, which were conquered by Gorkha in 1768–69.",
+  "culturalSignificance": "The valley's dense concentration of temples, monasteries, palaces and festivals reflects centuries of Newar urban culture and Hindu–Buddhist coexistence.",
+  "religiousSignificance": "The draining legend is central to Newar Buddhist accounts of the valley's sacred origin, linked to the Swayambhu stupa.",
+  "socialSignificance": null,
+  "traditions": ["Swayambhu Purana origin legend"],
+  "geography": ["Kathmandu District", "Lalitpur District", "Bhaktapur District", "Chobhar gorge", "Bagmati River"],
+  "period": "Ancient to present",
+  "communities": ["Newar"],
+  "regionalVariations": [
+    { "place": "Origin legend", "note": "The Buddhist Swayambhu Purana credits Manjushri with draining the lake; a Hindu account credits Krishna, after which the Gopals settled the valley." }
+  ],
+  "practices": [],
+  "process": null,
+  "symbolism": ["Lotus on the primeval lake (Swayambhu legend)"],
+  "events": ["UNESCO World Heritage listing 1979", "Gorkha conquest 1768–69", "2015 earthquake"],
+  "facts": [
+    "The valley's three historic cities are Kathmandu, Lalitpur (Patan) and Bhaktapur.",
+    "The Kathmandu Valley was listed as a UNESCO World Heritage Site in 1979, with seven monument zones.",
+    "According to the Swayambhu Purana, the valley was once a lake drained by Manjushri at Chobhar."
+  ],
+  "audiences": {
+    "child": "Legend says the Kathmandu Valley was once a big lake. A wise being named Manjushri cut the hills with a sword so the water could flow out, and people came to live on the land.",
+    "tourist": "The valley's seven World Heritage zones are all within an hour or so of Patan; Patan Durbar Square is one of them.",
+    "advanced": "The Library of Congress country study notes that Licchavi settlements were tied to the valley's main trade route (described by Nepali Times as an ancient route between India and Tibet), and that customs duties from this trade helped support the state; the valley's wealth and urbanism grew from this position."
+  },
+  "timeline": [
+    { "date": "1979 CE", "sortYear": 1979, "label": "Kathmandu Valley inscribed on the UNESCO World Heritage List", "sources": ["src-hist-036"] }
+  ],
+  "related": [
+    { "id": "newar-people", "relation": "homeland of" },
+    { "id": "lalitpur-city", "relation": "contains" },
+    { "id": "licchavi-period", "relation": "core of" },
+    { "id": "malla-period", "relation": "core of" },
+    { "id": "patan-durbar-square", "relation": "World Heritage zone in" }
+  ],
+  "sources": ["src-hist-036", "src-hist-037", "src-hist-038", "src-hist-040"],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "title-only", "new": "not-started" },
+  "visual": {
+    "template": "mountain-valley",
+    "palette": ["#3e6b48", "#8fb3c9", "#8b2e16", "#efe3c8"],
+    "features": ["Green bowl-shaped valley ringed by hills", "Three towns on the valley floor", "River leaving through a gorge", "Snow peaks on the horizon"],
+    "caption": "Artistic reconstruction of the Kathmandu Valley"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "According to the Swayambhu Purana, what was the valley once?", "options": ["A desert", "A lake", "A forest", "A glacier"], "answer": 1, "explain": "The legend says the valley was a lake called Nagahrada." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

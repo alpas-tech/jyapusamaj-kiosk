@@ -1,0 +1,15 @@
+{
+  "id": "language",
+  "order": 15,
+  "title": {
+    "en": "Language",
+    "ne": "भाषा",
+    "new": null
+  },
+  "blurb": "Nepal Bhasa, its history and everyday words.",
+  "icon": "storyteller",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

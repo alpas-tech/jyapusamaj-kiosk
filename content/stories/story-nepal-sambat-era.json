@@ -1,0 +1,51 @@
+{
+  "id": "story-nepal-sambat-era",
+  "entityId": "nepal-sambat-era",
+  "title": "The sand that turned to gold",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#c9a227",
+    "#7a1f1f",
+    "#1f2a44",
+    "#efe3c8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A prophecy",
+      "narration": "Legend says an astrologer foretold that sand from a river near Kathmandu would turn to gold at a special hour.",
+      "spoken": "Legend says an astrologer foretold that sand from a river near Kathmandu would turn to gold at a special hour.",
+      "visual": "storyteller",
+      "audioId": "story-nepal-sambat-era-1",
+      "hash": "014042c75714"
+    },
+    {
+      "n": 2,
+      "heading": "Sankhadhar's choice",
+      "narration": "A merchant named Sankhadhar Sakhwa collected the sand. When it turned to gold, he did not keep it for himself but used it to pay off the debts of the people.",
+      "spoken": "A merchant named Sankhadhar Sakhwa collected the sand. When it turned to gold, he did not keep it for himself but used it to pay off the debts of the people.",
+      "visual": "community-gathering",
+      "audioId": "story-nepal-sambat-era-2",
+      "hash": "e86c98d86b15"
+    },
+    {
+      "n": 3,
+      "heading": "A new era",
+      "narration": "A new era was started to mark this act. Historians date the beginning of Nepal Sambat to 20 October 879, though whether Sankhadhar truly lived is still debated.",
+      "spoken": "A new era was started to mark this act. Historians date the beginning of Nepal Sambat to 20 October 879, though whether Sankhadhar truly lived is still debated.",
+      "visual": "calendar",
+      "audioId": "story-nepal-sambat-era-3",
+      "hash": "c712d7cd1f60"
+    },
+    {
+      "n": 4,
+      "heading": "Lost and found again",
+      "narration": "Nepal Sambat was the official era until 1769. Newars kept it alive, and in 1999 Sankhadhar was declared a national hero. Today it appears in government documents again.",
+      "spoken": "Nepal Sambat was the official era until 1769. Newars kept it alive, and in 1999 Sankhadhar was declared a national hero. Today it appears in government documents again.",
+      "visual": "timeline",
+      "audioId": "story-nepal-sambat-era-4",
+      "hash": "d55e70232624"
+    }
+  ]
+}

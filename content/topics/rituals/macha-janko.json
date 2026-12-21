@@ -1,0 +1,221 @@
+{
+  "id": "macha-janko",
+  "category": "rituals",
+  "subcategory": "life-cycle ceremony (infancy)",
+  "title": {
+    "en": "Macha Janko (First Rice Feeding)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Macha Junko",
+    "Janko",
+    "Pasni (Nepali)",
+    "rice-feeding ceremony"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "macha",
+      "meaning": "child, baby (as used in the rite name Macha Janko)"
+    },
+    {
+      "term": null,
+      "romanized": "thaybhu / thaa bu",
+      "meaning": "brass ritual plate heaped with foods from which the baby is given a taste"
+    }
+  ],
+  "summary": "Macha Janko is the Newar ceremony at which a baby eats its first solid food, rice. It is usually held at about five months for girls and about six or seven months for boys, on a day chosen by a priest or astrologer.",
+  "description": "Macha Janko marks a baby’s first taste of cooked rice and is one of the best-known Newar life-cycle rites (samskaras). Families consult a priest or astrologer for an auspicious day. Sources agree that girls are fed earlier than boys: about five months for girls and six to seven months for boys. In a full version of the rite a priest sets up an image of Ganesh, the baby is dressed in new clothes, often red and gold, and given ornaments. Relatives take turns feeding the baby rice pudding or rice from a silver spoon or coin, and the baby is given a taste of foods from a ritual plate (thaybhu). A popular part of the day is the object-choosing game: items such as a pen, a book, clay or gold are placed before the child, and the first one grabbed is jokingly said to show the child’s future path. The baby is also taken to a neighbourhood Ganesh shrine for blessings. Simpler versions keep the Ganesh visit and the feeding while dropping the large feast.",
+  "history": null,
+  "culturalSignificance": "Marks the baby’s entry into ordinary family food-sharing and is an occasion for the wider family to gather and give gifts.",
+  "religiousSignificance": "Ganesh is worshipped before the feeding; in Buddhist households a Vajracharya priest may perform a Gurumandala puja first. The midwife-priestess (aji) traditionally ended her responsibility for the child by worshipping the birth goddess Chwaasa Ajima.",
+  "socialSignificance": "Maternal and paternal relatives each have roles: the paternal aunt may hold the baby and the maternal uncle may carry the baby to the temple. Large families may host a feast in the evening.",
+  "traditions": [
+    "Auspicious day chosen by priest or astrologer",
+    "Ganesh worship before feeding",
+    "Object-choosing game predicting the child’s future",
+    "Visit to a neighbourhood Ganesh shrine"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Newar diaspora communities"
+  ],
+  "period": null,
+  "communities": [
+    "Newar Hindu and Buddhist families"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu Valley (ECS Nepal)",
+      "note": "Jal Binayak at Chobhar is named as a popular Ganesh temple for the rite."
+    },
+    {
+      "place": "Diaspora (Portland, USA)",
+      "note": "A Vajracharya priest performs Gurumandala puja before feeding; daughters at five months and sons at six."
+    }
+  ],
+  "practices": [
+    "Feeding rice pudding (kheer) or rice from a silver spoon or gold coin",
+    "Tasting foods from a thaybhu plate",
+    "Dressing the baby in new clothes and ornaments",
+    "Relatives giving gifts"
+  ],
+  "process": [
+    {
+      "step": "Choose the day",
+      "detail": "A priest or astrologer selects an auspicious date and time."
+    },
+    {
+      "step": "Worship Ganesh",
+      "detail": "An image of Ganesh is set up and worshipped; Buddhist families may also perform a Gurumandala puja."
+    },
+    {
+      "step": "Dress the baby",
+      "detail": "The baby is dressed in new clothes, often red and gold, and given ornaments."
+    },
+    {
+      "step": "First feeding",
+      "detail": "An elder relative gives the first bite of rice pudding, then other relatives take turns."
+    },
+    {
+      "step": "Thaybhu plate",
+      "detail": "The baby is given small tastes from a ritual plate of foods."
+    },
+    {
+      "step": "Object choosing",
+      "detail": "Objects such as a pen, book, clay and gold are placed before the baby; the first one chosen is said to hint at the future."
+    },
+    {
+      "step": "Temple visit",
+      "detail": "Relatives such as the maternal uncle carry the baby to a nearby Ganesh shrine for blessings."
+    }
+  ],
+  "symbolism": [
+    "Rice as the essential food of life",
+    "Objects chosen as playful predictions of the child’s future"
+  ],
+  "events": [],
+  "facts": [
+    "Girls usually have Macha Janko earlier than boys.",
+    "The first thing the baby grabs in the object game is jokingly said to predict their future.",
+    "In Nepali the same word can mean both food and cooked rice."
+  ],
+  "audiences": {
+    "child": "When a Newar baby is a few months old, the family holds a party where the baby tastes rice for the very first time. The baby also gets to pick a toy-like object, and everyone guesses what it means for the future!",
+    "tourist": "Macha Janko is a private family ceremony, but you may see families carrying dressed-up babies to neighbourhood Ganesh shrines on auspicious days.",
+    "advanced": "Sources differ on ages (boys at six or seven months; girls at five, sometimes seven). The term janko is also used for the old-age Janku rites, which some sources call janko as well; avoid confusing the two."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "ganesh-worship",
+      "relation": "Ganesh is worshipped first"
+    },
+    {
+      "id": "janku-ceremony",
+      "relation": "old-age rites are called janko too"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "next life-cycle rite for girls"
+    },
+    {
+      "id": "kayta-puja",
+      "relation": "next life-cycle rite for boys"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "may be officiated by"
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "birth goddess Chwaasa Ajima honoured"
+    }
+  ],
+  "sources": [
+    "src-rit-001",
+    "src-rit-042",
+    "src-rit-049",
+    "src-rit-051"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#C8102E",
+      "#D4AF37",
+      "#F5E6C8",
+      "#6B3E26"
+    ],
+    "features": [
+      "baby dressed in red and gold",
+      "silver spoon of rice pudding",
+      "brass thaybhu plate of foods",
+      "objects laid out for choosing: pen, book, clay, gold"
+    ],
+    "caption": "Artistic reconstruction of a Macha Janko first rice feeding"
+  },
+  "story": {
+    "title": "A first taste of rice",
+    "scenes": [
+      {
+        "heading": "An auspicious day",
+        "narration": "When a Newar baby is about five or six months old, the family asks a priest or astrologer to choose a lucky day for the first rice feeding, called Macha Janko.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "Blessings from Ganesh",
+        "narration": "On the day, an image of Ganesh, the remover of obstacles, is worshipped. The baby is dressed in bright new clothes and little ornaments.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "The first spoonful",
+        "narration": "An elder offers the first bite of rice pudding. Then relatives take turns feeding the baby, and give small tastes from a brass plate of many foods.",
+        "visual": "food-plate"
+      },
+      {
+        "heading": "Choosing the future",
+        "narration": "A pen, a book, a lump of clay and some gold are placed in front of the baby. Everyone watches to see which one the baby grabs first, and laughs about what it might mean.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "To the temple",
+        "narration": "Finally a relative, often the maternal uncle, carries the baby to the neighbourhood Ganesh shrine for blessings.",
+        "visual": "community-gathering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What does the baby eat for the first time at Macha Janko?",
+      "options": [
+        "Rice",
+        "Bread",
+        "Fruit juice",
+        "Meat soup"
+      ],
+      "answer": 0,
+      "explain": "Macha Janko is the first feeding of rice."
+    },
+    {
+      "q": "Which god is worshipped before the feeding?",
+      "options": [
+        "Indra",
+        "Ganesh",
+        "Bhairav",
+        "Surya"
+      ],
+      "answer": 1,
+      "explain": "Ganesh is worshipped first."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

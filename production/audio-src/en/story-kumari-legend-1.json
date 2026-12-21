@@ -1,0 +1,18 @@
+{
+ "id": "story-kumari-legend-1",
+ "hash": "5d73666f19b8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7451,
+ "text": "The legend says that the goddess Taleju came to a Malla king every night to play a dice game called tripasa. Her one condition was that he tell no one.",
+ "seconds": 11.875,
+ "charsPerSec": 12.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

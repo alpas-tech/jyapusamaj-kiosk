@@ -1,0 +1,219 @@
+{
+  "id": "rato-machhindranath-bunga-dyah",
+  "category": "spirituality",
+  "subcategory": "deity",
+  "title": {
+    "en": "Bunga Dyah (Rato Machhindranath / Karunamaya)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bunga Dya",
+    "Bungadyah",
+    "Rato Machhindranath",
+    "Rato Macchendranath",
+    "Karunamaya",
+    "Bunga Lokeshvara",
+    "Avalokiteshvara",
+    "Lokeshvara",
+    "Rakta Lokeshvara"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Bunga Dyah",
+      "meaning": "the god of Bunga (Bungamati)"
+    },
+    {
+      "term": null,
+      "romanized": "Karunamaya",
+      "meaning": "“full of compassion”, an epithet of Avalokiteshvara"
+    }
+  ],
+  "summary": "Bunga Dyah, the red-faced god known to Hindus as Rato Machhindranath and to Buddhists as Karunamaya, is the rain-bringing patron deity of Patan. He lives part of the year in Bungamati and part in Ta Baha, Patan.",
+  "description": "Bunga Dyah is the most important deity of Patan. His name links him to his home village of Bungamati, south of Patan. Buddhists worship him as Karunamaya, “full of compassion”, a form of the bodhisattva Avalokiteshvara (Lokeshvara), while Hindus know him as Rato (Red) Machhindranath. Art historian Ian Alsop describes him as probably an ancient rain god linked to the Jyapu farmers of the valley, later identified with Avalokiteshvara, and from the 17th century also associated with the Nath yogi Matsyendranath, which brought Hindu Nepalis into his circle of devotees. He is unusual in having two home temples: one in Bungamati and one at Ta Baha in Patan. His great chariot festival, run by Buddhist officiants and celebrated by Hindus and Buddhists alike, takes the red-painted image through Patan for about two months, ending at Jawalakhel with the display of his sacred vest (Bhoto Jatra). The image is then carried in a palanquin back to Bungamati, where he stays for about six months. The festival is held to welcome the monsoon rains on which rice farming depends.",
+  "history": "The identification with the Nath yogi Matsyendranath dates from around the 17th century according to Alsop.",
+  "culturalSignificance": "Alsop calls him the quintessential god of the Newars of the largely Buddhist city of Patan; his festival is one of the main events of the Patan year.",
+  "religiousSignificance": "A shared deity: a bodhisattva of compassion for Buddhists and Matsyendranath for Hindus; worshipped as a bringer of rain.",
+  "socialSignificance": "Jyapu farmers and many Patan communities have hereditary duties in building and pulling his chariot.",
+  "traditions": [
+    "Seasonal residence in Bungamati and Patan",
+    "Chariot festival through Patan",
+    "Bhoto display at Jawalakhel",
+    "Palanquin return to Bungamati"
+  ],
+  "geography": [
+    "Bungamati",
+    "Ta Baha, Patan",
+    "Pulchowk",
+    "Jawalakhel"
+  ],
+  "period": null,
+  "communities": [
+    "Jyapu (Maharjan) farmers",
+    "Vajracharya officiants",
+    "Hindu and Buddhist devotees of Patan"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bungamati vs Patan",
+      "note": "Bungamati residents call him Bungadyah; Newars elsewhere in the valley tend to call him Karunamaya. Every twelfth year the festival begins and ends in Bungamati."
+    }
+  ],
+  "practices": [
+    "Chariot building at Pulchowk",
+    "Pulling the chariot through Patan",
+    "Offerings of flowers and barley along the palanquin route"
+  ],
+  "process": null,
+  "symbolism": [
+    "Red colour of the image",
+    "Rain and fertility for the rice harvest"
+  ],
+  "events": [],
+  "facts": [
+    "Bunga Dyah is said to be the only god in Nepal with two home temples.",
+    "His festival in Patan lasts about two months.",
+    "After the festival he is carried about 6 km to Bungamati in a palanquin."
+  ],
+  "audiences": {
+    "child": "Bunga Dyah is the red god of Patan who brings the rain. Every year people pull him around the city on a giant chariot, then carry him to his village home, Bungamati.",
+    "tourist": "Visit Ta Baha in Patan or the temple in Bungamati. The chariot festival runs through Patan in spring, ending at Jawalakhel with the Bhoto Jatra.",
+    "advanced": "Alsop’s Project Himalayan Art essay traces the layering of an indigenous rain god, Avalokiteshvara and the Nath Matsyendranath; the deity is a key case for Newar Hindu-Buddhist sharing."
+  },
+  "timeline": [
+    {
+      "date": "c. 17th century",
+      "sortYear": 1650,
+      "label": "Association with the Nath yogi Matsyendranath becomes established (Alsop)",
+      "sources": [
+        "src-rit-062"
+      ]
+    },
+    {
+      "date": "2019 CE",
+      "sortYear": 2019,
+      "label": "Palanquin return to Bungamati documented by the Kathmandu Post",
+      "sources": [
+        "src-rit-007"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "honoured in"
+    },
+    {
+      "id": "bhoto-jatra",
+      "relation": "vest displayed at"
+    },
+    {
+      "id": "rato-machhindranath-temple",
+      "relation": "Patan home temple"
+    },
+    {
+      "id": "bungamati",
+      "relation": "home village"
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "relation": "legend told in"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "example of"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "linked to Jyapu farmers"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "worshipped as Karunamaya in"
+    }
+  ],
+  "sources": [
+    "src-rit-062",
+    "src-rit-007"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#C8102E",
+      "#D4AF37",
+      "#2E5E4E",
+      "#F5E6C8"
+    ],
+    "features": [
+      "red-painted face of the deity",
+      "ornate crown and garlands",
+      "shrine at Ta Baha courtyard",
+      "palanquin for the journey to Bungamati"
+    ],
+    "caption": "Artistic reconstruction of Bunga Dyah (Karunamaya)"
+  },
+  "story": {
+    "title": "The god with two homes",
+    "scenes": [
+      {
+        "heading": "The red god",
+        "narration": "In Patan the most loved god is Bunga Dyah, a red-faced deity. Buddhists call him Karunamaya, the compassionate one, and Hindus call him Rato Machhindranath.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "A rain god",
+        "narration": "Scholars think he began as an ancient rain god of the valley’s farmers. Rice needs the monsoon, so his blessing is very important.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Two homes",
+        "narration": "He has two temples, one in the village of Bungamati and one at Ta Baha in Patan, and spends part of each year in each.",
+        "visual": "pagoda-temple"
+      },
+      {
+        "heading": "The great chariot",
+        "narration": "Each year his image rides a tall chariot through Patan for about two months, ending at Jawalakhel where his sacred vest is shown to the crowd.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "Carried home",
+        "narration": "Then he is carried in a palanquin back to Bungamati, as people throw petals and barley along the road.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What do Buddhists call Bunga Dyah?",
+      "options": [
+        "Karunamaya",
+        "Bhairav",
+        "Indra",
+        "Taleju"
+      ],
+      "answer": 0,
+      "explain": "Karunamaya means full of compassion."
+    },
+    {
+      "q": "Which village is Bunga Dyah’s home?",
+      "options": [
+        "Bungamati",
+        "Pokhara",
+        "Lumbini",
+        "Nagarkot"
+      ],
+      "answer": 0,
+      "explain": "His name comes from Bungamati."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

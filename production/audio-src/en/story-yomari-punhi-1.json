@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-punhi-1",
+ "hash": "7c34b4fdea93",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7924,
+ "text": "When the rice harvest ends, Newar families mark the full moon of Thinla with Yomari Punhi.",
+ "seconds": 6.2,
+ "charsPerSec": 14.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

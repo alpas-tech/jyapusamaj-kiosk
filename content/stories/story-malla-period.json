@@ -1,0 +1,60 @@
+{
+  "id": "story-malla-period",
+  "entityId": "malla-period",
+  "title": "Three kingdoms in one valley",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#8b2e16",
+    "#c9a227",
+    "#5a3a22",
+    "#efe3c8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "The first Malla",
+      "narration": "Around the year 1200, King Arimalla became the first ruler to use the name malla, which means wrestler in Sanskrit. Trade revived and the valley's towns grew.",
+      "spoken": "Around the year 1200, King Arimalla became the first ruler to use the name malla, which means wrestler in Sanskrit. Trade revived and the valley's towns grew.",
+      "visual": "timeline",
+      "audioId": "story-malla-period-1",
+      "hash": "691b7366ffab"
+    },
+    {
+      "n": 2,
+      "heading": "The lawgiver",
+      "narration": "Jayasthiti Malla, who ruled the whole valley from 1382 to 1395, is remembered for writing down laws, including rules for the caste order.",
+      "spoken": "Jayasthiti Malla, who ruled the whole valley from 1382 to 1395, is remembered for writing down laws, including rules for the caste order.",
+      "visual": "manuscript",
+      "audioId": "story-malla-period-2",
+      "hash": "2865b948ff10"
+    },
+    {
+      "n": 3,
+      "heading": "A kingdom divided",
+      "narration": "When King Yaksha Malla died in 1482, the valley was split between his heirs. Kathmandu, Patan and Bhaktapur became three rival kingdoms.",
+      "spoken": "When King Yaksha Malla died in 1482, the valley was split between his heirs. Kathmandu, Patan and Bhaktapur became three rival kingdoms.",
+      "visual": "map",
+      "audioId": "story-malla-period-3",
+      "hash": "fb8f41d08034"
+    },
+    {
+      "n": 4,
+      "heading": "Rivals in beauty",
+      "narration": "The related royal families competed with temples and palaces as much as with armies. Their Durbar Squares took shape, and guthis kept art and religious texts alive.",
+      "spoken": "The related royal families competed with temples and palaces as much as with armies. Their Durbar Squares took shape, and guthis kept art and religious texts alive.",
+      "visual": "pagoda-temple",
+      "audioId": "story-malla-period-4",
+      "hash": "bbccb8a4c215"
+    },
+    {
+      "n": 5,
+      "heading": "The end of an era",
+      "narration": "In 1768 and 1769, Prithvi Narayan Shah of Gorkha conquered the three cities, ending more than five centuries of Malla rule.",
+      "spoken": "In 1768 and 1769, Prithvi Narayan Shah of Gorkha conquered the three cities, ending more than five centuries of Malla rule.",
+      "visual": "palace",
+      "audioId": "story-malla-period-5",
+      "hash": "22a7fb079b4a"
+    }
+  ]
+}

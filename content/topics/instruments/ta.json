@@ -1,0 +1,132 @@
+{
+  "id": "ta",
+  "category": "instruments",
+  "subcategory": "idiophone (cymbals)",
+  "title": {
+    "en": "Ta (Tah) cymbals",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Tah",
+    "Taa",
+    "Tāḥ"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "ताः",
+      "romanized": "tāḥ",
+      "meaning": "Small pair of cymbals joined by a cord"
+    }
+  ],
+  "summary": "The ta is a small pair of cymbals joined by a cord. It keeps time in dapha singing and Gunla music, and small ta accompany the sacred Charya dance songs.",
+  "description": "The ta (tah or taa) is a pair of small cymbals, about 20 centimetres across, joined by a cord, and smaller than the bhusya. It is one of the idiophones that regulate rhythm in Newar music. It is part of the dapha bhajan ensemble with bhusya and kaynpin, it accompanies the dha drum in Gunla Bajan, and it is played by groups such as the Lubhoo Dhaa Khala in Lalitpur district. In the Buddhist Charya dance, the Charya Giti songs are accompanied by small ta and the hourglass damaru drum.",
+  "history": null,
+  "culturalSignificance": "A basic time-keeping instrument shared across Newar devotional music.",
+  "religiousSignificance": "Accompanies devotional dapha songs, Gunla Buddhist music and Charya ritual dance.",
+  "socialSignificance": null,
+  "traditions": [
+    "Dapha bhajan",
+    "Gunla Bajan",
+    "Charya Giti and Charya dance"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Lubhu (Lalitpur)"
+  ],
+  "period": "Living tradition",
+  "communities": [
+    "Newar people",
+    "Vajracharya and Shakya (Charya)"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "The two plates are joined by a cord and struck together to keep time"
+  ],
+  "process": [
+    {
+      "step": "Form",
+      "detail": "Two small cymbals, about 20 cm across, joined by a cord."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "Gunla",
+    "Dapha sessions"
+  ],
+  "facts": [
+    "Small ta cymbals accompany the Charya Giti songs of the Charya dance.",
+    "The ta is smaller than the bhusya."
+  ],
+  "audiences": {
+    "child": "The ta are two small cymbals tied together with a string. They go \"ting\" to keep the beat for singers.",
+    "tourist": "Listen for the bright click of ta cymbals in dapha singing at rest-houses and in Gunla processions.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "keeps time in"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "keeps time in"
+    },
+    {
+      "id": "charya-nritya",
+      "relation": "accompanies"
+    },
+    {
+      "id": "dha",
+      "relation": "accompanies"
+    },
+    {
+      "id": "bhusya",
+      "relation": "smaller relative of"
+    }
+  ],
+  "sources": [
+    "src-music-024",
+    "src-music-016",
+    "src-music-011",
+    "src-music-029",
+    "src-music-037",
+    "src-music-018"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "cymbals",
+    "palette": [
+      "#b8860b",
+      "#f3e5ab",
+      "#5c4033"
+    ],
+    "features": [
+      "Pair of small cymbals about 20 cm across",
+      "Plates joined by a cord"
+    ],
+    "caption": "Ta cymbals: artistic reconstruction based on documented descriptions"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which sacred dance is accompanied by small ta cymbals?",
+      "options": [
+        "Charya dance",
+        "Lakhe dance",
+        "Kartik Nach"
+      ],
+      "answer": 0,
+      "explain": "Charya Giti songs are accompanied by small ta and the damaru."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

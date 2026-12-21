@@ -1,0 +1,18 @@
+{
+ "id": "story-newari-bhoj-4",
+ "hash": "14d180ed531b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7893,
+ "text": "Aila and rice beer are poured from a spouted vessel called the anti into small earthen bowls for the adults at the feast.",
+ "seconds": 7.725,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "topic-dyah-chhen",
+ "hash": "e7f3043d18aa",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7565,
+ "text": "Dyah Chhen. A dyah chhen, or god house, is a building that houses a deity, often looking like an ordinary Newar house. Many are associated with tantric deities, and their inner shrines and rites are open only to initiates. God houses show how Newar towns integrate sacred spaces into ordinary streetscapes.",
+ "seconds": 21.7,
+ "charsPerSec": 14.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

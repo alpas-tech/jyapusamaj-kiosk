@@ -1,0 +1,18 @@
+{
+ "id": "story-ropain-transplanting-3",
+ "hash": "133dd2c01f80",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7537,
+ "text": "Around the fifteenth day of Asar, at the end of June, people plant seedlings, play in the mud and sing. The day is now celebrated as National Paddy Day.",
+ "seconds": 10.675,
+ "charsPerSec": 14.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

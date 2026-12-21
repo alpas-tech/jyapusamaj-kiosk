@@ -1,0 +1,60 @@
+{
+  "id": "story-yomari",
+  "entityId": "yomari",
+  "title": "The couple of Panauti and the god of wealth",
+  "category": "food",
+  "status": "published",
+  "palette": [
+    "#F4EEDC",
+    "#6B3E1E",
+    "#C9A56B",
+    "#2F2A24"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A new harvest",
+      "narration": "Long ago, the story goes, a couple in Panchal, the town now called Panauti, wanted to try something new with the fresh rice from their fields.",
+      "spoken": "Long ago, the story goes, a couple in Panchal, the town now called Panauti, wanted to try something new with the fresh rice from their fields.",
+      "visual": "rice-field",
+      "audioId": "story-yomari-1",
+      "hash": "9ac34d27df6f"
+    },
+    {
+      "n": 2,
+      "heading": "A new shape",
+      "narration": "They shaped the rice flour into a dumpling, filled it with sweet molasses and sesame, and steamed it. They shared it with their neighbours, who loved it.",
+      "spoken": "They shaped the rice flour into a dumpling, filled it with sweet molasses and sesame, and steamed it. They shared it with their neighbours, who loved it.",
+      "visual": "food-item",
+      "audioId": "story-yomari-2",
+      "hash": "042539dc80a5"
+    },
+    {
+      "n": 3,
+      "heading": "A stranger at the door",
+      "narration": "Kubera, the god of wealth, was passing through in disguise. The couple offered him yomari too. Pleased by their generosity, he revealed himself and blessed them with prosperity.",
+      "spoken": "Kubera, the god of wealth, was passing through in disguise. The couple offered him yomari too. Pleased by their generosity, he revealed himself and blessed them with prosperity.",
+      "visual": "storyteller",
+      "audioId": "story-yomari-3",
+      "hash": "dfa53d396a43"
+    },
+    {
+      "n": 4,
+      "heading": "A promise for every year",
+      "narration": "Kubera said that anyone who makes yomari in the shapes of gods on the full moon of Thinla would be blessed in the same way. So families still gather to make them each December.",
+      "spoken": "Kubera said that anyone who makes yomari in the shapes of gods on the full moon of Thinla would be blessed in the same way. So families still gather to make them each December.",
+      "visual": "ritual-offering",
+      "audioId": "story-yomari-4",
+      "hash": "f2efe76ca00f"
+    },
+    {
+      "n": 5,
+      "heading": "Into the grain store",
+      "narration": "Today, some yomari are shaped as Lakshmi, Ganesh or Kubera and placed in the grain store as thanks for the harvest, while children go door to door singing for a share.",
+      "spoken": "Today, some yomari are shaped as Lakshmi, Ganesh or Kubera and placed in the grain store as thanks for the harvest, while children go door to door singing for a share.",
+      "visual": "harvest",
+      "audioId": "story-yomari-5",
+      "hash": "14044a2f506d"
+    }
+  ]
+}

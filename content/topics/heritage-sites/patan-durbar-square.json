@@ -1,0 +1,261 @@
+{
+  "id": "patan-durbar-square",
+  "category": "heritage-sites",
+  "subcategory": "royal palace square",
+  "title": {
+    "en": "Patan Durbar Square",
+    "ne": "पाटन दरबार क्षेत्र",
+    "new": "यल लायकु"
+  },
+  "altNames": [
+    "Yala Layaku",
+    "Lalitpur Durbar Square",
+    "Patan Royal Palace"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "यल लायकु",
+      "romanized": "Yala Layaku",
+      "meaning": "Patan (Yala) royal palace square"
+    },
+    {
+      "term": null,
+      "romanized": "chowk",
+      "meaning": "palace courtyard (Mul Chowk, Sundari Chowk, Keshav Narayan Chowk)"
+    }
+  ],
+  "summary": "The former royal palace square of the Malla kings of Lalitpur, packed with brick-and-timber pagoda temples, a stone shikhara temple and three palace courtyards. It is one of the seven monument zones of the Kathmandu Valley World Heritage Site, inscribed by UNESCO in 1979.",
+  "description": "Patan Durbar Square lies at the centre of old Lalitpur. On one side stands the royal palace of the Malla kings, arranged around courtyards called chowks: Mul Chowk, the largest and ritual heart of the palace; Sundari Chowk with its carved royal stepwell, the Tusha Hiti; and Keshav Narayan Chowk, which now houses the Patan Museum. Facing the palace is a row of temples, including the stone Krishna Mandir, the Vishwanath temple dedicated to Shiva, and the Bhimsen temple with its three interconnected golden windows. The square is paved with red brick bordered by stone. Most of what visitors see today was built or rebuilt in the 1600s under King Siddhi Narasimha Malla and his son Srinivasa Malla, with later additions by kings such as Yoganarendra Malla. The square was heavily damaged in the April 2015 earthquake; the Hari Shankar temple collapsed completely and has since been rebuilt.",
+  "history": "Sources describe the site as an ancient crossroads that was settled before the Malla period, though evidence for the earliest phases is thin. Most of the present architecture dates from the 17th century, under Siddhi Narasimha Malla and Srinivasa Malla. Srinivasa Malla established Mul Chowk in 1666, and the palace was renovated again in the 1730s and 1850s. The Austrian and Nepalese governments began restoring Keshav Narayan Chowk in 1982, and the Patan Museum opened there in 1997. The square was badly damaged in the 1934 and 2015 earthquakes, and the Kathmandu Valley Preservation Trust (KVPT) and others have since restored many of its monuments.",
+  "culturalSignificance": "UNESCO lists Patan Durbar Square as one of seven monument zones of the Kathmandu Valley World Heritage Site (inscribed 1979, criteria iii, iv and vi). It brings together the main forms of Newar architecture: tiered pagoda temples, a stone shikhara temple, palace courtyards, a sunken stepwell and the nearby Manga Hiti water spout.",
+  "religiousSignificance": "The square is a centre of both Hindu and Buddhist worship. Taleju, the tutelary goddess of the Malla kings, has shrines in the palace. Krishna Mandir is crowded during Krishna Janmashtami, and Newars worship Bhimsen as a god of trade and business.",
+  "socialSignificance": "The square remains a living public space where residents gather, festivals pass through and the palace courtyards host concerts and events.",
+  "traditions": [
+    "Krishna Janmashtami worship at Krishna Mandir",
+    "Worship of Taleju in the palace shrines",
+    "Worship of Bhimsen by traders"
+  ],
+  "geography": [
+    "Centre of old Lalitpur (Patan), Kathmandu Valley",
+    "Mangal Bazar area"
+  ],
+  "period": "Mostly 17th century (Malla period), with earlier foundations and later renovations",
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Daily worship at the temples",
+    "Festival gatherings",
+    "Museum visits at Keshav Narayan Chowk"
+  ],
+  "process": null,
+  "symbolism": [
+    "Royal power of the Malla kings of Lalitpur",
+    "Hindu and Buddhist traditions side by side"
+  ],
+  "events": [
+    "1979 UNESCO inscription",
+    "1934 earthquake",
+    "2015 Gorkha earthquake"
+  ],
+  "facts": [
+    "The Bhimsen temple is known for three interconnected golden windows.",
+    "The Vishwanath temple has two stone elephants at its entrance.",
+    "Mul Chowk is almost twice the size of the neighbouring Sundari Chowk.",
+    "The Hari Shankar temple collapsed in 2015 and has been fully rebuilt."
+  ],
+  "audiences": {
+    "child": "This is where the kings of Patan used to live! The square is full of temples with stacked roofs, a temple made all of stone, and palace courtyards with secret water fountains.",
+    "tourist": "Patan Durbar Square is in central Lalitpur. The Patan Museum occupies Keshav Narayan Chowk, and its galleries extend into Mul Chowk and Sundari Chowk with the Tusha Hiti stepwell. Mornings and evenings are livelier with local worshippers.",
+    "advanced": "The palace complex was built over a long period and renovated many times, so individual dates are often contested. Wikipedia gives 1667 for Krishna Mandir, while most sources say 1637, and the Taleju temple is dated variously to 1640, 1667 and 1671. Treat single dates with caution and check them against KVPT and Patan Museum records."
+  },
+  "timeline": [
+    {
+      "date": "1637 CE",
+      "sortYear": 1637,
+      "label": "Krishna Mandir completed under Siddhi Narasimha Malla",
+      "sources": [
+        "src-arch-003",
+        "src-arch-004"
+      ]
+    },
+    {
+      "date": "1647 CE",
+      "sortYear": 1647,
+      "label": "Tusha Hiti stepwell commissioned in Sundari Chowk",
+      "sources": [
+        "src-arch-023"
+      ]
+    },
+    {
+      "date": "1666 CE",
+      "sortYear": 1666,
+      "label": "Srinivasa Malla establishes Mul Chowk",
+      "sources": [
+        "src-arch-028"
+      ]
+    },
+    {
+      "date": "1680 CE",
+      "sortYear": 1680,
+      "label": "Bhimsen temple built by Srinivasa Malla",
+      "sources": [
+        "src-arch-001"
+      ]
+    },
+    {
+      "date": "1734 CE",
+      "sortYear": 1734,
+      "label": "Keshav Narayan Chowk takes its present form",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ]
+    },
+    {
+      "date": "1979 CE",
+      "sortYear": 1979,
+      "label": "Inscribed as part of the Kathmandu Valley World Heritage Site",
+      "sources": [
+        "src-arch-001",
+        "src-arch-058"
+      ]
+    },
+    {
+      "date": "1997 CE",
+      "sortYear": 1997,
+      "label": "Patan Museum opens in Keshav Narayan Chowk",
+      "sources": [
+        "src-arch-025",
+        "src-arch-027"
+      ]
+    },
+    {
+      "date": "2015 CE",
+      "sortYear": 2015,
+      "label": "Gorkha earthquake heavily damages the square",
+      "sources": [
+        "src-arch-001"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "krishna-mandir",
+      "relation": "stands in"
+    },
+    {
+      "id": "mul-chowk",
+      "relation": "palace courtyard of"
+    },
+    {
+      "id": "sundari-chowk",
+      "relation": "palace courtyard of"
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "relation": "palace courtyard of"
+    },
+    {
+      "id": "manga-hiti",
+      "relation": "water spout beside"
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "relation": "rebuilt by"
+    },
+    {
+      "id": "malla-period",
+      "relation": "built mainly in"
+    },
+    {
+      "id": "lalitpur-city",
+      "relation": "heart of"
+    }
+  ],
+  "sources": [
+    "src-arch-001",
+    "src-arch-058",
+    "src-arch-003",
+    "src-arch-028",
+    "src-arch-025",
+    "src-arch-027",
+    "src-arch-004",
+    "src-arch-023"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "palace",
+    "palette": [
+      "#8b2e1f",
+      "#c9a227",
+      "#5a3a22",
+      "#a9a9a9"
+    ],
+    "features": [
+      "Red-brick paved square bordered by stone",
+      "Multi-tiered brick-and-timber pagoda temples",
+      "Stone shikhara of Krishna Mandir",
+      "Palace wings around courtyards (chowks)",
+      "Golden windows and gilded pinnacles"
+    ],
+    "caption": "Artistic reconstruction of Patan Durbar Square"
+  },
+  "story": {
+    "title": "A square built by kings",
+    "scenes": [
+      {
+        "heading": "A crossroads city",
+        "narration": "Long before the palace, this spot in the middle of Lalitpur was a crossroads. Over many centuries people built shrines, water spouts and houses around it.",
+        "visual": "map"
+      },
+      {
+        "heading": "The Malla kings",
+        "narration": "In the 1600s King Siddhi Narasimha Malla and his son Srinivasa Malla rebuilt the palace and filled the square with temples. In 1637 the stone Krishna Mandir was completed.",
+        "visual": "palace"
+      },
+      {
+        "heading": "Courtyards of the palace",
+        "narration": "The palace was built around courtyards called chowks. Mul Chowk was the ritual heart, Sundari Chowk held a carved royal stepwell, and Keshav Narayan Chowk now holds the Patan Museum.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "Earthquakes and care",
+        "narration": "Earthquakes in 1934 and 2015 brought down roofs and whole temples. Local craftspeople and preservation groups rebuilt them with traditional brick, timber and stone.",
+        "visual": "pagoda-temple"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "In which year was the Kathmandu Valley, including Patan Durbar Square, inscribed as a World Heritage Site?",
+      "options": [
+        "1934",
+        "1979",
+        "1997",
+        "2015"
+      ],
+      "answer": 1,
+      "explain": "UNESCO inscribed the Kathmandu Valley World Heritage Site in 1979."
+    },
+    {
+      "q": "Which Patan Durbar Square temple is known for three interconnected golden windows?",
+      "options": [
+        "Krishna Mandir",
+        "Bhimsen temple",
+        "Vishwanath temple"
+      ],
+      "answer": 1,
+      "explain": "The Bhimsen temple is famous for its three interconnected golden windows."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

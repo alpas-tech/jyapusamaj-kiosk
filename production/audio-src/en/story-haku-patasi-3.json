@@ -1,0 +1,18 @@
+{
+ "id": "story-haku-patasi-3",
+ "hash": "eb3046664e0b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7696,
+ "text": "The threads were soaked in the dye, squeezed and pounded with wooden hammers. This was done three or four times, and then the yarn was dried.",
+ "seconds": 8.4,
+ "charsPerSec": 16.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

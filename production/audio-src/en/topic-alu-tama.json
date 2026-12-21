@@ -1,0 +1,18 @@
+{
+ "id": "topic-alu-tama",
+ "hash": "4a097b198aa7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7608,
+ "text": "Alu Tama. Alu tama is a curry of potatoes, bamboo shoots and beans. It appears on samay baji platters and is served in a leaf bowl during Newar feasts. A standard feast and festival curry in Newar households.",
+ "seconds": 14.9,
+ "charsPerSec": 13.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

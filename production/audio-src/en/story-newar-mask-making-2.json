@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-mask-making-2",
+ "hash": "8a15256c48e3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7649,
+ "text": "The mask maker mixes clay with handmade paper, jute and cotton, and presses it into a clay mould to shape the face. In Patan, many old masks were made of copper or brass instead.",
+ "seconds": 11.375,
+ "charsPerSec": 15.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

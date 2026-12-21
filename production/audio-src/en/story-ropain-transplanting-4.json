@@ -1,0 +1,18 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "d72cf37d0f39",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "voice": "am_fenrir",
+  "speed": 0.93
+ },
+ "seed": 7695,
+ "text": "Elders hand out curd mixed with beaten rice to the tired planters. It is believed to restore their strength after a long day in the fields.",
+ "seconds": 9.6,
+ "charsPerSec": 14.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

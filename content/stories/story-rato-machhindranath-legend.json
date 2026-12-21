@@ -1,0 +1,69 @@
+{
+  "id": "story-rato-machhindranath-legend",
+  "entityId": "rato-machhindranath-legend",
+  "title": "The yogi, the serpents and the rain",
+  "category": "folklore",
+  "status": "published",
+  "palette": [
+    "#b22222",
+    "#2e8b57",
+    "#f0e68c",
+    "#4b0082"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A valley without rain",
+      "narration": "Long ago the Kathmandu Valley grew dry. Rivers shrank and fields cracked. The drought went on for years, and people did not know why.",
+      "spoken": "Long ago the Kathmandu Valley grew dry. Rivers shrank and fields cracked. The drought went on for years, and people did not know why.",
+      "visual": "rice-field",
+      "audioId": "story-rato-machhindranath-legend-1",
+      "hash": "97be065ad9cf"
+    },
+    {
+      "n": 2,
+      "heading": "Gorakhnath's seat",
+      "narration": "Wise men discovered the cause. The great yogi Gorakhnath was meditating while sitting on the serpents whose task was to bring the rain. As long as he sat, no rain could fall.",
+      "spoken": "Wise men discovered the cause. The great yogi Gorakhnath was meditating while sitting on the serpents whose task was to bring the rain. As long as he sat, no rain could fall.",
+      "visual": "storyteller",
+      "audioId": "story-rato-machhindranath-legend-2",
+      "hash": "fc2a49f287fa"
+    },
+    {
+      "n": 3,
+      "heading": "Fetching the teacher",
+      "narration": "Only Gorakhnath's own teacher, Machhindranath, could make him rise. In one telling, the king of Bhaktapur, a tantric from Kathmandu and a farmer from Patan set out together to bring the god to the valley.",
+      "spoken": "Only Gorakhnath's own teacher, Machhindranath, could make him rise. In one telling, the king of Bhaktapur, a tantric from Kathmandu and a farmer from Patan set out together to bring the god to the valley.",
+      "visual": "procession",
+      "audioId": "story-rato-machhindranath-legend-3",
+      "hash": "894498b3258f"
+    },
+    {
+      "n": 4,
+      "heading": "The rain returns",
+      "narration": "When Machhindranath arrived, Gorakhnath stood up to honour his teacher. The serpents slipped free, and rain poured down on the valley once more.",
+      "spoken": "When Machhindranath arrived, Gorakhnath stood up to honour his teacher. The serpents slipped free, and rain poured down on the valley once more.",
+      "visual": "mountain-valley",
+      "audioId": "story-rato-machhindranath-legend-4",
+      "hash": "c4c7db853c1a"
+    },
+    {
+      "n": 5,
+      "heading": "A home in Patan",
+      "narration": "The three could not agree where the god should stay, and the matter was settled in Patan's favour. Ever since, Patan has pulled a towering chariot for him each year before the monsoon, praying for rain and a good harvest.",
+      "spoken": "The three could not agree where the god should stay, and the matter was settled in Patan's favour. Ever since, Patan has pulled a towering chariot for him each year before the monsoon, praying for rain and a good harvest.",
+      "visual": "chariot",
+      "audioId": "story-rato-machhindranath-legend-5",
+      "hash": "9932068d3e77"
+    },
+    {
+      "n": 6,
+      "heading": "The farmer's vest",
+      "narration": "Another tale tells of a Jyapu farmer rewarded by the serpent king with a jewelled vest. When its ownership was disputed, the vest was given to the god, and each year at Bhoto Jatra it is held up so that its true owner may claim it.",
+      "spoken": "Another tale tells of a Jyapu farmer rewarded by the serpent king with a jewelled vest. When its ownership was disputed, the vest was given to the god, and each year at Bhoto Jatra it is held up so that its true owner may claim it.",
+      "visual": "procession",
+      "audioId": "story-rato-machhindranath-legend-6",
+      "hash": "052374169f18"
+    }
+  ]
+}

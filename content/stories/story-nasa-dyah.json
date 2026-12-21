@@ -1,0 +1,51 @@
+{
+  "id": "story-nasa-dyah",
+  "entityId": "nasa-dyah",
+  "title": "The god in the wall",
+  "category": "spirituality",
+  "status": "published",
+  "palette": [
+    "#8B3A1E",
+    "#C8102E",
+    "#F2A900",
+    "#4A3B2A"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "A god without a statue",
+      "narration": "Walk down an old alley in a Newar town and you may find small triangle-shaped holes in a wall. This is a shrine to Nasa Dyah, god of music and dance.",
+      "spoken": "Walk down an old alley in a Newar town and you may find small triangle-shaped holes in a wall. This is a shrine to Nasa Dyah, god of music and dance.",
+      "visual": "deity-shrine",
+      "audioId": "story-nasa-dyah-1",
+      "hash": "d3b2cdd0674c"
+    },
+    {
+      "n": 2,
+      "heading": "God and musicians",
+      "narration": "Sometimes there are three holes: one for the god and two for his musicians. Sometimes there are five.",
+      "spoken": "Sometimes there are three holes: one for the god and two for his musicians. Sometimes there are five.",
+      "visual": "musicians",
+      "audioId": "story-nasa-dyah-2",
+      "hash": "6cfbe57c5085"
+    },
+    {
+      "n": 3,
+      "heading": "Before the first lesson",
+      "narration": "When young drummers begin to learn, their teacher brings the god’s blessing from his shrine to the house of learning, and the students worship a small clay saucer every day.",
+      "spoken": "When young drummers begin to learn, their teacher brings the god’s blessing from his shrine to the house of learning, and the students worship a small clay saucer every day.",
+      "visual": "drum",
+      "audioId": "story-nasa-dyah-3",
+      "hash": "a4dbb56ea676"
+    },
+    {
+      "n": 4,
+      "heading": "The sound of the god",
+      "narration": "For Jyapu farmers who keep this tradition alive, the beat of the dhime drum is the voice of Nasa Dyah himself.",
+      "spoken": "For Jyapu farmers who keep this tradition alive, the beat of the dhime drum is the voice of Nasa Dyah himself.",
+      "visual": "dancers",
+      "audioId": "story-nasa-dyah-4",
+      "hash": "02710a53700d"
+    }
+  ]
+}

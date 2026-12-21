@@ -1,0 +1,15 @@
+{
+  "id": "music",
+  "order": 10,
+  "title": {
+    "en": "Music",
+    "ne": "सङ्गीत",
+    "new": null
+  },
+  "blurb": "Musical traditions, guilds and devotional singing.",
+  "icon": "musicians",
+  "translationStatus": {
+    "ne": "draft-needs-review",
+    "new": "not-started"
+  }
+}

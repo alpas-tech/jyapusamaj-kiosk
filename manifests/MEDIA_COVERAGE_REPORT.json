@@ -1,0 +1,4457 @@
+{
+  "generated": "2026-12-21",
+  "topics": 190,
+  "totals": {
+    "authenticPhoto": 154,
+    "artworkOrObjectOnly": 1,
+    "photoGapDocumented": 35,
+    "photoMissingUndocumented": 0,
+    "narration": {
+      "new": 42,
+      "ne": 102,
+      "en": 190
+    },
+    "subtitlesAligned": {
+      "new": 42,
+      "ne": 99,
+      "en": 190
+    },
+    "storiesWithFilm": {
+      "new": 0,
+      "ne": 0,
+      "en": 86
+    },
+    "authenticAudio": 1,
+    "authenticVideo": 0,
+    "humanPronunciation": 0,
+    "instrumentRecordings": 0,
+    "images": 412,
+    "lowResolutionImages": 16,
+    "softImages": 3,
+    "sameFileReuseGroups": 47
+  },
+  "byCategory": {
+    "agriculture": {
+      "topics": 5,
+      "authenticPhoto": 3,
+      "gapDocumented": 2,
+      "narrationNew": 0,
+      "narrationNe": 5,
+      "narrationEn": 5,
+      "film": 2,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "architecture": {
+      "topics": 6,
+      "authenticPhoto": 6,
+      "gapDocumented": 0,
+      "narrationNew": 1,
+      "narrationNe": 6,
+      "narrationEn": 6,
+      "film": 0,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "arts": {
+      "topics": 4,
+      "authenticPhoto": 3,
+      "gapDocumented": 0,
+      "narrationNew": 1,
+      "narrationNe": 4,
+      "narrationEn": 4,
+      "film": 3,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "clothing": {
+      "topics": 12,
+      "authenticPhoto": 10,
+      "gapDocumented": 2,
+      "narrationNew": 2,
+      "narrationNe": 12,
+      "narrationEn": 12,
+      "film": 1,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "community-institutions": {
+      "topics": 3,
+      "authenticPhoto": 3,
+      "gapDocumented": 0,
+      "narrationNew": 1,
+      "narrationNe": 3,
+      "narrationEn": 3,
+      "film": 1,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "craftsmanship": {
+      "topics": 7,
+      "authenticPhoto": 7,
+      "gapDocumented": 0,
+      "narrationNew": 0,
+      "narrationNe": 7,
+      "narrationEn": 7,
+      "film": 3,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "cultural-preservation": {
+      "topics": 4,
+      "authenticPhoto": 3,
+      "gapDocumented": 1,
+      "narrationNew": 0,
+      "narrationNe": 4,
+      "narrationEn": 4,
+      "film": 3,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "dances": {
+      "topics": 11,
+      "authenticPhoto": 7,
+      "gapDocumented": 4,
+      "narrationNew": 1,
+      "narrationNe": 11,
+      "narrationEn": 11,
+      "film": 9,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "festivals": {
+      "topics": 27,
+      "authenticPhoto": 25,
+      "gapDocumented": 2,
+      "narrationNew": 13,
+      "narrationNe": 23,
+      "narrationEn": 27,
+      "film": 27,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "folklore": {
+      "topics": 6,
+      "authenticPhoto": 6,
+      "gapDocumented": 0,
+      "narrationNew": 0,
+      "narrationNe": 3,
+      "narrationEn": 6,
+      "film": 5,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "food": {
+      "topics": 23,
+      "authenticPhoto": 17,
+      "gapDocumented": 6,
+      "narrationNew": 3,
+      "narrationNe": 12,
+      "narrationEn": 23,
+      "film": 5,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "heritage-sites": {
+      "topics": 15,
+      "authenticPhoto": 15,
+      "gapDocumented": 0,
+      "narrationNew": 3,
+      "narrationNe": 7,
+      "narrationEn": 15,
+      "film": 6,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "history": {
+      "topics": 14,
+      "authenticPhoto": 14,
+      "gapDocumented": 0,
+      "narrationNew": 6,
+      "narrationNe": 5,
+      "narrationEn": 14,
+      "film": 8,
+      "authenticAudio": 1,
+      "authenticVideo": 0
+    },
+    "instruments": {
+      "topics": 9,
+      "authenticPhoto": 3,
+      "gapDocumented": 6,
+      "narrationNew": 1,
+      "narrationNe": 0,
+      "narrationEn": 9,
+      "film": 0,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "jyapu-community": {
+      "topics": 5,
+      "authenticPhoto": 4,
+      "gapDocumented": 1,
+      "narrationNew": 0,
+      "narrationNe": 0,
+      "narrationEn": 5,
+      "film": 0,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "language": {
+      "topics": 4,
+      "authenticPhoto": 3,
+      "gapDocumented": 1,
+      "narrationNew": 3,
+      "narrationNe": 0,
+      "narrationEn": 4,
+      "film": 1,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "music": {
+      "topics": 7,
+      "authenticPhoto": 4,
+      "gapDocumented": 3,
+      "narrationNew": 2,
+      "narrationNe": 0,
+      "narrationEn": 7,
+      "film": 0,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "rituals": {
+      "topics": 9,
+      "authenticPhoto": 4,
+      "gapDocumented": 5,
+      "narrationNew": 0,
+      "narrationNe": 0,
+      "narrationEn": 9,
+      "film": 7,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "scripts": {
+      "topics": 4,
+      "authenticPhoto": 3,
+      "gapDocumented": 1,
+      "narrationNew": 2,
+      "narrationNe": 0,
+      "narrationEn": 4,
+      "film": 0,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    },
+    "spirituality": {
+      "topics": 15,
+      "authenticPhoto": 14,
+      "gapDocumented": 1,
+      "narrationNew": 3,
+      "narrationNe": 0,
+      "narrationEn": 15,
+      "film": 5,
+      "authenticAudio": 0,
+      "authenticVideo": 0
+    }
+  },
+  "requirementStatus": [
+    {
+      "requirement": "Authentic photograph per topic",
+      "status": "154/190",
+      "complete": false
+    },
+    {
+      "requirement": "Authentic video (festivals, dances)",
+      "status": "none licensed; story films are original productions from photographs",
+      "complete": false
+    },
+    {
+      "requirement": "Instrument / music recordings",
+      "status": "none licensed (Commons, Internet Archive, Openverse surveyed; Freesound blocked on credentials)",
+      "complete": false
+    },
+    {
+      "requirement": "Human Nepal Bhasa pronunciation",
+      "status": "none available (no Lingua Libre \"new\" category); synthetic MMS voice only, labelled",
+      "complete": false
+    },
+    {
+      "requirement": "Authentic soundscape",
+      "status": "1 field recording(s)",
+      "complete": false
+    },
+    {
+      "requirement": "Narration in all three languages",
+      "status": "new 42, ne 102, en 190 of 190",
+      "complete": false
+    },
+    {
+      "requirement": "Licence + provenance for every bundled asset",
+      "status": "412/412 images; 1 recordings",
+      "complete": true
+    }
+  ],
+  "perTopic": [
+    {
+      "id": "jyapu-agriculture",
+      "category": "agriculture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "patan-rajkulo",
+      "category": "agriculture",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "rice-cultivation",
+      "category": "agriculture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "rice-planting-rituals",
+      "category": "agriculture",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "ropain-transplanting",
+      "category": "agriculture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "bahal-courtyard",
+      "category": "architecture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "chaitya",
+      "category": "architecture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "hiti-water-system",
+      "category": "architecture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-pagoda-architecture",
+      "category": "architecture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "pati-rest-house",
+      "category": "architecture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "tiki-jhya-window",
+      "category": "architecture",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "araniko",
+      "category": "arts",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-mask-making",
+      "category": "arts",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-mural-painting",
+      "category": "arts",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "paubha-painting",
+      "category": "arts",
+      "coverage": {
+        "photo": "artwork-or-object-only",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (artwork-or-object-only)"
+      ]
+    },
+    {
+      "id": "bhadgaule-topi",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ga-shawl",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "haku-patasi",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ihi-attire",
+      "category": "clothing",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "janku-attire",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-attire-female",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-attire-male",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kalli-anklets",
+      "category": "clothing",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "kumari-attire",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-bridal-attire",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-jewellery",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "tayo-necklace",
+      "category": "clothing",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "guthi-system",
+      "category": "community-institutions",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-museum-lalitpur",
+      "category": "community-institutions",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-samaj-lalitpur",
+      "category": "community-institutions",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kuber-singh",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-handloom-weaving",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-pottery",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-wood-carving",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "repousse-metalwork",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "stone-carving",
+      "category": "craftsmanship",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-identity-movement",
+      "category": "cultural-preservation",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "category": "cultural-preservation",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "category": "cultural-preservation",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "saptapatal-pond",
+      "category": "cultural-preservation",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "asta-matrika-dance-patan",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "charya-nritya",
+      "category": "dances",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "authentic video"
+      ]
+    },
+    {
+      "id": "devi-pyakhan",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "dyo-pyakhan-bode",
+      "category": "dances",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "authentic video"
+      ]
+    },
+    {
+      "id": "halchowk-bhairab-dance",
+      "category": "dances",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "authentic video"
+      ]
+    },
+    {
+      "id": "kartik-nach",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "kumha-pyakhan",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "lakhe-dance",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "mahakali-pyakhan",
+      "category": "dances",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "authentic video"
+      ]
+    },
+    {
+      "id": "navadurga-dance",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "pulukisi",
+      "category": "dances",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "bhoto-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "bisket-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "buddha-jayanti",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "gai-jatra-saparu",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "gathamuga-charhe",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "ghode-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "authentic video"
+      ]
+    },
+    {
+      "id": "gunla",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "holi-in-newar-tradition",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "krishna-janmashtami-patan",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "kumbheshwar-janai-purnima-mela",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "mataya",
+      "category": "festivals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "authentic video"
+      ]
+    },
+    {
+      "id": "mha-puja",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "mohani-dashain",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "nag-panchami",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "nepal-sambat-new-year",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "pahan-charhe",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "pancha-dan",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "sakimila-punhi",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "not-aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "samyak-mahadan",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "seto-machhindranath-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "sikali-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "sithi-nakha",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "swanti-tihar",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "swasthani-shree-panchami-sila-chahre",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "yenya-indra-jatra",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "yomari-punhi",
+      "category": "festivals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "authentic video"
+      ]
+    },
+    {
+      "id": "gurumapa-legend",
+      "category": "folklore",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kumari-legend",
+      "category": "folklore",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "lakhe-legend",
+      "category": "folklore",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "lalitpur-name-legend",
+      "category": "folklore",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-seasonal-folk-songs",
+      "category": "folklore",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "category": "folklore",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "aila",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "alu-tama",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "bara-wo",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "beaten-rice-baji",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "chatamari",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "choila",
+      "category": "food",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "dhau-baji",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ghya-chaku",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "gwaramari",
+      "category": "food",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "juju-dhau",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kachila",
+      "category": "food",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "kwati",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "lakhamari",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "lapte-leaf-plate",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-buffalo-dishes",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newari-bhoj",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "paun-kwa",
+      "category": "food",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "samay-baji",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "sapu-mhicha",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "swan-puka",
+      "category": "food",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "takha",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "thwon",
+      "category": "food",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "yomari",
+      "category": "food",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "bungamati",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "golden-temple-hiranya-varna-mahavihar",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "keshav-narayan-chowk-patan-museum",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "khokana",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kirtipur",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "krishna-mandir",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kumbheshwar-temple",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "mahabouddha-temple",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "manga-hiti",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "mul-chowk",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "nag-bahal",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "patan-durbar-square",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "pimbahal-pokhari",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "sundari-chowk",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "uku-bahal",
+      "category": "heritage-sites",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "2015-earthquake-and-recovery",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ashoka-stupas-of-patan",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "guthi-bill-2019",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "history-of-lalitpur",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kathmandu-valley",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "lalitpur-city",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "authentic-field-recording",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "licchavi-period",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "not-aligned",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "malla-period",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "nepal-sambat-era",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "synthetic",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "not-aligned",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-people",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "rana-period",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "shah-unification",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "siddhi-narasimha-malla",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "srinivasa-malla",
+      "category": "history",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "bansuri",
+      "category": "instruments",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "bhusya",
+      "category": "instruments",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "dha",
+      "category": "instruments",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "dhime",
+      "category": "instruments",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "khin",
+      "category": "instruments",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "mwali",
+      "category": "instruments",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "naykhin",
+      "category": "instruments",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "ponga",
+      "category": "instruments",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "ta",
+      "category": "instruments",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "instrument recording (none licensed)"
+      ]
+    },
+    {
+      "id": "harisiddhi",
+      "category": "jyapu-community",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-community",
+      "category": "jyapu-community",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-day",
+      "category": "jyapu-community",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "jyapu-livelihoods-today",
+      "category": "jyapu-community",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "thecho-village",
+      "category": "jyapu-community",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "nepal-bhasa-basic-vocabulary",
+      "category": "language",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "human Nepal Bhasa pronunciation (synthetic only)"
+      ]
+    },
+    {
+      "id": "nepal-bhasa",
+      "category": "language",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "human Nepal Bhasa pronunciation (synthetic only)"
+      ]
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "category": "language",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "human Nepal Bhasa pronunciation (synthetic only)"
+      ]
+    },
+    {
+      "id": "newar-literature",
+      "category": "language",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "human Nepal Bhasa pronunciation (synthetic only)"
+      ]
+    },
+    {
+      "id": "dapha-bhajan",
+      "category": "music",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "dhime-baja-groups",
+      "category": "music",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "gunla-bajan",
+      "category": "music",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "gyanmala-bhajan",
+      "category": "music",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "monsoon-music-rest",
+      "category": "music",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "nasa-dyah-music-guild",
+      "category": "music",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "newar-music-tradition",
+      "category": "music",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "music recording (none licensed)"
+      ]
+    },
+    {
+      "id": "bahra-chuyegu",
+      "category": "rituals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "bare-chuyegu",
+      "category": "rituals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "digu-dyah",
+      "category": "rituals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "category": "rituals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "janku-ceremony",
+      "category": "rituals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kayta-puja",
+      "category": "rituals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "macha-janko",
+      "category": "rituals",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-death-rites",
+      "category": "rituals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "newar-wedding",
+      "category": "rituals",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "bhujimol-script",
+      "category": "scripts",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "nepal-scripts-revival",
+      "category": "scripts",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)",
+        "manuscript/inscription image"
+      ]
+    },
+    {
+      "id": "prachalit-script",
+      "category": "scripts",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ranjana-script",
+      "category": "scripts",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ajima-mother-goddesses",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "bhairav-worship",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "chwasa",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "gap-documented",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": [
+        "photo (gap-documented)"
+      ]
+    },
+    {
+      "id": "dyah-chhen",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "ganesh-worship",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kumari-of-patan",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "kumbheshwar-shiva",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "nasa-dyah",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "newar-buddhism",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "rato-machhindranath-bunga-dyah",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "shakya-community",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "taleju",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "theravada-revival",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "missing",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "film:en",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    },
+    {
+      "id": "vajracharya-priests",
+      "category": "spirituality",
+      "coverage": {
+        "photo": "authentic",
+        "narration": {
+          "new": "synthetic",
+          "ne": "missing",
+          "en": "synthetic"
+        },
+        "subtitles": {
+          "new": "aligned",
+          "ne": "missing",
+          "en": "aligned"
+        },
+        "story": "none",
+        "audio": "none",
+        "video": "none (no licensed footage)"
+      },
+      "missing": []
+    }
+  ]
+}

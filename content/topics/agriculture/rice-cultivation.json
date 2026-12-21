@@ -1,0 +1,181 @@
+{
+  "id": "rice-cultivation",
+  "category": "agriculture",
+  "subcategory": "rice farming",
+  "title": {
+    "en": "The rice year in the Kathmandu Valley",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Rice cultivation",
+    "Paddy farming"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Sithi Nakha",
+      "meaning": "festival of the sixth day, when wells and water sources are cleaned before the monsoon"
+    },
+    {
+      "term": null,
+      "romanized": "Sinajya",
+      "meaning": "the intense rice-planting season; understood as hard, do-or-die work"
+    }
+  ],
+  "summary": "For Newar farmers, the rice year is tied to festivals: water sources are cleaned at Sithi Nakha, Rato Machhindranath is honoured as the bringer of rain, seedlings are transplanted around Asar 15, and the flooded fields later give way to winter vegetables.",
+  "description": "Rice is the main crop of the valley's farmers, and the Newar festival calendar follows its rhythm. Just before the monsoon, Newars observe Sithi Nakha, \"the festival of the sixth day\", cleaning wells, ponds, canals and stone spouts so that water stays clean once the rains arrive; it also marks the birth of the god Kumar, which Newars celebrate as the start of the planting season. The month-long chariot festival of Rato Machhindranath in Patan, held in the weeks before the monsoon, is a prayer for good rain and harvest. Planting begins with the monsoon and is traditionally fixed for Asar 15 (around 29–30 June), now National Paddy Day; Jyapu farmers call this demanding time sinajya. The rainy-season rice crop runs from about late June to early October. Flooding the paddies also cuts down insects, which helps the winter vegetable crops that Jyapu farmers plant after the rice harvest, so that land is never left idle. Royal canals (rajkulo) such as the one serving Patan once carried water from the hills to irrigate the rice fields along their route.",
+  "history": null,
+  "culturalSignificance": "Several major Newar festivals mark stages of the rice year, linking farming with worship of water, rain and fertility.",
+  "religiousSignificance": "Rato Machhindranath (Bunga Dyah) is worshipped as the god who brings the monsoon rains; Kumar's birth at Sithi Nakha marks the start of planting.",
+  "socialSignificance": null,
+  "traditions": [],
+  "geography": [
+    "Kathmandu Valley",
+    "Lalitpur (Patan)",
+    "Khokana",
+    "Bungamati",
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Jyapu community",
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Cleaning water sources at Sithi Nakha",
+    "Transplanting seedlings around Asar 15",
+    "Rotating rice with winter vegetables"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "Sithi Nakha",
+    "Rato Machhindranath Jatra",
+    "Asar 15 (National Paddy Day)"
+  ],
+  "facts": [
+    "Sithi Nakha means \"festival of the sixth day\".",
+    "Asar 15 has been observed as National Paddy Day (Dhan Diwas) since 2004.",
+    "Flooded paddies reduce insects, which helps the winter vegetable crop.",
+    "A 15th-century inscription in Bhaktapur requires cleaning of water sources at Sithi Nakha."
+  ],
+  "audiences": {
+    "child": "Before the rain comes, Newar families clean their wells. When the rain arrives, everyone hurries to plant rice in the muddy fields!",
+    "tourist": "Visit Khokana or Bungamati near Patan around 29–30 June (Asar 15) to see paddy planting. In late May or June, look for wells and spouts being cleaned at Sithi Nakha.",
+    "advanced": "The coupling of festival and agrarian calendars (Sithi Nakha, Bunga Dyah Jatra, Asar 15) illustrates how Newar ritual life encodes hydrological preparation and monsoon timing."
+  },
+  "timeline": [
+    {
+      "date": "15th century",
+      "sortYear": 1450,
+      "label": "Inscription on the Malla palace wall in Bhaktapur requires cleaning of water sources before Sithi Nakha",
+      "sources": [
+        "src-lang-033"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "sithi-nakha",
+      "relation": "season opened by"
+    },
+    {
+      "id": "rato-machhindranath-jatra",
+      "relation": "rain prayed for at"
+    },
+    {
+      "id": "ropain-transplanting",
+      "relation": "stage of"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "rotated with vegetables in"
+    },
+    {
+      "id": "patan-rajkulo",
+      "relation": "irrigated by"
+    },
+    {
+      "id": "rato-machhindranath-legend",
+      "relation": "rain legend"
+    }
+  ],
+  "sources": [
+    "src-lang-009",
+    "src-lang-011",
+    "src-lang-033",
+    "src-lang-041",
+    "src-lang-034",
+    "src-lang-045"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "rice-field",
+    "palette": [
+      "#6a8f3a",
+      "#a7c957",
+      "#5c4033",
+      "#87ceeb"
+    ],
+    "features": [
+      "terraced flooded paddies",
+      "farmers bending to transplant seedlings",
+      "monsoon clouds over the valley",
+      "stone water spout being cleaned"
+    ],
+    "caption": "Artistic reconstruction of the valley's rice year."
+  },
+  "story": {
+    "title": "A year in the rice fields",
+    "scenes": [
+      {
+        "heading": "Cleaning the water",
+        "narration": "Late in spring, just before the monsoon, Newar neighbours gather at wells, ponds and stone spouts for Sithi Nakha. They clean them so the water stays pure when the monsoon arrives.",
+        "visual": "water-spout"
+      },
+      {
+        "heading": "Calling the rain",
+        "narration": "In Patan, a towering chariot carries Rato Machhindranath through the streets for weeks before the monsoon. People pray to this god of rain for a good harvest.",
+        "visual": "chariot"
+      },
+      {
+        "heading": "Planting time",
+        "narration": "When the rains come, families rush to the fields. Around Asar fifteen, seedlings are transplanted into the mud. Jyapu farmers call this busy season sinajya, work that cannot wait.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Growing season",
+        "narration": "From late June to early October the rice grows in flooded paddies. The water also keeps insects down, which will help the vegetables that follow.",
+        "visual": "rice-field"
+      },
+      {
+        "heading": "Never idle",
+        "narration": "After the rice harvest, Jyapu farmers dig their fields with the ku hoe and plant winter vegetables, so the land is never left empty.",
+        "visual": "harvest"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What do Newars do at Sithi Nakha?",
+      "options": [
+        "Clean wells and water sources",
+        "Pull a chariot",
+        "Harvest rice",
+        "Fly kites"
+      ],
+      "answer": 0,
+      "explain": "At Sithi Nakha, wells, ponds and spouts are cleaned before the monsoon."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

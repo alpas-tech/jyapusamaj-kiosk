@@ -1,0 +1,18 @@
+{
+ "id": "story-bahra-chuyegu-4",
+ "hash": "35f65e0d4a5f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7818,
+ "text": "On the last morning she bathes before dawn and dresses as a bride. She first sees the sun reflected in water, then looks up at it, and the family celebrates.",
+ "seconds": 10.325,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

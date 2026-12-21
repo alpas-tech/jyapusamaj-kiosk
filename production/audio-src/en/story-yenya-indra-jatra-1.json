@@ -1,0 +1,18 @@
+{
+ "id": "story-yenya-indra-jatra-1",
+ "hash": "95e60c9cd927",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7352,
+ "text": "In the legend, Indra came down to earth disguised as a farmer to pick parijat flowers for his mother. The people of Maru caught him and tied him up as a thief.",
+ "seconds": 9.925,
+ "charsPerSec": 16.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

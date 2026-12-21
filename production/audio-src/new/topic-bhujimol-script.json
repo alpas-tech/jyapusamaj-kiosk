@@ -1,0 +1,17 @@
+{
+ "id": "topic-bhujimol-script",
+ "hash": "d4c617425e29",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7994,
+ "text": "भुजिंम्व: लिपि। भुंजिम्वः लिपि नेपालभाषाया छगू लिपि ख। थ्व नेपाललिपिया दकलय् पुलांगु लिपि ख।",
+ "seconds": 7.424,
+ "charsPerSec": 12.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

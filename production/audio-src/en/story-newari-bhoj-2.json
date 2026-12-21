@@ -1,0 +1,18 @@
+{
+ "id": "story-newari-bhoj-2",
+ "hash": "ae03af27822e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7250,
+ "text": "A leaf plate is set before each guest, and the feast begins with two handfuls of beaten rice.",
+ "seconds": 6.275,
+ "charsPerSec": 14.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

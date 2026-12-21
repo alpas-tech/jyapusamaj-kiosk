@@ -1,0 +1,105 @@
+{
+  "id": "jhyali",
+  "category": "instruments",
+  "subcategory": "idiophone (cymbals)",
+  "title": {
+    "en": "Jhyali cymbals",
+    "ne": "झ्याली",
+    "new": null
+  },
+  "altNames": [
+    "Jhyālicā",
+    "Jhyali cymbals"
+  ],
+  "nepalBhasa": [],
+  "summary": "Jhyali are thin-walled cymbals that produce a sustained, chattering sound. They are used across Nepal and appear in Newar contexts such as the Lakhe dance, but sources describe their size and use inconsistently.",
+  "description": "Jhyali are cymbals with thin walls, usually of brass or an alloy, held horizontally and struck or rubbed against each other to make a sustained, chattering sound. One source describes the plates being rubbed with the right hand rising and the left descending as they meet, and says they are often made of a five-metal alloy (pancha dhatu) by blacksmiths; this description comes from the Damai Panche baja tradition. In Newar contexts, jhyali are said to accompany the naykhin drum, and Lakhe performers in Kathmandu carry jhyali among their props. Reported sizes vary widely between sources, so the Newar form needs further verification.",
+  "history": null,
+  "culturalSignificance": null,
+  "religiousSignificance": null,
+  "socialSignificance": null,
+  "traditions": [
+    "Panche baja (Damai musicians)",
+    "Lakhe dance props (Kathmandu)"
+  ],
+  "geography": [
+    "Nepal",
+    "Kathmandu"
+  ],
+  "period": null,
+  "communities": [
+    "Damai musicians",
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Held horizontally; plates rubbed or struck together"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [
+    "Indra Jatra (Lakhe dance)"
+  ],
+  "facts": [
+    "Jhyali produce a sustained, chattering sound."
+  ],
+  "audiences": {
+    "child": "Jhyali are thin cymbals that make a long shimmering, chattering sound.",
+    "tourist": "Jhyali are widely used in Nepali folk bands; look for them with masked Lakhe dancers during Indra Jatra.",
+    "advanced": "Sources conflict: Wikipedia's Jhyali article reflects Damai Panche baja practice, while the Musical instruments of Nepal list gives a much larger size and links jhyali to the naykhin."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "naykhin",
+      "relation": "said to accompany"
+    },
+    {
+      "id": "lakhe-dance",
+      "relation": "carried in"
+    },
+    {
+      "id": "bhusya",
+      "relation": "related cymbal"
+    }
+  ],
+  "sources": [
+    "src-music-021",
+    "src-music-024",
+    "src-music-030"
+  ],
+  "confidence": "low",
+  "verification": "conflicting-sources",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "cymbals",
+    "palette": [
+      "#c5a253",
+      "#7a5c1e"
+    ],
+    "features": [
+      "Thin-walled cymbals of brass or alloy",
+      "Held horizontally and rubbed or clashed together"
+    ],
+    "caption": "Jhyali cymbals: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What kind of sound do jhyali make?",
+      "options": [
+        "A sustained, chattering sound",
+        "A deep boom",
+        "A whistle"
+      ],
+      "answer": 0,
+      "explain": "Jhyali are described as producing a sustained, chattering sound."
+    }
+  ],
+  "status": "pending-review",
+  "statusReason": "Sources conflict on size and on whether the Newar jhyali matches the Damai Panche baja instrument; Newar-specific construction and use need expert confirmation.",
+  "version": 1
+}

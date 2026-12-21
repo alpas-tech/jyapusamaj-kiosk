@@ -1,0 +1,147 @@
+{
+  "id": "vajracharya-priests",
+  "category": "spirituality",
+  "subcategory": "priesthood",
+  "title": {
+    "en": "Vajracharya Priests (Gubhaju)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Bajracharya",
+    "Gubhaju",
+    "Guruju",
+    "Gubaju"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "gubhaju",
+      "meaning": "Vajracharya priest (honorific)"
+    }
+  ],
+  "summary": "Vajracharyas are the hereditary, married Buddhist priests of the Newars. As family priests (gubhaju) they perform life-cycle rites, house and shop rituals and temple worship for Buddhist and many Jyapu households.",
+  "description": "The Vajracharyas (also written Bajracharya) are the highest-ranking caste among Buddhist Newars and the community from which Newar Buddhist priests come. They are married householders, also called gubhaju or guruju. Together with the Shakyas they make up the membership of the traditional monasteries (baha and bahi), but unlike Shakyas they may act as priests for others. Hartmann notes that Vajracharyas traditionally carried full responsibility for family events such as births, illnesses and deaths, and for worldly occasions such as opening a shop. Their boys first undergo the monastic initiation (bare chuyegu) and later receive an additional tantric initiation that qualifies them as priests; its content is secret. In Kathmandu and Patan most Jyapu families invite a Vajracharya as family priest, while in Bhaktapur Jyapus usually call a Brahman. Vajracharya priests officiate at Ihi, Macha Janko and Janku, guide lineage worship, and oversee the selection of the Kumari. Today they face competition from Theravada monks.",
+  "history": "Wikipedia links the rise of the married priesthood to the decline of celibate monks around the 13th century.",
+  "culturalSignificance": "Custodians of Newar Buddhist liturgy, Sanskrit texts and ritual knowledge.",
+  "religiousSignificance": "Perform tantric Buddhist rituals; senior initiated members alone may enter the agam shrines.",
+  "socialSignificance": "Hereditary family-priest relationships link Vajracharya lineages with client households across generations.",
+  "traditions": [
+    "Hereditary priesthood",
+    "Family-priest relationships with client households"
+  ],
+  "geography": [
+    "Patan (Lalitpur)",
+    "Kathmandu",
+    "Bhaktapur"
+  ],
+  "period": null,
+  "communities": [
+    "Vajracharya (Bajracharya)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Kathmandu and Patan",
+      "note": "Most Jyapu families invite Vajracharya priests."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "Jyapu families usually invite Rajopadhyaya Brahman priests."
+    }
+  ],
+  "practices": [
+    "Officiating life-cycle rites",
+    "Fire offerings (homa)",
+    "Temple worship",
+    "Guiding monastery liturgy"
+  ],
+  "process": null,
+  "symbolism": [],
+  "events": [],
+  "facts": [
+    "Vajracharya priests marry and pass on their role to their sons.",
+    "Most Jyapu families in Patan invite a Vajracharya as family priest.",
+    "Theravada monks now compete with Vajracharyas for ritual work."
+  ],
+  "audiences": {
+    "child": "Vajracharya priests are Buddhist priests in Patan who can marry and have children. They help families with special ceremonies like a baby’s first rice.",
+    "tourist": "You may see Vajracharya priests performing worship in monastery courtyards and at family rituals on auspicious days.",
+    "advanced": "Gellner describes a double-headed Newar caste hierarchy with Rajopadhyaya Brahmans and Vajracharyas at the head of the Hindu and Buddhist sides respectively."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "newar-buddhism",
+      "relation": "priests of"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "share monastery membership with"
+    },
+    {
+      "id": "bare-chuyegu",
+      "relation": "boys initiated through"
+    },
+    {
+      "id": "kumari-of-patan",
+      "relation": "Patan Kumaris come from Bajracharya families"
+    },
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "officiate at"
+    },
+    {
+      "id": "janku-ceremony",
+      "relation": "lead as gubaju"
+    },
+    {
+      "id": "newar-caste-structure",
+      "relation": "highest Buddhist caste in"
+    }
+  ],
+  "sources": [
+    "src-rit-054",
+    "src-rit-055",
+    "src-rit-057",
+    "src-rit-059",
+    "src-rit-015"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "fire-ritual",
+    "palette": [
+      "#7B1E1E",
+      "#D4AF37",
+      "#F2A900",
+      "#F5E6C8"
+    ],
+    "features": [
+      "priest seated before a fire offering",
+      "vajra and bell",
+      "ritual vessels and grains"
+    ],
+    "caption": "Artistic reconstruction of a Vajracharya priest performing a homa"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is another name for a Vajracharya priest?",
+      "options": [
+        "Gubhaju",
+        "Lakhe",
+        "Kumari",
+        "Dhime"
+      ],
+      "answer": 0,
+      "explain": "Vajracharya priests are called gubhaju."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

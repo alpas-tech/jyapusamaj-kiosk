@@ -1,0 +1,18 @@
+{
+ "id": "topic-gyanmala-bhajan",
+ "hash": "403cde4f6fa3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7488,
+ "text": "Gyanmala Bhajan. Gyanmala Bhajan is a Buddhist hymn-singing movement founded at Swayambhu, Kathmandu, in 1937. Its members sang Buddhist hymns in Nepal Bhasa despite arrests under the Rana regime, and it now has chapters across Nepal and abroad. Wikipedia describes it as a symbol of the movement for religious freedom in Nepal; it was part of the 20th-century revival of Buddhism and of writing in Nepal Bhasa.",
+ "seconds": 28.225,
+ "charsPerSec": 14.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

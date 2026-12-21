@@ -1,0 +1,200 @@
+{
+  "id": "nepal-sambat-new-year",
+  "category": "festivals",
+  "subcategory": "new-year",
+  "title": {
+    "en": "Nepal Sambat New Year",
+    "ne": "नेपाल सम्वत्",
+    "new": null
+  },
+  "altNames": [
+    "Newar New Year",
+    "Kachhala Pratipada"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "कछला",
+      "romanized": "Kachhala",
+      "meaning": "First month of the Nepal Sambat calendar"
+    },
+    {
+      "term": null,
+      "romanized": "Bhintuna",
+      "meaning": "Name of the Nepal Sambat New Year rallies"
+    }
+  ],
+  "summary": "The first day of the Nepal Sambat lunar year, which falls on Mha Puja during Swanti. It is marked by self-worship at home and Bhintuna rallies with traditional dress and music in the streets.",
+  "description": "The Nepal Sambat year begins on the first day of the bright fortnight of Kachhala, during Swanti (Kartik Shukla Pratipada, October–November). Laxmi Puja is the last day of the old year, and Mha Puja falls on the evening of the first day of the new one. During the day, Newa communities hold Bhintuna rallies in many parts of the country, in traditional Newa dress, with dances, drum bands and decorated streets. The Nepal Sambat calendar is named after the country itself. Historian Triratna Manandhar, quoted by The Kathmandu Post, says it was the state calendar until the reign of Prithvi Narayan Shah. It began in 879/880 CE. Tradition credits the merchant Sankhadhar Sakhwa with starting the era by clearing the debts of the people.",
+  "history": "Wikipedia dates the start of the era to 20 October 879 CE, in the reign of Raghavadeva. Folklore says Sankhadhar Sakhwa turned sand into gold and used it to pay off everyone's debts, though historians dispute whether he existed. Sakhwa was declared a national hero on 18 November 1999. On 25 October 2011 the government decided to bring the calendar into national use.",
+  "culturalSignificance": "The New Year has become a focus for Newar identity and the Nepal Bhasa revival.",
+  "religiousSignificance": "The day is sanctified at home through Mha Puja, the worship of the self.",
+  "socialSignificance": "Rallies bring together Newa organisations, and public functions are attended by government leaders.",
+  "traditions": [
+    "Bhintuna rallies",
+    "Mha Puja at home",
+    "Wearing traditional Newa dress",
+    "Cultural programmes"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Newa communities across Nepal and abroad"
+  ],
+  "period": "Era began 879/880 CE",
+  "communities": [
+    "Newa community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Greeting with Bhintuna",
+    "Processions with drums and dances",
+    "Self-worship ritual at home"
+  ],
+  "process": null,
+  "symbolism": [
+    "Sankhadhar Sakhwa's freeing of the people from debt"
+  ],
+  "events": [
+    "Mha Puja",
+    "Swanti"
+  ],
+  "facts": [
+    "Nepal Sambat is named after the country.",
+    "Nepal Sambat 1144 began in November 2023, and 1146 began on Mha Puja in October 2025.",
+    "Sankhadhar Sakhwa was declared a national hero in 1999."
+  ],
+  "audiences": {
+    "child": "Newar people have their own calendar, and its New Year comes during the festival of lights. People dress up in traditional clothes, play drums and dance in the streets in big parades called Bhintuna rallies.",
+    "tourist": "Falls on the day of Mha Puja (October–November). Bhintuna rallies in traditional Newa dress are held in many towns.",
+    "advanced": "The origin of the era is debated. The Sakhwa legend is folklore, and the calendar's return to official use from 2011 is tied to Newar ethnic and linguistic activism."
+  },
+  "timeline": [
+    {
+      "date": "20 October 879 CE",
+      "sortYear": 879,
+      "label": "Start of the Nepal Sambat era",
+      "sources": [
+        "src-fest-031"
+      ]
+    },
+    {
+      "date": "18 November 1999",
+      "sortYear": 1999,
+      "label": "Sankhadhar Sakhwa declared a national hero",
+      "sources": [
+        "src-fest-031"
+      ]
+    },
+    {
+      "date": "25 October 2011",
+      "sortYear": 2011,
+      "label": "Government decides to bring Nepal Sambat into national use",
+      "sources": [
+        "src-fest-031"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "nepal-sambat-era",
+      "relation": "marks the start of the year in"
+    },
+    {
+      "id": "nepal-sambat-calendar",
+      "relation": "first day of"
+    },
+    {
+      "id": "mha-puja",
+      "relation": "observed with"
+    },
+    {
+      "id": "swanti-tihar",
+      "relation": "falls during"
+    },
+    {
+      "id": "nepal-bhasa-revival",
+      "relation": "focus of"
+    },
+    {
+      "id": "haku-patasi",
+      "relation": "traditional dress worn at rallies"
+    }
+  ],
+  "sources": [
+    "src-fest-031",
+    "src-fest-032",
+    "src-fest-030"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#8b0000",
+      "#000000",
+      "#f4d03f",
+      "#ffffff"
+    ],
+    "features": [
+      "Marchers in traditional Newa attire",
+      "Drum bands",
+      "Banners and decorated arches"
+    ],
+    "caption": "Artistic reconstruction of a Bhintuna New Year rally"
+  },
+  "story": {
+    "title": "The year that cleared all debts",
+    "scenes": [
+      {
+        "heading": "A merchant's gift",
+        "narration": "Folklore tells of the merchant Sankhadhar Sakhwa, who is said to have turned sand into gold and used it to pay off the debts of all the people of the valley.",
+        "visual": "storyteller"
+      },
+      {
+        "heading": "A new era",
+        "narration": "The Nepal Sambat era began in 879 CE. It became the calendar of the valley's kingdoms and stayed in state use until the time of Prithvi Narayan Shah.",
+        "visual": "calendar"
+      },
+      {
+        "heading": "New Year at home",
+        "narration": "Each year the New Year falls during Swanti. In the evening, families sit before their mandalas for Mha Puja, the worship of the self.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Bhintuna in the streets",
+        "narration": "By day, Newa communities fill the streets with Bhintuna rallies in traditional dress, with drums and dances, celebrating the new year.",
+        "visual": "procession"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Who is credited by tradition with starting Nepal Sambat?",
+      "options": [
+        "Sankhadhar Sakhwa",
+        "Pratap Malla",
+        "Narendra Deva",
+        "Siddhi Narasimha Malla"
+      ],
+      "answer": 0,
+      "explain": "Folklore credits Sankhadhar Sakhwa, who cleared people's debts."
+    },
+    {
+      "q": "What are the New Year street parades called?",
+      "options": [
+        "Bhintuna rallies",
+        "Kumari Jatra",
+        "Mataya",
+        "Paya"
+      ],
+      "answer": 0,
+      "explain": "Newa communities hold Bhintuna rallies on the New Year."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

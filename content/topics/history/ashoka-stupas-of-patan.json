@@ -1,0 +1,71 @@
+{
+  "id": "ashoka-stupas-of-patan",
+  "category": "history",
+  "subcategory": "ancient-monuments",
+  "title": { "en": "The Four Ashoka Stupas of Patan", "ne": null, "new": null },
+  "altNames": ["Ashok Stupas", "Ashokan stupas", "Teta Thura", "Lagan Thura", "Pucho Thura", "Phucho Thura", "Ibahi Thura", "Yampi Thura"],
+  "nepalBhasa": [
+    { "term": null, "romanized": "thura", "meaning": "Local name for these mound stupas" },
+    { "term": null, "romanized": "Lagan Thura", "meaning": "Southern stupa, at Lagankhel" },
+    { "term": null, "romanized": "Pucho (Phucho) Thura", "meaning": "Western stupa, at Pulchowk" },
+    { "term": null, "romanized": "Teta Thura", "meaning": "Eastern stupa, near Imadol" },
+    { "term": null, "romanized": "Ibahi (Yampi) Thura", "meaning": "Northern stupa, near the Bagmati river" }
+  ],
+  "summary": "Four ancient earthen mound stupas stand around the edges of old Patan: Lagan in the south, Pucho at Pulchowk in the west, Teta in the east and Ibahi or Yampi in the north. Tradition credits Emperor Ashoka, but historians are cautious about their date.",
+  "description": "Four large stupas, locally called thura, mark the outer edges of historic Patan. They are Lagan Thura in the south at Lagankhel, Pucho or Phucho Thura in the west at Pulchowk, Teta Thura in the east near Imadol, and Ibahi or Yampi Thura in the north, near the Bagmati river. Three of them still have their original form as earthen, grass-covered mounds, now ringed with retaining walls and shrines to the Buddhas; the northern stupa has been rebuilt in a more modern form. The southern stupa is the largest, about 47.4 metres in diameter and 11.8 metres high, and has been described as the largest such monument in the valley. Popular tradition, recorded in a 19th-century chronicle, says that Emperor Ashoka visited the valley and built the four stupas; some local Buddhists speak of a fifth stupa at the centre of the city. Historian Mary Slusser noted there is no evidence that Ashoka visited Nepal and suggested the mounds might even be pre-Mauryan cult objects, while the scholar David Snellgrove argued they may have been built in connection with the founding of Patan towards the end of the 4th century CE. Slusser also observed that the stupas do not sit exactly at the cardinal points and are not equidistant from the city centre.",
+  "history": "Niches with images of the Buddhas were already in place on the western stupa by 1455, according to an inscription, while those on the eastern stupa date to 1846. Until the early 20th century all the mounds were simply covered with turf; the cubes, domes and finials on top are of recent origin. The southern stupa has been subject to beautification campaigns since the 1990s.",
+  "culturalSignificance": "The stupas are among the oldest monuments in the Kathmandu Valley and anchor Patan's identity as an ancient Buddhist city.",
+  "religiousSignificance": "The stupas are active Buddhist shrines where people walk around the mound and turn prayer wheels.",
+  "socialSignificance": null,
+  "traditions": ["Circumambulation of the stupas", "Turning prayer wheels around the base"],
+  "geography": ["Lagankhel (south)", "Pulchowk (west)", "Imadol / Teta (east)", "Ibahi near the Bagmati (north)", "Lalitpur (Patan)"],
+  "period": "Traditionally 3rd century BCE; possibly late 4th century CE or earlier (debated)",
+  "communities": ["Newar Buddhists"],
+  "regionalVariations": [
+    { "place": "Locations", "note": "Sources place the eastern stupa at Imadol or at Teta and the northern one at Ibahi or Sankhamul; names also vary (Pucho/Phucho, Ibahi/Yampi)." }
+  ],
+  "practices": ["Circumambulation", "Offering at the Buddha shrines around the base"],
+  "process": null,
+  "symbolism": ["Marking the boundaries of the old city"],
+  "events": ["Buddha niches on western stupa by 1455", "Buddha niches on eastern stupa 1846"],
+  "facts": [
+    "The southern stupa at Lagankhel is about 47.4 metres across and 11.8 metres high.",
+    "Three of the four stupas keep their original earthen mound form.",
+    "Tradition credits Emperor Ashoka, but historians say there is no evidence he visited Nepal.",
+    "Images of the Buddhas were placed on the western stupa by 1455."
+  ],
+  "audiences": {
+    "child": "Around old Patan are four giant grassy mounds called stupas. People say a great emperor named Ashoka built them more than 2,000 years ago, but nobody knows for sure.",
+    "tourist": "The easiest to visit are the western stupa at Pulchowk and the large southern stupa near the Lagankhel bus park. Walk clockwise around them as local Buddhists do.",
+    "advanced": "Slusser rejects the Ashokan attribution and raises a pre-Mauryan origin; Snellgrove links the stupas to Patan's foundation in the late 4th century CE; Ranjitkar (2020) treats them as early earthen stupas assumed to date to around the 3rd century BCE."
+  },
+  "timeline": [
+    { "date": "1455 CE", "sortYear": 1455, "label": "Buddha images in place on the western (Pulchowk) stupa, per inscription", "sources": ["src-hist-029"] },
+    { "date": "1846 CE", "sortYear": 1846, "label": "Buddha niches added to the eastern (Teta) stupa", "sources": ["src-hist-029"] }
+  ],
+  "related": [
+    { "id": "lalitpur-city", "relation": "mark the edges of" },
+    { "id": "newar-buddhism", "relation": "shrines of" },
+    { "id": "chaitya", "relation": "related monument form" },
+    { "id": "licchavi-period", "relation": "possibly dated to" },
+    { "id": "history-of-lalitpur", "relation": "ancient monuments of" }
+  ],
+  "sources": ["src-hist-029", "src-hist-030", "src-hist-002", "src-hist-038"],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": { "ne": "not-started", "new": "not-started" },
+  "visual": {
+    "template": "stupa",
+    "palette": ["#6f8f4e", "#f2efe6", "#c9a227", "#8b2e16"],
+    "features": ["Large grass-covered hemispherical mound", "Low brick retaining wall around the base", "Small shrines with Buddha images on four sides", "Prayer wheels along the base"],
+    "caption": "Artistic reconstruction of one of Patan's mound stupas"
+  },
+  "story": null,
+  "quiz": [
+    { "q": "Which of Patan's four stupas is the largest?", "options": ["The northern one", "The southern one at Lagankhel", "The western one at Pulchowk", "The eastern one"], "answer": 1, "explain": "The southern stupa at Lagankhel is the largest, about 47.4 metres across." },
+    { "q": "What do historians say about the Ashoka legend?", "options": ["It is proven by inscriptions", "There is no evidence Ashoka visited Nepal", "Ashoka was born in Patan", "Ashoka built all of Patan"], "answer": 1, "explain": "Mary Slusser noted there is no evidence that Ashoka visited Nepal." }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

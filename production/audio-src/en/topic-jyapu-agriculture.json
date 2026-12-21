@@ -1,0 +1,18 @@
+{
+ "id": "topic-jyapu-agriculture",
+ "hash": "c911f944112a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7873,
+ "text": "Jyapu farming. Jyapus, the Newar farming community, grew most of the vegetables sold in Kathmandu using an intensive, rice-based system: hand-digging with the ku hoe, raised and sunken beds, mixed cropping, careful seed selection and compost, with land never left fallow. Farming shaped the Jyapu calendar of festivals and music; a Jyapu museum run by Jyapu Samaj displays traditional tools and household objects as a record of this history.",
+ "seconds": 29.325,
+ "charsPerSec": 15.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

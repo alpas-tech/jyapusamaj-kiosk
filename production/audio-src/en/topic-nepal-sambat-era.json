@@ -1,0 +1,18 @@
+{
+ "id": "topic-nepal-sambat-era",
+ "hash": "400351c05510",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7715,
+ "text": "Nepal Sambat Era. Nepal Sambat is the Newar lunar calendar era, which began on 20 October 879 CE. It was Nepal's official era until 1769. Revived by a Newar movement, it is now recognised as a national calendar, and its New Year is celebrated with Mha Puja during Swanti. Nepal Sambat is a central symbol of Newar identity and of the Nepal Bhasa movement; its New Year is marked with rallies and celebrations across the valley.",
+ "seconds": 30.95,
+ "charsPerSec": 13.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

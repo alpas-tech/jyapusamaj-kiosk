@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Naykhin drum: artistic reconstruction based on documented descriptions (generated artistic reconstruction)">
+<title>Naykhin drum — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#1b1008" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#685f4c" opacity=".12"/>
+<ellipse cx="400" cy="520" rx="260" ry="20" fill="#000" opacity=".15"/><rect x="220" y="220" width="360" height="220" rx="16" fill="#6b3e1f"/><ellipse cx="220" cy="330" rx="44" ry="112" fill="#e6d3a8" stroke="#2a1a12" stroke-width="5"/><ellipse cx="580" cy="330" rx="44" ry="112" fill="#cfbe97" stroke="#2a1a12" stroke-width="5"/><line x1="226" y1="228" x2="574" y2="304" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="250" x2="574" y2="326" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="272" x2="574" y2="348" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="294" x2="574" y2="370" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="316" x2="574" y2="392" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="338" x2="574" y2="414" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="360" x2="574" y2="436" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="382" x2="574" y2="238" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="404" x2="574" y2="260" stroke="#3b3b3b" stroke-width="3"/><line x1="226" y1="426" x2="574" y2="282" stroke="#3b3b3b" stroke-width="3"/><path d="M300 220 Q400 120 500 220" stroke="#3b3b3b" stroke-width="8" fill="none"/><line x1="640" y1="200" x2="590" y2="300" stroke="#5a3520" stroke-width="10" stroke-linecap="round"/>
+<rect x="0" y="594" width="800" height="6" fill="#6b3e1f"/>
+</svg>

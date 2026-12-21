@@ -1,0 +1,17 @@
+{
+ "id": "story-rice-cultivation-4",
+ "hash": "c3f470aae347",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "farmer",
+  "voice": "nepal_male"
+ },
+ "seed": 7536,
+ "text": "जुनको अन्त्यदेखि अक्टोबरको सुरुसम्म धान पानी जमेका खेतमा बढ्छ। पानीले कीराहरू पनि कम गर्छ, जसले पछि लगाइने तरकारीलाई फाइदा पुर्याउँछ।",
+ "seconds": 11.52,
+ "charsPerSec": 11.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

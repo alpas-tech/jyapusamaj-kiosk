@@ -1,0 +1,18 @@
+{
+ "id": "story-sakimila-punhi-4",
+ "hash": "05b964152875",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7143,
+ "text": "Hymn groups sing Dapha Bhajan in the evening, and afterwards the grains of the pictures are shared with devotees as blessed food.",
+ "seconds": 7.75,
+ "charsPerSec": 16.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

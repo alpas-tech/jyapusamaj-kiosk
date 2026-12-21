@@ -1,0 +1,17 @@
+{
+ "id": "topic-newar-people",
+ "hash": "47fd0d104dcd",
+ "lang": "new",
+ "engine": "mms-tts-new",
+ "voice": {
+  "character": "guide",
+  "voice": "mms-new-0"
+ },
+ "seed": 7776,
+ "text": "नेवाः। नेवाः (मेमेगु नां : नेवार, नेवाल आदि) नेपाःया छगु समुदाय ख।",
+ "seconds": 7.248,
+ "charsPerSec": 9.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

@@ -1,0 +1,267 @@
+{
+  "id": "mohani-dashain",
+  "category": "festivals",
+  "subcategory": "major-seasonal-festival",
+  "title": {
+    "en": "Mohani (Newar Dashain)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Mohni",
+    "Moni",
+    "Dashain (Newar observance)"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "नःलास्वने",
+      "romanized": "Nalaswane",
+      "meaning": "Sowing barley on the first day"
+    },
+    {
+      "term": null,
+      "romanized": "Kuchhi Bhoy",
+      "meaning": "Family feast on the eighth day"
+    },
+    {
+      "term": "स्याक्व त्याक्व",
+      "romanized": "Syakwa Tyakwa",
+      "meaning": "Rites of the ninth day"
+    },
+    {
+      "term": "चालं",
+      "romanized": "Chalan",
+      "meaning": "Tenth-day rites with barley shoots and tika"
+    },
+    {
+      "term": "पाया",
+      "romanized": "Paya",
+      "meaning": "Sword procession"
+    },
+    {
+      "term": null,
+      "romanized": "Nakhtya",
+      "meaning": "Feasts with relatives in the following days"
+    },
+    {
+      "term": null,
+      "romanized": "Agam Chhen",
+      "meaning": "House of the family's tutelary deity"
+    }
+  ],
+  "summary": "The Newar celebration of Dashain, held in the bright fortnight of Kaula, with barley sowing, family feasts in age order, worship of tools, blessings with barley shoots and a black tika, and Patan's masked dance of the eight mother goddesses.",
+  "description": "Mohani is the Newar observance that coincides with Dashain, celebrated by both Hindu and Buddhist Newars. It begins on the first day of the bright fortnight of Kaula, the twelfth month of the Nepal Sambat calendar (around late September), and lasts about fifteen days until the full moon. The main rites fall between the eighth and eleventh days. On the first day (Nalaswane), barley is sown in sand in the shrine room and at the Agam Chhen. On the eighth day comes Kuchhi Bhoy, a feast where family members sit in a row by age. On the ninth, Syakwa Tyakwa, people honour their tools of trade, and the Taleju temple at Kathmandu Durbar Square opens to the public for that day only (sources disagree on whether the Patan and Bhaktapur Taleju temples also open). On the tenth, Chalan, elders give barley shoots and tika, and in some places a sword procession (Paya) is held. The Annapurna Express explains the name as coming from the black tika (mohani) worn on this day. Wikipedia links it to Mahanavami. Feasts with relatives (Nakhtya) continue for weeks.",
+  "history": "Gautama Vajracharya links the name to the Classical Newar word mahani, which in turn comes from the Sanskrit Mahanavami. The Annapurna Express says the festival goes back to the Licchavi period, when statues of Durga and the eight mother goddesses were set up around the kingdoms.",
+  "culturalSignificance": "The Malshree dhun, one of six seasonal tunes of Newar music, is played in this season, and kite flying is a favourite pastime.",
+  "religiousSignificance": "It is dedicated to Taleju, the guardian goddess of the Malla kings, and to the eight mother goddesses (Astamatrika). Each of the first nine days is linked to a particular goddess.",
+  "socialSignificance": "Feasts seated by age, and blessings passed from elders to the young, reinforce family hierarchy and ties. In the past, food was served on turmeric leaves.",
+  "traditions": [
+    "Sowing barley (Nalaswane)",
+    "Kuchhi Bhoy feast",
+    "Worship of tools and vehicles",
+    "Chalan blessings with barley shoots",
+    "Sword processions (Paya)",
+    "Kite flying",
+    "Nakhtya feasts"
+  ],
+  "geography": [
+    "Kathmandu",
+    "Lalitpur (Patan)",
+    "Bhaktapur",
+    "Khokana",
+    "Bungamati"
+  ],
+  "period": "Licchavi period origin according to The Annapurna Express",
+  "communities": [
+    "Hindu and Buddhist Newars",
+    "Jyapu community (Pachali Bhairav Jatra in Kathmandu)",
+    "Shakya and Bajracharya dancers (Patan Astamatrika dance)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Patan",
+      "note": "The Astamatrika masked dance (Ga Pyakhan) is performed in the Mul Chowk courtyard of the palace for about eleven days from Ghatasthapana, re-enacting Durga's victory over Mahisasur. It is said to have begun in the 17th century."
+    },
+    {
+      "place": "Kathmandu",
+      "note": "On the fifth day, the Jyapu community organises the Pachali Bhairav Jatra. On the eleventh, Asan holds its own sword procession."
+    },
+    {
+      "place": "Bhaktapur",
+      "note": "The Nava Durga masked dance is performed, and Khadga Jatra begins on Dashami."
+    },
+    {
+      "place": "Khokana",
+      "note": "The sacred Sikali masked dance begins on the seventh day and lasts five days."
+    },
+    {
+      "place": "Bungamati",
+      "note": "A procession of the goddess Manakamana with a hobby-horse dance is held on the ninth day."
+    },
+    {
+      "place": "Patan Durbar Square",
+      "note": "Sources conflict on whether the Patan Taleju temple opens to the public on Navami: some festival sources say all three Durbar Square Taleju temples open, while the Taleju entry states the Patan temple is not open to the public."
+    }
+  ],
+  "practices": [
+    "Barley sown in earthen basins grows into jamara shoots",
+    "Ash gourd painted with a demon face is cut at the shrine house",
+    "Offerings to tools, scales, looms and vehicles",
+    "Kites flown with glass-coated line (manja)"
+  ],
+  "process": [
+    {
+      "step": "Day 1 – Nalaswane",
+      "detail": "Barley seeds are sown in sand in the shrine room and at the Agam Chhen."
+    },
+    {
+      "step": "Day 8 – Kuchhi Bhoy",
+      "detail": "A family feast seated by age, eldest first."
+    },
+    {
+      "step": "Day 9 – Syakwa Tyakwa",
+      "detail": "Worship at the tutelary shrine and of tools of trade, followed by a feast. Taleju temples open to the public."
+    },
+    {
+      "step": "Day 10 – Chalan",
+      "detail": "Elders give barley shoots and tika, an ash gourd is cut, and in some places a sword procession is held."
+    },
+    {
+      "step": "Until the full moon – Nakhtya",
+      "detail": "Visits and feasts with relatives and friends."
+    }
+  ],
+  "symbolism": [
+    "Black mohani tika believed to give the wearer power",
+    "Cutting the ash gourd as a symbolic sacrifice of a demon"
+  ],
+  "events": [
+    "Astamatrika dance (Patan)",
+    "Pachali Bhairav Jatra (Kathmandu)",
+    "Sikali Jatra (Khokana)"
+  ],
+  "facts": [
+    "Taleju temple at Kathmandu Durbar Square opens to the public only on the ninth day; sources disagree about Patan and Bhaktapur.",
+    "Kuchhi refers to the mana, a traditional measure of grain.",
+    "Newar traders in Lhasa once held Paya sword processions at the Nepalese Legation."
+  ],
+  "audiences": {
+    "child": "During Mohani, Newar families plant barley seeds and watch them grow into golden shoots. On the big day, grandparents put the shoots behind children's ears and give blessings, and everyone flies kites.",
+    "tourist": "Held in late September to October with Dashain. In Patan, look for the Astamatrika masked dance in the palace courtyard. Sources disagree on whether Patan’s Taleju temple opens to the public on the ninth day, so check locally. Many shops close for several days.",
+    "advanced": "Mohani differs from the national Dashain in its Tantric household rites (Agam Chhen) and Newar terms. Each town adds its own masked dances, such as Patan's Astamatrika, Bhaktapur's Nava Durga and Khokana's Sikali."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "ajima-mother-goddesses",
+      "relation": "honours"
+    },
+    {
+      "id": "mul-chowk",
+      "relation": "Astamatrika dance held at"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "Taleju temple opens at"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "feasts during"
+    },
+    {
+      "id": "khokana",
+      "relation": "Sikali Jatra held at"
+    },
+    {
+      "id": "bungamati",
+      "relation": "Manakamana procession held at"
+    },
+    {
+      "id": "dyah-chhen",
+      "relation": "barley sown in the deity house"
+    }
+  ],
+  "sources": [
+    "src-fest-026",
+    "src-fest-027"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#f2d16b",
+      "#7cb342",
+      "#8b0000",
+      "#212121"
+    ],
+    "features": [
+      "Earthen basins of yellow-green barley shoots",
+      "Family seated in a row for the feast",
+      "Kites over rooftops",
+      "Masked goddess dancers in a palace courtyard"
+    ],
+    "caption": "Artistic reconstruction of Mohani rites"
+  },
+  "story": {
+    "title": "Fifteen days of Mohani",
+    "scenes": [
+      {
+        "heading": "Sowing the barley",
+        "narration": "On the first day of the bright fortnight of Kaula, each Newar household sows barley seeds in sand in its shrine room. Over nine days they grow into golden shoots.",
+        "visual": "harvest"
+      },
+      {
+        "heading": "A feast in a row",
+        "narration": "On the eighth day, Kuchhi Bhoy, the family sits in a long row from eldest to youngest for a great feast of beaten rice and many dishes.",
+        "visual": "food-plate"
+      },
+      {
+        "heading": "Honouring tools",
+        "narration": "On the ninth day, people honour the tools that feed them: scales, looms, machines and vehicles. The Taleju temple in Kathmandu Durbar Square opens to the public that day only; sources disagree about the Patan temple.",
+        "visual": "ritual-offering"
+      },
+      {
+        "heading": "Blessings and swords",
+        "narration": "On the tenth day, Chalan, elders give barley shoots and tika to the young. In some towns a sword procession winds through the streets.",
+        "visual": "procession"
+      },
+      {
+        "heading": "Goddesses dance in Patan",
+        "narration": "In the palace courtyard of Patan, masked dancers perform the dance of the eight mother goddesses, a tradition said to date back to the 17th century.",
+        "visual": "masked-dance"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is sown on the first day of Mohani?",
+      "options": [
+        "Rice",
+        "Barley",
+        "Mustard",
+        "Wheat"
+      ],
+      "answer": 1,
+      "explain": "Barley is sown in sand and grows into jamara shoots."
+    },
+    {
+      "q": "Which dance is performed in Patan during Mohani?",
+      "options": [
+        "Lakhe dance",
+        "Astamatrika (Ga Pyakhan)",
+        "Kartik Naach",
+        "Ghintang Ghisi"
+      ],
+      "answer": 1,
+      "explain": "The Astamatrika masked dance is performed in the Patan palace courtyard."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 2
+}

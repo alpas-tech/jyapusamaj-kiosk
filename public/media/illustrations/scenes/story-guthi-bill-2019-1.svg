@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="When the valley marched for its guthis: A new bill (generated artistic reconstruction)">
+<title>When the valley marched for its guthis: A new bill — generated artistic reconstruction</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e7cf"/><stop offset="1" stop-color="#e8d6b4"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+<pattern id="lattice" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M14 0 L28 14 L14 28 L0 14Z" fill="none" stroke="#32040c" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#lattice)"/>
+<circle cx="680" cy="110" r="60" fill="#001942" opacity=".12"/>
+<line x1="80" y1="320" x2="720" y2="320" stroke="#c8102e" stroke-width="8"/><circle cx="110" cy="320" r="20" fill="#c8102e"/><rect x="80" y="220" width="60" height="60" fill="#003893" stroke="#2a1a12" stroke-width="2"/><circle cx="226" cy="320" r="14" fill="#d4a536"/><rect x="196" y="350" width="60" height="60" fill="#003893" stroke="#2a1a12" stroke-width="2"/><circle cx="342" cy="320" r="20" fill="#c8102e"/><rect x="312" y="220" width="60" height="60" fill="#003893" stroke="#2a1a12" stroke-width="2"/><circle cx="458" cy="320" r="14" fill="#d4a536"/><rect x="428" y="350" width="60" height="60" fill="#003893" stroke="#2a1a12" stroke-width="2"/><circle cx="574" cy="320" r="20" fill="#c8102e"/><rect x="544" y="220" width="60" height="60" fill="#003893" stroke="#2a1a12" stroke-width="2"/><circle cx="690" cy="320" r="14" fill="#d4a536"/><rect x="660" y="350" width="60" height="60" fill="#003893" stroke="#2a1a12" stroke-width="2"/>
+<rect x="0" y="594" width="800" height="6" fill="#c8102e"/>
+</svg>

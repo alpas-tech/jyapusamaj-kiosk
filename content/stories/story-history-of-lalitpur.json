@@ -1,0 +1,60 @@
+{
+  "id": "story-history-of-lalitpur",
+  "entityId": "history-of-lalitpur",
+  "title": "The kingdom of Yala",
+  "category": "history",
+  "status": "published",
+  "palette": [
+    "#8b2e16",
+    "#c9a227",
+    "#4a3b2a",
+    "#efe3c8"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "An ancient city",
+      "narration": "Patan, called Yala in Nepal Bhasa, was already a centre of trade and religion in the Licchavi period. Four great earthen stupas still stand around its edges.",
+      "spoken": "Patan, called Yala in Nepal Bhasa, was already a centre of trade and religion in the Licchavi period. Four great earthen stupas still stand around its edges.",
+      "visual": "stupa",
+      "audioId": "story-history-of-lalitpur-1",
+      "hash": "d84786803fb9"
+    },
+    {
+      "n": 2,
+      "heading": "Three kingdoms",
+      "narration": "After King Yaksha Malla died in 1482, the Kathmandu Valley was divided. Patan became a kingdom of its own, competing with Kathmandu and Bhaktapur.",
+      "spoken": "After King Yaksha Malla died in 1482, the Kathmandu Valley was divided. Patan became a kingdom of its own, competing with Kathmandu and Bhaktapur.",
+      "visual": "map",
+      "audioId": "story-history-of-lalitpur-2",
+      "hash": "a2dc0ca16b76"
+    },
+    {
+      "n": 3,
+      "heading": "A devout king",
+      "narration": "In 1619 Siddhi Narasimha Malla declared Patan independent. He built the stone Krishna Mandir and wrote plays in Nepal Bhasa, before giving up his throne for a religious life.",
+      "spoken": "In 1619 Siddhi Narasimha Malla declared Patan independent. He built the stone Krishna Mandir and wrote plays in Nepal Bhasa, before giving up his throne for a religious life.",
+      "visual": "shikhara-temple",
+      "audioId": "story-history-of-lalitpur-3",
+      "hash": "864ea3105431"
+    },
+    {
+      "n": 4,
+      "heading": "Nobles and kings",
+      "narration": "In the eighteenth century, powerful noble families called the Pradhans controlled the throne and often replaced kings, weakening the kingdom.",
+      "spoken": "In the eighteenth century, powerful noble families called the Pradhans controlled the throne and often replaced kings, weakening the kingdom.",
+      "visual": "palace",
+      "audioId": "story-history-of-lalitpur-4",
+      "hash": "a10282ae1500"
+    },
+    {
+      "n": 5,
+      "heading": "The end of the kingdom",
+      "narration": "In 1768 Prithvi Narayan Shah of Gorkha annexed Lalitpur. A year later Bhaktapur fell too, and the age of the Malla kings came to an end.",
+      "spoken": "In 1768 Prithvi Narayan Shah of Gorkha annexed Lalitpur. A year later Bhaktapur fell too, and the age of the Malla kings came to an end.",
+      "visual": "timeline",
+      "audioId": "story-history-of-lalitpur-5",
+      "hash": "17b9cdc6c3f2"
+    }
+  ]
+}

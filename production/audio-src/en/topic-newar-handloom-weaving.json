@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-handloom-weaving",
+ "hash": "17aee3465195",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7478,
+ "text": "Newa handloom weaving and dyeing. Weaving was once a major household industry of the Kathmandu Valley. Many Newa homes had hand looms, Jyapu families wove their own black patasi, and Chhipa dyers coloured the cloth. Handloom cloth such as the haku patasi carries village and community identity.",
+ "seconds": 21.0,
+ "charsPerSec": 14.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

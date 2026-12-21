@@ -1,0 +1,184 @@
+{
+  "id": "uku-bahal",
+  "category": "heritage-sites",
+  "subcategory": "Buddhist monastery (baha)",
+  "title": {
+    "en": "Uku Bahal (Rudravarna Mahavihar)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Oku Bahal",
+    "Okubahal",
+    "Rudravarna Mahavihara",
+    "Shivadeva Samskarita Rudravarna Mahavihara",
+    "Wankuli Bihar"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Kwa Pa Aju",
+      "meaning": "Newar name for the Buddha of the main shrine (as given by one source)"
+    }
+  ],
+  "summary": "An old and richly decorated Buddhist monastery courtyard in Patan. Tradition says it was founded by the Licchavi king Shivadeva and later renewed by Rudradeva. Its courtyard is crowded with metal guardian animals and Garudas, and its neighbourhood is one of Patan's main lost-wax casting centres.",
+  "description": "Uku Bahal is a large monastic courtyard south of Patan Durbar Square, near the Mahabouddha temple. Its main shrine has a two-tiered gilded roof, and the struts on the north side are said to be among the oldest in the valley, still showing traces of original paint. The courtyard is filled with offerings donated over centuries: metal Garudas, lions, elephants, winged horses, peacocks and bells. A Malla king kneels before the main shrine, and a statue of the Rana prime minister Juddha Shumsher, who paid for repairs after the 1934 earthquake, stands inside. Two rampant lions above the outer gate, added according to one guide in 1680, look strikingly like European heraldic lions. Around the monastery live Shakya families. The courtyard is one of the two Buddhist casting centres of Patan, where many households make lost-wax metal images.",
+  "history": "Local tradition and The Himalayan Times say that the Licchavi king Shivadeva founded the monastery in the 6th century (a travel guide gives his reign as 590–604) for royal initiation rites. Rudradeva later renewed it, which explains its full name. The Himalayan Times dates some wood carvings, including struts and the torana over the main door, to the early 14th century, and says the five Buddha figures on the first-roof struts were donated in 1653. Some sources date much of the present structure to the 17th–19th centuries. After the 1934 earthquake, the Rana prime minister Juddha Shumsher funded repairs.",
+  "culturalSignificance": "It is a living museum of Patan woodcarving, stone sculpture and metalwork, and it remains at the centre of a working casting community.",
+  "religiousSignificance": "Uku Bahal is a centre of Newar Vajrayana Buddhism. According to legend, Patan's kings were once crowned or initiated here.",
+  "socialSignificance": "Around 60% of families in the Oku Bahal community work in metal casting, according to an asianart.com study. Others work as silversmiths, goldsmiths or in the curio trade.",
+  "traditions": [
+    "Royal initiation and coronation legend",
+    "Hereditary metal-casting households"
+  ],
+  "geography": [
+    "South of Patan Durbar Square, near Mahabouddha, Lalitpur"
+  ],
+  "period": "Founded by tradition in the Licchavi period (6th–7th century); carvings from the 14th century onward; much rebuilding in later centuries",
+  "communities": [
+    "Shakya",
+    "Vajracharya priests (from Binchy Bahal, per one source)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources",
+      "note": "The 6th–7th century founding by Shivadeva is a tradition. Other sources date the present building to the 17th century or later."
+    }
+  ],
+  "practices": [
+    "Lost-wax image making in the surrounding households"
+  ],
+  "process": null,
+  "symbolism": [
+    "Garuda and lion guardians",
+    "Donated metal animals as acts of merit"
+  ],
+  "events": [],
+  "facts": [
+    "Juddha Shumsher, who funded repairs after 1934, has a statue inside the courtyard.",
+    "The rampant lions over the gate are often compared to the British coat of arms.",
+    "Uku Bahal and Nag Bahal are Patan's two Buddhist casting centres."
+  ],
+  "audiences": {
+    "child": "This monastery courtyard is like a zoo of metal animals: lions, elephants, peacocks, flying horses and the bird-god Garuda, all standing guard!",
+    "tourist": "Uku Bahal is next to Mahabouddha, about 10 minutes south-east of Patan Durbar Square, and one ticket covers both. Workshops in the lanes nearby sell cast metal images.",
+    "advanced": "The founding by Shivadeva and the coronation link come from tradition and are not firmly dated. The courtyard's objects were donated over centuries, and the dates of most are not recorded."
+  },
+  "timeline": [
+    {
+      "date": "6th–7th century (traditional)",
+      "sortYear": 600,
+      "label": "Founded by King Shivadeva according to tradition",
+      "sources": [
+        "src-arch-056",
+        "src-arch-057"
+      ]
+    },
+    {
+      "date": "Early 14th century",
+      "sortYear": 1310,
+      "label": "Struts and main-door torana carved",
+      "sources": [
+        "src-arch-056"
+      ]
+    },
+    {
+      "date": "1653 CE",
+      "sortYear": 1653,
+      "label": "Five Buddha figures donated for the first-roof struts",
+      "sources": [
+        "src-arch-056"
+      ]
+    },
+    {
+      "date": "After 1934",
+      "sortYear": 1935,
+      "label": "Juddha Shumsher funds repairs after the earthquake",
+      "sources": [
+        "src-arch-010",
+        "src-arch-057"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "bahal-courtyard",
+      "relation": "example of"
+    },
+    {
+      "id": "lost-wax-metal-casting",
+      "relation": "casting centre for"
+    },
+    {
+      "id": "shakya-community",
+      "relation": "home of"
+    },
+    {
+      "id": "mahabouddha-temple",
+      "relation": "neighbour of"
+    },
+    {
+      "id": "licchavi-period",
+      "relation": "traditionally founded in"
+    },
+    {
+      "id": "newar-wood-carving",
+      "relation": "early struts of"
+    }
+  ],
+  "sources": [
+    "src-arch-056",
+    "src-arch-057",
+    "src-arch-010",
+    "src-arch-037"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "courtyard",
+    "palette": [
+      "#c9a227",
+      "#8b2e1f",
+      "#3d3a33",
+      "#7a6a4f"
+    ],
+    "features": [
+      "Main shrine with a two-tiered gilded roof",
+      "Old painted roof struts on the north side",
+      "Metal Garudas, lions and elephants on pedestals",
+      "Rampant lions above the outer gate",
+      "Kneeling king figure before the shrine"
+    ],
+    "caption": "Artistic reconstruction of Uku Bahal"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which craft is Uku Bahal's neighbourhood especially known for?",
+      "options": [
+        "Pottery",
+        "Lost-wax metal casting",
+        "Weaving"
+      ],
+      "answer": 1,
+      "explain": "Uku Bahal is one of Patan's two Buddhist casting centres."
+    },
+    {
+      "q": "According to tradition, which king founded Uku Bahal?",
+      "options": [
+        "Shivadeva",
+        "Prithvi Narayan Shah",
+        "Jayasthiti Malla"
+      ],
+      "answer": 0,
+      "explain": "Tradition credits the Licchavi king Shivadeva."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,221 @@
+{
+  "id": "bahra-chuyegu",
+  "category": "rituals",
+  "subcategory": "life-cycle ceremony (girls)",
+  "title": {
+    "en": "Bahra Chuyegu (Girls’ Seclusion Rite)",
+    "ne": null,
+    "new": "बराह चुयेगु"
+  },
+  "altNames": [
+    "Bahra tayegu",
+    "Barha",
+    "Gufa",
+    "Gufa rakhne (Nepali)",
+    "Bahra ceremony"
+  ],
+  "nepalBhasa": [
+    {
+      "term": "बराह तयेगु",
+      "romanized": "bahra tayegu",
+      "meaning": "alternative name of the rite"
+    },
+    {
+      "term": "बराह चुयेगु",
+      "romanized": "bahra chuyegu",
+      "meaning": "name of the girls’ seclusion rite"
+    },
+    {
+      "term": null,
+      "romanized": "bahra khayak",
+      "meaning": "doll representing a spirit kept in the seclusion room"
+    },
+    {
+      "term": null,
+      "romanized": "gufa",
+      "meaning": "cave; the darkened seclusion room"
+    }
+  ],
+  "summary": "Bahra is a Newar rite held before a girl’s first menstruation. She stays in a darkened room hidden from sunlight and men for about eleven or twelve days, then emerges dressed as a bride and greets the sun.",
+  "description": "Bahra, also called Gufa (cave), is the second of the three traditional “marriages” of a Newar girl, performed before menarche. Ages given range from about seven to thirteen. The girl is secluded in a room whose windows are covered, where she must not see the sun or any man, including her father and brothers. During the first days she eats no salt and does not comb her hair or look in a mirror. A doll representing a spirit called the bahra khayak is placed in a corner and worshipped. From around the fifth or sixth day female relatives and friends visit with special foods, games and beauty treatments. On the final day she bathes before dawn, is dressed as a bride in red and gold, and sees the sun, first as a reflection in water, while a priest performs worship to the sun. Because of this, Bahra is often described as a marriage to the sun, though some sources call that a misconception. Today many families shorten the rite.",
+  "history": null,
+  "culturalSignificance": "Described by anthropologist Michael Allen as a pre-puberty seclusion rite almost unique to Newars; it marks the change from girl to young woman.",
+  "religiousSignificance": "Worship of the sun (Surya) and planets at the end of the rite; worship of the khayak spirit doll during seclusion.",
+  "socialSignificance": "Female relatives and friends gather around the girl; the end of the rite is celebrated with a feast and gifts from relatives.",
+  "traditions": [
+    "Seclusion from sunlight and men",
+    "Spirit doll (khayak) in the room",
+    "Emergence dressed as a bride",
+    "Viewing the sun"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar families",
+    "Jyapu (Maharjan) families"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Sources on duration",
+      "note": "Allen and Shrestha give eleven days in the room with emergence on the twelfth; other sources simply say twelve days."
+    },
+    {
+      "place": "Modern practice",
+      "note": "Hinduism Today reports many families now send girls to a Theravada Buddhist vihar for a few days or shorten the seclusion."
+    }
+  ],
+  "practices": [
+    "No salt and no mirror in early days",
+    "Visits from female relatives from day five or six",
+    "Bath before sunrise on the last day",
+    "Dressing in bridal red and gold"
+  ],
+  "process": [
+    {
+      "step": "Choosing the date",
+      "detail": "A priest is consulted for a suitable date and place."
+    },
+    {
+      "step": "Entering seclusion",
+      "detail": "After an opening puja the girl enters a room shielded from sunlight; a khayak doll is set in a corner."
+    },
+    {
+      "step": "Strict first days",
+      "detail": "For the first days she eats no salted food and does not comb her hair or look in a mirror."
+    },
+    {
+      "step": "Visits and games",
+      "detail": "From about the fifth or sixth day female relatives and friends visit with foods, games and beauty treatments."
+    },
+    {
+      "step": "Final morning",
+      "detail": "She bathes before dawn and is dressed as a bride in red and gold."
+    },
+    {
+      "step": "Seeing the sun",
+      "detail": "She sees the sun’s reflection in water and then the sun itself while a priest worships the sun; relatives give gifts and a feast follows."
+    }
+  ],
+  "symbolism": [
+    "Darkened room as a cave",
+    "Sun as the first male the girl sees on emerging"
+  ],
+  "events": [],
+  "facts": [
+    "The girl must not see any man, not even her father or brothers, during Bahra.",
+    "The seclusion room is often called a cave (gufa).",
+    "On the last day she sees the sun reflected in water before looking at it directly."
+  ],
+  "audiences": {
+    "child": "In Bahra, a Newar girl stays in a special shaded room for many days, visited by her aunts and friends. At the end she dresses like a bride and greets the sun for the first time in days.",
+    "tourist": "Bahra takes place inside family homes and is not a public event. Its closing day is celebrated with a family feast.",
+    "advanced": "The rite is discussed as a mock-menstruation or pre-menarche seclusion (Allen). The common description as a marriage to the sun is contested; Wikipedia attributes it to the sun-viewing at emergence. Duration is reported as 11 or 12 days."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "ihi-bel-bibaha",
+      "relation": "preceded by"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "followed by"
+    },
+    {
+      "id": "samay-baji",
+      "relation": "offered to the sun at the rite"
+    },
+    {
+      "id": "vajracharya-priests",
+      "relation": "final puja performed by"
+    },
+    {
+      "id": "jyapu-community",
+      "relation": "practised by"
+    }
+  ],
+  "sources": [
+    "src-rit-001",
+    "src-rit-002",
+    "src-rit-036",
+    "src-rit-035",
+    "src-rit-042",
+    "src-rit-041"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "ritual-offering",
+    "palette": [
+      "#3B2F2F",
+      "#C8102E",
+      "#D4AF37",
+      "#F2A900"
+    ],
+    "features": [
+      "curtained room with covered windows",
+      "small khayak doll in a corner",
+      "girl in bridal red and gold on the final day",
+      "brass vessel of water reflecting the sun"
+    ],
+    "caption": "Artistic reconstruction of the emergence at the end of Bahra"
+  },
+  "story": {
+    "title": "Twelve days in the cave",
+    "scenes": [
+      {
+        "heading": "Before growing up",
+        "narration": "Before a Newar girl reaches puberty she goes through Bahra. For about twelve days she stays in a shaded room that people call the cave.",
+        "visual": "courtyard"
+      },
+      {
+        "heading": "Quiet days",
+        "narration": "She must not see the sun or any man, not even her father. In the first days she eats no salt and does not look in a mirror. A small spirit doll sits in the corner.",
+        "visual": "lamp"
+      },
+      {
+        "heading": "Friends arrive",
+        "narration": "After a few days her aunts, cousins and friends visit, bringing tasty foods, playing games and helping her with beauty treatments.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "Greeting the sun",
+        "narration": "On the last morning she bathes before dawn and dresses as a bride. She first sees the sun reflected in water, then looks up at it, and the family celebrates.",
+        "visual": "ritual-offering"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "What is the Bahra seclusion room often called?",
+      "options": [
+        "The cave",
+        "The tower",
+        "The garden",
+        "The kitchen"
+      ],
+      "answer": 0,
+      "explain": "It is called gufa, meaning cave."
+    },
+    {
+      "q": "What does the girl see at the end of Bahra?",
+      "options": [
+        "The moon",
+        "The sun",
+        "A river",
+        "A mountain"
+      ],
+      "answer": 1,
+      "explain": "She emerges to see the sun."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

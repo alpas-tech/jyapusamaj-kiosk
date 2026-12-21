@@ -1,0 +1,175 @@
+{
+  "id": "gunla-bajan",
+  "category": "music",
+  "subcategory": "Buddhist processional music",
+  "title": {
+    "en": "Gunla Bajan",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Gunla baja",
+    "Gunla baaja",
+    "Gũlā bājan"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "tutah",
+      "meaning": "Buddhist prayers read by elders during the procession"
+    },
+    {
+      "term": null,
+      "romanized": "gwara",
+      "meaning": "A piece played on Saturdays and special occasions, 7–20 minutes long"
+    }
+  ],
+  "summary": "Gunla Bajan is the Buddhist devotional music Newars play in processions during Gunla, the holy tenth month of Nepal Sambat (around August). Groups led by dha drums circle Swayambhu and visit stupas and bahals at dawn.",
+  "description": "During Gunla, the sacred month of Newar Buddhists, neighbourhood music groups (khala) rise before dawn and walk in procession to Swayambhu and other Buddhist sites, playing as they go. The core instrument is the dha drum, accompanied by ta and bhusya cymbals, naykhin, jhyali and wind instruments; the music is said to be what the Buddha enjoyed hearing. Elders read Buddhist prayers (tutah) while younger members play. The repertoire includes pieces such as jati, palimaa, chowh, partaal, graha and lawantah, and the gwara, played on Saturdays and special occasions. In Lalitpur district the Lubhoo Dhaa Khala of Lubhu plays for Gunla. Groups are typically organised by locality or caste, but today training is open to anyone, and women have played since 1995.",
+  "history": "Interest declined in the 1970s; inter-community competition brought a temporary revival, and youth participation returned in the early 2000s. Women first played in a Gunla procession to Swayambhu in 1995 with the Nyata Tuladhar Gunla Bajan Khala. Teaching, once purely oral, now uses written notes.",
+  "culturalSignificance": "The sound of dha drums at dawn defines the Gunla month for Buddhist Newars.",
+  "religiousSignificance": "Played as devotional offering during Gunla, a month of alms-giving and pilgrimage to Swayambhu.",
+  "socialSignificance": "Groups are organised by locality or caste, often with hereditary membership, but now open to all.",
+  "traditions": [
+    "Dawn procession around Swayambhu",
+    "Visits to stupas and bahals",
+    "Elders read tutah prayers"
+  ],
+  "geography": [
+    "Swayambhu (Kathmandu)",
+    "Patan (Lalitpur)",
+    "Lubhu (Lalitpur)",
+    "Bhaktapur"
+  ],
+  "period": "Living tradition",
+  "communities": [
+    "Newar Buddhists (Tuladhar, Tamrakar, Shakya, Bajracharya and others)",
+    "Jyapu (Patan Jyapu Samaj support)"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Shakya artisans and Saymi oil-pressers have distinct processional music, instruments, repertoire and routes."
+    }
+  ],
+  "practices": [
+    "Early-morning processions throughout Gunla",
+    "Groups wear matching colours to show their khala"
+  ],
+  "process": null,
+  "symbolism": [
+    "Music the Buddha is said to have enjoyed"
+  ],
+  "events": [
+    "Gunla",
+    "Nepal Sambat New Year",
+    "Seto Machhindranath Jatra"
+  ],
+  "facts": [
+    "Gunla is the tenth month of the Nepal Sambat calendar, around August.",
+    "Women first joined a Gunla procession as instrumentalists in 1995.",
+    "The gwara piece can last 7 to 20 minutes."
+  ],
+  "audiences": {
+    "child": "In the holy month of Gunla, Buddhist families wake up very early and walk around the Swayambhu stupa playing drums and cymbals.",
+    "tourist": "Be at Swayambhu around 5:45 am during Gunla (about August) to see processions. In Lalitpur district, the Lubhoo Dhaa Khala plays at Gunla events in Lubhu.",
+    "advanced": "Wegner (2011) notes caste-specific Gunla repertoires and routes in Bhaktapur; KP (2019) records the move from oral to notated teaching."
+  },
+  "timeline": [
+    {
+      "date": "1970s",
+      "sortYear": 1975,
+      "label": "Young people lose interest; tradition threatened",
+      "sources": [
+        "src-music-011"
+      ]
+    },
+    {
+      "date": "1995 CE",
+      "sortYear": 1995,
+      "label": "Women first play instruments in the Gunla procession to Swayambhu",
+      "sources": [
+        "src-music-025"
+      ]
+    },
+    {
+      "date": "early 2000s",
+      "sortYear": 2002,
+      "label": "Youth and women's participation returns",
+      "sources": [
+        "src-music-011"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "gunla",
+      "relation": "played during"
+    },
+    {
+      "id": "dha",
+      "relation": "led by"
+    },
+    {
+      "id": "ta",
+      "relation": "uses"
+    },
+    {
+      "id": "bhusya",
+      "relation": "uses"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "devotional music of"
+    },
+    {
+      "id": "bahal-courtyard",
+      "relation": "visits"
+    }
+  ],
+  "sources": [
+    "src-music-011",
+    "src-music-025",
+    "src-music-037",
+    "src-music-008",
+    "src-music-002"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "procession",
+    "palette": [
+      "#8b0000",
+      "#f4c430",
+      "#ffffff",
+      "#3b5998"
+    ],
+    "features": [
+      "Dawn procession of drummers with dha drums",
+      "Cymbal players",
+      "Stupa on a hilltop",
+      "Group members in matching colours"
+    ],
+    "caption": "Gunla Bajan procession: artistic reconstruction"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Which drum leads Gunla Bajan?",
+      "options": [
+        "Dha",
+        "Dhime",
+        "Naykhin"
+      ],
+      "answer": 0,
+      "explain": "The dha is the main drum and is even called the Gunla baja."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-ihi-bel-bibaha-2",
+ "hash": "a35d0256b000",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7292,
+ "text": "In Ihi the girl is married to a god. A round bel fruit, also called wood apple, stands for the divine groom or witnesses the marriage.",
+ "seconds": 8.75,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

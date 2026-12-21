@@ -1,0 +1,174 @@
+{
+  "id": "ganesh-worship",
+  "category": "spirituality",
+  "subcategory": "deity",
+  "title": {
+    "en": "Ganesh Worship among Newars",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Ganedyo",
+    "Ganesh dyah",
+    "Binayak",
+    "Vinayaka"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "Ganedyo",
+      "meaning": "Newar form of the name Ganesh (as in Maru Ganedyo)"
+    },
+    {
+      "term": null,
+      "romanized": "Cha Tha",
+      "meaning": "Ganesh’s birthday on Bhadra Shukla Chaturthi"
+    }
+  ],
+  "summary": "Ganesh, the elephant-headed remover of obstacles, is worshipped first in every Newar ritual by Hindus and Buddhists alike. Every Newar neighbourhood has its own Ganesh shrine, and four great Binayak temples guard the valley.",
+  "description": "In the Kathmandu Valley Ganesh is venerated before any ritual or function, to remove obstacles and grant success. Both Hindu and Buddhist Newars begin rituals with him. Every Newar neighbourhood (tole) keeps its own local Ganesh, and residents worship there first before going on to other temples. Ganesh shrines are central to life-cycle rites: babies are taken to the neighbourhood Ganesh at Macha Janko, girls after Bahra, and wedding families exchange torches at a Ganesh temple. Unlike in many places outside the valley, Newars offer animal sacrifice to Ganesh. His birthday, called Cha Tha, falls on Bhadra Shukla Chaturthi, when Newar lore warns against looking at the moon. The valley is known for its four great Binayaks: most lists name Ashok Binayak (Maru, Kathmandu), Surya Binayak (Bhaktapur), Jal Binayak (Chobhar) and Chandra Binayak (Chabahil), while some include Karya Binayak at Bungamati in Lalitpur, dedicated in 1661 (Nepal Sambat 781).",
+  "history": null,
+  "culturalSignificance": "Ganesh shrines anchor every Newar neighbourhood and every ritual sequence.",
+  "religiousSignificance": "Remover of obstacles, worshipped first by Hindus and Buddhists.",
+  "socialSignificance": "The tole Ganesh is a focus of neighbourhood identity.",
+  "traditions": [
+    "Ganesh worshipped first",
+    "Neighbourhood Ganesh shrines",
+    "Tuesday as Ganesh’s day",
+    "Four Binayaks of the valley"
+  ],
+  "geography": [
+    "Karya Binayak, Bungamati (Lalitpur)",
+    "Jal Binayak, Chobhar",
+    "Ashok Binayak, Maru (Kathmandu)",
+    "Surya Binayak, Bhaktapur",
+    "Chandra Binayak, Chabahil"
+  ],
+  "period": null,
+  "communities": [
+    "All Newar castes"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Lists of the four Binayaks",
+      "note": "Most sources list Ashok, Surya, Jal and Chandra Binayak; some include Karya Binayak of Lalitpur instead."
+    }
+  ],
+  "practices": [
+    "Worship before every ritual",
+    "Animal and food offerings",
+    "Visits after life-cycle rites"
+  ],
+  "process": null,
+  "symbolism": [
+    "Remover of obstacles at every beginning"
+  ],
+  "events": [],
+  "facts": [
+    "Every Newar neighbourhood has its own Ganesh shrine.",
+    "Newar lore says you should not look at the moon on Ganesh’s birthday.",
+    "Karya Binayak near Bungamati in Lalitpur was dedicated in 1661."
+  ],
+  "audiences": {
+    "child": "Ganesh, the god with an elephant head, is always prayed to first, so that everything goes well. Every neighbourhood in Patan has its own little Ganesh shrine.",
+    "tourist": "Karya Binayak near Bungamati is Lalitpur’s best-known Ganesh temple. Neighbourhood Ganesh shrines are visited before other temples; Tuesday is considered Ganesh’s day.",
+    "advanced": "Sources disagree on which temple completes the four Binayaks; the Karyabinayak Wikipedia article and local sources favour Karya Binayak, others Chandra Binayak."
+  },
+  "timeline": [
+    {
+      "date": "1661 CE (NS 781)",
+      "sortYear": 1661,
+      "label": "Karya Binayak temple at Bungamati dedicated",
+      "sources": [
+        "src-rit-027"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "macha-janko",
+      "relation": "baby taken to Ganesh shrine"
+    },
+    {
+      "id": "bahra-chuyegu",
+      "relation": "girl taken to Ganesh after"
+    },
+    {
+      "id": "newar-wedding",
+      "relation": "Ganesh worshipped during"
+    },
+    {
+      "id": "bungamati",
+      "relation": "Karya Binayak located near"
+    },
+    {
+      "id": "hindu-buddhist-syncretism",
+      "relation": "worshipped first by both faiths"
+    },
+    {
+      "id": "nasa-dyah",
+      "relation": "sometimes represented in Nasa Dyah shrines"
+    }
+  ],
+  "sources": [
+    "src-rit-023",
+    "src-rit-056",
+    "src-rit-033",
+    "src-rit-034",
+    "src-rit-027",
+    "src-rit-028",
+    "src-rit-029",
+    "src-rit-030",
+    "src-rit-001"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "deity-shrine",
+    "palette": [
+      "#C8102E",
+      "#F2A900",
+      "#6B3E26",
+      "#D4AF37"
+    ],
+    "features": [
+      "elephant-headed Ganesh image covered in red powder",
+      "small neighbourhood shrine",
+      "offerings of flowers and sweets",
+      "bell for worshippers"
+    ],
+    "caption": "Artistic reconstruction of a neighbourhood Ganesh shrine"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "Why is Ganesh worshipped first?",
+      "options": [
+        "He removes obstacles",
+        "He brings rain",
+        "He guards money",
+        "He plays the drum"
+      ],
+      "answer": 0,
+      "explain": "Ganesh is the remover of obstacles."
+    },
+    {
+      "q": "Which Ganesh temple is in Lalitpur near Bungamati?",
+      "options": [
+        "Karya Binayak",
+        "Surya Binayak",
+        "Ashok Binayak",
+        "Jal Binayak"
+      ],
+      "answer": 0,
+      "explain": "Karya Binayak is near Bungamati."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

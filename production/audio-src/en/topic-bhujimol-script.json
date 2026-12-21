@@ -1,0 +1,18 @@
+{
+ "id": "topic-bhujimol-script",
+ "hash": "85e2b9f1b460",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7656,
+ "text": "Bhujimol script. Bhujimol, the \"housefly-headed\" script, is described as the most ancient form of Nepal script. Its head-marks look like a fly's wing, and its earliest dated inscription, at Taumadhi in Bhaktapur, is from 1005 CE. Earliest dated inscription 1005 CE; manuscripts of 1374, 1380, 1389 and 1407; a 16th-century book of charms. The Chabahil brick has a disputed early date.",
+ "seconds": 28.75,
+ "charsPerSec": 13.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

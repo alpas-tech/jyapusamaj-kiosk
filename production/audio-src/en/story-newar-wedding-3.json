@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "79279b756ef8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7279,
+ "text": "On the wedding day the bride gives betel nuts to her relatives. Her maternal uncle or brother carries her to the car and circles it three times.",
+ "seconds": 9.05,
+ "charsPerSec": 15.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

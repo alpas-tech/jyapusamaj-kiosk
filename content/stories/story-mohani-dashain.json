@@ -1,0 +1,60 @@
+{
+  "id": "story-mohani-dashain",
+  "entityId": "mohani-dashain",
+  "title": "Fifteen days of Mohani",
+  "category": "festivals",
+  "status": "published",
+  "palette": [
+    "#f2d16b",
+    "#7cb342",
+    "#8b0000",
+    "#212121"
+  ],
+  "scenes": [
+    {
+      "n": 1,
+      "heading": "Sowing the barley",
+      "narration": "On the first day of the bright fortnight of Kaula, each Newar household sows barley seeds in sand in its shrine room. Over nine days they grow into golden shoots.",
+      "spoken": "On the first day of the bright fortnight of Kaula, each Newar household sows barley seeds in sand in its shrine room. Over nine days they grow into golden shoots.",
+      "visual": "harvest",
+      "audioId": "story-mohani-dashain-1",
+      "hash": "a2d08b603f8c"
+    },
+    {
+      "n": 2,
+      "heading": "A feast in a row",
+      "narration": "On the eighth day, Kuchhi Bhoy, the family sits in a long row from eldest to youngest for a great feast of beaten rice and many dishes.",
+      "spoken": "On the eighth day, Kuchhi Bhoy, the family sits in a long row from eldest to youngest for a great feast of beaten rice and many dishes.",
+      "visual": "food-plate",
+      "audioId": "story-mohani-dashain-2",
+      "hash": "d98350f43cd2"
+    },
+    {
+      "n": 3,
+      "heading": "Honouring tools",
+      "narration": "On the ninth day, people honour the tools that feed them: scales, looms, machines and vehicles. The Taleju temple in Kathmandu Durbar Square opens to the public that day only; sources disagree about the Patan temple.",
+      "spoken": "On the ninth day, people honour the tools that feed them: scales, looms, machines and vehicles. The Taleju temple in Kathmandu Durbar Square opens to the public that day only; sources disagree about the Patan temple.",
+      "visual": "ritual-offering",
+      "audioId": "story-mohani-dashain-3",
+      "hash": "aef8b394b07b"
+    },
+    {
+      "n": 4,
+      "heading": "Blessings and swords",
+      "narration": "On the tenth day, Chalan, elders give barley shoots and tika to the young. In some towns a sword procession winds through the streets.",
+      "spoken": "On the tenth day, Chalan, elders give barley shoots and tika to the young. In some towns a sword procession winds through the streets.",
+      "visual": "procession",
+      "audioId": "story-mohani-dashain-4",
+      "hash": "f11d5b9ecc8a"
+    },
+    {
+      "n": 5,
+      "heading": "Goddesses dance in Patan",
+      "narration": "In the palace courtyard of Patan, masked dancers perform the dance of the eight mother goddesses, a tradition said to date back to the 17th century.",
+      "spoken": "In the palace courtyard of Patan, masked dancers perform the dance of the eight mother goddesses, a tradition said to date back to the 17th century.",
+      "visual": "masked-dance",
+      "audioId": "story-mohani-dashain-5",
+      "hash": "53240cfc3fea"
+    }
+  ]
+}

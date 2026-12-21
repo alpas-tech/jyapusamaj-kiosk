@@ -1,0 +1,146 @@
+{
+  "id": "dhau-baji",
+  "category": "food",
+  "subcategory": "ritual food",
+  "title": {
+    "en": "Dhau Baji (curd with beaten rice)",
+    "ne": null,
+    "new": null
+  },
+  "altNames": [
+    "Dahi chiura",
+    "Dhaubaji",
+    "Dahubaji"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "dhau baji",
+      "meaning": "curd with beaten rice"
+    },
+    {
+      "term": null,
+      "romanized": "dhaubaji nakegu",
+      "meaning": "feeding curd and beaten rice to a pregnant woman"
+    }
+  ],
+  "summary": "Dhau baji, curd with beaten rice, links Newar farming and ritual. It is eaten after the rice-planting on Asar 15, served as the dessert of feasts, and fed to pregnant women and at birthdays.",
+  "description": "Dhau baji combines dhau (curd or yogurt) with baji (beaten rice). On Asar 15, Nepal's national paddy-planting day, eating curd with beaten rice after planting is a long-standing tradition, and Bhaktapur's Juju Dhau is a favoured pairing. An ethnobotanical study of Newar ritual foods records dhaubaji for birthday celebrations and for dhaubaji nakegu, the feeding of a pregnant woman. At the end of a Newar feast, yogurt with beaten rice is served as dessert.",
+  "history": null,
+  "culturalSignificance": "A simple dish that connects the rice-planting season, family rites and the Newar feast.",
+  "religiousSignificance": null,
+  "socialSignificance": "Used to honour a pregnant woman (dhaubaji nakegu) and at birthdays (Joshi 2022).",
+  "traditions": [
+    "Eaten after planting on Asar 15",
+    "Feast dessert",
+    "Fed to pregnant women",
+    "Birthday food"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Bhaktapur",
+    "Nepal"
+  ],
+  "period": null,
+  "communities": [
+    "Newar",
+    "Jyapu farmers",
+    "Farmers across Nepal"
+  ],
+  "regionalVariations": [
+    {
+      "place": "Bhaktapur",
+      "note": "Juju Dhau is a favoured curd; Om Dhaubhadel pairs it with beaten rice from Tigani, Madhyapur Thimi."
+    }
+  ],
+  "practices": [],
+  "process": [
+    {
+      "step": "Combine",
+      "detail": "Beaten rice is served with curd, sometimes sweetened."
+    },
+    {
+      "step": "Serve",
+      "detail": "It is eaten after rice planting, at the close of a feast, or in family rites."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "ropain-transplanting"
+  ],
+  "facts": [
+    "Curd with beaten rice is the traditional food of paddy-planting day, Asar 15.",
+    "Dhaubaji nakegu is a rite of feeding curd and beaten rice to a pregnant woman."
+  ],
+  "audiences": {
+    "child": "Dhau baji is cool yogurt with crunchy beaten rice. Farmers eat it after a long day planting rice in muddy fields.",
+    "tourist": "On Asar 15 (late June), Nepal's paddy-planting day, you may see people planting rice and eating curd with beaten rice.",
+    "advanced": "Nepali Times (2026) notes that erratic monsoon rains are weakening the tie between the date and actual planting, while the curd ritual continues."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "juju-dhau",
+      "relation": "often made with"
+    },
+    {
+      "id": "beaten-rice-baji",
+      "relation": "made with"
+    },
+    {
+      "id": "ropain-transplanting",
+      "relation": "eaten on planting day"
+    },
+    {
+      "id": "jyapu-agriculture",
+      "relation": "farm-to-table link"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served as dessert of"
+    }
+  ],
+  "sources": [
+    "src-food-014",
+    "src-food-029",
+    "src-food-017",
+    "src-food-012"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "food-plate",
+    "palette": [
+      "#F7F1E1",
+      "#EFE4C8",
+      "#A0522D",
+      "#5E8C31"
+    ],
+    "features": [
+      "white curd in a clay bowl",
+      "flattened beaten rice",
+      "served after planting"
+    ],
+    "caption": "Dhau baji: curd with beaten rice (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "On which day is curd with beaten rice traditionally eaten after planting rice?",
+      "options": [
+        "Asar 15",
+        "Magh 1",
+        "Baisakh 1"
+      ],
+      "answer": 0,
+      "explain": "Asar 15 is paddy-planting day, marked with curd and beaten rice."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,184 @@
+{
+  "id": "kumha-pyakhan",
+  "category": "dances",
+  "subcategory": "sacred dance (discontinued)",
+  "title": {
+    "en": "Kumha Pyakhan (Kathmandu)",
+    "ne": null,
+    "new": "कुम्ह प्याखं"
+  },
+  "altNames": [
+    "Kumar Pyakhan",
+    "Kumha dance"
+  ],
+  "nepalBhasa": [],
+  "summary": "Kumha Pyakhan was a sacred dance of Kathmandu in which a boy from the Tuladhar or Kansakar community, living as a god for five years, protected the goddess Taleju during Dashain. It has not been performed since 1997–98 for lack of a successor.",
+  "description": "The Kumha was a young boy chosen from the Tuladhars of Asan or the Kansakars of Jana Baha/Keltole. Carrying a bow and arrow, he danced to protect the image of the goddess Taleju when it was brought out of her temple at Kathmandu Durbar Square on the seventh day of Dashain (Mohani), and again on the morning of the tenth day when she returned. Onlinekhabar adds a second dancer, the Daitya, chosen from the Shakyas of Om Bahal and armed with a sword; the Kumha was seen as Ratnaketu Bodhisattva guarding Taleju from the sky, and the Daitya as Chandraketu Bodhisattva guarding from the earth and underworld. The boy served about five years, worshipping Nasadyah daily and keeping strict food and travel rules. Music came from long ponga horns, ta cymbals and a drum. The dance was also performed at the stone platform at Asan. Today its costume, jewellery and instruments are displayed at the Udaaya Museum in Asan.",
+  "history": "Its start is unknown; Onlinekhabar suggests it may be about as old as the Taleju temple. The last Kumha, Dibesh Tuladhar, began in 1990 and served extra years when no successor was found. Onlinekhabar dates the end to 1997; Wikipedia says it has not been performed since 1998.",
+  "culturalSignificance": "A rare example of a child dancer treated as a living god in Kathmandu's Dashain, and a case study of an intangible tradition lost for want of performers.",
+  "religiousSignificance": "The dance protected the goddess Taleju during her Dashain appearances and combined Buddhist (Bodhisattva) and Hindu (Taleju) roles.",
+  "socialSignificance": "Kept by the Tuladhar, Kansakar and Shakya groups of the Udaaya (Uray) community. Strict rules, feast costs and a farewell rite of wrapping the child in white cloth made families reluctant, and revival offers found no applicants.",
+  "traditions": [
+    "Dance on the seventh and tenth days of Dashain",
+    "Five-year service of the boy dancer",
+    "Daily worship of Nasadyah"
+  ],
+  "geography": [
+    "Taleju temple, Kathmandu Durbar Square",
+    "Asan, Kathmandu",
+    "Jana Baha / Keltole"
+  ],
+  "period": "Origin unknown; last performed 1997–98",
+  "communities": [
+    "Tuladhar of Asan",
+    "Kansakar of Jana Baha / Keltole",
+    "Shakya of Om Bahal (Daitya role)",
+    "Udaaya (Uray) community"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Boy chosen by lot (Wikipedia)",
+    "Trained by a Gubhaju or Bajracharya priest",
+    "No onions, garlic, tomatoes, black lentils or chicken during service"
+  ],
+  "process": null,
+  "symbolism": [
+    "Kumha as guardian of the goddess from the sky; Daitya as guardian from the earth"
+  ],
+  "events": [
+    "Mohani (Dashain), seventh and tenth days"
+  ],
+  "facts": [
+    "The Kumha dancer served for about five years.",
+    "He worshipped Nasadyah, the god of dance, every day.",
+    "The dance has not been performed since the late 1990s."
+  ],
+  "audiences": {
+    "child": "Long ago in Kathmandu, a boy was chosen to be a god called Kumha. With a bow and arrow he danced to protect the goddess Taleju during Dashain. Sadly, no new boy has been found since the 1990s.",
+    "tourist": "The dance is no longer performed, but you can see the Kumha costume, jewellery and instruments at the Udaaya Museum in Asan, Kathmandu.",
+    "advanced": "Wikipedia cites van den Hoek and Shrestha, \"Guardians of the Royal Goddess\" (CNAS Journal, 1992). Sources differ on the end date (1997 vs 1998) and on the second clan (Kansakars of Jana Baha vs Keltole)."
+  },
+  "timeline": [
+    {
+      "date": "1990",
+      "sortYear": 1990,
+      "label": "Last Kumha, Dibesh Tuladhar, begins his service",
+      "sources": [
+        "src-gapb-012"
+      ]
+    },
+    {
+      "date": "1997–1998",
+      "sortYear": 1997,
+      "label": "Dance ends for lack of a successor",
+      "sources": [
+        "src-gapb-012",
+        "src-gapb-013"
+      ]
+    }
+  ],
+  "related": [
+    {
+      "id": "mohani-dashain",
+      "relation": "performed during"
+    },
+    {
+      "id": "nasa-dyah",
+      "relation": "dancer worshipped daily"
+    },
+    {
+      "id": "ponga",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "ta",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "newar-buddhism",
+      "relation": "Bodhisattva roles"
+    },
+    {
+      "id": "newar-heritage-preservation",
+      "relation": "example of a lost tradition"
+    }
+  ],
+  "sources": [
+    "src-gapb-012",
+    "src-gapb-013"
+  ],
+  "confidence": "high",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "dancers",
+    "palette": [
+      "#c62828",
+      "#d4a017",
+      "#ffffff",
+      "#1a237e"
+    ],
+    "features": [
+      "Boy dancer with bow and arrow",
+      "Ornate costume and jewellery",
+      "Long ponga horns and cymbals",
+      "Temple platform (dabali)"
+    ],
+    "caption": "Artistic reconstruction of the Kumha Pyakhan"
+  },
+  "story": {
+    "title": "The boy who guarded the goddess",
+    "scenes": [
+      {
+        "heading": "Choosing the Kumha",
+        "narration": "A young boy from the Tuladhar or Kansakar community of Kathmandu was chosen to become Kumha, a living god, for about five years.",
+        "visual": "community-gathering"
+      },
+      {
+        "heading": "A life of rules",
+        "narration": "Every day he worshipped Nasadyah, the god of dance. He could not eat onions or chicken, sleep away from home or leave the valley.",
+        "visual": "deity-shrine"
+      },
+      {
+        "heading": "Guarding Taleju",
+        "narration": "On the seventh day of Dashain, when the goddess Taleju came out of her temple, the Kumha danced with his bow and arrow to protect her, and again when she returned.",
+        "visual": "dancers"
+      },
+      {
+        "heading": "The last dance",
+        "narration": "The last Kumha began in 1990. When no new boy came forward, the dance stopped in the late 1990s. Today his costume can be seen at a museum in Asan.",
+        "visual": "storyteller"
+      }
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Which goddess did the Kumha protect?",
+      "options": [
+        "Kumari",
+        "Taleju",
+        "Saraswati",
+        "Harati"
+      ],
+      "answer": 1,
+      "explain": "He danced to protect Taleju during Dashain."
+    },
+    {
+      "q": "How long did a Kumha serve?",
+      "options": [
+        "One day",
+        "About five years",
+        "Twelve years",
+        "For life"
+      ],
+      "answer": 1,
+      "explain": "The term lasted about five years."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-mask-making-5",
+ "hash": "02f58c5274ae",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "voice": "bm_fable",
+  "speed": 0.95
+ },
+ "seed": 7417,
+ "text": "When a ritual mask is worn out, it is not simply thrown away. It is cremated or placed in a river, and its dancer mourns it like a family member.",
+ "seconds": 9.1,
+ "charsPerSec": 15.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

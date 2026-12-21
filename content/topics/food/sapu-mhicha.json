@@ -1,0 +1,143 @@
+{
+  "id": "sapu-mhicha",
+  "category": "food",
+  "subcategory": "meat delicacy",
+  "title": {
+    "en": "Sapu Mhicha",
+    "ne": null,
+    "new": "सपू म्हिचा"
+  },
+  "altNames": [
+    "Sapoo mhicha",
+    "Sapumhicha"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "sapu",
+      "meaning": "buffalo leaf tripe (also glossed as bone marrow in some sources)"
+    },
+    {
+      "term": null,
+      "romanized": "mhicha",
+      "meaning": "bag or pocket"
+    }
+  ],
+  "summary": "Sapu mhicha is a rare Newar delicacy of small bags of buffalo leaf tripe stuffed with bone marrow, tied with thread, boiled and fried. It is served at special festival dinners, traditionally to honour a son-in-law.",
+  "description": "To make sapu mhicha, buffalo leaf tripe is cut and its layers separated to form small bags, which are stuffed with diced bone marrow and spices, tied shut with thread, boiled and then fried. It is eaten in one bite: the diner holds the tied end, bites off the bag, and the melted marrow fills the mouth. It is labour-intensive and is considered a rare dish. In Patan it is served at established Newar eateries such as Honacha near the Durbar Square, where it is fried on the same large pan as the bara, and at Kwacha near Chyasal.",
+  "history": null,
+  "culturalSignificance": "One of many Newar dishes that use nearly every part of the buffalo.",
+  "religiousSignificance": null,
+  "socialSignificance": "It is served to honour a man visiting his wife's parents for festival dinners, after the main course and before dessert (Wikipedia, citing Social History of Nepal).",
+  "traditions": [
+    "Served to sons-in-law at festival dinners"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Patan"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Eaten whole in one bite, holding the tied end"
+  ],
+  "process": [
+    {
+      "step": "Prepare the bags",
+      "detail": "Buffalo leaf tripe is cut into pieces and its layers separated to form small bags."
+    },
+    {
+      "step": "Stuff",
+      "detail": "Diced bone marrow and spices are packed into each bag."
+    },
+    {
+      "step": "Tie",
+      "detail": "The opening is gathered and tied with thread."
+    },
+    {
+      "step": "Boil and fry",
+      "detail": "The bags are boiled and then fried."
+    }
+  ],
+  "symbolism": [
+    "Honour shown to a son-in-law"
+  ],
+  "events": [],
+  "facts": [
+    "The name is usually explained as \"tripe bag\" or \"marrow pocket\".",
+    "It is eaten whole, holding the tied end between finger and thumb."
+  ],
+  "audiences": {
+    "child": "Sapu mhicha is a tiny meat bag filled with soft marrow, tied with a thread and fried. It is a special treat for honoured guests.",
+    "tourist": "Available at long-running Newar eateries in Patan such as Honacha and Kwacha. It is rich and unusual, best tried as a shared plate.",
+    "advanced": "Sources gloss \"sapu\" differently: Wikipedia as tripe (\"tripe bag\"), Onlinekhabar as bone marrow (\"marrow pocket\")."
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "takha",
+      "relation": "related buffalo dish"
+    },
+    {
+      "id": "swan-puka",
+      "relation": "served at the same stage of a feast"
+    },
+    {
+      "id": "newari-bhoj",
+      "relation": "served at"
+    },
+    {
+      "id": "patan-durbar-square",
+      "relation": "served in eateries near"
+    }
+  ],
+  "sources": [
+    "src-food-028",
+    "src-food-008",
+    "src-food-021",
+    "src-food-020",
+    "src-food-001",
+    "src-food-019"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "not-started",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#D9C7A3",
+      "#8A5A2B",
+      "#F5EBD0",
+      "#4A2E1A"
+    ],
+    "features": [
+      "small pale tripe pouches",
+      "tied at the top with thread",
+      "fried golden-brown",
+      "soft marrow filling"
+    ],
+    "caption": "Sapu mhicha, marrow-stuffed tripe bags (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is inside sapu mhicha?",
+      "options": [
+        "Bone marrow",
+        "Rice",
+        "Sweet molasses"
+      ],
+      "answer": 0,
+      "explain": "The tripe bags are stuffed with bone marrow."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

@@ -1,0 +1,233 @@
+{
+  "generated": "2026-12-21",
+  "sources": [
+    {
+      "id": "wikimedia-commons",
+      "name": "Wikimedia Commons",
+      "access": "MediaWiki API (imageinfo, extmetadata), standard thumbnail sizes, sequential with back-off",
+      "terms": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "images": 401
+    },
+    {
+      "id": "aic",
+      "name": "Art Institute of Chicago",
+      "access": "Public API api.artic.edu + IIIF; only is_public_domain works",
+      "terms": "https://www.artic.edu/open-access/open-access-images",
+      "images": 9
+    },
+    {
+      "id": "cma",
+      "name": "Cleveland Museum of Art",
+      "access": "Open Access API (cc0=1)",
+      "terms": "https://www.clevelandart.org/open-access",
+      "images": 2
+    },
+    {
+      "id": "internet-archive",
+      "name": "Internet Archive (radio aporee ::: maps collection)",
+      "access": "advancedsearch + metadata API; direct download of the original file",
+      "terms": "https://archive.org/about/terms.php",
+      "audio": 1
+    },
+    {
+      "id": "project",
+      "name": "Project-generated",
+      "access": "local generators (TTS models, tools/ambient.py, scripts/lib/illustrate.mjs, tools/film.py)",
+      "narration": 855,
+      "beds": 4,
+      "illustrations": 574,
+      "films": 86
+    }
+  ],
+  "layout": {
+    "assets/authentic/*": "public/media/photos/<topic>/ (licensed photographs, artwork reproductions, museum objects — processed derivatives; original URL per asset in IMAGE_MANIFEST) and public/media/recordings/ (field recordings; untouched originals in production/audio-src/recordings/)",
+    "assets/generated/*": "public/media/narration/<lang>/ (synthetic speech + timing/VTT), public/media/beds/ (synthetic ambience), public/media/illustrations/ (programmatic reconstructions)",
+    "assets/processed/*": "public/media/films/<lang>/ (story films + VTT), *-depth.png (depth maps), *.webp (WebP derivatives)"
+  },
+  "searches": [
+    {
+      "source": "Wikimedia Commons (MediaWiki API)",
+      "media": "video, audio",
+      "queries": [
+        "Newar / Patan / Lalitpur music, instrument, festival and soundscape terms (search and category listing; exact query log not retained)"
+      ],
+      "result": "No openly licensed Newar video or music recordings found; searches repeatedly rate-limited (429 / cirrussearch-too-busy) and re-run sequentially."
+    },
+    {
+      "source": "Lingua Libre (via Commons)",
+      "media": "pronunciation audio",
+      "queries": [
+        "Lingua Libre pronunciation categories for Nepali (nep) and Nepal Bhasa (new)"
+      ],
+      "result": "Nepali (nep) recordings exist; no Nepal Bhasa (new) category. Nepali pronunciations are not used as Nepal Bhasa."
+    },
+    {
+      "source": "Openverse API (anonymous)",
+      "media": "audio",
+      "queries": [
+        "Patan",
+        "Lalitpur",
+        "Kathmandu temple",
+        "Newar"
+      ],
+      "result": "CC BY / CC0 Freesound field recordings from Patan found (see blockedOnCredentials); anonymous quota then exhausted (~24 h throttle)."
+    },
+    {
+      "source": "Internet Archive advanced search",
+      "media": "audio, video",
+      "queries": [
+        "newar",
+        "patan nepal",
+        "bisket",
+        "machhindranath",
+        "dhime OR dhimay",
+        "kathmandu festival",
+        "nepal bhasa",
+        "newari",
+        "aporee AND kathmandu|patan|bhaktapur|lalitpur",
+        "nepal AND temple|bells|procession|jatra",
+        "nepal movies kathmandu|patan|bhaktapur"
+      ],
+      "result": "1 usable item (radio aporee Patan field recording, bundled); others below."
+    },
+    {
+      "source": "Art Institute of Chicago API",
+      "media": "images",
+      "queries": [
+        "Nepal (10 pages)",
+        "Kathmandu Valley",
+        "Newar"
+      ],
+      "result": "Public-domain Nepal objects with CC0 images; 9 selected."
+    },
+    {
+      "source": "Cleveland Museum of Art open-access API",
+      "media": "images",
+      "queries": [
+        "Nepal",
+        "Kathmandu Valley"
+      ],
+      "result": "CC0 Nepal objects; 2 selected."
+    },
+    {
+      "source": "Metropolitan Museum collection API",
+      "media": "images",
+      "queries": [
+        "Nepal"
+      ],
+      "result": "Search endpoint returned HTTP 410 Gone; not used."
+    }
+  ],
+  "researchOnly": [
+    {
+      "title": "Lahana (Ujyaalo 90 Network radio programme in Nepal Bhasa), many episodes incl. “06 Pachali Jatra”, “19 Siddhi Gopal Dongol Sikali Jatra”, “21 Balambu”",
+      "url": "https://archive.org/details/Lahana20700607",
+      "medium": "audio (radio)",
+      "reason": "Marked Public Domain Mark by an individual uploader, but these are 2013–2017 broadcasts whose copyright belongs to the producer/station; the PD Mark cannot be relied on. Valuable Nepal Bhasa speech and festival content: request permission from Ujyaalo 90 Network."
+    },
+    {
+      "title": "Saathi Sanga Manka Kura — Newari episodes (Ep 2–11)",
+      "url": "https://archive.org/details/SaathiSangaMankaKuraNewariEp3",
+      "medium": "audio (radio)",
+      "licence": "CC BY 4.0 (uploaded by donotreply@ssmk.org)",
+      "reason": "Licence compatible and apparently official, but the content is a youth advice programme, not cultural heritage; usable only as native Nepal Bhasa speech reference. Not bundled; a native speaker should review before any excerpt is used."
+    },
+    {
+      "title": "Chi Nasi, A Newar Folk Song",
+      "url": "https://archive.org/details/chi_nasi_song",
+      "medium": "audio (music)",
+      "licence": "CC BY-NC-ND 4.0",
+      "reason": "Non-commercial / no-derivatives: incompatible with kiosk distribution; would need the rights holder's permission."
+    },
+    {
+      "title": "The story of Tula Rani, a mythical queen from Bhaktapur",
+      "url": "https://archive.org/details/tula-ranee_202311",
+      "medium": "audio (narrated story)",
+      "licence": "CC BY-NC-ND 4.0",
+      "reason": "Non-commercial / no-derivatives; Bhaktapur, not Patan."
+    },
+    {
+      "title": "Documentation of Nepali Cuisine (Vol. II–III), NCAA",
+      "url": "https://archive.org/details/dni.ncaa.CVI-SUR_R_4897-UM",
+      "medium": "video",
+      "licence": "CC BY-NC 4.0",
+      "reason": "Non-commercial; possible Newar food footage — request permission from the producer."
+    },
+    {
+      "title": "Coverage of Buddha Neelkanta Temple and Swayambhunath Temple",
+      "url": "https://archive.org/details/dni.ncaa.CVI-BETA_494-BC",
+      "medium": "video",
+      "licence": "CC BY-NC 4.0",
+      "reason": "Non-commercial."
+    },
+    {
+      "title": "GaiJatra Special (radio comedy/songs)",
+      "url": "https://archive.org/details/SahadevGaiJatraSpecial",
+      "medium": "audio (radio)",
+      "licence": "CC BY 2.5 (asserted by uploader)",
+      "reason": "Gai Jatra satire programme of unverified authorship and language; rights in the songs and broadcast are not established."
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Vajrayogini Temple in Kathmandu (Michal Ico, 2018)",
+      "url": "https://archive.org/details/VajrayoginiTempleNew",
+      "medium": "video",
+      "licence": "Public Domain Mark",
+      "reason": "Reviewed frame-by-frame: a presenter vlog at Bijeshwori (Kathmandu), mostly selfie shots of an identifiable foreign presenter; little usable footage and not a Patan site. File deleted after review."
+    },
+    {
+      "title": "Pashupatinath, Kathmandu — women's chant (radio aporee)",
+      "url": "https://archive.org/details/aporee_30483_35077",
+      "medium": "audio",
+      "licence": "Public Domain Mark",
+      "reason": "Devotional chanting at a Hindu pilgrimage site, not Newar-specific; sacred content would be out of its cultural context in the kiosk."
+    },
+    {
+      "title": "Boudha — metal-workers beating rhythmically (radio aporee)",
+      "url": "https://archive.org/details/aporee_22435_26027",
+      "medium": "audio",
+      "licence": "Public Domain Mark",
+      "reason": "Recorded at Boudha; the workshop cannot be identified as Newar metalwork, so labelling it as Patan repoussé would be a substitution."
+    },
+    {
+      "title": "Samuel Corwin — Selected Field Recordings from India and Nepal (FMA mirror)",
+      "url": "https://archive.org/details/vaibhav-archive-music-samuel-corwin",
+      "medium": "audio",
+      "licence": "CC BY 4.0",
+      "reason": "Nepal tracks are from Pokhara, Muktinath, Braga, Timang and Ghorepani — not Newar or Kathmandu Valley; using them would substitute unrelated music for Newar tradition."
+    }
+  ],
+  "blockedOnCredentials": [
+    {
+      "title": "AMB-Walla, Footsteps — Patan Durbar Square, Nepal (03 Aug 2023), by sangampanta",
+      "platform": "Freesound (found via Openverse)",
+      "licence": "CC BY 4.0",
+      "blocker": "Freesound original downloads require a logged-in account or API key (OAuth2). Openverse's anonymous quota is exhausted; an Openverse API key needs an email registration."
+    },
+    {
+      "title": "AMB-Singing, Traffic, Horn, People — Machhendranath Temple, Lalitpur, by sangampanta",
+      "platform": "Freesound (via Openverse)",
+      "licence": "CC BY 4.0",
+      "blocker": "As above. Singing at a temple: check the content before use in its own context only."
+    },
+    {
+      "title": "AMB-Street, Car, Bike, Horn, People, Metal Workshop — Lalitpur, by sangampanta",
+      "platform": "Freesound (via Openverse)",
+      "licence": "CC BY 4.0",
+      "blocker": "As above. Candidate for the repoussé / metal-craft topics if the workshop is identifiable as Newar."
+    },
+    {
+      "title": "AMB-Early Morning, People, Movement, Bells — Indrayani Pith, by sangampanta",
+      "platform": "Freesound (via Openverse)",
+      "licence": "CC BY 4.0",
+      "blocker": "As above. Kathmandu (Indrayani), not Patan."
+    },
+    {
+      "title": "Durbar.wav by __O; bell_rings.mp3; temple pigeons; Pigeon Temple.wav",
+      "platform": "Freesound (via Openverse)",
+      "licence": "CC0",
+      "blocker": "As above; locations must be confirmed before use."
+    }
+  ]
+}

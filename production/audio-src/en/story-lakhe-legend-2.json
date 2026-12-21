@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-legend-2",
+ "hash": "cbce938379dc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7843,
+ "text": "In Majipa, a Lakhe fell in love with a local girl. He took human form and visited her in secret.",
+ "seconds": 7.55,
+ "charsPerSec": 12.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

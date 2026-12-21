@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "1fc4c1d216f1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "voice": "bf_emma",
+  "speed": 0.92
+ },
+ "seed": 7935,
+ "text": "On the fifth day of the bright half of Shrawan, the head of each household pastes the picture above the main door and offers milk and grass to the snake gods.",
+ "seconds": 9.5,
+ "charsPerSec": 16.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

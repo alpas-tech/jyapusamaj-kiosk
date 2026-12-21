@@ -1,0 +1,18 @@
+{
+ "id": "topic-prachalit-script",
+ "hash": "7e5d4469171e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7622,
+ "text": "Prachalit script. Prachalit, \"the popular script\", also called Nepal Lipi, was the everyday script of Newar manuscripts and inscriptions from the 10th century. Replaced by Devanagari after Rana-era bans, it gained its own Unicode block, \"Newa\", in 2016. Most surviving Newar manuscripts and many inscriptions in Patan are written in Prachalit, so reading it is key to Newar history.",
+ "seconds": 25.325,
+ "charsPerSec": 15.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

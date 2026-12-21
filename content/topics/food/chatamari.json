@@ -1,0 +1,136 @@
+{
+  "id": "chatamari",
+  "category": "food",
+  "subcategory": "rice crepe",
+  "title": {
+    "en": "Chatamari",
+    "ne": "चतांमरि",
+    "new": "चतांमरि"
+  },
+  "altNames": [
+    "Chataamari",
+    "Chatanmari",
+    "Newa pizza",
+    "Rice crepe"
+  ],
+  "nepalBhasa": [],
+  "summary": "Chatamari is a thin crepe of rice-flour batter, cooked on a flat pan and often topped with minced meat or egg. Nicknamed the \"Newa pizza\", it is eaten at festivals and special occasions in the Kathmandu Valley.",
+  "description": "Chatamari is made from a rice-flour paste spread thinly on a hot pan and cooked as a flat bread. It may be eaten plain or topped with minced meat (keema), egg, onion and spices, and the crust can be soft or crisp. It is frequently called the \"Newa pizza\" or \"Nepali pizza\", though it is closer to a savoury crepe. An ethnobotanical study of Newar ritual foods records chatamari among the foods of Dewali (the lineage-deity worship) and Sithi Nakha. Today it is also a popular snack in restaurants, eaten by people inside and outside the Newar community, and it may appear on a samay baji platter.",
+  "history": null,
+  "culturalSignificance": "Chatamari is one of the best-known Newar dishes and is generally eaten during festivals and other special occasions.",
+  "religiousSignificance": null,
+  "socialSignificance": "Used at Dewali, when lineage members gather to worship their lineage deity, and at Sithi Nakha (Joshi 2022).",
+  "traditions": [
+    "Prepared for Dewali (lineage deity worship)",
+    "Prepared for Sithi Nakha",
+    "Sometimes included in samay baji"
+  ],
+  "geography": [
+    "Kathmandu Valley"
+  ],
+  "period": null,
+  "communities": [
+    "Newar"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Topped with minced buffalo meat, egg or both",
+    "Sold as a snack in Newar eateries"
+  ],
+  "process": [
+    {
+      "step": "Make the batter",
+      "detail": "Rice flour is mixed with water into a smooth paste."
+    },
+    {
+      "step": "Spread thinly",
+      "detail": "The batter is poured onto a hot flat pan and spread into a thin round."
+    },
+    {
+      "step": "Add toppings",
+      "detail": "Minced meat, egg, onion or spices may be spread over the top."
+    },
+    {
+      "step": "Cook covered",
+      "detail": "The crepe is cooked until set; the toppings cook on top of the rice base."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "sithi-nakha"
+  ],
+  "facts": [
+    "Chatamari is nicknamed the \"Newa pizza\".",
+    "It is made from rice flour.",
+    "It is recorded as a food of Dewali and Sithi Nakha."
+  ],
+  "audiences": {
+    "child": "Chatamari is a thin, round pancake made from rice flour, often with minced meat or egg on top. Some people call it Newa pizza!",
+    "tourist": "Widely sold in Newar restaurants in Patan, Kathmandu and Bhaktapur. Ask for plain, egg or keema (minced meat) chatamari.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "samay-baji",
+      "relation": "may be served on"
+    },
+    {
+      "id": "sithi-nakha",
+      "relation": "prepared for"
+    },
+    {
+      "id": "bara-wo",
+      "relation": "served alongside"
+    },
+    {
+      "id": "kachila",
+      "relation": "can be topped with"
+    }
+  ],
+  "sources": [
+    "src-food-022",
+    "src-food-008",
+    "src-food-017",
+    "src-food-024",
+    "src-food-001"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "title-only"
+  },
+  "visual": {
+    "template": "food-item",
+    "palette": [
+      "#F3E6C4",
+      "#D9B36C",
+      "#7A3B1E",
+      "#F2C94C"
+    ],
+    "features": [
+      "thin round rice-flour crepe",
+      "minced meat topping",
+      "egg spread across the top",
+      "lightly browned edge"
+    ],
+    "caption": "Chatamari, the rice-flour crepe (artistic reconstruction)"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "What is chatamari mainly made from?",
+      "options": [
+        "Wheat flour",
+        "Rice flour",
+        "Lentils"
+      ],
+      "answer": 1,
+      "explain": "Chatamari is a crepe of rice-flour paste."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

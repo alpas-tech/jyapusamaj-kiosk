@@ -1,0 +1,131 @@
+{
+  "id": "bansuri",
+  "category": "instruments",
+  "subcategory": "aerophone (flute)",
+  "title": {
+    "en": "Bansuri (bamboo flute)",
+    "ne": "बाँसुरी",
+    "new": null
+  },
+  "altNames": [
+    "Basuri",
+    "Bāṃsurī",
+    "Bā̃surī"
+  ],
+  "nepalBhasa": [
+    {
+      "term": null,
+      "romanized": "bāṃsurī khalaḥ",
+      "meaning": "Flute ensemble"
+    }
+  ],
+  "summary": "The bansuri is a side-blown bamboo flute with six holes. In Newar music it carries the melody in dapha singing and has its own flute ensembles, and it is one of the few instruments played during the monsoon rest.",
+  "description": "The bansuri is a side-blown flute made of bamboo with six finger-holes. In Newar music it provides melody in a percussion-dominated tradition: the dapha devotional ensemble uses flutes called basuri together with vocal harmonies. There are also dedicated flute groups (bansuri khala), accompanied by drums such as the pashchima or dholak, though they are not counted as dapha groups. During the roughly seven weeks between Sithi Nakha and Gathamuga, when most instruments are put away, the flute and dholak are the only instruments said to be played. Gunla groups that had adopted brass band instruments are now reviving the bansuri. Since the 1990s women have also joined as flute players, for example in Kirtipur's Tahnani dapha group.",
+  "history": null,
+  "culturalSignificance": "The main melodic voice in Newar devotional ensembles.",
+  "religiousSignificance": "Accompanies devotional dapha hymns and Gunla Buddhist music.",
+  "socialSignificance": "Old ideas of ritual impurity linked to saliva in flute groups are reported to have faded.",
+  "traditions": [
+    "Dapha bhajan melody",
+    "Bansuri khala flute groups",
+    "Gunla processions"
+  ],
+  "geography": [
+    "Kathmandu Valley",
+    "Kirtipur",
+    "Bhaktapur"
+  ],
+  "period": "Living tradition",
+  "communities": [
+    "Newar people"
+  ],
+  "regionalVariations": [],
+  "practices": [
+    "Side-blown",
+    "Played even during the monsoon rest from instruments"
+  ],
+  "process": [
+    {
+      "step": "Form",
+      "detail": "A bamboo tube with six finger-holes, blown from the side."
+    }
+  ],
+  "symbolism": [],
+  "events": [
+    "Gunla",
+    "Dapha sessions"
+  ],
+  "facts": [
+    "The bansuri is a six-holed, side-blown bamboo flute.",
+    "Flute and dholak are said to be the only instruments played between Sithi Nakha and Gathamuga."
+  ],
+  "audiences": {
+    "child": "The bansuri is a flute made from bamboo. You hold it sideways and cover six holes with your fingers to play a tune.",
+    "tourist": "Hear the bansuri in dapha singing groups and Gunla processions; flute groups are among the few that play in the rainy season.",
+    "advanced": null
+  },
+  "timeline": [],
+  "related": [
+    {
+      "id": "dapha-bhajan",
+      "relation": "carries the melody in"
+    },
+    {
+      "id": "gunla-bajan",
+      "relation": "revived in"
+    },
+    {
+      "id": "pashchima",
+      "relation": "accompanied by"
+    },
+    {
+      "id": "monsoon-music-rest",
+      "relation": "still played during"
+    }
+  ],
+  "sources": [
+    "src-music-024",
+    "src-music-016",
+    "src-music-018",
+    "src-music-014",
+    "src-music-009",
+    "src-music-025",
+    "src-music-002"
+  ],
+  "confidence": "medium",
+  "verification": "corroborated",
+  "translationStatus": {
+    "ne": "title-only",
+    "new": "not-started"
+  },
+  "visual": {
+    "template": "wind-instrument",
+    "palette": [
+      "#c8a165",
+      "#6b4423",
+      "#efe1c3"
+    ],
+    "features": [
+      "Bamboo tube",
+      "Six finger-holes",
+      "Blown from the side"
+    ],
+    "caption": "Bansuri flute: artistic reconstruction based on documented descriptions"
+  },
+  "story": null,
+  "quiz": [
+    {
+      "q": "How many finger-holes does the bansuri have?",
+      "options": [
+        "Four",
+        "Six",
+        "Ten"
+      ],
+      "answer": 1,
+      "explain": "The bansuri is a six-holed, side-blown bamboo flute."
+    }
+  ],
+  "status": "published",
+  "statusReason": null,
+  "version": 1
+}

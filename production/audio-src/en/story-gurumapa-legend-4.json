@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-4",
+ "hash": "a3a4bf8f8755",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "voice": "bm_george",
+  "speed": 0.9
+ },
+ "seed": 7563,
+ "text": "Gurumapa lived in the attic at Itum Bahal, and children began to disappear. The worried neighbours had to find a solution.",
+ "seconds": 9.55,
+ "charsPerSec": 12.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

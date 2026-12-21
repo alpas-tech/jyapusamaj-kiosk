@@ -1,0 +1,18 @@
+{
+ "id": "topic-krishna-mandir",
+ "hash": "b4c4b20cb6bd",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7286,
+ "text": "Krishna Mandir, Patan. A three-storey stone temple in the shikhara style on Patan Durbar Square, built by King Siddhi Narasimha Malla and completed in 1637. It is topped by 21 golden pinnacles, and stone friezes on its upper floors show scenes from the Mahabharata and Ramayana. It is a masterpiece of Newar stone carving and an early stone shikhara in the Kathmandu Valley. A miniature stone temple above the Tusha Hiti in Sundari Chowk is thought to have been its architectural model.",
+ "seconds": 33.1,
+ "charsPerSec": 14.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}

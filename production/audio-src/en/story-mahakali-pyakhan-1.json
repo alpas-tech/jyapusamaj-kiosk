@@ -1,0 +1,18 @@
+{
+ "id": "story-mahakali-pyakhan-1",
+ "hash": "0bd582132977",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "voice": "am_michael",
+  "speed": 0.95
+ },
+ "seed": 7278,
+ "text": "Legend says a Malla king dreamed that the goddess asked him to show the people her battle with the demons, so that peace would return to the land.",
+ "seconds": 9.925,
+ "charsPerSec": 14.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "generated": "2026-12-20"
+}
