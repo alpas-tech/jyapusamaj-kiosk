@@ -18,7 +18,7 @@ Generated 2026-12-21.
 | Every narration clip within the speaking-rate bounds for its language (no dropped or rushed words) | FAIL |
 | Every rendered film has a WebVTT subtitle track | pass |
 | Schema-valid repository | pass |
-| Production build + offline service worker + browser smoke test | FAIL |
+| Production build + offline service worker + browser smoke test | pass |
 | No sample/placeholder data (all entities sourced) | pass |
 | Sensitive/sacred items held back from publication | pass |
 
@@ -39,7 +39,7 @@ Generated 2026-12-21.
 
 ## Smoke test
 
-Not passed or not run. 
+Passed: 323 routes visited in headless Chrome, 86 stories started, 0 console errors.
 
 ## Human acceptance requirements (not automatable; none claimed)
 

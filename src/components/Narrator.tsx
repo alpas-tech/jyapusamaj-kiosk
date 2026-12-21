@@ -80,11 +80,25 @@ export function Narrator({ who, getTime, visemes, speaking, label }:
 
   const elder = L.age === 'elder', child = L.age === 'child', f = L.sex === 'f';
   const faceRy = child ? 40 : 44, faceRx = child ? 35 : f ? 34 : 36;
+  // A skull with temples, cheekbones and a jaw rather than an ellipse; light falls from the upper left.
+  const l = 100 - faceRx, rr = 100 + faceRx, jaw = f || child ? 11 : 15, chin = 124 + faceRy;
+  const face = `M${l} 110 C${l - 1} ${76 - (child ? -4 : 0)} ${rr + 1} ${76 - (child ? -4 : 0)} ${rr} 110 C${rr + .5} 128 ${rr - 2} 142 ${rr - 8} 152 C${rr - 13} 160 ${100 + jaw + 3} ${chin - 1} ${100 + jaw - 4} ${chin + .5} Q100 ${chin + 3.5} ${100 - jaw + 4} ${chin + .5} C${100 - jaw - 3} ${chin - 1} ${l + 13} 160 ${l + 8} 152 C${l + 2} 142 ${l - .5} 128 ${l} 110Z`;
+  const G = (n: string) => `url(#${n}-${who})`;
   return (
-    <svg ref={root} className="narrator" viewBox="14 66 172 172" role="img" aria-label={label ?? `${t('narratedBy')} ${t('char_' + who)}`}>
+    <svg ref={root} className="narrator" viewBox="7 48 186 186" role="img" aria-label={label ?? `${t('narratedBy')} ${t('char_' + who)}`}>
       <defs>
         <radialGradient id={`sk-${who}`} cx=".42" cy=".38" r=".75"><stop offset="0" stopColor={L.skin} /><stop offset=".75" stopColor={L.skin} /><stop offset="1" stopColor={L.skinShade} /></radialGradient>
         <linearGradient id={`tp-${who}`} x1="0" x2="1"><stop offset="0" stopColor={L.top} /><stop offset="1" stopColor={L.topShade} /></linearGradient>
+        <radialGradient id={`oc-${who}`}><stop offset="0" stopColor="#2b130a" stopOpacity=".42" /><stop offset=".55" stopColor="#2b130a" stopOpacity=".16" /><stop offset="1" stopColor="#2b130a" stopOpacity="0" /></radialGradient>
+        <radialGradient id={`hi-${who}`}><stop offset="0" stopColor="#ffe3c2" stopOpacity=".5" /><stop offset="1" stopColor="#ffe3c2" stopOpacity="0" /></radialGradient>
+        <radialGradient id={`bl-${who}`}><stop offset="0" stopColor="#b8452f" stopOpacity=".3" /><stop offset="1" stopColor="#b8452f" stopOpacity="0" /></radialGradient>
+        <linearGradient id={`sd-${who}`} x1="0" y1=".2" x2="1" y2=".55"><stop offset=".45" stopColor="#2b130a" stopOpacity="0" /><stop offset="1" stopColor="#2b130a" stopOpacity=".5" /></linearGradient>
+        <linearGradient id={`nk-${who}`} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1e0c05" stopOpacity=".62" /><stop offset="1" stopColor="#1e0c05" stopOpacity="0" /></linearGradient>
+        <linearGradient id={`hr-${who}`} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".26" /><stop offset=".5" stopColor="#fff" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity=".4" /></linearGradient>
+        <linearGradient id={`cs-${who}`} x1="0" y1="0" x2="1" y2=".5"><stop offset="0" stopColor="#fff" stopOpacity=".14" /><stop offset=".45" stopColor="#000" stopOpacity="0" /><stop offset="1" stopColor="#000" stopOpacity=".45" /></linearGradient>
+        <radialGradient id={`ir-${who}`}><stop offset=".3" stopColor="#120905" /><stop offset=".55" stopColor="#4a2c1a" /><stop offset=".85" stopColor="#2a160c" /><stop offset="1" stopColor="#120905" /></radialGradient>
+        <pattern id={`wv-${who}`} width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0H3M0 0V3" stroke="#000" strokeOpacity=".13" strokeWidth=".7" /><path d="M0 1.5H3" stroke="#fff" strokeOpacity=".06" strokeWidth=".6" /></pattern>
+        <clipPath id={`fc-${who}`}><path d={face} /></clipPath>
         <clipPath id={`cl-${who}`}><circle cx="100" cy="130" r="128" /></clipPath>
       </defs>
       <g clipPath={`url(#cl-${who})`}>
@@ -99,9 +113,12 @@ export function Narrator({ who, getTime, visemes, speaking, label }:
           {L.strap && <path d="M58 206 L150 262" stroke={L.strap} strokeWidth="9" strokeLinecap="round" />}
           {L.accent && <path d="M60 248 L140 248" stroke={L.accent} strokeWidth="5" opacity=".7" />}
           {L.necklace && <path d="M84 200 Q100 222 116 200" fill="none" stroke={L.necklace} strokeWidth="3.5" strokeDasharray="3 2.2" />}
+          <path d={`M${child ? 38 : 22} 262 C${child ? 42 : 26} 222 ${child ? 60 : 50} 204 82 198 L118 198 C${child ? 140 : 150} 204 ${child ? 158 : 174} 222 ${child ? 162 : 178} 262Z`} fill={G('wv')} />
+          <path d={`M${child ? 38 : 22} 262 C${child ? 42 : 26} 222 ${child ? 60 : 50} 204 82 198 L118 198 C${child ? 140 : 150} 204 ${child ? 158 : 174} 222 ${child ? 162 : 178} 262Z`} fill={G('cs')} />
+          <g fill="none" strokeLinecap="round"><g stroke="#000" strokeOpacity=".2" strokeWidth="2.4"><path d="M54 214 C50 230 54 244 48 262" /><path d="M66 208 C70 226 62 240 68 262" /><path d="M146 212 C142 230 150 244 146 262" /><path d="M132 206 C130 222 138 236 134 262" /></g><g stroke="#fff" strokeOpacity=".12" strokeWidth="1.4"><path d="M51.5 214 C47 230 51 244 45 262" /><path d="M63.5 208 C67 226 59 240 65 262" /><path d="M129.5 206 C127 222 135 236 131 262" /></g></g>
         </g></g>
         {/* neck */}
-        <path d="M87 162 L87 186 Q100 194 113 186 L113 162Z" fill={L.skinShade} />
+        <path d="M87 162 L87 186 Q100 194 113 186 L113 162Z" fill={L.skinShade} /><path d="M84 160 L84 188 Q100 196 116 188 L116 160Z" fill={G('nk')} /><path d="M92 176 Q94 186 98 190 M108 176 Q106 186 102 190" stroke="#2b130a" strokeOpacity=".28" strokeWidth="1.3" fill="none" />
         <g className="n-head">
           {/* back hair */}
           {f && <ellipse cx="100" cy="112" rx={faceRx + 6} ry={faceRy + 4} fill={L.hair} />}
@@ -112,13 +129,24 @@ export function Narrator({ who, getTime, visemes, speaking, label }:
           <ellipse cx={100 - faceRx + 1} cy="126" rx="6" ry="10" fill={L.skinShade} /><ellipse cx={100 + faceRx - 1} cy="126" rx="6" ry="10" fill={L.skinShade} />
           {f && <><circle cx={100 - faceRx + 1} cy="138" r="2.4" fill="#d4a536" /><circle cx={100 + faceRx - 1} cy="138" r="2.4" fill="#d4a536" /></>}
           {/* face */}
-          <ellipse cx="100" cy="124" rx={faceRx} ry={faceRy} fill={`url(#sk-${who})`} />
+          <path d={face} fill={G('sk')} />
+          <g clipPath={G('fc')}>
+            <path d={face} fill={G('sd')} />
+            <ellipse cx="88" cy="96" rx="22" ry="14" fill={G('hi')} /><ellipse cx="80" cy="132" rx="11" ry="9" fill={G('hi')} opacity=".8" />
+            <ellipse cx="79" cy="136" rx="12" ry="9" fill={G('bl')} /><ellipse cx="121" cy="136" rx="12" ry="9" fill={G('bl')} />
+            <ellipse cx="85" cy="113" rx="13" ry="9.5" fill={G('oc')} opacity={elder ? 1 : .75} /><ellipse cx="115" cy="113" rx="13" ry="9.5" fill={G('oc')} opacity={elder ? 1 : .85} />
+            <ellipse cx={l + 7} cy="146" rx="9" ry="17" fill={G('oc')} opacity=".7" /><ellipse cx={rr - 6} cy="144" rx="12" ry="22" fill={G('oc')} />
+            <ellipse cx="100" cy="160.5" rx="9" ry="3.6" fill={G('oc')} opacity=".8" /><ellipse cx="99" cy={chin - 5} rx="8" ry="5" fill={G('hi')} opacity=".55" />
+            {elder && <g stroke="#2b130a" strokeOpacity=".26" strokeWidth="1" fill="none"><path d="M80 95 Q100 91 120 95" /><path d="M83 99.5 Q100 96 117 99.5" /><path d="M72 136 Q76 146 75 154 M128 136 Q124 146 125 154" /></g>}
+            {!f && !child && L.beard !== 'short' && <ellipse cx="100" cy="158" rx="26" ry="15" fill="#20130d" opacity=".12" />}
+          </g>
           {/* front hair / cap */}
           {L.cap ? <g><path d={`M${100 - faceRx - 1} 102 L${100 - faceRx + 3} 70 Q100 60 ${100 + faceRx - 1} 66 L${100 + faceRx + 1} 102 Q100 94 ${100 - faceRx - 1} 102Z`} fill={L.cap} />
               <path d={`M${100 - faceRx + 3} 70 Q100 60 ${100 + faceRx - 1} 66`} stroke="#ffffff22" strokeWidth="1.5" fill="none" />
-              <path d={`M${100 + 8} 64 L${100 + 2} 98`} stroke="#ffffff14" strokeWidth="1.2" /></g>
+              <path d={`M${100 + 8} 64 L${100 + 2} 98`} stroke="#ffffff14" strokeWidth="1.2" /><path d={`M${l - 1} 102 L${l + 3} 70 Q100 60 ${rr - 1} 66 L${rr + 1} 102 Q100 94 ${l - 1} 102Z`} fill={G('wv')} /><path d={`M${l - 1} 102 L${l + 3} 70 Q100 60 ${rr - 1} 66 L${rr + 1} 102 Q100 94 ${l - 1} 102Z`} fill={G('hr')} /><path d={`M${l} 103 Q100 95 ${rr} 103 L${rr} 107 Q100 99 ${l} 107Z`} fill="#1e0c05" opacity=".34" /></g>
             : f ? <path d={`M${100 - faceRx - 1} 118 C${100 - faceRx - 4} 80 ${100 + faceRx + 4} 74 ${100 + faceRx + 1} 118 C${100 + faceRx - 6} 96 ${100 + 4} 88 100 94 C${100 - 8} 88 ${100 - faceRx + 6} 96 ${100 - faceRx - 1} 118Z`} fill={L.hair} />
             : <path d={`M${100 - faceRx - 1} 112 C${100 - faceRx - 2} 78 ${100 + faceRx + 2} 74 ${100 + faceRx + 1} 112 C${100 + faceRx - 4} 94 ${100 - faceRx + 10} 90 ${100 - faceRx - 1} 112Z`} fill={L.hair} />}
+          {!L.cap && (() => { const d = f ? `M${l - 1} 118 C${l - 4} 80 ${rr + 4} 74 ${rr + 1} 118 C${rr - 6} 96 104 88 100 94 C92 88 ${l + 6} 96 ${l - 1} 118Z` : `M${l - 1} 112 C${l - 2} 78 ${rr + 2} 74 ${rr + 1} 112 C${rr - 4} 94 ${l + 10} 90 ${l - 1} 112Z`; return <><path d={d} fill={G('hr')} /><g stroke={elder ? '#6d675f' : '#fff'} strokeOpacity={elder ? .5 : .13} strokeWidth=".9" fill="none">{f ? <><path d="M99 92 C86 86 74 94 68 110" /><path d="M99 89 C84 82 72 90 66.5 106" /><path d="M101 92 C114 86 126 94 132 110" /><path d="M101 89 C116 82 128 90 133.5 106" /></> : <><path d="M72 98 C82 86 104 84 124 90" /><path d="M70 104 C78 90 96 88 116 90" /><path d="M78 90 C92 82 112 82 128 94" /></>}</g></>; })()}
           {L.cap && elder && <><path d={`M${100 - faceRx} 104 l3 8`} stroke={L.hair} strokeWidth="4" /><path d={`M${100 + faceRx} 104 l-3 8`} stroke={L.hair} strokeWidth="4" /></>}
           {L.glasses && <g stroke="#3b2a1f" strokeWidth="1.6" fill="none" opacity=".85"><rect x="76" y="86" width="20" height="9" rx="4" /><rect x="104" y="86" width="20" height="9" rx="4" /><path d="M96 90 h8" /></g>}
           {/* brows */}
@@ -127,16 +155,17 @@ export function Narrator({ who, getTime, visemes, speaking, label }:
           </g>
           {/* eyes */}
           <g>
-            <ellipse cx="85" cy="117" rx="7.5" ry={child ? 5 : 4.4} fill="#f6efe6" /><ellipse cx="115" cy="117" rx="7.5" ry={child ? 5 : 4.4} fill="#f6efe6" />
-            <g className="n-pupils"><circle cx="85" cy="117" r="3.6" fill="#3a2418" /><circle cx="115" cy="117" r="3.6" fill="#3a2418" /><circle cx="86.2" cy="115.8" r="1" fill="#fff" /><circle cx="116.2" cy="115.8" r="1" fill="#fff" /></g>
+            <ellipse cx="85" cy="117" rx="7.5" ry={child ? 5 : 4.4} fill="#e9dfd2" /><ellipse cx="115" cy="117" rx="7.5" ry={child ? 5 : 4.4} fill="#e9dfd2" />
+            <g className="n-pupils"><circle cx="85" cy="117" r="4" fill={G('ir')} /><circle cx="115" cy="117" r="4" fill={G('ir')} /><circle cx="86.2" cy="115.8" r="1" fill="#fff" /><circle cx="116.2" cy="115.8" r="1" fill="#fff" /></g>
             <clipPath id={`eyeL-${who}`}><ellipse cx="85" cy="117" rx="8" ry="5.5" /></clipPath><clipPath id={`eyeR-${who}`}><ellipse cx="115" cy="117" rx="8" ry="5.5" /></clipPath>
             <g clipPath={`url(#eyeL-${who})`}><rect className="n-lid-l" x="76" y="108" width="18" height="10" fill={L.skin} /></g>
             <g clipPath={`url(#eyeR-${who})`}><rect className="n-lid-r" x="106" y="108" width="18" height="10" fill={L.skin} /></g>
-            <path d="M77 114 Q85 110 93 114" stroke="#2a1f1a" strokeWidth="1.4" fill="none" /><path d="M107 114 Q115 110 123 114" stroke="#2a1f1a" strokeWidth="1.4" fill="none" />
+            <path d="M77 115.5 Q84 110.5 93 115.5" stroke="#1d100a" strokeWidth={f ? 2.1 : 1.7} fill="none" strokeLinecap="round" /><path d="M107 115.5 Q116 110.5 123 115.5" stroke="#1d100a" strokeWidth={f ? 2.1 : 1.7} fill="none" strokeLinecap="round" /><path d="M77.5 111.5 Q85 107.5 92.5 111.5 M107.5 111.5 Q115 107.5 122.5 111.5" stroke="#2b130a" strokeOpacity=".45" strokeWidth="1" fill="none" /><path d="M78.5 119.5 Q85 123 91.5 119.5 M108.5 119.5 Q115 123 121.5 119.5" stroke="#2b130a" strokeOpacity=".32" strokeWidth=".9" fill="none" />
             {elder && <g stroke={L.skinShade} strokeWidth="1.1" fill="none" opacity=".9"><path d="M70 117 l-4 -2 M70 120 l-4 1" /><path d="M130 117 l4 -2 M130 120 l4 1" /><path d="M80 124 Q85 126 90 124" /><path d="M110 124 Q115 126 120 124" /><path d="M86 97 Q100 94 114 97" /></g>}
           </g>
           {/* nose */}
-          <path d="M100 118 Q98 132 94 140 Q100 144 106 140" fill="none" stroke={L.skinShade} strokeWidth="1.8" strokeLinecap="round" />
+          <path d="M103 112 C104 122 105.5 130 108.5 137 Q108 142 103 142.5 L99 142 Z" fill="#2b130a" opacity=".2" /><ellipse cx="98.5" cy="136.5" rx="4.2" ry="3.6" fill={G('hi')} /><path d="M98.5 110 Q97.5 124 98 133" stroke="#ffe3c2" strokeOpacity=".3" strokeWidth="2.6" fill="none" strokeLinecap="round" />
+          <path d="M93 139.5 Q92.5 142.5 95.5 142.3 Q100 144.8 104.5 142.3 Q107.5 142.5 107 139.5" fill="none" stroke="#2b130a" strokeOpacity=".5" strokeWidth="1.3" strokeLinecap="round" /><ellipse cx="96.3" cy="141.7" rx="1.7" ry=".9" fill="#2b130a" opacity=".6" /><ellipse cx="103.7" cy="141.7" rx="1.7" ry=".9" fill="#2b130a" opacity=".6" /><path d="M98.6 145 L98.9 148 M101.4 145 L101.1 148" stroke="#2b130a" strokeOpacity=".16" strokeWidth="1" />
           {/* cheeks / smile lines */}
           {!child && <g stroke={L.skinShade} strokeWidth="1.2" fill="none" opacity={elder ? 0.9 : 0.45}><path d="M83 142 Q84 150 86 156" /><path d="M117 142 Q116 150 114 156" /></g>}
           {f && <circle cx="105" cy="139" r="1.3" fill="#d4a536" />}

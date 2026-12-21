@@ -1,0 +1,51 @@
+{
+ "ran": "2026-12-21T08:42:24.972Z",
+ "screens": 156,
+ "ok": true,
+ "heapGrowthPerCycleMB": 0.08,
+ "errors": [],
+ "out": [
+  {
+   "cycle": 1,
+   "heapMB": 8.6,
+   "nodes": 548,
+   "listeners": 203,
+   "media": 1
+  },
+  {
+   "cycle": 2,
+   "heapMB": 8.7,
+   "nodes": 555,
+   "listeners": 203,
+   "media": 1
+  },
+  {
+   "cycle": 3,
+   "heapMB": 8.8,
+   "nodes": 555,
+   "listeners": 203,
+   "media": 1
+  },
+  {
+   "cycle": 4,
+   "heapMB": 8.9,
+   "nodes": 555,
+   "listeners": 203,
+   "media": 1
+  },
+  {
+   "cycle": 5,
+   "heapMB": 8.9,
+   "nodes": 555,
+   "listeners": 203,
+   "media": 1
+  },
+  {
+   "cycle": 6,
+   "heapMB": 9,
+   "nodes": 555,
+   "listeners": 203,
+   "media": 1
+  }
+ ]
+}

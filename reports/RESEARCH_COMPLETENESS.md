@@ -5,7 +5,7 @@ Generated 2026-12-21 by `npm run coverage:report`.
 - Discovered topics: **394**
 - Topics with a structured entity: **318**
 - Published to the kiosk: **190**
-- Publication-ready (integrated + tested): **296**
+- Publication-ready (integrated + tested): **308**
 - Unique sources: **418** · fact checks: **327**
 - Topics without a traceable outcome: **0**
 
@@ -13,12 +13,11 @@ Generated 2026-12-21 by `npm run coverage:report`.
 
 | Outcome | Topics |
 |---|---|
-| PUBLICATION READY | 183 |
+| PUBLICATION READY | 190 |
 | INSUFFICIENT EVIDENCE | 40 |
 | REQUIRES CULTURAL REVIEW | 16 |
 | DISCOVERED (NOT YET RESEARCHED) | 15 |
 | EXCLUDED WITH DOCUMENTED REASON | 11 |
-| INTEGRATED | 7 |
 | MERGED INTO jyapu-community | 6 |
 | MERGED INTO guthi-system | 5 |
 | RESTRICTED CULTURAL INFORMATION | 4 |

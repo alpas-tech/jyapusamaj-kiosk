@@ -1,117 +1,117 @@
 {
- "ran": "2026-12-21T08:34:26.617Z",
+ "ran": "2026-12-21T08:40:31.684Z",
  "passed": 22,
  "total": 22,
  "results": [
   {
    "test": "attract to welcome to home, Nepal Bhasa by default",
    "ok": true,
-   "ms": 4723
+   "ms": 3000
   },
   {
    "test": "the warning can be dismissed",
    "ok": true,
-   "ms": 4996
+   "ms": 5013
   },
   {
    "test": "changing language keeps the topic",
    "ok": true,
-   "ms": 1071
+   "ms": 1208
   },
   {
    "test": "idle session warns, then resets everything",
    "ok": true,
-   "ms": 6786
+   "ms": 7841
   },
   {
    "test": "subtitles follow the narration clock",
    "ok": true,
-   "ms": 1962
-  },
-  {
-   "test": "changing language keeps the place in a story",
-   "ok": true,
-   "ms": 3221
-  },
-  {
-   "test": "the page holds no PIN, no admin screen and no way to unlock",
-   "ok": true,
-   "ms": 447
-  },
-  {
-   "test": "configuration from the native app is applied live",
-   "ok": true,
-   "ms": 750
+   "ms": 1860
   },
   {
    "test": "a broken recording does not hold the session open",
    "ok": true,
-   "ms": 6561
+   "ms": 7195
   },
   {
-   "test": "volume and mute reach the native app",
+   "test": "changing language keeps the place in a story",
    "ok": true,
-   "ms": 910
+   "ms": 3943
   },
   {
    "test": "no reset while a video plays",
    "ok": true,
-   "ms": 11957
+   "ms": 10603
+  },
+  {
+   "test": "the page holds no PIN, no admin screen and no way to unlock",
+   "ok": true,
+   "ms": 925
+  },
+  {
+   "test": "configuration from the native app is applied live",
+   "ok": true,
+   "ms": 1228
+  },
+  {
+   "test": "volume and mute reach the native app",
+   "ok": true,
+   "ms": 1338
   },
   {
    "test": "native pause and resume hold the story",
    "ok": true,
-   "ms": 1650
+   "ms": 1787
   },
   {
    "test": "quiz can be finished",
    "ok": true,
-   "ms": 1207
-  },
-  {
-   "test": "only one voice at a time",
-   "ok": true,
-   "ms": 2676
+   "ms": 1198
   },
   {
    "test": "no reset while narration plays; reset after it stops",
    "ok": true,
-   "ms": 15037
+   "ms": 13947
   },
   {
-   "test": "puzzle can be solved",
+   "test": "only one voice at a time",
    "ok": true,
-   "ms": 3174
+   "ms": 2621
   },
   {
    "test": "search finds a topic with the on-screen keyboard",
    "ok": true,
-   "ms": 1394
-  },
-  {
-   "test": "ordering game can be won",
-   "ok": true,
-   "ms": 2159
+   "ms": 932
   },
   {
    "test": "an unknown address offers a way home",
    "ok": true,
-   "ms": 639
+   "ms": 352
+  },
+  {
+   "test": "ordering game can be won",
+   "ok": true,
+   "ms": 2299
+  },
+  {
+   "test": "puzzle can be solved",
+   "ok": true,
+   "ms": 3474
   },
   {
    "test": "holding the mark for five seconds asks the native app, a short press does not",
    "ok": true,
-   "ms": 8316
+   "ms": 8624
   },
   {
    "test": "works with the network cut after the first load",
    "ok": true,
-   "ms": 5017
+   "ms": 4772
   },
   {
    "test": "memory game can be won",
    "ok": true,
-   "ms": 11904
+   "ms": 12313
   }
  ]
 }

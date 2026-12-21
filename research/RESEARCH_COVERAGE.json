@@ -16,18 +16,17 @@
     "discovered": 394,
     "withEntity": 318,
     "published": 190,
-    "publicationReady": 296,
+    "publicationReady": 308,
     "tracedWithOutcome": 394,
     "untraced": 0,
     "byOutcome": {
-      "PUBLICATION READY": 183,
+      "PUBLICATION READY": 190,
       "INSUFFICIENT EVIDENCE": 40,
       "RESTRICTED CULTURAL INFORMATION": 4,
       "MERGED INTO newari-bhoj": 2,
       "DISCOVERED (NOT YET RESEARCHED)": 15,
       "MERGED INTO kirtipur": 2,
       "MERGED INTO gunla": 3,
-      "INTEGRATED": 7,
       "MERGED INTO bahra-chuyegu": 1,
       "MERGED INTO rato-machhindranath-jatra": 3,
       "MERGED INTO bhairav-worship": 2,
@@ -246,11 +245,9 @@
       "topic": "Bagh Bhairab temple, Kirtipur",
       "category": "heritage-sites",
       "entityId": "kirtipur",
-      "stage": "INTEGRATED",
+      "stage": "PUBLICATION READY",
       "outcome": "MERGED INTO kirtipur",
-      "flags": [
-        "missing: TESTED"
-      ],
+      "flags": [],
       "reason": "Covered within kirtipur"
     },
     {
@@ -281,11 +278,9 @@
       "topic": "Bahra Chuyegu",
       "category": "rituals",
       "entityId": "bahra-chuyegu",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
-      "flags": [
-        "missing: TESTED"
-      ],
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
       "reason": null
     },
     {
@@ -293,11 +288,9 @@
       "topic": "Bahra khayak spirit doll",
       "category": "rituals",
       "entityId": "bahra-chuyegu",
-      "stage": "INTEGRATED",
+      "stage": "PUBLICATION READY",
       "outcome": "MERGED INTO bahra-chuyegu",
-      "flags": [
-        "missing: TESTED"
-      ],
+      "flags": [],
       "reason": "Element of Bahra."
     },
     {
@@ -348,11 +341,9 @@
       "topic": "Battle of Kirtipur (1757–1767)",
       "category": "heritage-sites",
       "entityId": "kirtipur",
-      "stage": "INTEGRATED",
+      "stage": "PUBLICATION READY",
       "outcome": "MERGED INTO kirtipur",
-      "flags": [
-        "missing: TESTED"
-      ],
+      "flags": [],
       "reason": "Covered in the kirtipur entity history, timeline and story"
     },
     {
@@ -1077,11 +1068,10 @@
       "topic": "Gathamuga Charhe / Ghantakarna",
       "category": "festivals",
       "entityId": "gathamuga-charhe",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
       "flags": [
         "missing: LOCALIZED",
-        "missing: TESTED",
         "requires translation review"
       ],
       "reason": null
@@ -1859,11 +1849,10 @@
       "topic": "Kalli anklets / tutibaggi",
       "category": "clothing",
       "entityId": "kalli-anklets",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
       "flags": [
         "missing: LOCALIZED",
-        "missing: TESTED",
         "requires translation review"
       ],
       "reason": null
@@ -1993,11 +1982,10 @@
       "topic": "Khin / Dapha khin / Lala khin",
       "category": "instruments",
       "entityId": "khin",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
       "flags": [
         "missing: LOCALIZED",
-        "missing: TESTED",
         "requires translation review"
       ],
       "reason": null
@@ -2091,11 +2079,9 @@
       "topic": "Kirtipur",
       "category": "heritage-sites",
       "entityId": "kirtipur",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
-      "flags": [
-        "missing: TESTED"
-      ],
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
       "reason": "Placed under heritage-sites as a historic town; Jyapu land change covered"
     },
     {
@@ -3364,11 +3350,10 @@
       "topic": "Pasta khin",
       "category": "instruments",
       "entityId": "khin",
-      "stage": "INTEGRATED",
+      "stage": "PUBLICATION READY",
       "outcome": "MERGED INTO khin",
       "flags": [
         "missing: LOCALIZED",
-        "missing: TESTED",
         "requires translation review"
       ],
       "reason": null
@@ -4115,11 +4100,10 @@
       "topic": "Sundari Chowk and Tusha Hiti",
       "category": "heritage-sites",
       "entityId": "sundari-chowk",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
       "flags": [
         "missing: LOCALIZED",
-        "missing: TESTED",
         "requires translation review"
       ],
       "reason": null
@@ -4172,11 +4156,9 @@
       "topic": "Swasthani / Shree Panchami / Sila Chahre",
       "category": "festivals",
       "entityId": "swasthani-shree-panchami-sila-chahre",
-      "stage": "INTEGRATED",
-      "outcome": "INTEGRATED",
-      "flags": [
-        "missing: TESTED"
-      ],
+      "stage": "PUBLICATION READY",
+      "outcome": "PUBLICATION READY",
+      "flags": [],
       "reason": "Integrated as one entity on the three observances of the Nepal Sambat month of Sila; each could later be split into its own entity."
     },
     {
@@ -4465,11 +4447,10 @@
       "topic": "Yaaka khin",
       "category": "instruments",
       "entityId": "khin",
-      "stage": "INTEGRATED",
+      "stage": "PUBLICATION READY",
       "outcome": "MERGED INTO khin",
       "flags": [
         "missing: LOCALIZED",
-        "missing: TESTED",
         "requires translation review"
       ],
       "reason": null

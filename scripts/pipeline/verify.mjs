@@ -59,13 +59,13 @@ export function verify() {
       ...k.stories.map(s => ({ r: `story/${s.id}`, sel: '.story .scene.on', story: s.id, extra: async page => {
         await page.waitForSelector('.story audio', { timeout: 8000 });
         const ok = await page.$eval('.story audio', a => new Promise(r => { const t = setTimeout(() => r(false), 8000); const f = () => { if (a.currentTime > .1) { clearTimeout(t); r(true); } else setTimeout(f, 60); }; f(); }));
-        if (!ok) throw new Error('narration did not play');
+        if (!ok) throw new Error('narration did not play ' + await page.$eval('.story audio', a => JSON.stringify({ paused: a.paused, ready: a.readyState, net: a.networkState, err: a.error?.code, hidden: document.hidden, src: a.src.slice(-50) })));
       } })),
     ];
     // VERIFY_ONLY=<route part> repeats a few routes on the existing build.
     if (process.env.VERIFY_ONLY) jobs.splice(0, jobs.length, ...jobs.filter(j => process.env.VERIFY_ONLY.split(',').some(x => j.r.includes(x))));
     const worker = async () => {
-      const page = await browser.newPage(); await page.setViewport({ width: 1920, height: 1080 }); let at = '';
+      const page = await (await browser.createBrowserContext()).newPage(); await page.setViewport({ width: 1920, height: 1080 }); let at = '';
       page.on('console', m => { if (m.type() === 'error') result.consoleErrors.push(`${at}: ${m.text()}`.slice(0, 300)); }); page.on('pageerror', e => result.consoleErrors.push(`${at}: ${e.message}`.slice(0, 300)));
       await page.setRequestInterception(true); page.on('request', q => { if (!q.url().startsWith(base) && !/^(data|blob):/.test(q.url())) { result.failures.push(`${at}: outside request ${q.url()}`.slice(0, 200)); q.abort(); } else q.continue(); });
       await page.goto(`${base}?quality=low#/about`, { waitUntil: 'load' }); await page.waitForSelector('.s-about');
