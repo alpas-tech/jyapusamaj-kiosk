@@ -12,5 +12,9 @@ Found while translating. Each needs a check against the cited sources (or a cult
 | 6 | Araniko: journey to Tibet and the Mongol court dated 1278, although the invitation is 1260 | 8ac9ad1eae |
 | 7 | Kumbheshwar: one of two free-standing five-storey temples "in Nepal" or "in the valley" | 1fe688711c, 51bb91608c |
 | 8 | Where the Seto Machhindranath procession starts: Jamal, or Jana Baha to Durbar Marg | 9a37d007e7, a16b4600c4 |
+| 9 | Amar Malla dated 1460 in one event and about 1513 in another: possibly two kings | 789797bc11, f252831012 |
+| 10 | "Arniko" and "Araniko" are both used | 938e569b47 |
+| 11 | "Newars were barred from the army until 1951": wording needs its source checked | 5551de86a6, ff57f27477 |
+| 12 | Nepal Bhasa described as Sino-Tibetan and as Tibeto-Burman (both correct, not uniform) | 977e9803dd, 152ff36682 |
 
 Row text for an id: `python3 tools/i18n.py strings` then look it up in `build/i18n/strings.json`.

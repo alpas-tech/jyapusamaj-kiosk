@@ -43,3 +43,9 @@ Directive: the "Authenticity-first cinematic production" directive (2026-12-20),
 1. Check `production/logs/narrate-ne.log`; if not running, rerun `tools/.venv/bin/python tools/narrate.py ne` (resumes).
 2. `node scripts/run.mjs photos:register && tools/.venv/bin/python -I tools/depth.py && node scripts/run.mjs audio:master && tools/.venv/bin/python -I tools/align.py ne && node scripts/run.mjs subtitles:align && node scripts/run.mjs content:integrate && npm run build`
 3. `node scripts/qa/screens.mjs` for visual QA.
+
+## Languages (directive 5, 2026-12-21)
+Measured figures: `production/LANGUAGE_COVERAGE.md`. Work files `build/i18n/<lang>/` (not in git; merge with `tools/i18n.py merge <lang>` to keep them).
+Per language: batches 01-04 → 05-17 → merge → `voice:jobs` → `tools/narrate.py <lang>` → `tools/align.py <lang>` → `audio:master` → `subtitles:align` → `content:integrate` → `i18n:packs` → `i18n:report` → build → `screens.mjs --lang <lang>`.
+Order: es, hi, fr, ja, it, pt, zh-Hans (zh-Hant with OpenCC), then de, ko, ru, ar, nl, id, vi, th, bn (voices: VoxCPM2 to be tested, Piper for bn).
+Then: Nepali narration → films, re-render `story-rice-cultivation` (old credit text is burned in).

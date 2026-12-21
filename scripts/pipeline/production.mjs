@@ -12,9 +12,12 @@ const run = promisify(execFile);
 const SRC = path.join(ROOT, 'production/audio-src');
 const NAR = path.join(P.media, 'narration');
 export const LANGS = ['new', 'ne', 'en'];
+/** Spoken languages of the language packs (content/i18n/voices.json); Mandarin is spoken once for both Chinese scripts. */
+export const PACKS = Object.keys(readJSON(path.join(P.content, 'i18n/voices.json'), { languages: {} }).languages);
+const SPOKEN = [...LANGS, ...PACKS];
 // plausible speaking rate, chars/s incl. spaces (must match tools/narrate.py RATE). ne above ~15.5 = dropped words
-export const RATE = { en: [8, 22], ne: [7, 15.5], new: [4, 22] };
-export const rateOk = c => (c.chars ?? 99) < 10 || (c.charsPerSec >= RATE[c.lang][0] && c.charsPerSec <= RATE[c.lang][1]); // display priority: Nepal Bhasa → Nepali → English
+export const RATE = { en: [8, 22], ne: [7, 15.5], new: [4, 22], zh: [2.5, 7.5], ja: [3.5, 10], ko: [3, 10], th: [6, 20] };
+export const rateOk = c => (c.chars ?? 99) < 10 || (c.charsPerSec >= (RATE[c.lang] ?? [7, 22])[0] && c.charsPerSec <= (RATE[c.lang] ?? [7, 22])[1]); // display priority: Nepal Bhasa → Nepali → English
 const pubUrl = f => path.relative(P.public, f).split(path.sep).join('/');
 
 async function pool(items, n, fn) {
@@ -116,7 +119,7 @@ export function audioMaster() {
     const manifestF = path.join(P.manifests, 'NARRATION_MANIFEST.json');
     const prev = new Map((readJSON(manifestF, { clips: [] }).clips).map(c => [`${c.lang}/${c.id}`, c]));
     const clips = [];
-    for (const lang of LANGS) {
+    for (const lang of SPOKEN) {
       const dir = path.join(SRC, lang); if (!fs.existsSync(dir)) continue;
       for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.endsWith('.align.json'))) {
         const meta = readJSON(path.join(dir, f)); if (!fs.existsSync(path.join(dir, `${meta.id}.wav`))) continue;
@@ -132,20 +135,20 @@ export function audioMaster() {
       out.push({
         id: meta.id, lang, hash: meta.hash, file: pubUrl(file), duration: meta.seconds, engine: meta.engine, voice: meta.voice,
         rateCheck: meta.rateCheck, charsPerSec: meta.charsPerSec, chars: meta.text?.length ?? null, loudness: loud,
-        label: { en: 'synthetic-voice', ne: 'synthetic-voice-draft-translation', new: 'synthetic-voice-unverified-nepal-bhasa' }[lang],
-        modelLicence: { 'kokoro-82m': 'Apache-2.0', 'ngo-nepali-tts-v1': 'Apache-2.0', 'mms-tts-new': 'CC-BY-NC-4.0' }[meta.engine],
+        label: { en: 'synthetic-voice', ne: 'synthetic-voice-draft-translation', new: 'synthetic-voice-unverified-nepal-bhasa' }[lang] ?? 'synthetic-voice-draft-translation',
+        modelLicence: { 'kokoro-82m': 'Apache-2.0', 'ngo-nepali-tts-v1': 'Apache-2.0', 'mms-tts-new': 'CC-BY-NC-4.0' }[meta.engine.split('+')[0]],
       });
     });
     out.sort((a, b) => (a.lang + a.id).localeCompare(b.lang + b.id));
     const by = l => out.filter(c => c.lang === l);
     writeJSON(manifestF, {
       target: TARGET, chain: CHAIN, codec: 'AAC-LC mono 48 kHz 96 kb/s',
-      counts: Object.fromEntries(LANGS.map(l => [l, by(l).length])),
-      minutes: Object.fromEntries(LANGS.map(l => [l, Math.round(by(l).reduce((s, c) => s + c.duration, 0) / 60)])),
+      counts: Object.fromEntries(SPOKEN.map(l => [l, by(l).length])),
+      minutes: Object.fromEntries(SPOKEN.map(l => [l, Math.round(by(l).reduce((s, c) => s + c.duration, 0) / 60)])),
       loudnessOutOfSpec: out.filter(c => Math.abs(c.loudness.outputLUFS - TARGET.I) > 1 || c.loudness.outputTP > TARGET.TP + 0.5).map(c => `${c.lang}/${c.id}`),
       clips: out,
     });
-    console.log(`  mastered ${made} new, ${out.length} total (${LANGS.map(l => `${l} ${by(l).length}`).join(', ')})`);
+    console.log(`  mastered ${made} new, ${out.length} total (${SPOKEN.map(l => `${l} ${by(l).length}`).join(', ')})`);
   });
 }
 
@@ -154,14 +157,16 @@ const VIS = [[/[mbp]/, 'M'], [/[fv]/, 'F'], [/[ouw]/, 'O'], [/a/, 'A'], [/[eiy]/
 const viseme = c => (VIS.find(([re]) => re.test(c)) ?? [null, 'S'])[1];
 const ts = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = (s % 60).toFixed(3).padStart(6, '0'); return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${x}`; };
 
-export function cues(words, maxChars = 42, maxDur = 6) {
+// Chinese, Japanese and Thai are written without spaces between words and get shorter lines.
+const TIGHT = /[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff]/; const joined = ws => ws.reduce((s, w) => s + (s && !TIGHT.test(w.w) ? ' ' : '') + w.w, '');
+export function cues(words, maxChars = TIGHT.test(words[0]?.w ?? '') ? 24 : 42, maxDur = 6) {
   const out = []; let cur = [];
-  const flush = () => { if (cur.length) out.push({ start: cur[0].start, end: cur.at(-1).end, text: cur.map(w => w.w).join(' ') }); cur = []; };
+  const flush = () => { if (cur.length) out.push({ start: cur[0].start, end: cur.at(-1).end, text: joined(cur) }); cur = []; };
   for (const w of words) {
-    const len = cur.map(x => x.w).join(' ').length + w.w.length + 1;
+    const len = joined(cur).length + w.w.length + 1;
     if (cur.length && (len > maxChars || w.end - cur[0].start > maxDur)) flush();
     cur.push(w);
-    if (/[।॥.?!]["”’]?$/.test(w.w)) flush();
+    if (/[।॥.?!。？！؟]["”’」』»]?$/.test(w.w)) flush();
   }
   flush();
   for (let i = 0; i < out.length; i++) out[i].end = Math.min(out[i].end + 0.25, out[i + 1]?.start ?? out[i].end + 0.25);
@@ -171,7 +176,7 @@ export function cues(words, maxChars = 42, maxDur = 6) {
 export function subtitles() {
   return stage('subtitles:align', () => {
     const stats = {}; const lowConfidence = [];
-    for (const lang of LANGS) {
+    for (const lang of SPOKEN) {
       const dir = path.join(SRC, lang); if (!fs.existsSync(dir)) continue;
       let n = 0, missing = 0;
       for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.endsWith('.align.json'))) {
