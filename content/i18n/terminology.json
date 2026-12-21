@@ -1,0 +1,448 @@
+{
+ "_note": "Cultural terms that must be rendered the same way everywhere. Original names are kept (Devanagari spelling in Devanagari languages, transliteration elsewhere), never replaced by a loose equivalent. Renderings per language are in content/translations/packs/<lang>/terms.json. Status: compiled from the cited topics; not yet reviewed by native speakers.",
+ "terms": [
+  {
+   "term": "Newar",
+   "type": "people",
+   "note": "community name (also Newa); never translate as Nepali"
+  },
+  {
+   "term": "Newa",
+   "type": "people",
+   "note": "own-language name of the Newar community; keep as Newa"
+  },
+  {
+   "term": "Nepal Bhasa",
+   "type": "language",
+   "note": "the Newar language, a Sino-Tibetan language; NOT Nepali. Transliterate the name, never render it as \"Nepali language\""
+  },
+  {
+   "term": "Nepali",
+   "type": "language",
+   "note": "the national language of Nepal, distinct from Nepal Bhasa"
+  },
+  {
+   "term": "Jyapu",
+   "type": "community",
+   "note": "Newar farming community of the valley"
+  },
+  {
+   "term": "Jyapu Samaj",
+   "type": "organisation",
+   "note": "the Jyapu community organisation in Lalitpur"
+  },
+  {
+   "term": "Patan",
+   "type": "place",
+   "note": "historic city, today Lalitpur"
+  },
+  {
+   "term": "Lalitpur",
+   "type": "place",
+   "note": "official name of Patan"
+  },
+  {
+   "term": "Yala",
+   "type": "place",
+   "note": "Nepal Bhasa name of Patan"
+  },
+  {
+   "term": "Kathmandu Valley",
+   "type": "place"
+  },
+  {
+   "term": "Bhaktapur",
+   "type": "place"
+  },
+  {
+   "term": "Kathmandu",
+   "type": "place"
+  },
+  {
+   "term": "Kirtipur",
+   "type": "place"
+  },
+  {
+   "term": "Bungamati",
+   "type": "place",
+   "note": "village south of Patan"
+  },
+  {
+   "term": "Khokana",
+   "type": "place",
+   "note": "village south of Patan"
+  },
+  {
+   "term": "Thecho",
+   "type": "place"
+  },
+  {
+   "term": "Swayambhu",
+   "type": "place",
+   "note": "great stupa hill"
+  },
+  {
+   "term": "Patan Durbar Square",
+   "type": "place",
+   "note": "the palace square of Patan (durbar = royal court)"
+  },
+  {
+   "term": "Krishna Mandir",
+   "type": "place",
+   "note": "stone Krishna temple in Patan (mandir = temple)"
+  },
+  {
+   "term": "Kumbheshwar",
+   "type": "place",
+   "note": "five-storey Shiva temple in Patan"
+  },
+  {
+   "term": "Golden Temple",
+   "type": "place",
+   "note": "Hiranya Varna Mahavihar; translate the English nickname"
+  },
+  {
+   "term": "Malla",
+   "type": "period",
+   "note": "dynasty and period, 13th to 18th century"
+  },
+  {
+   "term": "Licchavi",
+   "type": "period",
+   "note": "dynasty and period, about 4th to 9th century"
+  },
+  {
+   "term": "Rana",
+   "type": "period",
+   "note": "ruling family 1846 to 1951"
+  },
+  {
+   "term": "Shakya",
+   "type": "community",
+   "note": "Newar Buddhist caste of goldsmiths and monks; not the historical clan unless the text says so"
+  },
+  {
+   "term": "Vajracharya",
+   "type": "community",
+   "note": "Newar Buddhist priest caste"
+  },
+  {
+   "term": "Chitrakar",
+   "type": "community",
+   "note": "painter caste"
+  },
+  {
+   "term": "Maharjan",
+   "type": "community",
+   "note": "farming caste name"
+  },
+  {
+   "term": "Nepal Sambat",
+   "type": "calendar",
+   "note": "lunar era that began in 879 CE"
+  },
+  {
+   "term": "guthi",
+   "type": "institution",
+   "note": "hereditary trust or association for ritual and social duties; keep the word, explain once"
+  },
+  {
+   "term": "Guthi",
+   "type": "institution",
+   "note": "same as guthi"
+  },
+  {
+   "term": "Kumari",
+   "type": "religion",
+   "note": "living goddess, a girl worshipped as Taleju"
+  },
+  {
+   "term": "Taleju",
+   "type": "deity"
+  },
+  {
+   "term": "Rato Machhindranath",
+   "type": "deity",
+   "note": "red deity of rain; Bunga Dyah, Karunamaya"
+  },
+  {
+   "term": "Bunga Dyah",
+   "type": "deity",
+   "note": "Nepal Bhasa name of Rato Machhindranath"
+  },
+  {
+   "term": "Karunamaya",
+   "type": "deity"
+  },
+  {
+   "term": "Bhairav",
+   "type": "deity",
+   "note": "fierce form of Shiva"
+  },
+  {
+   "term": "Ganesh",
+   "type": "deity"
+  },
+  {
+   "term": "Shiva",
+   "type": "deity"
+  },
+  {
+   "term": "Krishna",
+   "type": "deity"
+  },
+  {
+   "term": "Vishnu",
+   "type": "deity"
+  },
+  {
+   "term": "Buddha",
+   "type": "religion"
+  },
+  {
+   "term": "Nasa Dyah",
+   "type": "deity",
+   "note": "Newar god of music and dance"
+  },
+  {
+   "term": "Ajima",
+   "type": "deity",
+   "note": "mother or grandmother goddess"
+  },
+  {
+   "term": "Harati",
+   "type": "deity"
+  },
+  {
+   "term": "Lakhe",
+   "type": "performance",
+   "note": "demon mask dance and dancer"
+  },
+  {
+   "term": "Indra Jatra",
+   "type": "festival",
+   "note": "jatra = procession festival"
+  },
+  {
+   "term": "Yenya",
+   "type": "festival",
+   "note": "Nepal Bhasa name of Indra Jatra"
+  },
+  {
+   "term": "Gai Jatra",
+   "type": "festival",
+   "note": "procession in memory of the dead of the year"
+  },
+  {
+   "term": "Mataya",
+   "type": "festival",
+   "note": "Patan procession of lights to the Buddhist courtyards"
+  },
+  {
+   "term": "Bhoto Jatra",
+   "type": "festival",
+   "note": "showing of the jewelled vest"
+  },
+  {
+   "term": "Bisket Jatra",
+   "type": "festival"
+  },
+  {
+   "term": "Mha Puja",
+   "type": "festival",
+   "note": "worship of the self (body) at New Year"
+  },
+  {
+   "term": "Kija Puja",
+   "type": "festival",
+   "note": "worship of brothers"
+  },
+  {
+   "term": "Yomari Punhi",
+   "type": "festival",
+   "note": "full-moon festival of yomari"
+  },
+  {
+   "term": "Gunla",
+   "type": "festival",
+   "note": "sacred Buddhist month"
+  },
+  {
+   "term": "Sithi Nakha",
+   "type": "festival",
+   "note": "cleaning of water sources before the monsoon"
+  },
+  {
+   "term": "Janai Purnima",
+   "type": "festival"
+  },
+  {
+   "term": "Dashain",
+   "type": "festival"
+  },
+  {
+   "term": "Mohani",
+   "type": "festival",
+   "note": "Newar name of the Dashain season"
+  },
+  {
+   "term": "Tihar",
+   "type": "festival"
+  },
+  {
+   "term": "Swanti",
+   "type": "festival",
+   "note": "Newar name of the Tihar season"
+  },
+  {
+   "term": "Gathamuga",
+   "type": "festival",
+   "note": "driving out of the demon Ghantakarna"
+  },
+  {
+   "term": "Ihi",
+   "type": "ritual",
+   "note": "girls' symbolic marriage to the bel fruit"
+  },
+  {
+   "term": "Janku",
+   "type": "ritual",
+   "note": "old-age ceremony"
+  },
+  {
+   "term": "yomari",
+   "type": "food",
+   "note": "steamed rice-flour dumpling with molasses"
+  },
+  {
+   "term": "aila",
+   "type": "food",
+   "note": "distilled spirit"
+  },
+  {
+   "term": "thwon",
+   "type": "food",
+   "note": "rice beer"
+  },
+  {
+   "term": "chatamari",
+   "type": "food",
+   "note": "rice-flour crepe"
+  },
+  {
+   "term": "bara",
+   "type": "food",
+   "note": "lentil patty"
+  },
+  {
+   "term": "samay baji",
+   "type": "food",
+   "note": "ritual set of beaten rice and dishes"
+  },
+  {
+   "term": "kwati",
+   "type": "food",
+   "note": "soup of sprouted beans"
+  },
+  {
+   "term": "juju dhau",
+   "type": "food",
+   "note": "\"king\" curd of Bhaktapur"
+  },
+  {
+   "term": "dhime",
+   "type": "instrument",
+   "note": "large two-headed drum of the Jyapu"
+  },
+  {
+   "term": "Dhime",
+   "type": "instrument",
+   "note": "same as dhime"
+  },
+  {
+   "term": "dhaa",
+   "type": "instrument",
+   "note": "drum of Gunla music"
+  },
+  {
+   "term": "Dapha",
+   "type": "music",
+   "note": "devotional singing groups"
+  },
+  {
+   "term": "paubha",
+   "type": "art",
+   "note": "Newar religious scroll painting on cloth"
+  },
+  {
+   "term": "Paubha",
+   "type": "art",
+   "note": "same as paubha"
+  },
+  {
+   "term": "haku patasi",
+   "type": "clothing",
+   "note": "black cotton sari with a red border"
+  },
+  {
+   "term": "Haku patasi",
+   "type": "clothing",
+   "note": "same as haku patasi"
+  },
+  {
+   "term": "Ranjana",
+   "type": "script",
+   "note": "ornamental script"
+  },
+  {
+   "term": "Prachalit",
+   "type": "script",
+   "note": "everyday historic script"
+  },
+  {
+   "term": "Bhujimol",
+   "type": "script",
+   "note": "oldest Nepal script"
+  },
+  {
+   "term": "bahal",
+   "type": "architecture",
+   "note": "Buddhist monastery courtyard"
+  },
+  {
+   "term": "Bahal",
+   "type": "architecture",
+   "note": "same as bahal, in place names"
+  },
+  {
+   "term": "hiti",
+   "type": "architecture",
+   "note": "sunken stone water spout"
+  },
+  {
+   "term": "pati",
+   "type": "architecture",
+   "note": "open public rest house"
+  },
+  {
+   "term": "falcha",
+   "type": "architecture",
+   "note": "open public rest house, Nepal Bhasa name"
+  },
+  {
+   "term": "Araniko",
+   "type": "person",
+   "note": "Newar artist at the court of Kublai Khan"
+  },
+  {
+   "term": "Siddhi Narasimha Malla",
+   "type": "person",
+   "note": "king of Patan"
+  },
+  {
+   "term": "Sankhadhar Sakhwa",
+   "type": "person",
+   "note": "merchant linked to the founding of Nepal Sambat"
+  }
+ ]
+}

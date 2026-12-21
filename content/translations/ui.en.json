@@ -218,5 +218,13 @@
  "zoomIn": "Closer",
  "zoomOut": "Farther",
  "aboutSamaj": "Jyapu Samaj",
- "story_": "Story"
+ "story_": "Story",
+ "otherLanguages": "Other languages",
+ "allLanguages": "All",
+ "languageSearch": "Find a language",
+ "languageFailed": "This language could not be opened. Please choose another.",
+ "region_nepal": "Nepal",
+ "region_asia": "Asia",
+ "region_europe": "Europe",
+ "region_middle-east": "Middle East"
 }

@@ -1,6 +1,6 @@
 import { useMemo, useState, type ReactNode } from 'react';
 import { useData, useT, useText } from '../data';
-import { Backdrop, Btn, Cover, Credit, Icon, LangNote, Listen, LivingPhoto, Paged, Picture, Tx, TopicTile, Rail, HTML_LANG } from '../ui/kit';
+import { Backdrop, Btn, Cover, Credit, Icon, LangNote, Listen, LivingPhoto, Paged, Picture, Tx, TopicTile, Rail, htmlLang } from '../ui/kit';
 import { Anatomy, Steps } from '../ui/Anatomy';
 import { PhotoViewer, VideoStage, RecordingCard } from '../ui/Viewer';
 import { say } from '../core/media';
@@ -48,4 +48,4 @@ export function TopicScreen({ id, tab }: { id: string; tab?: string }) {
     {vid !== null && <VideoStage v={e.videos[vid]} onClose={() => setVid(null)} />}
   </article>;
 }
-export const topicGo = go; export { HTML_LANG, Rail };
+export const topicGo = go; export { htmlLang, Rail };

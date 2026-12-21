@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { useData, useT, useText, url, LANG_NAME } from '../data';
+import { fallback, useData, useT, useText, url, langName } from '../data';
 import { Backdrop, Btn, Chips, Cover, Icon, LangNote, Listen, Picture, Rail, ScreenHead, Tx, mmss, usePages } from '../ui/kit';
 import { PhotoViewer, RecordingCard, VideoStage } from '../ui/Viewer';
 import { href, useRoute, go } from '../router';
@@ -18,7 +18,7 @@ export function StoriesScreen() {
 export function WatchScreen({ id }: { id?: string }) {
   const { k, storyById, byId } = useData(); const t = useT(); const tx = useText();
   const vids = useMemo(() => [...new Map(k.entities.flatMap(e => e.videos).map(v => [v.id, v])).values()], [k]); const films = k.stories.filter(s => s.films.new || s.films.ne || s.films.en); const { page, nav } = usePages(films, 8, '', 8);
-  const v = vids.find(x => x.id === id); const s = id ? storyById.get(id) : undefined; const fl = s && (['new', 'ne', 'en'] as const).filter(l => tx.lang === 'new' || l !== 'new').filter(l => tx.lang !== 'en' || l === 'en').find(l => s.films[l]);
+  const v = vids.find(x => x.id === id); const s = id ? storyById.get(id) : undefined; const fl = s && fallback(tx.lang).find(l => s.films[l]);
   const close = () => go('watch');
   return <div className="watch"><Backdrop name="watch" dim="dark" /><ScreenHead title={t('watch')} />
     <section className="watch-real"><h2>{t('authenticFootage')}</h2>{vids.map(x => <a key={x.id} className="screenpic" href={href(`watch/${x.id}`)}><img src={url(x.poster)} alt="" /><span><Icon name="play" /><b>{tx.more(x.title).text}</b><small>{tx.more(x.place).text} · {mmss(x.duration)} · {x.creator}</small></span></a>)}<p className="muted">{t('watchNote')}</p></section>
@@ -40,7 +40,7 @@ export function ListenScreen() {
   const { k } = useData(); const t = useT(); const tx = useText(); const recs = useMemo(() => [...new Map(k.entities.flatMap(e => e.recordings).map(r => [r.id, r])).values()], [k]);
   const voiced = k.entities.filter(e => tx.voice(e.voice)?.lang === tx.lang); const base = voiced.length >= 6 ? voiced : k.entities.filter(e => tx.voice(e.voice)); const [cat, setCat] = useState<string | null>(null);
   const cats = useCats([...new Set(base.map(e => e.category))]); const list = base.filter(e => !cat || e.category === cat); const { page, nav } = usePages(list, 8, `${cat}${tx.lang}`); const [sel, setSel] = useState<string | null>(null); const cur = list.find(e => e.id === sel) ?? page[0]; const v = cur && tx.voice(cur.voice);
-  return <div className="listenroom"><Backdrop name="listen" dim="dark" /><ScreenHead title={t('listenDoor')}><span className="muted">{list.length} · {LANG_NAME[v?.lang ?? tx.lang]}</span></ScreenHead>
+  return <div className="listenroom"><Backdrop name="listen" dim="dark" /><ScreenHead title={t('listenDoor')}><span className="muted">{list.length} · {langName(v?.lang ?? tx.lang)}</span></ScreenHead>
     <section className="lr-now">{cur && <><span className="lr-pic"><Cover e={cur} /></span><Tx txt={tx.title(cur)} as="h2" /><Listen key={cur.id} v={v} big /><Btn icon="info" kind="quiet" to={`topic/${cur.id}`}>{t('readMore')}</Btn></>}</section>
     <section className="lr-list"><Chips items={cats} on={cat} set={setCat} /><ol>{page.map(e => <li key={e.id}><button className={cur?.id === e.id ? 'on' : ''} onClick={() => setSel(e.id)}><Icon name="listen" /><Tx txt={tx.title(e)} as="b" /><small>{mmss(tx.voice(e.voice)!.duration)}</small></button></li>)}</ol>{nav}</section>
     <section className="lr-field"><h2>{t('fieldRecordings')}</h2>{recs.map(r => <RecordingCard key={r.id} r={r} big />)}<p className="muted">{t('recordingsNote')}</p></section></div>;

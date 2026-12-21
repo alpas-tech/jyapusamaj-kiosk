@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-wedding",
+ "hash": "db8d5ccdab11",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7947,
+ "text": "नेवार विवाह, इहिपा। नेवार विवाह लामो क्रममा हुने संस्कारहरूको शृङ्खला हो, लमी र सुपारीसहितको सगाईदेखि बेहुलीको आँसुभरी बिदाइ, बेहुलाको घरमा साँचो र रातो जाँडसहित उसको स्वागत, र पछि उसको परिवारले मुख हेर्न आउने भेटसम्म।",
+ "seconds": 20.28,
+ "charsPerSec": 10.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

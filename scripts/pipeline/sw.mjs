@@ -11,7 +11,7 @@ import { ROOT, walk, hash } from '../lib/common.mjs';
 const dist = path.join(ROOT, 'dist');
 const all = walk(dist, '').filter(f => !f.endsWith('sw.js') && !path.basename(f).startsWith('.')).map(f => './' + path.relative(dist, f).split(path.sep).join('/'));
 const MEDIA = /\.(mp4|m4a|ogg|opus|mp3|wav|webm)$/i;
-const RUNTIME = /-(master|large|small)\.jpg$|-(master|large)\.webp$|-depth\.png$/i; // core keeps the small WebP derivatives; JPEGs are the <picture> fallback only
+const RUNTIME = /-(master|large|small)\.jpg$|-(master|large)\.webp$|-depth\.png$|\/packs\/(?!index)/i; // core keeps the small WebP derivatives; JPEGs are the <picture> fallback only
 const core = all.filter(f => !MEDIA.test(f) && !RUNTIME.test(f));
 const bytes = list => list.reduce((s, f) => s + fs_size(f), 0);
 const fs_size = f => fs.statSync(path.join(dist, f)).size;

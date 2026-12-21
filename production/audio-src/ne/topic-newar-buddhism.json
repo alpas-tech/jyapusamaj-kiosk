@@ -1,0 +1,18 @@
+{
+ "id": "topic-newar-buddhism",
+ "hash": "14f4adaad351",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7063,
+ "text": "नेवार बौद्ध धर्म, वज्रयान। नेवार बौद्ध धर्म नेवारहरूको वज्रयान बौद्ध धर्म हो, जसलाई विहारका चोक, बहा, हरूमा विवाहित गृहस्थ पुरोहित वज्राचार्य र शाक्यहरूले जीवित राखेका छन्। पाटन उपत्यकाका तीन पुराना सहरमध्ये सबैभन्दा बढी बौद्ध सहर हो।",
+ "seconds": 21.28,
+ "charsPerSec": 11.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

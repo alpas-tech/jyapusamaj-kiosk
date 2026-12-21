@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client';
 import App from './App';
 import { DataProvider, LangProvider } from './data';
 import './styles.css';
+import './design/names.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode><DataProvider><LangProvider><App /></LangProvider></DataProvider></StrictMode>,

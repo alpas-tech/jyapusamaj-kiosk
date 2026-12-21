@@ -1,7 +1,7 @@
 // Story player. One timeline per language: the lengths of the recorded scene narrations. Subtitles, lip sync,
 // picture changes and the seek bar all read the narration clock, so there are no estimated timings anywhere.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useData, useT, useText, url, useLang, HTML_LANG } from '../data';
+import { fallback, useData, useT, useText, url, useLang, htmlLang } from '../data';
 import { go } from '../router';
 import { Btn, Icon, LangNote, LivingPhoto, Credit, Tx, mmss } from '../ui/kit';
 import { Seek, SPEEDS, VideoStage } from '../ui/Viewer';
@@ -44,9 +44,9 @@ function Player({ s }: { s: Story }) {
   useEffect(() => { const k = (ev: KeyboardEvent) => { wake(); if (ev.key === 'ArrowRight') next(); if (ev.key === 'ArrowLeft') prev(); if (ev.key === ' ') toggle(); if (ev.key === 'Escape') close(); }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); });
   useEffect(() => { const f = () => setFull(!!document.fullscreenElement); document.addEventListener('fullscreenchange', f); return () => document.removeEventListener('fullscreenchange', f); }, []);
   const fail = () => { if (retry.current < 2) { retry.current++; pending.current = now; setTimeout(() => audio.current?.load(), 600); } else setBad(true); };
-  const films = (lang === 'en' ? ['en'] : lang === 'ne' ? ['ne', 'en'] : ['new', 'ne', 'en']) as ('new' | 'ne' | 'en')[]; const fl = films.find(l => s.films?.[l]);
+  const fl = fallback(lang).find(l => s.films?.[l]);
   if (film && fl) return <VideoStage films={{ title: tx.story(s).text, file: s.films[fl]!.file, subtitles: s.films[fl]!.subtitles, lang: fl }} onClose={() => setFilm(false)} />;
-  const vis = sceneVisual(s, e, n); const heading = tx.heading(scene), title = tx.story(s); const tl = v?.lang ?? heading.lang; const text = tl === 'ne' && scene.i18n.ne ? scene.i18n.ne.narration : scene.narration;
+  const vis = sceneVisual(s, e, n); const heading = tx.heading(scene), title = tx.story(s); const tl = v?.lang ?? heading.lang; const text = tx.narrationIn(scene, tl);
   const inScene = pending.current ?? now;
   return <div className={`story ${ui || !playing || ended ? 'ui' : ''}`} onPointerMove={wake} onPointerDown={wake}>
     <div className="story-stage" onClick={() => playing ? (ui ? setPlaying(false) : wake()) : toggle()}>{s.scenes.map((sc, i) => { if (Math.abs(i - n) > 1) return null; const x = sceneVisual(s, e, i); return <div key={sc.n} className={`scene ${i === n ? 'on' : ''}`}>{x.photo ? <LivingPhoto p={x.photo} seed={i} playing={i === n && playing} /> : <img src={url(x.image)} alt="" className="scene-recon" />}</div>; })}</div>
@@ -54,8 +54,8 @@ function Player({ s }: { s: Story }) {
     <header className="story-head"><Btn icon="back" kind="glass" onClick={close}>{t('back')}</Btn><div><Tx txt={title} as="span" className="kicker" /><Tx key={`${n}${heading.lang}`} txt={heading} as="h1" /></div><LangSwitch /></header>
     <div className="story-prov">{vis.photo ? <><Tx txt={tx.or(vis.photo.caption, vis.photo.captionNe)} /><Credit p={vis.photo} animated={!reduced && quality() !== 'low'} /></> : <span>{t('reconstruction')}</span>}{s.bed && <span className="credit">{t('bedSynthetic')}</span>}</div>
     {v?.voice && <div className="story-who"><span className="medal medal-xl"><Narrator who={v.voice} getTime={() => audio.current?.currentTime ?? 0} visemes={timing?.visemes ?? null} speaking={playing && !ended} /></span><span><b>{t('char_' + v.voice)}</b><small>{t('syntheticVoice')}</small><LangNote txt={{ lang: v.lang, status: v.lang === 'en' ? 'source' : v.lang === 'ne' ? 'draft' : 'sourced-unverified' }} /></span></div>}
-    {captions && !ended && !bad && <div className="story-sub">{timing ? <Subtitle timing={timing} now={now} lang={tl} /> : !playing && <p className="subtitle" lang={HTML_LANG[tl]}>{text}</p>}</div>}
-    {bad && <div className="story-end"><h2>{t('mediaError')}</h2><p lang={HTML_LANG[tl]}>{text}</p><div className="row"><Btn icon="replay" onClick={() => { retry.current = 0; setBad(false); audio.current?.load(); }}>{t('tryAgain')}</Btn><Btn icon="next" kind="primary" onClick={next}>{t('next')}</Btn></div></div>}
+    {captions && !ended && !bad && <div className="story-sub">{timing ? <Subtitle timing={timing} now={now} lang={tl} /> : !playing && <p className="subtitle" lang={htmlLang(tl)}>{text}</p>}</div>}
+    {bad && <div className="story-end"><h2>{t('mediaError')}</h2><p lang={htmlLang(tl)}>{text}</p><div className="row"><Btn icon="replay" onClick={() => { retry.current = 0; setBad(false); audio.current?.load(); }}>{t('tryAgain')}</Btn><Btn icon="next" kind="primary" onClick={next}>{t('next')}</Btn></div></div>}
     {ended && <div className="story-end"><Tx txt={title} as="h2" /><div className="row"><Btn icon="replay" kind="primary big" onClick={toggle}>{t('replay')}</Btn><Btn icon="info" kind="glass big" onClick={close}>{t('readMore')}</Btn>{e.quiz.length > 0 && <Btn icon="quiz" kind="glass big" to={`quiz/${e.id}`}>{t('takeQuiz')}</Btn>}</div><small>{t('returning')} {left}</small></div>}
     {v && <audio ref={audio} src={url(v.audio)} preload="auto" onLoadedMetadata={start} onEnded={() => setTimeout(next, 700)} onError={fail} />}
     <div className="story-bar"><div className="story-line"><span className="time">{mmss(starts[n] + inScene)}</span><Seek now={starts[n] + inScene} total={total} onSeek={seek} marks={starts.slice(1)} /><span className="time">{mmss(total)}</span></div>

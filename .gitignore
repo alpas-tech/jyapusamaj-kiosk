@@ -12,3 +12,6 @@ reports/screens
 *.try*.m4a
 
 production/video-src/
+tools/fonts-src/*.ttf
+public/data/packs/xx.json
+public/fonts/packs/*.key

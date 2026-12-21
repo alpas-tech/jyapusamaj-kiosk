@@ -1,0 +1,18 @@
+{
+ "id": "topic-shakya-community",
+ "hash": "ac53565a22bb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7347,
+ "text": "शाक्य समुदाय। शाक्यहरू जन्मैदेखि पाटन र अन्य सहरका विहार, बहा, हरूसँग आबद्ध बौद्ध नेवार हुन्। बाल्यकालमा भिक्षुका रूपमा दीक्षित भए पनि उनीहरू विवाहित गृहस्थका रूपमा बस्छन्, र परम्परागत रूपमा सुनार र शिल्पकारका रूपमा चिनिन्छन्।",
+ "seconds": 20.92,
+ "charsPerSec": 10.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

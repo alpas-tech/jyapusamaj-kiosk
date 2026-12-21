@@ -1,0 +1,26 @@
+{
+ "_note": "Registry of kiosk languages. 'core' languages are built into the knowledge bundle; every other language is a pack (public/data/packs/<code>.json) and is offered to visitors only when the automatic coverage gate passes. Adding a language = one entry here plus content/translations/packs/<code>/. Voice = the narration engine; null means no voice with an acceptable licence has been verified yet.",
+ "groups": ["nepal", "asia", "europe", "middle-east"],
+ "languages": [
+  {"code":"new","name":"नेपाल भाषा","en":"Nepal Bhasa","html":"new","script":"deva","dir":"ltr","group":"nepal","hello":"𑐣𑐾𑐥𑐵𑐮 𑐨𑐵𑐲𑐵","core":true,"fallback":["ne","en"],"keyboard":"deva","voice":"mms-tts-new"},
+  {"code":"ne","name":"नेपाली","en":"Nepali","html":"ne","script":"deva","dir":"ltr","group":"nepal","hello":"नमस्ते","core":true,"fallback":["en"],"keyboard":"deva","voice":"ngo-nepali-tts-v1"},
+  {"code":"en","name":"English","en":"English","html":"en","script":"latn","dir":"ltr","group":"europe","hello":"Welcome","core":true,"fallback":[],"keyboard":"latn","voice":"kokoro"},
+  {"code":"hi","name":"हिन्दी","en":"Hindi","html":"hi","script":"deva","dir":"ltr","group":"asia","hello":"नमस्ते","fallback":["en"],"keyboard":"deva","voice":"kokoro"},
+  {"code":"zh-Hans","name":"简体中文","en":"Chinese (Simplified)","html":"zh-Hans","script":"hans","dir":"ltr","group":"asia","hello":"欢迎","fallback":["en"],"keyboard":"latn","voice":"kokoro","speech":"zh"},
+  {"code":"zh-Hant","name":"繁體中文","en":"Chinese (Traditional)","html":"zh-Hant","script":"hant","dir":"ltr","group":"asia","hello":"歡迎","fallback":["en"],"keyboard":"latn","voice":"kokoro","speech":"zh","derivedFrom":"zh-Hans"},
+  {"code":"ja","name":"日本語","en":"Japanese","html":"ja","script":"jpan","dir":"ltr","group":"asia","hello":"ようこそ","fallback":["en"],"keyboard":"kana","voice":"kokoro"},
+  {"code":"ko","name":"한국어","en":"Korean","html":"ko","script":"kore","dir":"ltr","group":"asia","hello":"환영합니다","fallback":["en"],"keyboard":"hangul","voice":null},
+  {"code":"bn","name":"বাংলা","en":"Bengali","html":"bn","script":"beng","dir":"ltr","group":"asia","hello":"স্বাগতম","fallback":["en"],"keyboard":"beng","voice":null},
+  {"code":"th","name":"ไทย","en":"Thai","html":"th","script":"thai","dir":"ltr","group":"asia","hello":"ยินดีต้อนรับ","fallback":["en"],"keyboard":"thai","voice":null},
+  {"code":"vi","name":"Tiếng Việt","en":"Vietnamese","html":"vi","script":"latn","dir":"ltr","group":"asia","hello":"Chào mừng","fallback":["en"],"keyboard":"latn","voice":null},
+  {"code":"id","name":"Bahasa Indonesia","en":"Indonesian","html":"id","script":"latn","dir":"ltr","group":"asia","hello":"Selamat datang","fallback":["en"],"keyboard":"latn","voice":null},
+  {"code":"ar","name":"العربية","en":"Arabic","html":"ar","script":"arab","dir":"rtl","group":"middle-east","hello":"أهلًا وسهلًا","fallback":["en"],"keyboard":"arab","voice":null},
+  {"code":"es","name":"Español","en":"Spanish","html":"es","script":"latn","dir":"ltr","group":"europe","hello":"Bienvenidos","fallback":["en"],"keyboard":"es","voice":"kokoro"},
+  {"code":"fr","name":"Français","en":"French","html":"fr","script":"latn","dir":"ltr","group":"europe","hello":"Bienvenue","fallback":["en"],"keyboard":"azerty","voice":"kokoro"},
+  {"code":"de","name":"Deutsch","en":"German","html":"de","script":"latn","dir":"ltr","group":"europe","hello":"Willkommen","fallback":["en"],"keyboard":"qwertz","voice":null},
+  {"code":"it","name":"Italiano","en":"Italian","html":"it","script":"latn","dir":"ltr","group":"europe","hello":"Benvenuti","fallback":["en"],"keyboard":"latn","voice":"kokoro"},
+  {"code":"pt","name":"Português","en":"Portuguese (Brazil)","html":"pt-BR","script":"latn","dir":"ltr","group":"europe","hello":"Boas-vindas","fallback":["en"],"keyboard":"pt","voice":"kokoro"},
+  {"code":"ru","name":"Русский","en":"Russian","html":"ru","script":"cyrl","dir":"ltr","group":"europe","hello":"Добро пожаловать","fallback":["en"],"keyboard":"cyrl","voice":null},
+  {"code":"nl","name":"Nederlands","en":"Dutch","html":"nl","script":"latn","dir":"ltr","group":"europe","hello":"Welkom","fallback":["en"],"keyboard":"latn","voice":null}
+ ]
+}

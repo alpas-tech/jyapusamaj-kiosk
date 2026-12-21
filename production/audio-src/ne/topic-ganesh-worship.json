@@ -1,0 +1,18 @@
+{
+ "id": "topic-ganesh-worship",
+ "hash": "872c9f87622b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7392,
+ "text": "नेवारहरूमा गणेश पूजा। विघ्न हटाउने हात्तीको टाउको भएका गणेशलाई हिन्दु र बौद्ध दुवैले हरेक नेवार संस्कारमा सबैभन्दा पहिले पुज्छन्। हरेक नेवार टोलको आफ्नै गणेश मन्दिर हुन्छ, र चारवटा ठूला विनायक मन्दिरले उपत्यकाको रक्षा गर्छन्।",
+ "seconds": 19.8,
+ "charsPerSec": 11.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

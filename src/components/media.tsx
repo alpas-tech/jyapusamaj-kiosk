@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, ReactNode } from 'react';
 import type { Photo, Voice, Lang, Recording, VideoClip } from '../types';
-import { url, useT, useLang, LANG_NAME, HTML_LANG, type Txt } from '../data';
+import { language } from '../i18n/packs';
+import { url, useT, useLang, langName, htmlLang, type Txt } from '../data';
 
 export { Icon } from '../ui/icons';
 import { Icon } from '../ui/icons';
@@ -22,12 +23,12 @@ export function quality(): Quality {
  *  from what they selected, or when the text is a draft / unverified. */
 export function LangNote({ txt, always = false }: { txt: Pick<Txt, 'lang' | 'status'>; always?: boolean }) {
   const { lang } = useLang(); const t = useT();
-  if (!always && txt.lang === lang && txt.status === 'source') return null;
+  if (!always && txt.lang === lang && (txt.status === 'source' || txt.status === 'reviewed')) return null;
   const s = txt.status === 'draft' ? t('statusDraft') : txt.status === 'sourced-unverified' ? t('statusUnverified') : null;
-  return <span className={`langnote ln-${txt.status}`}>{LANG_NAME[txt.lang]}{txt.lang !== lang && <> · {t(lang === 'ne' ? 'statusFallbackNe' : 'statusFallback')}</>}{s && <> · {s}</>}</span>;
+  return <span className={`langnote ln-${txt.status}`}>{langName(txt.lang)}{txt.lang !== lang && <> · {t(lang === 'new' ? 'statusFallback' : lang === 'ne' ? 'statusFallbackNe' : 'filmLangNote')}</>}{s && <> · {s}</>}</span>;
 }
 export function Tx({ txt, as: As = 'span', className }: { txt: Txt; as?: any; className?: string }) {
-  return <As lang={HTML_LANG[txt.lang]} className={className}>{txt.text}</As>;
+  return <As lang={htmlLang(txt.lang)} dir={language(txt.lang).dir} className={className}>{txt.text}</As>;
 }
 
 // ---------------------------------------------------------------- photographs
@@ -118,13 +119,14 @@ export const loadTiming = (u: string | null) => {
   return timingCache.get(u)!;
 };
 /** Words grouped into subtitle lines (same rule as the VTT generator). */
-export function lines(words: Timing['words'], maxChars = 42): { start: number; end: number; words: Timing['words'] }[] {
+const TIGHT = /[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff]/; // scripts written without spaces between words
+export function lines(words: Timing['words'], maxChars = TIGHT.test(words[0]?.[0] ?? '') ? 24 : 42): { start: number; end: number; words: Timing['words'] }[] {
   const out: { start: number; end: number; words: Timing['words'] }[] = []; let cur: Timing['words'] = [];
   const flush = () => { if (cur.length) out.push({ start: cur[0][1], end: cur[cur.length - 1][2], words: cur }); cur = []; };
   for (const w of words) {
     const len = cur.map(x => x[0]).join(' ').length + w[0].length + 1;
     if (cur.length && (len > maxChars || w[2] - cur[0][1] > 6)) flush();
-    cur.push(w); if (/[।॥.?!]["”’]?$/.test(w[0])) flush();
+    cur.push(w); if (/[।॥.?!。？！؟]["”’」』»]?$/.test(w[0])) flush();
   }
   flush(); return out;
 }
@@ -132,7 +134,7 @@ export function Subtitle({ timing, now, lang }: { timing: Timing | null; now: nu
   if (!timing) return null;
   const ls = lines(timing.words); const i = ls.findIndex((l, k) => now >= l.start - 0.05 && now < (ls[k + 1]?.start ?? l.end + 0.6));
   if (i < 0) return <p className="subtitle" />;
-  return <p className="subtitle" lang={HTML_LANG[lang]}>{ls[i].words.map(([w, s], k) => <span key={k} className={now >= s ? 'said' : ''}>{w} </span>)}</p>;
+  return <p className="subtitle" lang={htmlLang(lang)}>{ls[i].words.map(([w, s], k) => <span key={k} className={now >= s ? 'said' : ''}>{w}{TIGHT.test(w) ? '' : ' '}</span>)}</p>;
 }
 
 export function useAudioClock(audio: React.RefObject<HTMLAudioElement>) {
@@ -159,7 +161,7 @@ export function Narration({ v, lang }: { v: (Voice & { lang: Lang }) | null; lan
         <span className="dur">{Math.floor(v.duration / 60)}:{String(Math.round(v.duration % 60)).padStart(2, '0')}</span>
       </button>
       <div className="narr-meta">
-        <span className="langnote">{LANG_NAME[v.lang]}{v.lang !== lang && <> · {t('statusFallback')}</>}</span>
+        <span className="langnote">{langName(v.lang)}{v.lang !== lang && <> · {t(lang === 'new' ? 'statusFallback' : 'filmLangNote')}</>}</span>
         <span className="langnote ln-synthetic">{t('syntheticVoice')}</span>
       </div>
       <div className="progress"><div style={{ width: `${Math.min(100, (now / v.duration) * 100)}%` }} /></div>

@@ -32,6 +32,13 @@
   /* layers */
   --z-content: 1; --z-sill: 20; --z-sheet: 40; --z-warn: 60; --z-attract: 50;
 }
+/* Language packs bring their own font as 'Pack Text'. Dense scripts get smaller display sizes and more leading. */
+:root[data-script='hans'], :root[data-script='hant'], :root[data-script='jpan'], :root[data-script='kore'], :root[data-script='beng'], :root[data-script='thai'], :root[data-script='arab'] { --display: 'Pack Text', 'Eczar', 'Noto Sans', sans-serif; --body: 'Noto Sans', 'Pack Text', 'Noto Sans Devanagari', sans-serif; }
+:root[data-script='cyrl'], :root:lang(vi) { --display: 'Noto Sans', sans-serif; --t-hero: 4.6rem; --t-1: 3rem; --t-2: 2.1rem; --lh-tight: 1.16; }
+:root[data-script='hans'], :root[data-script='hant'], :root[data-script='jpan'], :root[data-script='kore'] { --t-hero: 4.6rem; --t-1: 3.1rem; --t-2: 2.15rem; --lh-tight: 1.25; --lh-body: 1.75; }
+:root[data-script='beng'], :root[data-script='thai'], :root[data-script='arab'] { --t-hero: 4.6rem; --t-1: 3rem; --t-2: 2.1rem; --lh-tight: 1.4; --lh-body: 1.8; }
+:root:lang(hi) { --t-hero: 5rem; --t-1: 3.3rem; --t-2: 2.3rem; --lh-tight: 1.22; --lh-body: 1.68; }
+:root:lang(de), :root:lang(nl), :root:lang(fr), :root:lang(es), :root:lang(it), :root:lang(pt), :root:lang(id) { --t-hero: 4.8rem; --t-1: 3.2rem; --t-2: 2.25rem; }
 /* Per-language type: Devanagari needs more leading and slightly smaller display sizes than Latin. */
 :root:lang(ne), :root:lang(new) { --t-hero: 5rem; --t-1: 3.3rem; --t-2: 2.3rem; --lh-tight: 1.22; --lh-body: 1.68; }
 :root[data-contrast='high'] { --bg: #000; --ink: #fff; --ink-2: #fff; --line: #ffd98a; --accent: #ffd98a; --gold: #ffd98a; --paper: #fff; --paper-ink: #000; --paper-ink-2: #000; --paper-line: #000; --red: #7a1c12; --scrim: 0 0 0; --stone-light: #fff; --w-body: 520; }

@@ -1,0 +1,18 @@
+{
+ "id": "topic-macha-janko",
+ "hash": "41cdde91e6b8",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7986,
+ "text": "मचा जंको, पास्नी। मचा जंको त्यो नेवार संस्कार हो जसमा बच्चाले पहिलो पटक ठोस खाना, भात, खान्छ। यो सामान्यतया छोरीका लागि करिब पाँच महिनामा र छोराका लागि करिब छ वा सात महिनामा, पुरोहित वा ज्योतिषीले तोकेको दिन गरिन्छ।",
+ "seconds": 17.8,
+ "charsPerSec": 12.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

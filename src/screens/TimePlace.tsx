@@ -1,5 +1,5 @@
 import { useMemo, useRef, useState, type PointerEvent as PE } from 'react';
-import { useData, useT, useText, url } from '../data';
+import { useData, useLang, useT, useText, htmlLang, url } from '../data';
 import { Backdrop, Btn, Chips, Cover, Icon, LivingPhoto, Credit, Listen, Rail, ScreenHead, Tx, LangNote } from '../ui/kit';
 import { href, go } from '../router';
 import cal from '../../content/experience/calendar.json'; import places from '../../content/map/places.json'; import base from '../../content/map/basemaps.json';
@@ -20,10 +20,11 @@ export function TimelineScreen() {
 export function CalendarScreen({ month }: { month?: string }) {
   const { byId } = useData(); const t = useT(); const tx = useText(); const g = new Date().getMonth() + 1, late = new Date().getDate() > 15 ? 1 : 0;
   const guess = cal.months.find(m => m.greg[late ? 0 : 1] === g)?.n ?? 1; const n = Math.max(1, Math.min(12, +(month ?? guess) || guess)); const m = cal.months[n - 1]; const list = m.topics.map(x => byId.get(x)!).filter(Boolean); const lead = list.find(e => e.photos.hero) ?? list[0];
+  const { lang } = useLang(); const months = ([a, b]: number[]) => { const f = new Intl.DateTimeFormat(htmlLang(lang === 'new' ? 'ne' : lang), { month: 'short', timeZone: 'UTC', numberingSystem: 'latn' }); return `${f.format(Date.UTC(2024, a - 1, 9))} – ${f.format(Date.UTC(2024, b - 1, 9))}`; };
   const pick = (x: number) => { history.replaceState(null, '', `#/calendar/${(x + 11) % 12 + 1}`); dispatchEvent(new HashChangeEvent('hashchange')); };
   return <div className="cal"><div className="cal-env" key={lead?.id}>{lead?.photos.hero ? <LivingPhoto p={lead.photos.hero} playing /> : <Backdrop name="calendar" />}</div><div className="cal-shade" />
     <div className="wheel" role="radiogroup" aria-label={t('calendar')}>{cal.months.map((x, i) => { const a = (i - n + 1) / 12 * Math.PI * 2 - Math.PI / 2; const f = x.n === n; return <button key={x.n} role="radio" aria-checked={f} className={`moon ${f ? 'on' : ''}`} style={{ left: `${50 + Math.cos(a) * 41}%`, top: `${50 + Math.sin(a) * 41}%` }} onClick={() => pick(x.n)}><b lang="new">{x.new}</b><small>{x.rom}</small></button>; })}
-      <div className="wheel-hub"><small>{t('monthN')} {n}</small><b lang="new">{m.new}</b><span>{m.rom}</span><em>{m.span}</em><div className="row"><Btn icon="prev" kind="quiet" onClick={() => pick(n - 1)} aria-label={t('previous')} /><Btn icon="next" kind="quiet" onClick={() => pick(n + 1)} aria-label={t('next')} /></div></div></div>
+      <div className="wheel-hub"><small>{t('monthN')} {n}</small><b lang="new">{m.new}</b><span>{m.rom}</span><em>{months(m.greg)}</em><div className="row"><Btn icon="prev" kind="quiet" onClick={() => pick(n - 1)} aria-label={t('previous')} /><Btn icon="next" kind="quiet" onClick={() => pick(n + 1)} aria-label={t('next')} /></div></div></div>
     <section className="cal-list"><ScreenHead title={t('calendar')} lede={t('calendarNote')} /><Rail resetKey={String(n)}><div className="cal-cards">{list.map((e, i) => <a key={e.id} href={href(`topic/${e.id}`)} className={`cal-card ${i ? '' : 'lead'}`}><Cover e={e} /><span><Tx txt={tx.title(e)} as="b" /><Tx txt={tx.summary(e)} as="small" /></span></a>)}</div></Rail>{lead && <LangNote txt={tx.summary(lead)} />}</section></div>;
 }
 const merc = (la: number) => Math.log(Math.tan(Math.PI / 4 + la * Math.PI / 360));

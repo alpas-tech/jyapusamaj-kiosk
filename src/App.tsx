@@ -1,6 +1,7 @@
 import { Component, useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { useRoute, go } from './router';
-import { useT, useLang, LANG_NAME, HTML_LANG, type Lang } from './data';
+import { useT, useLang, langName, htmlLang, CORE } from './data';
+import { LanguageSheet, useLanguages } from './ui/Languages';
 import { getConfig, native, set, useSettings, useConfig, logError } from './core/store';
 import { useSession, useHeartbeat } from './core/session';
 import { useVolumeSync, stopAll } from './core/media';
@@ -20,10 +21,11 @@ import { PlayScreen, QuizScreen } from './screens/Play';
 import { GuidesScreen, ConnectionsScreen, SearchScreen, CharactersScreen } from './screens/Discover';
 import { AboutScreen, CreditsScreen } from './screens/About';
 
-const LANGS: Lang[] = ['new', 'ne', 'en'];
 export function LangSwitch() {
-  const { lang, setLang } = useLang(); const t = useT();
-  return <div className="lang-switch" role="radiogroup" aria-label={t('chooseLanguage')}>{LANGS.map(l => <button key={l} role="radio" aria-checked={lang === l} lang={HTML_LANG[l]} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{LANG_NAME[l]}</button>)}</div>;
+  const { lang, setLang } = useLang(); const t = useT(); const all = useLanguages(); const [open, setOpen] = useState(false); const more = all.length > CORE.length, other = !CORE.includes(lang);
+  return <><div className="lang-switch" role="radiogroup" aria-label={t('chooseLanguage')}>{CORE.map(l => <button key={l} role="radio" aria-checked={lang === l} lang={htmlLang(l)} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{langName(l)}</button>)}
+    {more && <button className={`lang-more ${other ? 'on' : ''}`} onClick={() => setOpen(true)} aria-haspopup="dialog" aria-label={t('otherLanguages')}><Icon name="globe" />{other && <span lang={htmlLang(lang)}>{langName(lang)}</span>}</button>}</div>
+    {open && <LanguageSheet onClose={() => setOpen(false)} />}</>;
 }
 export function VolumeControl() {
   const s = useSettings(); const t = useT(); const [open, setOpen] = useState(false); const ref = useRef<HTMLDivElement>(null);
@@ -112,14 +114,14 @@ export default function App() {
   const [phase, setPhase] = useState<Phase>(() => location.hash.replace(/^#\/?/, '') ? 'visit' : cfg.attract.enabled ? 'attract' : 'welcome');
   const [access, setAccess] = useState(false); const [confirmEnd, setConfirmEnd] = useState(false);
   const reset = useCallback(() => {
-    setLang(getConfig().defaultLang); setAccess(false); setConfirmEnd(false);
+    void setLang(getConfig().defaultLang).then(ok => { if (!ok) void setLang('new'); }); setAccess(false); setConfirmEnd(false);
     try { sessionStorage.clear(); } catch { /* storage may be off */ }
     history.replaceState(null, '', '#/'); dispatchEvent(new HashChangeEvent('hashchange'));
     setPhase(getConfig().attract.enabled ? 'attract' : 'welcome');
   }, [setLang]);
   const session = useSession(phase !== 'attract', reset); useHeartbeat(); useVolumeSync();
   useEffect(() => { if (r.length && phase !== 'visit') setPhase('visit'); }, [r.join('/')]);
-  useEffect(() => { setLang(cfg.defaultLang); }, [cfg.defaultLang]);
+  useEffect(() => { void setLang(cfg.defaultLang); }, [cfg.defaultLang]);
   useEffect(() => { setAccess(false); }, [r.join('/')]);
   useEffect(() => { const f = (e: ErrorEvent) => logError('window', e.error ?? e.message), g = (e: PromiseRejectionEvent) => logError('promise', e.reason); addEventListener('error', f); addEventListener('unhandledrejection', g); return () => { removeEventListener('error', f); removeEventListener('unhandledrejection', g); }; }, []);
   const key = r.join('/');

@@ -16,7 +16,9 @@ const P: Record<string, string> = {
   grid: 'M5 5H14V14H5ZM18 5H27V14H18ZM5 18H14V27H5ZM18 18H27V27H18Z', shuffle: 'M4 9H9L21 23H28M4 23H9L12 19.5M18 12.5L21 9H28M25 6L28 9L25 12M25 20L28 23L25 26', sound: 'M4 16H6M9 10V22M13 6V26M17 11V21M21 8V24M25 13V19M28 16H29', steps: 'M4 26H11V20H18V14H25V8H29', source: 'M7 4H20L26 10V28H7ZM20 4V10H26M11 16H22M11 21H22',
 };
 const SOLID = new Set(['play', 'pause']);
+/** Arrows that mean forward or back turn round in right-to-left languages. */
+const DIR = new Set(['back', 'next', 'prev']);
 export function Icon({ name, size }: { name: string; size?: number }) {
-  return <svg className="icon" viewBox="0 0 32 32" aria-hidden style={size ? { width: `${size / 20}rem`, height: `${size / 20}rem` } : undefined} fill={SOLID.has(name) ? 'currentColor' : 'none'}
+  return <svg className={`icon ${DIR.has(name) ? 'icon-dir' : ''}`} viewBox="0 0 32 32" aria-hidden style={size ? { width: `${size / 20}rem`, height: `${size / 20}rem` } : undefined} fill={SOLID.has(name) ? 'currentColor' : 'none'}
     stroke={SOLID.has(name) ? 'none' : 'currentColor'} strokeWidth="2.1" strokeLinejoin="miter" strokeLinecap="square"><path d={P[name] ?? P.info} /></svg>;
 }

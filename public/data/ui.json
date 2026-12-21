@@ -219,7 +219,15 @@
     "zoomIn": "Closer",
     "zoomOut": "Farther",
     "aboutSamaj": "Jyapu Samaj",
-    "story_": "Story"
+    "story_": "Story",
+    "otherLanguages": "Other languages",
+    "allLanguages": "All",
+    "languageSearch": "Find a language",
+    "languageFailed": "This language could not be opened. Please choose another.",
+    "region_nepal": "Nepal",
+    "region_asia": "Asia",
+    "region_europe": "Europe",
+    "region_middle-east": "Middle East"
   },
   "ne": {
     "_status": "draft-needs-review",
@@ -442,7 +450,15 @@
     "zoomIn": "नजिक",
     "zoomOut": "टाढा",
     "aboutSamaj": "ज्यापु समाज",
-    "story_": "कथा"
+    "story_": "कथा",
+    "otherLanguages": "अन्य भाषाहरू",
+    "allLanguages": "सबै",
+    "languageSearch": "भाषा खोज्नुहोस्",
+    "languageFailed": "यो भाषा खोल्न सकिएन। कृपया अर्को छान्नुहोस्।",
+    "region_nepal": "नेपाल",
+    "region_asia": "एसिया",
+    "region_europe": "युरोप",
+    "region_middle-east": "मध्यपूर्व"
   },
   "new": {
     "home": "मू पौ",

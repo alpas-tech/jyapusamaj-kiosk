@@ -1,0 +1,699 @@
+{
+ "date": "2026-12-21T09:30:02.774Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "attract",
+   "name": "attract-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": ""
+  },
+  {
+   "route": "welcome",
+   "name": "welcome-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "welcome  : Jyapu Samaj, Lalitpur"
+   ],
+   "title": ""
+  },
+  {
+   "route": "",
+   "name": "home-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Newar music tradition······· ·⟧"
+  },
+  {
+   "route": "explore",
+   "name": "explore-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    " \"⟦Craftsmanship·····⟧\"",
+    " \"7 ⟦topics···⟧\""
+   ],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Choose a theme·····⟧"
+  },
+  {
+   "route": "category/festivals",
+   "name": "category_festivals-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Festivals & Jatras······· ⟧"
+  },
+  {
+   "route": "category/food",
+   "name": "category_food-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Food & Feasts·····⟧"
+  },
+  {
+   "route": "topic/dhime",
+   "name": "topic_dhime-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Dhime (Dhimay) drum······· ⟧"
+  },
+  {
+   "route": "topic/haku-patasi/steps",
+   "name": "topic_haku-patasi_steps-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Haku Patasi (black sari with red border)······· ······· ⟧"
+  },
+  {
+   "route": "topic/krishna-mandir/anatomy",
+   "name": "topic_krishna-mandir_anatomy-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Krishna Mandir, Patan······· ·⟧"
+  },
+  {
+   "route": "topic/yomari-punhi/words",
+   "name": "topic_yomari-punhi_words-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "keep: Yomari",
+    "keep: Punhi",
+    "keep: Yomari phonegu",
+    "keep: Bayo and Mayo",
+    "langnote ln-source: English",
+    "listen-t: English"
+   ],
+   "title": "⟦Yomari Punhi·····⟧"
+  },
+  {
+   "route": "topic/mataya/related",
+   "name": "topic_mataya_related-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Mataya (Festival of Lights of Patan)······· ······⟧"
+  },
+  {
+   "route": "topic/history-of-lalitpur/history",
+   "name": "topic_history-of-lalitpur_history-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦History of Lalitpur (Patan)······· ···⟧"
+  },
+  {
+   "route": "topic/kachila",
+   "name": "topic_kachila-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Kachila···⟧"
+  },
+  {
+   "route": "topic/dhime/sources",
+   "name": "topic_dhime_sources-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Dhime (Dhimay) drum······· ⟧"
+  },
+  {
+   "route": "story/story-yomari-punhi",
+   "name": "story_story-yomari-punhi-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "langnote ln-source: English"
+   ],
+   "title": "⟦The harvest is in······⟧"
+  },
+  {
+   "route": "stories",
+   "name": "stories-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Stories···⟧"
+  },
+  {
+   "route": "watch",
+   "name": "watch-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "screenpic: Janak Bhatta",
+    "screenpic: Krish Dulal"
+   ],
+   "title": "⟦Cinema···⟧"
+  },
+  {
+   "route": "watch/story-rice-cultivation",
+   "name": "watch_story-rice-cultivation-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "screenpic: Janak Bhatta",
+    "screenpic: Krish Dulal",
+    "vs-top: English"
+   ],
+   "title": "⟦Cinema···⟧"
+  },
+  {
+   "route": "photos",
+   "name": "photos-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Photographs····⟧ 414"
+  },
+  {
+   "route": "listen",
+   "name": "listen-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "muted: English",
+    "listen-t: English"
+   ],
+   "title": "⟦Listening room·····⟧"
+  },
+  {
+   "route": "timeline",
+   "name": "timeline-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Timeline···⟧"
+  },
+  {
+   "route": "calendar/10",
+   "name": "calendar_10-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "moon : Kachhala",
+    "moon : Thinla",
+    "moon : Pwanhela",
+    "moon : Sila",
+    "moon : Chila",
+    "moon : Chaula",
+    "moon : Bachhala",
+    "moon : Tachhala",
+    "moon : Dila",
+    "moon on: Gunla",
+    "moon : Yanla",
+    "moon : Kaula",
+    "wheel-hub: Gunla",
+    "wheel-hub: Jul – Aug"
+   ],
+   "title": "⟦Festival year·····⟧"
+  },
+  {
+   "route": "calendar/2",
+   "name": "calendar_2-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "moon : Kachhala",
+    "moon on: Thinla",
+    "moon : Pwanhela",
+    "moon : Sila",
+    "moon : Chila",
+    "moon : Chaula",
+    "moon : Bachhala",
+    "moon : Tachhala",
+    "moon : Dila",
+    "moon : Gunla",
+    "moon : Yanla",
+    "moon : Kaula",
+    "wheel-hub: Thinla",
+    "wheel-hub: Nov – Dec"
+   ],
+   "title": "⟦Festival year·····⟧"
+  },
+  {
+   "route": "map/patan",
+   "name": "map_patan-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Heritage map·····⟧"
+  },
+  {
+   "route": "map/valley",
+   "name": "map_valley-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Heritage map·····⟧"
+  },
+  {
+   "route": "architecture",
+   "name": "architecture-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Newar Pagoda Architecture······· ··⟧"
+  },
+  {
+   "route": "music",
+   "name": "music-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Dhime (Dhimay) drum······· ⟧"
+  },
+  {
+   "route": "music/mwali",
+   "name": "music_mwali-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Mwali (Muhali)·····⟧"
+  },
+  {
+   "route": "food",
+   "name": "food-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Food··⟧"
+  },
+  {
+   "route": "food/yomari",
+   "name": "food_yomari-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Food··⟧"
+  },
+  {
+   "route": "clothing",
+   "name": "clothing-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    "credit \"Uray1130 · CC BY-SA 3.0\""
+   ],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Dress··⟧"
+  },
+  {
+   "route": "clothing/haku-patasi",
+   "name": "clothing_haku-patasi-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    "credit \"Wikimedman · CC BY-SA 4.0\""
+   ],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Dress··⟧"
+  },
+  {
+   "route": "language",
+   "name": "language-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "wcard-b: Jyapu",
+    "wcard-b: tikijhya",
+    "wcard-b: sanjhya",
+    "wcard-b: gajhya",
+    "wcard-b: pasukha jhya",
+    "wcard-b: lunjhya",
+    "wcard-b: paubha",
+    "wcard-b: Pun"
+   ],
+   "title": "⟦Nepal Bhasa····⟧"
+  },
+  {
+   "route": "script",
+   "name": "script-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    ": kha",
+    ": gha",
+    ": nga",
+    ": cha",
+    ": jha",
+    ": nya",
+    ": tta",
+    ": ttha",
+    ": dda",
+    ": ddha",
+    ": nna",
+    ": tha",
+    ": dha",
+    ": pha",
+    ": bha",
+    ": sha",
+    ": ssa",
+    "egs f-newa: sayn kaytā",
+    "egs f-newa: Pulukisi",
+    "egs f-newa: kwakha"
+   ],
+   "title": "⟦Nepal Lipi····⟧"
+  },
+  {
+   "route": "play",
+   "name": "play-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Play··⟧"
+  },
+  {
+   "route": "play/memory",
+   "name": "play_memory-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Find the pairs·····⟧"
+  },
+  {
+   "route": "play/puzzle",
+   "name": "play_puzzle-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Mend the picture······⟧"
+  },
+  {
+   "route": "play/order",
+   "name": "play_order-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Put it in order······⟧"
+  },
+  {
+   "route": "play/match",
+   "name": "play_match-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    " : Dilā",
+    " : khen",
+    " : Pwanhelā",
+    " : hāku parsi"
+   ],
+   "title": "⟦Match the words······⟧"
+  },
+  {
+   "route": "quiz",
+   "name": "quiz-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Who opened the Jyapu Museum in Lalitpur?······· ······· ⟧"
+  },
+  {
+   "route": "guides",
+   "name": "guides-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Companions····⟧"
+  },
+  {
+   "route": "guides/grandmother",
+   "name": "guides_grandmother-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Yomari Punhi·····⟧"
+  },
+  {
+   "route": "connections/dhime",
+   "name": "connections_dhime-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Connections····⟧"
+  },
+  {
+   "route": "search",
+   "name": "search-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": ""
+  },
+  {
+   "route": "about",
+   "name": "about-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "listen-t: English"
+   ],
+   "title": "⟦Jyapu Samaj, Lalitpur (Yala)······· ···⟧"
+  },
+  {
+   "route": "credits",
+   "name": "credits-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [
+    "muted: Content",
+    "muted: images"
+   ],
+   "title": "⟦Sources and credits······· ⟧"
+  },
+  {
+   "route": "credits/photos",
+   "name": "credits_photos-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    " \"⟦Entrance gate of Tanga Baha (\""
+   ],
+   "img": [],
+   "fixed": [
+    "cr-photos: S Pakhrin from DC, USA",
+    "src: https://commons.wikimedia.org/wiki/File:Bhaktapur,",
+    "cr-photos: Michel Royon (Royonx)",
+    "src: https://commons.wikimedia.org/wiki/File:Bhaktapur_",
+    "cr-photos: Chuck Moravec",
+    "src: https://commons.wikimedia.org/wiki/File:Bhaktapur_",
+    "cr-photos: Michel Royon (Royonx)",
+    "src: https://commons.wikimedia.org/wiki/File:N%C3%A9pal",
+    "cr-photos: Sudan Shrestha",
+    "src: https://commons.wikimedia.org/wiki/File:Paddy_Farm",
+    "cr-photos: Shadow Ayush",
+    "src: https://commons.wikimedia.org/wiki/File:Paddy_fiel",
+    "cr-photos: Owlf",
+    "src: https://commons.wikimedia.org/wiki/File:Machindran",
+    "cr-photos: Sudan Shrestha",
+    "src: https://commons.wikimedia.org/wiki/File:Paddy_Farm",
+    "cr-photos: Janak Bhatta",
+    "src: https://commons.wikimedia.org/wiki/File:Dahi_Chiur",
+    "cr-photos: Sudan Shrestha",
+    "src: https://commons.wikimedia.org/wiki/File:Paddy_Farm",
+    "cr-photos: Bijaya2043",
+    "src: https://commons.wikimedia.org/wiki/File:Tanga_Baha",
+    "cr-photos: Bijaya2043",
+    "src: https://commons.wikimedia.org/wiki/File:Tanga_Baha"
+   ],
+   "title": "⟦Sources and credits······· ⟧"
+  },
+  {
+   "route": "credits/sources",
+   "name": "credits_sources-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦Sources and credits······· ⟧"
+  },
+  {
+   "route": "nowhere",
+   "name": "nowhere-xx",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "⟦This page does not exist······· ··⟧"
+  }
+ ]
+}

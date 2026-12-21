@@ -1,0 +1,29 @@
+#!/usr/bin/env node
+// Language chooser and pack switching, with stand-in packs so every script and direction is tested before its
+// translation exists. The stand-ins are served by this script only and never written to dist/.
+//   node scripts/qa/chooser.mjs   → reports/screens/lang-*.jpg
+import fs from 'node:fs'; import path from 'node:path'; import puppeteer from 'puppeteer-core'; import { serve, chromePath } from './serve.mjs';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../..'); const out = path.join(ROOT, 'reports/screens'); fs.mkdirSync(out, { recursive: true });
+const langs = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/i18n/languages.json'))).languages.filter(l => !l.core);
+const srv = await serve(path.join(ROOT, 'dist')); const br = await puppeteer.launch({ executablePath: chromePath(), headless: 'new', args: ['--mute-audio'] }); let fail = 0;
+const ok = (n, c, d = '') => { if (!c) fail++; console.log(`${c ? 'ok  ' : 'FAIL'} ${n} ${d}`); };
+const pg = await br.newPage(); await pg.setViewport({ width: 1920, height: 1080 }); await pg.setBypassServiceWorker(true); await pg.setRequestInterception(true); pg.setDefaultTimeout(8000);
+pg.on('request', q => { const f = q.url().split('/data/packs/')[1]; if (!f) return q.continue(); const json = b => q.respond({ status: 200, contentType: 'application/json', body: JSON.stringify(b) });
+  if (f === 'index.json') return json({ packs: langs.map(l => ({ code: l.code, file: `data/packs/${l.code}.json`, format: 1, offered: true, fonts: [], coverage: {} })) });
+  const l = langs.find(x => `${x.code}.json` === f); if (l.code === 'nl') return q.respond({ status: 404 }); return json({ format: 1, lang: l.code, review: 'draft', ui: { home: l.hello, search: l.name }, t: {}, voice: {} }); });
+await pg.goto(srv.url + '#/'); await pg.waitForSelector('.attract'); await pg.click('.attract'); await pg.waitForSelector('.w-more'); await new Promise(r => setTimeout(r, 2200)); await pg.screenshot({ path: `${out}/lang-welcome.jpg`, type: 'jpeg', quality: 80 });
+ok('Nepal Bhasa is the first window and the default', await pg.evaluate(() => document.querySelector('.cwindow').classList.contains('default') && document.documentElement.lang === 'new'));
+await pg.click('.w-more'); await pg.waitForSelector('.lcard'); await new Promise(r => setTimeout(r, 900)); await pg.screenshot({ path: `${out}/lang-sheet.jpg`, type: 'jpeg', quality: 80 });
+const size = await pg.$$eval('.lcard', a => a.map(e => { const r = e.getBoundingClientRect(); return [r.width, r.height, e.scrollHeight - e.clientHeight, e.scrollWidth - e.clientWidth]; })); ok('cards are large and nothing is cut off', size.length === 8 && size.every(([w, h, a, b]) => w > 250 && h > 150 && a < 2 && b < 2), JSON.stringify(size[0]));
+const seen = new Set(); for (let i = 0; i < 4; i++) { (await pg.$$eval('.lcard b', a => a.map(e => e.textContent))).forEach(x => seen.add(x)); const n = await pg.$$('.sheet-lang .pager button'); if (n[1]) await n[1].click(); await new Promise(r => setTimeout(r, 150)); } ok('paging reaches every language', seen.size === langs.length + 3, `${seen.size}`);
+await pg.click('.lang-tools .btn'); await pg.waitForSelector('.sheet-lang .kbd'); for (const c of 'ara') await pg.evaluate(c => [...document.querySelectorAll('.sheet-lang .kbd button')].find(b => b.textContent === c).click(), c); await new Promise(r => setTimeout(r, 300)); await pg.screenshot({ path: `${out}/lang-search.jpg`, type: 'jpeg', quality: 80 });
+ok('search finds a language by its English name', (await pg.$$eval('.lcard b', a => a.map(e => e.textContent))).join() === 'العربية');
+await pg.click('.lcard'); await pg.waitForSelector('.home', { timeout: 6000 }).catch(() => {}); await new Promise(r => setTimeout(r, 2500)); ok('Arabic turns the page right to left', await pg.evaluate(() => document.documentElement.dir === 'rtl' && document.documentElement.lang === 'ar')); await pg.screenshot({ path: `${out}/lang-ar-home.jpg`, type: 'jpeg', quality: 80 });
+for (const r of ['topic/dhime', 'explore', 'search']) { await pg.evaluate(h => { location.hash = h; }, `#/${r}`); await new Promise(z => setTimeout(z, 1500)); await pg.screenshot({ path: `${out}/lang-ar-${r.replace('/', '_')}.jpg`, type: 'jpeg', quality: 80 }); }
+// keyboards: type in Korean and Japanese
+const to = async c => { await pg.click('.lang-more'); await pg.waitForSelector('.lang-tools .btn'); for (let i = 0; i < 4; i++) { const hit = await pg.evaluate(c => { const b = [...document.querySelectorAll('.lcard')].find(x => x.querySelector(`[lang="${c}"]`)); b?.click(); return !!b; }, c); if (hit) break; await pg.evaluate(() => document.querySelectorAll('.sheet-lang .pager button')[1]?.click()); await new Promise(r => setTimeout(r, 150)); } await new Promise(r => setTimeout(r, 700)); };
+const type = async ks => { for (const k of ks) { await pg.evaluate(k => [...document.querySelectorAll('.kbd button')].find(b => b.textContent === k)?.click(), k); await new Promise(r => setTimeout(r, 20)); } const v = await pg.$eval('.find-q input', e => e.value); await pg.evaluate(() => document.querySelector('.find-q .btn')?.click()); return v; };
+await to('ko'); ok('switching keeps the screen', await pg.evaluate(() => location.hash === '#/search' && document.documentElement.lang === 'ko')); const ko = await type([...'ㅊㅜㄱㅈㅔㅇㅡㅁㅏㄱ']); ok('Hangul is composed', ko === '축제으막', ko);
+await to('ja'); const ja = await type(['ま', 'つ', 'り', 'か', '゛', 'つ', '小']); ok('kana with voicing and small letters', ja === 'まつりがっ', ja);
+await to('nl'); ok('a pack that cannot be opened leaves the language as it was and says so', await pg.evaluate(() => document.documentElement.lang === 'ja' && !!document.querySelector('.lang-bad')));
+await br.close(); srv.close(); console.log(fail ? `${fail} failed` : 'all passed'); process.exit(fail ? 1 : 0);

@@ -1,0 +1,18 @@
+{
+ "id": "topic-chwasa",
+ "hash": "983ffd3e3460",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7915,
+ "text": "छ्वासः, चोकको चढाउने ठाउँ। छ्वासः पुराना नेवार सहरका चोबाटोमा रहेको ढुङ्गा वा खाडल हो, जहाँ नवजात शिशुको साल वा मृतकका लुगाजस्ता वस्तु राखिन्छन्। यसलाई छ्वासः अजिमा देवीको आसन मानिन्छ।",
+ "seconds": 16.2,
+ "charsPerSec": 11.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

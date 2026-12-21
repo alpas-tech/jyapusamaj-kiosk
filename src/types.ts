@@ -1,4 +1,5 @@
-export type Lang = 'new' | 'ne' | 'en';
+/** Language code from content/i18n/languages.json. 'new', 'ne' and 'en' are core; the others are packs. */
+export type Lang = string;
 export type L10n = { en: string; ne: string | null; new: string | null };
 export interface Voice { audio: string; subtitles: string | null; timing: string | null; duration: number; label: string; voice: string | null }
 export type Voices = Partial<Record<Lang, Voice>>;
