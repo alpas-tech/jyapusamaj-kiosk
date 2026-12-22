@@ -4,6 +4,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/pipeline/sw.mjs",
+    "build:test": "LINK_MEDIA=1 vite build && node scripts/pipeline/sw.mjs",
     "preview": "vite preview --port 4173",
     "admin": "vite --config admin/vite.config.mjs",
     "validate:entity": "node scripts/validate-entity.mjs",

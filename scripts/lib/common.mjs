@@ -43,7 +43,7 @@ export const writeText = (f, text) => {
 };
 export const walk = (d, ext = '.json') => !fs.existsSync(d) ? [] :
   fs.readdirSync(d, { withFileTypes: true }).flatMap(e =>
-    e.isDirectory() ? walk(path.join(d, e.name), ext) : e.name.endsWith(ext) ? [path.join(d, e.name)] : []).sort();
+    e.isDirectory() || (e.isSymbolicLink() && fs.statSync(path.join(d, e.name)).isDirectory()) ? walk(path.join(d, e.name), ext) : e.name.endsWith(ext) ? [path.join(d, e.name)] : []).sort();
 export const hash = s => crypto.createHash('sha1').update(typeof s === 'string' ? s : JSON.stringify(s)).digest('hex').slice(0, 12);
 export const rel = f => path.relative(ROOT, f);
 

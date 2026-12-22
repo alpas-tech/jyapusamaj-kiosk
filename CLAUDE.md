@@ -15,7 +15,7 @@ Offline museum kiosk for Jyapu Samaj, Lalitpur (32" Android touchscreen, 1920×1
 | Task | Command |
 |---|---|
 | Whole content pipeline | `npm run pipeline` (one stage: `node scripts/run.mjs <stage>`) |
-| Build | `npm run build` |
+| Build | `npm run build` (release; copies 3+ GB of media) · tests on this machine: `npm run build:test` (links media) |
 | Screens and layout | `node scripts/qa/screens.mjs [route …] --lang es` |
 | Behaviour | `npm run qa:flows` · languages: `node scripts/qa/chooser.mjs` |
 | Every route | `node scripts/run.mjs production:verify` |
