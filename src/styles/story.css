@@ -1,0 +1,105 @@
+/* ---------- media bar: one floating glass pill, shared by the story player and the video stage ---------- */
+.media-bar { position: absolute; inset: auto var(--safe) 1.4rem; z-index: 3; display: flex; align-items: center; gap: .5rem; padding: .5rem; padding-inline-end: .8rem; border-radius: var(--pill); background: var(--glass); color: var(--ink); box-shadow: inset 0 0 0 1px var(--glass-line), var(--e2); -webkit-backdrop-filter: blur(22px) saturate(1.25); backdrop-filter: blur(22px) saturate(1.25); opacity: 0; transform: translateY(1.4rem); pointer-events: none; transition: opacity var(--d) var(--ease), transform var(--d) var(--ease); }
+.media-bar .btn.glass, .media-bar .vol > .btn { background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; color: var(--ink); }
+.media-bar .btn.glass.on { background: var(--ink); color: var(--bg); }
+.media-bar .btn.primary.big { min-width: var(--touch-lg); }
+.bar-line { flex: 1; min-width: 0; display: flex; align-items: center; gap: .5rem; }
+.bar-sep { width: 1px; height: 2.4rem; margin: 0 .3rem; background: var(--line-2); flex: none; }
+.time { font-variant-numeric: tabular-nums; min-width: 3.6rem; text-align: center; font-size: 1.05rem; font-weight: var(--w-strong); color: var(--ink-2); }
+:root[data-quality=low] .media-bar { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface); }
+:root[data-contrast=high] .media-bar { box-shadow: inset 0 0 0 .12rem var(--glass-line); }
+
+/* seek bar: always left to right, the narration or film clock drives it */
+.seek { flex: 1; min-width: 6rem; height: var(--touch); display: flex; align-items: center; touch-action: none; cursor: pointer; direction: ltr; }
+.seek-track { position: relative; width: 100%; height: .42rem; border-radius: var(--pill); }
+.seek-track::before { content: ''; position: absolute; inset: 0; border-radius: inherit; background: currentColor; opacity: .2; }
+.seek-track i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: inherit; background: var(--accent); }
+.seek-track i::after { content: ''; position: absolute; right: -.8rem; top: 50%; width: 1.6rem; height: 1.6rem; margin-top: -.8rem; border-radius: 50%; background: var(--on-photo); box-shadow: 0 0 0 .3rem var(--accent-soft), 0 .2rem .7rem rgb(0 0 0 / .35); transition: transform var(--d-fast) var(--spring); }
+.seek:active .seek-track i::after { transform: scale(1.18); }
+.seek-track em { position: absolute; top: -.25rem; bottom: -.25rem; width: .2rem; margin-left: -.1rem; border-radius: var(--pill); background: currentColor; opacity: .5; }
+:root[data-contrast=high] .seek-track::before { opacity: .5; }
+
+/* ---------- story player: a full-bleed scene, subtitles, the narrator and one control bar ---------- */
+.immersive { grid-template-rows: 1fr; }
+.story { position: fixed; inset: 0; z-index: 1; overflow: hidden; background: var(--charcoal); color: var(--on-photo); }
+.story-stage, .scene { position: absolute; inset: 0; }
+.scene { opacity: 0; transition: opacity var(--d-scene) ease; } .scene.on { opacity: 1; }
+.scene-recon { width: 100%; height: 100%; object-fit: contain; background: var(--charcoal); }
+.story-shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgb(var(--scrim) / .9), rgb(var(--scrim) / .42) 26%, transparent 48%), linear-gradient(180deg, rgb(var(--scrim) / .78), rgb(var(--scrim) / .2) 22%, transparent 34%); }
+.story.ui .media-bar { opacity: 1; transform: none; pointer-events: auto; }
+
+/* top: back, story and scene titles with the scene progress, languages */
+.story-head { position: absolute; inset: 1.6rem var(--safe) auto; z-index: 3; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1.8rem; align-items: start; }
+.story-head > .btn, .story-head > .lang-switch { transition: opacity var(--d) var(--ease), transform var(--d) var(--ease); }
+.story-head > .btn.glass, .story .lang-switch { background: var(--glass); color: var(--ink); box-shadow: inset 0 0 0 1px var(--glass-line); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+.story .lang-switch button { color: var(--ink-2); } .story .lang-switch button.on { color: var(--bg); }
+:root[data-quality=low] .story .lang-switch { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface); }
+.story:not(.ui) .story-head > .btn, .story:not(.ui) .story-head > .lang-switch { opacity: 0; transform: translateY(-.8rem); pointer-events: none; }
+.story-title { display: grid; justify-items: start; gap: .25rem; min-width: 0; padding-top: .1rem; }
+.story-title .kicker { font-size: 1.1rem; font-weight: var(--w-strong); letter-spacing: .02em; color: var(--gold); text-shadow: 0 0 1rem rgb(0 0 0 / .5); }
+:root[data-theme=day] .story-title .kicker { color: #F1CE8C; }
+.story-title h1 { font-size: var(--t-2); max-width: 46rem; text-shadow: 0 .2rem 1.8rem rgb(0 0 0 / .45); animation: rise var(--d-slow) var(--ease) both; }
+.story-scenes { display: flex; align-items: center; gap: .35rem; margin-top: .2rem; margin-inline-start: -.3rem; }
+.story-scenes button { position: relative; width: 4.4rem; height: 2.4rem; padding: 0 .3rem; flex: none; border-radius: var(--pill); }
+.story-scenes button::before, .story-scenes i { content: ''; position: absolute; inset-inline: .3rem; top: 50%; height: .3rem; margin-top: -.15rem; border-radius: var(--pill); }
+.story-scenes button::before { background: rgb(255 249 241 / .3); }
+.story-scenes i { inset-inline-end: auto; width: 0; background: var(--on-photo); transition: width 260ms linear; }
+.story-scenes .done i { width: calc(100% - .6rem); background: rgb(255 249 241 / .85); }
+.story-scenes .on::before { background: rgb(255 249 241 / .38); }
+.story-n { margin-inline-start: .7rem; font-size: 1rem; font-weight: var(--w-strong); font-variant-numeric: tabular-nums; color: rgb(255 249 241 / .78); text-shadow: 0 0 .8rem rgb(0 0 0 / .5); white-space: nowrap; }
+
+/* where the picture comes from, kept small */
+.story-prov { position: absolute; inset-inline-end: var(--safe); top: 6.6rem; z-index: 2; max-width: 26rem; display: grid; justify-items: end; gap: .25rem; text-align: end; font-size: var(--t-micro); line-height: 1.4; color: rgb(255 249 241 / .74); text-shadow: 0 0 .7rem rgb(0 0 0 / .7); transition: opacity var(--d) var(--ease); }
+.story-cap { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.story-prov .credit { opacity: .85; justify-content: flex-end; }
+.story:not(.ui) .story-prov { opacity: .6; }
+
+/* the narrator: a portrait with a gold ring and a discreet label */
+.story-who { position: absolute; inset-inline-start: var(--safe); bottom: 8.8rem; z-index: 2; display: flex; align-items: center; gap: 1.1rem; max-width: 24rem; padding: .45rem; padding-inline-end: 1.6rem; border-radius: var(--pill); background: rgb(var(--scrim) / .42); box-shadow: inset 0 0 0 1px rgb(255 249 241 / .12); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); transition: transform var(--d-slow) var(--ease); }
+.story .medal-xl { width: 7.4rem; height: 7.4rem; border: 0; box-shadow: 0 0 0 .2rem var(--gold), 0 .8rem 2rem rgb(0 0 0 / .4); transition: box-shadow var(--d) var(--ease); }
+.story.playing .medal-xl { box-shadow: 0 0 0 .2rem var(--gold), 0 0 0 .6rem rgb(224 184 114 / .2), 0 .8rem 2rem rgb(0 0 0 / .4); }
+.story-who > span:last-child { display: grid; gap: .1rem; min-width: 0; line-height: 1.3; }
+.story-who b { font: 600 1.45rem/1.2 var(--display); }
+.story-who small { font-size: var(--t-micro); color: rgb(255 249 241 / .72); }
+.story-who .langnote { color: rgb(255 249 241 / .6); }
+:root[data-quality=low] .story-who { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(var(--scrim) / .78); }
+
+/* subtitles: large, calm, the spoken words brighten as they are said */
+.story-sub { position: absolute; inset-inline: 27rem; bottom: 9.6rem; z-index: 2; text-align: center; pointer-events: none; transition: transform var(--d-slow) var(--ease); }
+.story-sub .subtitle { font: 560 2.2rem/1.42 var(--body); color: rgb(255 249 241 / .6); text-wrap: balance; text-shadow: 0 .1rem .3rem rgb(0 0 0 / .85), 0 0 1.6rem rgb(0 0 0 / .6); }
+.story-sub .subtitle span.said { color: var(--on-photo); }
+.story-sub .subtitle:empty { display: none; }
+:root[data-contrast=high] .story-sub .subtitle { display: inline; padding: .1em .4em; background: #000; color: #fff; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.story:not(.ui) .story-who, .story:not(.ui) .story-sub { transform: translateY(5.8rem); }
+
+/* end of the story, or a recording that cannot be played */
+.story-end { position: absolute; inset: 0; z-index: 2; display: grid; place-content: center; justify-items: center; gap: 1.6rem; padding: 0 12rem 6rem; text-align: center; background: rgb(var(--scrim) / .74); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); animation: fade var(--d-slow) var(--ease) both; }
+.story-end > * { animation: rise var(--d-slow) var(--ease) both; } .story-end > :nth-child(2) { animation-delay: 90ms; } .story-end > :nth-child(3) { animation-delay: 180ms; }
+.story-end h2 { font-size: var(--t-1); max-width: 56rem; } .story-end p { max-width: 50rem; font-size: 1.3rem; color: rgb(255 249 241 / .85); }
+.story-end .row { justify-content: center; gap: 1rem; }
+.story-end .btn.glass { color: var(--on-photo); background: rgb(255 255 255 / .14); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .24); }
+.story-count { display: inline-flex; align-items: center; gap: .8rem; font-size: var(--t-small); color: rgb(255 249 241 / .75); }
+.story-count i { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: conic-gradient(var(--on-photo) calc(var(--p) * 1turn), rgb(255 249 241 / .2) 0); -webkit-mask: radial-gradient(closest-side, transparent 66%, #000 69%); mask: radial-gradient(closest-side, transparent 66%, #000 69%); transition: background var(--d); }
+:root[data-quality=low] .story-end { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(var(--scrim) / .9); }
+
+/* ---------- video stage: licensed clips and story films ---------- */
+.vstage { position: fixed; inset: 0; z-index: var(--z-sheet); overflow: hidden; background: var(--charcoal); color: var(--on-photo); animation: fade var(--d) var(--ease) both; }
+.vstage { bottom: var(--sill); } .vstage.vs-full { bottom: 0; } /* above the dock, except in the full-screen story player */
+.vstage video { width: 100%; height: 100%; object-fit: contain; }
+.vs-top { position: absolute; inset: 0 0 auto; z-index: 2; display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; padding: 1.6rem var(--safe) 5rem; background: linear-gradient(rgb(var(--scrim) / .86), transparent); opacity: 0; pointer-events: none; transition: opacity var(--d) var(--ease); }
+.vs-top h1 { font-size: var(--t-2); text-shadow: 0 .2rem 1.6rem rgb(0 0 0 / .4); } .vs-top small { display: block; margin-top: .4rem; max-width: 72rem; font-size: var(--t-small); line-height: 1.4; color: rgb(255 249 241 / .75); }
+.ui > .vs-top { opacity: 1; pointer-events: auto; } .ui > .media-bar { opacity: 1; transform: none; pointer-events: auto; }
+.vstage .center-panel p { color: rgb(255 249 241 / .8); }
+video::cue { background: rgb(var(--scrim) / .72); color: var(--on-photo); font-size: 1.9rem; line-height: 1.4; }
+
+/* ---------- photograph viewer: the photograph on a dark stage, a calm caption card below ---------- */
+.viewer { position: fixed; inset: 0; bottom: var(--sill); z-index: var(--z-sheet); display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 1rem; padding-bottom: .4rem; background: var(--charcoal); color: var(--on-photo); animation: fade var(--d) var(--ease) both; }
+.viewer-pic { min-height: 0; overflow: hidden; touch-action: none; padding: 1.6rem var(--safe) 0; }
+.viewer-pic img { width: 100%; height: 100%; object-fit: contain; animation: pop var(--d) var(--ease) both; filter: drop-shadow(0 1.4rem 3rem rgb(0 0 0 / .45)); }
+.viewer-bar { display: flex; align-items: center; gap: .5rem; margin: 0 var(--safe); padding: .6rem; border-radius: var(--r-lg); background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line), var(--e2); animation: rise var(--d) var(--ease) both; }
+.viewer-bar .btn.glass { background: var(--surface-2); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.viewer-n { min-width: 5.4rem; text-align: center; font-size: 1.05rem; font-weight: var(--w-strong); font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.viewer-cap { flex: 1; min-width: 0; display: grid; gap: .15rem; padding: 0 1.2rem; font-size: var(--t-small); line-height: 1.38; color: var(--ink-2); }
+.viewer-cap a { justify-self: start; } .viewer-cap b { font: 600 1.45rem/1.2 var(--display); color: var(--ink); }
+.viewer-cap > span:not(.credit) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.viewer-cap .credit { color: var(--ink-3); opacity: 1; }

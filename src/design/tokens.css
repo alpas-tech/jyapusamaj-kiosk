@@ -6,31 +6,46 @@
 @font-face { font-family: 'Noto Sans Newa'; src: url('../../public/fonts/NotoSansNewa.ttf') format('truetype'); font-display: swap; }
 @font-face { font-family: 'Nithya Ranjana'; src: url('../../public/fonts/NithyaRanjanaNU-Regular.otf') format('opentype'); font-display: swap; }
 :root { --full: 100vh; } @supports (height: 100dvh) { :root { --full: 100dvh; } } /* older kiosk WebViews have no dvh */
+/* v2 palette. Two themes: Dusk (default, a temple courtyard after sunset) and Day (lime-washed walls in daylight).
+   Text on photographs always uses --on-photo over a scrim, so photographs read the same in both themes. */
 :root {
   /* brand */
-  --red: #8B3026; --red-deep: #6b2119; --red-bright: #b04534; --gold: #D4AF67; --gold-deep: #7d5a1c; --wood: #38251C; --wood-deep: #241711;
-  --ivory: #F6EFE3; --ivory-2: #ebdfca; --black: #171513; --terracotta: #B96937; --green: #596B50; --stone: #8A857D;
-  --stone-ink: #5f5a53;  /* stone darkened for text on ivory, 5.9:1 */  --stone-light: #cfc7ba; /* on dark, 10:1 */
-  /* semantic */
-  --bg: var(--black); --ink: var(--ivory); --ink-2: var(--stone-light); --line: rgb(212 175 103 / .34); --accent: var(--gold);
-  --paper: var(--ivory); --paper-ink: #2a1b14; --paper-ink-2: var(--stone-ink); --paper-line: rgb(56 37 28 / .2);
-  --ok: #7f9c6f; --bad: #d0674f; --scrim: 23 21 19;
+  --brick: #8B3026; --sindoor: #D9573B; --gold: #E0B872; --gold-deep: #9A6B1F; --patina: #6FA59A; --ivory: #F5EFE6; --charcoal: #0E0C0B;
+  /* surfaces (Dusk) */
+  --bg: #0E0C0B; --bg-2: #15120F; --surface: #1C1815; --surface-2: #26211C; --surface-3: #312A24;
+  --line: rgb(255 236 210 / .09); --line-2: rgb(255 236 210 / .18);
+  --ink: #F5EFE6; --ink-2: #C9BEB1; --ink-3: #978B7E;
+  --accent: var(--sindoor); --accent-ink: #fff; --accent-soft: rgb(217 87 59 / .16); --gold-soft: rgb(224 184 114 / .14);
+  --on-photo: #FFF9F1; --scrim: 14 12 11; --glass: rgb(24 20 17 / .74); --glass-line: rgb(255 240 220 / .12);
+  --ok: #8DB07B; --bad: #E2725A;
+  /* earlier names, mapped onto the v2 palette so every screen speaks the same colours */
+  --red: var(--accent); --red-deep: var(--brick); --red-bright: var(--sindoor); --wood: var(--surface-2); --wood-deep: var(--surface); --black: var(--bg);
+  --ivory-2: var(--surface-2); --terracotta: var(--sindoor); --green: var(--patina); --stone: var(--ink-3); --stone-ink: var(--ink-2); --stone-light: var(--ink-2);
+  --paper: var(--surface); --paper-ink: var(--ink); --paper-ink-2: var(--ink-2); --paper-line: var(--line);
   /* type */
   --display: 'Eczar', 'Noto Sans Devanagari', serif; --body: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
   --newa: 'Noto Sans Newa', 'Noto Sans Devanagari', sans-serif; --ranjana: 'Nithya Ranjana', 'Noto Sans Newa', serif;
-  --t-hero: 5.6rem; --t-1: 3.7rem; --t-2: 2.5rem; --t-3: 1.7rem; --t-body: 1.35rem; --t-small: 1.1rem; --t-micro: .9rem;
-  --lh-tight: 1.08; --lh-body: 1.55; --w-body: 420; --w-strong: 640;
-  /* space (4px base at 1080p) */
+  --t-hero: 5.4rem; --t-1: 3.5rem; --t-2: 2.4rem; --t-3: 1.65rem; --t-body: 1.3rem; --t-small: 1.08rem; --t-micro: .92rem;
+  --lh-tight: 1.08; --lh-body: 1.58; --w-body: 400; --w-strong: 620; --track-tight: -.015em;
+  /* space */
   --s1: .4rem; --s2: .8rem; --s3: 1.2rem; --s4: 1.8rem; --s5: 2.6rem; --s6: 4rem; --safe: 3rem;
   /* touch: 3.4rem = 68px = 25mm on a 32 inch 1080p panel */
-  --touch: 3.4rem; --touch-lg: 4.4rem; --sill: 5.2rem;
-  /* shape: carved wood is cut, not rounded */
-  --cut: .55rem; --r: .2rem; --shadow: 0 1.2rem 3rem rgb(0 0 0 / .45);
-  --notch: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut));
+  --touch: 3.4rem; --touch-lg: 4.4rem; --dock: 6.4rem; --sill: var(--dock);
+  /* shape: soft, generous radii; pills for controls */
+  --r-sm: .6rem; --r: 1.1rem; --r-lg: 1.8rem; --pill: 999rem; --cut: 0; --notch: inset(0 round var(--r-sm));
+  --e1: 0 .1rem .25rem rgb(0 0 0 / .22), 0 .7rem 1.8rem rgb(0 0 0 / .22); --e2: 0 1.6rem 4rem rgb(0 0 0 / .5); --shadow: var(--e2);
   /* motion */
-  --d-fast: 160ms; --d: 380ms; --d-slow: 900ms; --d-scene: 1600ms; --ease: cubic-bezier(.2, .7, .2, 1); --ease-in: cubic-bezier(.6, 0, .8, .2);
+  --d-fast: 180ms; --d: 420ms; --d-slow: 820ms; --d-scene: 1600ms; --ease: cubic-bezier(.22, 1, .36, 1); --ease-in: cubic-bezier(.6, 0, .8, .2); --spring: cubic-bezier(.34, 1.4, .64, 1);
   /* layers */
   --z-content: 1; --z-sill: 20; --z-sheet: 40; --z-warn: 60; --z-attract: 50;
+}
+:root[data-theme='day'] { --ok: #4E7A3C; --bad: #B4452E;
+  --bg: #F3EDE4; --bg-2: #ECE4D8; --surface: #FFFDF9; --surface-2: #F4EEE5; --surface-3: #E9E0D3;
+  --line: rgb(48 32 20 / .1); --line-2: rgb(48 32 20 / .2);
+  --ink: #1E1813; --ink-2: #5A4E44; --ink-3: #7A6E63;
+  --accent: #B23A24; --accent-soft: rgb(178 58 36 / .1); --gold: #9A6B1F; --gold-soft: rgb(154 107 31 / .12);
+  --glass: rgb(255 252 247 / .82); --glass-line: rgb(48 32 20 / .12);
+  --e1: 0 .1rem .2rem rgb(60 40 20 / .08), 0 .6rem 1.6rem rgb(60 40 20 / .1); --e2: 0 1.4rem 3.6rem rgb(60 40 20 / .18);
 }
 /* Language packs bring their own font as 'Pack Text'. Dense scripts get smaller display sizes and more leading. */
 :root[data-script='hans'], :root[data-script='hant'], :root[data-script='jpan'], :root[data-script='kore'], :root[data-script='beng'], :root[data-script='thai'], :root[data-script='arab'] { --display: 'Pack Text', 'Eczar', 'Noto Sans', sans-serif; --body: 'Noto Sans', 'Pack Text', 'Noto Sans Devanagari', sans-serif; }
@@ -47,3 +62,4 @@ html[data-scale='1.15'] { font-size: clamp(15px, calc(min(1.0417vw, 1.852vh) * 1
 html[data-scale='1.3'] { font-size: clamp(17px, calc(min(1.0417vw, 1.852vh) * 1.24), 52px); }
 @media (orientation: portrait) { html { font-size: clamp(13.5px, min(1.6vw, 1.05vh), 40px); } html[data-scale='1.15'] { font-size: clamp(15px, min(1.8vw, 1.18vh), 44px); } html[data-scale='1.3'] { font-size: clamp(17px, min(2vw, 1.3vh), 48px); } }
 @media (max-width: 900px) and (orientation: portrait) { :root { --t-hero: 2.9rem; --t-1: 2.2rem; --t-2: 1.7rem; --t-3: 1.35rem; --t-body: 1.12rem; --t-small: 1rem; --safe: 1.1rem; --sill: 4.6rem; } }
+:root[data-contrast='high'] { --bg: #000; --bg-2: #000; --surface: #000; --surface-2: #111; --surface-3: #222; --ink: #fff; --ink-2: #fff; --ink-3: #fff; --line: #ffd98a; --line-2: #ffd98a; --accent: #ffd98a; --accent-ink: #000; --gold: #ffd98a; --glass: #000; --glass-line: #ffd98a; --scrim: 0 0 0; }

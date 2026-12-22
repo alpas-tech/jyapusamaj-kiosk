@@ -19,20 +19,22 @@ export function Attract({ onBegin }: { onBegin: () => void }) {
     return out;
   }, [k, cfg]);
   const [i, setI] = useState(0); const it = items[i % items.length]; const video = useRef<HTMLVideoElement>(null);
-  useEffect(() => { const s = it.kind === 'brand' ? 8 : it.kind === 'video' ? 22 : cfg.attract.secondsPerItem; const id = setTimeout(() => setI(n => n + 1), s * 1000); return () => clearTimeout(id); }, [i, cfg.attract.secondsPerItem]);
+  const secs = it.kind === 'brand' ? 8 : it.kind === 'video' ? 22 : cfg.attract.secondsPerItem;
+  useEffect(() => { const id = setTimeout(() => setI(n => n + 1), secs * 1000); return () => clearTimeout(id); }, [i, cfg.attract.secondsPerItem]);
   // The two authentic clips are music videos: they play with their own sound when the operator allows it.
   useEffect(() => { const v = video.current; if (!v) return; v.muted = !cfg.attract.sound; v.volume = Math.min(1, cfg.attract.volume / 100 * (gain() || 1)); v.play().catch(() => { v.muted = true; v.play().catch(() => setI(n => n + 1)); }); }, [i]);
   useEffect(() => { if (cfg.attract.sound && it.kind !== 'video') playBed(k.stories.find(s => s.bed?.mood === 'courtyard')?.bed?.file ?? k.stories[0]?.bed?.file ?? null); else stopBed(); }, [it.kind === 'video', cfg.attract.sound]);
   useEffect(() => { const f = () => onBegin(); addEventListener('keydown', f); return () => { removeEventListener('keydown', f); stopBed(); }; }, []);
   const go = () => { stopBed(); onBegin(); };
-  return <button className="attract" onClick={go} aria-label="NEWA — touch to begin">
+  return <button className={`attract at-${it.kind} ${it.kind === 'photo' && it.text ? 'has-text' : ''}`} onClick={go} aria-label="NEWA — touch to begin">
     {it.kind === 'photo' && <div className="at-item" key={i}><LivingPhoto p={it.p} seed={i} playing /></div>}
     {it.kind === 'video' && <div className="at-item" key={i}><video ref={video} data-ambient src={url(it.v.file)} poster={url(it.v.poster)} playsInline preload="auto" onError={() => setI(n => n + 1)} /></div>}
     <div className="at-shade" />
-    {it.kind === 'brand' && <div className="at-brand" key={i}><Mark animate /><Wordmark /><NewaWord /></div>}
+    {it.kind === 'brand' && <div className="at-brand" key={i}><span className="at-halo" aria-hidden /><Mark animate /><Wordmark /><NewaWord /></div>}
     {it.kind === 'photo' && it.text && <div className="at-feature" key={`f${i}`}>{(() => { const ti = tx.title(it.e), su = tx.summary(it.e); return <><Tx txt={ti} as="h2" />{ti.lang !== 'en' && <span className="at-en" lang="en">{it.e.title.en}</span>}<Tx txt={su} as="p" /></>; })()}</div>}
-    {it.kind !== 'brand' && <span className="at-corner"><Mark /><Wordmark sub={false} /></span>}
-    <span className="at-credit">{it.kind === 'photo' ? <><Tx txt={tx.or(it.p.caption, it.p.captionNe)} /><Credit p={it.p} animated /></> : it.kind === 'video' ? <span className="credit">{tx.more(it.v.title).text} · {it.v.creator} · {it.v.licence}</span> : <span className="credit">Jyapu Samaj, Lalitpur · ज्यापु समाज, ललितपुर</span>}</span>
+    {it.kind !== 'brand' && <span className="at-corner" key={`c${it.kind}`}><Mark /><Wordmark sub={false} /></span>}
+    <span className="at-credit" key={`r${i}`}>{it.kind === 'photo' ? <><Tx txt={tx.or(it.p.caption, it.p.captionNe)} /><Credit p={it.p} animated /></> : it.kind === 'video' ? <span className="credit">{tx.more(it.v.title).text} · {it.v.creator} · {it.v.licence}</span> : <span className="credit">Jyapu Samaj, Lalitpur · ज्यापु समाज, ललितपुर</span>}</span>
     <span className="at-touch"><i><Icon name="hand" /></i><span><b lang="ne">सुरु गर्न छुनुहोस्</b><small lang="en">Touch to begin</small></span></span>
+    <span className="at-progress" aria-hidden>{items.map((_, n) => <i key={n} className={n === i % items.length ? 'on' : n < i % items.length ? 'done' : ''} style={n === i % items.length ? { ['--dur' as string]: `${secs}s` } : undefined}>{n === i % items.length && <b key={i} />}</i>)}</span>
   </button>;
 }

@@ -1,0 +1,3 @@
+/* ---- right to left ---- */
+[dir='rtl'] .home-shade, [dir='rtl'] .cal-shade, [dir='rtl'] .walk-shade, [dir='rtl'] .about-shade { transform: scaleX(-1); }
+[dir='rtl'] .icon-dir { transform: scaleX(-1); } .seek, .map-in, .web-g, .wheel { direction: ltr; } [dir='rtl'] .wheel-hub, [dir='rtl'] .pin span { direction: rtl; }

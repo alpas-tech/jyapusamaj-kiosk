@@ -22,15 +22,15 @@ function readConfig(): KioskConfig {
   try { const n = native(); if (n) c = JSON.parse(n.getConfig()); } catch (e) { console.warn('kiosk config unreadable, using defaults', e); }
   return { ...DEFAULTS, ...c, attract: { ...DEFAULTS.attract, ...c.attract }, accessibility: { ...DEFAULTS.accessibility, ...c.accessibility } };
 }
-export interface Settings { volume: number; muted: boolean; textScale: number; contrast: boolean; reduced: boolean; captions: boolean }
-const initial = (c: KioskConfig): Settings => ({ volume: c.volume, muted: false, textScale: c.accessibility.textScale, contrast: c.accessibility.highContrast, reduced: c.accessibility.reducedMotion, captions: c.accessibility.captions });
+export interface Settings { volume: number; muted: boolean; textScale: number; contrast: boolean; reduced: boolean; captions: boolean; theme: 'dusk' | 'day' }
+const initial = (c: KioskConfig): Settings => ({ volume: c.volume, muted: false, textScale: c.accessibility.textScale, contrast: c.accessibility.highContrast, reduced: c.accessibility.reducedMotion, captions: c.accessibility.captions, theme: 'dusk' });
 
 let config = readConfig(); let settings = initial(config);
 const subs = new Set<() => void>(); const emit = () => subs.forEach(f => f());
 const sub = (f: () => void) => { subs.add(f); return () => { subs.delete(f); }; };
 function apply() {
   const r = document.documentElement;
-  r.dataset.scale = String(settings.textScale); r.dataset.contrast = settings.contrast ? 'high' : 'normal'; r.dataset.motion = settings.reduced ? 'reduced' : 'full';
+  r.dataset.scale = String(settings.textScale); r.dataset.contrast = settings.contrast ? 'high' : 'normal'; r.dataset.motion = settings.reduced ? 'reduced' : 'full'; r.dataset.theme = settings.theme;
 }
 export function set(p: Partial<Settings>) {
   settings = { ...settings, ...p }; apply();

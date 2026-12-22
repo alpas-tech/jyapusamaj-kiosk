@@ -1,0 +1,87 @@
+/* ---------- time and place: timeline, festival year, heritage map ---------- */
+.time, .cal, .map { padding: 1.2rem var(--safe) 1rem; }
+
+/* timeline: era segments in the head, theme chips, the chosen event as a split card, events as cards on a line */
+.time { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; gap: .9rem; }
+.eras.seg button { display: inline-flex; align-items: center; gap: .55rem; padding-inline: 1.1rem .5rem; }
+.eras.seg b { font-weight: var(--w-strong); }
+.eras.seg small { min-width: 2.1rem; padding: .1rem .5rem; border-radius: var(--pill); background: var(--surface-3); color: var(--ink-3); font-size: var(--t-micro); font-weight: 600; text-align: center; font-variant-numeric: tabular-nums; transition: background var(--d-fast), color var(--d-fast); }
+.eras.seg .on small { background: none; color: inherit; box-shadow: inset 0 0 0 .08rem currentColor; }
+.time-now { display: grid; grid-template-columns: minmax(0, 1fr) 46%; min-height: 0; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--e1); animation: rise var(--d) var(--ease) both; }
+.time-text { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: .55rem; padding: 1.4rem 2.6rem; min-height: 0; min-width: 0; }
+.time-date { font: 700 3.4rem/1.05 var(--display); color: var(--gold); letter-spacing: var(--track-tight); font-variant-numeric: lining-nums; }
+.time-text > p { font: 500 1.75rem/1.3 var(--display); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-wrap: balance; }
+.time-text .row { margin-top: .4rem; } .time-text .btn.primary span { max-width: 26rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.time-pic { position: relative; min-height: 0; overflow: hidden; background: var(--surface-2); } .time-pic > img, .time-pic > picture > img, .time-pic .recon-art { width: 100%; height: 100%; object-fit: cover; }
+.time-pic::after { content: ''; position: absolute; inset: auto 0 0; height: 5rem; background: linear-gradient(transparent, rgb(var(--scrim) / .7)); pointer-events: none; }
+.time-credit { position: absolute; z-index: 1; inset-inline: 1.2rem; bottom: .8rem; color: var(--on-photo); }
+.river { display: flex; width: max-content; position: relative; padding-top: 1.5rem; gap: .7rem; }
+.river::before { content: ''; position: absolute; top: .6rem; inset-inline: 0; height: .16rem; border-radius: var(--pill); background: var(--line-2); }
+.river li { position: relative; }
+.river li::before { content: ''; position: absolute; top: -1.2rem; inset-inline-start: 1.2rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 .16rem var(--gold); transition: transform var(--d) var(--spring), background var(--d-fast); }
+.river li.on::before { background: var(--accent); box-shadow: 0 0 0 .3rem var(--accent-soft); transform: scale(1.3); }
+.river button { width: 15.5rem; height: 6.6rem; padding: .7rem 1rem; text-align: start; display: grid; align-content: start; gap: .15rem; border-radius: var(--r); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); transition: background var(--d-fast), box-shadow var(--d-fast), transform var(--d-fast) var(--ease); }
+.river button:active { transform: scale(.97); }
+.river b { font: 600 1.15rem/1.2 var(--display); color: var(--gold); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.river span { font-size: 1rem; line-height: 1.35; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.river .on button { background: var(--surface-2); box-shadow: inset 0 0 0 .12rem var(--accent); } .river .on span { color: var(--ink); }
+.time-rail .rail-nav { margin-top: .4rem; }
+
+/* festival year: the wheel of twelve moons in its own card, the month's festivals beside it */
+.cal { display: grid !important; grid-template-columns: minmax(0, 40rem) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 1.6rem; }
+.cal-wheel { position: relative; min-height: 0; display: grid; place-items: center; overflow: hidden; border-radius: var(--r-lg); background: radial-gradient(circle at 50% 50%, var(--surface-2), var(--surface) 72%); box-shadow: inset 0 0 0 1px var(--line), var(--e1); }
+.wheel { position: relative; width: min(37rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); aspect-ratio: 1; }
+.wheel::before { content: ''; position: absolute; inset: 9%; border-radius: 50%; box-shadow: inset 0 0 0 .14rem var(--line-2); }
+.wheel::after { content: ''; position: absolute; inset: 20%; border-radius: 50%; border: .1rem dashed var(--line); }
+.moon { position: absolute; z-index: 1; width: 5.6rem; height: 5.6rem; margin: -2.8rem; border-radius: 50%; display: grid; place-content: center; text-align: center; gap: .05rem; background: var(--surface-3); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2), 0 .3rem .8rem rgb(0 0 0 / .18); transition: left var(--d-slow) var(--ease), top var(--d-slow) var(--ease), background var(--d), color var(--d), transform var(--d) var(--spring), box-shadow var(--d); }
+.moon b { font: 600 1.12rem/1.2 var(--display); white-space: nowrap; } .moon small { font-size: .78rem; line-height: 1.1; color: var(--ink-3); transition: color var(--d); }
+.moon:active { transform: scale(.94); }
+.moon.on { background: var(--accent); color: var(--accent-ink); transform: scale(1.16); box-shadow: 0 0 0 .4rem var(--accent-soft), 0 .6rem 1.6rem rgb(0 0 0 / .3); } .moon.on small { color: inherit; opacity: .85; }
+.wheel-hub { position: absolute; inset: 24%; display: grid; place-content: center; justify-items: center; gap: .6rem; text-align: center; }
+.wheel-name { display: grid; justify-items: center; animation: pop var(--d) var(--ease) both; }
+.wheel-name small { font-size: var(--t-small); color: var(--ink-3); font-weight: 560; }
+.wheel-name b { font: 600 3.3rem/1.25 var(--display); color: var(--gold); }
+.wheel-name > span { font-size: 1.3rem; font-weight: 560; } .wheel-name em { font-style: normal; color: var(--ink-2); font-size: 1.05rem; }
+.wheel-nav { display: flex; gap: .6rem; } .wheel-nav .btn { background: var(--surface-3); }
+.cal-list { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 1rem; }
+.cal-list .screen-head { min-height: 0; }
+.cal-cards { flex: 1; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) 13rem; gap: 1rem; } .cal-cards.only { grid-template-rows: minmax(0, 1fr); }
+.cal-lead { min-height: 0; animation: fade var(--d-slow) var(--ease) both; } .cal-lead .tile-t { padding: 5rem 2rem 1.4rem; gap: .35rem; }
+.cal-lead .tile-t b { font-size: var(--t-2); } .cal-lead .tile-t small { font-size: 1.1rem; line-height: 1.45; max-width: 46rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: rgb(255 249 241 / .86); }
+.cal-lead .credit { margin-top: .2rem; }
+.cal-index.index { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: .7rem; } .cal-index a { grid-template-columns: 6.4rem minmax(0, 1fr) auto; gap: 1rem; } .cal-index .index-t b { font-size: 1.15rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .cal-index .index-t small { -webkit-line-clamp: 1; font-size: .95rem; }
+.cal-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: var(--touch); }
+
+/* heritage map: the map in a rounded frame, places and details in a side card */
+.map { display: flex; flex-direction: column; gap: 1rem; }
+.map-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 29rem; gap: 1.2rem; }
+.map-frame { position: relative; min-height: 0; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line), var(--e1); }
+.map-box { position: absolute; inset: 0; overflow: hidden; touch-action: none; container-type: size; }
+.map-in { position: absolute; left: 50%; top: 50%; width: max(100cqw, calc(100cqh * var(--ar, 1.5))); transform-origin: center; }
+.map-in > img { width: 100%; height: 100%; animation: fade var(--d-slow) var(--ease) both; }
+.pin { position: absolute; transform: translate(-50%, -100%) scale(var(--z)); transform-origin: 50% 100%; display: grid; justify-items: center; align-content: end; min-width: var(--touch); min-height: var(--touch); animation: pin-drop var(--d) var(--spring) both; }
+@keyframes pin-drop { from { opacity: 0; translate: 0 -1.2rem; } }
+.pin i { width: 2.6rem; height: 2.6rem; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--charcoal); color: var(--ivory); display: grid; place-items: center; box-shadow: 0 0 0 .16rem var(--ivory), 0 .4rem 1rem rgb(0 0 0 / .35); transition: background var(--d-fast), width var(--d) var(--spring), height var(--d) var(--spring); }
+.pin .icon { transform: rotate(45deg); width: 1.35rem; height: 1.35rem; }
+.pin > span { position: absolute; bottom: 3.5rem; width: max-content; max-width: 12rem; padding: .25rem .75rem; border-radius: var(--pill); background: rgb(var(--scrim) / .86); color: var(--on-photo); font: 600 .92rem/1.25 var(--body); text-align: center; box-shadow: 0 .3rem .8rem rgb(0 0 0 / .25); display: none; }
+.pin.named > span { display: block; animation: fade var(--d) both; }
+.pin.on { z-index: 3; } .pin.on i { background: var(--sindoor); width: 3.3rem; height: 3.3rem; } .pin.on > span { background: var(--accent); color: var(--accent-ink); bottom: 4.2rem; font-size: 1.08rem; }
+.map-zoom { position: absolute; z-index: 2; inset-inline-start: 1.2rem; bottom: 1.2rem; display: grid; gap: .5rem; }
+.map-attr { position: absolute; z-index: 2; inset-inline-end: 1rem; bottom: .9rem; padding: .15rem .7rem; border-radius: var(--pill); background: rgb(var(--scrim) / .62); color: var(--on-photo); font-size: .8rem; }
+.map-card { min-height: 0; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--e1); }
+.map-card ol { flex: 1; min-height: 0; overflow: auto; padding: .7rem; display: grid; align-content: start; gap: .25rem; scrollbar-width: thin; }
+.map-card li button { width: 100%; min-height: 3.4rem; display: flex; align-items: center; gap: .9rem; padding: .45rem .8rem; border-radius: var(--r); font-weight: 560; font-size: 1.08rem; line-height: 1.3; transition: background var(--d-fast); }
+.map-card li button:active { background: var(--surface-2); }
+.map-card li i { flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); } .map-card li .icon { width: 1.2rem; height: 1.2rem; }
+.map-detail { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: .65rem; padding: 0 1.5rem 1.4rem; animation: rise var(--d) var(--ease) both; }
+.map-pic { position: relative; flex: 1; min-height: 9rem; margin: 0 -1.5rem .2rem; overflow: hidden; background: var(--surface-2); } .map-pic img { width: 100%; height: 100%; object-fit: cover; }
+.map-x { position: absolute; inset-inline-end: .9rem; top: .9rem; }
+.map-detail h2 { font-size: 1.9rem; flex: none; } .map-detail > p { flex: none; font-size: 1.08rem; line-height: 1.5; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.map-detail .listen, .map-detail .credit, .map-detail .langnote { flex: none; } .map-detail > .btn { align-self: flex-start; flex: none; }
+/* large text: fewer lines in the chosen event, the date and its button stay */
+[data-scale='1.3'] .time-text .eyebrow { display: none; } [data-scale='1.3'] .time-date { font-size: 2.6rem; } [data-scale='1.3'] .time-text > p { -webkit-line-clamp: 1; font-size: 1.4rem; } [data-scale='1.3'] .time-text { padding-block: .8rem; gap: .3rem; }
+[data-scale='1.15'] .time-date { font-size: 3rem; }
+/* large text: the event line on the river gives way so the chosen event keeps its text */
+[data-scale='1.3'] .river button { height: 4.9rem; width: 15rem; } [data-scale='1.3'] .river span { -webkit-line-clamp: 1; }
+[data-scale='1.3'] .river { padding-top: 1.2rem; } [data-scale='1.3'] .time-rail .rail-nav { margin-top: 0; }
+[data-scale='1.3'] .time { gap: .6rem; padding-top: .8rem; } [data-scale='1.3'] .time-date { font-size: 2.2rem; } [data-scale='1.3'] .time-text > p { -webkit-line-clamp: 2; font-size: 1.3rem; }

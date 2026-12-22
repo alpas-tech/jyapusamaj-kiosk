@@ -50,11 +50,11 @@ export function verify() {
         ['architecture', '.arch-stage'], ['music', '.music-text h1'], ['food', '.dish'], ['clothing', '.panel.on'], ['language', '.s-language button'], ['script', '.s-script button'], ['play', '.game'], ['play/memory', '.mcard'], ['play/puzzle', '.jig button'], ['play/order', '.order-opts button'], ['play/match', '.match-b button'],
         ['quiz', '.opts button'], ['guides', '.s-guides button, .s-guides a'], ['connections', '.s-connections a, .s-connections button'], ['search', 'input'], ['about', '.s-about h1'], ['credits', '.creditsp'], ['credits/photos', '.cr-photos li']].map(([r, sel]) => ({ r, sel })),
       ...k.categories.map(c => ({ r: `category/${c.id}`, sel: `.s-category a[href^="#/topic/"]` })),
-      ...k.entities.map(e => ({ r: `topic/${e.id}`, sel: '.topic-head h1', topic: e.id, extra: async page => {
-        if (!(await page.$eval('.topic-head h1', n => n.textContent))) throw new Error('empty title');
-        await page.waitForSelector('.topic-env img, .topic-env canvas', { timeout: 8000 }); await loaded('.topic-env img, .topic-env canvas')(page);
-        const n = (await page.$$('.chapters button')).length;
-        for (let i = 0; i < n; i++) { await page.evaluate(x => document.querySelectorAll('.chapters button')[x].click(), i); await page.waitForFunction(x => document.querySelectorAll('.chapters button')[x]?.getAttribute('aria-selected') === 'true' && document.querySelector('.topic-panel')?.textContent.trim(), { timeout: 4000 }, i); }
+      ...k.entities.map(e => ({ r: `topic/${e.id}`, sel: '.tp-head h1', topic: e.id, extra: async page => {
+        if (!(await page.$eval('.tp-head h1', n => n.textContent))) throw new Error('empty title');
+        await page.waitForSelector('.tp-pic img, .tp-pic canvas', { timeout: 8000 }); await loaded('.tp-pic img, .tp-pic canvas')(page);
+        const n = (await page.$$('.tp-tabs button')).length;
+        for (let i = 0; i < n; i++) { await page.evaluate(x => document.querySelectorAll('.tp-tabs button')[x].click(), i); await page.waitForFunction(x => document.querySelectorAll('.tp-tabs button')[x]?.getAttribute('aria-selected') === 'true' && document.querySelector('.tp-body')?.textContent.trim(), { timeout: 4000 }, i); }
       } })),
       ...k.stories.map(s => ({ r: `story/${s.id}`, sel: '.story .scene.on', story: s.id, extra: async page => {
         await page.waitForSelector('.story audio', { timeout: 8000 });
@@ -72,7 +72,7 @@ export function verify() {
       for (let j; (j = jobs.shift());) { at = j.r;
         try { await page.evaluate(r => { location.hash = '#/' + r; }, j.r); await page.waitForFunction((r) => location.hash === '#/' + r, {}, j.r); await page.waitForSelector(j.sel, { timeout: 10000 });
           // The screen is keyed by its route, so wait until the previous topic has left before reading it.
-          if (j.topic) await page.waitForFunction(t => document.querySelector(`.topic-acts a[href="#/connections/${t}"]`), { timeout: 8000 }, j.topic);
+          if (j.topic) await page.waitForFunction(t => document.querySelector(`.tp-acts a[href="#/connections/${t}"]`), { timeout: 8000 }, j.topic);
           await j.extra?.(page); result.routesVisited++; if (j.topic) result.tested.push(j.topic); if (j.story) result.storiesPlayed++; }
         catch (e) { result.failures.push(`${j.r}: ${e.message.slice(0, 160)}`); } }
       await page.close();

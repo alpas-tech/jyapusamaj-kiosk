@@ -1,0 +1,86 @@
+/* ---------- themed rooms: architecture, music, food, dress ---------- */
+.arch, .music, .food { padding: 1.2rem var(--safe) 1rem; }
+.room-end { margin-top: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .8rem; align-items: center; flex: none; width: 100%; } .room-end .listen { min-width: 0; }
+
+/* architecture: the drawing (or photograph) in a large card, the text beside it, the buildings in a rail below */
+.arch { display: grid !important; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr) 30rem; gap: 1rem 1.8rem; }
+.arch-stage { position: relative; min-height: 0; min-width: 0; overflow: hidden; isolation: isolate; padding: 1.4rem 1.6rem; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--e1); animation: fade var(--d) var(--ease) both; }
+.arch-stage.photo { padding: 0; background: var(--surface-2); } .arch-stage > img, .arch-stage > picture > img, .arch-stage .recon-art { width: 100%; height: 100%; object-fit: cover; }
+.arch-stage.photo::after { content: ''; position: absolute; inset: auto 0 0; height: 5rem; background: linear-gradient(transparent, rgb(var(--scrim) / .7)); pointer-events: none; }
+.arch-credit { position: absolute; z-index: 1; inset-inline: 1.4rem; bottom: .9rem; color: var(--on-photo); }
+.arch-stage .anatomy { height: 100%; gap: 1.6rem; }
+.arch-stage .anatomy figure, .panel-in .anatomy figure { height: 100%; min-height: 0; display: flex; flex-direction: column; justify-content: center; container-type: size; }
+.arch-stage .anat-art, .panel-in .anat-art { display: block; position: relative; flex: none; aspect-ratio: 4 / 3; width: min(100cqw, calc((100cqh - 2rem) * 4 / 3)); margin-inline: auto; border-radius: var(--r); }
+.arch-stage .anat-art img, .panel-in .anat-art img { width: 100%; height: 100%; border-radius: var(--r); box-shadow: var(--e1); } .arch-stage .anatomy figcaption, .panel-in .anatomy figcaption { text-align: center; flex: none; }
+.arch-stage .anatomy figure > picture, .panel-in .anatomy figure > picture { flex: 1; min-height: 0; display: block; } .arch-stage .anatomy figure > picture img, .panel-in .anatomy figure > picture img { width: 100%; height: 100%; object-fit: contain; border-radius: var(--r); }
+.arch-stage .anatomy ol { max-height: 100%; overflow: auto; scrollbar-width: none; align-self: center; } .arch-stage .anatomy ol button { font-size: 1.08rem; }
+.arch-side { min-height: 0; display: flex; flex-direction: column; gap: .75rem; align-items: flex-start; padding-top: .6rem; animation: rise var(--d) var(--ease) both; }
+.arch-side h1 { font-size: var(--t-2); } .arch-side .alt { font-size: 1.3rem; margin-top: -.4rem; } .arch-side .clip { -webkit-line-clamp: 5; color: var(--ink-2); font-size: 1.15rem; line-height: 1.55; }
+.arch-rail { grid-column: 1/-1; }
+.plinths { display: flex; gap: .8rem; width: max-content; padding: .3rem; }
+.plinths button { width: 12rem; height: 6.8rem; position: relative; overflow: hidden; isolation: isolate; border-radius: var(--r); background: var(--surface-2); box-shadow: var(--e1); transition: transform var(--d-fast) var(--ease), box-shadow var(--d-fast); }
+.plinths button:active { transform: scale(.97); }
+.plinths img { width: 100%; height: 100%; object-fit: cover; }
+.plinths button::after { content: ''; position: absolute; inset: auto 0 0; height: 70%; background: linear-gradient(transparent, rgb(var(--scrim) / .88)); pointer-events: none; }
+.plinths span { position: absolute; z-index: 1; inset-inline: .8rem; bottom: .55rem; color: var(--on-photo); font: 600 .98rem/1.2 var(--display); text-align: start; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.plinths .on { box-shadow: 0 0 0 .2rem var(--bg), 0 0 0 .38rem var(--accent); }
+
+/* music: the instrument in a photograph card, the text beside it, all instruments as round portraits below */
+.music { display: flex; flex-direction: column; gap: .9rem; }
+.music-main { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 2.6rem; }
+.music-obj { position: relative; min-height: 0; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); background: var(--surface-2); box-shadow: var(--e1); animation: fade var(--d-slow) var(--ease) both; }
+.music-obj img { width: 100%; height: 100%; object-fit: cover; } .music-obj.drawn img { object-fit: contain; padding: 2rem; }
+.music-obj::after { content: ''; position: absolute; inset: auto 0 0; height: 5rem; background: linear-gradient(transparent, rgb(var(--scrim) / .7)); pointer-events: none; }
+.music-credit { position: absolute; z-index: 1; inset-inline: 1.3rem; bottom: .9rem; color: var(--on-photo); }
+.music-text { display: flex; flex-direction: column; gap: .55rem; overflow: hidden; align-items: flex-start; min-height: 0; justify-content: safe center; animation: rise var(--d) var(--ease) both; }
+.music-text h1 { font-size: var(--t-2); } .music-text .alt { margin-top: -.4rem; } .music-text .clip { -webkit-line-clamp: 3; color: var(--ink-2); font-size: 1.1rem; line-height: 1.5; } .music-text > .row { margin-top: .2rem; flex: none; }
+.music-text .listen, .music-text .rec, .music-text .av { width: 100%; flex: none; }
+.norec { flex: none; display: flex; align-items: center; gap: .7rem; font-size: 1rem; line-height: 1.45; color: var(--ink-2); width: 100%; } .norec .icon { color: var(--gold); width: 1.5rem; height: 1.5rem; }
+.instr { display: flex; gap: .9rem; width: max-content; padding-top: .3rem; }
+.instr button { width: 8.4rem; display: grid; gap: .45rem; justify-items: center; text-align: center; font-size: .98rem; line-height: 1.25; align-content: start; color: var(--ink-2); transition: color var(--d-fast); }
+.instr button > span:first-child { width: 4.8rem; height: 4.8rem; border-radius: 50%; overflow: hidden; background: var(--surface-2); box-shadow: 0 0 0 .2rem var(--bg), 0 0 0 .32rem var(--line-2); transition: box-shadow var(--d-fast), transform var(--d) var(--spring); }
+.instr button > span:last-child { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.instr img { width: 100%; height: 100%; object-fit: cover; }
+.instr .on { color: var(--ink); font-weight: 600; } .instr .on > span:first-child { box-shadow: 0 0 0 .2rem var(--bg), 0 0 0 .38rem var(--accent); transform: scale(1.06); }
+
+/* food: dishes as round plates on a calm surface; the chosen dish opens in a card beside them */
+.food { display: grid !important; grid-template-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1fr); gap: 1.6rem; } .food.has { grid-template-columns: minmax(0, 1fr) 34rem; }
+.table { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: .8rem; }
+.table .rail { flex: 1; min-height: 0; display: flex; flex-direction: column; } .table .rail-box { flex: 1; min-height: 0; }
+.dishes { height: 100%; display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); grid-auto-flow: column; gap: .6rem 1.6rem; width: max-content; align-items: center; padding: .4rem; }
+.dish { width: 13.4rem; display: grid; justify-items: center; gap: .7rem; text-align: center; }
+.plate { width: 10.4rem; height: 10.4rem; border-radius: 50%; overflow: hidden; background: var(--surface-2); box-shadow: 0 0 0 .45rem var(--surface-2), 0 0 0 .52rem var(--line-2), var(--e1); transition: transform var(--d) var(--spring), box-shadow var(--d-fast); }
+.plate img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--d-slow) var(--ease); }
+.dish:active .plate { transform: scale(.96); }
+.dish.on .plate { transform: scale(1.05); box-shadow: 0 0 0 .45rem var(--accent), 0 0 0 .9rem var(--accent-soft), var(--e1); }
+.dish b { font: 600 1.15rem/1.25 var(--display); max-width: 100%; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .dish.on b { color: var(--accent); }
+:root[data-contrast=high] .dish.on b { color: var(--gold); }
+.recipe { min-height: 0; display: flex; flex-direction: column; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--e1); animation: rise var(--d) var(--ease) both; }
+.recipe-pic { position: relative; flex: 1; min-height: 8rem; overflow: hidden; background: var(--surface-2); } .recipe-pic img { width: 100%; height: 100%; object-fit: cover; }
+.recipe-pic::after { content: ''; position: absolute; inset: auto 0 0; height: 4rem; background: linear-gradient(transparent, rgb(var(--scrim) / .65)); pointer-events: none; }
+.recipe-x { position: absolute; z-index: 2; inset-inline-end: .9rem; top: .9rem; }
+.recipe-credit { position: absolute; z-index: 1; inset-inline: 1.2rem; bottom: .7rem; color: var(--on-photo); }
+.recipe-body { flex: none; display: flex; flex-direction: column; gap: .65rem; align-items: flex-start; padding: 1.2rem 1.8rem 1.5rem; }
+.recipe-body h1 { font-size: var(--t-2); } .recipe-body .alt { margin-top: -.4rem; font-size: 1.2rem; } .recipe-body .clip { font-size: 1.12rem; line-height: 1.5; color: var(--ink-2); -webkit-line-clamp: 4; } .recipe-body .listen { align-self: stretch; }
+.recipe.cooking { padding: 1.2rem 1.8rem 1.4rem; gap: .8rem; }
+.recipe-top { display: flex; align-items: center; gap: .6rem; flex: none; } .recipe-top h1 { font-size: 1.9rem; } .recipe-top .alt { display: none; } .recipe-top .btn { background: var(--surface-2); flex: none; }
+.recipe .steps { flex: 1; grid-template: auto minmax(0, 1fr) auto / 1fr; gap: .6rem; } .recipe .steps-n { font-size: 6.4rem; justify-self: start; min-width: 0; } .recipe .steps-b { align-self: start; overflow: hidden; } .recipe .steps-b h3 { font-size: 1.7rem; } .recipe .steps-b p { font-size: 1.15rem; }
+
+/* dress: a wardrobe of tall rounded panels; the open panel carries a card with the garment */
+.panels { flex: 1; min-height: 0; display: flex; gap: .8rem; }
+.panel { position: relative; flex: 1; min-width: 0; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); background: var(--surface-2); box-shadow: var(--e1); cursor: pointer; transition: flex var(--d-slow) var(--ease); }
+.panel.on { flex: 5.4; cursor: default; }
+.panel-b { position: absolute; inset: 0; width: 100%; } .panel-b img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--d-slow) var(--ease); } .panel:active:not(.on) .panel-b img { transform: scale(1.04); }
+.panel-b::after { content: ''; position: absolute; inset: auto 0 0; height: 55%; background: linear-gradient(transparent, rgb(var(--scrim) / .9)); pointer-events: none; transition: opacity var(--d); }
+.panel-b > b { position: absolute; z-index: 1; inset-inline: .7rem; bottom: 1.1rem; color: var(--on-photo); font: 600 1.1rem/1.25 var(--display); text-align: center; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; transition: opacity var(--d); }
+.panel.on .panel-b > b, .panel.on .panel-b::after { opacity: 0; pointer-events: none; }
+.panel-in { position: absolute; z-index: 1; inset-block: 1rem; inset-inline-end: 1rem; width: 54%; min-width: 26rem; display: flex; flex-direction: column; gap: .6rem; justify-content: safe center; align-items: flex-start; padding: 1.4rem 1.8rem 1rem; border-radius: var(--r-lg); background: var(--surface); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line), var(--e2); overflow: auto; scrollbar-width: none; animation: rise var(--d-slow) .2s var(--ease) both; }
+.panel-in h1 { font-size: 2.1rem; line-height: 1.2; } .panel-in .alt { font-size: 1.15rem; margin-top: -.3rem; } .panel-in .clip { -webkit-line-clamp: 5; color: var(--ink-2); font-size: 1.12rem; line-height: 1.55; }
+.panel-in .listen, .panel-in .row { flex: none; } .panel-in .listen { align-self: stretch; } .panel-in .row .btn:not(.primary) { background: var(--surface-2); }
+.panel-in.how { justify-content: flex-start; } .panel-in .steps, .panel-in .anatomy { align-self: stretch; }
+.panel-in .steps { flex: 1; grid-template: auto minmax(0, 1fr) auto / 1fr; gap: .6rem; } .panel-in .steps-n { font-size: 5.6rem; justify-self: start; min-width: 0; } .panel-in .steps-b { align-self: start; overflow: hidden; } .panel-in .steps-b h3 { font-size: 1.7rem; } .panel-in .steps-b p { font-size: 1.15rem; }
+.panel-in .anatomy { grid-template-columns: 1fr; grid-template-rows: minmax(0, 1fr) auto; flex: 1; gap: .8rem; min-height: 0; } .panel-in .anatomy figure { max-height: 100%; }
+.panel-in .anatomy ol { gap: .2rem; } .panel-in .anatomy ol button { min-height: 2.6rem; font-size: 1rem; padding-block: .3rem; }
+.panel-in > .credit { color: var(--ink-3); } .panel-in.how > .credit { display: none; }
+/* large text: the side texts keep their actions in reach */
+[data-scale='1.3'] .music-text .alt, [data-scale='1.3'] .music-text .langnote { display: none; } [data-scale='1.3'] .music-text .clip { -webkit-line-clamp: 2; }

@@ -5,6 +5,7 @@ import { LanguageSheet, useLanguages } from './ui/Languages';
 import { getConfig, native, set, useSettings, useConfig, logError } from './core/store';
 import { useSession, useHeartbeat } from './core/session';
 import { useVolumeSync, stopAll } from './core/media';
+import { quality } from './components/media';
 import { Btn, Icon, Sheet } from './ui/kit';
 import { Mark } from './ui/Logo';
 import { Attract } from './screens/Attract';
@@ -40,6 +41,7 @@ export function AccessSheet({ onClose }: { onClose: () => void }) {
   return <Sheet title={t('accessibility')} onClose={onClose}><div className="access">
     <h3><Icon name="text" />{t('textSize')}</h3><div className="access-size" role="radiogroup">{[1, 1.15, 1.3].map((v, i) => <button key={v} role="radio" aria-checked={s.textScale === v} className={s.textScale === v ? 'on' : ''} onClick={() => set({ textScale: v })} style={{ fontSize: `${1.4 + i * .5}rem` }}>{t('textSample')}</button>)}</div>
     <Toggle k="contrast" icon="contrast" label={t('highContrast')} /><Toggle k="captions" icon="cc" label={t('captions')} /><Toggle k="reduced" icon="motion" label={t('reducedMotion')} />
+    <h3><Icon name="contrast" />{t('appearance')}</h3><div className="seg access-theme" role="radiogroup">{(['dusk', 'day'] as const).map(v => <button key={v} role="radio" aria-checked={s.theme === v} className={s.theme === v ? 'on' : ''} onClick={() => set({ theme: v })}>{t(v === 'dusk' ? 'themeDusk' : 'themeDay')}</button>)}</div>
     <p className="muted">{t('accessNote')}</p></div></Sheet>;
 }
 /** Five-second press on the mark asks the native app for its PIN screen. The web page has no PIN, no admin
@@ -50,18 +52,33 @@ function AdminMark() {
   const up = () => clearTimeout(id.current);
   return <button className="sill-mark" aria-label={t('home')} onClick={() => go('')} onPointerDown={down} onPointerUp={up} onPointerLeave={up} onPointerCancel={up} onContextMenu={e => e.preventDefault()}><Mark />{note && <span className="sill-note">{t('adminNative')}</span>}</button>;
 }
-/** The window sill: one fixed bar with the same controls on every screen, low enough to reach from a wheelchair. */
-function Sill({ page, onAccess, onEnd }: { page?: string; onAccess: () => void; onEnd: () => void }) {
-  const t = useT();
-  return <nav className="sill" aria-label={t('controls')}>
+/** Sections of the museum. Every route belongs to one; the dock lights it and, where a section has several rooms,
+ *  a slim row of tabs above the dock moves between them. Everything stays in the lower part of the screen, within reach. */
+const SECTIONS: { id: string; icon: string; k: string; to: string; rooms: { to: string; k: string; icon: string }[] }[] = [
+  { id: 'home', icon: 'home', k: 'home', to: '', rooms: [] },
+  { id: 'themes', icon: 'grid', k: 'explore', to: 'explore', rooms: [{ to: 'explore', k: 'explore', icon: 'grid' }, { to: 'architecture', k: 'architectureDoor', icon: 'temple' }, { to: 'music', k: 'musicDoor', icon: 'drum' }, { to: 'food', k: 'foodDoor', icon: 'bowl' }, { to: 'clothing', k: 'clothingDoor', icon: 'dress' }, { to: 'guides', k: 'guides', icon: 'guide' }] },
+  { id: 'stories', icon: 'story', k: 'stories', to: 'stories', rooms: [{ to: 'stories', k: 'storyFilms', icon: 'story' }, { to: 'watch', k: 'watch', icon: 'film' }, { to: 'listen', k: 'listenDoor', icon: 'listen' }, { to: 'photos', k: 'photos', icon: 'photos' }] },
+  { id: 'time', icon: 'calendar', k: 'timePlace', to: 'timeline', rooms: [{ to: 'timeline', k: 'timeline', icon: 'timeline' }, { to: 'calendar', k: 'calendar', icon: 'calendar' }, { to: 'map', k: 'map', icon: 'map' }] },
+  { id: 'play', icon: 'puzzle', k: 'play_', to: 'play', rooms: [{ to: 'play', k: 'play_', icon: 'puzzle' }, { to: 'quiz', k: 'quiz', icon: 'quiz' }, { to: 'language', k: 'language', icon: 'sound' }, { to: 'script', k: 'scriptDoor', icon: 'pen' }] },
+  { id: 'search', icon: 'search', k: 'search', to: 'search', rooms: [] },
+];
+const SECTION_OF: Record<string, string> = { '': 'home', home: 'home', explore: 'themes', category: 'themes', topic: 'themes', architecture: 'themes', music: 'themes', food: 'themes', clothing: 'themes', guides: 'themes', characters: 'themes', connections: 'themes',
+  stories: 'stories', story: 'stories', watch: 'stories', listen: 'stories', photos: 'stories', timeline: 'time', calendar: 'time', map: 'time', play: 'play', quiz: 'play', language: 'play', script: 'play', search: 'search' };
+function Rooms({ page }: { page?: string }) {
+  const t = useT(); const sec = SECTIONS.find(s => s.id === SECTION_OF[page ?? '']);
+  if (!sec || sec.rooms.length < 2 || !sec.rooms.some(r => r.to === page)) return null;
+  return <nav className="rooms" aria-label={t(sec.k)}>{sec.rooms.map(r => <a key={r.to} href={`#/${r.to}`} className={r.to === page ? 'on' : ''} aria-current={r.to === page ? 'page' : undefined}><Icon name={r.icon} /><span>{t(r.k)}</span></a>)}</nav>;
+}
+function Dock({ page, onAccess, onEnd }: { page?: string; onAccess: () => void; onEnd: () => void }) {
+  const t = useT(); const cur = SECTION_OF[page ?? ''];
+  return <nav className="sill dock" aria-label={t('controls')}>
     <AdminMark />
-    <Btn icon="home" kind={`sill-b ${!page ? 'on' : ''}`} to="" aria-label={t('home')}>{t('home')}</Btn>
-    <Btn icon="back" kind="sill-b" disabled={!page} onClick={() => history.length > 1 ? history.back() : go('')}>{t('back')}</Btn>
-    <Btn icon="search" kind={`sill-b ${page === 'search' ? 'on' : ''}`} to="search" aria-label={t('search')}>{t('search')}</Btn>
+    <Btn icon="back" kind="quiet dock-back" disabled={!page} onClick={() => history.length > 1 ? history.back() : go('')} aria-label={t('back')} />
+    <div className="dock-nav">{SECTIONS.map(s => <a key={s.id} href={`#/${s.to}`} className={`dock-i ${cur === s.id ? 'on' : ''}`} aria-current={cur === s.id ? 'page' : undefined}><Icon name={s.icon} /><span>{t(s.k)}</span></a>)}</div>
     <span className="sill-gap" />
     <LangSwitch /><VolumeControl />
-    <Btn icon="access" kind="sill-b" onClick={onAccess} aria-label={t('accessibility')} />
-    <Btn icon="close" kind="sill-b" onClick={onEnd}>{t('finish')}</Btn>
+    <Btn icon="access" kind="quiet" onClick={onAccess} aria-label={t('accessibility')} />
+    <Btn icon="close" kind="dock-end" onClick={onEnd}>{t('finish')}</Btn>
   </nav>;
 }
 class Recover extends Component<{ children: ReactNode; k: string; fallback: (retry: () => void) => ReactNode }, { bad: boolean; k: string }> {
@@ -124,13 +141,14 @@ export default function App() {
   useEffect(() => { void setLang(cfg.defaultLang); }, [cfg.defaultLang]);
   useEffect(() => { setAccess(false); }, [r.join('/')]);
   useEffect(() => { const f = (e: ErrorEvent) => logError('window', e.error ?? e.message), g = (e: PromiseRejectionEvent) => logError('promise', e.reason); addEventListener('error', f); addEventListener('unhandledrejection', g); return () => { removeEventListener('error', f); removeEventListener('unhandledrejection', g); }; }, []);
+  useEffect(() => { document.documentElement.dataset.quality = quality(); }, []);
   const key = r.join('/');
   if (phase === 'attract') return <Attract onBegin={() => setPhase('welcome')} />;
   return <div className={`shell ${phase === 'visit' && IMMERSIVE.has(r[0]) ? 'immersive' : ''} ${phase}`}>
     <main key={phase === 'welcome' ? 'welcome' : r[0] === 'topic' ? `topic/${r[1]}` : ['music', 'food', 'clothing', 'architecture', 'map', 'calendar', 'watch', 'photos', 'credits'].includes(r[0]) ? r[0] : key} className={`screen s-${phase === 'welcome' ? 'welcome' : r[0] ?? 'home'}`}>
       <Recover k={key} fallback={retry => <ErrorPanel retry={retry} />}>{phase === 'welcome' ? <Welcome onDone={() => { setPhase('visit'); go(''); }} /> : screenFor(r)}</Recover>
     </main>
-    {phase === 'visit' && !IMMERSIVE.has(r[0]) && <Sill page={r[0]} onAccess={() => setAccess(true)} onEnd={() => setConfirmEnd(true)} />}
+    {phase === 'visit' && !IMMERSIVE.has(r[0]) && <><Rooms page={r[0]} /><Dock page={r[0]} onAccess={() => setAccess(true)} onEnd={() => setConfirmEnd(true)} /></>}
     {access && <AccessSheet onClose={() => setAccess(false)} />}
     {confirmEnd && <Sheet title={t('finishTitle')} onClose={() => setConfirmEnd(false)} className="sheet-sm"><p>{t('finishText')}</p><div className="row"><Btn icon="back" onClick={() => setConfirmEnd(false)}>{t('keepExploring')}</Btn><Btn icon="check" kind="primary" onClick={session.end}>{t('finish')}</Btn></div></Sheet>}
     {session.left !== null && <div className="warn" role="alertdialog" aria-label={t('stillThere')}><div className="warn-ring" style={{ ['--p' as string]: session.left / session.total }}><b>{session.left}</b></div><h2>{t('stillThere')}</h2><p>{t('stillThereText')}</p><Btn icon="hand" kind="primary big" onClick={session.stay}>{t('keepExploring')}</Btn></div>}

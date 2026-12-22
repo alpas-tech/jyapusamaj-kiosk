@@ -1,0 +1,24 @@
+/* ---------- themes and category ---------- */
+.explore, .stories, .watch, .photos, .listenroom, .lang, .play, .guides, .gamebox, .web, .creditsp, .wardrobe { padding: 1.2rem var(--safe) 1rem; display: flex; flex-direction: column; gap: 1rem; }
+/* tiles: rounded photographs with the title on a soft scrim */
+.tile { position: relative; overflow: hidden; isolation: isolate; display: block; border-radius: var(--r-lg); background: var(--surface-2); box-shadow: var(--e1); transition: transform var(--d) var(--ease); }
+.tile img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--d-slow) var(--ease); } .tile:active { transform: scale(.98); } .tile:active img { transform: scale(1.05); }
+.tile-t { position: absolute; inset: auto 0 0; padding: 4rem 1.3rem 1.1rem; background: linear-gradient(transparent, rgb(var(--scrim) / .86)); color: var(--on-photo); display: grid; gap: .1rem; } .tile-t b { font: 600 1.4rem/1.2 var(--display); } .tile-t small { font-size: var(--t-micro); color: rgb(255 249 241 / .75); }
+.wall { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(6, 1fr); gap: 1rem; } .wall .tile-t b { font-size: 1.65rem; }
+.wall-0 { grid-area: 1/1/5/5; } .wall-1 { grid-area: 1/5/3/8; } .wall-2 { grid-area: 1/8/4/10; } .wall-3 { grid-area: 1/10/4/13; } .wall-4 { grid-area: 3/5/7/8; } .wall-5 { grid-area: 4/8/7/11; } .wall-6 { grid-area: 4/11/6/13; } .wall-7 { grid-area: 5/1/7/3; } .wall-8 { grid-area: 5/3/7/5; } .wall-9 { grid-area: 6/11/7/13; } .wall-9 .tile-t, .wall-6 .tile-t { padding-top: 1rem; }
+/* category: a photograph card beside a clean list */
+.category { display: grid; grid-template-columns: 40% minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 1.2rem; padding: 1.2rem var(--safe) 1rem; }
+.cat-hero { position: relative; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); box-shadow: var(--e1); color: var(--on-photo); animation: fade var(--d-slow) both; } .cat-hero > img, .cat-hero > picture > img, .cat-hero .living img { width: 100%; height: 100%; object-fit: cover; }
+.cat-hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgb(var(--scrim) / .82), rgb(var(--scrim) / .05) 55%, rgb(var(--scrim) / .78)); }
+.cat-head { position: absolute; inset: 2.2rem 2.2rem auto 2.4rem; display: grid; gap: .7rem; justify-items: start; } .cat-head h1 { font-size: var(--t-1); } .cat-head .alt { color: rgb(255 249 241 / .78); } .cat-head > p { font-size: 1.15rem; color: rgb(255 249 241 / .88); max-width: 32rem; } .cat-head .btn.glass { color: var(--on-photo); background: rgb(255 255 255 / .14); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .22); }
+.cat-lead { position: absolute; inset-inline-start: 2.4rem; inset-inline-end: 2rem; bottom: 1.4rem; display: grid; gap: .2rem; } .cat-lead b { font: 600 1.3rem var(--display); }
+.cat-list { display: flex; flex-direction: column; gap: .8rem; min-width: 0; padding: .4rem 0 0; }
+.index { flex: 1; display: grid; grid-template-rows: repeat(6, minmax(0, 1fr)); gap: .55rem; min-height: 0; } .index li { min-height: 0; }
+.index a { display: grid; grid-template-columns: 7.6rem minmax(0, 1fr) auto; gap: 1.2rem; height: 100%; min-height: 0; overflow: hidden; align-items: center; padding: .45rem; padding-inline-end: 1.2rem; border-radius: var(--r); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); transition: background var(--d-fast), transform var(--d-fast) var(--ease); }
+.index a::after { content: ''; width: .7rem; height: .7rem; border: solid var(--ink-3); border-width: .14rem .14rem 0 0; transform: rotate(45deg); } [dir=rtl] .index a::after { transform: rotate(-135deg); }
+.index li.on a { background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-2); } .index a:active { transform: scale(.99); background: var(--surface-3); }
+.index-pic { height: 100%; max-height: 5rem; position: relative; overflow: hidden; border-radius: calc(var(--r) - .4rem); } .index-pic img { width: 100%; height: 100%; object-fit: cover; } .index-pic .icon { position: absolute; inset: 0; margin: auto; color: #fff; filter: drop-shadow(0 0 .4rem #000); }
+.index-t { display: grid; min-width: 0; } .index-t b { font: 600 1.4rem/1.25 var(--display); } .index-t i { font-style: normal; font-size: 1rem; color: var(--ink-3); } .index-t small { font-size: 1rem; line-height: 1.4; color: var(--ink-2); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.cat-list footer { display: flex; justify-content: space-between; align-items: center; min-height: var(--touch); }
+/* large text: the one-row tile keeps its name; the topic count gives way */
+[data-scale='1.3'] .wall .tile-t b { font-size: 1.45rem; } [data-scale='1.3'] .wall-9 .tile-t { padding: .5rem .9rem; } [data-scale='1.3'] .wall-9 .tile-t b { font-size: 1.25rem; } [data-scale='1.3'] .wall-9 .tile-t small { display: none; }

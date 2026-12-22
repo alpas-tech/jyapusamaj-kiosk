@@ -22,7 +22,7 @@ export function LanguageSheet({ onClose, onPick }: { onClose: () => void; onPick
     <div className="lang-tools">{find ? <div className="find-q"><Icon name="search" /><input inputMode="none" value={q} onChange={e => setQ(e.target.value)} placeholder={t('languageSearch')} aria-label={t('languageSearch')} /></div>
       : <div className="chips"><button className={!g ? 'on' : ''} onClick={() => setG(null)}>{t('allLanguages')}</button>{groups.length > 1 && groups.map(x => <button key={x} className={g === x ? 'on' : ''} onClick={() => setG(x)}>{t(`region_${x}`)}</button>)}</div>}
       <Btn icon={find ? 'close' : 'search'} kind="quiet" onClick={() => { setFind(!find); setQ(''); }} aria-label={t('languageSearch')} aria-pressed={find} /></div>
-    <div className="lang-grid" role="radiogroup" aria-label={t('chooseLanguage')}>{page.map(l => <button key={l.code} role="radio" aria-checked={lang === l.code} className={`lcard ${lang === l.code ? 'on' : ''} ${l.code === 'new' ? 'first' : ''}`} onClick={() => choose(l.code)} disabled={loading === l.code}>
+    <div className="lang-grid" data-stagger role="radiogroup" aria-label={t('chooseLanguage')}>{page.map(l => <button key={l.code} role="radio" aria-checked={lang === l.code} className={`lcard ${lang === l.code ? 'on' : ''} ${l.code === 'new' ? 'first' : ''}`} onClick={() => choose(l.code)} disabled={loading === l.code}>
       <em lang={l.html} dir={l.dir}>{l.hello}</em><b lang={l.html} dir={l.dir}>{l.name}</b><small lang="en" dir="ltr">{loading === l.code ? '…' : l.en}</small></button>)}{!list.length && <p className="lede">{t('noResults')}</p>}</div>
     {bad && <p className="lang-bad" role="alert">{t('languageFailed')}</p>}
     {find ? <Keyboard value={q} onChange={setQ} latin /> : nav}

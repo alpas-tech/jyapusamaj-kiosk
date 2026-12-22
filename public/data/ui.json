@@ -227,7 +227,11 @@
     "region_nepal": "Nepal",
     "region_asia": "Asia",
     "region_europe": "Europe",
-    "region_middle-east": "Middle East"
+    "region_middle-east": "Middle East",
+    "timePlace": "Time & Place",
+    "appearance": "Appearance",
+    "themeDusk": "Dusk",
+    "themeDay": "Day"
   },
   "ne": {
     "_status": "draft-needs-review",
@@ -458,7 +462,11 @@
     "region_nepal": "नेपाल",
     "region_asia": "एसिया",
     "region_europe": "युरोप",
-    "region_middle-east": "मध्यपूर्व"
+    "region_middle-east": "मध्यपूर्व",
+    "timePlace": "समय र स्थान",
+    "appearance": "रूप",
+    "themeDusk": "साँझ",
+    "themeDay": "दिउँसो"
   },
   "new": {
     "home": "मू पौ",

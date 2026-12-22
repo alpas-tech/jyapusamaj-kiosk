@@ -1,0 +1,92 @@
+/* ---------- attract (idle loop) ----------
+   Always a photograph or the brand on near-black, so it reads the same in both themes: text is --on-photo over the scrim. */
+.attract { position: fixed; inset: 0; width: 100%; background: var(--charcoal); overflow: hidden; color: var(--on-photo); z-index: var(--z-attract); text-align: start; display: block; isolation: isolate; }
+.attract .mark { fill: var(--on-photo); } .attract .mark .m-lat, .attract .mark .m-dia { stroke: var(--on-photo); } .attract .mark .m-gold, .attract .wm-tag { fill: #E0B872; } .attract .wordmark, .attract .newaword { fill: var(--on-photo); }
+.at-item { position: absolute; inset: 0; animation: at-in 1.6s var(--ease) both; } .at-item video { width: 100%; height: 100%; object-fit: cover; }
+@keyframes at-in { from { opacity: 0; transform: scale(1.04); } }
+.at-shade { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, rgb(var(--scrim) / .9), rgb(var(--scrim) / .35) 34%, transparent 58%), linear-gradient(180deg, rgb(var(--scrim) / .55), transparent 22%); }
+.at-feature .at-en, .at-feature h2 { text-shadow: 0 .2rem 2rem rgb(0 0 0 / .4); }
+
+/* brand slide: the mark is built, the word follows, the Newa name last; a slow warm halo breathes behind */
+.at-brand { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1.6rem; padding-bottom: 8rem; background: radial-gradient(55% 65% at 50% 40%, rgb(139 48 38 / .55), transparent 75%), var(--charcoal); animation: fade 1s both; }
+.at-halo { position: absolute; inset: -9rem 0 0; margin: auto; width: 46rem; height: 46rem; border-radius: 50%; background: radial-gradient(closest-side, rgb(224 184 114 / .16), transparent); animation: at-breathe 7s ease-in-out infinite; pointer-events: none; }
+@keyframes at-breathe { 50% { transform: scale(1.12); opacity: .65; } }
+.at-brand .mark { width: 17rem; height: 17rem; position: relative; } .at-brand .wordmark { width: 30rem; position: relative; animation: rise 1.1s 2.6s var(--ease) both; } .at-brand .newaword { width: 8rem; position: relative; opacity: .82; animation: fade 1.4s 3.4s both; }
+
+.at-corner { position: absolute; inset-inline-start: var(--safe); top: 2.4rem; display: flex; align-items: center; gap: .9rem; padding: .7rem 1.3rem .7rem .8rem; border-radius: var(--pill); background: rgb(var(--scrim) / .38); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .12); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); animation: fade var(--d-slow) both; }
+.at-corner .mark { width: 3rem; height: 3rem; } .at-corner .wordmark { width: 8.4rem; }
+.at-feature { position: absolute; inset-inline-start: var(--safe); bottom: 12rem; max-width: 56rem; display: grid; gap: .3rem; animation: rise 1.2s .5s var(--ease) both; }
+.at-feature h2 { font-size: var(--t-hero); line-height: var(--lh-tight); padding: .08em 0; } .at-en { font: 400 1.9rem/1.3 var(--display); color: #E0B872; }
+.at-feature p { font-size: 1.45rem; line-height: 1.55; margin-top: .8rem; color: rgb(255 249 241 / .88); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.at-credit { position: absolute; inset-inline-start: var(--safe); bottom: 3.2rem; max-width: 46rem; display: grid; gap: .25rem; font-size: 1rem; color: rgb(255 249 241 / .75); animation: fade 1.2s .8s both; }
+
+/* touch to begin: one glass pill with a breathing ring, always in the same place */
+.at-touch { position: absolute; inset-inline-end: var(--safe); bottom: 2.4rem; display: flex; align-items: center; gap: 1.3rem; padding: .7rem 2.2rem .7rem .7rem; border-radius: var(--pill); background: rgb(var(--scrim) / .45); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .16), var(--e2); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); animation: rise var(--d-slow) .4s var(--ease) both; }
+.at-touch i { position: relative; width: 5rem; height: 5rem; border-radius: 50%; background: var(--sindoor); color: #fff; display: grid; place-items: center; }
+.at-touch i::before, .at-touch i::after { content: ''; position: absolute; inset: 0; border-radius: 50%; box-shadow: 0 0 0 .14rem rgb(224 184 114 / .7); animation: at-ring 2.8s var(--ease) infinite; } .at-touch i::after { animation-delay: 1.4s; }
+@keyframes at-ring { from { transform: scale(1); opacity: .9; } to { transform: scale(1.75); opacity: 0; } }
+.at-touch .icon { width: 2.5rem; height: 2.5rem; animation: at-tap 2.8s ease-in-out infinite; } @keyframes at-tap { 0%, 60%, 100% { transform: none; } 30% { transform: translateY(.25rem) scale(.92); } }
+.at-touch span { display: grid; } .at-touch b { font: 600 1.9rem/1.3 var(--display); } .at-touch small { font-size: 1.15rem; color: rgb(255 249 241 / .75); }
+
+/* progress: one segment a slide, the current one fills over its duration */
+.at-progress { position: absolute; inset-inline: var(--safe); top: 1.1rem; display: flex; gap: .4rem; pointer-events: none; opacity: .9; }
+.at-progress i { flex: 1; max-width: 6rem; height: .22rem; border-radius: var(--pill); background: rgb(255 255 255 / .2); overflow: hidden; } .at-progress i.done { background: rgb(255 255 255 / .55); }
+.at-progress b { display: block; height: 100%; background: var(--on-photo); transform-origin: 0 50%; animation: at-fill var(--dur, 8s) linear both; } @keyframes at-fill { from { transform: scaleX(0); } }
+.at-brand ~ .at-progress { opacity: .5; }
+:root[data-quality=low] .at-corner, :root[data-quality=low] .at-touch { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(var(--scrim) / .78); }
+:root[data-motion=reduced] .at-halo, :root[data-motion=reduced] .at-touch i::before, :root[data-motion=reduced] .at-touch i::after, :root[data-motion=reduced] .at-progress { display: none; }
+:root[data-contrast=high] .at-touch, :root[data-contrast=high] .at-corner { background: #000; box-shadow: inset 0 0 0 .14rem #ffd98a; } :root[data-contrast=high] .at-touch i { background: #ffd98a; color: #000; } :root[data-contrast=high] .at-shade { background: linear-gradient(0deg, rgb(0 0 0 / .95), rgb(0 0 0 / .5) 50%, rgb(0 0 0 / .4)); }
+
+/* ---------- welcome: choose a language ----------
+   A carved window photographed in Patan, the NEWA mark, three large language cards (Nepal Bhasa first and largest),
+   and one pill to every other language. Cards are glass over the photograph: dark in Dusk, light in Day. */
+.shell.welcome { grid-template-rows: 1fr; }
+.s-welcome .welcome { display: grid; grid-template-rows: auto minmax(0, 1fr); justify-items: center; align-items: center; padding: 3rem var(--safe) 3rem; gap: 1.6rem; overflow: hidden; }
+.s-welcome .welcome.has-more { grid-template-rows: auto minmax(0, 1fr) auto; gap: 1.4rem; }
+.welcome .backdrop img { animation: w-settle 2.6s var(--ease) both; } @keyframes w-settle { from { transform: scale(1.08); opacity: 0; } }
+.welcome .backdrop-shade { background: linear-gradient(180deg, rgb(var(--scrim) / .72), rgb(var(--scrim) / .38) 40%, rgb(var(--scrim) / .55) 70%, rgb(var(--scrim) / .88)); }
+:root[data-theme=day] .welcome .backdrop-shade { background: linear-gradient(180deg, rgb(var(--scrim) / .62), rgb(var(--scrim) / .25) 45%, rgb(var(--scrim) / .6)); }
+.welcome .backdrop > .credit { color: var(--on-photo); }
+.w-glow { position: absolute; inset-inline: 0; top: -14rem; width: 60rem; height: 36rem; margin-inline: auto; border-radius: 50%; background: radial-gradient(closest-side, rgb(224 184 114 / .22), transparent); pointer-events: none; z-index: 0; animation: fade 2s .4s both; }
+
+.w-head { display: grid; justify-items: center; gap: .6rem; z-index: 1; color: var(--on-photo); text-align: center; }
+.w-head .mark { width: 6.8rem; height: 6.8rem; fill: var(--on-photo); } .w-head .mark .m-lat, .w-head .mark .m-dia { stroke: var(--on-photo); } .w-head .mark .m-gold, .w-head .wm-tag { fill: #E0B872; }
+.w-head .wordmark { width: 19rem; fill: var(--on-photo); animation: rise 1s 1.2s var(--ease) both; filter: drop-shadow(0 .2rem 1.2rem rgb(0 0 0 / .35)); }
+.w-head p { font-size: 1.1rem; color: rgb(255 249 241 / .84); text-shadow: 0 .1rem .8rem rgb(0 0 0 / .6); letter-spacing: .01em; animation: fade 1s 1.5s both; }
+
+.windows { display: grid; grid-template-columns: 1.32fr 1fr 1fr; gap: 1.5rem; width: min(84rem, 100%); align-items: end; z-index: 1; }
+.cwindow { --lift: 0; position: relative; height: 25rem; overflow: hidden; isolation: isolate; display: grid; grid-template-rows: 1fr auto; align-items: end; padding: 2.2rem 2.2rem 2rem; border-radius: var(--r-lg); text-align: start;
+  background: var(--glass); color: var(--ink); box-shadow: inset 0 0 0 1px var(--glass-line), var(--e2); -webkit-backdrop-filter: blur(22px) saturate(1.2); backdrop-filter: blur(22px) saturate(1.2);
+  animation: w-card .95s calc(.55s + var(--n, 0) * .12s) var(--spring) backwards; transition: transform var(--d) var(--ease), box-shadow var(--d), opacity var(--d-slow) var(--ease), filter var(--d-slow); }
+@keyframes w-card { from { opacity: 0; transform: translateY(3rem) scale(.96); } }
+.cwindow:nth-child(n+2) { height: 22rem; } .has-more .cwindow { height: 22.5rem; } .has-more .cwindow:nth-child(n+2) { height: 19.5rem; }
+.cwindow:active { transform: scale(.975); }
+.cw-t { display: grid; gap: .25rem; min-width: 0; align-self: end; }
+.cw-t em { font: 400 1.9rem/1.45 var(--newa); color: var(--gold); font-style: normal; }
+.cw-t b { font: 600 3rem/1.2 var(--display); letter-spacing: var(--track-tight); overflow-wrap: anywhere; }
+.cw-t small { font-size: 1.1rem; color: var(--ink-2); margin-top: .2rem; }
+.cw-go { position: absolute; inset-inline-end: 1.6rem; top: 1.6rem; width: 3.6rem; height: 3.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--surface-3); color: var(--ink); transition: transform var(--d) var(--spring), background var(--d); }
+.cw-go .icon { width: 1.6rem; height: 1.6rem; } .cwindow:active .cw-go { transform: translateX(.3rem); }
+.cw-art { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+
+/* Nepal Bhasa: the default, larger and in sindoor, with the carved lattice of the mark faintly behind */
+.w-new { background: linear-gradient(140deg, var(--sindoor), var(--brick) 92%); color: #fff; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .16), 0 1.6rem 4rem rgb(139 48 38 / .45); -webkit-backdrop-filter: none; backdrop-filter: none; }
+.w-new .cw-art { background: url('/brand/pattern-lattice.svg') 0 0 / 3.2rem 3.2rem; opacity: .14; -webkit-mask-image: radial-gradient(120% 90% at 100% 0, #000, transparent 70%); mask-image: radial-gradient(120% 90% at 100% 0, #000, transparent 70%); }
+.w-new .cw-t em { font-size: 2.3rem; color: #F6DDA8; } .w-new .cw-t b { font-size: 3.9rem; } .w-new .cw-t small { color: rgb(255 255 255 / .82); font-size: 1.2rem; }
+.w-new .cw-go { width: 4.4rem; height: 4.4rem; background: rgb(255 255 255 / .2); color: #fff; box-shadow: inset 0 0 0 1px rgb(255 255 255 / .3); }
+.w-new::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / .16) 50%, transparent 65%); transform: translateX(-100%); animation: w-sheen 1.6s 2.2s var(--ease) both; pointer-events: none; }
+@keyframes w-sheen { to { transform: translateX(100%); } }
+
+/* choosing: the chosen card glows and rises, the rest step back, then the screen hands over */
+.cwindow.open { transform: translateY(-.6rem) scale(1.02); box-shadow: inset 0 0 0 .16rem var(--gold), 0 2rem 5rem rgb(0 0 0 / .5); }
+.cwindow.open .cw-go { background: var(--gold); color: var(--charcoal); transform: scale(1.1); }
+.leaving .cwindow:not(.open) { opacity: .2; transform: translateY(1rem) scale(.97); filter: saturate(.4); }
+.leaving .w-head, .leaving .w-more { opacity: 0; transform: translateY(-.6rem); transition: opacity var(--d-slow) .2s var(--ease), transform var(--d-slow) .2s var(--ease); }
+.leaving .w-more { transform: translateY(.6rem); }
+
+:root[data-quality=low] .cwindow:not(.w-new) { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--surface); }
+:root[data-motion=reduced] .w-new::after, :root[data-motion=reduced] .w-glow { display: none; }
+:root[data-contrast=high] .cwindow, :root[data-contrast=high] .w-new { background: #000; color: #fff; box-shadow: inset 0 0 0 .16rem #ffd98a; } :root[data-contrast=high] .w-new { box-shadow: inset 0 0 0 .3rem #ffd98a; } :root[data-contrast=high] .w-new .cw-art { display: none; } :root[data-contrast=high] .cw-t em, :root[data-contrast=high] .w-new .cw-t em { color: #ffd98a; } :root[data-contrast=high] .cw-go { background: #ffd98a; color: #000; }
+@media (orientation: portrait) { .welcome .windows .cwindow:nth-child(n) { height: auto; min-height: 11rem; padding: 1.6rem 1.8rem; } .welcome .w-new .cw-t b { font-size: 3.2rem; } .cw-go { top: 1.2rem; inset-inline-end: 1.2rem; } .at-feature { bottom: 14rem; inset-inline-end: var(--safe); } }
+.attract.has-text .at-shade { background: linear-gradient(90deg, rgb(var(--scrim) / .82), rgb(var(--scrim) / .5) 38%, transparent 66%), linear-gradient(0deg, rgb(var(--scrim) / .9), transparent 50%), linear-gradient(180deg, rgb(var(--scrim) / .5), transparent 22%); transition: background var(--d-slow); }
+[dir=rtl] .attract.has-text .at-shade { background: linear-gradient(270deg, rgb(var(--scrim) / .82), rgb(var(--scrim) / .5) 38%, transparent 66%), linear-gradient(0deg, rgb(var(--scrim) / .9), transparent 50%); }

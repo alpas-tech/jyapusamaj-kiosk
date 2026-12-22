@@ -9,8 +9,8 @@ export function Explore() {
   const { k } = useData(); const t = useT(); const tx = useText();
   const { page, nav } = usePages(k.categories, 10, '', 10);
   const cover = (id: string) => { const l = k.entities.filter(e => e.category === id && e.photos.hero?.kind === 'photograph'); return l.sort((a, b) => b.photos.gallery.length - a.photos.gallery.length)[0] ?? k.entities.find(e => e.category === id)!; };
-  return <div className="explore"><Backdrop name="explore" dim="dark" /><ScreenHead title={t('chooseTheme')}>{nav}</ScreenHead>
-    <div className="wall">{page.map((c, i) => <a key={c.id} href={href(`category/${c.id}`)} className={`tile wall-${i}`}><Cover e={cover(c.id)} label={false} /><span className="tile-t"><Tx txt={tx.cat(c)} as="b" /><small>{c.count} {t('topics')}</small></span></a>)}</div></div>;
+  return <div className="explore"><ScreenHead title={t('chooseTheme')}>{nav}</ScreenHead>
+    <div className="wall" data-stagger key={page[0]?.id}>{page.map((c, i) => <a key={c.id} href={href(`category/${c.id}`)} className={`tile wall-${i}`}><Cover e={cover(c.id)} label={false} /><span className="tile-t"><Tx txt={tx.cat(c)} as="b" /><small>{c.count} {t('topics')}</small></span></a>)}</div></div>;
 }
 const pretty = (s: string) => s.replace(/-/g, ' ');
 export function CategoryScreen({ id, sub }: { id: string; sub?: string }) {

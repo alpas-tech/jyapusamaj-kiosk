@@ -1,5 +1,7 @@
 // Full-screen photograph viewer (pinch, drag, step) and the video stage with large touch controls.
+// Both render into <body>: a screen that is still animating would otherwise become their containing block and clip them.
 import { useEffect, useRef, useState, type PointerEvent as PE } from 'react';
+import { createPortal } from 'react-dom';
 import type { Entity, Photo, Recording, VideoClip, Lang } from '../types';
 import { url, useT, useText, useLang, langName, htmlLang } from '../data';
 import { Btn, Icon, mmss, Tx } from './kit';
@@ -17,13 +19,13 @@ export function PhotoViewer({ list, start, onClose }: { list: { p: Photo; e: Ent
     if (after.length === 2) { const d = (q: [number, number][]) => Math.hypot(q[0][0] - q[1][0], q[0][1] - q[1][1]); setV(s => clamp(Math.max(1, Math.min(4, s.z * d(after) / d(before))), s.x, s.y)); }
     else if (v.z > 1) setV(s => clamp(s.z, s.x + (ev.clientX - a[0]) / innerWidth * 100, s.y + (ev.clientY - a[1]) / innerHeight * 100)); };
   const x0 = useRef(0); const up = (ev: PE) => { pts.current.delete(ev.pointerId); if (v.z === 1 && Math.abs(ev.clientX - x0.current) > 90) go(ev.clientX < x0.current ? 1 : -1); };
-  return <div className="viewer" role="dialog" aria-modal aria-label={p.caption}>
+  return createPortal(<div className="viewer" role="dialog" aria-modal aria-label={p.caption}>
     <div className="viewer-pic" onPointerDown={ev => { x0.current = ev.clientX; pts.current.set(ev.pointerId, [ev.clientX, ev.clientY]); }} onPointerMove={move} onPointerUp={up} onPointerCancel={ev => pts.current.delete(ev.pointerId)}>
       <img key={p.id} src={url(p.webp?.master ?? p.master)} onError={ev => { const el = ev.currentTarget; if (!el.src.endsWith('.jpg')) el.src = url(p.master); }} alt={p.caption} draggable={false} style={{ transform: `translate(${v.x}%, ${v.y}%) scale(${v.z})` }} /></div>
-    <div className="viewer-bar"><Btn icon="prev" kind="glass" onClick={() => go(-1)} aria-label={t('previous')} disabled={list.length < 2} /><Btn icon="next" kind="glass" onClick={() => go(1)} aria-label={t('next')} disabled={list.length < 2} />
+    <div className="viewer-bar"><Btn icon="prev" kind="glass" onClick={() => go(-1)} aria-label={t('previous')} disabled={list.length < 2} /><span className="viewer-n" dir="ltr">{i + 1} / {list.length}</span><Btn icon="next" kind="glass" onClick={() => go(1)} aria-label={t('next')} disabled={list.length < 2} />
       <div className="viewer-cap"><a href={href(`topic/${e.id}`)} onClick={onClose}><Tx txt={tx.title(e)} as="b" /></a><Tx txt={tx.or(p.caption, p.captionNe)} /><Credit p={p} /></div>
       <Btn icon="minus" kind="glass" onClick={() => setV(s => clamp(Math.max(1, s.z - .6), s.x, s.y))} aria-label={t('zoomOut')} disabled={v.z === 1} /><Btn icon="plus" kind="glass" onClick={() => setV(s => clamp(Math.min(4, s.z + .6), s.x, s.y))} aria-label={t('zoomIn')} disabled={v.z >= 4} /><Btn icon="close" kind="primary" onClick={onClose}>{t('close')}</Btn></div>
-  </div>;
+  </div>, document.body);
 }
 export function Seek({ now, total, onSeek, marks = [] }: { now: number; total: number; onSeek: (s: number) => void; marks?: number[] }) {
   const t = useT(); const ref = useRef<HTMLDivElement>(null); const drag = useRef(false); const at = (e: PE) => { const r = ref.current!.getBoundingClientRect(); onSeek(Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * total); };
@@ -42,13 +44,13 @@ export function VideoStage({ v, onClose, films }: { v?: VideoClip; onClose: () =
   useEffect(() => { if (!ended) return; const id = setTimeout(onClose, 12000); return () => clearTimeout(id); }, [ended]);
   useEffect(() => { const tr = el.current?.textTracks[0]; if (tr) tr.mode = captions ? 'showing' : 'hidden'; }, [captions, on]);
   const toggle = () => { const m = el.current!; setEnded(false); m.paused ? m.play().catch(() => {}) : m.pause(); wake(); };
-  const file = v?.file ?? films!.file;
-  return <div className={`vstage ${ui || !on ? 'ui' : ''}`} onPointerMove={wake} onPointerDown={wake} role="dialog" aria-modal aria-label={v?.title ?? films!.title}>
+  const file = v?.file ?? films!.file; const [full] = useState(() => !!document.querySelector('.shell.immersive'));
+  return createPortal(<div className={`vstage ${full ? 'vs-full' : ''} ${ui || !on ? 'ui' : ''}`} onPointerMove={wake} onPointerDown={wake} role="dialog" aria-modal aria-label={v?.title ?? films!.title}>
     {bad ? <div className="center-panel"><h1>{t('mediaError')}</h1><p>{t('mediaErrorText')}</p><div className="row"><Btn icon="replay" onClick={() => setBad(false)}>{t('tryAgain')}</Btn><Btn icon="close" kind="primary" onClick={onClose}>{t('close')}</Btn></div></div>
       : <video ref={el} src={url(file)} poster={v ? url(v.poster) : undefined} playsInline autoPlay onClick={toggle} onPlay={() => { setOn(true); wake(); }} onPause={() => setOn(false)} onLoadedMetadata={e => setDur(e.currentTarget.duration)} onEnded={() => { setOn(false); setEnded(true); setUi(true); }} onError={() => setBad(true)}>{films?.subtitles && <track kind="subtitles" src={url(films.subtitles)} srcLang={htmlLang(films.lang)} label={langName(films.lang)} default={captions} />}</video>}
     <div className="vs-top"><div><h1>{v ? tx.more(v.title).text : films!.title}</h1><small>{v ? <>{t('authenticVideo')} · {tx.more(v.place).text}{v.recorded && ` · ${v.recorded.slice(0, 4)}`} · {v.creator} · {v.licence} · {v.source}</> : <>{t('storyFilm')} · {langName(films!.lang)}{films!.lang !== lang && ` · ${t('filmLangNote')}`} · {t('syntheticVoice')}</>}</small></div><Btn icon="close" kind="primary" onClick={onClose}>{t('close')}</Btn></div>
-    {!bad && <div className="vs-bar"><Btn icon={ended ? 'replay' : on ? 'pause' : 'play'} kind="primary big" onClick={toggle} aria-label={t(on ? 'pause' : 'play')} /><span className="time">{mmss(now)}</span><Seek now={now} total={dur} onSeek={s => { if (el.current) el.current.currentTime = s; setEnded(false); }} /><span className="time">{mmss(dur)}</span><Btn icon="speed" kind="glass" onClick={() => setSp((sp + 1) % SPEEDS.length)}>{SPEEDS[sp]}×</Btn><VolumeControl /></div>}
-  </div>;
+    {!bad && <div className="vs-bar media-bar"><Btn icon={ended ? 'replay' : on ? 'pause' : 'play'} kind="primary big" onClick={toggle} aria-label={t(on ? 'pause' : 'play')} /><span className="bar-sep" /><span className="bar-line" dir="ltr"><span className="time">{mmss(now)}</span><Seek now={now} total={dur} onSeek={s => { if (el.current) el.current.currentTime = s; setEnded(false); }} /><span className="time">{mmss(dur)}</span></span><span className="bar-sep" /><Btn icon="speed" kind="glass" onClick={() => setSp((sp + 1) % SPEEDS.length)} aria-label={t('speed')}>{SPEEDS[sp]}×</Btn><VolumeControl /></div>}
+  </div>, document.body);
 }
 export function RecordingCard({ r, big = false }: { r: Recording; big?: boolean }) {
   const t = useT(); const tx = useText(); const el = useRef<HTMLAudioElement>(null); const [on, setOn] = useState(false); const now = useAudioClock(el);
