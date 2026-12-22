@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-2",
+ "hash": "6a06d36856de",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7133,
+ "text": "उसे सूर्य या किसी पुरुष को, अपने पिता तक को, नहीं देखना होता। पहले दिनों में वह नमक नहीं खाती और दर्पण नहीं देखती। कोने में एक छोटी आत्मा-गुड़िया रखी रहती है।",
+ "seconds": 14.415,
+ "charsPerSec": 10.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

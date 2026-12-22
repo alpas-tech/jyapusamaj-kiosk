@@ -7,9 +7,17 @@
     },
     "ne": {
       "aligned": 133,
-      "notYetAligned": 3
+      "notYetAligned": 265
     },
     "en": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
+    "hi": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
+    "es": {
       "aligned": 563,
       "notYetAligned": 0
     }
@@ -839,12 +847,6 @@
     },
     {
       "lang": "ne",
-      "id": "topic-newar-wood-carving",
-      "meanScore": 0.264,
-      "weakWords": 33
-    },
-    {
-      "lang": "ne",
       "id": "topic-pahan-charhe",
       "meanScore": 0.706,
       "weakWords": 5
@@ -950,6 +952,12 @@
       "id": "topic-tiki-jhya-window",
       "meanScore": 0.432,
       "weakWords": 22
+    },
+    {
+      "lang": "es",
+      "id": "topic-newar-handloom-weaving",
+      "meanScore": 0.813,
+      "weakWords": 7
     }
   ]
 }

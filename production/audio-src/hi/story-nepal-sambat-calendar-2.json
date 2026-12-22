@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-2",
+ "hash": "9c7ab6b0947f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7871,
+ "text": "नेवार परंपरा शंखधर साख्वा नाम के एक व्यापारी की बात करती है। कहा जाता है कि उसने पाया कि उसकी खरीदी रेत सोना बन गई थी, और उसने उससे घाटी के सभी लोगों के कर्ज़ चुका दिए। इतिहासकार अब भी बहस करते हैं कि वह कोई वास्तविक व्यक्ति था या नहीं।",
+ "seconds": 22.39,
+ "charsPerSec": 10.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-1",
+ "hash": "b7292508217d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7397,
+ "text": "जब कोई नेवार बुज़ुर्ग 77 वर्ष, 7 महीने और 7 दिन का हो जाता है, तो परिवार पहला जंकू, जिसे भीमरथ कहते हैं, आयोजित करता है।",
+ "seconds": 10.575,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

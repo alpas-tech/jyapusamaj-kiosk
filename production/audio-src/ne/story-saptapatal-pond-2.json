@@ -1,0 +1,18 @@
+{
+ "id": "story-saptapatal-pond-2",
+ "hash": "fab8d58c8f19",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7606,
+ "text": "सडकले कुलो काट्यो, र पोखरी सुक्यो। वर्षौंसम्म यसको जग्गामा भवन ठडिँदै गए, र यो खुम्चिएर घाँस र फोहोरको एउटा टुक्रामा सीमित भयो।",
+ "seconds": 11.84,
+ "charsPerSec": 10.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

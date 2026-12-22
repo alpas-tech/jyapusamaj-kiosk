@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-1",
+ "hash": "c24981f97984",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7464,
+ "text": "श्रावण के कृष्ण पक्ष की चतुर्दशी को पड़ोसी पुआल और सरकंडे से गठांमुगः, यानी घंटाकर्ण, नाम का दैत्य बनाते हैं और उसे चौराहे पर खड़ा करते हैं।",
+ "seconds": 11.625,
+ "charsPerSec": 12.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-1",
+ "hash": "42c8850525ca",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7776,
+ "text": "दंतकथा में नागराज कर्कोटक नाग की पत्नी बीमार पड़ गई। एक ज्यापू किसान ने उसे ठीक किया। कुछ कहते हैं कि उसने जड़ी-बूटियों का उपयोग किया, और कुछ कहते हैं कि केवल अपने शरीर से रगड़कर निकाली मैल का।",
+ "seconds": 17.14,
+ "charsPerSec": 11.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

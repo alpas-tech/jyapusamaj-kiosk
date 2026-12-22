@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "be0cdbfabcc2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7119,
+ "text": "बच्चे सड़क के आर-पार रस्सी तानकर राहगीरों से सिक्के माँगते हैं। घर पर परिवार धुआँ देती जड़ी-बूटियाँ कमरों में घुमाते हैं और दरवाज़ों के ऊपर ताबीज़ ठोंकते हैं।",
+ "seconds": 13.545,
+ "charsPerSec": 11.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

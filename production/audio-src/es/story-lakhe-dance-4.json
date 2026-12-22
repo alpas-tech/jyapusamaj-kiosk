@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-4",
+ "hash": "108e6db308e5",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7952,
+ "text": "Un niño pequeño llamado Jhyalincha se burla del lakhe y echa a correr. El lakhe lo persigue, pero el niño siempre escapa entre la multitud. Se dice que el niño representa las enfermedades que el lakhe echa de la ciudad.",
+ "seconds": 13.865,
+ "charsPerSec": 15.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

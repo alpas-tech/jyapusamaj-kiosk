@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-1",
+ "hash": "40c18d383f5a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7464,
+ "text": "बीसौँ शताब्दीको सुरुमा राणा शासकहरूले अदालत र सरकारी कागजपत्रमा नेपाल भाषामाथि प्रतिबन्ध लगाए। परिवारहरूले घरमा यो भाषा बोल्न छोडेनन्, तर सार्वजनिक रूपमा लेख्नु जोखिमपूर्ण बन्यो।",
+ "seconds": 15.88,
+ "charsPerSec": 11.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-2",
+ "hash": "e53926f40f79",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7852,
+ "text": "चावल के चारों ओर अदरक, भुने काले सोयाबीन, दाल की टिक्कियाँ और साग रखे जाते हैं। काठमांडू पोस्ट की एक रिपोर्ट इन मुख्य भोजनों में से हर एक को पाँच बुद्धों में से एक से जोड़ती है।",
+ "seconds": 14.545,
+ "charsPerSec": 12.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

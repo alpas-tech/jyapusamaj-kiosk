@@ -1,0 +1,20 @@
+{
+ "id": "topic-kalli-anklets",
+ "hash": "3834eace5101",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7057,
+ "text": "कल्ली (चाँदी की पायलें)। कल्ली मोटी चाँदी की पायलें हैं, जो घुटने तक की हाकु पटासी के नीचे अलग से दिखती हैं। इनके प्रकारों में सिंह-मुख वाली सिंहखुआ कल्ली है, और एक विशेष जोड़ी, तुतिबग्गी, नई दुल्हन का उसके पति के परिवार में स्वागत करती है।",
+ "seconds": 22.54,
+ "charsPerSec": 10.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

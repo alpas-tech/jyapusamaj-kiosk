@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-4",
+ "hash": "0c554ee2b0c7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7461,
+ "text": "उसके मामा उसे वापस बुलाते हैं और उसे धन देते हैं। बालक घर पर रुकने और अपने दायित्व सँभालने को मान जाता है, और परिवार भोज के साथ उत्सव मनाता है।",
+ "seconds": 12.895,
+ "charsPerSec": 11.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

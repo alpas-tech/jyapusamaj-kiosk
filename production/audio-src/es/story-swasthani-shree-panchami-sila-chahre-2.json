@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-2",
+ "hash": "cc91a57ae8f1",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7289,
+ "text": "Cada tarde del mes, los devotos ayunan y leen las historias del Swasthani. En Sankhu se bañan en el Sali Nadi y se reúnen en una feria.",
+ "seconds": 8.82,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

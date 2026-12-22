@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-dance-1",
+ "hash": "88572f995bf4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7398,
+ "text": "भनिन्छ, धेरै पहिले लाखेहरू उपत्यका वरिपरिका जङ्गलमा बस्ने राक्षस थिए। समय बित्दै जाँदा उनीहरू सहरवासीका शत्रु होइन, रक्षक बने।",
+ "seconds": 11.68,
+ "charsPerSec": 10.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

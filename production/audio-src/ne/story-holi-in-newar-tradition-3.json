@@ -1,0 +1,18 @@
+{
+ "id": "story-holi-in-newar-tradition-3",
+ "hash": "3033fdd63d63",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7876,
+ "text": "फागुन शुक्ल अष्टमीका दिन बसन्तपुरमा चीर ठड्याइन्छ, र पाटनको कृष्ण मन्दिरमा रङ्गीन कपडा झुन्ड्याइन्छ।",
+ "seconds": 7.84,
+ "charsPerSec": 12.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

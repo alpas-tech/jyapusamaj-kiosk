@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-2",
+ "hash": "47b6e3f55063",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7159,
+ "text": "Alrededor del arroz van jengibre, soja negra tostada, tortitas de lentejas y verduras. Un reportaje del Kathmandu Post vincula cada uno de estos alimentos básicos con uno de los cinco budas.",
+ "seconds": 11.97,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

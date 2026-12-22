@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-3",
+ "hash": "8abc2a7af12b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7427,
+ "text": "चौथे दिन, म्हः पूजा, हर व्यक्ति अपने मंडल के सामने बैठता है और उसे पवित्र मानकर सम्मानित किया जाता है। यह नेपाल संवत नव वर्ष का पहला दिन भी है।",
+ "seconds": 12.72,
+ "charsPerSec": 11.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

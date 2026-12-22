@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-3",
+ "hash": "8ded0e504da2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7663,
+ "text": "Las legumbres germinadas se convirtieron en kwati, que significa sopa caliente. Daba calor y fuerza a quienes trabajaban en los campos.",
+ "seconds": 8.87,
+ "charsPerSec": 15.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

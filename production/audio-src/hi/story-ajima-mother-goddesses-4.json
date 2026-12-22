@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-4",
+ "hash": "a02b5c8c9030",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7070,
+ "text": "टीकों से पहले परिवार चेचक से बचाव के लिए उससे प्रार्थना करते थे। माता-पिता आज भी रक्षा के लिए बच्चों को उसके देवालयों पर लाते हैं।",
+ "seconds": 11.62,
+ "charsPerSec": 11.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

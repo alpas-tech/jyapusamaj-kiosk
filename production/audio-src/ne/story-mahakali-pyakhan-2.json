@@ -1,0 +1,18 @@
+{
+ "id": "story-mahakali-pyakhan-2",
+ "hash": "39997b1a0087",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7715,
+ "text": "राक्षस दाजुभाइ शुम्भ र निशुम्भले देवताहरूका राजा इन्द्रलाई हराएका छन्, र आफ्नो जितको उत्सव मनाइरहेका छन्।",
+ "seconds": 8.24,
+ "charsPerSec": 12.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

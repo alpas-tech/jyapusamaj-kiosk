@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "e0269fa95eed",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7246,
+ "text": "जब नेवार शिशु लगभग पाँच या छह महीने का होता है, तो परिवार पुरोहित या ज्योतिषी से पहले अन्नप्राशन, जिसे मछा जंकू कहते हैं, के लिए शुभ दिन चुनवाता है।",
+ "seconds": 11.5,
+ "charsPerSec": 12.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

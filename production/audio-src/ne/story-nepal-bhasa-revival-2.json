@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-2",
+ "hash": "0c85075c9618",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7233,
+ "text": "सन् उन्नाइस सय नौमा निष्ठानन्द वज्राचार्यले चल्ने टाइपबाट नेपाल भाषाको पहिलो पुस्तक छापे। उनी र अरू तीन लेखकलाई नेपाल भाषाका चार स्तम्भका रूपमा सम्झिइन्छ।",
+ "seconds": 11.32,
+ "charsPerSec": 13.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

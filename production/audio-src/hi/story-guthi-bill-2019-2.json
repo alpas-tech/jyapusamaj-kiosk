@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-2",
+ "hash": "447ed61dc100",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7236,
+ "text": "गुठी के सदस्यों को डर था कि राज्य रथों, पवित्र मूर्तियों और अनुष्ठान के गहनों पर नियंत्रण कर लेगा और छोटी गुठियाँ लुप्त हो जाएँगी। जून की शुरुआत में विरोध प्रदर्शन शुरू हुए।",
+ "seconds": 16.245,
+ "charsPerSec": 10.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

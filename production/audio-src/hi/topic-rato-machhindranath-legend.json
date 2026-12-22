@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-legend",
+ "hash": "4e54a7101da6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7609,
+ "text": "रातो मछिंद्रनाथ ने वर्षा कैसे लाई। एक प्रसिद्ध दंतकथा बताती है कि योगी गोरखनाथ घाटी के वर्षा देने वाले नागों पर बैठ गए, जिससे बारह साल का सूखा पड़ा, जब तक उनके गुरु मछिंद्रनाथ को घाटी में नहीं लाया गया। जब गोरखनाथ उनका स्वागत करने उठे, तो नाग मुक्त हो गए और वर्षा लौट आई।",
+ "seconds": 26.24,
+ "charsPerSec": 10.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

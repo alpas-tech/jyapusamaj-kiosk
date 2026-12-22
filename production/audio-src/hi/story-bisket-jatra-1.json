@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-1",
+ "hash": "6b8bc13748d8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7924,
+ "text": "एक लोककथा एक ऐसी राजकुमारी की है जिसके दूल्हे मरते जाते थे, जिन्हें दो नाग मार डालते थे। देवी भद्रकाली की मदद से एक साहसी युवक ने उन्हें हरा दिया और उत्सव की स्थापना की।",
+ "seconds": 14.32,
+ "charsPerSec": 11.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

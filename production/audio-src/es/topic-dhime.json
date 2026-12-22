@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhime",
+ "hash": "96d723d00f57",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7245,
+ "text": "Tambor dhime (dhimay). El dhime es un gran tambor cilíndrico de dos parches: uno se toca con la mano y el otro con una fina vara de caña o de bambú. Encabeza las procesiones newar y es, ante todo, el tambor de los agricultores jyapu del valle de Katmandú.",
+ "seconds": 16.315,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

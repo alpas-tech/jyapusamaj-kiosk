@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-4",
+ "hash": "7960edad8af2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7076,
+ "text": "जिन परिवारों ने इस साल किसी को खोया है, वे उनके लिए पदयात्रा करते हैं, और कुछ लोग देवालयों पर नामों और तस्वीरों वाली पर्चियाँ छोड़ते हैं। मार की सेना के वेश में सजे लोग बुद्ध की प्रलोभन पर विजय की याद दिलाते हैं।",
+ "seconds": 16.62,
+ "charsPerSec": 12.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

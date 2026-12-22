@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-1",
+ "hash": "71e06a92ba91",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7623,
+ "text": "दंतकथा कहती है कि एक ज्योतिषी ने भविष्यवाणी की कि काठमांडू के पास की एक नदी की रेत एक खास घड़ी में सोना बन जाएगी।",
+ "seconds": 11.15,
+ "charsPerSec": 10.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

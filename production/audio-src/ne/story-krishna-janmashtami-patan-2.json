@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-2",
+ "hash": "ee8c4c8493d6",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7069,
+ "text": "हरेक वर्ष भदौ कृष्ण अष्टमीका दिन भक्तजनहरू सूर्योदय हुनुअघि नै लाइन बस्न थाल्छन्। महिलाहरू एकातिर र पुरुषहरू अर्कोतिर लाम लाग्छन्।",
+ "seconds": 11.2,
+ "charsPerSec": 11.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

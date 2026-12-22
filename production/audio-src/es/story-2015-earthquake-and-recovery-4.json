@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-4",
+ "hash": "60bb5f988269",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7382,
+ "text": "La estatua del rey sobre su pilar se levantó de nuevo en 2016 y 2017, la conservación del Krishna Mandir terminó en 2018 y Char Narayan quedó reconstruido en octubre de 2019.",
+ "seconds": 13.7,
+ "charsPerSec": 12.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

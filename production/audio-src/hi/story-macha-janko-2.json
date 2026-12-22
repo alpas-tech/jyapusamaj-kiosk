@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-2",
+ "hash": "b128d756bd93",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7893,
+ "text": "उस दिन विघ्नहर्ता गणेश की प्रतिमा की पूजा की जाती है। शिशु को चटख नए कपड़े और छोटे गहने पहनाए जाते हैं।",
+ "seconds": 9.92,
+ "charsPerSec": 10.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

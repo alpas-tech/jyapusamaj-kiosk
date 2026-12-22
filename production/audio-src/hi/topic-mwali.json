@@ -1,0 +1,20 @@
+{
+ "id": "topic-mwali",
+ "hash": "f00d4b96b906",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7145,
+ "text": "म्वाली (मुहाली)। म्वाली या मुहाली धातु के मुखड़े वाला रीड सुषिर वाद्य है, जो काठमांडू घाटी में कपाली (जोगी) संगीतकारों से जुड़ा है, जो इसे नेवार त्योहारों और पूजा में बजाते हैं।",
+ "seconds": 16.27,
+ "charsPerSec": 10.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

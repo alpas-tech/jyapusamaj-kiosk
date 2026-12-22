@@ -1,0 +1,20 @@
+{
+ "id": "topic-history-of-lalitpur",
+ "hash": "f7b9879ed3d2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7768,
+ "text": "Historia de Lalitpur (Patan). De centro comercial y religioso de la época licchavi, Patan pasó a ser la capital de un reino malla independiente desde 1482 hasta su anexión por Gorkha en 1768. Sus reyes, nobles y guthi construyeron los templos y las plazas de palacio que aún definen la ciudad.",
+ "seconds": 21.34,
+ "charsPerSec": 13.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

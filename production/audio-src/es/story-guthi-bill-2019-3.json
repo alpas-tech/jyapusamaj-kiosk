@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-3",
+ "hash": "0d91c1cad83b",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7565,
+ "text": "El 18 de junio de 2019, tras críticas generalizadas, el Gobierno anunció que retiraría el proyecto de ley de la Asamblea Nacional.",
+ "seconds": 9.3,
+ "charsPerSec": 13.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

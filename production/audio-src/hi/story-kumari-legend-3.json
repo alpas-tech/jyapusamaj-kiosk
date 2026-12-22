@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-3",
+ "hash": "28bbb5d281b1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7598,
+ "text": "बाद में देवी राजा के स्वप्न में आईं। उन्होंने उससे कहा कि वह एक छोटी कन्या को खोजे, जिसमें वे निवास करेंगी, और उसकी पूजा करे।",
+ "seconds": 12.47,
+ "charsPerSec": 10.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

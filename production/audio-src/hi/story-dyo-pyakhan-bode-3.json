@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "a44b333dbb89",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7778,
+ "text": "प्रस्तुति के दौरान नर्तक न खाते हैं, न बोलते हैं, न बैठते हैं। सहायक उन्हें उठाकर चलते हैं और उनके पैर दबाते हैं, और पूरे समय एक दीपक जलता रहता है।",
+ "seconds": 14.595,
+ "charsPerSec": 10.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

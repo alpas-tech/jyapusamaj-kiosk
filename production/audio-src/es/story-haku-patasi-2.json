@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "c32903074a50",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7857,
+ "text": "En casa, la corteza del árbol kafal se hervía con agua en una olla de cobre llamada phosi. Poco a poco el agua se volvía de un negro intenso.",
+ "seconds": 9.195,
+ "charsPerSec": 15.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-2",
+ "hash": "0a465c49baa8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7990,
+ "text": "कपड़े पर भैंस के गोंद और सफ़ेद मिट्टी का लेप किया जाता है, फिर उसे पत्थर से रगड़कर चिकना किया जाता है, जब तक सतह रंग के लिए तैयार न हो जाए।",
+ "seconds": 12.55,
+ "charsPerSec": 11.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

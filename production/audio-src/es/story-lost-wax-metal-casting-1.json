@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-1",
+ "hash": "016e7bbed424",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7387,
+ "text": "En un taller casero de Patan, un artesano calienta cera de abejas mezclada con resina y aceite, y va dando forma poco a poco a una deidad en cera.",
+ "seconds": 9.425,
+ "charsPerSec": 15.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

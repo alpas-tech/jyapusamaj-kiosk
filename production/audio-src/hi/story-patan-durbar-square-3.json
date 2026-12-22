@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-3",
+ "hash": "51bf69ea97de",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7279,
+ "text": "महल चोक कहलाने वाले आँगनों के चारों ओर बना था। मूल चोक अनुष्ठान का केंद्र था, सुंदरी चोक में नक्काशीदार शाही बावड़ी थी, और केशव नारायण चोक में अब पाटन संग्रहालय है।",
+ "seconds": 16.995,
+ "charsPerSec": 9.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

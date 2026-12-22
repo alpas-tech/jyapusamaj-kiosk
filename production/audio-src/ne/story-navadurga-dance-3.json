@@ -1,0 +1,18 @@
+{
+ "id": "story-navadurga-dance-3",
+ "hash": "1ee9ebfa965e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7156,
+ "text": "विजया दशमीका दिन मुकुण्डोधारी देवताहरू पाटन दरबार क्षेत्रको पुरानो दरबारको चोक, मूल चोकमा नाच्छन्, र त्यसपछि मंगल बजारतिर लाग्छन्।",
+ "seconds": 11.68,
+ "charsPerSec": 11.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -49,24 +49,24 @@
   "date": "2026-12-21"
  },
  "es/ef_dora": {
-  "similarity": 0.973,
-  "seconds": 8.5,
-  "charsPerSec": 16.0,
-  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores giapu tocan el deime y la abuela prepara yomari para la fiesta.",
+  "similarity": 0.991,
+  "seconds": 8.4,
+  "charsPerSec": 16.1,
+  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores ya putocan el dime y la abuela prepara Yomari para la fiesta.",
   "date": "2026-12-21"
  },
  "es/em_alex": {
-  "similarity": 0.973,
-  "seconds": 8.6,
-  "charsPerSec": 15.9,
-  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores giapu tocan el deime y la abuela prepara yomari para la fiesta.",
+  "similarity": 0.991,
+  "seconds": 8.4,
+  "charsPerSec": 16.1,
+  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores ya putocan el dime y la abuela prepara Yomari para la fiesta.",
   "date": "2026-12-21"
  },
  "es/em_santa": {
-  "similarity": 0.973,
-  "seconds": 8.6,
-  "charsPerSec": 15.9,
-  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores giapu tocan el deime y la abuela prepara yomari para la fiesta.",
+  "similarity": 0.991,
+  "seconds": 8.4,
+  "charsPerSec": 16.2,
+  "heard": "En los antiguos patios de Patan resuenan los tambores, los agricultores ya putocan el dime y la abuela prepara Yomari para la fiesta.",
   "date": "2026-12-21"
  },
  "hi/hf_alpha": {
@@ -95,6 +95,48 @@
   "seconds": 10.8,
   "charsPerSec": 10.6,
   "heard": "पाटन के पुराने चौक में धोल की आवाज गुंजती है, ज्यापु किसान धिमे बजाते हैं और दादी त्योहार के लिए योम्री बनाती हैं.",
+  "date": "2026-12-21"
+ },
+ "fr/ff_siwis": {
+  "similarity": 0.965,
+  "seconds": 8.2,
+  "charsPerSec": 17.2,
+  "heard": "Dans les vieilles cours de Patan, les tambours résonnent, les paysans djiapou jouent du dimé et la grand-mère prépare des yomaris pour la fête.",
+  "date": "2026-12-21"
+ },
+ "it/if_sara": {
+  "similarity": 0.967,
+  "seconds": 8.6,
+  "charsPerSec": 15.3,
+  "heard": "Negli antichi cortili di Patan risuonano i tamburi, i contadini giappu suonano il di me e la nonna prepara gli omari per la festa.",
+  "date": "2026-12-21"
+ },
+ "it/im_nicola": {
+  "similarity": 0.967,
+  "seconds": 9.1,
+  "charsPerSec": 14.4,
+  "heard": "Negli antichi cortili di Patan risuonano i tamburi, i contadini giappu suonano il di me e la nonna prepara gli omari per la festa.",
+  "date": "2026-12-21"
+ },
+ "pt/pf_dora": {
+  "similarity": 0.944,
+  "seconds": 7.7,
+  "charsPerSec": 15.9,
+  "heard": "Nos antigos pátios de Patã ressoam os tambores. Os agricultores de Iapu tocam o Dimê e a avó prepara Yomari para a festa.",
+  "date": "2026-12-21"
+ },
+ "pt/pm_alex": {
+  "similarity": 0.938,
+  "seconds": 7.8,
+  "charsPerSec": 15.7,
+  "heard": "Nos antigos pátios de Patã ressoam os tambores. Os agricultores de Apu tocam o jimê e a avó prepara Yomari para a festa.",
+  "date": "2026-12-21"
+ },
+ "pt/pm_santa": {
+  "similarity": 0.928,
+  "seconds": 8.0,
+  "charsPerSec": 15.3,
+  "heard": "Nos antigos pátios de Patã ressoam os tambores, os agricultores de Apu tocam o jimê e a avó prepara Iomari para a festa.",
   "date": "2026-12-21"
  }
 }

@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-2",
+ "hash": "1c6d96cb73a0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7127,
+ "text": "जब बच्चे गायब होने लगे, तो उनके लाल मुख वाले बच्चों चंडी कुमार और चंडी कुमारी को दोषी ठहराया गया। भैरव ने असली अपराधी को ढूँढ निकाला और देवी कुमारी के सामने उन्हें निर्दोष सिद्ध किया।",
+ "seconds": 18.145,
+ "charsPerSec": 10.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-patan-rajkulo",
+ "hash": "ce45021336f2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7555,
+ "text": "Rajkulo de Patan (canal real). El Rajkulo, o «canal real», de Patan llevaba agua del río Lele, en Tika Bhairab, unos 11 km hasta la plaza Durbar de Patan; regaba arrozales, llenaba estanques y alimentaba caños de piedra por el camino. Abandonado durante mucho tiempo, parte de él ha sido restaurada.",
+ "seconds": 19.265,
+ "charsPerSec": 15.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

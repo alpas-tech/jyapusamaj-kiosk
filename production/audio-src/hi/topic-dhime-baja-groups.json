@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhime-baja-groups",
+ "hash": "fb8d0763d7a3",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7534,
+ "text": "धिमे बाजा मंडलियाँ। धिमे बाजा धिमे ढोल, भुस्या झाँझ और ताल देने वाले अन्य वाद्यों की जुलूस-मंडली है। मोहल्ले के आधार पर संगठित, मुख्यतः ज्यापू किसानों में, ये मंडलियाँ त्योहार के जुलूसों की अगुवाई करती हैं; 1997 में पाटन में ऐसी 34 मंडलियाँ थीं।",
+ "seconds": 24.665,
+ "charsPerSec": 9.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

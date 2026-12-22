@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-1",
+ "hash": "8afb69f92097",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7072,
+ "text": "कथा कहती है कि बहुत पहले हारीती नाम की एक राक्षसी थी, जिसके अपने सैकड़ों बच्चे थे। फिर भी वह दूसरों के बच्चे चुराती और उन्हें नुकसान पहुँचाती थी।",
+ "seconds": 12.52,
+ "charsPerSec": 11.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

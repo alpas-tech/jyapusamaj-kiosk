@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-scripts-revival",
+ "hash": "b9f41db984b2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7821,
+ "text": "रंजना और नेपाल लिपि का पुनरुद्धार। दशकों की गिरावट के बाद नेवार लिपियाँ रंजना और प्रचलित (नेपाल लिपि) कार्यशालाओं, स्कूली पाठों, डिजिटल फ़ॉन्ट, ऐप और काठमांडू, ललितपुर तथा भक्तपुर के नगरपालिका नामपट्टों के ज़रिए लौट रही हैं।",
+ "seconds": 20.045,
+ "charsPerSec": 11.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-4",
+ "hash": "5eec6fc30c62",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7186,
+ "text": "Gurumapa vivía en el desván de Itum Bahal, y los niños empezaron a desaparecer. Los vecinos, preocupados, tuvieron que encontrar una solución.",
+ "seconds": 9.545,
+ "charsPerSec": 14.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

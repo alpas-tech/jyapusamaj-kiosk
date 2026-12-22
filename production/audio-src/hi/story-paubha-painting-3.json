@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-3",
+ "hash": "b50930ade211",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7428,
+ "text": "रंग पत्थरों और पौधों को पीसकर बनाए जाते हैं, और सबसे चमकीले विवरणों के लिए सोने का उपयोग होता है। चित्रकार अनुपात के कड़े नियमों का पालन करता है।",
+ "seconds": 14.27,
+ "charsPerSec": 10.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-wedding",
+ "hash": "4caab3908d44",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7753,
+ "text": "La boda newar (Ihipa). Una boda newar es una larga sucesión de ritos, desde el casamentero y el compromiso con nuez de betel hasta la despedida llorosa de la novia, su bienvenida en la casa del novio con una llave y cerveza roja, y la posterior visita de su familia para verla.",
+ "seconds": 17.145,
+ "charsPerSec": 16.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

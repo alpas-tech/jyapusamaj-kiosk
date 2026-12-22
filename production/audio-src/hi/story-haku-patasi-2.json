@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "0f75bcbb5cbd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7314,
+ "text": "घर पर कायफल के पेड़ की छाल को फोसी नामक ताँबे के बर्तन में पानी के साथ उबाला जाता था। धीरे-धीरे पानी गहरा काला हो जाता था।",
+ "seconds": 11.82,
+ "charsPerSec": 10.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

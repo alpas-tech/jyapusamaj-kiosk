@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-3",
+ "hash": "4d40ba4e7546",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7432,
+ "text": "केवल गोरखनाथ के अपने गुरु मछिंद्रनाथ ही उन्हें उठा सकते थे। एक कथा के अनुसार, भक्तपुर के राजा, काठमांडू के एक तांत्रिक और पाटन के एक किसान मिलकर देवता को घाटी में लाने निकले।",
+ "seconds": 17.47,
+ "charsPerSec": 9.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

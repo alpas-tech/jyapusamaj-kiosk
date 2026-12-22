@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-4",
+ "hash": "6bf1e96dcc36",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7043,
+ "text": "1934 और 2015 के भूकंपों ने छतें और पूरे मंदिर गिरा दिए। स्थानीय शिल्पकारों और संरक्षण समूहों ने उन्हें पारंपरिक ईंट, लकड़ी और पत्थर से फिर बनाया।",
+ "seconds": 16.745,
+ "charsPerSec": 8.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

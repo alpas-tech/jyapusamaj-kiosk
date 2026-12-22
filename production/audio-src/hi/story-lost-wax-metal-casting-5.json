@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-5",
+ "hash": "9f004bf6c0cd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7682,
+ "text": "परिष्कार करने वाले बारीक विवरण छेनी से उकेरते हैं, कोई सुनार उस पर सोने की परत चढ़ा सकता है, और अंत में पुरोहित प्राण-प्रतिष्ठा करता है ताकि देवता उसके भीतर निवास कर सकें।",
+ "seconds": 15.375,
+ "charsPerSec": 11.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

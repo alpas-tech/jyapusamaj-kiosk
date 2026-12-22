@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-2",
+ "hash": "da94d0319731",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7304,
+ "text": "पर्वभन्दा दुई दिनअघि छाता ओढेका पाका मानिसहरू पाटन, काठमाडौं, कीर्तिपुर र भक्तपुरका विहारहरूमा घुम्दै बाजाको तालमा निम्तो पढेर सुनाउँछन्।",
+ "seconds": 10.8,
+ "charsPerSec": 12.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

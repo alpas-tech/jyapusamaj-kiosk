@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-3",
+ "hash": "7ae4befb5581",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7620,
+ "text": "जब किसी सदस्य की मृत्यु होती, तो गुठी के साथी सदस्य परिवार को अंतिम संस्कार और उसके बाद की रीतियाँ आयोजित करने में मदद करने आते थे। अंत्येष्टि गुठियाँ हर नेवार जाति में मिलती हैं।",
+ "seconds": 17.345,
+ "charsPerSec": 10.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

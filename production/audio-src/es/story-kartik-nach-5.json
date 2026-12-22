@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-5",
+ "hash": "9e0ca3b60eec",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7192,
+ "text": "A lo largo de los siglos la obra se redujo y volvió a crecer. Incluso después de que el terremoto de 2015 dañara la plaza, los bailarines actuaron durante diez noches. Hoy, un comité de conservación y jóvenes intérpretes de Patan mantienen viva la tradición.",
+ "seconds": 17.315,
+ "charsPerSec": 14.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

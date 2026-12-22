@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-3",
+ "hash": "ad4abc9248ae",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7777,
+ "text": "El aceite y las especias convierten el caldo en ma takha. El thakali, el miembro de más edad, realiza un pequeño puja para bendecirlo.",
+ "seconds": 8.67,
+ "charsPerSec": 15.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

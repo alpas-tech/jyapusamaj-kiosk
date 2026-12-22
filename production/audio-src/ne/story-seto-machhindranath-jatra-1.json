@@ -1,0 +1,18 @@
+{
+ "id": "story-seto-machhindranath-jatra-1",
+ "hash": "f9e00e271701",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7313,
+ "text": "एउटा किंवदन्तीअनुसार काठमाडौंको जमलमा एक ज्यापु किसानले खेतमा सेतो करुणामयको मूर्ति भेटेका थिए।",
+ "seconds": 9.04,
+ "charsPerSec": 10.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-bare-chuyegu",
+ "hash": "e2a82f48d4fd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7180,
+ "text": "बरे छुयेगु (मठ में दीक्षा)। बरे छुयेगु वह दीक्षा है जिसमें शाक्य और वज्राचार्य बालक लगभग चार दिन के लिए अपने पिता के मठ के भिक्षु बनते हैं, मुंडित सिर, चीवर, भिक्षापात्र और दंड के साथ, और फिर गृहस्थ जीवन में लौट आते हैं।",
+ "seconds": 20.495,
+ "charsPerSec": 10.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

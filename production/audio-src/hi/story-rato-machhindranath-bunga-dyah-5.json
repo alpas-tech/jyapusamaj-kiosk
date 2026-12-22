@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-5",
+ "hash": "311c41ca7aec",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7205,
+ "text": "फिर उन्हें पालकी में बुंगमती वापस ले जाया जाता है, जबकि लोग रास्ते भर पंखुड़ियाँ और जौ बरसाते हैं।",
+ "seconds": 7.825,
+ "charsPerSec": 12.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

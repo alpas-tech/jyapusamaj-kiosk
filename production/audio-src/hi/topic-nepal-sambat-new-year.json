@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-new-year",
+ "hash": "2ad02603bde5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7740,
+ "text": "नेपाल संवत नव वर्ष। नेपाल संवत चंद्र वर्ष का पहला दिन, जो स्वँति के दौरान म्हः पूजा के दिन पड़ता है। इसे घर पर स्वयं-पूजा से और सड़कों पर पारंपरिक पोशाक और संगीत वाली भिंतुना रैलियों से मनाया जाता है।",
+ "seconds": 20.015,
+ "charsPerSec": 9.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

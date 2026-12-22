@@ -1,0 +1,20 @@
+{
+ "id": "story-pancha-dan-2",
+ "hash": "13b422cd180a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7412,
+ "text": "पवित्र गुँला महीने में वज्राचार्य और शाक्य पुरुष भिक्षा माँगने निकलते हैं, और घर के लोग श्लोक पढ़ते हुए चावल, गेहूँ, नमक और धन देते हैं।",
+ "seconds": 10.475,
+ "charsPerSec": 12.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

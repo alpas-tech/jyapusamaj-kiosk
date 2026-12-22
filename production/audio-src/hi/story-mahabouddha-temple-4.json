@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-4",
+ "hash": "770b6890ef79",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7208,
+ "text": "1934 के भूकंप से नष्ट होने के बाद मंदिर का पुनर्निर्माण हुआ। संस्थापक के वंशज चार सौ से अधिक वर्षों से इसकी देखभाल कर रहे हैं।",
+ "seconds": 15.02,
+ "charsPerSec": 8.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-1",
+ "hash": "00d3149b1da1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7673,
+ "text": "जब धान की कटाई पूरी हो जाती है, तो नेवार परिवार थिंला की पूर्णिमा को योमरी पुन्हि के रूप में मनाते हैं।",
+ "seconds": 8.1,
+ "charsPerSec": 12.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

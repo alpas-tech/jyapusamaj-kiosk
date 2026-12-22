@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-3",
+ "hash": "18cd8c645575",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7723,
+ "text": "हर साल नव वर्ष स्वँति के दौरान पड़ता है। शाम को परिवार अपने मंडलों के सामने म्हः पूजा, यानी स्वयं की पूजा, के लिए बैठते हैं।",
+ "seconds": 10.67,
+ "charsPerSec": 11.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

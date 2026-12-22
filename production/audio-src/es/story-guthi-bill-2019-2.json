@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-2",
+ "hash": "e5c5c679b42a",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7460,
+ "text": "Los miembros de los guthi temían que el Estado controlara los carros, las imágenes sagradas y las joyas rituales, y que los guthi pequeños desaparecieran. Las protestas comenzaron a principios de junio.",
+ "seconds": 12.995,
+ "charsPerSec": 15.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

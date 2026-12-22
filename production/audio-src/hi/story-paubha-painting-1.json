@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-1",
+ "hash": "5e5c0d2ddf38",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7308,
+ "text": "कपड़े पर रंग छूने से पहले चित्रकार किसी देवता को चुनता है और पुराने संस्कृत ग्रंथों में उसका अध्ययन करता है, ताकि हर हाथ, रंग और प्रतीक सही हो।",
+ "seconds": 13.2,
+ "charsPerSec": 10.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

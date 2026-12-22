@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-4",
+ "hash": "5a02832dba55",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7966,
+ "text": "घर की स्त्री दही, अंडा, मछली और चावल की शराब का सगन देती है। फिर भोज होता है, जिसकी थाली मंडल की तरह सजी होती है और उसमें मातृ देवियों के लिए आठ व्यंजन होते हैं।",
+ "seconds": 13.92,
+ "charsPerSec": 11.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

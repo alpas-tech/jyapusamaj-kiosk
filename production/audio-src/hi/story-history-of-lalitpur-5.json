@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-5",
+ "hash": "cb2cd2b6d913",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7765,
+ "text": "1768 में गोरखा के पृथ्वी नारायण शाह ने ललितपुर को अपने राज्य में मिला लिया। एक साल बाद भक्तपुर भी गिर गया, और मल्ल राजाओं का युग समाप्त हो गया।",
+ "seconds": 15.945,
+ "charsPerSec": 8.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

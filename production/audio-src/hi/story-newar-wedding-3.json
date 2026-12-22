@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "598773800060",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7713,
+ "text": "विवाह के दिन दुल्हन अपने रिश्तेदारों को सुपारी देती है। उसके मामा या भाई उसे गाड़ी तक ले जाते हैं और उसके तीन चक्कर लगाते हैं।",
+ "seconds": 10.92,
+ "charsPerSec": 11.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

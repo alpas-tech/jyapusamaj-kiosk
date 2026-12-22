@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-4",
+ "hash": "ad93e7b0bd14",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7453,
+ "text": "Cada doce años, Thecho y Sunakothi celebran un gran jatra que dura meses. Se hacen máscaras nuevas, todos comparten un enorme banquete y la aldea sigue reglas estrictas hasta la danza final.",
+ "seconds": 12.045,
+ "charsPerSec": 15.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

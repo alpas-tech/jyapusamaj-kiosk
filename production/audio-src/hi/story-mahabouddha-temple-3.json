@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "e576fc6b6b61",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7713,
+ "text": "उनके पुत्र जीवराज ने उस देवालय को बोधगया के महान मंदिर की तर्ज़ पर एक ऊँची मीनार बना दिया, जो बुद्ध की आकृति वाली ईंटों से ढकी थी।",
+ "seconds": 12.725,
+ "charsPerSec": 10.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -4,6 +4,8 @@
   python3 tools/i18n.py batches <lang>             build/i18n/<lang>/in-*.tsv for whatever is still untranslated
   python3 tools/i18n.py check <lang> [batch ...]   completeness, script, numbers, glossary, length
   python3 tools/i18n.py merge <lang>               checked rows → content/translations/packs/<lang>/strings.json
+  tools/.venv/bin/python tools/i18n.py derive zh-Hant   Traditional Chinese from the Simplified pack (OpenCC s2tw,
+                                                   character conversion only, so transliterated names stay the same)
 
 A row is  id<TAB>kind<TAB>English ; a translation row is  id<TAB>translation. The id is a hash of kind-group and
 English, so an edited English sentence gets a new id and its old translation can never be shown for it.
@@ -76,13 +78,14 @@ def problems(lang, src, tr, terms):
         if len(en) > 60 and len(t) < len(en) * MIN.get(sc, .5): w("looks shortened")
         if len(en) > 40 and len(t) > len(en) * 2.4: w("looks padded")
         if sc == "latn" and t == en and len(en.split()) > 4: w("untranslated")
-        a, b = digits(en), digits(t) + [ROMAN[r] for r in re.findall(r'\b[IVX]{1,5}\b', t) if r in ROMAN]
+        a, b = digits(en), digits(t) + [ROMAN[r] for r in re.findall(r'\b[IVX]{1,5}(?=er?\b|\b)', t) if r in ROMAN]
         miss = [n for n in a if a.count(n) > b.count(n) and n > 12 and not (x['kind'] == 'narration' and n < 22)]  # centuries may be spelled out for the voice
         if miss and x["kind"] != "ui": w(f"number {miss} lost")
         if re.search(r"[\u2014]", t) and "\u2014" not in en: w("em dash added")
+        en_t = re.sub(r'(The )?Kathmandu Post|Kathmandu Valley Preservation Trust|Rubin Museum[\w ]*|Buddha Jayanti|Nepali Times', '', en)  # names of papers, institutions and feasts may stay as they are
         for g in terms:
             r = g.get("r", {}).get(lang)
-            if r and re.search(rf"\b{re.escape(g['term'])}\b", en) and not any(v.lower() in t.lower() for v in ([r] if isinstance(r, str) else r)): w(f"term {g['term']} → {r}")
+            if r and re.search(rf"\b{re.escape(g['term'])}\b", en_t) and not any(v.lower() in t.lower() for v in ([r] if isinstance(r, str) else r)): w(f"term {g['term']} → {r}")
     return bad
 def rows(p):
     o = {}
@@ -111,7 +114,7 @@ def check(lang, which=None):
     for f in sorted((B / lang).glob("in-*.tsv")):
         n = f.stem[3:]
         if which and n not in which: continue
-        o = B / lang / f"out-{n}.tsv"; src = [L[l.split('\t')[0]] for l in f.read_text().splitlines() if l]
+        o = B / lang / f"out-{n}.tsv"; src = [L[i] for i in (l.split('\t')[0] for l in f.read_text().splitlines() if l) if i in L]   # rows whose English has since changed are skipped
         bad = problems(lang, src, rows(o) if o.exists() else {}, T); total += len(bad)
         print(f"batch {n}: {'OK' if not bad else str(len(bad)) + ' to look at'}" + ("" if o.exists() else " (no output yet)"))
         if o.exists():
@@ -129,6 +132,15 @@ def merge(lang, status="draft-machine-assisted"):
     bad = problems(lang, list(L.values()), have, T); kinds = {}
     for b in bad: kinds[b[1].split(" ")[0]] = kinds.get(b[1].split(" ")[0], 0) + 1
     print(f"{lang}: {len(have)}/{len(L)} strings merged; to look at: {kinds or 'nothing'}")
+def derive(lang):
+    src = LANG[lang]["derivedFrom"]; import opencc; cc = opencc.OpenCC("s2tw")
+    S = load(src); out = {i: cc.convert(t) for i, t in S["strings"].items()}
+    D = R / f"content/translations/packs/{lang}"; D.mkdir(parents=True, exist_ok=True)
+    (D / "strings.json").write_text(json.dumps({"lang": lang, "status": S.get("status"), "reviewedBy": None, "derivedFrom": src,
+        "translator": f"OpenCC s2tw conversion of the {src} draft", "strings": out}, ensure_ascii=False, indent=0) + "\n")
+    T = J(R / f"content/translations/packs/{src}/terms.json")
+    if T: (D / "terms.json").write_text(json.dumps({k: (cc.convert(v) if isinstance(v, str) else [cc.convert(x) for x in v]) for k, v in T.items()}, ensure_ascii=False, indent=1) + "\n")
+    print(f"{lang}: {len(out)} strings derived from {src}")
 if __name__ == "__main__":
     c, a = sys.argv[1], sys.argv[2:]
-    {"strings": strings, "batches": lambda: batches(a[0]), "check": lambda: check(a[0], a[1:] or None), "merge": lambda: merge(a[0])}[c]()
+    {"strings": strings, "batches": lambda: batches(a[0]), "check": lambda: check(a[0], a[1:] or None), "merge": lambda: merge(a[0]), "derive": lambda: derive(a[0])}[c]()

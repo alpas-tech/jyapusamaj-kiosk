@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-2",
+ "hash": "8e7cca67f764",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7101,
+ "text": "1757 में नगर के रक्षकों ने गोरखाली सेना को पीछे धकेल दिया, और गोरखाली सेनापति कालू पांडे मारे गए। 1764 में उन्होंने दूसरे रात्रि-आक्रमण को भी विफल कर दिया।",
+ "seconds": 19.195,
+ "charsPerSec": 8.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

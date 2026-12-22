@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-2",
+ "hash": "4cf4b0b90ae2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7937,
+ "text": "दंतकथा कहती है कि उन्होंने लाखे दैत्यों को बुलाया और उनसे तालाब खुदवाया। कुछ कहते हैं कि उन्होंने रात-रात भर खोदा; दूसरे कहते हैं कि यह एक ही रात में पूरा हो गया।",
+ "seconds": 15.845,
+ "charsPerSec": 10.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

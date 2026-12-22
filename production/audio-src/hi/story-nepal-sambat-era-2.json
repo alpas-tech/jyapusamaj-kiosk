@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-2",
+ "hash": "44bbea9d24a8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7027,
+ "text": "शंखधर साख्वा नाम के एक व्यापारी ने रेत इकट्ठा की। जब वह सोना बन गई, तो उसने उसे अपने पास नहीं रखा, बल्कि उससे लोगों के कर्ज़ चुका दिए।",
+ "seconds": 13.92,
+ "charsPerSec": 9.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

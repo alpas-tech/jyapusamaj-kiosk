@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-2",
+ "hash": "190b64c83376",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7423,
+ "text": "La figura de cera se cubre con arcilla fina mezclada con estiércol de vaca, y después con arcilla más gruesa con cáscara de arroz. Cada capa debe secarse antes de aplicar la siguiente.",
+ "seconds": 12.12,
+ "charsPerSec": 15.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

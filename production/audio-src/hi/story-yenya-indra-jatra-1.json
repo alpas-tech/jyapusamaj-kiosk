@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-1",
+ "hash": "c1a1a7b2af47",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7002,
+ "text": "दंतकथा में इंद्र अपनी माता के लिए पारिजात के फूल तोड़ने किसान का वेश धरकर धरती पर उतरे। मरू के लोगों ने उन्हें चोर समझकर पकड़ा और बाँध दिया।",
+ "seconds": 12.795,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

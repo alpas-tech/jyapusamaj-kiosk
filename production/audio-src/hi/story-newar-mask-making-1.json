@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-1",
+ "hash": "60593c50b849",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7005,
+ "text": "हर नेवार नृत्य मंडली परंपरा से चित्रकार परिवार के साथ काम करती है। वे घर पर तह किए हुए नमूना-पोथे रखते हैं, जो ठीक-ठीक दिखाते हैं कि हर देवता का चेहरा कैसा होना चाहिए।",
+ "seconds": 16.87,
+ "charsPerSec": 9.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

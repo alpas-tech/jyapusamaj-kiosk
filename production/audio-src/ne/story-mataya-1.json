@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-1",
+ "hash": "739bc13b2b49",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7093,
+ "text": "नेवारहरूका लागि सबैभन्दा पवित्र बौद्ध महिना गुंलामा, गाईजात्राको भोलिपल्ट पाटनमा विशेष दिन हुन्छ। यो मतयाको दिन हो, बत्तीको शोभायात्रा।",
+ "seconds": 11.6,
+ "charsPerSec": 11.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

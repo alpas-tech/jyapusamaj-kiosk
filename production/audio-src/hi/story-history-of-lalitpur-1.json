@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-1",
+ "hash": "067d2a7c67f6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7326,
+ "text": "पाटन, जिसे नेपाल भाषा में यल कहते हैं, लिच्छवि काल में ही व्यापार और धर्म का केंद्र था। चार बड़े मिट्टी के स्तूप आज भी इसके किनारों पर खड़े हैं।",
+ "seconds": 13.445,
+ "charsPerSec": 10.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

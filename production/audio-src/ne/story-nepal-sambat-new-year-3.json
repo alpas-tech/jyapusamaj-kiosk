@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-new-year-3",
+ "hash": "fbae5926f239",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7934,
+ "text": "हरेक वर्ष नयाँ वर्ष स्वन्तीकै बेला पर्छ। साँझ परिवारहरू आफ्ना मण्डलअगाडि बसेर म्हपुजा, अर्थात् आफ्नै शरीर र आत्माको पूजा गर्छन्।",
+ "seconds": 10.64,
+ "charsPerSec": 12.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

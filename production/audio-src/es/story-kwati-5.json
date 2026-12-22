@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-5",
+ "hash": "f0f5f8289414",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7735,
+ "text": "En el Gunhu Punhi, la luna llena de Gunla, las familias comen kwati juntas, y algunas ofrecen primero un poco a las ranas de los campos de la época de lluvias.",
+ "seconds": 9.45,
+ "charsPerSec": 16.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

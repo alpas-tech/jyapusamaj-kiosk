@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-2",
+ "hash": "3acfce5ac51a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7501,
+ "text": "हर दिन वह नृत्य के देवता नासः द्यः की पूजा करता था। वह प्याज या मुर्गे का मांस नहीं खा सकता था, घर से बाहर नहीं सो सकता था और घाटी से बाहर नहीं जा सकता था।",
+ "seconds": 15.92,
+ "charsPerSec": 9.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

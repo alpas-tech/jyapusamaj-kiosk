@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-2",
+ "hash": "90ba85e8da01",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7053,
+ "text": "1909 में निष्ठानंद वज्राचार्य ने चल टाइप से नेपाल भाषा की पहली पुस्तक छापी। उन्हें और तीन अन्य लेखकों को नेपाल भाषा के चार स्तंभ के रूप में याद किया जाता है।",
+ "seconds": 16.795,
+ "charsPerSec": 9.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

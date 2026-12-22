@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-3",
+ "hash": "bb58d913edd4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7467,
+ "text": "पूरे दिन लोग आँगन-आँगन जाकर हर छोटे चैत्य पर दीपक, चावल और सिक्के चढ़ाते हैं। बहुत से लोग नंगे पाँव चलते और उपवास रखते हैं। एक पुरोहित हर पड़ाव पर बुद्ध को उपस्थित होने का निमंत्रण देता है।",
+ "seconds": 16.965,
+ "charsPerSec": 11.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

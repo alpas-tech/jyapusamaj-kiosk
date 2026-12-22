@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-3",
+ "hash": "7680ea51d2dc",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7872,
+ "text": "El palacio se construyó en torno a patios llamados chowk. El Mul Chowk era el corazón ritual, el Sundari Chowk albergaba un pozo escalonado real tallado, y el Keshav Narayan Chowk alberga hoy el Museo de Patan.",
+ "seconds": 13.145,
+ "charsPerSec": 15.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

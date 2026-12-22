@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhime",
+ "hash": "8f1e96b49d45",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7027,
+ "text": "धिमे ढोल। धिमे एक बड़ा, दो मुँह वाला बेलनाकार ढोल है, जिसके एक मुँह को हाथ से और दूसरे को पतली बेंत या बाँस की डंडी से बजाया जाता है। यह नेवार जुलूसों की अगुवाई करता है और सबसे बढ़कर काठमांडू घाटी के ज्यापू किसानों का ढोल है।",
+ "seconds": 21.965,
+ "charsPerSec": 10.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

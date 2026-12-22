@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-4",
+ "hash": "1a8a5b8454e2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7945,
+ "text": "स्वँति के दौरान शुक्ल पक्ष के पहले दिन नेवार म्हः पूजा के साथ नव वर्ष मनाते हैं, जो अपने शरीर और आत्मा की पूजा है, और दीर्घायु की प्रार्थना करते हैं।",
+ "seconds": 12.5,
+ "charsPerSec": 11.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

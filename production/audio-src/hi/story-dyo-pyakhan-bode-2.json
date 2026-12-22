@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-2",
+ "hash": "8430b64b0d8e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7508,
+ "text": "हर अगस्त में निल बाराही, भैरव, गणेश, कुमारी और अन्य देवताओं के मुखौटे पहने उन्नीस नर्तक देवगृह से बोडे की गलियों में जुलूस निकालते हैं।",
+ "seconds": 12.6,
+ "charsPerSec": 10.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

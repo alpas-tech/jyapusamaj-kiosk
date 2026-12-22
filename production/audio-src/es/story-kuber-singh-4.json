@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-4",
+ "hash": "1f0a1b628cad",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7781,
+ "text": "Su última obra fue un Buda Shakyamuni dorado de más de tres metros de altura, cerca de Swayambhu. Murió en 1957, y sus hijos la terminaron.",
+ "seconds": 10.545,
+ "charsPerSec": 13.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

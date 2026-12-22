@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-2",
+ "hash": "a5f8461fd156",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7325,
+ "text": "काठमांडू के न्यात में देवी अजिमा के मुखौटाधारी नर्तक रात भर नृत्य करते हैं।",
+ "seconds": 6.8,
+ "charsPerSec": 11.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-3",
+ "hash": "db509de6b25d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7490,
+ "text": "सबसे बड़े से सबसे छोटे के क्रम में बैठकर हर व्यक्ति को टीका, एक लंबी जलती बाती, एक पवित्र धागा और दीर्घायु के लिए चकोतरे सहित फलों की टोकरी मिलती है।",
+ "seconds": 12.025,
+ "charsPerSec": 12.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

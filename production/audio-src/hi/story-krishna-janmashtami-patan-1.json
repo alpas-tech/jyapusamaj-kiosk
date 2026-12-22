@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-1",
+ "hash": "0e470fd9f3dd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7560,
+ "text": "1637 में राजा सिद्धि नरसिंह मल्ल ने पाटन में कृष्ण का एक मंदिर पूरा करवाया, जो ईंट और लकड़ी की जगह तराशे हुए पत्थर से बना था।",
+ "seconds": 11.45,
+ "charsPerSec": 10.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

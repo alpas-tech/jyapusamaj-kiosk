@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-1",
+ "hash": "7b392830c411",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7662,
+ "text": "एक दंतकथा कहती है कि एक ज्यापू किसान को काठमांडू के जमल के खेतों में श्वेत करुणामय की मूर्ति मिली।",
+ "seconds": 8.375,
+ "charsPerSec": 11.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-5",
+ "hash": "75dd64919ae4",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7815,
+ "text": "Los artesanos del acabado cincelan los detalles finos, un orfebre puede dorarla y, por último, un sacerdote la consagra para que la deidad pueda morar en su interior.",
+ "seconds": 10.15,
+ "charsPerSec": 16.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

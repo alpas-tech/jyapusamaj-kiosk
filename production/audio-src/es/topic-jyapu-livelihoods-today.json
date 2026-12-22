@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-livelihoods-today",
+ "hash": "7219d44f04ea",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7189,
+ "text": "Medios de vida jyapu: de los campos a la ciudad. Durante siglos, los jyapu cultivaron el fondo del valle de Katmandú y produjeron la mayor parte de las verduras frescas de Katmandú. Desde la reforma agraria de la década de 1960, el aumento del precio de la tierra, la educación y el crecimiento urbano han llevado a muchas familias jyapu al comercio, al trabajo asalariado y al alquiler de propiedades, mientras que la agricultura misma se ha vuelto difícil de sostener.",
+ "seconds": 29.04,
+ "charsPerSec": 16.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

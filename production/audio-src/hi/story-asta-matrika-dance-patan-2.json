@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-2",
+ "hash": "bdbbbaad8546",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7862,
+ "text": "उनके गुरुओं ने कहा कि यह स्वप्न एक चेतावनी है। आग, बाढ़, साँप और चोरों जैसे आठ महाभयों से नगर की रक्षा के लिए जनता के लिए देवियों का नृत्य किया जाना चाहिए।",
+ "seconds": 15.195,
+ "charsPerSec": 10.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

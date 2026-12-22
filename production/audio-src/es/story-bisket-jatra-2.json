@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-2",
+ "hash": "4314805e5054",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7097,
+ "text": "Hacia el Año Nuevo nepalés, en abril, se saca en Bhaktapur un carro en forma de pagoda que lleva a Bhairavnath.",
+ "seconds": 6.45,
+ "charsPerSec": 17.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

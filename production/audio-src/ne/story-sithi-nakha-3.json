@@ -1,0 +1,18 @@
+{
+ "id": "story-sithi-nakha-3",
+ "hash": "5d5adaa95b15",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7632,
+ "text": "यो दिन शिव र पार्वतीका छोरा कुमारको जन्मदिन पनि हो, जसलाई वर्षाका बालकका रूपमा पुजिन्छ। परिवारहरू उनको र आफ्ना कुलदेवताको पूजा गर्छन्।",
+ "seconds": 11.84,
+ "charsPerSec": 11.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

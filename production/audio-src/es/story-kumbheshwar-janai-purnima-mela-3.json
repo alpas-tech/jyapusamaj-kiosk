@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-3",
+ "hash": "3c28240fc2ad",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7315,
+ "text": "En la tarde anterior a la luna llena de agosto, un linga dorado con forma de serpiente enroscada se lleva en procesión y se coloca sobre un pedestal en el estanque.",
+ "seconds": 9.7,
+ "charsPerSec": 16.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

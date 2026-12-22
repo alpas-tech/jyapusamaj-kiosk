@@ -1,0 +1,20 @@
+{
+ "id": "topic-gathamuga-charhe",
+ "hash": "ef64c7160779",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7647,
+ "text": "Gathamuga Charhe (Ghantakarna). Una fiesta newar que se celebra el día catorce de la quincena oscura de Shrawan, cuando se levantan en las encrucijadas figuras de paja del demonio Ghantakarna (Gathamuga), que se arrastran por las calles y se queman para ahuyentar el mal.",
+ "seconds": 16.045,
+ "charsPerSec": 16.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-1",
+ "hash": "a3f3ecc6489f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7789,
+ "text": "मठ का इतिहास कहता है कि एक राजा को स्वप्न में बुद्ध की मूर्ति दिखाई गई और उसे एक खास जगह पर मठ बनाने को कहा गया।",
+ "seconds": 11.625,
+ "charsPerSec": 9.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

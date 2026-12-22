@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-2",
+ "hash": "1850f10d7c5b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7419,
+ "text": "एक लंबे बाँस को पीले कपड़े में लपेटा जाता है और ऊपर रंगीन कपड़े की तीन परतों वाली छतरी तथा अनार के पेड़ की एक टहनी लगाई जाती है।",
+ "seconds": 10.75,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-3",
+ "hash": "8db8dc576467",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7305,
+ "text": "नक्काशीगरों, धातु-कारीगरों और राजमिस्त्रियों ने हज़ारों हिस्सों की मरम्मत की। हरिशंकर मंदिर के लिए बरामद हुई मूल सामग्री का लगभग नब्बे प्रतिशत फिर से इस्तेमाल हुआ।",
+ "seconds": 16.195,
+ "charsPerSec": 10.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

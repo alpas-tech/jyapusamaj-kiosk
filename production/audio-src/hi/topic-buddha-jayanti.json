@@ -1,0 +1,20 @@
+{
+ "id": "topic-buddha-jayanti",
+ "hash": "656c58496244",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7967,
+ "text": "बुद्ध जयंती (स्वन्या पुन्हि)। वैशाख की पूर्णिमा (आमतौर पर मई), जब नेपाल के बौद्ध, जिनमें नेवार बौद्ध भी शामिल हैं जो इसे स्वन्या पुन्हि कहते हैं, बुद्ध के जन्म, ज्ञान-प्राप्ति और महापरिनिर्वाण का स्मरण करते हैं।",
+ "seconds": 18.645,
+ "charsPerSec": 11.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

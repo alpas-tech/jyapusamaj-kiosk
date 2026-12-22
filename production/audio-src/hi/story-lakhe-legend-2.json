@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-2",
+ "hash": "efe80840bf13",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7952,
+ "text": "मजीपा में एक लाखे को वहाँ की एक लड़की से प्रेम हो गया। वह मनुष्य का रूप धरकर चुपके से उससे मिलने जाता था।",
+ "seconds": 11.17,
+ "charsPerSec": 9.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

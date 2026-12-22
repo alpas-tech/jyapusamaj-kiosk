@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-1",
+ "hash": "c0b179eab96e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7969,
+ "text": "En el siglo dieciséis, un budista newar de Patan llamado Abhayaraja viajó a Bodh Gaya, en la India, donde Buda alcanzó la iluminación.",
+ "seconds": 8.275,
+ "charsPerSec": 16.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

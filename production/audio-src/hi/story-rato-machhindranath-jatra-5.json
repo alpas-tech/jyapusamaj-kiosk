@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-5",
+ "hash": "2906a7c110d8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7040,
+ "text": "जावलाखेल में यात्रा का अंत भोटो जात्रा से होता है। राष्ट्राध्यक्ष और भीड़ के सामने रथ की चारों दिशाओं में रत्नजड़ित बनियान ऊँची उठाकर दिखाई जाती है। फिर देवता बुंगमती चले जाते हैं।",
+ "seconds": 16.09,
+ "charsPerSec": 11.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

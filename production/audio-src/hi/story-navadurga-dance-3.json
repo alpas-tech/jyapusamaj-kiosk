@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-3",
+ "hash": "962bd14a8a1a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7508,
+ "text": "विजया दशमी पर मुखौटाधारी देवियाँ पाटन दरबार स्क्वायर के पुराने महल-आँगन मूल चोक में नृत्य करती हैं और फिर मंगल बाज़ार की ओर बढ़ती हैं।",
+ "seconds": 12.9,
+ "charsPerSec": 10.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

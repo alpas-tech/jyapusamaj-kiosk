@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-2",
+ "hash": "8491e6dac58d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7142,
+ "text": "आठौँ दिन, कुछि भ्वय्मा, परिवार जेठादेखि कान्छासम्म लामो लहरमा बसेर चिउरा र थरीथरीका परिकारसहितको ठूलो भोज खान्छ।",
+ "seconds": 10.88,
+ "charsPerSec": 10.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

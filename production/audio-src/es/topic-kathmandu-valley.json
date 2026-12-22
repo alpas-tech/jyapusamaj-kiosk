@@ -1,0 +1,20 @@
+{
+ "id": "topic-kathmandu-valley",
+ "hash": "0774455ba63a",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7314,
+ "text": "El valle de Katmandú. Un valle en forma de cuenco en el centro de Nepal, administrado a través de los distritos de Katmandú, Lalitpur y Bhaktapur. Patria de los newar, alberga siete zonas de monumentos del Patrimonio Mundial de la UNESCO, entre ellas la plaza Durbar de Patan.",
+ "seconds": 17.415,
+ "charsPerSec": 15.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

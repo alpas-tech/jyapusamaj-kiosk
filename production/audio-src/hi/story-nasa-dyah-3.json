@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "187c31c090dc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7332,
+ "text": "जब युवा ढोलकिए सीखना शुरू करते हैं, तो उनके गुरु देवता का आशीर्वाद उनके देवालय से सीखने के घर तक लाते हैं, और शिष्य हर दिन मिट्टी की एक छोटी तश्तरी की पूजा करते हैं।",
+ "seconds": 12.575,
+ "charsPerSec": 13.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

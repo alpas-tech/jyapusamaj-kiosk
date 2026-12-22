@@ -1,0 +1,20 @@
+{
+ "id": "topic-yenya-indra-jatra",
+ "hash": "3b0e32318e9b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7429,
+ "text": "येँया (इंद्र जात्रा)। यँला महीने में काठमांडू का आठ दिन का सड़क उत्सव, जिसकी शुरुआत हनुमान ढोका में इंद्र का खंभा उठाकर होती है और जिसमें जीवित देवी कुमारी की रथ यात्रा, मुखौटा नृत्य और भैरव के दर्शन शामिल हैं।",
+ "seconds": 19.695,
+ "charsPerSec": 10.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

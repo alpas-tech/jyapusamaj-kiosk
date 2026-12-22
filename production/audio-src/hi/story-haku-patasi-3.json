@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-3",
+ "hash": "c33cbc46a6b6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7517,
+ "text": "धागों को रंग में भिगोया जाता, निचोड़ा जाता और लकड़ी के हथौड़ों से कूटा जाता था। यह तीन-चार बार किया जाता, और फिर सूत सुखाया जाता था।",
+ "seconds": 11.82,
+ "charsPerSec": 11.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

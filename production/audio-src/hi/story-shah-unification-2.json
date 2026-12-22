@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-2",
+ "hash": "22a76795e81e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7026,
+ "text": "26 सितंबर 1768 की रात उनकी सेनाएँ काठमांडू में घुस गईं। राजा जय प्रकाश मल्ल, अपने सामंतों द्वारा धोखा खाकर, पाटन भाग गए।",
+ "seconds": 14.42,
+ "charsPerSec": 8.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-3",
+ "hash": "9b415bfb2c2a",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7188,
+ "text": "En tiempo de fiesta se vuelve a pintar la máscara del lakhe, se peina su melena de pelo de yak y se le rinde culto. Luego, entre el retumbar de los tambores dhime y el estruendo de los platillos, el lakhe salta por las calles.",
+ "seconds": 13.52,
+ "charsPerSec": 16.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-mha-puja-1",
+ "hash": "85dec81be8e1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7843,
+ "text": "नेपाल संवत्को पहिलो साँझ नेवार परिवारहरू घर सफा गर्छन्, र भुइँमा पङ्क्तिबद्ध मण्डलहरू तयार पार्छन्।",
+ "seconds": 8.16,
+ "charsPerSec": 12.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

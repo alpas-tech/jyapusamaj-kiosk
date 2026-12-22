@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-4",
+ "hash": "ee6302f3a07f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7246,
+ "text": "एक सप्ताह बाद, होली पुन्हि पर, लोग रंगों से खेलते हैं। उसी शाम चीर उतारकर जला दिया जाता है, जो क्रूरता पर अच्छाई की जीत का संकेत है।",
+ "seconds": 11.47,
+ "charsPerSec": 11.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

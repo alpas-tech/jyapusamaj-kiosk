@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-3",
+ "hash": "54d3d9a83ea7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7776,
+ "text": "अरनिको ने एक क्षतिग्रस्त काँसे की मूर्ति की मरम्मत करके सम्राट का भरोसा जीता। समय के साथ वे साम्राज्य के सभी कारीगरों के निदेशक बने और बाद में उन्हें लियांग के ड्यूक की उपाधि दी गई।",
+ "seconds": 17.695,
+ "charsPerSec": 10.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-1",
+ "hash": "083658d7aed1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7686,
+ "text": "बहुत पहले काठमांडू घाटी सूख गई। नदियाँ सिकुड़ गईं और खेत फट गए। सूखा बरसों चला, और लोगों को पता नहीं था कि क्यों।",
+ "seconds": 12.49,
+ "charsPerSec": 9.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

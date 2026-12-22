@@ -1,0 +1,20 @@
+{
+ "id": "topic-gathamuga-charhe",
+ "hash": "1693bb7f030c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7939,
+ "text": "गठांमुगः चर्हे (घंटाकर्ण)। श्रावण के कृष्ण पक्ष की चतुर्दशी को मनाया जाने वाला नेवार त्योहार, जब राक्षस घंटाकर्ण (गठांमुगः) के पुआल के पुतले चौराहों पर खड़े किए जाते हैं, गलियों में घसीटे जाते हैं और बुराई को भगाने के लिए जलाए जाते हैं।",
+ "seconds": 21.445,
+ "charsPerSec": 11.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

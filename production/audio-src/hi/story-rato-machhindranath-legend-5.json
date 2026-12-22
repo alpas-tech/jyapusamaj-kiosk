@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-5",
+ "hash": "eca0b60e2a05",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7781,
+ "text": "तीनों इस पर सहमत नहीं हो सके कि देवता कहाँ रहें, और मामला पाटन के पक्ष में सुलझा। तभी से पाटन हर साल मानसून से पहले उनके लिए एक विशाल रथ खींचता है, वर्षा और अच्छी फ़सल की प्रार्थना करते हुए।",
+ "seconds": 19.12,
+ "charsPerSec": 9.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-2",
+ "hash": "5b6c4eb2701d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7119,
+ "text": "कृष्ण के एक निष्ठावान भक्त के रूप में उन्होंने 1630 के दशक में पाटन दरबार स्क्वायर में शिखर शैली का एक पत्थर का मंदिर बनवाया। आज इसे कृष्ण मंदिर कहा जाता है।",
+ "seconds": 16.895,
+ "charsPerSec": 9.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-3",
+ "hash": "395ad3dc5aba",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7596,
+ "text": "उन्होंने नाटक और गीत लिखे। उनका 1633 का नाटक नेवार भाषा का पहला नाटक बताया जाता है, और 1641 में उनके द्वारा शुरू की गई कार्तिक नृत्य-नाटिका आज भी हर साल खेली जाती है।",
+ "seconds": 20.12,
+ "charsPerSec": 8.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

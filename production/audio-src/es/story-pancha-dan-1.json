@@ -1,0 +1,20 @@
+{
+ "id": "story-pancha-dan-1",
+ "hash": "09211e42c2e6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7741,
+ "text": "Las historias budistas hablan de regalos ofrecidos a Dipankara, el primero de los veinticuatro budas anteriores a Shakyamuni. El Pancha Dan recuerda ese acto de dar.",
+ "seconds": 10.845,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

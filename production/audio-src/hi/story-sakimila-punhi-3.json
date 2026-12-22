@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-3",
+ "hash": "15c5bcdff0ba",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7461,
+ "text": "पिछली शाम को टोलियाँ देवालयों के सामने भुने मक्के, सोयाबीन, गेहूँ और मटर से देवताओं और मंदिरों के चित्र सजाती हैं।",
+ "seconds": 9.2,
+ "charsPerSec": 12.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

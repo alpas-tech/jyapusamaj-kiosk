@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-4",
+ "hash": "a0ad80ca353b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7298,
+ "text": "अगले दिन हज़ारों लोग झंडों, तख़्तियों और पारंपरिक ढोलों के साथ काठमांडू के मैतीघर मंडला के आसपास जुटे और माँग की कि विधेयक को हमेशा के लिए रद्द कर दिया जाए।",
+ "seconds": 14.75,
+ "charsPerSec": 10.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

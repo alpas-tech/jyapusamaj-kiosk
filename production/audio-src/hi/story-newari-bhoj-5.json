@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-5",
+ "hash": "3a0287280993",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7428,
+ "text": "लप्सी का खट्टा सूप पाचन में मदद करता है, फिर दही आता है, और अंत में चुटकी भर नमक के साथ फलों की फाँकें दावत का औपचारिक समापन करती हैं।",
+ "seconds": 10.925,
+ "charsPerSec": 12.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

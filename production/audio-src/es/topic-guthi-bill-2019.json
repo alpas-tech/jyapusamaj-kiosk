@@ -1,0 +1,20 @@
+{
+ "id": "topic-guthi-bill-2019",
+ "hash": "7e095add8a21",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7198,
+ "text": "Las protestas contra el proyecto de ley de los guthi de 2019. En 2019, un proyecto de ley del Gobierno que proponía nacionalizar los fideicomisos guthi de Nepal desató protestas masivas encabezadas por la comunidad newar. El Gobierno anunció su retirada el 18 de junio de 2019, y el 19 de junio miles de personas aún se concentraron en Maitighar Mandala, en Katmandú, para exigir que se anulara por completo.",
+ "seconds": 28.04,
+ "charsPerSec": 14.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

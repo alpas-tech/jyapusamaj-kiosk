@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-5",
+ "hash": "3efc2726f88d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7597,
+ "text": "आठ दिन बाद खंभा उतार दिया जाता है और उत्सव अगले साल तक के लिए समाप्त हो जाता है।",
+ "seconds": 6.875,
+ "charsPerSec": 11.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

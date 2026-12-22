@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-3",
+ "hash": "5e537a786c00",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7195,
+ "text": "En Bijaya Dashami, las deidades enmascaradas bailan en Mul Chowk, el antiguo patio del palacio de la plaza Durbar de Patan, y luego siguen hacia Mangalbazar.",
+ "seconds": 9.35,
+ "charsPerSec": 16.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

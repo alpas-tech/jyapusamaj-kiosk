@@ -1,0 +1,18 @@
+{
+ "id": "story-pulukisi-3",
+ "hash": "eaba2ad939cf",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7912,
+ "text": "इन्द्रजात्राका बेला किलागल टोलका दुई नाच्ने हात्ती बन्छन् र भीडतिर हुइँकिन्छन्, कहिलेकाहीँ मानिसहरूलाई लडाइदिन्छन्।",
+ "seconds": 9.12,
+ "charsPerSec": 12.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

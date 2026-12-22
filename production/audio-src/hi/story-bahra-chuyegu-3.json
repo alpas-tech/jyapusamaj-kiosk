@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-3",
+ "hash": "ec3f9f745b59",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7172,
+ "text": "कुछ दिन बाद उसकी बुआ-मौसियाँ, चचेरी बहनें और सहेलियाँ आती हैं, स्वादिष्ट व्यंजन लाती हैं, खेल खेलती हैं और सजने-सँवरने में उसकी मदद करती हैं।",
+ "seconds": 10.725,
+ "charsPerSec": 13.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-1",
+ "hash": "d91507513660",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7297,
+ "text": "A principios del siglo veinte, unos cuantos jóvenes newar quisieron vivir como monjes budistas célibes. Viajaron a la India y a Birmania para ser ordenados en la tradición theravada.",
+ "seconds": 11.295,
+ "charsPerSec": 16.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

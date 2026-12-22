@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-4",
+ "hash": "8f22551d6806",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7076,
+ "text": "कीर्तिपुर के पतन से घाटी के बाकी हिस्से का रास्ता खुल गया। आज पुराना नगर अपने मंदिर और त्योहार सँजोए हुए है, और घेराबंदी की याद में बाघ भैरव मंदिर पर हथियार टँगे हैं।",
+ "seconds": 16.845,
+ "charsPerSec": 9.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

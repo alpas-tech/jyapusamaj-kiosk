@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "f18c83730237",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7782,
+ "text": "लोककथा व्यापारी शंखधर साख्वा की बात करती है, जिनके बारे में कहा जाता है कि उन्होंने रेत को सोने में बदलकर उससे घाटी के सभी लोगों के कर्ज़ चुका दिए।",
+ "seconds": 11.5,
+ "charsPerSec": 12.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

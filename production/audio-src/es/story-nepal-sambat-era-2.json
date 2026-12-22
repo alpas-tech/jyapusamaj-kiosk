@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-2",
+ "hash": "f7dd1e5ad4df",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7656,
+ "text": "Un comerciante llamado Sankhadhar Sakhwa recogió la arena. Cuando se convirtió en oro, no se la quedó para sí, sino que la usó para pagar las deudas de la gente.",
+ "seconds": 9.895,
+ "charsPerSec": 16.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

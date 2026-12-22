@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-4",
+ "hash": "d86ad1fe9ef7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7530,
+ "text": "नेपाल संवत 1769 तक आधिकारिक संवत था। नेवारों ने इसे जीवित रखा, और 1999 में शंखधर को राष्ट्रीय विभूति घोषित किया गया। आज यह फिर सरकारी दस्तावेज़ों में दिखता है।",
+ "seconds": 20.59,
+ "charsPerSec": 7.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

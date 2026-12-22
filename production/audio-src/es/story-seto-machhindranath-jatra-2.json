@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-2",
+ "hash": "ef3eef0bbff4",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7098,
+ "text": "Cada primavera, la imagen se lleva de Jana Baha a Durbar Marg y se coloca en un alto carro, con una fanfarria y una salva de mosquetes.",
+ "seconds": 8.075,
+ "charsPerSec": 16.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

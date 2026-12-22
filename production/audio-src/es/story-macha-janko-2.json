@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-2",
+ "hash": "19c71a13363c",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7846,
+ "text": "Ese día se venera una imagen de Ganesh, el que aparta los obstáculos. El bebé se viste con ropa nueva de colores vivos y con pequeños adornos.",
+ "seconds": 8.945,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

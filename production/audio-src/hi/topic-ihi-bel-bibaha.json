@@ -1,0 +1,20 @@
+{
+ "id": "topic-ihi-bel-bibaha",
+ "hash": "7ec3d4c83d4d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7579,
+ "text": "इही (बेल बिबाहा)। इही एक नेवार संस्कार है, जिसमें छोटी कन्याओं, आमतौर पर पाँच से नौ वर्ष की, का प्रतीकात्मक विवाह बेल (बिल्व) फल द्वारा दर्शाए गए दिव्य वर से किया जाता है। इससे कन्या अपने परिवार और जाति की पूर्ण सदस्य बन जाती है।",
+ "seconds": 22.265,
+ "charsPerSec": 10.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -11,6 +11,7 @@
 | 4 | Check facts, dress of the characters, and what may be shown | Jyapu Samaj cultural committee | Community authority. Worklist: `research/CULTURAL_REVIEW.md` |
 | 5 | Check doubtful photo identifications | Someone who knows the places | `production/PHOTO_REVIEW_QUEUE.md` |
 | 6 | Test on the real 32-inch Rockchip kiosk for a full day | Installer | Video decoding, heat, touch and WebView version differ by device |
+| 8 | Review each pack language before it is offered as reviewed | A native speaker per language | Pack text is an AI draft; the app labels it "draft translation" until a named reviewer signs it off |
 | 7 | Provision the kiosk as device owner and set the PIN | Installer | Lock-down needs a factory-reset device |
 
 ## Missing content
@@ -24,6 +25,7 @@
 | Authentic video | 2 Newar music clips from Lalitpur. No festival, dance, cooking or craft video with a usable licence was found |
 | Recordings of single instruments | None verified. The app says so and stays silent |
 | Human pronunciation of words | None |
+| Other languages | Packs with every string, narration and subtitle pass the gate and can be offered; see `production/LANGUAGE_COVERAGE.md` (generated, never edited by hand) |
 
 The quickest remedy for the last four is one or two days of filming and recording with Jyapu Samaj.
 

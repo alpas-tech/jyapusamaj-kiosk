@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-heritage-preservation-1",
+ "hash": "a49ee48ff8fb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7837,
+ "text": "सन् दुई हजार छ देखि संरक्षणकर्मीहरूले दस वर्ष लगाएर पाटन दरबारको सुन्दरी चोक जीर्णोद्धार गरे। उनीहरूले परम्परागत रूप जोगाउँदै भित्ताहरू बलियो बनाए।",
+ "seconds": 13.84,
+ "charsPerSec": 10.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

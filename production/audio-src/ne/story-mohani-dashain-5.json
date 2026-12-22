@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-5",
+ "hash": "13b9b49309f0",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7179,
+ "text": "पाटनको दरबारको चोकमा मुकुण्डोधारी नर्तकहरूले अष्टमातृकाको नाच देखाउँछन्। यो परम्परा सत्रौँ शताब्दीदेखि चलिआएको भनिन्छ।",
+ "seconds": 10.64,
+ "charsPerSec": 11.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

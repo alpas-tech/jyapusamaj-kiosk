@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-5",
+ "hash": "9d310a89f56f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7234,
+ "text": "शाम को बुज़ुर्ग पूरे परिवार को आशीर्वाद देते हैं और उपहार पाते हैं। अधिक आयु पर और जंकू भी हो सकते हैं।",
+ "seconds": 9.345,
+ "charsPerSec": 11.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

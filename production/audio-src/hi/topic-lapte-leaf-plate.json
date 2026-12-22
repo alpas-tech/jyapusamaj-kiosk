@@ -1,0 +1,20 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "0eb05719b45d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7551,
+ "text": "लप्ते (पत्तल)। लप्ते वह पत्तल है जिस पर नेवार दावत परोसी जाती है, जो साल के पेड़ के पत्तों को सिलकर बनाई जाती है। पारंपरिक दावत को इसी से अपना नाम, लप्ते भ्वय, मिला है, और यह प्लास्टिक-रहित, खाद बनने वाला बर्तन है।",
+ "seconds": 21.365,
+ "charsPerSec": 10.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

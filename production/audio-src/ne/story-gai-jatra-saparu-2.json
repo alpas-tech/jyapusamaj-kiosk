@@ -1,0 +1,18 @@
+{
+ "id": "story-gai-jatra-saparu-2",
+ "hash": "e92995fc21e7",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7708,
+ "text": "एउटा बालक गाई बनेर सजिन्छ, वा परिवारले बाँसको अग्लो गाई बनाउँछ। मृतकले गाईको पुच्छर समातेर पाताललोकको नदी तर्छन् भन्ने विश्वास छ।",
+ "seconds": 12.16,
+ "charsPerSec": 10.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

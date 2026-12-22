@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-4",
+ "hash": "0c4898d20b8f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7444,
+ "text": "शोरबे का कुछ भाग तली सूखी मछली, नींबू-वंश के फल और मसालों के साथ दोबारा उबाला जाता है। यही सन्याखुना बनता है।",
+ "seconds": 10.97,
+ "charsPerSec": 9.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

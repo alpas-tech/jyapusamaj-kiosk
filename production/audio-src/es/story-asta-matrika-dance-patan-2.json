@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-2",
+ "hash": "d3cc75c7b3ba",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7969,
+ "text": "Sus gurús dijeron que el sueño era una advertencia. Para proteger la ciudad de los ocho grandes temores, como el fuego, las inundaciones, las serpientes y los ladrones, había que representar la danza de las diosas ante el pueblo.",
+ "seconds": 14.245,
+ "charsPerSec": 16.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "ee5b2149d7a7",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7684,
+ "text": "Los niños tienden cuerdas a través de la calle y piden monedas a los que pasan. En casa, las familias llevan hierbas humeantes por las habitaciones y clavan amuletos sobre las puertas.",
+ "seconds": 11.595,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

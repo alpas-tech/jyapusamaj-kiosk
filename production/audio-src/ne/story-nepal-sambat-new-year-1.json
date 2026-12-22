@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "5f7892606e49",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7851,
+ "text": "लोककथाअनुसार व्यापारी शंखधर साख्वाःले बालुवालाई सुनमा बदलेका थिए भनिन्छ, र त्यही सुनले उपत्यकाका सबै मानिसको ऋण चुक्ता गरिदिए।",
+ "seconds": 10.8,
+ "charsPerSec": 11.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

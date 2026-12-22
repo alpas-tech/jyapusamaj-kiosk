@@ -14,7 +14,7 @@
   "nepalBhasa": [],
   "summary": "Sikali Jatra is the festival of Khokana, a Newar village in Lalitpur, held during the Dashain period instead of Dashain. It honours the goddess Sikali (Rudrayani, an Ajima) with a chariot procession and the dance of 14 masked deities.",
   "description": "Khokana, a medieval Newar town about 10 km from the city core, is one of the few places in the Kathmandu Valley that never adopted Dashain. Instead its people keep Sikali Jatra, held at the same time of year. The goddess at its centre is Sikali, also called Rudrayani or Ajima, described by the Kathmandu Post as a manifestation of Durga and by Nepali Times as a protector of children; Wikipedia adds that she is one of the sisters of the goddess of Dakshinkali. During the festival the goddess is carried through the village in a wooden chariot, led by priests in white robes, and rested in front of the Sikali temple. Fourteen masked deities, played by selected members of the organising guthis and wearing old regalia and jewellery, perform a ritual dance, starting while held high in the air by other guthi members as musicians play. Animal sacrifices and communal feasts are part of the celebration. Three guthis, Ta-Guthi, Sala Guthi and Jhahu Guthi, organise it together.",
-  "history": "The Kathmandu Post (2017) reports that the festival has been celebrated continually since Nepal Sambat 336 (1217 CE); this date comes from a single source. Nepali Times describes it as derived from a traditional post-harvest celebration.",
+  "history": "The Kathmandu Post (2017) reports that the festival has been celebrated continually since Nepal Sambat 336 (1215–1216 CE); the source gives 1217 CE, which does not match the Nepal Sambat year, and the date is not confirmed elsewhere. Nepali Times describes it as derived from a traditional post-harvest celebration.",
   "culturalSignificance": "The Kathmandu Post calls Sikali Jatra the town's substitute for Dashain and an essential part of Khokana's communal identity.",
   "religiousSignificance": "Locals believe the goddess Sikali protects the town from misfortune and calamities in the coming year.",
   "socialSignificance": "The festival is run collectively by three guthis whose members take the masked deity roles and organise the feasts. Nepali Times suggests the focus on a protector of children may reflect high child mortality in the past.",
@@ -28,7 +28,7 @@
     "Khokana, Lalitpur",
     "Sikali temple, Khokana"
   ],
-  "period": "Reported as continuous since Nepal Sambat 336 (1217 CE) (Kathmandu Post); living tradition",
+  "period": "Reported as continuous since Nepal Sambat 336 (1215–1216 CE) (Kathmandu Post); living tradition",
   "communities": [
     "Newar residents of Khokana",
     "Ta-Guthi, Sala Guthi and Jhahu Guthi"
@@ -59,12 +59,12 @@
   "audiences": {
     "child": "In the village of Khokana, people do not celebrate Dashain. Instead they carry their goddess Sikali through the lanes in a wooden chariot, and dancers in masks become gods for the festival.",
     "tourist": "Khokana is a Newar village in Lalitpur district. Sikali Jatra takes place in the Dashain season (September–October); look for the chariot procession and masked dances near the Sikali temple. Ask before photographing rituals.",
-    "advanced": "Wikipedia notes that the masked dances follow tantric rituals; those rites are not described here. Sources disagree on the festival's length (five vs seven days), and the 1217 CE start date rests on a single newspaper report."
+    "advanced": "Wikipedia notes that the masked dances follow tantric rituals; those rites are not described here. Sources disagree on the festival's length (five vs seven days), and the Nepal Sambat 336 start date rests on a single newspaper report."
   },
   "timeline": [
     {
-      "date": "Nepal Sambat 336 (1217 CE)",
-      "sortYear": 1217,
+      "date": "Nepal Sambat 336 (1215–1216 CE)",
+      "sortYear": 1216,
       "label": "Reported start of continuous celebration (Kathmandu Post)",
       "sources": [
         "src-gapb-002"

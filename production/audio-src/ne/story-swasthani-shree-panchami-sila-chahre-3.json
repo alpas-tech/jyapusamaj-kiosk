@@ -1,0 +1,18 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-3",
+ "hash": "4de0904240af",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7792,
+ "text": "शुक्ल पक्षको पाँचौं दिन, श्रीपञ्चमीमा, बालबालिकाले सरस्वतीका मन्दिरमा पहिलो अक्षर लेख्छन्, र मानिसहरू स्वयम्भूको मञ्जुश्री मन्दिरमा भेला हुन्छन्।",
+ "seconds": 12.64,
+ "charsPerSec": 11.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

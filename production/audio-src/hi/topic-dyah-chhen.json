@@ -1,0 +1,20 @@
+{
+ "id": "topic-dyah-chhen",
+ "hash": "39dc4ef28be1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7326,
+ "text": "द्यः छेँ (देवगृह)। द्यः छेँ, यानी देवगृह, वह भवन है जिसमें कोई देवता रहता है, और जो अक्सर साधारण नेवार घर जैसा दिखता है। कई तांत्रिक देवताओं से जुड़े हैं, और उनके भीतरी देवालय और अनुष्ठान केवल दीक्षित लोगों के लिए खुले हैं।",
+ "seconds": 21.715,
+ "charsPerSec": 10.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

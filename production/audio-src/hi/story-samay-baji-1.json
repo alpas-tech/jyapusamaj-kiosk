@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-1",
+ "hash": "113405008f5f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7373,
+ "text": "हर समय बजी की शुरुआत बजी, यानी चिवड़े, से होती है। नेवार इस साधारण भोजन को पवित्र मानते हैं, और यह पूरी थाली का आधार है।",
+ "seconds": 10.995,
+ "charsPerSec": 10.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "8e5d92d9d147",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7712,
+ "text": "नक्काशीगरों ने कड़ियों को दो महाकाव्यों, महाभारत और रामायण, के दृश्यों से भर दिया। मंदिर के सामने गरुड़ एक स्तंभ पर घुटने टेके बैठे हैं।",
+ "seconds": 13.445,
+ "charsPerSec": 10.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-4",
+ "hash": "2bb0a91bd76a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7507,
+ "text": "यस वर्ष कसैलाई गुमाएका परिवारहरू उनीहरूका नाममा हिँड्छन्, र कतिपयले नाम र फोटोसहितका चिट देवस्थलमा राख्छन्। मारको सेनाको भेषमा सजिएका मानिसहरूले बुद्धले प्रलोभनमाथि विजय पाएको सम्झना गराउँछन्।",
+ "seconds": 16.68,
+ "charsPerSec": 11.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

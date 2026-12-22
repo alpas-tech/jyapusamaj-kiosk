@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-2",
+ "hash": "4a408e4250fe",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7437,
+ "text": "मुखौटा बनाने वाला मिट्टी को हाथ के बने कागज़, जूट और कपास के साथ मिलाता है और चेहरे को आकार देने के लिए उसे मिट्टी के साँचे में दबाता है। पाटन में कई पुराने मुखौटे इसके बजाय ताँबे या पीतल के बनाए जाते थे।",
+ "seconds": 19.995,
+ "charsPerSec": 10.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

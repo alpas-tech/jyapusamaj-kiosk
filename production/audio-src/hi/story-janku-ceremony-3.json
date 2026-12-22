@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-3",
+ "hash": "4200ae57aa8d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7869,
+ "text": "मुख्य दिन बुज़ुर्ग सजे हुए लकड़ी के रथ पर चढ़ते हैं, जिसके पहियों पर रक्षक आँखें बनी होती हैं।",
+ "seconds": 7.275,
+ "charsPerSec": 12.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-museum-lalitpur",
+ "hash": "473a855e70c7",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7901,
+ "text": "Museo Jyapu (Museo de la Comunidad Étnica), Lalitpur. Un museo comunitario inaugurado por Jyapu Samaj en octubre de 2012 en el edificio de la Academia Jyapu, en Bhola Ganesh, Lalitpur. Expone herramientas de labranza y de cocina de uso diario, instrumentos musicales, ropa y objetos festivos de los jyapu y de la comunidad newar en general.",
+ "seconds": 21.69,
+ "charsPerSec": 15.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

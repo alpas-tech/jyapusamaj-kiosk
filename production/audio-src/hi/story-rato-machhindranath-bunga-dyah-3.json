@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-3",
+ "hash": "50add404eb5c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7404,
+ "text": "उनके दो मंदिर हैं, एक बुंगमती गाँव में और एक पाटन के ता बहा में, और वे हर साल का कुछ समय प्रत्येक में बिताते हैं।",
+ "seconds": 8.825,
+ "charsPerSec": 12.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

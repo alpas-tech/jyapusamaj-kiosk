@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-2",
+ "hash": "bcbd3dd9d5bd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7296,
+ "text": "उस जगह एक तालाब होगा जो कभी नहीं सूखेगा, और वहाँ एक चूहा बिल्ली का पीछा करेगा। राजा को एक चूहा बिल्ली का पीछा करता मिला, और उसने उसी जगह मठ बनवाया।",
+ "seconds": 15.82,
+ "charsPerSec": 9.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

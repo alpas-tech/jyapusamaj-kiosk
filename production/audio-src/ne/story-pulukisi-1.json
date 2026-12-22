@@ -1,0 +1,18 @@
+{
+ "id": "story-pulukisi-1",
+ "hash": "23aa515362cd",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7967,
+ "text": "पर्वको कथाअनुसार इन्द्र देवता काठमाडौं उपत्यकामा पक्राउ परेर बन्दी बनाइएका थिए।",
+ "seconds": 6.64,
+ "charsPerSec": 11.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

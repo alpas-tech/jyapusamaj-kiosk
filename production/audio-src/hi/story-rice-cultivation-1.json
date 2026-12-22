@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-1",
+ "hash": "f06613c42f40",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7578,
+ "text": "वसंत के अंत में, मानसून से ठीक पहले, नेवार पड़ोसी सिथि नखः के लिए कुओं, तालाबों और पत्थर की जल-धाराओं पर इकट्ठा होते हैं। वे उनकी सफ़ाई करते हैं ताकि मानसून आने पर पानी शुद्ध बना रहे।",
+ "seconds": 18.27,
+ "charsPerSec": 10.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

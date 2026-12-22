@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-2",
+ "hash": "13919144830c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7129,
+ "text": "राजा ने ठीक उसी जगह मंदिर बनाने का आदेश दिया। ईंट और लकड़ी की जगह यह तराशे हुए पत्थर से बना, और 1637 में पूरा हुआ।",
+ "seconds": 13.92,
+ "charsPerSec": 8.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

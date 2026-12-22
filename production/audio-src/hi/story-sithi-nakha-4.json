@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-4",
+ "hash": "46712f28c93b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7150,
+ "text": "भोज के बाद एक शांत ऋतु शुरू होती है। लगभग सात सप्ताह तक, गठांमुगः तक, वाद्य रख दिए जाते हैं।",
+ "seconds": 9.095,
+ "charsPerSec": 10.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

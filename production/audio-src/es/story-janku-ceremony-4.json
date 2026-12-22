@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "430c7c6b62bd",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7806,
+ "text": "Los nietos tiran del carro o lo llevan por la ciudad, con música y un barrendero que despeja el camino, igual que en una fiesta para un dios.",
+ "seconds": 8.15,
+ "charsPerSec": 17.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

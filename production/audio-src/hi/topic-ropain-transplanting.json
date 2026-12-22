@@ -1,0 +1,20 @@
+{
+ "id": "topic-ropain-transplanting",
+ "hash": "3fcb95866f2d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7176,
+ "text": "धान की रोपाई और सिनाज्या। मानसून की शुरुआत में धान के पौधों की रोपाई खेती के साल का सबसे मेहनत भरा क्षण होता है। ज्यापू किसान इसे सिनाज्या कहते हैं, और असार 15, जो अब राष्ट्रीय धान दिवस है, कीचड़ के खेल, गीतों और चिवड़े के साथ दही खाकर मनाया जाता है।",
+ "seconds": 24.19,
+ "charsPerSec": 10.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

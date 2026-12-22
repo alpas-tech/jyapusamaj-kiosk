@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-2",
+ "hash": "cafda5280988",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7363,
+ "text": "हर सुबह मोहल्ले की मंडलियाँ स्वयंभू की ओर पैदल चलते हुए गुँला बाजन बजाती हैं। परंपरा कहती है कि इस संगीत से भारी वर्षा के दिनों में लोगों का मन बहलता था।",
+ "seconds": 13.42,
+ "charsPerSec": 11.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

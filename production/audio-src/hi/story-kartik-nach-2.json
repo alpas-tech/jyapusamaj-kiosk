@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-2",
+ "hash": "55f3e777c944",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7275,
+ "text": "1641 में राजा ने कार्तिक महीने में एक नृत्य-नाटिका शुरू की। पाटन दरबार स्क्वायर के पत्थर के मंच पर अभिनेता देवताओं की कथाएँ सुनाते, और स्वयं यह प्रस्तुति राज्य की रक्षा करती।",
+ "seconds": 18.12,
+ "charsPerSec": 9.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

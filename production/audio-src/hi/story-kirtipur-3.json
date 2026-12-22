@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-3",
+ "hash": "c7f76d72faf7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7529,
+ "text": "1767 में लंबी घेराबंदी और भीतर से हुए एक विश्वासघात के बाद कीर्तिपुर ने दया के वचन पर आत्मसमर्पण कर दिया। इसके बजाय राजा ने बहुत से लोगों की नाक कटवाने का आदेश दिया। तब से लेखकों ने इस क्रूर दंड को दर्ज किया है।",
+ "seconds": 23.465,
+ "charsPerSec": 8.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

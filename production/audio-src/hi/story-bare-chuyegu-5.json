@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-5",
+ "hash": "1d3f4054763c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7892,
+ "text": "अंत में वह अपने चीवर, पात्र और दंड लौटा देता है। अब वह जीवन भर के लिए अपने मठ का पूर्ण सदस्य है।",
+ "seconds": 9.295,
+ "charsPerSec": 10.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

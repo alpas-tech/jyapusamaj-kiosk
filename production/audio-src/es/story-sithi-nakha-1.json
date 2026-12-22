@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-1",
+ "hash": "23c45663766b",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7424,
+ "text": "El sexto día de la quincena clara de Jestha, justo antes del monzón, los barrios newar se levantan temprano para el Sithi Nakha.",
+ "seconds": 7.65,
+ "charsPerSec": 16.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

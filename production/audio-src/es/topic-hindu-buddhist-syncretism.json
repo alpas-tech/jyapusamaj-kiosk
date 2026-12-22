@@ -1,0 +1,20 @@
+{
+ "id": "topic-hindu-buddhist-syncretism",
+ "hash": "e36ce9928c16",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7654,
+ "text": "La convivencia hindú-budista entre los newar. La religión newar entrelaza la práctica hindú y la budista. Existen sacerdocios hindú y budista separados, y sin embargo la mayoría de los newar, incluidos los agricultores jyapu, rinden culto en ambos, y dioses como Bunga Dyah y la Kumari son honrados por las dos religiones.",
+ "seconds": 20.815,
+ "charsPerSec": 15.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

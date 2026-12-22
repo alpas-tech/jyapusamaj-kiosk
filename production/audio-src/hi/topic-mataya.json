@@ -1,0 +1,20 @@
+{
+ "id": "topic-mataya",
+ "hash": "a1c4f4295607",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7095,
+ "text": "मतया (पाटन का दीपोत्सव)। पाटन की अनोखी, दिन भर चलने वाली बौद्ध शोभायात्रा, जो पवित्र गुँला महीने में गाई जात्रा के अगले दिन होती है, जिसमें हज़ारों लोग दीपक और भेंट लेकर नगर के हर स्तूप और चैत्य तक पैदल जाते हैं।",
+ "seconds": 20.095,
+ "charsPerSec": 10.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-1",
+ "hash": "b6d46c69338c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7433,
+ "text": "साकिमिला पुन्हि कछला की पूर्णिमा पर पड़ती है, जो नेपाल संवत वर्ष का पहला महीना है, और कार्तिक पूर्णिमा के साथ ही आती है।",
+ "seconds": 9.35,
+ "charsPerSec": 12.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

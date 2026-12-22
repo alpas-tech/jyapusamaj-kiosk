@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-5",
+ "hash": "fbef52f68ff1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7291,
+ "text": "फिर भी गुठियाँ आज भी घाटी की कई बड़ी शोभायात्राएँ चलाती हैं, जिनमें पाटन का रातो मछिंद्रनाथ रथ उत्सव भी है। 2019 में हज़ारों लोगों ने उनकी रक्षा के लिए काठमांडू में रैली की।",
+ "seconds": 17.72,
+ "charsPerSec": 9.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

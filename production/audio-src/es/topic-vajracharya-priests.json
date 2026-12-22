@@ -1,0 +1,20 @@
+{
+ "id": "topic-vajracharya-priests",
+ "hash": "bec410a93a20",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7548,
+ "text": "Sacerdotes vajracharya (gubhaju). Los vajracharya son los sacerdotes budistas hereditarios y casados de los newar. Como sacerdotes de familia (gubhaju), realizan los ritos del ciclo de la vida, los rituales de casas y comercios y el culto en los templos para hogares budistas y para muchos hogares jyapu.",
+ "seconds": 19.215,
+ "charsPerSec": 15.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

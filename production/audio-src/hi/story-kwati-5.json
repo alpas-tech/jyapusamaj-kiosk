@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-5",
+ "hash": "ac067eeb1ba5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7200,
+ "text": "गुन्हु पुन्हि, गुँला की पूर्णिमा, पर परिवार साथ मिलकर क्वाती खाते हैं, और कुछ लोग पहले बरसाती खेतों के मेंढकों के लिए थोड़ा-सा चढ़ाते हैं।",
+ "seconds": 10.55,
+ "charsPerSec": 13.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

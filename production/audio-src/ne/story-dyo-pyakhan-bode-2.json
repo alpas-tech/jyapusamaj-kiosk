@@ -1,0 +1,18 @@
+{
+ "id": "story-dyo-pyakhan-bode-2",
+ "hash": "638578851cbf",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7623,
+ "text": "हरेक अगस्टमा नीलबाराही, भैरव, गणेश, कुमारी र अन्य देवताका मुकुण्डो लगाएका उन्नाइस जना नाचकहरू देवघरबाट बोडेका गल्लीहरू हुँदै शोभायात्रा गर्छन्।",
+ "seconds": 11.76,
+ "charsPerSec": 12.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

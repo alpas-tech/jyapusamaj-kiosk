@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-3",
+ "hash": "d16ab880278e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7727,
+ "text": "Los pintores chitrakar estampan siluetas de serpientes con tacos de madera y las colorean a mano, listas para la fiesta.",
+ "seconds": 7.35,
+ "charsPerSec": 16.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-1",
+ "hash": "fa092e65c725",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7096,
+ "text": "2006 से संरक्षकों ने दस वर्ष तक पाटन के महल में सुंदरी चोक का जीर्णोद्धार किया, उसकी दीवारों को मज़बूत करते हुए उसका पारंपरिक रूप बनाए रखा।",
+ "seconds": 13.825,
+ "charsPerSec": 10.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-gai-jatra-saparu-1",
+ "hash": "d5cd35e7fc87",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7433,
+ "text": "नेवार परिवारमा कसैको मृत्यु हुँदा परिवारले सापारुको तयारी गर्छ। यो गुंला महिनाको पूर्णिमाको भोलिपल्ट मनाइन्छ।",
+ "seconds": 9.36,
+ "charsPerSec": 11.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

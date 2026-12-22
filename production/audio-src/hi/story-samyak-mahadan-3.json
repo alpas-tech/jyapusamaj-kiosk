@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-3",
+ "hash": "3b9f6ed5691e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7485,
+ "text": "दीपंकर बुद्ध की मूर्तियाँ पूरे पाटन से नाग बहाल के आँगन में लाई जाती हैं, जहाँ वे कीमती वस्त्र पहने पंक्तियों में विराजती हैं।",
+ "seconds": 9.575,
+ "charsPerSec": 13.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

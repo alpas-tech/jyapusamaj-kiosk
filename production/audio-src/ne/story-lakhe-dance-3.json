@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-dance-3",
+ "hash": "1e62cce456bc",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7212,
+ "text": "चाडको बेला लाखेको मुकुण्डो फेरि रङ्गाइन्छ, चौँरीको रौँले बनेको जगर कोरिन्छ र पूजा गरिन्छ। त्यसपछि धिमेको गर्जन र झ्याम्टाको झङ्कारसँगै लाखे गल्लीगल्लीमा उफ्रिँदै नाच्छ।",
+ "seconds": 13.64,
+ "charsPerSec": 12.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-mha-puja-3",
+ "hash": "8b03a0fa7945",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7775,
+ "text": "जेठादेखि कान्छासम्म क्रमैले बसेका हरेकले टीका, बलिरहेको लामो बत्ती, पवित्र धागो, र दीर्घायुका लागि बिमिरोसहित फलफूलको डालो पाउँछन्।",
+ "seconds": 10.96,
+ "charsPerSec": 11.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

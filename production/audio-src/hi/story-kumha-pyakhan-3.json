@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-3",
+ "hash": "2d1e0d474cef",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7770,
+ "text": "दशैं के सातवें दिन, जब देवी तलेजू अपने मंदिर से बाहर आती थीं, तो कुम्हा उनकी रक्षा के लिए धनुष-बाण लेकर नृत्य करता था, और उनके लौटने पर फिर।",
+ "seconds": 12.85,
+ "charsPerSec": 10.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

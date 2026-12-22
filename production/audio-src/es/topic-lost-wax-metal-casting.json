@@ -1,0 +1,20 @@
+{
+ "id": "topic-lost-wax-metal-casting",
+ "hash": "30b82a64a346",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7808,
+ "text": "La fundición a la cera perdida. Patan es el centro tradicional y moderno de la fundición newar a la cera perdida. Un modelo de cera se cubre de arcilla, se derrite la cera y se vierte metal fundido en el molde hueco. Las familias shakya de los alrededores de Uku Bahal y Nag Bahal aún hacen así imágenes sagradas en talleres caseros.",
+ "seconds": 21.36,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

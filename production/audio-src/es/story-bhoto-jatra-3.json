@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-3",
+ "hash": "94089da455ea",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7750,
+ "text": "Más tarde, en Jawalakhel, el agricultor vio a un desconocido con su chaleco. Ninguno de los dos pudo probar que era suyo, así que el chaleco se entregó a la deidad Bunga Dyah para que lo guardara.",
+ "seconds": 11.945,
+ "charsPerSec": 16.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

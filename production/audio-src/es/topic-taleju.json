@@ -1,0 +1,20 @@
+{
+ "id": "topic-taleju",
+ "hash": "570bb76af0d0",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7634,
+ "text": "Taleju Bhawani. Taleju es la diosa real de los reyes malla, con templos que se alzan por encima de los palacios de Katmandú, Patan y Bhaktapur. Su culto está muy resguardado. El templo de Katmandú permanece cerrado la mayor parte del año y solo se abre al público el noveno día del Dashain. La diosa viviente Kumari se considera su forma humana.",
+ "seconds": 23.205,
+ "charsPerSec": 14.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

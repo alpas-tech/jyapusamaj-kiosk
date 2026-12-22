@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-1",
+ "hash": "7c3c42869ee8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7300,
+ "text": "कौला के शुक्ल पक्ष के पहले दिन हर नेवार घर अपने पूजा-कक्ष में रेत में जौ के बीज बोता है। नौ दिन में वे सुनहरे अंकुर बन जाते हैं।",
+ "seconds": 11.095,
+ "charsPerSec": 11.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

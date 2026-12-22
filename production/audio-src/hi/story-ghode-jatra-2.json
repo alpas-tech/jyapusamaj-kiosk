@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-2",
+ "hash": "15f6d64d9f41",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7148,
+ "text": "उसे भगा दिए जाने के बाद भी लोगों को डर था कि उसकी आत्मा लौट आएगी। इसलिए हर साल चैत्र की अमावस्या को घोड़े उस ज़मीन पर दौड़ते हैं, ताकि उसे दबाए रखा जा सके।",
+ "seconds": 13.97,
+ "charsPerSec": 11.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-3",
+ "hash": "dbc811ac4259",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7597,
+ "text": "हर देवता का अपना रंग होता है। सफ़ेद शांत देवता को, काला राक्षस को, और लाल उग्र और शक्तिशाली को दर्शाता है। अधिकांश देवताओं के माथे पर तीसरी आँख बनाई जाती है।",
+ "seconds": 17.09,
+ "charsPerSec": 9.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

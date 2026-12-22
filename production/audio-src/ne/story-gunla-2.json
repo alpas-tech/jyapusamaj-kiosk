@@ -1,0 +1,18 @@
+{
+ "id": "story-gunla-2",
+ "hash": "d893cac5742d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7582,
+ "text": "हरेक बिहान टोल टोलका बाजा समूहहरू गुंला बाजं बजाउँदै स्वयम्भूतर्फ हिँड्छन्। परम्परा अनुसार, यो सङ्गीतले भारी वर्षाका दिनमा मानिसहरूको मनमा जोश भर्थ्यो।",
+ "seconds": 13.88,
+ "charsPerSec": 10.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

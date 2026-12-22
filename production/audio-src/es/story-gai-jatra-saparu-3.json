@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-3",
+ "hash": "5cdc59dfe436",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7171,
+ "text": "Una historia popular cuenta que el rey Pratap Malla hacía pasar procesiones así ante su palacio para que su reina afligida viera que otros también habían perdido a seres queridos. Los historiadores dicen que la fiesta es anterior a su reinado.",
+ "seconds": 15.52,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

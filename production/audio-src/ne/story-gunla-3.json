@@ -1,0 +1,18 @@
+{
+ "id": "story-gunla-3",
+ "hash": "89bf4dbb3a92",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7534,
+ "text": "भक्तजनहरू कालो माटो साँचोमा थिचेर साना स्तूप बनाउँछन्, र विहारहरूले आफ्ना चोकमा बुद्धका ठूला मूर्ति र चित्रहरू प्रदर्शन गर्छन्।",
+ "seconds": 10.64,
+ "charsPerSec": 11.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "4847cdcb0047",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7904,
+ "text": "तीसरे दिन गायों का सम्मान किया जाता है, और रात में परिवार लक्ष्मी का नया चित्र स्थापित करते हैं, रेत का मंडल बनाते हैं और समृद्धि के लिए सिक्के चढ़ाते हैं।",
+ "seconds": 11.4,
+ "charsPerSec": 13.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

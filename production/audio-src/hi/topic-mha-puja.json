@@ -1,0 +1,20 @@
+{
+ "id": "topic-mha-puja",
+ "hash": "c9404f607f70",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7411,
+ "text": "म्हः पूजा। अपने शरीर और स्वयं की पूजा का एक नेवार अनुष्ठान, जो स्वँति के दौरान नेपाल संवत वर्ष के पहले दिन की शाम को होता है, जिसमें परिवार के हर सदस्य के लिए एक मंडल बनाया जाता है।",
+ "seconds": 16.87,
+ "charsPerSec": 10.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

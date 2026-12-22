@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-2",
+ "hash": "4870caa4a6e6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7721,
+ "text": "1600 के दशक में राजा सिद्धि नरसिंह मल्ल और उनके पुत्र श्रीनिवास मल्ल ने महल का पुनर्निर्माण किया और चौक को मंदिरों से भर दिया। 1637 में पत्थर का कृष्ण मंदिर पूरा हुआ।",
+ "seconds": 18.82,
+ "charsPerSec": 8.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

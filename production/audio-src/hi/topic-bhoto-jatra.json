@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhoto-jatra",
+ "hash": "1867b9363e0e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7618,
+ "text": "भोटो जात्रा। रातो मछिंद्रनाथ जात्रा का समापन समारोह, जो ललितपुर के जावलाखेल में होता है, जहाँ रत्न जड़ी काली बनियान को रथ से राष्ट्राध्यक्ष और जनता के सामने ऊँचा उठाया जाता है।",
+ "seconds": 17.02,
+ "charsPerSec": 10.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

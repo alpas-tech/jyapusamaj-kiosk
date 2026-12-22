@@ -1,0 +1,18 @@
+{
+ "id": "story-swanti-tihar-3",
+ "hash": "65ad6dc8dca9",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7173,
+ "text": "चौथो दिन, म्हपुजामा, हरेक व्यक्ति आफ्नै मण्डलअगाडि बस्छ र पवित्र मानेर उसको पूजा गरिन्छ। यो नेपाल संवत् नयाँ वर्षको पहिलो दिन पनि हो।",
+ "seconds": 11.6,
+ "charsPerSec": 11.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

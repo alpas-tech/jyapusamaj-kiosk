@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-2",
+ "hash": "b0ddc7425ba3",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7230,
+ "text": "पानी उबलने पर ही भैंस का मांस डाला जाता है। इसे बारह से चौदह घंटे धीमी आँच पर पकाया जाता है, जब तक शोरबा गाढ़ा न हो जाए।",
+ "seconds": 11.295,
+ "charsPerSec": 10.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

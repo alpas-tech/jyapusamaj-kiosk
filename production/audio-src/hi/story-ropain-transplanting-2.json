@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-2",
+ "hash": "efa098c0a1f3",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7234,
+ "text": "ज्यापू किसान इस मौसम को सिनाज्या कहते हैं, जिसे लोग करो या मरो की स्थिति में कड़ी मेहनत समझते हैं। कहा जाता है कि सिनाज्या के दौरान वे रोपाई पूरी करने के लिए त्योहारों और शोक तक को किनारे रख देते हैं।",
+ "seconds": 18.695,
+ "charsPerSec": 10.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

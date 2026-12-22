@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-6",
+ "hash": "85d2220676c5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7470,
+ "text": "एक और कथा एक ज्यापू किसान की है, जिसे नागराज ने रत्नों से जड़ी बनियान दी। जब उसके स्वामित्व पर विवाद हुआ, तो बनियान देवता को सौंप दी गई, और हर साल भोटो जात्रा पर उसे ऊँचा उठाकर दिखाया जाता है, ताकि उसका सच्चा मालिक दावा कर सके।",
+ "seconds": 22.245,
+ "charsPerSec": 10.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

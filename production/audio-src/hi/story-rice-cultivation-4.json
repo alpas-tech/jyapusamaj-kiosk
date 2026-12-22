@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-4",
+ "hash": "b9ba3ed3e9ad",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7687,
+ "text": "जून के अंत से अक्तूबर की शुरुआत तक धान पानी भरे खेतों में उगता है। पानी कीड़ों को भी दबाए रखता है, जिससे आगे आने वाली सब्ज़ियों को मदद मिलती है।",
+ "seconds": 14.195,
+ "charsPerSec": 10.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-3",
+ "hash": "21114b5c5553",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7589,
+ "text": "नगर के ऊपरी और निचले हिस्सों के लोग रथ की रस्सियों को विपरीत दिशाओं में खींचते हैं। जीतने वाले उसे अपनी ओर ले जाते हैं।",
+ "seconds": 10.42,
+ "charsPerSec": 11.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

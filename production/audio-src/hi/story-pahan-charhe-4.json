@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-4",
+ "hash": "b0dbf70079ac",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7170,
+ "text": "तीसरे दिन तीन बहन देवियाँ असन के पुराने बाज़ार-चौक में मिलती हैं, जबकि लोग छतों से चावल की रोटियाँ फेंकते हैं।",
+ "seconds": 8.6,
+ "charsPerSec": 12.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

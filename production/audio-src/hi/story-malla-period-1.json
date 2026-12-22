@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-1",
+ "hash": "f81d25d2a4b8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7181,
+ "text": "लगभग वर्ष 1200 में राजा अरिमल्ल मल्ल नाम का प्रयोग करने वाले पहले शासक बने, जिसका संस्कृत में अर्थ पहलवान है। व्यापार फिर पनपा और घाटी के नगर बढ़े।",
+ "seconds": 16.27,
+ "charsPerSec": 9.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

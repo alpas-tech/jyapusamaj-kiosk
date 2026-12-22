@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-3",
+ "hash": "6df6fd9f1577",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7684,
+ "text": "फाल्गुन के शुक्ल पक्ष की अष्टमी को चीर बसंतपुर में खड़ा किया जाता है, और पाटन के कृष्ण मंदिर में रंगीन कपड़ा टाँगा जाता है।",
+ "seconds": 9.725,
+ "charsPerSec": 12.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

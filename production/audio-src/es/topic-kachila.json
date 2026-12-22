@@ -1,0 +1,20 @@
+{
+ "id": "topic-kachila",
+ "hash": "fb968a282a49",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7067,
+ "text": "Kachila. El kachila es una delicia newar de carne de búfalo cruda picada, marinada con especias, ajo y aceite de mostaza picante infusionado con fenogreco. Se come con arroz aplastado o como cobertura del wo, el bara y el chatamari.",
+ "seconds": 15.29,
+ "charsPerSec": 15.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-3",
+ "hash": "f0d8b7bfff87",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7499,
+ "text": "En 1767, tras un largo asedio y una traición desde dentro, Kirtipur se rindió con la promesa de clemencia. En cambio, el rey ordenó cortar la nariz a muchas personas. Desde entonces, los escritores han dejado constancia de este cruel castigo.",
+ "seconds": 17.715,
+ "charsPerSec": 13.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-swanti-tihar",
+ "hash": "7f3ec3837069",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7403,
+ "text": "स्वँति (नेवार तिहार)। दीपों का नेवार त्योहार, जो तिहार का समकक्ष है, और जिसमें कौओं, कुत्तों, गायों, देवी लक्ष्मी, स्वयं (म्हः पूजा, जिससे नेपाल संवत का नव वर्ष शुरू होता है) और भाइयों (किजा पूजा) का सम्मान किया जाता है।",
+ "seconds": 19.22,
+ "charsPerSec": 11.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

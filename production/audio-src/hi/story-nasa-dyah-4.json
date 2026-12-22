@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-4",
+ "hash": "d59883f8128f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7000,
+ "text": "इस परंपरा को जीवित रखने वाले ज्यापू किसानों के लिए धिमे ढोल की थाप स्वयं नासः द्यः की वाणी है।",
+ "seconds": 8.05,
+ "charsPerSec": 11.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

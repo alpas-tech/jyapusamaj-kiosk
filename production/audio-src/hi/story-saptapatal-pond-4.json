@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-4",
+ "hash": "ea171d60e54e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7212,
+ "text": "ललितपुर महानगरपालिका ने तालाब को पैदल पथ, बगीचों और विश्राम-चबूतरों के साथ फिर से बनाया। यह अगस्त 2026 में खुला, और नगर अब पुरानी नहर को पुनर्जीवित कर रहा है।",
+ "seconds": 16.995,
+ "charsPerSec": 9.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

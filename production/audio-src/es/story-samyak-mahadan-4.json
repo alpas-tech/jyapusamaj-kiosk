@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-4",
+ "hash": "478ad346c7b1",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7664,
+ "text": "Los devotos dan arroz, dulces y dinero. La fiesta se celebró cada año hasta 1805, y hoy Patan la celebra cada cinco años.",
+ "seconds": 9.245,
+ "charsPerSec": 13.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-gunla-4",
+ "hash": "ae598f3757a6",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7016,
+ "text": "पाटनमा ब्वोगिका क्रममा मानिसहरू उज्यालो हुनुअघि चारवटा प्राचीन स्तूपको परिक्रमा गर्छन्, र पछि पूरै सहर बत्तीको शोभायात्रा मतयामा सामेल हुन्छ।",
+ "seconds": 11.84,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

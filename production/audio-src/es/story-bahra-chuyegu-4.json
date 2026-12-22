@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-4",
+ "hash": "99ed3c0cb2a6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7384,
+ "text": "En la última mañana se baña antes del amanecer y se viste de novia. Primero ve el sol reflejado en el agua y luego lo mira directamente, y la familia lo celebra.",
+ "seconds": 10.27,
+ "charsPerSec": 15.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,8 +1,85 @@
 {
- "date": "2026-12-21T09:44:17.157Z",
+ "date": "2026-12-22T04:39:32.889Z",
  "size": "1920x1080",
  "quality": "balanced",
  "report": [
+  {
+   "route": "attract",
+   "name": "attract-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": ""
+  },
+  {
+   "route": "welcome",
+   "name": "welcome-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": ""
+  },
+  {
+   "route": "",
+   "name": "home-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Haku patasi (sari negro con borde rojo)"
+  },
+  {
+   "route": "explore",
+   "name": "explore-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Elija un tema"
+  },
+  {
+   "route": "category/festivals",
+   "name": "category_festivals-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Fiestas y jatras"
+  },
+  {
+   "route": "category/food",
+   "name": "category_food-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Comida y banquetes"
+  },
+  {
+   "route": "topic/dhime",
+   "name": "topic_dhime-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Tambor dhime (dhimay)"
+  },
   {
    "route": "topic/haku-patasi/steps",
    "name": "topic_haku-patasi_steps-es",
@@ -26,6 +103,17 @@
    "title": "Krishna Mandir, Patan"
   },
   {
+   "route": "topic/yomari-punhi/words",
+   "name": "topic_yomari-punhi_words-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Yomari Punhi"
+  },
+  {
    "route": "topic/mataya/related",
    "name": "topic_mataya_related-es",
    "errors": [],
@@ -37,8 +125,30 @@
    "title": "Mataya (la fiesta de las luces de Patan)"
   },
   {
-   "route": "topic/dhime",
-   "name": "topic_dhime-es",
+   "route": "topic/history-of-lalitpur/history",
+   "name": "topic_history-of-lalitpur_history-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Historia de Lalitpur (Patan)"
+  },
+  {
+   "route": "topic/kachila",
+   "name": "topic_kachila-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Kachila"
+  },
+  {
+   "route": "topic/dhime/sources",
+   "name": "topic_dhime_sources-es",
    "errors": [],
    "small": [],
    "out": [],
@@ -46,6 +156,393 @@
    "img": [],
    "fixed": [],
    "title": "Tambor dhime (dhimay)"
+  },
+  {
+   "route": "story/story-yomari-punhi",
+   "name": "story_story-yomari-punhi-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "La cosecha está recogida"
+  },
+  {
+   "route": "stories",
+   "name": "stories-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Historias"
+  },
+  {
+   "route": "watch",
+   "name": "watch-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Cine"
+  },
+  {
+   "route": "watch/story-rice-cultivation",
+   "name": "watch_story-rice-cultivation-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Cine"
+  },
+  {
+   "route": "photos",
+   "name": "photos-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Fotografías 414"
+  },
+  {
+   "route": "listen",
+   "name": "listen-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Sala de escucha"
+  },
+  {
+   "route": "timeline",
+   "name": "timeline-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Cronología"
+  },
+  {
+   "route": "calendar/10",
+   "name": "calendar_10-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Año de las fiestas"
+  },
+  {
+   "route": "calendar/2",
+   "name": "calendar_2-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Año de las fiestas"
+  },
+  {
+   "route": "map/patan",
+   "name": "map_patan-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Mapa del patrimonio"
+  },
+  {
+   "route": "map/valley",
+   "name": "map_valley-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Mapa del patrimonio"
+  },
+  {
+   "route": "architecture",
+   "name": "architecture-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "La arquitectura de pagodas newar"
+  },
+  {
+   "route": "music",
+   "name": "music-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Tambor dhime (dhimay)"
+  },
+  {
+   "route": "music/mwali",
+   "name": "music_mwali-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Mwali (muhali)"
+  },
+  {
+   "route": "food",
+   "name": "food-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Comida"
+  },
+  {
+   "route": "food/yomari",
+   "name": "food_yomari-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Comida"
+  },
+  {
+   "route": "clothing",
+   "name": "clothing-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Vestimenta"
+  },
+  {
+   "route": "clothing/haku-patasi",
+   "name": "clothing_haku-patasi-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Vestimenta"
+  },
+  {
+   "route": "language",
+   "name": "language-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Nepal Bhasa"
+  },
+  {
+   "route": "script",
+   "name": "script-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Nepal Lipi"
+  },
+  {
+   "route": "play",
+   "name": "play-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Reproducir"
+  },
+  {
+   "route": "play/memory",
+   "name": "play_memory-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Encuentre las parejas"
+  },
+  {
+   "route": "play/puzzle",
+   "name": "play_puzzle-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Repare la imagen"
+  },
+  {
+   "route": "play/order",
+   "name": "play_order-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Póngalo en orden"
+  },
+  {
+   "route": "play/match",
+   "name": "play_match-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Relacione las palabras"
+  },
+  {
+   "route": "quiz",
+   "name": "quiz-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "¿Cómo llaman los agricultores jyapu a la temporada de siembra del arroz?"
+  },
+  {
+   "route": "guides",
+   "name": "guides-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Compañeros"
+  },
+  {
+   "route": "guides/grandmother",
+   "name": "guides_grandmother-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Yomari Punhi"
+  },
+  {
+   "route": "connections/dhime",
+   "name": "connections_dhime-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Conexiones"
+  },
+  {
+   "route": "search",
+   "name": "search-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": ""
+  },
+  {
+   "route": "about",
+   "name": "about-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Jyapu Samaj, Lalitpur (Yala)"
+  },
+  {
+   "route": "credits",
+   "name": "credits-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Fuentes y créditos"
+  },
+  {
+   "route": "credits/photos",
+   "name": "credits_photos-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [
+    " \"Puerta de entrada de Tanga Bah\""
+   ],
+   "img": [],
+   "fixed": [],
+   "title": "Fuentes y créditos"
+  },
+  {
+   "route": "credits/sources",
+   "name": "credits_sources-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Fuentes y créditos"
+  },
+  {
+   "route": "nowhere",
+   "name": "nowhere-es",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Esta página no existe"
   }
  ]
 }

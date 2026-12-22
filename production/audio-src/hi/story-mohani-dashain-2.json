@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-2",
+ "hash": "a28dcd84c067",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7614,
+ "text": "आठवें दिन, कुच्छि भोय, परिवार सबसे बड़े से सबसे छोटे के क्रम में लंबी पंक्ति में बैठकर चिवड़े और कई व्यंजनों का बड़ा भोज करता है।",
+ "seconds": 10.35,
+ "charsPerSec": 12.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-4",
+ "hash": "fb6894c62614",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7253,
+ "text": "पग्लिएको तामामिश्रित धातु साँचोमा खन्याइन्छ। सेलाएपछि माटो फुटाएर हटाइन्छ, र धातुको मूर्ति देखा पर्छ।",
+ "seconds": 10.16,
+ "charsPerSec": 9.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

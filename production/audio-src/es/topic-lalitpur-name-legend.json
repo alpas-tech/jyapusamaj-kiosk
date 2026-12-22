@@ -1,0 +1,20 @@
+{
+ "id": "topic-lalitpur-name-legend",
+ "hash": "b9ac334beaee",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7041,
+ "text": "Cómo recibió su nombre Lalitpur. Una leyenda de Patan cuenta que un agricultor que sufría de lepra encontró un manantial cerca de Kumbheshwar y quedó curado milagrosamente. Un rey que pasaba por allí, impresionado por su aspecto, lo llamó Lalit, «apuesto», y el lugar pasó a ser Lalitpur. Su nombre en Nepal Bhasa es Yala.",
+ "seconds": 20.71,
+ "charsPerSec": 15.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

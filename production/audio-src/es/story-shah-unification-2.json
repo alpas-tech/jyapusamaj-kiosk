@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-2",
+ "hash": "2048b7b9d34c",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7874,
+ "text": "En la noche del 26 de septiembre de 1768, sus fuerzas entraron en Katmandú. El rey Jaya Prakash Malla, traicionado por sus nobles, huyó a Patan.",
+ "seconds": 11.47,
+ "charsPerSec": 12.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

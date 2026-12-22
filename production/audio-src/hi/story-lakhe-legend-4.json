@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-4",
+ "hash": "f4e9a98ea8c7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7143,
+ "text": "आज लाखे लाल मुखौटा पहने गलियों में नाचता है, जबकि झ्यालिन्छा नाम का एक छोटा बालक उसे चिढ़ाकर भाग जाता है। लोग उसे भोजन चढ़ाते हैं और रक्षक के रूप में उसका सम्मान करते हैं।",
+ "seconds": 17.495,
+ "charsPerSec": 9.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

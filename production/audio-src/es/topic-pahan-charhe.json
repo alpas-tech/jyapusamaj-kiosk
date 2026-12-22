@@ -1,0 +1,20 @@
+{
+ "id": "topic-pahan-charhe",
+ "hash": "855086ef28ec",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7269,
+ "text": "Pahan Charhe. Una fiesta de primavera de tres días de Katmandú, que comienza el día catorce de la quincena oscura de Chilla, cuando las diosas madres (Ajima) se llevan en palanquines para encontrarse, las familias celebran banquetes con sus invitados y las hijas casadas vuelven a casa.",
+ "seconds": 17.27,
+ "charsPerSec": 16.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

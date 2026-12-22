@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-4",
+ "hash": "52d9a0d2d4a4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7967,
+ "text": "श्रीलंका से आए एक सद्भावना मिशन के उनके पक्ष में बोलने के बाद भिक्षु 1946 में लौट आए। 1951 में जब राणा शासन समाप्त हुआ, तो वे स्वतंत्र रूप से शिक्षा दे सके, और काठमांडू तथा पाटन में मठ बढ़ने लगे।",
+ "seconds": 19.47,
+ "charsPerSec": 10.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

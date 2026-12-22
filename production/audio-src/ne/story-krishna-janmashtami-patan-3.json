@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-3",
+ "hash": "616401b17fa5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7033,
+ "text": "धेरै महिलाहरू व्रत बस्छन् र मन्दिरका खुड्किलामा भजन गाउँछन्। कोही मध्यरातसम्म जाग्राम बस्छन्, जुन बेला कृष्णको जन्म भएको मानिन्छ।",
+ "seconds": 10.8,
+ "charsPerSec": 11.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

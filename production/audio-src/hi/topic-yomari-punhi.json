@@ -1,0 +1,20 @@
+{
+ "id": "topic-yomari-punhi",
+ "hash": "eac8a7bcaa82",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7540,
+ "text": "योमरी पुन्हि। थिंला (नवंबर से दिसंबर) की पूर्णिमा पर मनाया जाने वाला नेवार धान की फ़सल का त्योहार, जब परिवार नए चावल से योमरी बनाते हैं, उन्हें अन्नपूर्णा को चढ़ाते हैं और अनाज की टोकरी में रख देते हैं।",
+ "seconds": 18.22,
+ "charsPerSec": 11.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

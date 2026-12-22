@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-1",
+ "hash": "ae0f032d0ee2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7426,
+ "text": "लगभग 1881 में कुबेर सिंह नाम का एक बालक पाटन में महाबौद्ध मंदिर के पास पैदा हुआ। उसके परिवार ने पीढ़ियों से पवित्र धातु की मूर्तियाँ बनाई थीं।",
+ "seconds": 16.02,
+ "charsPerSec": 8.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

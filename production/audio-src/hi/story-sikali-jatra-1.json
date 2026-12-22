@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-1",
+ "hash": "5859e2f9133f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7267,
+ "text": "जब नेपाल के अधिकांश लोग दशैं मनाते हैं, तब ललितपुर का नेवार गाँव खोकना इसकी जगह अपना त्योहार मनाता है, जिसे सिकाली जात्रा कहते हैं।",
+ "seconds": 10.6,
+ "charsPerSec": 12.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

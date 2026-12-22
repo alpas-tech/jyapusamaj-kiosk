@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-2",
+ "hash": "cb4361340713",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7814,
+ "text": "वे मिलकर कुओं, तालाबों और पुरानी पत्थर की जल-धाराओं की सफ़ाई करते हैं, कीचड़ और पत्ते हटाते हैं ताकि आने वाली वर्षा उन्हें साफ़ पानी से भर दे।",
+ "seconds": 10.8,
+ "charsPerSec": 13.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

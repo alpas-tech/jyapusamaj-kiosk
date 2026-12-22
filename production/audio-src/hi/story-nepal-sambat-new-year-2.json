@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-2",
+ "hash": "56c171bb86d7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7178,
+ "text": "नेपाल संवत 879 ईस्वी में शुरू हुआ। यह घाटी के राज्यों का कैलेंडर बन गया और पृथ्वी नारायण शाह के समय तक राजकीय प्रयोग में रहा।",
+ "seconds": 11.92,
+ "charsPerSec": 10.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

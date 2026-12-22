@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-2",
+ "hash": "f041a913d5e6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7607,
+ "text": "साकी का अर्थ अरबी है। परिवार अरबी, शकरकंद और गुड़ उबालते हैं, उन्हें अपने कुल देवताओं को चढ़ाते हैं और फिर आने वाली सर्दी में ताक़त बनाए रखने के लिए खाते हैं।",
+ "seconds": 13.67,
+ "charsPerSec": 11.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

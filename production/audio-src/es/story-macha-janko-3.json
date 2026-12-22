@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "40d965c75107",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7141,
+ "text": "Una persona mayor ofrece el primer bocado de arroz con leche. Luego los familiares se turnan para dar de comer al bebé y le dan a probar pequeñas porciones de un plato de latón con muchos alimentos.",
+ "seconds": 12.145,
+ "charsPerSec": 16.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

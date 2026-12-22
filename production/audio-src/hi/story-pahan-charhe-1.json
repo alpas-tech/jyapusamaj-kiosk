@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-1",
+ "hash": "0765dbac2b02",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7395,
+ "text": "चिल्ला के कृष्ण पक्ष की चतुर्दशी को परिवार गड्ढे में रखे शिव के एक रूप लुकु महाद्यः की पूजा करते हैं और मित्रों तथा मेहमानों के साथ भोज करते हैं।",
+ "seconds": 11.3,
+ "charsPerSec": 12.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

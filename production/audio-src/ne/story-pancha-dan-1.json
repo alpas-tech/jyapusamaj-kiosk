@@ -1,0 +1,18 @@
+{
+ "id": "story-pancha-dan-1",
+ "hash": "891d5babb8b7",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7019,
+ "text": "बौद्ध कथाहरूमा शाक्यमुनिअघिका चौबीस बुद्धमध्ये पहिलो दीपङ्कर बुद्धलाई चढाइएको दानको वर्णन छ। पञ्चदानले त्यही दानको सम्झना गराउँछ।",
+ "seconds": 11.04,
+ "charsPerSec": 11.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

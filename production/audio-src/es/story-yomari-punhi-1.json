@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-1",
+ "hash": "e8a3658b9610",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7294,
+ "text": "Cuando termina la cosecha del arroz, las familias newar celebran la luna llena de Thinla con el Yomari Punhi.",
+ "seconds": 6.525,
+ "charsPerSec": 16.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

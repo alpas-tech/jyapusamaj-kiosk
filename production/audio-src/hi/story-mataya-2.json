@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-2",
+ "hash": "c9d34c7c1bc0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7675,
+ "text": "स्वयंसेवक पहले की रातों में ही गलियों से गुज़रकर हर देवालय पर सिंदूर और चावल से निशान लगा चुके होते हैं। भोर होते ही शंख-बाजा और ढोल बजाने वाले पदयात्रियों को आगे ले जाते हैं।",
+ "seconds": 15.22,
+ "charsPerSec": 11.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

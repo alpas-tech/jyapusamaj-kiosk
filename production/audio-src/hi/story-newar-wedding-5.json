@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "c09dc6567547",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7410,
+ "text": "कुछ दिन बाद उसका परिवार उसका चेहरा देखने और उपहार लाने आता है, और जोड़ा साथ मिलकर किसी देवी के मंदिर जाता है।",
+ "seconds": 9.2,
+ "charsPerSec": 11.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

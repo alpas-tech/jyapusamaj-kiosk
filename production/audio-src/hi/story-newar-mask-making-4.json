@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-4",
+ "hash": "b7e4b3458b68",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7775,
+ "text": "मुखौटा तैयार होने पर उसकी प्राण-प्रतिष्ठा की जाती है। नेवार देवता और मुखौटे के लिए एक ही शब्द का प्रयोग करते हैं, और जब नर्तक उसे पहनता है तो माना जाता है कि देवता लोगों के बीच नाचते हैं।",
+ "seconds": 17.795,
+ "charsPerSec": 10.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

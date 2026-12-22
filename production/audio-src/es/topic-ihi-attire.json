@@ -1,0 +1,20 @@
+{
+ "id": "topic-ihi-attire",
+ "hash": "615bd9824908",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7832,
+ "text": "Atuendo de Ihi y Bahra (vestimenta del rito de paso de las niñas). En el Ihi, el matrimonio simbólico de una niña, y en el rito posterior de Bahra, las niñas newa se visten como novias, de rojo y oro y con joyas de oro. Entre los jyapu, la niña del Ihi recibe un ihi parsi que marca el fin de la ropa de la infancia.",
+ "seconds": 18.94,
+ "charsPerSec": 16.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

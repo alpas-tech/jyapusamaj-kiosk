@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-3",
+ "hash": "56ebfa92f11c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7872,
+ "text": "धन के देवता कुबेर वेश बदलकर वहाँ से गुज़र रहे थे। दंपती ने उन्हें भी योमरी दी। उनकी उदारता से प्रसन्न होकर कुबेर ने अपना रूप प्रकट किया और उन्हें समृद्धि का आशीर्वाद दिया।",
+ "seconds": 16.315,
+ "charsPerSec": 10.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

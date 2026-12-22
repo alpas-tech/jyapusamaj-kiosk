@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-3",
+ "hash": "a53aa6b864e4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7679,
+ "text": "श्री पंचमी पर, जो शुक्ल पक्ष का पाँचवाँ दिन है, बच्चे सरस्वती के देवालयों पर अपने पहले अक्षर लिखते हैं, और लोग स्वयंभू के मंजुश्री देवालय पर इकट्ठा होते हैं।",
+ "seconds": 11.95,
+ "charsPerSec": 13.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

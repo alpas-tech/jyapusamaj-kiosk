@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-2",
+ "hash": "8b08bfe5fa01",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7949,
+ "text": "Cada año, el octavo día de la quincena oscura de Bhadra, los devotos empiezan a hacer cola antes de la salida del sol. Las mujeres se alinean a un lado y los hombres al otro.",
+ "seconds": 10.945,
+ "charsPerSec": 15.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

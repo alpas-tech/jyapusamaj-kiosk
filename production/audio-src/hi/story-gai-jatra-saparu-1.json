@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-1",
+ "hash": "489967751457",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7145,
+ "text": "जब किसी नेवार परिवार में किसी की मृत्यु होती है, तो परिवार सा पारु की तैयारी करता है, जो गुँला की पूर्णिमा के अगले दिन मनाया जाता है।",
+ "seconds": 10.15,
+ "charsPerSec": 13.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

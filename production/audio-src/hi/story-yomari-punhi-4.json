@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-4",
+ "hash": "091188e1ac71",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7157,
+ "text": "योमरी अनाज की देवी अन्नपूर्णा को चढ़ाई जाती हैं और अनाज की टोकरी में रखी जाती हैं। शाम को बच्चे घर-घर जाकर योमरी माँगते हैं।",
+ "seconds": 11.145,
+ "charsPerSec": 11.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

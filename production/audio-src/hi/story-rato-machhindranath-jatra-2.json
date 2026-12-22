@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-2",
+ "hash": "bee4557a9cb2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7640,
+ "text": "मछिंद्रनाथ को दूर कामरूप से घाटी में लाया गया। नाग मुक्त हो गए और वर्षा फिर से हुई। परंपरा कहती है कि रथ उत्सव राजा नरेंद्र देव के समय इसी आगमन के उत्सव के रूप में शुरू हुआ।",
+ "seconds": 16.265,
+ "charsPerSec": 10.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

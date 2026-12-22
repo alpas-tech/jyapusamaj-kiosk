@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-3",
+ "hash": "f5080d2e4782",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7755,
+ "text": "कहा जाता है कि राजा ने अनुष्ठान के ज्ञान के कारण शाक्य और वज्राचार्य परिवारों को चुना। नृत्य से पहले कलाकार सिर मुंडवाते हैं, उपवास रखते हैं और स्वयं को शुद्ध रखते हैं।",
+ "seconds": 15.845,
+ "charsPerSec": 10.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

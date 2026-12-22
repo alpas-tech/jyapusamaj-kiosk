@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-3",
+ "hash": "a3e6cd6c3d71",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7663,
+ "text": "बालक चीवर पहनता है और उसे भिक्षापात्र और छोटे स्तूप वाला दंड मिलता है। वह मठ के मुख्य देवता के सामने प्रणाम करता है।",
+ "seconds": 10.895,
+ "charsPerSec": 10.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

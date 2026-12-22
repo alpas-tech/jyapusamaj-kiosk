@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-handloom-weaving",
+ "hash": "a3812e231591",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7884,
+ "text": "नेवा हथकरघा बुनाई और रँगाई। बुनाई कभी काठमांडू घाटी का एक बड़ा घरेलू उद्योग थी। कई नेवा घरों में हथकरघे थे, ज्यापू परिवार अपनी काली पटासी खुद बुनते थे, और छिपा (रंजितकार) रँगरेज़ कपड़े को रंगते थे।",
+ "seconds": 20.24,
+ "charsPerSec": 9.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-2",
+ "hash": "efccf60db60c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7498,
+ "text": "उसने ज़मीन में एक लकड़ी का खूँटा गाड़ा, और पानी फूट पड़ा। उसी शाम वहाँ से एक राजा गुज़रा।",
+ "seconds": 9.395,
+ "charsPerSec": 9.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

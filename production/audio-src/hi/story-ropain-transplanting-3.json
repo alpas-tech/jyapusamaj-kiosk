@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-3",
+ "hash": "ed39a6f7426d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7940,
+ "text": "जून के अंत में, असार के पंद्रहवें दिन के आसपास, लोग पौधे रोपते हैं, कीचड़ में खेलते हैं और गाते हैं। इस दिन को अब राष्ट्रीय धान दिवस के रूप में मनाया जाता है।",
+ "seconds": 15.12,
+ "charsPerSec": 10.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

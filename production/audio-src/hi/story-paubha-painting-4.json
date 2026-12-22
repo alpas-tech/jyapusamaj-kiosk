@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-4",
+ "hash": "b7c792ac7648",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7702,
+ "text": "बिलकुल अंत में देवता की आँखें मिखा चयेकेगु नामक अनुष्ठान में बनाई जाती हैं। अब चित्र की पूजा की जा सकती है।",
+ "seconds": 11.37,
+ "charsPerSec": 9.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

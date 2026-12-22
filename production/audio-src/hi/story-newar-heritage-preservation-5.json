@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-5",
+ "hash": "e6fefaf69f47",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7368,
+ "text": "जुलाई 2022 तक पाटन दरबार की निर्मित विरासत का नब्बे प्रतिशत से अधिक भाग बहाल हो चुका था।",
+ "seconds": 9.925,
+ "charsPerSec": 8.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

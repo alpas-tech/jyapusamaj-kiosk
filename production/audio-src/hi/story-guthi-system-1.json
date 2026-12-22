@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-1",
+ "hash": "a02eecaccd03",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7725,
+ "text": "बहुत पहले राजा और धनी परिवार गुठी नामक सामुदायिक न्यासों को ज़मीन दान करते थे। ज़मीन का दान पुण्य का काम माना जाता था, और गुठी की ज़मीन लेना बड़ा अपराध समझा जाता था।",
+ "seconds": 16.87,
+ "charsPerSec": 9.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

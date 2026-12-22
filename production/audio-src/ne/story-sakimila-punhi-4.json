@@ -1,0 +1,18 @@
+{
+ "id": "story-sakimila-punhi-4",
+ "hash": "27583274e5ed",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7870,
+ "text": "साँझ भजन समूहहरू दाफा भजन गाउँछन्, त्यसपछि चित्रका अन्नहरू भक्तजनलाई प्रसादका रूपमा बाँडिन्छन्।",
+ "seconds": 7.44,
+ "charsPerSec": 12.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

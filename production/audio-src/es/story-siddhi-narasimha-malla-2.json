@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-2",
+ "hash": "04d6455f6a6e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7724,
+ "text": "Ferviente seguidor de Krishna, construyó un templo de piedra de estilo shikhara en la plaza Durbar de Patan en la década de 1630. Hoy se conoce como Krishna Mandir.",
+ "seconds": 11.22,
+ "charsPerSec": 14.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

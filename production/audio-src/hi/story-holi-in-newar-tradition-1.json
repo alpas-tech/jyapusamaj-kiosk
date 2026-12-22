@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-1",
+ "hash": "dcaa7bde0b4a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7198,
+ "text": "काठमांडू के असन के ढालासिक्वो मानंधरों पर चीर बनाने का दायित्व है, जो वह खंभा है जो होली की शुरुआत करता है। वे कहते हैं कि यह दायित्व मल्ल राजाओं के समय से चला आ रहा है।",
+ "seconds": 14.395,
+ "charsPerSec": 11.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

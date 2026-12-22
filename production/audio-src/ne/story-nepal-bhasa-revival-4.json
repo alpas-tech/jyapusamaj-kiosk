@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-4",
+ "hash": "8fd9aab58a44",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7048,
+ "text": "सन् उन्नाइस सय पैँसट्ठीमा रेडियो नेपालबाट यो भाषा हटाइयो, र मानिसहरू सडकमा उत्रिएर विरोध गरे। अभियन्ताहरूले पत्रिका र गीत प्रकाशन गर्न छोडेनन्।",
+ "seconds": 12.4,
+ "charsPerSec": 11.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

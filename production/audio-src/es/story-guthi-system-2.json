@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "87bd24b92097",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7715,
+ "text": "El arroz y la renta de las tierras del guthi pagaban las reparaciones de los templos, los caños de agua, las casas de descanso, los banquetes y las fiestas. Cada guthi estaba dirigido por su miembro de más edad, llamado thakali.",
+ "seconds": 13.845,
+ "charsPerSec": 16.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

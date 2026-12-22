@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "9f5122e02ea4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7840,
+ "text": "भनिन्छ, केही नागहरू अझै पनि टौदह र नागपोखरीजस्ता पवित्र पोखरीमा बस्छन्। नागपञ्चमीमा भक्तजन ती ठाउँमा दर्शन गर्न जान्छन्।",
+ "seconds": 11.36,
+ "charsPerSec": 10.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

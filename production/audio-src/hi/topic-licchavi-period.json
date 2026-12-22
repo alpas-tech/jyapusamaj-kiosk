@@ -1,0 +1,20 @@
+{
+ "id": "topic-licchavi-period",
+ "hash": "6d294be1b0a4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7854,
+ "text": "लिच्छवि काल। लिच्छवि राजवंश ने काठमांडू घाटी पर लगभग 400 से 879 ईस्वी तक शासन किया और पहला सुप्रलेखित नेपाली राज्य रचा। राजा मानदेव के 464 ईस्वी के अभिलेख से शुरू होने वाले इनके संस्कृत अभिलेख घाटी के सबसे पुराने लिखित अभिलेख हैं।",
+ "seconds": 25.99,
+ "charsPerSec": 8.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

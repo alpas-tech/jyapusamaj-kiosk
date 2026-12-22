@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-4",
+ "hash": "19f962b66359",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7722,
+ "text": "अइला और चावल की बियर अंति नामक टोंटीदार बर्तन से मिट्टी के छोटे कटोरों में दावत के वयस्कों के लिए डाली जाती है।",
+ "seconds": 9.1,
+ "charsPerSec": 12.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

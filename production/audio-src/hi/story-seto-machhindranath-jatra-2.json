@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-2",
+ "hash": "14f2808f3dd0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7480,
+ "text": "हर वसंत मूर्ति को जन बहा से दरबार मार्ग लाया जाता है और धूमधाम तथा बंदूकों की सलामी के साथ ऊँचे रथ में रखा जाता है।",
+ "seconds": 10.1,
+ "charsPerSec": 11.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

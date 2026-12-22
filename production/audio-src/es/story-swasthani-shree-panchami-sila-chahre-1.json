@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-1",
+ "hash": "6911cb6a70eb",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7313,
+ "text": "Sila es el cuarto mes del calendario del Nepal Sambat, y cae hacia febrero. En él se celebran tres observancias importantes.",
+ "seconds": 8.195,
+ "charsPerSec": 15.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

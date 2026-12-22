@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-4",
+ "hash": "c3667055b23b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7037,
+ "text": "अंतिम कुम्हा की शुरुआत 1990 में हुई। जब कोई नया बालक आगे नहीं आया, तो 1990 के दशक के अंत में नृत्य रुक गया। आज उसकी पोशाक असन के एक संग्रहालय में देखी जा सकती है।",
+ "seconds": 19.54,
+ "charsPerSec": 8.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

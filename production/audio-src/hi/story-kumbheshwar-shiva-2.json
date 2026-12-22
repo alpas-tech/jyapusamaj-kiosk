@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-2",
+ "hash": "6c4e0f8c8f1b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7785,
+ "text": "लोग मानते हैं कि मंदिर के कुंड को गोसाईंकुंड, पहाड़ों में दूर स्थित एक पवित्र झील, से जल मिलता है। इसलिए यहाँ स्नान करना उस लंबी तीर्थयात्रा करने जैसा है।",
+ "seconds": 12.92,
+ "charsPerSec": 11.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

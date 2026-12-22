@@ -1,0 +1,18 @@
+{
+ "id": "story-sithi-nakha-4",
+ "hash": "084e7e55d0f5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7955,
+ "text": "भोजपछि शान्त मौसम सुरु हुन्छ। झन्डै सात हप्तासम्म, गठामुगसम्म, बाजाहरू थन्क्याइन्छ।",
+ "seconds": 7.68,
+ "charsPerSec": 10.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

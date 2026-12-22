@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-3",
+ "hash": "2a5f7b9d580f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7442,
+ "text": "हारीती ने प्रण किया कि वह बच्चों की रक्षा करेगी। आज स्वयंभू के महान स्तूप के पास उसकी अजिमा, यानी दादी-देवी, के रूप में पूजा होती है।",
+ "seconds": 11.345,
+ "charsPerSec": 11.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

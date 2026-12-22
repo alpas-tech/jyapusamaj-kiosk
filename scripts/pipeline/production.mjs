@@ -93,7 +93,9 @@ async function master(src, out, seconds = 99) {
     let chain = CHAIN, m = await measure(src, chain, tp);
     const headroom = tp - TARGET.I - 0.5;
     if (+m.input_tp - +m.input_i > headroom) {
-      chain = `${CHAIN},alimiter=limit=${Math.pow(10, (+m.input_i + headroom) / 20).toFixed(5)}:attack=2:release=40:level=0`;
+      // ffmpeg's limiter ceiling cannot go below 0.0625 (−24 dBFS): a very quiet take is raised first, then limited at the same relative point.
+      const lim = Math.pow(10, (+m.input_i + headroom) / 20), pre = lim < 0.07 ? 20 * Math.log10(0.07 / lim) : 0;
+      chain = `${CHAIN},${pre ? `volume=${pre.toFixed(2)}dB,` : ''}alimiter=limit=${(lim * Math.pow(10, pre / 20)).toFixed(5)}:attack=2:release=40:level=0`;
       m = await measure(src, chain, tp);
     }
     // loudnorm always runs dynamic on inputs < 3 s, so short clips get a static measured gain into the limiter.

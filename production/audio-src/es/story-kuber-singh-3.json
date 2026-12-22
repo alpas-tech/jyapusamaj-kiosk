@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-3",
+ "hash": "759e633af8b0",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7372,
+ "text": "Su fama se extendió. Viajó a Nubri, en el alto Himalaya, para hacer gigantescas ruedas de oración, y envió imágenes al Tíbet y a Bután.",
+ "seconds": 9.095,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

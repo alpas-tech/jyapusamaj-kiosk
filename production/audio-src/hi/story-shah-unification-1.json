@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-1",
+ "hash": "f4bdf7ee85be",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7431,
+ "text": "पहाड़ी राज्य गोरखा के राजा पृथ्वी नारायण शाह ने कई वर्ष काठमांडू घाटी के समृद्ध नगरों को जीतने की कोशिश में बिताए।",
+ "seconds": 11.225,
+ "charsPerSec": 10.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

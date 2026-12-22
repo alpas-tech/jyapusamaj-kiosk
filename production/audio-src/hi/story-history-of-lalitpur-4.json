@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-4",
+ "hash": "87624424ea93",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7533,
+ "text": "अठारहवीं सदी में प्रधान कहलाने वाले शक्तिशाली सामंती परिवार सिंहासन को नियंत्रित करते और अक्सर राजाओं को बदलते रहे, जिससे राज्य कमज़ोर हुआ।",
+ "seconds": 13.7,
+ "charsPerSec": 10.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

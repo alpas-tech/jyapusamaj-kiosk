@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-3",
+ "hash": "680d00e9e813",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7193,
+ "text": "El segundo día, los palanquines de las diosas madres se reúnen en Tundikhel a altas horas de la noche, y sus seguidores se intercambian antorchas encendidas.",
+ "seconds": 9.45,
+ "charsPerSec": 16.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

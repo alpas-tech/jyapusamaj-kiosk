@@ -1,0 +1,18 @@
+{
+ "id": "story-sikali-jatra-5",
+ "hash": "c640dab28d1c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7099,
+ "text": "पर्व सामूहिक भोजसँगै सकिन्छ, र गाउँले शताब्दियौंदेखि मनाउँदै आएको भनेको परम्परालाई जीवित राख्छ।",
+ "seconds": 8.16,
+ "charsPerSec": 11.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

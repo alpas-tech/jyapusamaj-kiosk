@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-1",
+ "hash": "417973ac9d74",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7779,
+ "text": "लोग कहते हैं कि बहुत पहले लाखे घाटी के आसपास के जंगलों में रहने वाले दैत्य थे। समय के साथ वे नगरवासियों के शत्रु के बजाय उनके रक्षक बन गए।",
+ "seconds": 14.77,
+ "charsPerSec": 9.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

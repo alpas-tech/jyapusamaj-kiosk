@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-2",
+ "hash": "232ad9c6f11b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7882,
+ "text": "अपने पिता की कार्यशाला में उन्होंने उभरी धातु की कारीगरी सीखी: ताँबे और चाँदी की चादरों को आगे और पीछे से तब तक पीटना, जब तक देवता और बुद्ध धातु से उभर न आएँ।",
+ "seconds": 14.95,
+ "charsPerSec": 10.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "b7ad9dac16c5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7676,
+ "text": "साउन शुक्ल पञ्चमीका दिन हरेक घरमूलीले मूल ढोकामाथि त्यो चित्र टाँस्छन्, र नाग देवताहरूलाई दूध र दुबो चढाउँछन्।",
+ "seconds": 10.24,
+ "charsPerSec": 10.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

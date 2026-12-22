@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-4",
+ "hash": "41c5fdefc99e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7357,
+ "text": "कुबेर ने कहा कि जो कोई थिंला की पूर्णिमा पर देवताओं के आकार की योमरी बनाएगा, उसे इसी तरह आशीर्वाद मिलेगा। इसलिए परिवार आज भी हर दिसंबर में इन्हें बनाने के लिए इकट्ठा होते हैं।",
+ "seconds": 14.945,
+ "charsPerSec": 11.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

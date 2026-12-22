@@ -1,0 +1,20 @@
+{
+ "id": "topic-ganesh-worship",
+ "hash": "d6838af860aa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7640,
+ "text": "नेवारों में गणेश पूजा। गणेश, हाथी के सिर वाले विघ्नहर्ता, हर नेवार अनुष्ठान में हिंदू और बौद्ध दोनों द्वारा सबसे पहले पूजे जाते हैं। हर नेवार मोहल्ले का अपना गणेश देवालय है, और चार महान विनायक मंदिर घाटी की रक्षा करते हैं।",
+ "seconds": 21.14,
+ "charsPerSec": 10.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-4",
+ "hash": "ba24623a874d",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7121,
+ "text": "Desde finales de junio hasta principios de octubre, el arroz crece en arrozales inundados. El agua también mantiene a raya a los insectos, lo que ayudará a las verduras que vienen después.",
+ "seconds": 11.795,
+ "charsPerSec": 15.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

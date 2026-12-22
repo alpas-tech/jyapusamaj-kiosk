@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-3",
+ "hash": "e2d2ed06ec7c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7344,
+ "text": "तैयार कपड़ा छिपा रँगरेज़ों के पास जाता था, जिन्हें अब रंजितकार कहा जाता है। ललितपुर में किसान घर पर उबली कायफल की छाल से सूत को काला भी रँगते थे।",
+ "seconds": 14.62,
+ "charsPerSec": 9.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

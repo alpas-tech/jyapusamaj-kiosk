@@ -1,0 +1,20 @@
+{
+ "id": "topic-nasa-dyah",
+ "hash": "3f0fd45e6786",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7770,
+ "text": "Nasa Dyah (dios de la música y la danza). Nasa Dyah es el dios newar de la música, la danza y las artes escénicas. Casi todos los barrios newar tienen su santuario, que por lo general no es una estatua sino una, tres o cinco aberturas triangulares en un muro, y los músicos le rinden culto antes de aprender o de actuar.",
+ "seconds": 20.34,
+ "charsPerSec": 15.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

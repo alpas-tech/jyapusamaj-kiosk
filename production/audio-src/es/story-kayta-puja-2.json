@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-2",
+ "hash": "445adc7886c2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7316,
+ "text": "Sus tíos maternos le rapan la cabeza y le dejan un pequeño mechón, mientras sus tías recogen el pelo. Luego se pone un sencillo taparrabos llamado kayta.",
+ "seconds": 9.845,
+ "charsPerSec": 15.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

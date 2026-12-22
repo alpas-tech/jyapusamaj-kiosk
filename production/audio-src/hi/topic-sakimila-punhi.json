@@ -1,0 +1,20 @@
+{
+ "id": "topic-sakimila-punhi",
+ "hash": "0b1f02a295ce",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7119,
+ "text": "साकिमिला पुन्हि (साकिमना पुन्हि)। साकिमिला पुन्हि कछला की पूर्णिमा (कार्तिक पूर्णिमा) का नेवार नाम है। परिवार उबली अरबी, शकरकंद और भुने अनाज खाते हैं, और समुदाय मंदिरों के सामने अनाज से देवताओं और मंदिरों के चित्र, हलीमली, बनाते हैं।",
+ "seconds": 22.59,
+ "charsPerSec": 10.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

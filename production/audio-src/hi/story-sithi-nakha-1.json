@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-1",
+ "hash": "bc9228099733",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7388,
+ "text": "ज्येष्ठ के शुक्ल पक्ष की छठी तिथि को, मानसून से ठीक पहले, नेवार मोहल्ले सिथि नखः के लिए सुबह जल्दी जाग जाते हैं।",
+ "seconds": 9.25,
+ "charsPerSec": 12.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

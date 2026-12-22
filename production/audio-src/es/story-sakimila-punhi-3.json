@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-3",
+ "hash": "2c638d1b42c5",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7200,
+ "text": "En la tarde anterior, grupos disponen maíz tostado, soja, trigo y guisantes formando imágenes de dioses y templos ante los santuarios.",
+ "seconds": 8.6,
+ "charsPerSec": 15.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

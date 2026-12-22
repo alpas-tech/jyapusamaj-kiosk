@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-1",
+ "hash": "30fd1fa09553",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7384,
+ "text": "बोडे की लोककथा कहती है कि देवी निल बाराही एक किसान को तिगिनी के जंगल में ले गईं और उसे देवताओं का नृत्य सिखाया।",
+ "seconds": 10.8,
+ "charsPerSec": 10.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

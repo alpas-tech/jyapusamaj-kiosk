@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-3",
+ "hash": "c267480c1c82",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7034,
+ "text": "En 1940, el régimen encarceló a escritores como Chittadhar Hridaya, que compuso en prisión un gran poema sobre la vida de Buda. En 1944, ocho monjes budistas fueron expulsados por escribir en la lengua.",
+ "seconds": 15.72,
+ "charsPerSec": 12.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

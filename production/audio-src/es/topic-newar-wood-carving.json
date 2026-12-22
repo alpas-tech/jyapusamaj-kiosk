@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-wood-carving",
+ "hash": "176e7f5836c8",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7873,
+ "text": "La talla de madera newar. Los tallistas newar han llenado el valle de Katmandú de puntales de tejado tallados, toranas sobre las puertas, ventanas y pilares. El torana de madera más antiguo que se conoce está datado por radiocarbono entre 900 y 1030 d. C. Las familias shilpakar («carpinteros») de Bhaktapur y Patan y los talleres de Bungamati mantienen vivo el oficio.",
+ "seconds": 25.055,
+ "charsPerSec": 14.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

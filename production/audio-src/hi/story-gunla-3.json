@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-3",
+ "hash": "c07ba0e37efa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7772,
+ "text": "श्रद्धालु काली मिट्टी को साँचों में दबाकर छोटे स्तूप बनाते हैं, और मठ अपने आँगनों में बुद्ध की बड़ी मूर्तियाँ और चित्र प्रदर्शित करते हैं।",
+ "seconds": 10.275,
+ "charsPerSec": 13.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-pahan-charhe-2",
+ "hash": "7c8b50327f2d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7893,
+ "text": "काठमाडौंको न्यतमा अजिमा देवीका मुकुन्डोधारी नाचहरू रातभरि नाचिन्छन्।",
+ "seconds": 5.12,
+ "charsPerSec": 13.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

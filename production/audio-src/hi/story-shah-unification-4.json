@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-4",
+ "hash": "a462da7be386",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7539,
+ "text": "मल्ल राजा भक्तपुर में एकत्र हुए, पर वह 1769 में गिर गया। मल्ल युग समाप्त हो गया, और काठमांडू एक नए, एकीकृत नेपाल की राजधानी बन गया।",
+ "seconds": 15.37,
+ "charsPerSec": 8.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

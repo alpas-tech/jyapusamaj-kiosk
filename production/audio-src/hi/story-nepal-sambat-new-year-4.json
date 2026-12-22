@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-4",
+ "hash": "9a1abbd66d3f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7057,
+ "text": "दिन में नेवा समुदाय सड़कों को पारंपरिक पोशाक, ढोल और नृत्यों वाली भिंतुना रैलियों से भर देते हैं, और नव वर्ष का उत्सव मनाते हैं।",
+ "seconds": 10.125,
+ "charsPerSec": 12.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

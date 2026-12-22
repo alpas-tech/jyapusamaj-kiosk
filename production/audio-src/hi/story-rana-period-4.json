@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-4",
+ "hash": "865a38eea89f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7524,
+ "text": "1940 में सरकार ने कई लेखकों को जेल में डाल दिया। कवि चित्तधर हृदय, जिन्हें नेपाल भाषा में कविता लिखने के कारण कैद किया गया, ने जेल में रहते हुए बुद्ध के जीवन पर एक लंबा महाकाव्य रचा।",
+ "seconds": 18.97,
+ "charsPerSec": 9.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

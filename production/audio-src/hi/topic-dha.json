@@ -1,0 +1,20 @@
+{
+ "id": "topic-dha",
+ "hash": "4e9826a2b0c1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7132,
+ "text": "धा ढोल। धा दो मुँह वाला ढोल है, जो धिमे से थोड़ा छोटा होता है और कंधे पर कमरबंद से लटकाया जाता है। यह गुँला बाजन का मुख्य ढोल है, जो पवित्र गुँला महीने का बौद्ध जुलूस संगीत है।",
+ "seconds": 17.94,
+ "charsPerSec": 9.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

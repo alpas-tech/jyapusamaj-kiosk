@@ -1,0 +1,20 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "c23463980024",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7857,
+ "text": "Swan puka. El swan puka es un plato de banquete newar de pulmones rellenos de una masa especiada, hervidos, cortados en lonchas y fritos. Tradicionalmente se sirve en cenas especiales, después del plato principal y antes del postre.",
+ "seconds": 15.14,
+ "charsPerSec": 15.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

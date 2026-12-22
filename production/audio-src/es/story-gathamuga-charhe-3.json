@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-3",
+ "hash": "53c2894b0b81",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7018,
+ "text": "Al anochecer, un hombre pintado como el demonio va pidiendo comida, seguido de portadores de antorchas, y da tres vueltas a la figura.",
+ "seconds": 8.075,
+ "charsPerSec": 16.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

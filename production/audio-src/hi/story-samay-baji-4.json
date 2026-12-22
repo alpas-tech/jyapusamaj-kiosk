@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-4",
+ "hash": "63888b0743f9",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7502,
+ "text": "येँया, यानी काठमांडू के इंद्र जात्रा उत्सव, के दौरान मोहल्ले समय बजी के बड़े-बड़े ढेर बनाते हैं, जिन्हें समय द्वोः कहते हैं, और उन्हें देवताओं को चढ़ाते हैं।",
+ "seconds": 11.125,
+ "charsPerSec": 14.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

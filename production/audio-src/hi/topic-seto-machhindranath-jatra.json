@@ -1,0 +1,20 @@
+{
+ "id": "topic-seto-machhindranath-jatra",
+ "hash": "cd11ddcd4cd1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7226,
+ "text": "सेतो मछिंद्रनाथ जात्रा (जन बहा द्यः जात्रा)। काठमांडू का तीन दिन का रथ उत्सव, जन बहा द्यः (सेतो मछिंद्रनाथ, श्वेत करुणामय) का, जो चौला के शुक्ल पक्ष की 8वीं से 10वीं तिथि तक मनाया जाता है और पाटन की बुंगद्यः जात्रा का काठमांडू में समकक्ष है।",
+ "seconds": 22.02,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

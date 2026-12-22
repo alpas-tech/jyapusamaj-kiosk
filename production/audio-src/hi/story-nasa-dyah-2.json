@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-2",
+ "hash": "d17a2221ddaa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7472,
+ "text": "कभी तीन छेद होते हैं: एक देवता के लिए और दो उनके संगीतकारों के लिए। कभी पाँच।",
+ "seconds": 7.895,
+ "charsPerSec": 9.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

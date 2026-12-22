@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "3aa76b3b19d7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7829,
+ "text": "कहा जाता है कि कुछ नाग तौदह और नाग पोखरी जैसे पवित्र तालाबों में आज भी रहते हैं, जहाँ श्रद्धालु नाग पंचमी पर जाते हैं।",
+ "seconds": 9.45,
+ "charsPerSec": 12.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

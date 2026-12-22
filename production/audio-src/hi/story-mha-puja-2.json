@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "4fc14d49d156",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7273,
+ "text": "हर मंडल सफ़ेद चूर्ण से बना आठ पंखुड़ियों वाला कमल है, जिसके केंद्र में तेल का घेरा और चारों ओर चावल और दाल के छल्ले होते हैं। मृत्यु के दूतों के लिए दो अतिरिक्त मंडल बनाए जाते हैं।",
+ "seconds": 14.87,
+ "charsPerSec": 12.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

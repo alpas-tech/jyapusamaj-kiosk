@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-3",
+ "hash": "f2bc6f307899",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7621,
+ "text": "नौवें दिन लोग उन औज़ारों का सम्मान करते हैं जो उनका पेट भरते हैं: तराज़ू, करघे, मशीनें और वाहन। काठमांडू दरबार स्क्वायर का तलेजू मंदिर केवल उसी दिन जनता के लिए खुलता है; पाटन के मंदिर के बारे में स्रोत एकमत नहीं हैं।",
+ "seconds": 17.62,
+ "charsPerSec": 12.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

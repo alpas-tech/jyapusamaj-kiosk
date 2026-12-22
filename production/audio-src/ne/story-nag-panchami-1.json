@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-1",
+ "hash": "d87ad94e4873",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7368,
+ "text": "किंवदन्तीअनुसार, काठमाडौं उपत्यका कुनै बेला नागहरूले भरिएको ताल थियो। मञ्जुश्रीले चोभारको डाँडो काटेपछि पानी बगेर गयो।",
+ "seconds": 10.4,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

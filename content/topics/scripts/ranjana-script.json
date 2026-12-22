@@ -20,8 +20,8 @@
     }
   ],
   "summary": "Ranjana is an ornate Nepalese script, in use since about 1100 CE, for Buddhist scriptures, mantras and inscriptions in Nepal Bhasa and Sanskrit. Known in Tibet as Lantsa, it is now being revived on signs and letterheads in Kathmandu, Lalitpur and Bhaktapur.",
-  "description": "Ranjana is an abugida, a script in which each consonant carries a built-in vowel, belonging to the family of Nepalese scripts descended from Brahmi. It developed around 1100 CE and was used to write Sanskrit and Nepal Bhasa, especially in Buddhist manuscripts. An early dated example is a Prajnaparamita sutra copied in gold ink in Nepal Sambat 345 (1215 CE). Ranjana spread to Tibet, where it is called Lantsa and was used for Sanskrit texts, consecration inscriptions and decoration on temples and prayer wheels; the mantra \"Om mani padme hum\" is often written in it. A special monogram form, Kutakshar, stacks letters vertically. Ranjana fell out of common use in the mid-20th century after Rana-era restrictions on Nepal Bhasa, but it has returned: municipalities including Kathmandu, Lalitpur and Bhaktapur use it on signboards and letterheads, newspapers use it in mastheads, and it appears on stupas, monasteries, prayer wheels and wedding invitations. Unicode proposals for Ranjana have been made since 2009, while digital fonts such as Nithya Ranjana have been designed by revival groups.",
-  "history": "Developed c. 1100 CE; dated gold-ink manuscript of 1215 CE; carried into Tibet as Lantsa; declined in the mid-20th century; revived from the late 20th century onward through classes, signage and digital fonts.",
+  "description": "Ranjana is an abugida, a script in which each consonant carries a built-in vowel, belonging to the family of Nepalese scripts descended from Brahmi. It developed around 1100 CE and was used to write Sanskrit and Nepal Bhasa, especially in Buddhist manuscripts. An early dated example is a Prajnaparamita sutra copied in gold ink in Nepal Sambat 345 (about 1225 CE). Ranjana spread to Tibet, where it is called Lantsa and was used for Sanskrit texts, consecration inscriptions and decoration on temples and prayer wheels; the mantra \"Om mani padme hum\" is often written in it. A special monogram form, Kutakshar, stacks letters vertically. Ranjana fell out of common use in the mid-20th century after Rana-era restrictions on Nepal Bhasa, but it has returned: municipalities including Kathmandu, Lalitpur and Bhaktapur use it on signboards and letterheads, newspapers use it in mastheads, and it appears on stupas, monasteries, prayer wheels and wedding invitations. Unicode proposals for Ranjana have been made since 2009, while digital fonts such as Nithya Ranjana have been designed by revival groups.",
+  "history": "Developed c. 1100 CE; dated gold-ink manuscript of about 1225 CE; carried into Tibet as Lantsa; declined in the mid-20th century; revived from the late 20th century onward through classes, signage and digital fonts.",
   "culturalSignificance": "Ranjana is a visible marker of Newar identity and Newar Buddhist heritage, and is admired for its calligraphic beauty.",
   "religiousSignificance": "Used for Buddhist sutras, mantras and dharanis, and for consecration inscriptions on stupas and images in Nepal and Tibet.",
   "socialSignificance": null,
@@ -68,8 +68,8 @@
       ]
     },
     {
-      "date": "1215 CE (NS 345)",
-      "sortYear": 1215,
+      "date": "c. 1225 CE (NS 345)",
+      "sortYear": 1225,
       "label": "Gold-ink Prajnaparamita manuscript in Ranjana",
       "sources": [
         "src-lang-002"

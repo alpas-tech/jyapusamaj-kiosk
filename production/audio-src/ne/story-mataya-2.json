@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-2",
+ "hash": "39b2def46ff7",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7600,
+ "text": "स्वयंसेवकहरूले अघिल्ला रातहरूमै गल्लीगल्ली हिँडेर हरेक देवस्थलमा सिन्दूर र चामलले चिनो लगाइसकेका हुन्छन्। बिहान सबेरै सनई र नरसिङ्गा बजाउनेहरू अनि ढोलकीहरूले यात्रीलाई अगुवाइ गर्छन्।",
+ "seconds": 15.88,
+ "charsPerSec": 11.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

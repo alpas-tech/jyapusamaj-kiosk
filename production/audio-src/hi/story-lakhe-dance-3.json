@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-3",
+ "hash": "ee7296bda331",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7345,
+ "text": "त्योहार के समय लाखे के मुखौटे को फिर से रंगा जाता है, उसके याक के बालों की अयाल सँवारी जाती है और उसकी पूजा की जाती है। फिर गरजते धिमे ढोलों और झनझनाती झाँझों के बीच लाखे गलियों में उछलता-कूदता है।",
+ "seconds": 19.495,
+ "charsPerSec": 10.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

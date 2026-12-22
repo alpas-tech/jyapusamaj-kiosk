@@ -1,0 +1,20 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "ee2109bc2ee8",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7698,
+ "text": "Mohani (el Dashain newar). La celebración newar del Dashain, que tiene lugar en la quincena clara de Kaula, con siembra de cebada, banquetes familiares por orden de edad, veneración de las herramientas, bendiciones con brotes de cebada y un tika negro, y la danza enmascarada de las ocho diosas madres de Patan.",
+ "seconds": 18.345,
+ "charsPerSec": 16.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

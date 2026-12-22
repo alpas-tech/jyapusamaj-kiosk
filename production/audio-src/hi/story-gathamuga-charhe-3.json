@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-3",
+ "hash": "78e7ca1db674",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7958,
+ "text": "शाम ढलने पर दैत्य के रूप में रंगा एक आदमी भोजन माँगते हुए घूमता है, उसके पीछे मशालवाहक चलते हैं, और वह पुतले के तीन चक्कर लगाता है।",
+ "seconds": 10.775,
+ "charsPerSec": 12.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

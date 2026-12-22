@@ -1,0 +1,20 @@
+{
+ "id": "topic-gunla",
+ "hash": "ae0cf7cda45e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7793,
+ "text": "गुँला (पवित्र बौद्ध महीना)। नेवार बौद्धों का सबसे पवित्र महीना, जो नेपाल संवत का दसवाँ महीना है (लगभग अगस्त), और जो भक्ति संगीत, स्वयंभू की तीर्थयात्राओं, उपवास, बुद्ध-प्रदर्शनियों और पाटन में ब्वो-गि और मतया से भरा रहता है।",
+ "seconds": 20.545,
+ "charsPerSec": 10.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

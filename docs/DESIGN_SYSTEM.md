@@ -22,6 +22,11 @@ Corners are cut (`--notch`), as in carved timber, not rounded.
 | `Anatomy`, `Steps` | `ui/Anatomy.tsx` | Numbered parts appear on a drawing only when their position is known |
 | `Sill` | `App.tsx` | Home, back, search, language, volume, accessibility, finish: same place on every screen |
 
+## Languages
+- `LanguageSheet` (`ui/Languages.tsx`): native names in their own script, grouped by region, 8 large cards a page, search with the on-screen `Keyboard` (`ui/Keyboard.tsx`, layouts per script including kana and Hangul composition). Never a row of small flag buttons.
+- Right-to-left (Arabic): use logical properties only (`inset-inline-*`, `margin-inline-*`, `padding-inline-*`). Direction icons carry `icon-dir` and flip; maps, seek bars, the wheel and pagers stay left-to-right.
+- Text in pictures: none. Graphics take their words from the language pack.
+
 ## States
 - **Large text** (115 %, 130 %): fewer items per page, never smaller type.
 - **High contrast**: black, white and pale gold; photographs behind text are darkened.

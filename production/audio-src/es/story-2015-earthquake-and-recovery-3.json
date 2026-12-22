@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-3",
+ "hash": "1921011750f1",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7322,
+ "text": "Tallistas, metalistas y albañiles repararon miles de piezas. En el templo de Harishankar se volvió a usar cerca del noventa por ciento del material original recuperado.",
+ "seconds": 11.045,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

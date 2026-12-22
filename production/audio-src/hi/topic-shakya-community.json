@@ -1,0 +1,20 @@
+{
+ "id": "topic-shakya-community",
+ "hash": "9c430b43886c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7019,
+ "text": "शाक्य समुदाय। शाक्य बौद्ध नेवार हैं, जो जन्म से पाटन और अन्य नगरों के मठों (बहा) से जुड़े होते हैं। बचपन में भिक्षु के रूप में दीक्षित होने के बाद वे विवाहित गृहस्थ के रूप में रहते हैं और परंपरा से सुनार और शिल्पकार माने जाते हैं।",
+ "seconds": 21.565,
+ "charsPerSec": 10.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

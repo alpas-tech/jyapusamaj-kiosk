@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-5",
+ "hash": "d6c7a148add4",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7376,
+ "text": "Araniko murió en China en 1306. Nepal lo recuerda con sellos y con la carretera Araniko, y se le honra como uno de los iconos nacionales del país.",
+ "seconds": 10.595,
+ "charsPerSec": 13.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

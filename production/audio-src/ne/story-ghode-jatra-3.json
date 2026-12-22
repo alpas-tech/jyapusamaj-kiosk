@@ -1,0 +1,18 @@
+{
+ "id": "story-ghode-jatra-3",
+ "hash": "015279ab4159",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7237,
+ "text": "आज नेपाली सेनाले टुँडिखेलमा राष्ट्रप्रमुखको उपस्थितिमा घोडाको प्रदर्शन गर्छ, र नेवार परिवारहरू घरमा भोज खान्छन्। ललितपुरमा भने बालकुमारीमा एउटा मात्र घोडा दौडाइन्छ।",
+ "seconds": 14.04,
+ "charsPerSec": 11.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

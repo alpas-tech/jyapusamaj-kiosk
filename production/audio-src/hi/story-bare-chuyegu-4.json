@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-4",
+ "hash": "9a188b07157f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7258,
+ "text": "लगभग चार दिन वह भिक्षु की तरह रहता है, भिक्षा जुटाता है और व्रतों का पालन करता है, हालाँकि वह रात को घर पर ही सोता है।",
+ "seconds": 9.7,
+ "charsPerSec": 12.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

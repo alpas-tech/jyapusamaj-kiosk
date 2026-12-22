@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "80db558266d9",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7472,
+ "text": "El día de la boda, la novia da nueces de betel a sus familiares. Su tío materno o su hermano la lleva al coche y le da tres vueltas.",
+ "seconds": 8.22,
+ "charsPerSec": 16.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

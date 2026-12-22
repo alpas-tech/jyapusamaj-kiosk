@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-4",
+ "hash": "22a66a585020",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7401,
+ "text": "अंतिम सुबह वह भोर से पहले स्नान करती है और दुल्हन की तरह सजती है। वह सूर्य को पहले पानी में प्रतिबिंब के रूप में देखती है, फिर ऊपर नज़र उठाकर देखती है, और परिवार उत्सव मनाता है।",
+ "seconds": 15.07,
+ "charsPerSec": 11.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

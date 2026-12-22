@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-2",
+ "hash": "3480e90929c0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7314,
+ "text": "अप्रैल में नेपाली नववर्ष के आसपास भक्तपुर में भैरवनाथ को लेकर पैगोडा शैली का रथ निकाला जाता है।",
+ "seconds": 8.375,
+ "charsPerSec": 11.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

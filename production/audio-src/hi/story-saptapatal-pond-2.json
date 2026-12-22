@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-2",
+ "hash": "d69e9ecc353d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7372,
+ "text": "सड़कों ने नहर काट दी और तालाब सूख गया। बरसों में उसकी ज़मीन पर इमारतें खड़ी हो गईं, और वह घास और कूड़े का एक टुकड़ा भर रह गया।",
+ "seconds": 13.02,
+ "charsPerSec": 9.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

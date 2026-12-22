@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-2",
+ "hash": "2b10dfd1dd92",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7257,
+ "text": "एक पुरोहित मंत्र पढ़ते हुए बालक की चोटी काटता है, उस पर शंख से जल छिड़कता है और उसे नया मठ-नाम देता है।",
+ "seconds": 8.5,
+ "charsPerSec": 12.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

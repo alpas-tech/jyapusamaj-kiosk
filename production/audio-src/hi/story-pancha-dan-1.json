@@ -1,0 +1,20 @@
+{
+ "id": "story-pancha-dan-1",
+ "hash": "025ade36e85d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7736,
+ "text": "बौद्ध कथाएँ दीपंकर को अर्पित उपहारों की बात करती हैं, जो शाक्यमुनि से पहले के चौबीस बुद्धों में पहले थे। पंचदान उसी दान की याद दिलाता है।",
+ "seconds": 12.02,
+ "charsPerSec": 11.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

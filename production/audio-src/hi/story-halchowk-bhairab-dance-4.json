@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-4",
+ "hash": "d5cd4e450fe5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7372,
+ "text": "हर इंद्र जात्रा में हल्चोक के पुतुवार पुरुष स्नान करते हैं, उपवास रखते हैं और मुखौटे पहनते हैं, फिर किलगल तक पैदल जाकर नृत्य करते हैं और काठमांडू में कुमारी के रथ की अगुवाई करते हैं।",
+ "seconds": 15.6,
+ "charsPerSec": 11.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

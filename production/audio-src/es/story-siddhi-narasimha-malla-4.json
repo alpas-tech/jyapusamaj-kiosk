@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-4",
+ "hash": "b832c91ab93e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7971,
+ "text": "En 1657 entregó el poder a su hijo Shrinivasa y se marchó a vivir una vida religiosa junto al río Ganges. Murió en Varanasi en 1661.",
+ "seconds": 11.72,
+ "charsPerSec": 11.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-buffalo-dishes",
+ "hash": "50c7828bc91e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7459,
+ "text": "Platos newar de búfalo: aprovechar todo el animal. Los cocineros newar han aprovechado desde siempre casi todas las partes del búfalo de agua: carne, piel, sesos, lengua, pulmones, hígado, intestinos, sangre y médula ósea. Platos de despojos como el bhuttan (intestinos fritos) y el senla (hígado) acompañan al choila, al kachila y al takha en los banquetes y en las casas de comidas newar.",
+ "seconds": 24.09,
+ "charsPerSec": 16.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

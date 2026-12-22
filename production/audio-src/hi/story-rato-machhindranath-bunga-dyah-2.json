@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-2",
+ "hash": "064986373aa8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7037,
+ "text": "विद्वान मानते हैं कि वे घाटी के किसानों के एक प्राचीन वर्षा देवता के रूप में शुरू हुए थे। धान को मानसून चाहिए, इसलिए उनका आशीर्वाद बहुत महत्वपूर्ण है।",
+ "seconds": 13.12,
+ "charsPerSec": 11.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

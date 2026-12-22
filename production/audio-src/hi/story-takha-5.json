@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-5",
+ "hash": "939ffa1dca09",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7865,
+ "text": "शोरबे कटोरों में डालकर रात भर रखे जाते हैं। सुबह तक वे जेली की तरह जम जाते हैं और गुठी के सदस्यों में बाँटे जाते हैं।",
+ "seconds": 10.495,
+ "charsPerSec": 11.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

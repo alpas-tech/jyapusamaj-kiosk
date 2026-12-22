@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-4",
+ "hash": "e2bd47957d6c",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7277,
+ "text": "Kubera dijo que quien hiciera yomari con forma de dioses en la luna llena de Thinla sería bendecido de la misma manera. Por eso las familias aún se reúnen para hacerlos cada diciembre.",
+ "seconds": 11.37,
+ "charsPerSec": 16.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-4",
+ "hash": "acc4580eb1ef",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7279,
+ "text": "Desde entonces, al final de la fiesta del carro, el chaleco se alza por los cuatro lados del carro. El jefe del Estado lo observa, y el chaleco espera a que su verdadero dueño se presente.",
+ "seconds": 11.595,
+ "charsPerSec": 16.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

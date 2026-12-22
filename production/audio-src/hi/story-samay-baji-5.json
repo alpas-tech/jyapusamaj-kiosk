@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "a4e3c5751755",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7019,
+ "text": "चढ़ाने के बाद भोजन जुलूसों के पीछे चल रही भीड़ में बाँटा जाता है, और भरी हुई अच्छी थाली मज़बूत समुदाय की निशानी मानी जाती है।",
+ "seconds": 10.275,
+ "charsPerSec": 12.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-2",
+ "hash": "9fba69683688",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7255,
+ "text": "Dieron a la harina de arroz forma de dumpling, lo rellenaron de melaza dulce y sésamo y lo cocieron al vapor. Lo compartieron con sus vecinos, a quienes les encantó.",
+ "seconds": 10.22,
+ "charsPerSec": 16.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

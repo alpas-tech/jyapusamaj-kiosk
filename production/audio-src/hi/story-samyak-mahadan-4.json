@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-4",
+ "hash": "53d41b4c410c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7039,
+ "text": "श्रद्धालु चावल, मिठाई और धन दान करते हैं। यह उत्सव 1805 तक हर साल होता था, और आज पाटन में हर पाँच साल में होता है।",
+ "seconds": 11.27,
+ "charsPerSec": 10.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

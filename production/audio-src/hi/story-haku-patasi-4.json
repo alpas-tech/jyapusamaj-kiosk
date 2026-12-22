@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-4",
+ "hash": "00af6f8f056c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7397,
+ "text": "अपने खाली समय में ज्यापू पुरुष और स्त्रियाँ हाथ के करघों पर काला कपड़ा बुनते थे, उसमें लाल किनारी जोड़ते थे, अक्सर नारंगी पट्टी के साथ।",
+ "seconds": 10.075,
+ "charsPerSec": 13.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

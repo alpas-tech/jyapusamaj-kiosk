@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-4",
+ "hash": "6894b465c9c5",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7269,
+ "text": "Kublai Khan encargó una gran estupa blanca para su capital, la actual Pekín. Araniko ayudó a diseñarla, y se consagró en 1279. Con unos cincuenta y un metros de altura, aún se alza en el templo de Miaoying.",
+ "seconds": 15.09,
+ "charsPerSec": 13.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

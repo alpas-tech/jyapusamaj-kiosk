@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-3",
+ "hash": "850f02a35510",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7619,
+ "text": "बीसवीं सदी की शुरुआत में नेपाल भाषा के दस्तावेज़ अदालत में स्वीकार किए जाने बंद हो गए। जब नेवार लेखकों ने अपनी भाषा में पुस्तकें और पत्रिकाएँ छापनी शुरू कीं, तो शासकों को संदेह होने लगा।",
+ "seconds": 17.92,
+ "charsPerSec": 10.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

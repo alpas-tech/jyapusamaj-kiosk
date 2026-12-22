@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-2",
+ "hash": "ed9b1384d81e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7246,
+ "text": "Las carreteras cortaron el canal y el estanque se secó. Con los años se levantaron edificios sobre su terreno, y quedó reducido a un trozo de hierba y basura.",
+ "seconds": 10.145,
+ "charsPerSec": 15.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

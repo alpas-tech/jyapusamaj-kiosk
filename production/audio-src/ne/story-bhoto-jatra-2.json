@@ -1,0 +1,18 @@
+{
+ "id": "story-bhoto-jatra-2",
+ "hash": "7e04f0fb8777",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7529,
+ "text": "धन्यवादस्वरूप नागराजाले किसानलाई रत्नैरत्नले जडिएको कालो भोटो दिए। तर एक दिन त्यो भोटो हरायो।",
+ "seconds": 9.36,
+ "charsPerSec": 9.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

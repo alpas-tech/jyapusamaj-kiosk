@@ -1,0 +1,18 @@
+{
+ "id": "story-gunla-1",
+ "hash": "6904b6cd5aa8",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7905,
+ "text": "बुद्धको समयमा भिक्षुहरू वर्षाभरि एकै ठाउँमा बस्थे। नेवार बौद्धहरूले यो मौसमलाई आफ्नो पात्रोको दसौं महिना गुंलाका रूपमा निरन्तरता दिएका छन्।",
+ "seconds": 12.24,
+ "charsPerSec": 11.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

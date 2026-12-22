@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-1",
+ "hash": "d06d07a5a673",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7565,
+ "text": "सन् सोह्र सय सैंतीसमा राजा सिद्धिनरसिंह मल्लले पाटनमा कृष्णको मन्दिर निर्माण सम्पन्न गरे, जुन इँटा र काठले होइन, कुँदिएको ढुङ्गाले बनेको थियो।",
+ "seconds": 12.24,
+ "charsPerSec": 11.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

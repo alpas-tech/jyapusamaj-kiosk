@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-3",
+ "hash": "e5f493ed8606",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7548,
+ "text": "तेल और मसाले शोरबे को मा तख बना देते हैं। ठकाली, यानी सबसे बुज़ुर्ग सदस्य, उसे आशीर्वाद देने के लिए एक छोटी पूजा करता है।",
+ "seconds": 11.22,
+ "charsPerSec": 10.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

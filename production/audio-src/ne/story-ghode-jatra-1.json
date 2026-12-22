@@ -1,0 +1,18 @@
+{
+ "id": "story-ghode-jatra-1",
+ "hash": "6aefef068fab",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7194,
+ "text": "किंवदन्ती अनुसार, गुरुमापा नामको एउटा राक्षस टुँडिखेलको चौरमा एउटा रूखमा बस्थ्यो र काठमाडौंका बालबालिकालाई सिकार बनाउँथ्यो।",
+ "seconds": 10.56,
+ "charsPerSec": 11.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-2",
+ "hash": "a423bb6f0a2e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7221,
+ "text": "अप्रैल 2015 में एक शक्तिशाली भूकंप आया। पाटन दरबार स्क्वायर में चार नारायण और हरि शंकर जैसे मंदिर गिर गए। सुंदरी चोक के जीर्णोद्धार किए गए हिस्से बच गए, पर उसका बिना जीर्णोद्धार वाला हिस्सा ढह गया।",
+ "seconds": 20.815,
+ "charsPerSec": 9.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-3",
+ "hash": "68624fcebca8",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7832,
+ "text": "Los ciudadanos trabajaron junto a soldados, policías y expertos para despejar los escombros y rescatar cientos de objetos tallados y fundidos, de modo que se pudieran volver a usar piezas originales.",
+ "seconds": 12.525,
+ "charsPerSec": 15.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

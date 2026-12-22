@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-5",
+ "hash": "9565c1b85773",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7126,
+ "text": "नेपाल संवत 1769 तक आधिकारिक कैलेंडर था। लंबे अभियानों के बाद नवंबर 2023 में नेपाल सरकार के दस्तावेज़ों में फिर से नेपाल संवत की तिथियाँ दी जाने लगीं।",
+ "seconds": 17.195,
+ "charsPerSec": 8.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

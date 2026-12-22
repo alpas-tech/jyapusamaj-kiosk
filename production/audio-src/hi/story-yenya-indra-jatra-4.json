@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-4",
+ "hash": "cb5bad472f3f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7446,
+ "text": "1756 से कुमारी, गणेश और भैरव के रथ तीन दिन पुराने नगर का भ्रमण करते आए हैं। मुखौटाधारी लाखे और पुलुकिसि नर्तक गलियों में घूमते हैं।",
+ "seconds": 13.32,
+ "charsPerSec": 9.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

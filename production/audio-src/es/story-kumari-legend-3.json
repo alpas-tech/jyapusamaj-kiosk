@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-3",
+ "hash": "5b44911b4c97",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7367,
+ "text": "Más tarde, la diosa se apareció al rey en un sueño. Le dijo que buscara a una niña, en quien ella habitaría, y que la adorara.",
+ "seconds": 8.17,
+ "charsPerSec": 15.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

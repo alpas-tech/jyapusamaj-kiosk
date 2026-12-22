@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-4",
+ "hash": "bf2da87759dc",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7036,
+ "text": "La caída de Kirtipur abrió el camino al resto del valle. Hoy la ciudad vieja conserva todavía sus templos y sus fiestas, y cuelgan armas en el templo de Bagh Bhairab como recuerdo del asedio.",
+ "seconds": 12.42,
+ "charsPerSec": 15.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

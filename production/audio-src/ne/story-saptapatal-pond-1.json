@@ -1,0 +1,18 @@
+{
+ "id": "story-saptapatal-pond-1",
+ "hash": "ff48d8333062",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7811,
+ "text": "लगनखेलको सेतो अशोक स्तूपको छेउमा एउटा ठूलो पोखरी थियो, जुन लिच्छवि कालको भनिन्छ। एउटा राजकुलोले दक्षिणका डाँडाबाट यसमा पानी ल्याउँथ्यो।",
+ "seconds": 12.08,
+ "charsPerSec": 11.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

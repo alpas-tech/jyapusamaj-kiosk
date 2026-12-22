@@ -1,0 +1,18 @@
+{
+ "id": "story-swanti-tihar-4",
+ "hash": "de7bb77df135",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7600,
+ "text": "पाँचौं दिन, किजा पूजामा, दिदीबहिनीले लामा बत्ती, धागो र फलफूलले दाजुभाइको पूजा गर्छन्, र बदलामा दाजुभाइले उपहार दिन्छन्।",
+ "seconds": 11.76,
+ "charsPerSec": 10.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

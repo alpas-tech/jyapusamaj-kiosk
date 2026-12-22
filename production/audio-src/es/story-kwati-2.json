@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-2",
+ "hash": "031a97260680",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7405,
+ "text": "Una explicación, contada por un profesor de Patan, es que la lluvia se filtraba por los techos de paja hasta las cestas de legumbres almacenadas. Las legumbres germinaban, y las familias las cocinaban para no desperdiciar nada.",
+ "seconds": 13.995,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

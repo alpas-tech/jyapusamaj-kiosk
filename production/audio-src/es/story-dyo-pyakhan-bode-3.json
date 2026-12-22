@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "3c42914d9ecb",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7951,
+ "text": "Mientras actúan, los bailarines no comen, no hablan ni se sientan. Unos ayudantes los llevan y les masajean los pies, y una lámpara arde todo el tiempo.",
+ "seconds": 9.695,
+ "charsPerSec": 15.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

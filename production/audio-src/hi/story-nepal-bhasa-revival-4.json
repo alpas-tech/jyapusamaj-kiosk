@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-4",
+ "hash": "aacca3c27142",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7750,
+ "text": "1965 में रेडियो नेपाल से इस भाषा पर रोक लगा दी गई, और लोगों ने सड़कों पर प्रदर्शन किया। कार्यकर्ता पत्रिकाएँ और गीत प्रकाशित करते रहे।",
+ "seconds": 14.97,
+ "charsPerSec": 8.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

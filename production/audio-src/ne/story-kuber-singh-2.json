@@ -1,0 +1,18 @@
+{
+ "id": "story-kuber-singh-2",
+ "hash": "1c69b41b2aa4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7440,
+ "text": "बुबाको कार्यशालामा उनले पिटेर आकृति उठाउने कला सिके, तामा र चाँदीका पातालाई अगाडि र पछाडिबाट हथौडाले ठोक्दै जाँदा धातुबाट देवता र बुद्धहरू उभिएर आउँथे।",
+ "seconds": 14.2,
+ "charsPerSec": 10.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

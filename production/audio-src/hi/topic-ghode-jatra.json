@@ -1,0 +1,20 @@
+{
+ "id": "topic-ghode-jatra",
+ "hash": "36f0f1989748",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7476,
+ "text": "घोड़े जात्रा। काठमांडू का घोड़ों का त्योहार, जो चैत्र की अमावस्या को होता है, जब नेपाली सेना टुंडीखेल में राष्ट्राध्यक्ष के सामने घुड़सवारी के प्रदर्शन करती है; इसकी जड़ें राक्षस गुरुमापा को भगाने की एक दंतकथा में हैं।",
+ "seconds": 18.945,
+ "charsPerSec": 11.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

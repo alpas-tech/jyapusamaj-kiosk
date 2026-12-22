@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-3",
+ "hash": "4177d0015400",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7620,
+ "text": "18 जून 2019 को व्यापक आलोचना के बाद सरकार ने घोषणा की कि वह विधेयक को राष्ट्रीय सभा से वापस ले लेगी।",
+ "seconds": 11.65,
+ "charsPerSec": 8.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

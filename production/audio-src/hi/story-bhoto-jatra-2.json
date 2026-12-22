@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-2",
+ "hash": "93c8a3ec96a6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7348,
+ "text": "आभार प्रकट करने के लिए नागराज ने किसान को रत्नों से जड़ी एक काली बनियान दी। पर एक दिन बनियान गुम हो गई।",
+ "seconds": 9.595,
+ "charsPerSec": 10.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-2",
+ "hash": "b6ba9330069a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7174,
+ "text": "सगाई सुपारी के साथ पक्की होती है। ज्यापू परिवारों में दुल्हन के पिता को बारह सुपारियाँ दी जाती हैं, जिनमें से वह दस रखता है और दो लौटा देता है।",
+ "seconds": 12.045,
+ "charsPerSec": 11.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

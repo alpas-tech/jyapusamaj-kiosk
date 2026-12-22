@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-1",
+ "hash": "af0dabb87391",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7743,
+ "text": "परंपरागत नेवार विवाह की शुरुआत लमी नामक घटक से होती है, जो दोनों परिवारों के बीच प्रस्ताव पहुँचाता है।",
+ "seconds": 8.275,
+ "charsPerSec": 12.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

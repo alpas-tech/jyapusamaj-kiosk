@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-1",
+ "hash": "70b83cbe6ec6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7468,
+ "text": "Hace mucho tiempo, cuenta la historia, un matrimonio de Panchal, la ciudad que hoy se llama Panauti, quiso probar algo nuevo con el arroz fresco de sus campos.",
+ "seconds": 9.225,
+ "charsPerSec": 17.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

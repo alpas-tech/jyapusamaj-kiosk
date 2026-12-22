@@ -1,0 +1,20 @@
+{
+ "id": "topic-kachila",
+ "hash": "5601c60be0fc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7673,
+ "text": "कचिला। कचिला कच्चे कीमा किए भैंस के मांस का नेवार व्यंजन है, जिसे मसालों, लहसुन और मेथी के स्वाद वाले गरम सरसों के तेल में मैरीनेट किया जाता है। इसे चिवड़े के साथ या वो, बारा और चतामरी के ऊपर डालकर खाया जाता है।",
+ "seconds": 20.59,
+ "charsPerSec": 10.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-2",
+ "hash": "d9ff0535d8d6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7807,
+ "text": "पाटन में मानसून से पहले हफ़्तों तक एक विशाल रथ रातो मछिंद्रनाथ को गलियों में घुमाता है। लोग वर्षा के इन देवता से अच्छी फ़सल की प्रार्थना करते हैं।",
+ "seconds": 14.845,
+ "charsPerSec": 9.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

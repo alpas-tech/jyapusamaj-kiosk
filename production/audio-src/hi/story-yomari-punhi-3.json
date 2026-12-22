@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-3",
+ "hash": "d964c3f5b2b9",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7444,
+ "text": "परिवार नए चावल का आटा लेकर उससे मछली जैसी पकौड़ियाँ और नन्हे देवता गढ़ते हैं, उनमें गुड़ की चाशनी और तिल भरते हैं, और भाप में पकाते हैं।",
+ "seconds": 10.775,
+ "charsPerSec": 12.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

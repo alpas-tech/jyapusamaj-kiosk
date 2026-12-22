@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-4",
+ "hash": "0d3e8e1dcd90",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7908,
+ "text": "शाम को भजन मंडलियाँ दाफा भजन गाती हैं, और बाद में चित्रों के अनाज श्रद्धालुओं में प्रसाद के रूप में बाँटे जाते हैं।",
+ "seconds": 8.725,
+ "charsPerSec": 13.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

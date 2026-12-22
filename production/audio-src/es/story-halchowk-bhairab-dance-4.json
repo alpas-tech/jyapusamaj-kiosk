@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-4",
+ "hash": "f3018fe3d9c4",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7041,
+ "text": "Cada Indra Jatra, los hombres putuwar de Halchok se bañan, ayunan y se ponen las máscaras; luego caminan hasta Kilagal para bailar y abrir paso al carro de la Kumari por Katmandú.",
+ "seconds": 10.95,
+ "charsPerSec": 16.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

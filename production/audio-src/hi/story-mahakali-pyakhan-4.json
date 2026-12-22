@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-4",
+ "hash": "932dee167902",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7085,
+ "text": "जब दैत्य हार जाते हैं, तब रोएँदार रात्रि-प्रेत ख्याक और ख्याकिनी आनंद से नाचते हैं, यह दिखाते हुए कि शांति लौट आई है।",
+ "seconds": 10.725,
+ "charsPerSec": 10.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-3",
+ "hash": "a2f658dd1c5e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7690,
+ "text": "Cada deidad tiene su propio color. El blanco muestra a un dios sereno, el negro a un demonio y el rojo a uno feroz y poderoso. La mayoría de los dioses reciben un tercer ojo pintado en la frente.",
+ "seconds": 13.215,
+ "charsPerSec": 14.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

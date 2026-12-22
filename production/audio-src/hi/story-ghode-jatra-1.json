@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-1",
+ "hash": "1488ad0c25bc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7005,
+ "text": "दंतकथा के अनुसार गुरुमापा नाम का दैत्य टुंडीखेल के मैदान में एक पेड़ पर रहता था और काठमांडू के बच्चों को निशाना बनाता था।",
+ "seconds": 10.175,
+ "charsPerSec": 11.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

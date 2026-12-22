@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "8e39cfb1a552",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7861,
+ "text": "दसवें दिन, चलन, बड़े-बुज़ुर्ग छोटों को जौ के अंकुर और टीका देते हैं। कुछ नगरों में तलवारों का जुलूस गलियों से गुज़रता है।",
+ "seconds": 10.645,
+ "charsPerSec": 11.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

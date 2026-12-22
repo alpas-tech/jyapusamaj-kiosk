@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumbheshwar-temple",
+ "hash": "27aea5379aca",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7575,
+ "text": "Templo de Kumbheshwar. Un templo pagoda de cinco niveles dedicado a Shiva en el norte de Patan, uno de los dos únicos templos exentos de cinco pisos del valle de Katmandú; el otro es el Nyatapola de Bhaktapur. Se cree que sus estanques, alimentados por manantiales, toman el agua del lago sagrado de Gosaikunda, y atraen a multitudes enormes en el Janai Purnima.",
+ "seconds": 22.665,
+ "charsPerSec": 15.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

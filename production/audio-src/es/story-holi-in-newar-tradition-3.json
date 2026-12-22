@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-3",
+ "hash": "11a98dfc310b",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7358,
+ "text": "El octavo día de la mitad clara de Falgun se levanta el Chir en Basantapur, y se cuelga tela de colores en el templo de Krishna de Patan.",
+ "seconds": 8.05,
+ "charsPerSec": 17.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-1",
+ "hash": "fd00c0808572",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7490,
+ "text": "Un niño de la comunidad tuladhar o kansakar de Katmandú era elegido para convertirse en Kumha, un dios viviente, durante unos cinco años.",
+ "seconds": 8.525,
+ "charsPerSec": 16.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

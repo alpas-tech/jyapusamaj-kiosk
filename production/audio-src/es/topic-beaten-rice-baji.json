@@ -1,0 +1,20 @@
+{
+ "id": "topic-beaten-rice-baji",
+ "hash": "62d42f0cbb55",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7097,
+ "text": "Baji (arroz aplastado). El baji, el arroz aplastado, es el alimento básico más importante de la vida ritual newar. Es la base del samay baji y de todo banquete, y se usa en ritos desde el nacimiento hasta la muerte.",
+ "seconds": 14.24,
+ "charsPerSec": 15.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

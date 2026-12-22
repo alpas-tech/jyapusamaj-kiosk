@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-1",
+ "hash": "263dd335cb7a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7243,
+ "text": "बुद्ध के समय में भिक्षु वर्षा ऋतु में एक ही स्थान पर रहते थे। नेवार बौद्ध इस ऋतु को गुँला के रूप में निभाते हैं, जो उनके कैलेंडर का दसवाँ महीना है।",
+ "seconds": 12.22,
+ "charsPerSec": 12.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

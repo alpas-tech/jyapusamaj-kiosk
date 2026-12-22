@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-4",
+ "hash": "3babe13f5528",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7403,
+ "text": "झ्यालिन्छा नाम का एक छोटा बालक लाखे को चिढ़ाकर भागता है। लाखे उसके पीछे दौड़ता है, पर बालक हमेशा भीड़ में बच निकलता है। लोग कहते हैं कि वह बालक उन बीमारियों का प्रतीक है जिन्हें लाखे नगर से खदेड़ता है।",
+ "seconds": 20.615,
+ "charsPerSec": 9.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

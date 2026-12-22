@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-4",
+ "hash": "c8209f4e1918",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7816,
+ "text": "सिला चर्हे पर, जो कृष्ण पक्ष की चौदहवीं रात है, श्रद्धालु शिव के सम्मान में उपवास रखते हैं, रात भर जागते हैं और पशुपतिनाथ जाते हैं।",
+ "seconds": 10.25,
+ "charsPerSec": 12.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

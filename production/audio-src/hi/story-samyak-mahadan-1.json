@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-1",
+ "hash": "4ca868c91bec",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7074,
+ "text": "परंपरा कहती है कि पहला समयक महादान नेपाल संवत 135, यानी 1015 ईस्वी में हुआ। एक दंतकथा एक राजकुमार की बात करती है जिसकी आस्था ने गोबर को सोने में बदल दिया, जिसे उसने सबके साथ बाँट दिया।",
+ "seconds": 17.72,
+ "charsPerSec": 10.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

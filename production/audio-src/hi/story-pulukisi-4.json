@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-4",
+ "hash": "0839145a9faa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7514,
+ "text": "ढोलों, झाँझों और मशालवाहक के साथ पुलुकिसि जीवित देवी कुमारी के रथ के सामने नाचता है और रास्ता साफ़ करने में मदद करता है।",
+ "seconds": 11.6,
+ "charsPerSec": 10.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-3",
+ "hash": "b5b4db191b14",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7050,
+ "text": "अंकुरित सेम क्वाती बन गई, जिसका अर्थ गरम सूप है। इससे खेतों में काम करने वालों को गरमाहट और ताक़त मिलती थी।",
+ "seconds": 9.995,
+ "charsPerSec": 10.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

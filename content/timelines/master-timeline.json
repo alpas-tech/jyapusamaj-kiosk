@@ -438,8 +438,8 @@
       "status": "published"
     },
     {
-      "date": "1215 CE (NS 345)",
-      "sortYear": 1215,
+      "date": "c. 1225 CE (NS 345)",
+      "sortYear": 1225,
       "label": "Gold-ink Prajnaparamita manuscript in Ranjana",
       "sources": [
         "src-lang-002"
@@ -450,8 +450,8 @@
       "status": "published"
     },
     {
-      "date": "Nepal Sambat 336 (1217 CE)",
-      "sortYear": 1217,
+      "date": "Nepal Sambat 336 (1215–1216 CE)",
+      "sortYear": 1216,
       "label": "Reported start of continuous celebration (Kathmandu Post)",
       "sources": [
         "src-gapb-002"
@@ -500,11 +500,12 @@
       "status": "published"
     },
     {
-      "date": "1278 CE",
-      "sortYear": 1278,
+      "date": "1260–1262 CE",
+      "sortYear": 1261,
       "label": "Araniko leads Newar craftsmen to Tibet and later to Kublai Khan's court",
       "sources": [
-        "src-arch-051"
+        "src-arch-051",
+        "src-gapa-003"
       ],
       "entityId": "newar-pagoda-architecture",
       "entityTitle": "Newar Pagoda Architecture",
@@ -1412,8 +1413,8 @@
       "status": "published"
     },
     {
-      "date": "1689 CE (Nepal Sambat 818)",
-      "sortYear": 1689,
+      "date": "1697–1698 CE (Nepal Sambat 818)",
+      "sortYear": 1698,
       "label": "Inscription at Malati Chowk, Bhaktapur, records offerings to frogs",
       "sources": [
         "src-gapc-035"

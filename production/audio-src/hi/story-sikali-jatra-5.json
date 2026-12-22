@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-5",
+ "hash": "85c4552ab82c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7747,
+ "text": "उत्सव सामूहिक भोजों के साथ समाप्त होता है, एक ऐसी परंपरा को जीवित रखते हुए जिसे नगर सदियों से मनाने की बात कहता है।",
+ "seconds": 9.775,
+ "charsPerSec": 11.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

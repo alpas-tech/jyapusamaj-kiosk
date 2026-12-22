@@ -1,0 +1,18 @@
+{
+ "id": "story-sakimila-punhi-3",
+ "hash": "03fa2bbc39d9",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7103,
+ "text": "अघिल्लो साँझ, समूहहरू भुटेको मकै, भटमास, गहुँ र केराउ मिलाएर मन्दिरहरूका अगाडि देवता र मन्दिरका चित्र बनाउँछन्।",
+ "seconds": 10.16,
+ "charsPerSec": 10.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

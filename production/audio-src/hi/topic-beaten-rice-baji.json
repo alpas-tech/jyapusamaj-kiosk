@@ -1,0 +1,20 @@
+{
+ "id": "topic-beaten-rice-baji",
+ "hash": "05d13b4b942e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7984,
+ "text": "बजी (चिवड़ा)। बजी, यानी कूटा या चपटा किया हुआ चावल, नेवार अनुष्ठानिक जीवन का सबसे महत्वपूर्ण मुख्य भोजन है। यह समय बजी और हर दावत का आधार है, और जन्म से मृत्यु तक के संस्कारों में काम आता है।",
+ "seconds": 20.19,
+ "charsPerSec": 9.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

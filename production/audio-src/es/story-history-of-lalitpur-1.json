@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-1",
+ "hash": "2745e93afe98",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7206,
+ "text": "Patan, llamada Yala en Nepal Bhasa, ya era un centro de comercio y religión en la época licchavi. Cuatro grandes estupas de tierra todavía se alzan en sus bordes.",
+ "seconds": 10.72,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

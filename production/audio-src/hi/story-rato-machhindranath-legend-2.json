@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-2",
+ "hash": "f10acab55eed",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7657,
+ "text": "बुद्धिमान लोगों ने कारण खोज निकाला। महान योगी गोरखनाथ उन नागों पर बैठकर ध्यान कर रहे थे जिनका काम वर्षा लाना था। जब तक वे बैठे थे, वर्षा नहीं हो सकती थी।",
+ "seconds": 16.915,
+ "charsPerSec": 9.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

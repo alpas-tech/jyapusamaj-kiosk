@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-3",
+ "hash": "958075404460",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7273,
+ "text": "जब वर्षा आती है, परिवार खेतों की ओर दौड़ पड़ते हैं। असार पंद्रह के आसपास पौधे कीचड़ में रोपे जाते हैं। ज्यापू किसान इस व्यस्त मौसम को सिनाज्या कहते हैं, यानी ऐसा काम जो रुक नहीं सकता।",
+ "seconds": 18.39,
+ "charsPerSec": 9.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-1",
+ "hash": "7d7375d298cb",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7437,
+ "text": "En Itum Bahal, en el viejo Katmandú, vivía un jugador llamado Kesh Chandra. Lo perdió todo, incluso su plato, y su hermana le servía el arroz en el suelo.",
+ "seconds": 10.07,
+ "charsPerSec": 15.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

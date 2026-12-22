@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-1",
+ "hash": "e99c130d5865",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7009,
+ "text": "कीर्तिपुर घाटी के किनारे एक पहाड़ी पर था और ललितपुर राज्य का हिस्सा था। 1750 के दशक में गोरखाली राजा पृथ्वी नारायण शाह घाटी को जीतने निकले, और कीर्तिपुर उनके रास्ते में बाधा बना।",
+ "seconds": 19.395,
+ "charsPerSec": 9.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

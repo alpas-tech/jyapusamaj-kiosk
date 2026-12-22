@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-4",
+ "hash": "6ff0cb86e3e4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7670,
+ "text": "तब से नेवार वज्राचार्य और शाक्य परिवारों की छोटी कन्याएँ कुमारी के रूप में चुनी जाती रही हैं। पाटन की अपनी कुमारी है, जो वज्राचार्य परिवारों में से चुनी जाती है।",
+ "seconds": 15.345,
+ "charsPerSec": 10.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

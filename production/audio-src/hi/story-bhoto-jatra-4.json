@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-4",
+ "hash": "8ce07ac994c4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7512,
+ "text": "तभी से रथ उत्सव के अंत में बनियान को रथ की चारों दिशाओं में ऊँचा उठाकर दिखाया जाता है। राष्ट्राध्यक्ष देखते हैं, और बनियान अपने सच्चे मालिक के आगे आने की प्रतीक्षा करती है।",
+ "seconds": 14.57,
+ "charsPerSec": 11.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhadgaule-topi",
+ "hash": "d951c122414d",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7807,
+ "text": "Bhadgaule topi (gorro negro newa). El bhadgaule topi es un gorro negro que debe su nombre a Bhadgaon, el antiguo nombre de Bhaktapur, donde se fabrica. Lo usan muchos hombres nepaleses, pero se asocia en especial con los hombres newa, que lo llevan con el traje tradicional en las fiestas.",
+ "seconds": 18.265,
+ "charsPerSec": 15.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

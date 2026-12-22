@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhusya",
+ "hash": "4b7014aa894d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7406,
+ "text": "भुस्या झाँझ। भुस्या धातु की बड़ी झाँझों की जोड़ी है, जो धिमे और धा ढोल-मंडलियों के लिए ताल-चक्र थामे रखती है। काठमांडू में दोनों थालियाँ जान-बूझकर असमान होती हैं और अलग-अलग ढंग से पकड़ी जाती हैं।",
+ "seconds": 19.065,
+ "charsPerSec": 10.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

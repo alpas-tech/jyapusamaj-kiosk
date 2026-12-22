@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-3",
+ "hash": "0b9e26f3a906",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7660,
+ "text": "पुरस्कार स्वरूप कुमारी ने तीनों देवताओं को अपने जुलूस में सबसे आगे का स्थान दिया, गणेश से भी आगे।",
+ "seconds": 9.0,
+ "charsPerSec": 10.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

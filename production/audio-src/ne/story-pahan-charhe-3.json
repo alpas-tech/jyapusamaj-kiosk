@@ -1,0 +1,18 @@
+{
+ "id": "story-pahan-charhe-3",
+ "hash": "a2248d67e714",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7804,
+ "text": "दोस्रो दिन मध्यरातितिर मातृदेवीहरूका खट टुँडिखेलमा भेला हुन्छन्, र तिनका भक्तहरू बलिरहेका राँका साटासाट गर्छन्।",
+ "seconds": 11.68,
+ "charsPerSec": 9.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-4",
+ "hash": "1343f8ed36f0",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7927,
+ "text": "Cuando los demonios son derrotados, los espíritus nocturnos peludos Khyak y Khyakini bailan de alegría, para mostrar que se ha restablecido la paz.",
+ "seconds": 9.1,
+ "charsPerSec": 16.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

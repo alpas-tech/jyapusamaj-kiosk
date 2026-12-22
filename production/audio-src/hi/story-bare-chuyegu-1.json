@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-1",
+ "hash": "d220b0e684d1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7210,
+ "text": "पाटन और अन्य नेवार नगरों में शाक्य और वज्राचार्य परिवार बहा कहलाने वाले बौद्ध मठों से जुड़े होते हैं। उनके पुत्र बरे छुयेगु नामक संस्कार से इसमें शामिल होते हैं।",
+ "seconds": 13.87,
+ "charsPerSec": 11.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

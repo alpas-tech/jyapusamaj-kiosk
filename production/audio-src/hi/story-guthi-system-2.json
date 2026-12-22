@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "629d4eb0a592",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7136,
+ "text": "गुठी की ज़मीन के चावल और लगान से मंदिरों की मरम्मत, जल-धाराएँ, विश्रामगृह, दावतें और त्योहार चलते थे। हर गुठी का नेतृत्व उसका सबसे बुज़ुर्ग सदस्य करता था, जिसे ठकाली कहा जाता था।",
+ "seconds": 17.295,
+ "charsPerSec": 10.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

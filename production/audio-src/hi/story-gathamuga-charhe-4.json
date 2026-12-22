@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-4",
+ "hash": "73b846783d02",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7477,
+ "text": "पुतले को घसीटकर ले जाया जाता है, जलाया जाता है और नदी में फेंक दिया जाता है। सिथि नखः के बाद हफ़्तों की चुप्पी के पश्चात संगीत लौट आता है और त्योहारों का मौसम शुरू हो जाता है।",
+ "seconds": 14.545,
+ "charsPerSec": 12.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

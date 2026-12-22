@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumari-of-patan",
+ "hash": "4d0e7bb685a8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7403,
+ "text": "पाटन की कुमारी। पाटन की कुमारी हाखा बहाल की बौद्ध वज्राचार्य वंश की एक बालिका होती है, जिसे किशोरावस्था तक जीवित देवी के रूप में पूजा जाता है। हिंदू उसे देवी तलेजू के रूप में देखते हैं; बौद्ध वज्रदेवी के रूप में।",
+ "seconds": 20.19,
+ "charsPerSec": 10.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

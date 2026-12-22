@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "196df3764133",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7751,
+ "text": "जब मानसून घाटी में पहुँचता है, तो पौधशाला की क्यारियों में धान के नन्हे पौधे तैयार होते हैं। अब उन्हें जल्दी से पानी भरे खेतों में लगाना है।",
+ "seconds": 13.695,
+ "charsPerSec": 10.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

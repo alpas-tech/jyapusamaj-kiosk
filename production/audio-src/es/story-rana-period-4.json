@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-4",
+ "hash": "42baa65f4664",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7641,
+ "text": "En 1940, el Gobierno encarceló a muchos escritores. El poeta Chittadhar Hridaya, encarcelado por escribir un poema en Nepal Bhasa, compuso en la cárcel un largo poema épico sobre la vida de Buda.",
+ "seconds": 13.895,
+ "charsPerSec": 14.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

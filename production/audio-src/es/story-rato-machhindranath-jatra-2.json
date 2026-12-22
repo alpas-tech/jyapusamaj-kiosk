@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-2",
+ "hash": "063be94af299",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7842,
+ "text": "Machhindranath fue traído al valle desde la lejana Kamarupa. Las serpientes quedaron libres y volvió a llover. La tradición dice que la fiesta del carro comenzó en tiempos del rey Narendra Deva para celebrar esta llegada.",
+ "seconds": 13.89,
+ "charsPerSec": 15.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

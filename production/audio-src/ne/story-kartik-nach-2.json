@@ -1,0 +1,18 @@
+{
+ "id": "story-kartik-nach-2",
+ "hash": "5ce1e2278c5c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7325,
+ "text": "सन् सोह्र सय एकचालीसमा राजाले कात्तिक महिनामा एउटा नृत्य नाटक सुरु गरे। कलाकारहरूले पाटन दरबार क्षेत्रको ढुङ्गाको दबलीमा देवताका कथा देखाउने थिए, र यही प्रस्तुतिले राज्यको रक्षा गर्ने थियो।",
+ "seconds": 15.48,
+ "charsPerSec": 12.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

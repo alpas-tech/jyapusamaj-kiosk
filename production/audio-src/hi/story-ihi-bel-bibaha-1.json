@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-1",
+ "hash": "ef0c25a8fbc5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7904,
+ "text": "नेवार कन्याओं के परंपरा से तीन विवाह होते हैं। पहला इही है, जो तब होता है जब कन्या लगभग पाँच, सात या नौ वर्ष की होती है।",
+ "seconds": 10.57,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

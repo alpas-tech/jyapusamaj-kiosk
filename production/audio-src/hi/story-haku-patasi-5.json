@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-5",
+ "hash": "f8b368ae0683",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7338,
+ "text": "तैयार पटासी की चुन्नटें डालकर उसे घुटने के ठीक नीचे पहना जाता था, ताकि पैर काम के लिए खुले रहें। आज यह नेपाल संवत नव वर्ष जैसे त्योहारों पर चमकती है।",
+ "seconds": 13.27,
+ "charsPerSec": 11.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "8252cdc7e4d7",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7645,
+ "text": "Cada mandala es un loto de ocho pétalos dibujado con polvo blanco, con un círculo de aceite en el centro y anillos de arroz y lentejas. Se dibujan dos mandalas más para los mensajeros de la muerte.",
+ "seconds": 12.37,
+ "charsPerSec": 15.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

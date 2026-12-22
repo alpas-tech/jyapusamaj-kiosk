@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-new-year-4",
+ "hash": "820037876572",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7694,
+ "text": "दिउँसो नेवाः समुदायहरू परम्परागत पोसाकमा, बाजा र नाचसहित भिंतुना र्यालीले सडक भरिदिन्छन् र नयाँ वर्षको उत्सव मनाउँछन्।",
+ "seconds": 10.4,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

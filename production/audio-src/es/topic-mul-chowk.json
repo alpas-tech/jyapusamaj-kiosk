@@ -1,0 +1,20 @@
+{
+ "id": "topic-mul-chowk",
+ "hash": "65d9998a7ffa",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7308,
+ "text": "Mul Chowk. El patio más grande y más sagrado del palacio real de Patan, establecido por el rey Srinivasa Malla en 1666. Alberga un pequeño santuario dorado de Yantaju, la diosa personal de los reyes malla, y una Puerta Dorada de cobre dorado flanqueada por las diosas de los ríos Ganga y Yamuna.",
+ "seconds": 20.49,
+ "charsPerSec": 14.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-seto-machhindranath-jatra-2",
+ "hash": "531344c1229d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7671,
+ "text": "हरेक वसन्तमा मूर्तिलाई जनबहाःबाट दरबारमार्ग लगिन्छ र बाजागाजा तथा बन्दुक पड्काएर सलामीसहित अग्लो रथमा राखिन्छ।",
+ "seconds": 10.8,
+ "charsPerSec": 10.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

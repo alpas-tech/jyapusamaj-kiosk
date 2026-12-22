@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-3",
+ "hash": "5cf90b223735",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7741,
+ "text": "हर वसंत बाराही बढ़ई लकड़ी जमा करते हैं और पुल्चोक में लगभग साठ फ़ुट ऊँचा रथ बनाते हैं, कीलों की जगह लकड़ी के जोड़ों का प्रयोग करते हुए। यवल रस्सी-विशेषज्ञ उसे बेंत से बाँधते हैं, और देवता को उसके भीतर स्थापित किया जाता है।",
+ "seconds": 18.245,
+ "charsPerSec": 12.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-1",
+ "hash": "9c8c24bc0ee9",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7741,
+ "text": "महल से बहुत पहले ललितपुर के बीच का यह स्थान एक चौराहा था। कई सदियों में लोगों ने इसके चारों ओर देवालय, जल-धाराएँ और घर बनाए।",
+ "seconds": 12.945,
+ "charsPerSec": 9.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

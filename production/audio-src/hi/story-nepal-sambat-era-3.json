@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-3",
+ "hash": "b85a5a603dfc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7803,
+ "text": "इस कार्य की याद में एक नया संवत शुरू किया गया। इतिहासकार नेपाल संवत की शुरुआत 20 अक्तूबर 879 को मानते हैं, हालाँकि शंखधर सचमुच हुए थे या नहीं, इस पर अब भी बहस है।",
+ "seconds": 17.195,
+ "charsPerSec": 9.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

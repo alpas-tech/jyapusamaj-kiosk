@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-1",
+ "hash": "1e7401308830",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7457,
+ "text": "El Swanti comienza honrando a los animales vinculados con la muerte. Se deja comida en el tejado para los cuervos, y al día siguiente se pone guirnaldas a los perros y se les da de comer.",
+ "seconds": 11.345,
+ "charsPerSec": 16.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

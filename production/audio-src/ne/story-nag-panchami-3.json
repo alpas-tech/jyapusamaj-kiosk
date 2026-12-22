@@ -1,0 +1,18 @@
+{
+ "id": "story-nag-panchami-3",
+ "hash": "d0a1c474e939",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7297,
+ "text": "चित्रकार कलाकारहरू काठका छापाले नागका रेखाचित्र छाप्छन्, र हातैले रङ भरेर चाडका लागि तयार पार्छन्।",
+ "seconds": 8.24,
+ "charsPerSec": 11.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

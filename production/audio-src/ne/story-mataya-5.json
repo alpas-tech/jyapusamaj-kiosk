@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-5",
+ "hash": "127bdecd7c2e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7288,
+ "text": "पुरानो सहर र त्यसका चार अशोक स्तूपको परिक्रमा गरेपछि यात्रीहरू थाकेर राति अबेर घर फर्किन्छन्। बाटोभरि करिब एक हजार चार सय देवस्थलमा उनीहरूको भेटी चढिसकेको हुन्छ।",
+ "seconds": 15.32,
+ "charsPerSec": 10.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

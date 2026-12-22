@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-3",
+ "hash": "a6573cfbd934",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7703,
+ "text": "बालक पत्तों और पंखुड़ियों पर सात कदम चलता है और घर छोड़ने का स्वाँग करता है, मानो कोई विद्यार्थी या साधु दुनिया में निकल पड़ा हो।",
+ "seconds": 9.725,
+ "charsPerSec": 13.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

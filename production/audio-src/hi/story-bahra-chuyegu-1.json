@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-1",
+ "hash": "3bd120e9b846",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7390,
+ "text": "नेवार कन्या के किशोरावस्था में पहुँचने से पहले उसका बहरा होता है। लगभग बारह दिन वह एक छायादार कमरे में रहती है, जिसे लोग गुफा कहते हैं।",
+ "seconds": 12.345,
+ "charsPerSec": 10.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

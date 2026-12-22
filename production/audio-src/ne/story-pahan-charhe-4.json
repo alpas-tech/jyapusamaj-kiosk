@@ -1,0 +1,18 @@
+{
+ "id": "story-pahan-charhe-4",
+ "hash": "4be1e91b1cf3",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7132,
+ "text": "तेस्रो दिन तीन दिदीबहिनी देवी असनको पुरानो बजार चोकमा भेटिन्छन्, र मानिसहरू छानाबाट चामलका रोटी फ्याँक्छन्।",
+ "seconds": 8.88,
+ "charsPerSec": 12.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

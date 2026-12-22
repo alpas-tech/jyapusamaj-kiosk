@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-4",
+ "hash": "f4e9329ed1f7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7257,
+ "text": "जब मछिंद्रनाथ पहुँचे, तो गोरखनाथ अपने गुरु के सम्मान में उठ खड़े हुए। नाग छूटकर निकल गए, और घाटी पर फिर से मूसलाधार वर्षा हुई।",
+ "seconds": 13.045,
+ "charsPerSec": 9.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

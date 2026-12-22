@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-community",
+ "hash": "bc17f73ada9f",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7165,
+ "text": "La comunidad jyapu. Los jyapu son la comunidad agricultora tradicional de los newar y el grupo más numeroso de la sociedad newar. Muchos viven en Lalitpur (Patan), Kirtipur, Katmandú y Bhaktapur, y desempeñan papeles principales en las fiestas, la música y las procesiones de carros del valle.",
+ "seconds": 19.39,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

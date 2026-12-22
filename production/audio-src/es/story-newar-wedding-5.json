@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "cb9b1f57c080",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7213,
+ "text": "Unos días después, su familia la visita para ver su rostro y traerle regalos, y la pareja va junta a un templo de una diosa.",
+ "seconds": 7.525,
+ "charsPerSec": 16.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

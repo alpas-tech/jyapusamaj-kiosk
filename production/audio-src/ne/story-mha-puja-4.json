@@ -1,0 +1,18 @@
+{
+ "id": "story-mha-puja-4",
+ "hash": "35b013cb0b0f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7614,
+ "text": "घरकी गृहिणीले दही, अण्डा, माछा र ऐलाको सगुन दिन्छिन्। त्यसपछि भोज हुन्छ, जसको थाल मण्डलझैँ सजाइन्छ, मातृदेवीहरूका लागि आठ परिकारसहित।",
+ "seconds": 13.76,
+ "charsPerSec": 9.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "9cd8b592bfff",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7424,
+ "text": "Cuando un bebé newar tiene unos cinco o seis meses, la familia pide a un sacerdote o a un astrólogo que elija un día de buena suerte para la primera comida de arroz, llamada Macha Janko.",
+ "seconds": 11.075,
+ "charsPerSec": 16.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

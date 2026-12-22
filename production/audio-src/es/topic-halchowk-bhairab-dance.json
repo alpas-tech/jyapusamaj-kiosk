@@ -1,0 +1,20 @@
+{
+ "id": "topic-halchowk-bhairab-dance",
+ "hash": "804702207141",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7866,
+ "text": "Danza de Akash Bhairab de Halchowk (Sawa Bhakku). Una danza enmascarada de Akash Bhairab y dos compañeros de rostro rojo, Chandi Kumar y Chandi Kumari, que cada año se trae desde Halchok, en el extremo occidental de Katmandú, para abrir paso al carro de la Kumari durante el Indra Jatra. La mantiene la comunidad putuwar.",
+ "seconds": 20.04,
+ "charsPerSec": 16.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

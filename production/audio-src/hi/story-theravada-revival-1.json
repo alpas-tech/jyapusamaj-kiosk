@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-1",
+ "hash": "fe588c5f1e10",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7699,
+ "text": "बीसवीं सदी की शुरुआत में कुछ युवा नेवार ब्रह्मचारी बौद्ध भिक्षुओं के रूप में जीना चाहते थे। वे थेरवाद परंपरा में दीक्षा लेने के लिए भारत और बर्मा गए।",
+ "seconds": 12.895,
+ "charsPerSec": 11.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

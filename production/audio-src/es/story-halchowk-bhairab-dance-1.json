@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-1",
+ "hash": "c60ebab5661e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7469,
+ "text": "Una leyenda cuenta que cuando la peste golpeó al viejo Katmandú, Akash Bhairab bajó del cielo, se refugió en las colinas de Halchok y salvó a la gente.",
+ "seconds": 9.275,
+ "charsPerSec": 16.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

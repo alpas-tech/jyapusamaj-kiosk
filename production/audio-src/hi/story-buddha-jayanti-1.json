@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-1",
+ "hash": "cdcffdd8295f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7652,
+ "text": "बुद्ध का जन्म लुंबिनी में हुआ, जो आज के नेपाल में है। बौद्ध उनके जन्म को वैशाख की पूर्णिमा पर याद करते हैं।",
+ "seconds": 9.67,
+ "charsPerSec": 11.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

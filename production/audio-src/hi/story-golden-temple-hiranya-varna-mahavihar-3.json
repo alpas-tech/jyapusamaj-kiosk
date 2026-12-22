@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-3",
+ "hash": "1b8303f23103",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7126,
+ "text": "इस कथा की स्मृति में आँगन में आज भी हर दिन उसे बंद करने से पहले चूहों को खिलाया जाता है।",
+ "seconds": 8.7,
+ "charsPerSec": 10.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-ga-shawl",
+ "hash": "8ad5b5c6633d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7105,
+ "text": "गा (नेवा शॉल)। गा नेवा पोशाक का शॉल है। स्त्रियाँ इसे ब्लाउज़ और हाकु पटासी के ऊपर तिरछा सीने पर लपेटती हैं; ज्यापू विवाहों में दूल्हे के कुल के बुज़ुर्ग एक विशेष शॉल, भुलाया गा, पहनते हैं।",
+ "seconds": 18.515,
+ "charsPerSec": 10.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-janmashtami-patan-4",
+ "hash": "b4fb6c358fff",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7751,
+ "text": "भोलिपल्ट सुन्धाराबाट कृष्णको जात्रा निस्कन्छ र त्यो ठूलो मन्दिर हुँदै जान्छ। बाटोछेउका घरहरूले आफ्ना कृष्णका मूर्ति दर्शनार्थीका लागि खुला राख्छन्।",
+ "seconds": 13.04,
+ "charsPerSec": 11.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

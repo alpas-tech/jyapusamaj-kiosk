@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-1",
+ "hash": "56b6ec050d82",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7910,
+ "text": "बहुत पहले पाटन में गया बज्य रहते थे, एक ब्राह्मण जिनके बारे में कहा जाता है कि उनमें महान तांत्रिक शक्तियाँ थीं।",
+ "seconds": 10.15,
+ "charsPerSec": 11.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

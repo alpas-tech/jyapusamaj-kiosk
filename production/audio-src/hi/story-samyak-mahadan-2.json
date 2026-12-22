@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-2",
+ "hash": "099c81af7561",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7143,
+ "text": "त्योहार से दो दिन पहले छाते लिए बुज़ुर्ग पाटन, काठमांडू, कीर्तिपुर और भक्तपुर के मठों में घूमते हैं और ढोलों की ध्वनि के साथ निमंत्रण पढ़ते हैं।",
+ "seconds": 11.075,
+ "charsPerSec": 13.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

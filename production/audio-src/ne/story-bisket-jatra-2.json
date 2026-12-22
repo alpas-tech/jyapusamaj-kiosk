@@ -1,0 +1,18 @@
+{
+ "id": "story-bisket-jatra-2",
+ "hash": "88abf5657355",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7085,
+ "text": "अप्रिलमा पर्ने नेपाली नयाँ वर्षतिर भक्तपुरमा भैरवनाथलाई राखिएको प्यागोडा शैलीको रथ बाहिर निकालिन्छ।",
+ "seconds": 8.4,
+ "charsPerSec": 11.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

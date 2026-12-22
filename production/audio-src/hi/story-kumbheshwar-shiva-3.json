@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-3",
+ "hash": "f4d4c8b9d82b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7164,
+ "text": "जनै पूर्णिमा की पूर्णिमा की पूर्व संध्या पर स्वर्णिम शिवलिंग को बाहर लाकर कुंड के बीच एक आसन पर रखा जाता है।",
+ "seconds": 8.775,
+ "charsPerSec": 12.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

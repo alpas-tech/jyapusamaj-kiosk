@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-5",
+ "hash": "d1134e4dbfaf",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7996,
+ "text": "1990 में लोकतंत्र की वापसी के बाद पहला नेपाल भाषा स्कूल खुला। 2024 में यह भाषा बागमती प्रदेश की आधिकारिक भाषा बनी।",
+ "seconds": 14.695,
+ "charsPerSec": 7.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-3",
+ "hash": "08e93e350e7a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7994,
+ "text": "नगरवासियों ने उसे पकड़ लिया। पर राजा ने उसे दंड नहीं दिया। उसने लाखे को लड़की के साथ जीवन बिताने का प्रस्ताव दिया, इस शर्त पर कि वह लोगों को खाना छोड़ दे और नगर के बच्चों की रक्षा करे।",
+ "seconds": 18.915,
+ "charsPerSec": 9.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

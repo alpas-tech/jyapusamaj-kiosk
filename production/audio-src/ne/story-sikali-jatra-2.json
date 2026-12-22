@@ -1,0 +1,18 @@
+{
+ "id": "story-sikali-jatra-2",
+ "hash": "61aea0caadf2",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7107,
+ "text": "यो पर्व रुद्रायणी वा अजिमा पनि भनिने शिकाली देवीको सम्मानमा मनाइन्छ। उनले बालबालिकाको रक्षा गर्छिन् र गाउँलाई दुर्भाग्यबाट जोगाउँछिन् भन्ने विश्वास छ।",
+ "seconds": 12.48,
+ "charsPerSec": 12.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

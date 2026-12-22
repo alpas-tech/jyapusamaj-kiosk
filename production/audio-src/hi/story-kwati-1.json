@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-1",
+ "hash": "6ea0a80f3312",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7995,
+ "text": "मानसून में किसान कीचड़ भरे खेतों में धान लगाते हुए लंबे दिन बिताते थे। अगली फ़सल से पहले अनाज का भंडार घटने लगता था।",
+ "seconds": 10.995,
+ "charsPerSec": 10.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

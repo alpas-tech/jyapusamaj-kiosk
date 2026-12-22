@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-4",
+ "hash": "80b745cadbe6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7252,
+ "text": "Las familias que perdieron a alguien este año caminan por ellos, y algunas dejan en los santuarios notas con nombres y fotos. Personas vestidas como el ejército de Mara recuerdan cómo Buda venció la tentación.",
+ "seconds": 13.145,
+ "charsPerSec": 15.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

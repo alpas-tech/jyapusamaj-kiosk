@@ -20,10 +20,12 @@ W = "openai/whisper-large-v3-turbo"; proc = WhisperProcessor.from_pretrained(W);
 n = lambda s: "".join(c for c in unicodedata.normalize("NFKC", s.lower()) if unicodedata.category(c)[0] in "LM")
 rep = R / "reports/qa/voice-samples.json"; res = json.loads(rep.read_text()) if rep.exists() else {}
 for l in sys.argv[1:] or list(V):
+    lex = R / f'content/i18n/pronunciation/{l}.json'; LEX = json.loads(lex.read_text())['words'] if lex.exists() else {}
+    spoken = re.sub(r'\w+', lambda m: LEX.get(m[0].lower(), m[0]), T[l])
     if V[l]["engine"] != "kokoro": continue
     p = KPipeline(lang_code=V[l]["code"], repo_id="hexgrad/Kokoro-82M")
     for v in dict.fromkeys(V[l][r] for r in ("f", "f2", "m", "m2")):
-        a = np.concatenate([x.audio.numpy() for x in p(T[l], voice=v, speed=.95)]); sf.write(OUT / f"{l}-{v}.wav", a, 24000)
+        a = np.concatenate([x.audio.numpy() for x in p(spoken, voice=v, speed=.95)]); sf.write(OUT / f"{l}-{v}.wav", a, 24000)
         f = proc(librosa.resample(a, orig_sr=24000, target_sr=16000), sampling_rate=16000, return_tensors="pt").input_features
         with torch.inference_mode(): txt = proc.batch_decode(asr.generate(f, language=l, task="transcribe", max_new_tokens=200), skip_special_tokens=True)[0]
         res[f"{l}/{v}"] = {"similarity": round(difflib.SequenceMatcher(None, n(T[l]), n(txt), autojunk=False).ratio(), 3), "seconds": round(len(a) / 24000, 1), "charsPerSec": round(len(T[l]) / (len(a) / 24000), 1), "heard": txt.strip(), "date": time.strftime("%Y-%m-%d")}

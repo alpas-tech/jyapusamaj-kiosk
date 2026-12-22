@@ -1,0 +1,20 @@
+{
+ "id": "topic-nasa-dyah-music-guild",
+ "hash": "c8ea3fd6e0c6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7410,
+ "text": "Gremios musicales de Nasa Dyah y aprendizaje. La música newar se transmite tradicionalmente a través de guthi de barrio dedicados a Nasa Dyah, el dios de la música. La enseñanza empieza y termina con una ofrenda, sigue el calendario agrícola y, para los tamborileros jyapu, ha sido un rito de paso.",
+ "seconds": 18.865,
+ "charsPerSec": 15.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

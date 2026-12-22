@@ -1,0 +1,18 @@
+{
+ "id": "story-gathamuga-charhe-1",
+ "hash": "09ad1f0ba5fb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7337,
+ "text": "साउन कृष्ण चतुर्दशीका दिन छिमेकीहरू पराल र नरकटले गठामुग, अर्थात् घण्टाकर्ण नामको राक्षस बनाउँछन् र चौबाटोमा ठड्याउँछन्।",
+ "seconds": 11.92,
+ "charsPerSec": 10.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

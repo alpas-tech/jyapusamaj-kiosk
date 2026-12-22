@@ -1,0 +1,18 @@
+{
+ "id": "story-navadurga-dance-1",
+ "hash": "1358ca0b1f02",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7270,
+ "text": "ललितपुरको नेवार गाउँ थेचोमा रहेको नवदुर्गा भवानीको मन्दिरमा नौ शक्तिशाली देवीहरू एकै रूपमा पुजिन्छन्।",
+ "seconds": 8.0,
+ "charsPerSec": 12.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

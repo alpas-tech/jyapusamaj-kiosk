@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-2",
+ "hash": "69e1b6b188df",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7372,
+ "text": "एक दंतकथा बताती है कि एक लाखे पहले मल्ल राजा के पदचिह्नों के पीछे चलकर देवी तलेजू को ढूँढने निकला। जब तलेजू जीवित देवी कुमारी के रूप में प्रकट हुईं, तो लाखे उनके रथ के साथ चलने को वहीं रुक गया।",
+ "seconds": 19.745,
+ "charsPerSec": 9.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

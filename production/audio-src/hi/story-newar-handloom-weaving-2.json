@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-2",
+ "hash": "43d7f18847bf",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7621,
+ "text": "स्त्रियाँ सड़क के किनारे लंबे ताने के धागे फैलाती थीं, जो बीसवीं सदी के मध्य तक घाटी के नगरों में आम दृश्य था।",
+ "seconds": 10.025,
+ "charsPerSec": 10.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

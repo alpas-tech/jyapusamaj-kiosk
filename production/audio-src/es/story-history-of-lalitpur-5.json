@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-5",
+ "hash": "19c2a2db9dac",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7280,
+ "text": "En 1768, Prithvi Narayan Shah de Gorkha anexionó Lalitpur. Un año después cayó también Bhaktapur, y terminó la era de los reyes malla.",
+ "seconds": 10.295,
+ "charsPerSec": 13.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

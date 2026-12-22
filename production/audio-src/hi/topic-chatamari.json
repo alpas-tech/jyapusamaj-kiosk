@@ -1,0 +1,20 @@
+{
+ "id": "topic-chatamari",
+ "hash": "bf6c1e0453e0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7745,
+ "text": "चतामरी। चतामरी चावल के आटे के घोल से बना पतला चीला है, जो सपाट तवे पर पकाया जाता है और अक्सर ऊपर कीमा या अंडा डालकर परोसा जाता है। \"नेवा पिज़्ज़ा\" उपनाम वाली यह चतामरी काठमांडू घाटी में त्योहारों और खास मौकों पर खाई जाती है।",
+ "seconds": 22.065,
+ "charsPerSec": 10.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

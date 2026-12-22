@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-2",
+ "hash": "337c708a1112",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7054,
+ "text": "उन्होंने चावल के आटे को पकौड़ी का आकार दिया, उसमें मीठी गुड़ की चाशनी और तिल भरे और भाप में पकाया। उन्होंने उसे पड़ोसियों में बाँटा, जिन्हें वह बहुत पसंद आई।",
+ "seconds": 13.37,
+ "charsPerSec": 11.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

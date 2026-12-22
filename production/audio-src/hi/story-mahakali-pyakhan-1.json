@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-1",
+ "hash": "dd1cd303517d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7627,
+ "text": "दंतकथा के अनुसार एक मल्ल राजा ने स्वप्न देखा कि देवी ने उससे कहा कि लोगों को दैत्यों के साथ अपना युद्ध दिखाओ, ताकि देश में शांति लौट आए।",
+ "seconds": 12.875,
+ "charsPerSec": 10.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

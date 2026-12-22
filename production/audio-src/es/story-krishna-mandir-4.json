@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-4",
+ "hash": "fdbadf12c306",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7538,
+ "text": "El terremoto de 2015 agrietó sus pilares y sus piedras angulares. Artesanos de Patan y de Bhaktapur volvieron a colocar cada piedra angular con mortero de cal, y en 2018 regresaron los peregrinos.",
+ "seconds": 13.845,
+ "charsPerSec": 14.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

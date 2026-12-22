@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "104f3b94de0f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7961,
+ "text": "दसौँ दिन, चालंमा, ठूलाबडाले सानालाई जमरा र टीका दिन्छन्। केही सहरमा तरबार बोकेको जुलुस गल्लीगल्ली घुम्छ।",
+ "seconds": 10.32,
+ "charsPerSec": 10.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

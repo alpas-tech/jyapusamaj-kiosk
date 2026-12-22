@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-2",
+ "hash": "4cca660b7443",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7991,
+ "text": "La gente cree que el estanque del templo se alimenta de Gosainkunda, un lago sagrado muy lejos, en las montañas. Por eso bañarse aquí es como hacer esa larga peregrinación.",
+ "seconds": 10.82,
+ "charsPerSec": 15.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

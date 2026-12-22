@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-1",
+ "hash": "42902aee3f89",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7347,
+ "text": "एक दंतकथा के अनुसार, जब पुराने काठमांडू में महामारी फैली, तो आकाश भैरव आसमान से उतरे, हल्चोक की पहाड़ियों में आश्रय लिया और लोगों को बचाया।",
+ "seconds": 13.25,
+ "charsPerSec": 10.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

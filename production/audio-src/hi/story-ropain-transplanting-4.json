@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "b7458eb5d790",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7526,
+ "text": "बुज़ुर्ग थके हुए रोपाई करने वालों को चिवड़े में मिला दही बाँटते हैं। माना जाता है कि यह खेतों में लंबे दिन के बाद उनकी ताक़त लौटा देता है।",
+ "seconds": 13.72,
+ "charsPerSec": 10.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

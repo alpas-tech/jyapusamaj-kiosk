@@ -1,0 +1,18 @@
+{
+ "id": "story-kumha-pyakhan-2",
+ "hash": "32dd646f1872",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7704,
+ "text": "ऊ हरेक दिन नृत्यका देवता नासःद्यःको पूजा गर्थ्यो। उसले प्याज र कुखुराको मासु खान, घरबाहिर सुत्न वा उपत्यका छोड्न पाउँदैनथ्यो।",
+ "seconds": 10.32,
+ "charsPerSec": 12.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

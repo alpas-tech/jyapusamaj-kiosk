@@ -1,0 +1,20 @@
+{
+ "id": "topic-pancha-dan",
+ "hash": "ed125d6166ca",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7477,
+ "text": "पंचदान (पंजरन)। पवित्र गुँला महीने में मनाया जाने वाला वार्षिक नेवार बौद्ध दान-उत्सव, जब बौद्ध समुदाय वज्राचार्य और शाक्य को अनाज, नमक और धन दान करता है, और दीपंकर बुद्ध की प्रतिमाएँ प्रदर्शित की जाती हैं। यह समयक का वार्षिक रूप है।",
+ "seconds": 22.99,
+ "charsPerSec": 10.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

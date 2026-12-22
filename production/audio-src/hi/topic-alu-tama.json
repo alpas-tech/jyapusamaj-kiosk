@@ -1,0 +1,20 @@
+{
+ "id": "topic-alu-tama",
+ "hash": "dfff93c833bc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7707,
+ "text": "आलू तमा (आलू और बाँस की कोंपल की रसेदार सब्ज़ी)। आलू तमा (नेवार प्रयोग में छों या छोन क्वा) आलू, बाँस की कोंपलों और सेम की रसेदार सब्ज़ी है। यह समय बजी की थालियों में मिलती है और नेवार दावतों में पत्ते के कटोरे में परोसी जाती है।",
+ "seconds": 22.09,
+ "charsPerSec": 10.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

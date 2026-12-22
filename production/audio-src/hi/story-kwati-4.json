@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "9d5c56e9d2c6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7515,
+ "text": "बहुत से लोग कहते हैं कि क्वाती में नौ सेम चाहिए। पर नेवार बुज़ुर्गों ने काठमांडू पोस्ट को बताया कि कोई तय नियम कभी नहीं था, और कुछ लोग एक दर्जन से भी ज़्यादा गिनते हैं।",
+ "seconds": 13.67,
+ "charsPerSec": 12.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

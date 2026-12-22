@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-1",
+ "hash": "534a0e77add7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7702,
+ "text": "काठमांडू के तुलाधर या कंसाकार समुदाय के एक छोटे बालक को लगभग पाँच वर्ष के लिए कुम्हा, यानी जीवित देवता, बनने के लिए चुना जाता था।",
+ "seconds": 12.65,
+ "charsPerSec": 10.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

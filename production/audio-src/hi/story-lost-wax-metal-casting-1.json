@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-1",
+ "hash": "973dbf71867f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7075,
+ "text": "पाटन की एक घरेलू कार्यशाला में कारीगर राल और तेल मिला मधुमक्खी का मोम गरम करता है और धीरे-धीरे मोम से देवता की आकृति गढ़ता है।",
+ "seconds": 12.75,
+ "charsPerSec": 9.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

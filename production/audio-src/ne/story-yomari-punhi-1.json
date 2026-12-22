@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-punhi-1",
+ "hash": "d89d441930ec",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7214,
+ "text": "धान काट्ने काम सकिएपछि नेवार परिवारहरू थिंलाको पूर्णिमामा योमरी पुन्हि मनाउँछन्।",
+ "seconds": 6.08,
+ "charsPerSec": 13.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

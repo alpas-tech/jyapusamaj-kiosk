@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-4",
+ "hash": "dec885608d49",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7332,
+ "text": "Una semana después, en el Holi Punhi, la gente juega con colores. Esa noche se baja el Chir y se quema, señal de que el bien vence a la crueldad.",
+ "seconds": 9.02,
+ "charsPerSec": 16.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

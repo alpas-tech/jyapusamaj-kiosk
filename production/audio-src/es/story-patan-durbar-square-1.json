@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-1",
+ "hash": "34c504b2fddb",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7448,
+ "text": "Mucho antes del palacio, este lugar en el centro de Lalitpur era una encrucijada. A lo largo de muchos siglos, la gente construyó a su alrededor santuarios, caños de agua y casas.",
+ "seconds": 11.62,
+ "charsPerSec": 15.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

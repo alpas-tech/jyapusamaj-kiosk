@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-2",
+ "hash": "c90710c87490",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7600,
+ "text": "तिब्बत में अरनिको ने स्तूप के निर्माण की देखरेख की। फाग्पा इतने प्रभावित हुए कि उन्होंने अरनिको को अपना शिष्य बना लिया और उसे आगे चीन में सम्राट के दरबार भेज दिया।",
+ "seconds": 15.645,
+ "charsPerSec": 10.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

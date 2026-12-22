@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-literature",
+ "hash": "5f61eeeca2c3",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7008,
+ "text": "नेवार साहित्य। नेवार साहित्य 14वीं सदी की चिकित्सा और कानून की पुस्तकों से लेकर मल्ल काल की राजकवि-रचनाओं और नृत्य-नाटिकाओं तक, फिर 20वीं सदी के पुनर्जागरण और आधुनिक लेखन तक फैला है, जिसका बड़ा हिस्सा सेंसरशिप के बीच और जेल में भी रचा गया।",
+ "seconds": 21.22,
+ "charsPerSec": 11.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

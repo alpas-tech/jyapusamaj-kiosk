@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-4",
+ "hash": "51be09fb381e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7076,
+ "text": "Durante el Yenya, el Indra Jatra de Katmandú, los barrios construyen grandes montones de samay baji llamados samay dwoh y los ofrecen a los dioses.",
+ "seconds": 9.25,
+ "charsPerSec": 15.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

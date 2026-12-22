@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "23e6c59f1c91",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7886,
+ "text": "नाती-पोते रथ को नगर में खींचते या उठाकर ले जाते हैं, संगीत के साथ और रास्ता साफ़ करते एक झाड़ू लगाने वाले के साथ, ठीक देवता के उत्सव की तरह।",
+ "seconds": 11.3,
+ "charsPerSec": 12.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

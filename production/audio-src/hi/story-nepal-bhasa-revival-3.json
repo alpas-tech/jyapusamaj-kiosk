@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-3",
+ "hash": "b527833ba3ef",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7980,
+ "text": "1940 में शासन ने चित्तधर हृदय जैसे लेखकों को जेल में डाल दिया, जिन्होंने जेल में बुद्ध के जीवन पर एक महान कविता रची। 1944 में आठ बौद्ध भिक्षुओं को इस भाषा में लिखने के कारण निष्कासित कर दिया गया।",
+ "seconds": 22.12,
+ "charsPerSec": 8.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

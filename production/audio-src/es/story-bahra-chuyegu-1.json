@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-1",
+ "hash": "78b58f569196",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7593,
+ "text": "Antes de que una niña newar llegue a la pubertad, pasa por el Bahra. Durante unos doce días permanece en una habitación en penumbra que la gente llama la cueva.",
+ "seconds": 9.77,
+ "charsPerSec": 16.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

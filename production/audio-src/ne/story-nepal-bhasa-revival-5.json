@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-5",
+ "hash": "7d9e2e11dacb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7902,
+ "text": "सन् उन्नाइस सय नब्बेमा प्रजातन्त्र पुनर्स्थापना भएपछि नेपाल भाषाको पहिलो विद्यालय खुल्यो। सन् दुई हजार चौबीसमा यो भाषा बागमती प्रदेशको एउटा सरकारी कामकाजको भाषा बन्यो।",
+ "seconds": 14.36,
+ "charsPerSec": 11.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

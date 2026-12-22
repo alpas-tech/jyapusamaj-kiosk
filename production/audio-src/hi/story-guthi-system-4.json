@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-4",
+ "hash": "d1d897f786a7",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7905,
+ "text": "1964 में सरकार ने गुठी की ज़मीन के प्रबंधन के लिए गुठी संस्थान बनाया। भूमि सुधार, ज़मीन की अदला-बदली और पलायन ने कई गुठियों को गरीब कर दिया, और कुछ पूरी तरह लुप्त हो गईं।",
+ "seconds": 18.245,
+ "charsPerSec": 9.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-1",
+ "hash": "b55a3c889a29",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7706,
+ "text": "Los invitados se sientan con las piernas cruzadas en una larga fila sobre esterillas de paja. La fila sigue la antigüedad, de modo que el mayor se sienta primero y es el primero al que se sirve.",
+ "seconds": 11.87,
+ "charsPerSec": 16.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

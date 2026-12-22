@@ -15,7 +15,7 @@ Readers: museum visitors standing at a touchscreen in Lalitpur, Nepal. Many are 
 6. `narration` rows are read aloud: speakable sentences, no brackets, no abbreviations.
 7. `child` rows speak to a child of about 8, warmly and simply.
 8. Use your language's normal punctuation, quotation marks and digits (Western digits everywhere; no thousands separator other than what your language uses). Do not add em dashes.
-9. Names of newspapers, licences and website titles stay as they are.
+9. Names of newspapers, licences and website titles stay as they are, or in the established transliteration of your script (カトマンズ・ポスト). Use one form throughout.
 10. Address the visitor politely and in one consistent form (for example Sie, usted, vous, आप, です・ます).
 
 11. Centuries in the form your language uses (siglo XVII, XVIIe siècle, 17世紀). In `narration` rows write them so that a voice reads them correctly.

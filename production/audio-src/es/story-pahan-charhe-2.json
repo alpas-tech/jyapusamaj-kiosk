@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-2",
+ "hash": "b21521644bdb",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7355,
+ "text": "En Nyata, en Katmandú, los bailarines enmascarados de la diosa Ajima actúan durante toda la noche.",
+ "seconds": 6.2,
+ "charsPerSec": 15.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

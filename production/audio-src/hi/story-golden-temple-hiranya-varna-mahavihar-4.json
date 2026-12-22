@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "4f41bc92593e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7539,
+ "text": "आज बारह वर्ष से कम आयु का एक बालक एक महीने के लिए मुख्य पुजारी का काम करता है। दिन में दो बार वह घंटी बजाते हुए पूरे परिसर में चक्कर लगाता है, और बाकी समय मौन रहता है।",
+ "seconds": 17.395,
+ "charsPerSec": 9.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

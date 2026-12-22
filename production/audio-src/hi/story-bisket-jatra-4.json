@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-4",
+ "hash": "fcc518b2fe05",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7496,
+ "text": "लगभग 25 मीटर ऊँचा एक खंभा खड़ा किया जाता है, और नववर्ष की पूर्व संध्या पर उसे गिरा दिया जाता है, जो वर्ष के बदलने का प्रतीक है।",
+ "seconds": 10.35,
+ "charsPerSec": 12.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

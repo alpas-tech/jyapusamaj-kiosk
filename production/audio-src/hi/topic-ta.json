@@ -1,0 +1,20 @@
+{
+ "id": "topic-ta",
+ "hash": "802955478c4f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7367,
+ "text": "ता झाँझ। ता एक डोरी से जुड़ी छोटी झाँझों की जोड़ी है। यह दाफा गायन और गुँला संगीत में ताल देती है, और छोटी ता पवित्र चर्या नृत्य गीतों के साथ बजती हैं।",
+ "seconds": 16.015,
+ "charsPerSec": 9.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

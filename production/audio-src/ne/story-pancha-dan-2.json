@@ -1,0 +1,18 @@
+{
+ "id": "story-pancha-dan-2",
+ "hash": "6edf7a8410a1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7819,
+ "text": "पवित्र गुंला महिनामा वज्राचार्य र शाक्य पुरुषहरू भिक्षाटनमा निस्कन्छन्, र घरघरबाट श्लोक पढ्दै चामल, गहुँ, नुन र पैसा दान गरिन्छ।",
+ "seconds": 11.92,
+ "charsPerSec": 10.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

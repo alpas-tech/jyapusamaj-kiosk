@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-1",
+ "hash": "0276e50b991d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7882,
+ "text": "पाटन में सबसे प्रिय देवता बुंगद्यः हैं, जिनका मुख लाल है। बौद्ध उन्हें करुणामय, यानी करुणा वाले, कहते हैं, और हिंदू उन्हें रातो मछिंद्रनाथ कहते हैं।",
+ "seconds": 12.47,
+ "charsPerSec": 11.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

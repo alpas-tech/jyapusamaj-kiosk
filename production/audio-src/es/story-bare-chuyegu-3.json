@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-3",
+ "hash": "3dafa6d850c6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7167,
+ "text": "El niño se pone el hábito y recibe un cuenco de limosna y un bastón rematado con una pequeña estupa. Se inclina ante la deidad principal del monasterio.",
+ "seconds": 9.645,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

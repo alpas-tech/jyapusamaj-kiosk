@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-4",
+ "hash": "50b59a274b37",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7150,
+ "text": "क्योंकि उसका पहला पति अमर देवता है, इसलिए बहुत लोग कहते हैं कि नेवार स्त्री कभी सचमुच विधवा नहीं होती। इही के बाद वह अपने परिवार और जाति की पूर्ण सदस्य बन जाती है।",
+ "seconds": 13.995,
+ "charsPerSec": 11.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

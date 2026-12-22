@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-3",
+ "hash": "3e3b1f68c313",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7665,
+ "text": "इंद्र जात्रा के दौरान किलगल टोल के दो नर्तक हाथी बनकर भीड़ में दौड़ पड़ते हैं और कभी-कभी लोगों को गिरा भी देते हैं।",
+ "seconds": 10.375,
+ "charsPerSec": 11.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-1",
+ "hash": "7f915f49c82f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7923,
+ "text": "16वीं सदी में पाटन के एक नेवार बौद्ध अभयराज भारत में बोधगया गए, जहाँ बुद्ध को ज्ञान प्राप्त हुआ था।",
+ "seconds": 9.75,
+ "charsPerSec": 10.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-3",
+ "hash": "559c8012c114",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7816,
+ "text": "Más tarde, en 1663, se construyó el templo de la diosa Chandeshwari en el lado norte del estanque.",
+ "seconds": 7.425,
+ "charsPerSec": 13.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

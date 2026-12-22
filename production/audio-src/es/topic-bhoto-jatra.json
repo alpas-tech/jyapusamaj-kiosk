@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhoto-jatra",
+ "hash": "80b7412b9c32",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7519,
+ "text": "Bhoto Jatra. La ceremonia de clausura del Rato Machhindranath Jatra, que se celebra en Jawalakhel, en Lalitpur, en la que se alza desde el carro un chaleco negro tachonado de joyas ante el jefe del Estado y el público.",
+ "seconds": 13.37,
+ "charsPerSec": 16.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

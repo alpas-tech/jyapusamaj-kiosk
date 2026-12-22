@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-3",
+ "hash": "d7ba126f0f34",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7713,
+ "text": "उनकी ख्याति फैल गई। वे ऊँचे हिमालय के नुब्री गए, जहाँ उन्होंने विशाल प्रार्थना-चक्र बनाए, और तिब्बत तथा भूटान को मूर्तियाँ भेजीं।",
+ "seconds": 12.77,
+ "charsPerSec": 10.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

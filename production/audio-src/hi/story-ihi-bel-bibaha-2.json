@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-2",
+ "hash": "21aa2fd03cb2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7983,
+ "text": "इही में कन्या का विवाह एक देवता से किया जाता है। एक गोल बेल फल, जिसे कैथ भी कहा जाता है, दिव्य वर का प्रतीक होता है या विवाह का साक्षी बनता है।",
+ "seconds": 12.295,
+ "charsPerSec": 11.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

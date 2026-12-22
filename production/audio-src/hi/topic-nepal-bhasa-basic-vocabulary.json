@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-bhasa-basic-vocabulary",
+ "hash": "3f3636b5d675",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7374,
+ "text": "नेपाल भाषा के पहले शब्द। रोज़मर्रा के नेपाल भाषा शब्दों और वाक्यांशों का एक आरंभिक संग्रह, अभिवादन \"ज्वजलपा\" से लेकर \"सुभाय\" (धन्यवाद) तक, जो प्रकाशित वाक्यांश-सूचियों से लिया गया है ताकि आगंतुक पाटन में लोगों का अभिवादन उन्हीं की भाषा में कर सकें।",
+ "seconds": 22.17,
+ "charsPerSec": 11.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

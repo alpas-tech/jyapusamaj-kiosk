@@ -1,0 +1,20 @@
+{
+ "id": "topic-naykhin",
+ "hash": "9aa8cc9828d0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7495,
+ "text": "नायखिन ढोल। नायखिन खड्गी (नाय) समुदाय से जुड़ा दो मुँह वाला बेलनाकार ढोल है। इसे बेलन पर डंडी से और मुँह पर हथेली से बजाया जाता है, और यह त्योहारों, देव-पूजा और शवयात्राओं में साथ देता है।",
+ "seconds": 18.94,
+ "charsPerSec": 9.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

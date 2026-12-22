@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-4",
+ "hash": "134130d3cf6d",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7263,
+ "text": "En la casa del novio, la mujer de más edad le lava los pies con cerveza de arroz roja. La novia entra sosteniendo un extremo de una gran llave, señal de que ahora esta es su casa.",
+ "seconds": 10.82,
+ "charsPerSec": 16.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

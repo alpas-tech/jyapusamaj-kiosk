@@ -1,0 +1,20 @@
+{
+ "id": "topic-gyanmala-bhajan",
+ "hash": "4ceaa6b36511",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7017,
+ "text": "Gyanmala Bhajan. El Gyanmala Bhajan es un movimiento de canto de himnos budistas fundado en Swayambhu, Katmandú, en 1937. Sus miembros cantaron himnos budistas en Nepal Bhasa a pesar de los arrestos bajo el régimen Rana, y hoy tiene delegaciones en todo Nepal y en el extranjero.",
+ "seconds": 19.39,
+ "charsPerSec": 14.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

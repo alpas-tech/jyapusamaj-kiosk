@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-2",
+ "hash": "9b89155ca42e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7250,
+ "text": "एक अनुष्ठान-गुरु, चित्रकार और कुम्हार संस्कार के लिए रंगे हुए घड़े, मिट्टी का एक छोटा स्तूप और एक विशेष चित्र तैयार करते हैं।",
+ "seconds": 9.6,
+ "charsPerSec": 13.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

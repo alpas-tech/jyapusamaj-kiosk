@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-5",
+ "hash": "39e50d9df8a4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7210,
+ "text": "नेपाल भाषा में लिखने पर प्रतिबंध 1946 में हटा, और 1951 में राणा शासन समाप्त हो गया। जिन लेखकों ने अपनी भाषा को जीवित रखा था, वे नेवार संस्कृति के नायक बन गए।",
+ "seconds": 19.495,
+ "charsPerSec": 8.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

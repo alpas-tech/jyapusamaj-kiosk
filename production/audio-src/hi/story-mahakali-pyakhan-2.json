@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-2",
+ "hash": "2908de1f5ed1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7669,
+ "text": "दैत्य भाई शुंभ और निशुंभ ने देवताओं के राजा इंद्र को हरा दिया है और अपनी जीत का उत्सव मना रहे हैं।",
+ "seconds": 9.15,
+ "charsPerSec": 10.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

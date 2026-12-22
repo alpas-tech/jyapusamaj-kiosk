@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-2",
+ "hash": "c76e71bdbf5d",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7272,
+ "text": "Las mujeres extendían largos hilos de urdimbre a lo largo de la calle, una imagen común en las ciudades del valle hasta mediados del siglo veinte.",
+ "seconds": 8.925,
+ "charsPerSec": 16.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

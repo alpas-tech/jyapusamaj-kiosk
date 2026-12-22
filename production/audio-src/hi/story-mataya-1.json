@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-1",
+ "hash": "2a372a6d8c87",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7338,
+ "text": "गुँला में, जो नेवारों के लिए सबसे पवित्र बौद्ध महीना है, गाई जात्रा के अगले दिन का पाटन में विशेष महत्व है। यह मतया, यानी दीपों के जुलूस, का दिन है।",
+ "seconds": 12.42,
+ "charsPerSec": 11.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

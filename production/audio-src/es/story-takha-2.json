@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-2",
+ "hash": "cc1d25e422f6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7295,
+ "text": "Solo cuando el agua hierve se añade la carne de búfalo. Se cuece a fuego lento de doce a catorce horas hasta que el caldo se vuelve rico.",
+ "seconds": 8.62,
+ "charsPerSec": 15.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-sikali-jatra-4",
+ "hash": "d605aec1f00f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7220,
+ "text": "तीन गुठीका सदस्यहरू पुराना मुकुन्डो, गहना र पोशाक धारण गरेर चौध देवदेवी बन्छन्। बाजा बजिरहँदा देवताहरूलाई माथि उचालेर उनीहरूको नाच सुरु हुन्छ।",
+ "seconds": 13.2,
+ "charsPerSec": 10.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

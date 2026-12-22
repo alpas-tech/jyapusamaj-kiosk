@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "562b886e9998",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7280,
+ "text": "नेवार कथाएँ कहती हैं कि लाखे दैत्य कभी घाटी के नगरों के आसपास के जंगलों में रहते थे, जिनके चेहरे उग्र और लाल, दाँत नुकीले और बाल जंगली अयाल जैसे थे।",
+ "seconds": 14.6,
+ "charsPerSec": 10.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-1",
+ "hash": "a8aebef48f81",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7904,
+ "text": "कथा के अनुसार बहुत पहले पांचाल, आज के पनौती नगर, के एक दंपती ने अपने खेतों के ताज़े चावल से कुछ नया बनाना चाहा।",
+ "seconds": 9.625,
+ "charsPerSec": 11.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

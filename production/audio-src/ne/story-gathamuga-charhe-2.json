@@ -1,0 +1,18 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "34372dd41198",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7789,
+ "text": "बालबालिकाहरू सडकभरि डोरी टाँगेर बटुवासँग पैसा माग्छन्। घरमा परिवारहरू धूवाँ आउने जडीबुटी लिएर कोठा कोठा घुम्छन् र ढोकामाथि जन्तर ठोक्छन्।",
+ "seconds": 11.76,
+ "charsPerSec": 11.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

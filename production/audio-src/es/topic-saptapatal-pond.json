@@ -1,0 +1,20 @@
+{
+ "id": "topic-saptapatal-pond",
+ "hash": "fcca821be472",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7166,
+ "text": "Recuperación del estanque Saptapatal (Saptapatal Pokhari). Saptapatal Pokhari es un estanque histórico de Lagankhel, en Lalitpur, que las fuentes vinculan con la época licchavi y con el antiguo sistema de agua de Patan. Tras estar a punto de perderse por las invasiones de terreno, los vecinos libraron una batalla legal de unos 15 años, y la Ciudad Metropolitana de Lalitpur restauró el estanque y lo abrió en agosto de 2026.",
+ "seconds": 26.765,
+ "charsPerSec": 15.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

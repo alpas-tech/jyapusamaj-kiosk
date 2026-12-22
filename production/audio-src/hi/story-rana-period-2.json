@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-2",
+ "hash": "a31fed448857",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7127,
+ "text": "1854 में एक नई कानूनी संहिता ने सभी नेवारों को एक ही जाति-श्रेणी में रख दिया। कुछ नेवार परिवारों ने शासकों के अधिकारियों के रूप में सेवा की, पर 1951 तक नेवारों को सेना में शामिल होने की अनुमति नहीं थी।",
+ "seconds": 22.445,
+ "charsPerSec": 8.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

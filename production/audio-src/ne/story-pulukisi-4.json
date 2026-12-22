@@ -1,0 +1,18 @@
+{
+ "id": "story-pulukisi-4",
+ "hash": "d139c7ec5dca",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7848,
+ "text": "बाजा, झ्याली र राँको बोक्नेसँगै पुलुकिसि जीवित देवी कुमारीको रथअगाडि नाच्दै बाटो खाली गर्न मद्दत गर्छ।",
+ "seconds": 8.24,
+ "charsPerSec": 12.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

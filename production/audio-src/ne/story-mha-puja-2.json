@@ -1,0 +1,18 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "94d881f6bb08",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7794,
+ "text": "हरेक मण्डल सेतो धुलोले कोरिएको आठ पत्रे कमल हो, जसको बीचमा तेलको घेरा र वरिपरि चामल र दालका गोलाकार हुन्छन्। यमदूतहरूका लागि थप दुईवटा मण्डल कोरिन्छन्।",
+ "seconds": 15.32,
+ "charsPerSec": 9.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

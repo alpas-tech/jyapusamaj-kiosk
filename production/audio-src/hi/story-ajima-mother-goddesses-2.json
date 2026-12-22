@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-2",
+ "hash": "8b1f18d291fa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7843,
+ "text": "बुद्ध ने उसके बच्चे छिपा दिए। बेचैन हारीती ने हर जगह खोजा, और आख़िरकार समझ गई कि दूसरी माताओं पर क्या बीती होगी।",
+ "seconds": 10.27,
+ "charsPerSec": 10.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

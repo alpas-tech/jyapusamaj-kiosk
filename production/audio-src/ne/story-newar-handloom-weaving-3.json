@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-handloom-weaving-3",
+ "hash": "fd0e818a56a3",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7325,
+ "text": "तयार कपडा छिपा रंगरेजकहाँ जान्थ्यो, जसलाई अहिले रञ्जितकार भनिन्छ। ललितपुरमा किसानहरू घरमै काफलको बोक्रा उमालेर धागो कालो रंगाउँथे।",
+ "seconds": 10.56,
+ "charsPerSec": 12.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

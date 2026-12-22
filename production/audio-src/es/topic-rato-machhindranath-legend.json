@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-legend",
+ "hash": "0a99bd100b8e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7470,
+ "text": "Cómo Rato Machhindranath trajo la lluvia. Una célebre leyenda cuenta que el yogui Gorakhnath se sentó sobre las serpientes del valle que dan la lluvia y provocó una sequía de doce años, hasta que su maestro Machhindranath fue traído al valle. Cuando Gorakhnath se levantó para saludarlo, las serpientes quedaron libres y volvió la lluvia.",
+ "seconds": 20.515,
+ "charsPerSec": 16.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

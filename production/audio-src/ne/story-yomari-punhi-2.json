@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-punhi-2",
+ "hash": "74775081e08b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7120,
+ "text": "एउटा स्थानीय किंवदन्तीअनुसार पाञ्चाल, अर्थात् आजको पनौतीका एक दम्पतीले पहिलोपटक योमरी बनाएका थिए। धनका देवता कुबेर भिखारीको भेषमा आए, उनीहरूको योमरी खाए र धनसम्पत्तिको आशीर्वाद दिए।",
+ "seconds": 16.68,
+ "charsPerSec": 10.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

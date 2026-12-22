@@ -1,0 +1,18 @@
+{
+ "id": "story-holi-in-newar-tradition-2",
+ "hash": "27648c04d2ed",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7420,
+ "text": "लामो बाँसलाई पहेँलो कपडाले बेरिन्छ, र टुप्पोमा रङ्गीचङ्गी कपडाको तीन तले छाता र अनारको रूखको हाँगो राखिन्छ।",
+ "seconds": 9.52,
+ "charsPerSec": 11.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

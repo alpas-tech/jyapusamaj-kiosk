@@ -1,0 +1,18 @@
+{
+ "id": "story-lost-wax-metal-casting-1",
+ "hash": "c05845407314",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7676,
+ "text": "पाटनको एउटा घरेलु कार्यशालामा एक कालिगड रालो र तेल मिसाइएको मौरीको मैन तताउँछन्, अनि बिस्तारै मैनबाट देवताको आकृति बनाउँछन्।",
+ "seconds": 11.76,
+ "charsPerSec": 10.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-2",
+ "hash": "bd97110b76a2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7298,
+ "text": "La tela se recubre con cola de búfalo y arcilla blanca, y luego se frota con una piedra hasta que la superficie está lista para la pintura.",
+ "seconds": 8.625,
+ "charsPerSec": 16.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

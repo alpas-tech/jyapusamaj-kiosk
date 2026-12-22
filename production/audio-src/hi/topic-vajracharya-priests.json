@@ -1,0 +1,20 @@
+{
+ "id": "topic-vajracharya-priests",
+ "hash": "f36b4e589e7f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7170,
+ "text": "वज्राचार्य पुरोहित (गुभाजु)। वज्राचार्य नेवारों के वंशानुगत, विवाहित बौद्ध पुरोहित हैं। कुल-पुरोहित (गुभाजु) के रूप में वे बौद्ध और बहुत से ज्यापू परिवारों के लिए जीवन-चक्र संस्कार, घर और दुकान के अनुष्ठान और मंदिर की पूजा करवाते हैं।",
+ "seconds": 22.715,
+ "charsPerSec": 10.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

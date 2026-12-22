@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-4",
+ "hash": "f849cb7c964a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7103,
+ "text": "वह स्थान ललितपुर, यानी ललित का नगर, कहलाने लगा। कथावाचक मानते हैं कि यह एक दंतकथा है, और नगर के और भी नाम हैं, जैसे पाटन और, नेपाल भाषा में, यल।",
+ "seconds": 14.445,
+ "charsPerSec": 9.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-1",
+ "hash": "56c9e41445ab",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7147,
+ "text": "लगभग 350 साल पहले ललितपुर के राजा श्रीनिवास मल्ल ने सपना देखा कि मातृ देवियाँ मूल चोक में उनके महल के आँगन में नाच रही हैं।",
+ "seconds": 13.05,
+ "charsPerSec": 9.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

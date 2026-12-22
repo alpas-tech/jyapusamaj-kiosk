@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-4",
+ "hash": "f7d049c76064",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7133,
+ "text": "Los registros dicen que un rey malla encargó danzas relacionadas en 1514 y que, en 1718, el rey Bhupatindra Malla regaló un cetro que aún se conserva.",
+ "seconds": 11.425,
+ "charsPerSec": 13.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

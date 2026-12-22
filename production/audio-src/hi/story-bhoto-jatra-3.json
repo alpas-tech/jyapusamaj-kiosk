@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-3",
+ "hash": "b82384ba8c2e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7941,
+ "text": "बाद में जावलाखेल में किसान ने एक अजनबी को अपनी बनियान पहने देखा। दोनों में से कोई यह साबित न कर सका कि वह उसकी है, इसलिए बनियान सुरक्षित रखने के लिए देवता बुंगद्यः को सौंप दी गई।",
+ "seconds": 15.145,
+ "charsPerSec": 11.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

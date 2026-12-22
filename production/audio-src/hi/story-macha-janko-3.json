@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "dba29df8b146",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7857,
+ "text": "कोई बुज़ुर्ग खीर का पहला निवाला देता है। फिर रिश्तेदार बारी-बारी से शिशु को खिलाते हैं और पीतल की थाली में रखे कई व्यंजनों में से थोड़ा-थोड़ा स्वाद चखाते हैं।",
+ "seconds": 12.995,
+ "charsPerSec": 12.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

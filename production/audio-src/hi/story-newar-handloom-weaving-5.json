@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-5",
+ "hash": "3e3d94aec526",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7255,
+ "text": "घर में बुनाई लगभग 1960 के दशक तक चलती रही। आज कारख़ाने का कपड़ा आम है, पर पटासी के नमूनों में अब भी करघों की याद बसी है।",
+ "seconds": 14.095,
+ "charsPerSec": 8.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

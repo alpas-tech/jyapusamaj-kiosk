@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-5",
+ "hash": "fd6daaab6ad4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7414,
+ "text": "अरनिको का निधन 1306 में चीन में हुआ। नेपाल उन्हें डाक टिकटों और अरनिको राजमार्ग के रूप में याद करता है, और वे देश के राष्ट्रीय प्रतीकों में से एक के रूप में सम्मानित हैं।",
+ "seconds": 17.27,
+ "charsPerSec": 9.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

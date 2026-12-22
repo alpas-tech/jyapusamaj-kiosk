@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-3",
+ "hash": "e24a290aa154",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7185,
+ "text": "राजा को बीमारी का कोई चिह्न नहीं दिखा। उसे किसान इतना सुंदर लगा कि उसने उसका नाम ललित रखा, जिसका अर्थ सुंदर है, और झरने पर एक जल-धारा बनवाने का आदेश दिया।",
+ "seconds": 15.895,
+ "charsPerSec": 9.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

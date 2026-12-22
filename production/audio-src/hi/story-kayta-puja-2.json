@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-2",
+ "hash": "0694d10b1788",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7855,
+ "text": "उसके मामा उसका सिर मूँड़ते हैं, बस एक छोटी-सी चोटी छोड़कर, जबकि उसकी बुआएँ कटे बाल इकट्ठा करती हैं। फिर वह कैता नामक साधारण कौपीन पहनता है।",
+ "seconds": 12.62,
+ "charsPerSec": 11.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

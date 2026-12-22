@@ -1,0 +1,20 @@
+{
+ "id": "topic-pimbahal-pokhari",
+ "hash": "10ade32cf847",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7966,
+ "text": "पिम बहाल पोखरी। पश्चिमी पाटन का एक बड़ा ऐतिहासिक तालाब, जिसके ऊपर देवी चंडेश्वरी का तीन छतों वाला पैगोडा मंदिर (1663) और एक प्राचीन श्वेत स्तूप है। दंतकथा के अनुसार इसे लाखे दैत्यों ने तांत्रिक गुरु गया बज्य के आदेश पर खोदा था।",
+ "seconds": 23.84,
+ "charsPerSec": 9.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

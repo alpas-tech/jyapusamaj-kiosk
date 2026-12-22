@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-2",
+ "hash": "666d59d2fce9",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7832,
+ "text": "Cada mañana, las bandas de los barrios tocan el Gunla Bajan mientras caminan hacia Swayambhu. La tradición dice que la música levantaba el ánimo de la gente durante las fuertes lluvias.",
+ "seconds": 11.145,
+ "charsPerSec": 16.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

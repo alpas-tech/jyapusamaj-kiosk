@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-4",
+ "hash": "75654d3119e9",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7961,
+ "text": "अभिलेख बताते हैं कि एक मल्ल राजा ने 1514 में इनसे जुड़े नृत्य करवाए थे, और 1718 में राजा भूपतींद्र मल्ल ने एक राजदंड दिया, जो आज भी सुरक्षित है।",
+ "seconds": 16.1,
+ "charsPerSec": 8.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

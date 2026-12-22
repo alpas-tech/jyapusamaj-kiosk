@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-4",
+ "hash": "c9f78dc2015d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7546,
+ "text": "हर साल उनकी मूर्ति पाटन में लगभग दो महीने तक ऊँचे रथ पर सवार होकर निकलती है, और जावलाखेल में समाप्त होती है, जहाँ उनकी पवित्र बनियान भीड़ को दिखाई जाती है।",
+ "seconds": 12.65,
+ "charsPerSec": 12.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-3",
+ "hash": "7b5c159c6aa1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7512,
+ "text": "दूसरे दिन देर रात मातृ देवियों की पालकियाँ टुंडीखेल में एकत्र होती हैं, और उनके अनुयायी जलती हुई मशालों का आदान-प्रदान करते हैं।",
+ "seconds": 9.925,
+ "charsPerSec": 12.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

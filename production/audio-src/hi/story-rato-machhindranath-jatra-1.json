@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-1",
+ "hash": "f05c4e5c5efa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7139,
+ "text": "दंतकथा कहती है कि बहुत पहले घाटी ने बारह साल बिना वर्षा के काटे। लोगों का विश्वास था कि वर्षा लाने वाले नागों को ध्यानमग्न गुरु गोरखनाथ ने बाँध रखा था। केवल मछिंद्रनाथ ही उन्हें मुक्त कर सकते थे।",
+ "seconds": 18.24,
+ "charsPerSec": 10.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

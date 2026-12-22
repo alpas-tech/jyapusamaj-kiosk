@@ -1,0 +1,18 @@
+{
+ "id": "story-yenya-indra-jatra-1",
+ "hash": "96e4dcdc090d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7357,
+ "text": "किंवदन्तीअनुसार इन्द्र आफ्नी आमाका लागि पारिजातको फूल टिप्न किसानको भेषमा पृथ्वीमा झरे। मरुका मानिसहरूले उनलाई समातेर चोर ठानी बाँधे।",
+ "seconds": 10.88,
+ "charsPerSec": 12.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

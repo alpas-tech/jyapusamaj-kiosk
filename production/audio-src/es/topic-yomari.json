@@ -1,0 +1,20 @@
+{
+ "id": "topic-yomari",
+ "hash": "fed32bcf6491",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7285,
+ "text": "Yomari. El yomari es un dumpling al vapor de harina de arroz de la cosecha nueva, con forma de gota y relleno de chaku (melaza) y sésamo o de khuwa. Es el corazón del Yomari Punhi, la fiesta de la luna llena de diciembre en que se da gracias por la cosecha del arroz.",
+ "seconds": 16.365,
+ "charsPerSec": 16.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

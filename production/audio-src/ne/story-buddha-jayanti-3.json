@@ -1,0 +1,18 @@
+{
+ "id": "story-buddha-jayanti-3",
+ "hash": "a9c2a2d01828",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7708,
+ "text": "काठमाडौं उपत्यकामा मानिसहरू घिउका बत्तीले झिलिमिली स्वयम्भू र बौद्धनाथ पुग्छन्, र नेवार बौद्धहरू यो दिनलाई स्वाँया पुन्हिका रूपमा मनाउँछन्।",
+ "seconds": 12.64,
+ "charsPerSec": 11.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

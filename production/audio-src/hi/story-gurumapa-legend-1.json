@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-1",
+ "hash": "a93df4488002",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7122,
+ "text": "पुराने काठमांडू के इतुम बहाल में केश चंद्र नाम का एक जुआरी रहता था। वह सब कुछ हार गया, अपनी थाली तक, इसलिए उसकी बहन ने उसे फ़र्श पर चावल परोसे।",
+ "seconds": 14.945,
+ "charsPerSec": 9.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

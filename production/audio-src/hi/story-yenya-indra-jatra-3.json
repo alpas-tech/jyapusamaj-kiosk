@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-3",
+ "hash": "5103b2acb705",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7698,
+ "text": "हर साल उत्सव तब शुरू होता है जब काठमांडू के हनुमान ढोका के सामने इंद्र की ध्वजा वाला ऊँचा खंभा खड़ा किया जाता है।",
+ "seconds": 9.75,
+ "charsPerSec": 11.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

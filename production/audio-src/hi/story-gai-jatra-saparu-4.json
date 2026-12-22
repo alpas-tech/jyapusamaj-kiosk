@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-4",
+ "hash": "f29875f65de6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7254,
+ "text": "संगीतकार और डंडा-नर्तक साथ जुड़ जाते हैं, और शाम को हास्य कलाकार नेताओं और समाज का मज़ाक उड़ाते हैं। पाटन में जुलूस अपेक्षाकृत शांत होता है, और अगला दिन मतया का होता है।",
+ "seconds": 14.345,
+ "charsPerSec": 11.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

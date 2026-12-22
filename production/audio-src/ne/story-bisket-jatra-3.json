@@ -1,0 +1,18 @@
+{
+ "id": "story-bisket-jatra-3",
+ "hash": "185f4dfbd917",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7613,
+ "text": "सहरको माथिल्लो र तल्लो भागका मानिसहरू रथको डोरी विपरीत दिशामा तान्छन्। जित्नेहरूले रथ आफ्नो भागतिर लैजान्छन्।",
+ "seconds": 8.56,
+ "charsPerSec": 12.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

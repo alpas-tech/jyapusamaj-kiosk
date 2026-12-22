@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhau-baji",
+ "hash": "a0fb1ab5f07a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7247,
+ "text": "धौ बजी (चिवड़े के साथ दही)। धौ बजी, यानी चिवड़े के साथ दही, नेवार खेती और अनुष्ठान को जोड़ती है। इसे असार 15 को धान की रोपाई के बाद खाया जाता है, दावतों में मिठाई के रूप में परोसा जाता है, और गर्भवती स्त्रियों को तथा जन्मदिनों पर खिलाया जाता है।",
+ "seconds": 23.69,
+ "charsPerSec": 10.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

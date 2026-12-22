@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-2",
+ "hash": "814c55ed60d2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7862,
+ "text": "मोम की आकृति पर गोबर मिली महीन मिट्टी की परत चढ़ाई जाती है, फिर धान की भूसी मिली मोटी मिट्टी की। हर परत को अगली से पहले सूखना होता है।",
+ "seconds": 13.645,
+ "charsPerSec": 9.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

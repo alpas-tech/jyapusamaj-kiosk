@@ -1,0 +1,18 @@
+{
+ "id": "story-holi-in-newar-tradition-4",
+ "hash": "71d76e8fa9f2",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7233,
+ "text": "एक हप्तापछि होली पुन्हीमा मानिसहरू रङ खेल्छन्। त्यही साँझ चीर ढालेर जलाइन्छ, जुन क्रूरतामाथि असलको जितको प्रतीक हो।",
+ "seconds": 9.6,
+ "charsPerSec": 11.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

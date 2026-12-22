@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-1",
+ "hash": "5c07a3afd03f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7207,
+ "text": "पुराने नेवा परिवारों में दुल्हन को एक चरखा और बीज अलग करने की चरखी मिलती थी। कपड़ा बनाना घर चलाने का हिस्सा था।",
+ "seconds": 11.545,
+ "charsPerSec": 9.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

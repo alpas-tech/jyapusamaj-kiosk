@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-1",
+ "hash": "0fa7002715ef",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7634,
+ "text": "दंतकथा कहती है कि पाटन के राजा सिद्धि नरसिंह मल्ल ने स्वप्न देखा कि देवता कृष्ण और राधा उनके महल के ठीक सामने खड़े हैं।",
+ "seconds": 11.9,
+ "charsPerSec": 10.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

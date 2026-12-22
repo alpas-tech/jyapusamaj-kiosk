@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-buddhism",
+ "hash": "2ddf50c88dd3",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7853,
+ "text": "नेवार बौद्ध धर्म (वज्रयान)। नेवार बौद्ध धर्म नेवारों का वज्रयान बौद्ध धर्म है, जिसे विवाहित गृहस्थ पुरोहित, वज्राचार्य और शाक्य, मठ-आँगनों (बहा) में जीवित रखे हुए हैं। पाटन घाटी के तीन पुराने नगरों में सबसे अधिक बौद्ध नगर है।",
+ "seconds": 22.34,
+ "charsPerSec": 10.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

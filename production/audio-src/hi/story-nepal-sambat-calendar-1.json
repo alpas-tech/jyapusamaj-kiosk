@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-1",
+ "hash": "a7dc2a34a481",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7586,
+ "text": "सन् 879 में काठमांडू घाटी में वर्षों की गिनती का एक नया तरीका शुरू हुआ। वह नेपाल संवत, यानी नेपाल का संवत, कहलाया।",
+ "seconds": 12.595,
+ "charsPerSec": 9.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

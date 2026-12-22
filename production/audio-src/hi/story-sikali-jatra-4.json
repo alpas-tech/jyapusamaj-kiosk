@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-4",
+ "hash": "75b404977f2d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7261,
+ "text": "तीन गुठियों के सदस्य पुराने मुखौटे, गहने और राजसी साज-सज्जा पहनकर चौदह देवता बनते हैं। उनका नृत्य तब शुरू होता है जब संगीतकार बजाते हैं और देवताओं को हवा में ऊँचा उठाया जाता है।",
+ "seconds": 15.82,
+ "charsPerSec": 11.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

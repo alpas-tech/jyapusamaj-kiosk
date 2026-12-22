@@ -1,0 +1,20 @@
+{
+ "id": "topic-mahabouddha-temple",
+ "hash": "39408aa24888",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7174,
+ "text": "महाबौद्ध मंदिर। पाटन में एक आँगन में बसा ऊँचा शिखर शैली का बौद्ध मंदिर, जो भारत के बोधगया के महाबोधि मंदिर की तर्ज़ पर बना है। इसकी टेराकोटा ईंटों में से हर एक पर बुद्ध की आकृति छपी है, जिससे इसे \"हज़ार बुद्धों का मंदिर\" नाम मिला।",
+ "seconds": 22.49,
+ "charsPerSec": 10.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

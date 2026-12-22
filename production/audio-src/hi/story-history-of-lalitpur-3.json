@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-3",
+ "hash": "4a592ee8791a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7556,
+ "text": "1619 में सिद्धि नरसिंह मल्ल ने पाटन को स्वतंत्र घोषित कर दिया। उन्होंने पत्थर का कृष्ण मंदिर बनवाया और नेपाल भाषा में नाटक लिखे, फिर धार्मिक जीवन के लिए सिंहासन छोड़ दिया।",
+ "seconds": 18.495,
+ "charsPerSec": 9.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

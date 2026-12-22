@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-4",
+ "hash": "7d7b7cc9c3c1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7514,
+ "text": "पाँचवें दिन, किजा पूजा, बहनें भाइयों की पूजा लंबी बातियों, पवित्र धागों और फलों से करती हैं, और भाई बदले में उपहार देते हैं।",
+ "seconds": 9.575,
+ "charsPerSec": 12.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

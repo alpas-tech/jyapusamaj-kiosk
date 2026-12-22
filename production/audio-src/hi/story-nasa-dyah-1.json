@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-1",
+ "hash": "bd3e67d13e73",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7933,
+ "text": "नेवार नगर की किसी पुरानी गली में चलें तो आपको दीवार में त्रिकोण आकार के छोटे छेद मिल सकते हैं। यह संगीत और नृत्य के देवता नासः द्यः का देवालय है।",
+ "seconds": 12.72,
+ "charsPerSec": 11.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

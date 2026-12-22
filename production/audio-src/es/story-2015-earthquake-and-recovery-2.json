@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-2",
+ "hash": "40804fa84e9a",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7176,
+ "text": "En una semana, voluntarios locales recogieron de entre los escombros las piezas de madera tallada y de piedra y las guardaron a salvo en el patio del Museo de Patan.",
+ "seconds": 9.75,
+ "charsPerSec": 16.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

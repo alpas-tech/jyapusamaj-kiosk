@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-4",
+ "hash": "098c289a8f09",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7610,
+ "text": "उनका अंतिम कार्य स्वयंभू के पास तीन मीटर से ऊँची सुनहरी शाक्यमुनि बुद्ध की प्रतिमा थी। उनका निधन 1957 में हुआ, और उनके पुत्रों ने उसे पूरा किया।",
+ "seconds": 16.195,
+ "charsPerSec": 8.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

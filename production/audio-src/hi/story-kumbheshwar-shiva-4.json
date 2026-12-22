@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-4",
+ "hash": "e289ed0bb384",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7651,
+ "text": "अगले दिन भीड़ स्नान करती है, पवित्र धागे बाँधती है, और झाँकरी ओझाओं को अपने ढोलों पर नाचते देखती है। नेवार परिवार घर जाकर क्वाती खाते हैं, जो अंकुरित सेम का सूप है।",
+ "seconds": 14.195,
+ "charsPerSec": 11.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

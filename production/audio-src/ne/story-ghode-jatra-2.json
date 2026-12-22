@@ -1,0 +1,18 @@
+{
+ "id": "story-ghode-jatra-2",
+ "hash": "579a3f363435",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7741,
+ "text": "उसलाई धपाइसकेपछि पनि उसको आत्मा फर्केला कि भन्ने डर मानिसहरूमा थियो। त्यसैले हरेक वर्ष चैत औंसीका दिन त्यो जमिनलाई दबाइराख्न घोडाहरू दौडाइन्छ।",
+ "seconds": 11.76,
+ "charsPerSec": 12.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

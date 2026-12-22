@@ -1,0 +1,20 @@
+{
+ "id": "topic-navadurga-dance",
+ "hash": "0c684d8c6803",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7432,
+ "text": "Danza Navadurga (Thecho, Lalitpur). La danza enmascarada de la diosa Navadurga Bhawani de Thecho, una aldea newar de Lalitpur. Bailarines que encarnan a las diosas y a sus acompañantes actúan durante el Dashain, también en Mul Chowk, en la plaza Durbar de Patan, y en un gran jatra que se celebra cada 12 años.",
+ "seconds": 19.215,
+ "charsPerSec": 16.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

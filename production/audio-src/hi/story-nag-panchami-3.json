@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-3",
+ "hash": "a474d516f1e4",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7121,
+ "text": "चित्रकार लकड़ी के ठप्पों से साँप की रूपरेखाएँ छापते हैं और त्योहार के लिए उन्हें हाथ से रंगते हैं।",
+ "seconds": 7.375,
+ "charsPerSec": 13.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

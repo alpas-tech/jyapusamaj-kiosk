@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-people",
+ "hash": "023d8b2c76ee",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7156,
+ "text": "नेवार (नेवा) लोग। नेवार काठमांडू घाटी और उसके आसपास के मूल निवासी हैं। उनके नगर, मंदिर, शिल्प, त्योहार और भाषा, नेपाल भाषा, मिलकर नेपाल की ऐतिहासिक विरासत का बड़ा हिस्सा बनाते हैं, जिसमें ललितपुर (पाटन) नगर भी शामिल है।",
+ "seconds": 21.59,
+ "charsPerSec": 10.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

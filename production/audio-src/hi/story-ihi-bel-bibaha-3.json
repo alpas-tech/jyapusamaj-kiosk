@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-3",
+ "hash": "d9d61acaf271",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7585,
+ "text": "दो दिन तक पुरोहित संस्कार करवाता है। हर पिता अपनी पुत्री को गोद में बिठाकर उसे देवता को सौंपता है, और कन्या सात प्रतीकात्मक कदम चलती है।",
+ "seconds": 12.245,
+ "charsPerSec": 11.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

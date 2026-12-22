@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-2",
+ "hash": "9bfc08d226ab",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7874,
+ "text": "उनका श्वेत हाथी, पुलुकिसि, अकेला रह गया और अपने स्वामी को ढूँढते हुए गलियों में भटकने लगा।",
+ "seconds": 8.725,
+ "charsPerSec": 10.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

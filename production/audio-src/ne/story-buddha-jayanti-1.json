@@ -1,0 +1,18 @@
+{
+ "id": "story-buddha-jayanti-1",
+ "hash": "71646d9374e6",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7421,
+ "text": "बुद्धको जन्म अहिलेको नेपालमा पर्ने लुम्बिनीमा भएको थियो। बौद्धहरू वैशाख पूर्णिमाका दिन उनको जन्म सम्झन्छन्।",
+ "seconds": 9.68,
+ "charsPerSec": 11.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

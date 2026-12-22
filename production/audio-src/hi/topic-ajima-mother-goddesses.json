@@ -1,0 +1,20 @@
+{
+ "id": "topic-ajima-mother-goddesses",
+ "hash": "0a2dae4f0261",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7178,
+ "text": "अजिमा (मातृ देवियाँ) और हारीती। अजिमा, \"दादी-माँ\", वह नाम है जो नेवार रक्षक मातृ देवियों के एक समूह को देते हैं, जिनका सम्मान हिंदू और बौद्ध दोनों करते हैं। सबसे प्रसिद्ध हारीती (हारिती) हैं, जो बच्चों की बीमारियों, खासकर चेचक, से रक्षा करती हैं।",
+ "seconds": 21.965,
+ "charsPerSec": 11.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-sakimila-punhi-1",
+ "hash": "a14e84fc7b12",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7680,
+ "text": "सकिमिला पुन्हि नेपाल संवत्को पहिलो महिना कछलाको पूर्णिमामा पर्छ, जुन कात्तिक पूर्णिमासँगै पर्छ।",
+ "seconds": 8.08,
+ "charsPerSec": 11.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

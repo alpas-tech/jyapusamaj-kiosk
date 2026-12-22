@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-2",
+ "hash": "000564b01cdc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7207,
+ "text": "एक रात राजा के घर का कोई व्यक्ति उसके पीछे गया और उसने देवी को देख लिया। रहस्य टूटने से क्रोधित होकर वे अंतर्ध्यान हो गईं।",
+ "seconds": 12.67,
+ "charsPerSec": 9.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-2",
+ "hash": "c8f85ec5e1fa",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7491,
+ "text": "एक स्थानीय दंतकथा कहती है कि पांचाल, आज के पनौती, के एक दंपती ने सबसे पहले योमरी बनाई। धन के देवता कुबेर भिखारी के वेश में आए, उनकी योमरी खाई और उन्हें संपन्नता का आशीर्वाद दिया।",
+ "seconds": 15.895,
+ "charsPerSec": 11.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

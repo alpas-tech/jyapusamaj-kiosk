@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-3",
+ "hash": "496aaf2185ca",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7522,
+ "text": "Tiene dos templos, uno en la aldea de Bungamati y otro en Ta Baha, en Patan, y pasa parte de cada año en cada uno.",
+ "seconds": 6.825,
+ "charsPerSec": 16.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

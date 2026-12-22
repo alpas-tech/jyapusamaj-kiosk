@@ -1,0 +1,18 @@
+{
+ "id": "story-bhoto-jatra-1",
+ "hash": "5349f9d19198",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7756,
+ "text": "किंवदन्ती अनुसार, नागराजा कर्कोटक नागकी रानी बिरामी परिन्। एक ज्यापु किसानले उनलाई निको पारे। कोही भन्छन् उनले जडीबुटी प्रयोग गरे, कोही भन्छन् आफ्नै शरीरबाट माडेको मयल मात्र प्रयोग गरे।",
+ "seconds": 17.08,
+ "charsPerSec": 10.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

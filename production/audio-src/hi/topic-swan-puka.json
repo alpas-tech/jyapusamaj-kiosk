@@ -1,0 +1,20 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "cbe137a4a492",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7100,
+ "text": "स्वाँ पुका। स्वाँ पुका नेवार दावत का व्यंजन है, जिसमें फेफड़ों में मसालेदार घोल भरकर उन्हें उबाला, काटा और तला जाता है। इसे परंपरा से खास भोजों में मुख्य भोजन के बाद और मिठाई से पहले परोसा जाता है।",
+ "seconds": 19.665,
+ "charsPerSec": 10.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

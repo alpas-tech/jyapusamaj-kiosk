@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-3",
+ "hash": "67627090195e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7477,
+ "text": "आज नेपाली सेना टुंडीखेल में राष्ट्राध्यक्ष के सामने घुड़सवारी के प्रदर्शन करती है, जबकि नेवार परिवार घर पर भोज करते हैं। ललितपुर में बाल कुमारी में एक अकेले घोड़े की दौड़ कराई जाती है।",
+ "seconds": 15.595,
+ "charsPerSec": 11.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

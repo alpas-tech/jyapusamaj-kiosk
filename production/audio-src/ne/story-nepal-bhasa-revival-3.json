@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-bhasa-revival-3",
+ "hash": "891465d50cdd",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7955,
+ "text": "सन् उन्नाइस सय चालीसमा शासनले चित्तधर हृदयजस्ता लेखकहरूलाई जेल हाल्यो। उनले जेलमै बुद्धको जीवनमा आधारित एउटा महाकाव्य रचे। सन् उन्नाइस सय चवालीसमा यो भाषामा लेखेकै कारण आठ जना बौद्ध भिक्षुलाई देश निकाला गरियो।",
+ "seconds": 16.2,
+ "charsPerSec": 12.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

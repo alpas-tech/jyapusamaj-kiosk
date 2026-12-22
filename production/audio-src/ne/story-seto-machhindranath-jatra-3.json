@@ -1,0 +1,18 @@
+{
+ "id": "story-seto-machhindranath-jatra-3",
+ "hash": "c094ed1d8424",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7977,
+ "text": "तीन दिनसम्म भीडले रथलाई असन, दरबार क्षेत्र हुँदै लगनसम्म तान्छ, र बत्ती तथा मरुवाका फूल चढाउँछ।",
+ "seconds": 8.8,
+ "charsPerSec": 10.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

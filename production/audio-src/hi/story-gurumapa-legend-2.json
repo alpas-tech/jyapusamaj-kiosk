@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "601b4fa5a81c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7383,
+ "text": "शर्मिंदा होकर वह भोजन जंगल में ले गया और सो गया। कबूतरों ने उसे खा लिया और दया करके बीट छोड़ दी, जो सोना बन गई।",
+ "seconds": 11.645,
+ "charsPerSec": 9.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

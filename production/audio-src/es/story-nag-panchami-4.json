@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "179de08cf32b",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7723,
+ "text": "El quinto día de la mitad clara de Shrawan, el cabeza de cada hogar pega la imagen sobre la puerta principal y ofrece leche y hierba a los dioses serpiente.",
+ "seconds": 9.325,
+ "charsPerSec": 16.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-jatra",
+ "hash": "37ca1d6c3cc5",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7986,
+ "text": "Jatra de Rato Machhindranath (Jatra de Bunga Dyah). La gran fiesta de los carros de Lalitpur, en la que un imponente carro de madera de la deidad de la lluvia Bunga Dyah (Rato Machhindranath) se construye en Pulchowk y se arrastra por Patan durante cerca de un mes, hasta terminar con el Bhoto Jatra en Jawalakhel.",
+ "seconds": 17.995,
+ "charsPerSec": 17.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-4",
+ "hash": "39b1b50dd36a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7136,
+ "text": "दूल्हे के घर में घर की वरिष्ठ स्त्री उसके पैर लाल चावल की बियर से धोती है। दुल्हन एक बड़ी चाबी का एक सिरा थामे भीतर जाती है, जो संकेत है कि अब यह उसका घर है।",
+ "seconds": 13.245,
+ "charsPerSec": 11.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

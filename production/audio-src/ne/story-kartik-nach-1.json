@@ -1,0 +1,18 @@
+{
+ "id": "story-kartik-nach-1",
+ "hash": "67506e13cce1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7083,
+ "text": "सत्रौं शताब्दीमा राजा सिद्धिनरसिंह मल्लले पाटनमा राज गर्थे। एउटा चर्चित विवरणअनुसार उनका गुरुहरूले राज्यमाथि अशुभ सङ्केत देखिएको चेतावनी दिए र भयानक बलि दिन सुझाए। विष्णुका भक्त राजाले भने अर्कै बाटो रोजे।",
+ "seconds": 18.36,
+ "charsPerSec": 11.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

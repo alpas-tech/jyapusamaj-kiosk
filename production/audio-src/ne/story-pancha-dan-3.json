@@ -1,0 +1,18 @@
+{
+ "id": "story-pancha-dan-3",
+ "hash": "b78c66e9f3ac",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7698,
+ "text": "चोकहरूमा दीपङ्करका मूर्ति र पौभा चित्र प्रदर्शन गरिन्छन्। पाटनमा जुलुस नाग बहाःमा दीपङ्करका मूर्तिहरूसँगै टुङ्गिन्छ।",
+ "seconds": 9.52,
+ "charsPerSec": 12.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

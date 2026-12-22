@@ -1,0 +1,20 @@
+{
+ "id": "topic-kathmandu-valley",
+ "hash": "483d6a489ed2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7665,
+ "text": "काठमांडू घाटी। मध्य नेपाल की कटोरे के आकार की घाटी, जिसका प्रशासन काठमांडू, ललितपुर और भक्तपुर जिलों के माध्यम से होता है। यह नेवारों की मातृभूमि है और इसमें पाटन दरबार स्क्वायर सहित यूनेस्को के सात विश्व धरोहर स्मारक क्षेत्र हैं।",
+ "seconds": 22.44,
+ "charsPerSec": 10.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

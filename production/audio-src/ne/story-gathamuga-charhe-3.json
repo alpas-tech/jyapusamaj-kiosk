@@ -1,0 +1,18 @@
+{
+ "id": "story-gathamuga-charhe-3",
+ "hash": "460b0f602ebb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7338,
+ "text": "साँझ राक्षसको रूपमा रङ्गिएको एक जना मानिस मसाल बोकेकाहरूसँगै खाना माग्दै घुम्छ, र पुतलाको तीन फेरा लगाउँछ।",
+ "seconds": 10.56,
+ "charsPerSec": 10.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

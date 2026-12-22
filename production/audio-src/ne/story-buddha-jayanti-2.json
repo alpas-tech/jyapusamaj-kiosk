@@ -1,0 +1,18 @@
+{
+ "id": "story-buddha-jayanti-2",
+ "hash": "62d5b98138c0",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7794,
+ "text": "परम्परा अनुसार, उनको बुद्धत्व प्राप्ति र महापरिनिर्वाण पनि यही पूर्णिमाको दिन परेको थियो।",
+ "seconds": 7.84,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

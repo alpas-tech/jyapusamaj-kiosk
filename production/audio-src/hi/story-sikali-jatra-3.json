@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-3",
+ "hash": "c74dac7554a1",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7348,
+ "text": "सफ़ेद वस्त्र पहने पुरोहित जुलूस की अगुवाई करते हैं, जबकि देवी को लकड़ी के रथ में गाँव में घुमाया जाता है और सिकाली मंदिर के सामने विश्राम कराया जाता है।",
+ "seconds": 11.75,
+ "charsPerSec": 12.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

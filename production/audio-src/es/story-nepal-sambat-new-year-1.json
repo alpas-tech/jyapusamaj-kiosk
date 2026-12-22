@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "86539168645b",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7185,
+ "text": "El folclore habla del comerciante Sankhadhar Sakhwa, de quien se dice que convirtió la arena en oro y lo usó para pagar las deudas de toda la gente del valle.",
+ "seconds": 9.25,
+ "charsPerSec": 17.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

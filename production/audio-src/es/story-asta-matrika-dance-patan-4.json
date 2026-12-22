@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-4",
+ "hash": "04a7d76ea710",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7820,
+ "text": "Cada Dashain, desde el Ghatasthapana y durante once días, las diosas enmascaradas bailan en Mul Chowk y Mangal Bazar. El último día bailan todas juntas.",
+ "seconds": 10.12,
+ "charsPerSec": 15.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

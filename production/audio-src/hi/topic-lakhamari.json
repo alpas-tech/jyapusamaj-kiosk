@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhamari",
+ "hash": "5eaeac6f37bc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7301,
+ "text": "लाखामारी। लाखामारी चीनी में लिपटी तली हुई आटे की बड़ी, कुरकुरी नेवार मिठाई है, जो कई आकारों में बनती है। यह विवाह की मिठाई के रूप में सबसे प्रसिद्ध है: दूल्हे का परिवार इसे विवाह के निमंत्रण के साथ दुल्हन के परिवार को भेजता है।",
+ "seconds": 21.865,
+ "charsPerSec": 10.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

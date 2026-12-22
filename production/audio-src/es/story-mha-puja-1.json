@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-1",
+ "hash": "5f2d463daaf9",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7972,
+ "text": "En la primera tarde del año del Nepal Sambat, las familias newar limpian sus casas y preparan en el suelo una fila de mandalas.",
+ "seconds": 7.75,
+ "charsPerSec": 16.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

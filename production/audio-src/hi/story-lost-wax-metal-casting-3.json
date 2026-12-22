@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-3",
+ "hash": "3d2597626ab0",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7108,
+ "text": "साँचे को गरम किया जाता है। मोम पिघलकर बह जाता है और आकृति के ठीक आकार का एक खोखल रह जाता है।",
+ "seconds": 10.695,
+ "charsPerSec": 8.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

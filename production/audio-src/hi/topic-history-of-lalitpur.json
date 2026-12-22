@@ -1,0 +1,20 @@
+{
+ "id": "topic-history-of-lalitpur",
+ "hash": "5da05793f978",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7413,
+ "text": "ललितपुर (पाटन) का इतिहास। लिच्छवि काल के व्यापार और धर्म के केंद्र से पाटन 1482 से 1768 में गोरखा द्वारा अपने विलय तक एक स्वतंत्र मल्ल राज्य की राजधानी बना। इसके राजाओं, सामंतों और गुठियों ने वे मंदिर और महल-चौक बनाए जो आज भी नगर की पहचान हैं।",
+ "seconds": 26.69,
+ "charsPerSec": 9.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

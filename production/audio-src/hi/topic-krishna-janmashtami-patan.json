@@ -1,0 +1,20 @@
+{
+ "id": "topic-krishna-janmashtami-patan",
+ "hash": "d9857f48fc50",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7930,
+ "text": "पाटन के कृष्ण मंदिर में कृष्ण जन्माष्टमी। कृष्ण का जन्मदिन, जो भाद्र के कृष्ण पक्ष की अष्टमी को मनाया जाता है, जब पाटन दरबार स्क्वायर के 17वीं सदी के पत्थर के कृष्ण मंदिर में हज़ारों लोग कतार लगाते हैं और कृष्ण की शोभायात्रा नगर से गुज़रती है।",
+ "seconds": 21.07,
+ "charsPerSec": 11.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

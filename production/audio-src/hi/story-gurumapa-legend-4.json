@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-4",
+ "hash": "a32fa2f7ebff",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7029,
+ "text": "गुरुमापा इतुम बहाल की अटारी में रहता था, और बच्चे गायब होने लगे। चिंतित पड़ोसियों को कोई उपाय ढूँढना पड़ा।",
+ "seconds": 11.07,
+ "charsPerSec": 9.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "3fe80f924ef6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7122,
+ "text": "Cuando los jóvenes tamborileros empiezan a aprender, su maestro lleva la bendición del dios desde su santuario a la casa de aprendizaje, y los alumnos veneran cada día un pequeño platillo de arcilla.",
+ "seconds": 12.05,
+ "charsPerSec": 16.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

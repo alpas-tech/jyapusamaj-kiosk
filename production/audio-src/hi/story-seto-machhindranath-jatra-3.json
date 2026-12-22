@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-3",
+ "hash": "8910a1a64f0a",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7558,
+ "text": "तीन दिनों तक भीड़ रथ को असन, दरबार स्क्वायर से होते हुए लगन तक खींचती है, दीपक और सुगंधित मरुआ के फूल चढ़ाते हुए।",
+ "seconds": 9.625,
+ "charsPerSec": 11.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

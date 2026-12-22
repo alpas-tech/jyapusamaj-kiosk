@@ -1,0 +1,20 @@
+{
+ "id": "topic-repousse-metalwork",
+ "hash": "be9e526ba0c6",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7768,
+ "text": "El trabajo del metal repujado. En el repujado (thojya, «trabajo a martillo»), los artesanos newar golpean una lámina de cobre por ambos lados sobre una base de resina, aceite y polvo de ladrillo para levantar imágenes en relieve. Este método produjo en Patan puertas doradas, toranas y cubiertas de santuarios, como la Puerta Dorada de Mul Chowk.",
+ "seconds": 21.54,
+ "charsPerSec": 16.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

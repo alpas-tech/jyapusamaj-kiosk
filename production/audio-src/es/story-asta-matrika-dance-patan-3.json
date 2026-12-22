@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-3",
+ "hash": "46f15b73ccb5",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7811,
+ "text": "Se dice que el rey eligió a familias shakya y bajracharya por su conocimiento del ritual. Antes de bailar, los intérpretes se rapan la cabeza, ayunan y se mantienen puros.",
+ "seconds": 11.02,
+ "charsPerSec": 15.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

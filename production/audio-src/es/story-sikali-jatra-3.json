@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-3",
+ "hash": "dd8569a79e91",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7295,
+ "text": "Sacerdotes con túnicas blancas encabezan la procesión mientras la diosa es llevada por la aldea en un carro de madera y descansa frente al templo de Sikali.",
+ "seconds": 9.9,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

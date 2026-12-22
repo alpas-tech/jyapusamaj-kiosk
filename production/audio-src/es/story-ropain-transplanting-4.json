@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "e0f4d6450911",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7923,
+ "text": "Los mayores reparten cuajada mezclada con arroz aplastado a los cansados sembradores. Se cree que les devuelve las fuerzas después de un largo día en los campos.",
+ "seconds": 10.17,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

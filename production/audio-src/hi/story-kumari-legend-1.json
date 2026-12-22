@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-1",
+ "hash": "51a784d81b1e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7670,
+ "text": "दंतकथा कहती है कि देवी तलेजू हर रात एक मल्ल राजा के पास त्रिपासा नाम का पासे का खेल खेलने आती थीं। उनकी एक ही शर्त थी कि वह किसी को न बताए।",
+ "seconds": 14.395,
+ "charsPerSec": 9.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-2",
+ "hash": "c8ce89572c2e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7526,
+ "text": "नृत्य से पहले कलाकार देवगृह में प्रार्थना करते हैं और देवियों तथा उनकी सहचरियों के मुखौटे, पोशाकें और गहने पहनते हैं।",
+ "seconds": 11.275,
+ "charsPerSec": 10.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

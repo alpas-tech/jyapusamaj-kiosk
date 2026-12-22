@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-1",
+ "hash": "95d5eb9a014c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7886,
+ "text": "सिद्धि नरसिंह मल्ल का जन्म 1606 में पाटन में हुआ। 1619 में जब काठमांडू के राजा की मृत्यु हुई, तो उन्होंने पाटन को स्वतंत्र घोषित कर दिया और उसके राजा बन गए।",
+ "seconds": 18.17,
+ "charsPerSec": 8.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

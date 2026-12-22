@@ -1,0 +1,18 @@
+{
+ "id": "story-mahakali-pyakhan-3",
+ "hash": "e033bfcc89b4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "musician",
+  "voice": "nepal_male"
+ },
+ "seed": 7857,
+ "text": "महाकाली, कुमारी र महालक्ष्मी आफ्ना सहचरहरूसँग आक्रमणको योजना बनाउँछन्। उनीहरू एकएक गर्दै राक्षससँग लड्छन्, र लडाइँका बीचबीचमा सहचरहरू नाच्छन्।",
+ "seconds": 12.08,
+ "charsPerSec": 11.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

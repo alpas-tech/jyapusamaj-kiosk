@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-2",
+ "hash": "44ec21ac6208",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7740,
+ "text": "परंपरा मानती है कि उनकी ज्ञान-प्राप्ति और महापरिनिर्वाण भी इसी पूर्णिमा के दिन हुए।",
+ "seconds": 6.875,
+ "charsPerSec": 12.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

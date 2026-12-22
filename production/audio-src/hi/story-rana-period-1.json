@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-1",
+ "hash": "cd9934c742ef",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7911,
+ "text": "1846 में कोत हत्याकांड के नाम से याद की जाने वाली एक खूनी रात के बाद जंग बहादुर राणा ने सत्ता सँभाली। सौ वर्ष से अधिक समय तक उनके परिवार ने प्रधानमंत्रियों के रूप में नेपाल पर शासन किया, जबकि राजाओं की बहुत कम चलती थी।",
+ "seconds": 22.82,
+ "charsPerSec": 9.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-4",
+ "hash": "8d99afdcfe80",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7891,
+ "text": "नेवार उस्ताद शिल्पकारों ने नई लकड़ी तराशी और ईंटें दोबारा जमाईं, बचाए गए मूल हिस्सों को नई संरचनात्मक मज़बूती के साथ जोड़ते हुए।",
+ "seconds": 12.65,
+ "charsPerSec": 10.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

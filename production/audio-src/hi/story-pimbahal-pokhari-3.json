@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-3",
+ "hash": "e5b34cb82628",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7458,
+ "text": "बाद में 1663 में तालाब के उत्तरी किनारे पर देवी चंडेश्वरी का मंदिर बना।",
+ "seconds": 8.65,
+ "charsPerSec": 8.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-5",
+ "hash": "d39d5dc38dce",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7982,
+ "text": "उन्होंने गुरुमापा को टुंडीखेल के खुले मैदान में जाने के लिए मना लिया। बदले में हर साल वे उसके लिए चावल और भैंस के मांस का बड़ा भोज ले जाते हैं।",
+ "seconds": 14.37,
+ "charsPerSec": 9.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

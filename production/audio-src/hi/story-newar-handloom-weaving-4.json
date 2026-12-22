@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-4",
+ "hash": "d55f88432cff",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7346,
+ "text": "अपने खाली समय में ज्यापू पुरुष और स्त्रियाँ हाथ के करघों पर बैठकर लाल किनारी वाली काली साड़ी बुनते थे।",
+ "seconds": 9.65,
+ "charsPerSec": 10.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

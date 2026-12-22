@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-3",
+ "hash": "4f6664045c13",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7481,
+ "text": "Cuando llegan las lluvias, las familias corren a los campos. Hacia el día quince de Asar, los plantones se trasplantan en el barro. Los agricultores jyapu llaman a esta temporada tan ajetreada sinajya: trabajo que no puede esperar.",
+ "seconds": 14.84,
+ "charsPerSec": 15.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

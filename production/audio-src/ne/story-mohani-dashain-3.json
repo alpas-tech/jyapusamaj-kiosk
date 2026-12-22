@@ -1,0 +1,18 @@
+{
+ "id": "story-mohani-dashain-3",
+ "hash": "1bb6b3092419",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7429,
+ "text": "नवौँ दिन मानिसहरू आफूलाई पाल्ने औजारहरूको सम्मान गर्छन्, तराजु, तान, मेसिन र सवारीसाधन। काठमाडौं दरबार क्षेत्रको तलेजु मन्दिर त्यही दिन मात्र आम जनताका लागि खुल्छ, पाटनको मन्दिरबारे स्रोतहरू फरकफरक कुरा भन्छन्।",
+ "seconds": 18.36,
+ "charsPerSec": 11.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

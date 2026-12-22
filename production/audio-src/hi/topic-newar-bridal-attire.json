@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-bridal-attire",
+ "hash": "2664ac76c4fb",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7754,
+ "text": "नेवा दुल्हन की पोशाक। नेवा दुल्हन लाल और सुनहरी ज़री की साड़ी, सुनहरे कपड़े का ब्लाउज़ और उतना सोना पहनती है जितना परिवार जुटा सके, जिसके ऊपर लुंस्वन सिर-आभूषण का मुकुट होता है और अक्सर तायो हार भी।",
+ "seconds": 17.67,
+ "charsPerSec": 11.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

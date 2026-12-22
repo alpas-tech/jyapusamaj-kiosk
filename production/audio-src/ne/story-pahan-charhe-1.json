@@ -1,0 +1,18 @@
+{
+ "id": "story-pahan-charhe-1",
+ "hash": "7d5a460df3d1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7289,
+ "text": "चिला महिनाको कृष्ण पक्षको चतुर्दशीमा परिवारहरू खाल्डोमा राखिएका शिवको रूप लुकु महाद्यःको पूजा गर्छन्, र साथी तथा पाहुनासँग भोज खान्छन्।",
+ "seconds": 11.28,
+ "charsPerSec": 11.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

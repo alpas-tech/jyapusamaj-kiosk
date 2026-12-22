@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-2",
+ "hash": "e9ee667ddbcd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7343,
+ "text": "कोई बच्चा गाय का वेश धारण करता है, या परिवार बाँस की ऊँची गाय बनाता है। लोग मानते हैं कि मृतक परलोक की नदी पार करने के लिए गाय की पूँछ थामेंगे।",
+ "seconds": 12.545,
+ "charsPerSec": 11.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

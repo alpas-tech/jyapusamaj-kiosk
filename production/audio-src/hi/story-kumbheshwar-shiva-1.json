@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-1",
+ "hash": "4cd2e5b07ed8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7225,
+ "text": "लगभग 1392 में राजा जयस्थिति मल्ल ने पाटन में कुंभेश्वर के रूप में शिव का मंदिर स्थापित किया। बाद में यह पाँच छतों वाला हो गया।",
+ "seconds": 12.47,
+ "charsPerSec": 10.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

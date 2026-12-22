@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-1",
+ "hash": "f12acd8eab4a",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7772,
+ "text": "Cuando un niño newar tiene entre cuatro y trece años, su familia celebra el Kayta Puja, una ceremonia que lo convierte en miembro de pleno derecho de su linaje familiar.",
+ "seconds": 10.15,
+ "charsPerSec": 16.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

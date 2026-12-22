@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-pagoda-architecture",
+ "hash": "f956f1af27dc",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7342,
+ "text": "La arquitectura de pagodas newar. El templo pagoda newar es un santuario cuadrado de ladrillo y madera con de uno a cinco niveles de tejado que se van estrechando. Se levanta sobre una base escalonada, y sus amplios aleros se apoyan en puntales de madera tallada llamados tunala. Las plazas de Patan están llenas de ellos, desde santuarios de dos tejados hasta el Kumbheshwar de cinco niveles.",
+ "seconds": 24.51,
+ "charsPerSec": 16.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

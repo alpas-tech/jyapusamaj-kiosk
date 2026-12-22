@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-1",
+ "hash": "5b70738a24a2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7152,
+ "text": "En el año 1260, el emperador mongol Kublai Khan pidió a su maestro Phagpa que construyera una estupa dorada en el Tíbet. Phagpa pidió al rey de Nepal artistas newar hábiles, y un joven con grandes dotes llamado Araniko se ofreció a dirigirlos.",
+ "seconds": 16.27,
+ "charsPerSec": 14.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

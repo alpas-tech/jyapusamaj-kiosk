@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "499d09a7e0d8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7515,
+ "text": "ललितपुर के खेतिहर गाँवों में परिवार सफ़ेद सूती धागा खरीदते थे, जो पहले ही नीला रँगा होता था। काली साड़ी की ओर यह पहला कदम था।",
+ "seconds": 11.47,
+ "charsPerSec": 10.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-araniko",
+ "hash": "bffe39167d8a",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7976,
+ "text": "Araniko, el artista newar. Araniko (hacia 1244/45–1306) fue un artista newar del valle de Katmandú que llevó artesanos nepaleses al Tíbet y después sirvió en la corte mongola Yuan en China, donde diseñó la Estupa Blanca de Pekín. Es el artista del Himalaya mejor documentado de su época y un icono nacional en Nepal.",
+ "seconds": 23.265,
+ "charsPerSec": 13.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

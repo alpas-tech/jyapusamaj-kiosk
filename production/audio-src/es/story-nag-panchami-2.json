@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "644c1452d176",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7535,
+ "text": "Se dice que algunas serpientes siguen viviendo en estanques sagrados como Taudaha y Nag Pokhari, que los devotos visitan en el Nag Panchami.",
+ "seconds": 8.15,
+ "charsPerSec": 17.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

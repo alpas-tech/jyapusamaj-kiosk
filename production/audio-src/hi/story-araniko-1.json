@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-1",
+ "hash": "34f26bfff00e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7967,
+ "text": "सन् 1260 में मंगोल सम्राट कुबलाई ख़ान ने अपने गुरु फाग्पा से तिब्बत में एक सुनहरा स्तूप बनवाने को कहा। फाग्पा ने नेपाल के राजा से कुशल नेवार कलाकार माँगे, और अरनिको नाम के एक प्रतिभाशाली किशोर ने उनका नेतृत्व करने की पेशकश की।",
+ "seconds": 23.295,
+ "charsPerSec": 9.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

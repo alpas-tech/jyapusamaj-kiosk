@@ -1,0 +1,20 @@
+{
+ "id": "topic-digu-dyah",
+ "hash": "fcbe89c88731",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7331,
+ "text": "दिगु द्यः (कुलदेवता की पूजा)। दिगु पूजा एक साझा पूर्वज के वंशज सभी घरों द्वारा कुलदेवता (दिगु द्यः) की वार्षिक पूजा है। यह कुल के मुखिया की अगुवाई में परिवार की बिखरी शाखाओं को फिर से मिलाती है।",
+ "seconds": 19.765,
+ "charsPerSec": 9.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

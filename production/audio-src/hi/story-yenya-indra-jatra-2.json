@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-2",
+ "hash": "f258b9a2f21c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7250,
+ "text": "उनकी माता ने नगर में उन्हें खोजा। जब लोगों को पता चला कि वे कौन हैं, तो उन्होंने उन्हें मुक्त कर दिया, और माता ने वादा किया कि वे उनकी सर्दियों की फ़सलों को उगाने में मदद के लिए ओस भेजेंगी।",
+ "seconds": 14.67,
+ "charsPerSec": 12.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-3",
+ "hash": "d3cea4ebd374",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7308,
+ "text": "पाटनभरिबाट दीपंकर बुद्धका मूर्तिहरू नाग बहालको चोकमा ल्याइन्छन्, जहाँ उनीहरू भव्य वस्त्र पहिरिएर लहरै विराजमान हुन्छन्।",
+ "seconds": 11.04,
+ "charsPerSec": 10.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

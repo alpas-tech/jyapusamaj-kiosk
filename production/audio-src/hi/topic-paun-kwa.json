@@ -1,0 +1,20 @@
+{
+ "id": "topic-paun-kwa",
+ "hash": "d20770289915",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7141,
+ "text": "पौं क्वा (लप्सी का खट्टा सूप)। पौं क्वा नेपाली हॉग प्लम, लप्सी, के गूदे से बना खट्टा-मीठा सूप या चटनी है। इसे पाचन में मदद के लिए नेवार दावत के आखिर की ओर परोसा जाता है।",
+ "seconds": 17.64,
+ "charsPerSec": 9.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

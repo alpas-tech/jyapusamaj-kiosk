@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-3",
+ "hash": "51658f1207f9",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7324,
+ "text": "काठमांडू घाटी में लोग स्वयंभू और बौद्धनाथ जाते हैं, जो घी के दीपों से जगमगा उठते हैं, और नेवार बौद्ध इस दिन को स्वन्या पुन्हि के रूप में मनाते हैं।",
+ "seconds": 10.725,
+ "charsPerSec": 13.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

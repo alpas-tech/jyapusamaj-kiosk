@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-5",
+ "hash": "1d51a474dccb",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7041,
+ "text": "1768 और 1769 में गोरखा के पृथ्वी नारायण शाह ने तीनों नगरों को जीत लिया, जिससे पाँच सदी से अधिक का मल्ल शासन समाप्त हो गया।",
+ "seconds": 15.0,
+ "charsPerSec": 8.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

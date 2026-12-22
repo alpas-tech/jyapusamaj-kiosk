@@ -1,0 +1,20 @@
+{
+ "id": "topic-gai-jatra-saparu",
+ "hash": "df62ad277815",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7271,
+ "text": "Gai Jatra (Sa Paru). Una fiesta newar que se celebra el día después de la luna llena de Gunla, en la que las familias que perdieron a alguien durante el año se unen a una procesión de vacas por la ciudad, famosa por sus disfraces, su humor y su sátira.",
+ "seconds": 15.22,
+ "charsPerSec": 16.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "8bbd41289aaf",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7187,
+ "text": "तेस्रो दिन गाईको सम्मान गरिन्छ, र राति परिवारहरू लक्ष्मीको नयाँ चित्र राख्छन्, बालुवाको मण्डल कोर्छन् र समृद्धिका लागि सिक्का चढाउँछन्।",
+ "seconds": 11.76,
+ "charsPerSec": 11.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

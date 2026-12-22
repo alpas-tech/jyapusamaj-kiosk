@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "01fd0d865b6f",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7985,
+ "text": "मसालेदार मांस, सब्ज़ियाँ, सेम, आलू और अचार बारी-बारी से आते हैं। चावल पर मांस का रसा डाला जाता है, और बाँस की कोंपल वाला आलू पत्ते के कटोरे में आता है।",
+ "seconds": 13.045,
+ "charsPerSec": 11.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

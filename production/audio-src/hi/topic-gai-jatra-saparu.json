@@ -1,0 +1,20 @@
+{
+ "id": "topic-gai-jatra-saparu",
+ "hash": "2cae6b37df26",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7780,
+ "text": "गाई जात्रा (सा पारु)। गुँला की पूर्णिमा के अगले दिन मनाया जाने वाला नेवार त्योहार, जिसमें साल भर में किसी को खो चुके परिवार शहर में गाय के जुलूस में शामिल होते हैं, जो अपनी वेशभूषा, हास्य और व्यंग्य के लिए जाना जाता है।",
+ "seconds": 19.695,
+ "charsPerSec": 11.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

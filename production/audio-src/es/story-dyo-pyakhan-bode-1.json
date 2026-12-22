@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-1",
+ "hash": "713f2abb5e74",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_alex"
+ },
+ "seed": 7297,
+ "text": "El folclore de Bode cuenta que la diosa Nil Barahi llevó a un agricultor al bosque de Tigini y le enseñó la danza de los dioses.",
+ "seconds": 7.7,
+ "charsPerSec": 16.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

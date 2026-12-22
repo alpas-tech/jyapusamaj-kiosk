@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-handloom-weaving-1",
+ "hash": "952305ca06af",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "artisan",
+  "voice": "nepal_female"
+ },
+ "seed": 7207,
+ "text": "पुराना नेवाः परिवारमा दुलहीले चर्खा र कपासको बियाँ छुट्याउने यन्त्र पाउँथिन्। कपडा बनाउनु घर चलाउने कामकै एउटा अङ्ग थियो।",
+ "seconds": 11.12,
+ "charsPerSec": 10.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

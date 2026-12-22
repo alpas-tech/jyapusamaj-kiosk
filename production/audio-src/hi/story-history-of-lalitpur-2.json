@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-2",
+ "hash": "5046a01dbde8",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7911,
+ "text": "1482 में राजा यक्ष मल्ल की मृत्यु के बाद काठमांडू घाटी बँट गई। पाटन अपना अलग राज्य बना और काठमांडू तथा भक्तपुर से होड़ करने लगा।",
+ "seconds": 15.295,
+ "charsPerSec": 8.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

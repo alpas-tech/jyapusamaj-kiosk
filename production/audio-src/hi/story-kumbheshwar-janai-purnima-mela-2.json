@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-2",
+ "hash": "40fb909540ff",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7368,
+ "text": "लोग मानते हैं कि इसके कुंड को गोसाईंकुंड, हिमालय की पवित्र झील, से पानी मिलता है। एक स्थानीय कथा कहती है कि भगवान राम ने यहाँ तीर चलाया और वह पानी पाटन ले आए।",
+ "seconds": 13.92,
+ "charsPerSec": 11.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

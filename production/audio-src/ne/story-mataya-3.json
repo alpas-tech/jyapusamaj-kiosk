@@ -1,0 +1,18 @@
+{
+ "id": "story-mataya-3",
+ "hash": "ec136b96f4cc",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7516,
+ "text": "दिनभरि मानिसहरू एउटा चोकबाट अर्को चोक जान्छन्, र हरेक सानो चैत्यमा दियो, चामल र सिक्का चढाउँछन्। धेरैजना खाली खुट्टा हिँड्छन् र व्रत बस्छन्। हरेक ठाउँमा पुजारीले बुद्धलाई उपस्थित हुन आह्वान गर्छन्।",
+ "seconds": 16.92,
+ "charsPerSec": 11.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

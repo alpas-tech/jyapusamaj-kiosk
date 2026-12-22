@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-5",
+ "hash": "bf125b0a85a2",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7365,
+ "text": "आज कुछ योमरी लक्ष्मी, गणेश या कुबेर के आकार में बनाई जाती हैं और फ़सल के आभार के रूप में अन्न भंडार में रखी जाती हैं, जबकि बच्चे हिस्सा पाने के लिए गाते हुए घर-घर जाते हैं।",
+ "seconds": 13.15,
+ "charsPerSec": 13.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

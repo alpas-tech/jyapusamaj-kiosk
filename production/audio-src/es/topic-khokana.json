@@ -1,0 +1,20 @@
+{
+ "id": "topic-khokana",
+ "hash": "2c20c2b88327",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7977,
+ "text": "Khokana. Una aldea newar tradicional al sur de Patan, famosa por su aceite de mostaza prensado en molinos de madera. Fue propuesta en 1996 para su inscripción en la lista del Patrimonio Mundial de la UNESCO como aldea vernácula y patrimonio industrial del aceite de mostaza. Su templo de Rudrayani, de tres pisos, está dedicado a la diosa madre del pueblo.",
+ "seconds": 24.435,
+ "charsPerSec": 14.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

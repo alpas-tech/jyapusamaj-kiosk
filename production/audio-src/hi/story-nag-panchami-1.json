@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-1",
+ "hash": "c12f86101812",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7870,
+ "text": "दंतकथा कहती है कि काठमांडू घाटी कभी नागों से भरी एक झील थी, जब तक मंजुश्री ने चोभार की पहाड़ी को काटा नहीं और पानी बह नहीं गया।",
+ "seconds": 11.0,
+ "charsPerSec": 11.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

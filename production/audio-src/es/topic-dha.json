@@ -1,0 +1,20 @@
+{
+ "id": "topic-dha",
+ "hash": "3c6d9fdb2d5d",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7392,
+ "text": "Tambor dha (dhaa). El dha es un tambor de dos parches, algo más pequeño que el dhime, que cuelga de un cinturón sobre el hombro. Es el tambor principal del Gunla Bajan, la música budista de procesión del mes sagrado de Gunla.",
+ "seconds": 14.615,
+ "charsPerSec": 15.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

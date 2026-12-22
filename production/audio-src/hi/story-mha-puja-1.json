@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-1",
+ "hash": "31cd4b8e9067",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7216,
+ "text": "नेपाल संवत वर्ष की पहली शाम को नेवार परिवार अपने घर साफ़ करते हैं और फ़र्श पर मंडलों की एक पंक्ति तैयार करते हैं।",
+ "seconds": 9.325,
+ "charsPerSec": 12.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

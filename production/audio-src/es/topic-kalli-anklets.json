@@ -1,0 +1,20 @@
+{
+ "id": "topic-kalli-anklets",
+ "hash": "8f0db75388a2",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7206,
+ "text": "Kalli (tobilleras de plata). Las kalli son gruesas tobilleras de plata que destacan bajo el haku patasi, que llega a la rodilla. Entre sus variedades está la sinhakhwa kalli, con cara de león, y un par especial, el tutibaggi, da la bienvenida a la nueva novia a la familia de su marido.",
+ "seconds": 17.365,
+ "charsPerSec": 16.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

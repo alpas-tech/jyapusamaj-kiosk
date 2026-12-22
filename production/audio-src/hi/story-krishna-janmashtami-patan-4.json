@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-4",
+ "hash": "f01df3f0ec29",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7214,
+ "text": "अगले दिन कृष्ण की शोभायात्रा सुंधारा से निकलती है और बड़े मंदिर के पास से गुज़रती है। रास्ते के घर अपनी कृष्ण-प्रतिमाएँ आगंतुकों के लिए खोल देते हैं।",
+ "seconds": 12.57,
+ "charsPerSec": 11.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

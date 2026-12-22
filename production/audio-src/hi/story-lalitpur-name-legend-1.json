@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-1",
+ "hash": "79bf8cba239d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7308,
+ "text": "बहुत पहले काठमांडू का एक किसान, जो कुष्ठ रोग से पीड़ित था, अपनी गाय को वहाँ चराने ले गया जहाँ घास बेहतर थी, आज के पाटन के कुंभेश्वर के पास।",
+ "seconds": 13.025,
+ "charsPerSec": 10.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

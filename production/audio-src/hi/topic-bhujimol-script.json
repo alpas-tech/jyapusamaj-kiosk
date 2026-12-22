@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhujimol-script",
+ "hash": "5aca448b5479",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7472,
+ "text": "भुजिमोल लिपि। भुजिमोल, \"मक्खी-सिर वाली\" लिपि, को नेपाल लिपि का सबसे प्राचीन रूप बताया जाता है। इसके शिरो-चिह्न मक्खी के पंख जैसे दिखते हैं, और इसका सबसे पुराना तिथि-अंकित अभिलेख, भक्तपुर के तौमाढ़ी में, 1005 ईस्वी का है।",
+ "seconds": 21.115,
+ "charsPerSec": 10.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

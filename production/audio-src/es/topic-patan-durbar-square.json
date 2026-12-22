@@ -1,0 +1,20 @@
+{
+ "id": "topic-patan-durbar-square",
+ "hash": "60e756890606",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7784,
+ "text": "Plaza Durbar de Patan. La antigua plaza del palacio real de los reyes malla de Lalitpur, repleta de templos pagoda de ladrillo y madera, un templo shikhara de piedra y tres patios de palacio. Es una de las siete zonas de monumentos del sitio del Patrimonio Mundial del valle de Katmandú, inscrito por la UNESCO en 1979.",
+ "seconds": 21.115,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

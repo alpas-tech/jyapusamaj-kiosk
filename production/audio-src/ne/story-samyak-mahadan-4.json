@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-4",
+ "hash": "20354e2acf3c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7171,
+ "text": "भक्तजनहरू चामल, मिठाई र पैसा दान गर्छन्। सन् अठार सय पाँचसम्म यो पर्व हरेक वर्ष हुन्थ्यो, र आज पाटनमा यो हरेक पाँच वर्षमा मनाइन्छ।",
+ "seconds": 12.08,
+ "charsPerSec": 10.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

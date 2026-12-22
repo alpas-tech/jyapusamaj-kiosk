@@ -24,6 +24,17 @@ The full package has about 6,200 files and 2.7 GB. Building takes seconds, becau
 
 Keep the `manifest.json` of each version you deliver. You need it for `--since`.
 
+### Adding or updating a language
+A language pack is part of the content, so it travels in the same signed package; there is no separate download. Before `npm run build`:
+
+```sh
+python3 tools/i18n.py merge <lang>              # checked translations → content/translations/packs/<lang>/
+node scripts/run.mjs i18n:packs                 # public/data/packs/<lang>.json with version and sha256
+node scripts/run.mjs i18n:report                # production/LANGUAGE_COVERAGE.md
+```
+
+Only packs whose text, narration and subtitles are complete are marked `offered`, and only those appear in the manifest's `coverage.languages` and in the kiosk's settings. A smaller `--since` package that carries just a new pack, its fonts and its narration is enough for a kiosk that already has the previous version.
+
 ## On the USB drive
 
 ```

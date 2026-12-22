@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "d92bc7b43eed",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7621,
+ "text": "Mucha gente dice que el kwati necesita nueve tipos de legumbres. Pero los mayores newar dijeron al Kathmandu Post que nunca hubo una regla fija, y que algunos cuentan más de una docena.",
+ "seconds": 11.795,
+ "charsPerSec": 15.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

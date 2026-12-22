@@ -5,15 +5,61 @@
       "code": "hi",
       "file": "data/packs/hi.json",
       "format": 1,
-      "version": "bacd06803a97",
-      "bytes": 465174,
-      "sha256": "755e43ca063894016d0d48187c6644271fa097a5f8103d78a7cf4cdbc44f2dde",
-      "offered": false,
+      "version": "cc47d29ec18c",
+      "bytes": 2260036,
+      "sha256": "d32a6b29b8b23a7f9502fb2e0ff0da193262465b7bf0474f26dd6cb13455a9f2",
+      "offered": true,
       "review": "draft",
       "fonts": [],
       "contentVersion": 192,
       "coverage": {
-        "strings": 0.3246726034573075,
+        "strings": 1,
+        "narration": 1,
+        "subtitles": 1
+      }
+    },
+    {
+      "code": "zh-Hans",
+      "file": "data/packs/zh-Hans.json",
+      "format": 1,
+      "version": "f112f06ceaa6",
+      "bytes": 248948,
+      "sha256": "b1a9438bd8ac667a2e3bd76843e0bc44a1e73d523333290bbf67442068c5f0ea",
+      "offered": false,
+      "review": "draft",
+      "fonts": [
+        {
+          "family": "Pack Text",
+          "file": "fonts/packs/zh-Hans.woff2",
+          "role": "text"
+        }
+      ],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 0.4035620743844945,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
+      "code": "ja",
+      "file": "data/packs/ja.json",
+      "format": 1,
+      "version": "5a4ee08d5a6b",
+      "bytes": 1200088,
+      "sha256": "9cf2775e05e83c864a9b4c1d50a52b5ffb2ddade5ab6496a8ee3e81b81523556",
+      "offered": false,
+      "review": "draft",
+      "fonts": [
+        {
+          "family": "Pack Text",
+          "file": "fonts/packs/ja.woff2",
+          "role": "text"
+        }
+      ],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
         "narration": 0,
         "subtitles": 0
       }
@@ -22,15 +68,49 @@
       "code": "es",
       "file": "data/packs/es.json",
       "format": 1,
-      "version": "7e37773580d8",
-      "bytes": 284504,
-      "sha256": "2dd2dc87b0d6ec4ff79c0995c3a92ab6698c3b211bcc8119f4a961aa4a3a9483",
+      "version": "ed1ff6f105b8",
+      "bytes": 1201079,
+      "sha256": "21d323976782f89886188511e1141ba28ee9490889f4cfcc9e25e039feac6f3b",
+      "offered": true,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 1,
+        "subtitles": 1
+      }
+    },
+    {
+      "code": "fr",
+      "file": "data/packs/fr.json",
+      "format": 1,
+      "version": "569084df2b42",
+      "bytes": 1111643,
+      "sha256": "3825c4cba6afe72c9038b2d0989fe64260ea745426392642736c339cd22b24a9",
       "offered": false,
       "review": "draft",
       "fonts": [],
       "contentVersion": 192,
       "coverage": {
-        "strings": 0.4033525405971713,
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
+      "code": "it",
+      "file": "data/packs/it.json",
+      "format": 1,
+      "version": "33cd40c59545",
+      "bytes": 278462,
+      "sha256": "2e4f400362199bbc6ec310a9de338d949873a0b3b75d7b1568691858bd5ac2ad",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 0.40377160817181773,
         "narration": 0,
         "subtitles": 0
       }

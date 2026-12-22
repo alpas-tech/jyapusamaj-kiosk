@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-5",
+ "hash": "a459b0c534bc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7832,
+ "text": "पुराने नगर और उसके चार अशोक स्तूपों की परिक्रमा के बाद पदयात्री देर रात थके हुए लौटते हैं, उनकी भेंटें रास्ते के लगभग 1,400 देवालयों पर छूटी होती हैं।",
+ "seconds": 11.9,
+ "charsPerSec": 12.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

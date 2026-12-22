@@ -1,0 +1,20 @@
+{
+ "id": "topic-chwasa",
+ "hash": "9ca64765722b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7101,
+ "text": "च्वासा (चौराहे का चढ़ावा-स्थल)। च्वासा पुराने नेवार नगरों में चौराहे पर एक पत्थर या गड्ढा होता है, जहाँ नवजात की नाल या मृत व्यक्ति के कपड़े जैसी चीज़ें रखी जाती हैं। इसे देवी छ्वासा अजिमा का आसन माना जाता है।",
+ "seconds": 20.815,
+ "charsPerSec": 10.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

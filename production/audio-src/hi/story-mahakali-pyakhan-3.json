@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-3",
+ "hash": "3dfcef8415ed",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_omega"
+ },
+ "seed": 7108,
+ "text": "महाकाली, कुमारी और महालक्ष्मी अपनी सहचरियों के साथ हमले की योजना बनाती हैं। एक-एक करके वे दैत्यों से लड़ती हैं, और युद्धों के बीच उनकी सहचरियाँ नृत्य करती हैं।",
+ "seconds": 14.97,
+ "charsPerSec": 10.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

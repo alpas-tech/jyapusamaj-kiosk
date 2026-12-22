@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-4",
+ "hash": "b26ab07143f4",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7186,
+ "text": "La mujer de la casa ofrece el sagan de yogur, huevo, pescado y vino de arroz. Sigue un banquete, cuyo plato se dispone como un mandala con ocho platos para las diosas madres.",
+ "seconds": 10.57,
+ "charsPerSec": 16.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

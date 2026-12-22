@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-5",
+ "hash": "510cb92e2cc9",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7435,
+ "text": "अंत में कोई रिश्तेदार, अक्सर मामा, शिशु को आशीर्वाद के लिए मोहल्ले के गणेश देवालय तक ले जाता है।",
+ "seconds": 7.975,
+ "charsPerSec": 12.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

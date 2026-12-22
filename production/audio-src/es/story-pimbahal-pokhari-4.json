@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "d34e998e4fc4",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "em_santa"
+ },
+ "seed": 7596,
+ "text": "Los terremotos dañaron el estanque, y en 1967 hubo un plan para construir un mercado encima. Los vecinos se negaron, y hoy el estanque vuelve a ser un lugar donde reunirse junto al agua.",
+ "seconds": 13.095,
+ "charsPerSec": 14.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

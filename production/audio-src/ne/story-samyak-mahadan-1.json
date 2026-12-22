@@ -1,0 +1,18 @@
+{
+ "id": "story-samyak-mahadan-1",
+ "hash": "bae477acda03",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7653,
+ "text": "परम्पराअनुसार पहिलो सम्यक महादान नेपाल संवत् एक सय पैँतीस, अर्थात् ईस्वी एक हजार पन्ध्रमा भएको थियो। एउटा किंवदन्तीमा एक राजकुमारको कथा छ, जसको आस्थाले गाईको गोबर सुनमा बदलियो र उनले त्यो सबैसँग बाँडे।",
+ "seconds": 19.16,
+ "charsPerSec": 10.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

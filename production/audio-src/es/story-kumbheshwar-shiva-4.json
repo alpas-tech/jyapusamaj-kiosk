@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-4",
+ "hash": "fc1d7a0a1c08",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7028,
+ "text": "Al día siguiente, multitudes se bañan, se atan cordones sagrados y ven bailar a los chamanes jhankri con sus tambores. Las familias newar vuelven a casa a comer kwati, una sopa de legumbres germinadas.",
+ "seconds": 13.12,
+ "charsPerSec": 15.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

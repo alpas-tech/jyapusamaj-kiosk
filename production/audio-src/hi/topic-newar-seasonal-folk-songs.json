@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-seasonal-folk-songs",
+ "hash": "f663dd71c13d",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7759,
+ "text": "नेवार ऋतु-गीत और लोकगीत। नेवार लोकगीत ऋतुओं और खेती के वर्ष के साथ चलते हैं, धान रोपाई के गीतों से लेकर भक्ति के दाफा भजनों, सीतला माजु जैसे विलापों और प्रिय गाथा-गीत राजमती तक। इनमें से कई ज्यापू किसानों की मंडलियाँ गाती हैं।",
+ "seconds": 21.44,
+ "charsPerSec": 10.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

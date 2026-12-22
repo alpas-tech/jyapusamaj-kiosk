@@ -1,0 +1,20 @@
+{
+ "id": "topic-swasthani-shree-panchami-sila-chahre",
+ "hash": "019f95debc08",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7312,
+ "text": "स्वस्थानी, श्री पंचमी और सिला चर्हे (सिला के त्योहार)। सिला में, जो नेपाल संवत का चौथा महीना है, तीन अनुष्ठान पड़ते हैं: महीने भर चलने वाला स्वस्थानी पाठ, श्री पंचमी (सरस्वती और मंजुश्री का दिन, जो वसंत का स्वागत करता है) और सिला चर्हे, जो महाशिवरात्रि का नेवार नाम है।",
+ "seconds": 23.445,
+ "charsPerSec": 11.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

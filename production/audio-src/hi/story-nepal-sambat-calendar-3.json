@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-3",
+ "hash": "b1de89173a42",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7795,
+ "text": "यह कैलेंडर चंद्रमा के अनुसार चलता है। इसके बारह महीने कछला से कौला तक चलते हैं, और कुछ वर्षों में एक अतिरिक्त महीना जोड़ा जाता है ताकि त्योहार अपनी ऋतुओं में बने रहें।",
+ "seconds": 15.445,
+ "charsPerSec": 10.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

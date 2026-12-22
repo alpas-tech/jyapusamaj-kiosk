@@ -1,0 +1,20 @@
+{
+ "id": "topic-ga-shawl",
+ "hash": "e8f506cd9945",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7544,
+ "text": "Gā (chal newa). El gā es el chal del traje newa. Las mujeres lo cruzan en diagonal sobre el pecho, encima de la blusa y del haku patasi; en las bodas jyapu, el patriarca del novio lleva un chal especial, el bhulaya ga.",
+ "seconds": 14.24,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

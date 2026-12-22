@@ -1,0 +1,18 @@
+{
+ "id": "story-gathamuga-charhe-4",
+ "hash": "454f5292602a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7376,
+ "text": "पुतलालाई घिसार्दै लगिन्छ, जलाइन्छ र नदीमा फालिन्छ। सिठी नखःदेखि हप्तौंको मौनतापछि बाजा फेरि घन्कन थाल्छ र चाडपर्वको मौसम सुरु हुन्छ।",
+ "seconds": 10.56,
+ "charsPerSec": 12.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

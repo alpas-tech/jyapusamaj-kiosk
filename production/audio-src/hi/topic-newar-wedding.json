@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-wedding",
+ "hash": "b41f692efcfd",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7349,
+ "text": "नेवार विवाह (इहिपा)। नेवार विवाह संस्कारों की लंबी शृंखला है, जिसमें घटक और सुपारी वाली सगाई से लेकर दुल्हन की रोती हुई विदाई, दूल्हे के घर में चाबी और लाल बियर के साथ उसका स्वागत, और बाद में उसके मायके वालों की मुँह-देखाई की यात्रा तक शामिल हैं।",
+ "seconds": 22.17,
+ "charsPerSec": 11.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

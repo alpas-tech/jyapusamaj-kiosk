@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-3",
+ "hash": "17431e435807",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7538,
+ "text": "Las familias dan forma a la harina del arroz nuevo en dumplings parecidos a peces y en pequeños dioses, los rellenan de melaza y sésamo y los cuecen al vapor.",
+ "seconds": 9.425,
+ "charsPerSec": 16.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

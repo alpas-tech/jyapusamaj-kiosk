@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-1",
+ "hash": "444eadd60fce",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7209,
+ "text": "थेचो जात्रा के लिए एक नेवार गुठी सुबह-सुबह लगभग 300 लीटर पानी के बर्तन के नीचे आग जलाती है।",
+ "seconds": 8.4,
+ "charsPerSec": 10.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

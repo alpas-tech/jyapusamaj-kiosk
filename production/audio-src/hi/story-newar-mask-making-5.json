@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-5",
+ "hash": "585cccef1628",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7209,
+ "text": "जब कोई अनुष्ठानिक मुखौटा घिस जाता है, तो उसे यों ही फेंका नहीं जाता। उसका दाह-संस्कार किया जाता है या उसे नदी में प्रवाहित किया जाता है, और उसका नर्तक परिवार के सदस्य की तरह उसका शोक मनाता है।",
+ "seconds": 18.57,
+ "charsPerSec": 10.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

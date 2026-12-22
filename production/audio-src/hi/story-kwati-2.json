@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-2",
+ "hash": "38a00690a8bc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7372,
+ "text": "पाटन के एक व्याख्याता द्वारा बताई एक व्याख्या यह है कि बारिश पुआल की छतों से टपककर रखी हुई सेम की टोकरियों में गिरती थी। सेम अंकुरित हो जाती थी, और परिवार उसे पका लेते थे ताकि कुछ बर्बाद न हो।",
+ "seconds": 15.845,
+ "charsPerSec": 12.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

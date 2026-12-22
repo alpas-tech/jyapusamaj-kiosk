@@ -1,0 +1,20 @@
+{
+ "id": "topic-pimbahal-pokhari",
+ "hash": "179cee52ff82",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7186,
+ "text": "Pimbahal Pokhari. Un gran estanque histórico del oeste de Patan, dominado por un templo pagoda de tres tejados dedicado a la diosa Chandeshwari (1663) y por una antigua estupa blanca. Según la leyenda, los demonios lakhe lo cavaron por orden de un maestro tántrico, Gaya Bajya.",
+ "seconds": 18.915,
+ "charsPerSec": 14.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-3",
+ "hash": "65ffdd3f80bc",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7868,
+ "text": "2004 में स्थानीय निवासी पूर्ण स्थापित सर्वोच्च न्यायालय गए। सुनवाइयाँ बार-बार टलती रहीं, पर 2019 में अदालत ने फ़ैसला दिया कि वह ज़मीन तालाब की है।",
+ "seconds": 15.445,
+ "charsPerSec": 9.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

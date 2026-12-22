@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-4",
+ "hash": "ea112ad4ba3e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7480,
+ "text": "ज्यापू समाज वे टोलियाँ उपलब्ध कराता है जो भारी रथ को गाबहाल, सुंधारा और लगनखेल से होकर खींचती हैं, जबकि घाकू ब्रेक सँभालते हैं। इति टोल में एक खास दिन स्त्रियाँ रस्सियाँ थामती हैं।",
+ "seconds": 14.77,
+ "charsPerSec": 12.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

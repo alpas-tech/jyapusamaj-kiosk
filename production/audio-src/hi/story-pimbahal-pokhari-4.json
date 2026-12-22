@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "df7e6d4a71b5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7682,
+ "text": "भूकंपों ने तालाब को क्षति पहुँचाई, और 1967 में उस पर बाज़ार बनाने की योजना थी। निवासियों ने इनकार कर दिया, और आज तालाब फिर से पानी के किनारे इकट्ठा होने की जगह है।",
+ "seconds": 17.695,
+ "charsPerSec": 9.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

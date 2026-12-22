@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-1",
+ "hash": "568b126b3104",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7748,
+ "text": "मेहमान पुआल की चटाइयों पर पालथी मारकर लंबी पंक्ति में बैठते हैं। पंक्ति वरिष्ठता के क्रम में होती है, इसलिए सबसे बड़ा पहले बैठता है और उसे पहले परोसा जाता है।",
+ "seconds": 13.445,
+ "charsPerSec": 11.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

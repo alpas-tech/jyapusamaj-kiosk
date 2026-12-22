@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-3",
+ "hash": "69e223b9f2d1",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7642,
+ "text": "En 1944, ocho monjes se negaron a prometer que dejarían de hacerlo y se les ordenó abandonar Nepal. En Sarnath, en la India, fundaron una sociedad llamada Dharmodaya Sabha.",
+ "seconds": 12.395,
+ "charsPerSec": 13.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

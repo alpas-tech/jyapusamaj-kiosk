@@ -1,0 +1,20 @@
+{
+ "id": "topic-khin",
+ "hash": "bce4f901610c",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7180,
+ "text": "खिन ढोल (दाफा खिन / लला खिन)। खिन हथेलियों से बजाया जाने वाला दो मुँह का पीपेनुमा ढोल है। लला खिन के रूप में यह दाफा भक्ति गायन का केंद्रीय ढोल है, और पाटन में दाफा खिन की विशेष कद्र है।",
+ "seconds": 19.415,
+ "charsPerSec": 9.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

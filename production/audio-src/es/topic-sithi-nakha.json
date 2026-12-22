@@ -1,0 +1,20 @@
+{
+ "id": "topic-sithi-nakha",
+ "hash": "d941572ab662",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7131,
+ "text": "Sithi Nakha (Kumar Shashthi). Una fiesta newar que se celebra el sexto día de la quincena clara de Jestha (mayo–junio), cuando las comunidades limpian pozos, estanques y caños de piedra antes del monzón y honran a Kumar (Kartikeya), el hijo de Shiva y Parvati.",
+ "seconds": 15.745,
+ "charsPerSec": 16.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

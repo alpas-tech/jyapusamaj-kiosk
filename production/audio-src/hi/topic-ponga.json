@@ -1,0 +1,20 @@
+{
+ "id": "topic-ponga",
+ "hash": "ef64faf8fbe5",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7764,
+ "text": "पोंगा तुरही। पोंगा ताँबे की नली की लंबी, सीधी प्राकृतिक तुरही है, जो लगभग एक मीटर लंबी होती है और बाँस के सहारे पर टिकी रहती है। यह धिमे मंडलियों के साथ, दाफा भक्ति गीतों में और काठमांडू के मुखौटा नृत्यों में बजती है।",
+ "seconds": 20.79,
+ "charsPerSec": 10.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

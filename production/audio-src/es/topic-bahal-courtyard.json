@@ -1,0 +1,20 @@
+{
+ "id": "topic-bahal-courtyard",
+ "hash": "e51be5d77f93",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7834,
+ "text": "Baha y bahi: los patios monásticos newar. Los monasterios budistas newar son patios llamados baha y bahi. Las casas y las salas de los santuarios rodean una plaza abierta con un chaitya. Un texto del Museo de Patan cuenta 185 patios monásticos en el viejo Patan, mantenidos por familias shakya y vajracharya que viven como laicos.",
+ "seconds": 22.335,
+ "charsPerSec": 14.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

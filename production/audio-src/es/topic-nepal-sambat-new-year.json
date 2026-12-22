@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-new-year",
+ "hash": "5cdfd389e28e",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7885,
+ "text": "Año Nuevo del Nepal Sambat. El primer día del año lunar del Nepal Sambat, que cae en el Mha Puja durante el Swanti. Se celebra con la veneración del propio ser en casa y con marchas de Bhintuna por las calles, con trajes tradicionales y música.",
+ "seconds": 15.565,
+ "charsPerSec": 15.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

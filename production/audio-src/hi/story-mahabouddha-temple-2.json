@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-2",
+ "hash": "e4dd95bd4ef6",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7290,
+ "text": "वे बुद्ध की एक मूर्ति के साथ घर लौटे और पाटन में उसके लिए एक छोटा देवालय बनवाया।",
+ "seconds": 8.325,
+ "charsPerSec": 9.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

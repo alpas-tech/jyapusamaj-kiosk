@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "ab8c17c9a567",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7429,
+ "text": "El décimo día, el Chalan, los mayores dan brotes de cebada y tika a los jóvenes. En algunas ciudades, una procesión de espadas serpentea por las calles.",
+ "seconds": 9.77,
+ "charsPerSec": 15.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

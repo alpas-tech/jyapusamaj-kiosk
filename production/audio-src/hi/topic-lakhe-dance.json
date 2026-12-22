@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhe-dance",
+ "hash": "22bcc54add15",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7264,
+ "text": "लाखे नृत्य। लाखे लाल मुख, नुकीले दाँतों और याक के बालों की अयाल वाला उग्र राक्षस है, जो नगर की रक्षा के लिए गलियों में नाचता है। काठमांडू का मजीपा लाखे इंद्र जात्रा में नाचता है; पाटन का अपना आग उगलने वाला मि प्वा लाखे है।",
+ "seconds": 21.465,
+ "charsPerSec": 10.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

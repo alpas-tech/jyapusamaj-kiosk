@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumha-pyakhan",
+ "hash": "16a80daee84b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_alpha"
+ },
+ "seed": 7967,
+ "text": "कुम्हा प्याखं (काठमांडू)। कुम्हा प्याखं काठमांडू का एक पवित्र नृत्य था, जिसमें तुलाधर या कंसाकार समुदाय का एक बालक पाँच वर्ष तक देवता के रूप में रहकर दशैं में देवी तलेजू की रक्षा करता था। उत्तराधिकारी न मिलने के कारण यह 1997-98 से नहीं हुआ है।",
+ "seconds": 26.14,
+ "charsPerSec": 9.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

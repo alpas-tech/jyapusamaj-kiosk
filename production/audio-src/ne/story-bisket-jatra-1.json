@@ -1,0 +1,18 @@
+{
+ "id": "story-bisket-jatra-1",
+ "hash": "3a976023e5b0",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7383,
+ "text": "एउटा लोककथामा एक राजकुमारीको कुरा आउँछ, जसका बेहुलाहरू दुई नागका कारण एकपछि अर्को मर्थे। भद्रकाली देवीको सहयोगमा एक साहसी युवकले ती नागलाई परास्त गरे र यो जात्रा सुरु गरे।",
+ "seconds": 16.04,
+ "charsPerSec": 10.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-1",
+ "hash": "a3a4c2e0c26b",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7222,
+ "text": "स्वँति की शुरुआत मृत्यु से जुड़े पशुओं के सम्मान से होती है। कौओं के लिए छत पर भोजन रखा जाता है, और अगले दिन कुत्तों को माला पहनाकर खिलाया जाता है।",
+ "seconds": 12.445,
+ "charsPerSec": 11.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

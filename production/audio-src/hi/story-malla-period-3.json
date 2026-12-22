@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-3",
+ "hash": "765eb7ed13ac",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hm_psi"
+ },
+ "seed": 7564,
+ "text": "जब 1482 में राजा यक्ष मल्ल की मृत्यु हुई, तो घाटी उनके उत्तराधिकारियों में बँट गई। काठमांडू, पाटन और भक्तपुर तीन प्रतिद्वंद्वी राज्य बन गए।",
+ "seconds": 15.295,
+ "charsPerSec": 9.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

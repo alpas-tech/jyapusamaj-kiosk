@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-3",
+ "hash": "80df012f9c9e",
+ "lang": "hi",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "h",
+  "voice": "hf_beta"
+ },
+ "seed": 7574,
+ "text": "1944 में आठ भिक्षुओं ने यह वचन देने से मना कर दिया कि वे ऐसा बंद कर देंगे, और उन्हें नेपाल छोड़ने का आदेश मिला। भारत के सारनाथ में उन्होंने धर्मोदय सभा नाम की संस्था बनाई।",
+ "seconds": 15.895,
+ "charsPerSec": 10.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

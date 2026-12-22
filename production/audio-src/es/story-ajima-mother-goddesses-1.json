@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-1",
+ "hash": "f852eeea8f11",
+ "lang": "es",
+ "engine": "kokoro-82m+lex78c435",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "e",
+  "voice": "ef_dora"
+ },
+ "seed": 7089,
+ "text": "Hace mucho tiempo, cuenta la historia, había una ogresa llamada Harati con cientos de hijos propios. Sin embargo, robaba y hacía daño a los hijos de otras personas.",
+ "seconds": 10.495,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-sithi-nakha-2",
+ "hash": "3469caed145c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7035,
+ "text": "सबै मिलेर इनार, पोखरी र पुराना ढुङ्गेधारा सफा गर्छन्, हिलो र पात हटाउँछन्, ताकि आउने वर्षाले तिनलाई सफा पानीले भरोस्।",
+ "seconds": 10.08,
+ "charsPerSec": 11.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-21"
+}
