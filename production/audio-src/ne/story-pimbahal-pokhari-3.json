@@ -1,0 +1,18 @@
+{
+ "id": "story-pimbahal-pokhari-3",
+ "hash": "d3074efaf764",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7598,
+ "text": "पछि सन् सोह्र सय त्रिसट्ठीमा पोखरीको उत्तरतर्फ चण्डेश्वरी देवीको मन्दिर बनाइयो।",
+ "seconds": 6.16,
+ "charsPerSec": 12.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-4",
+ "hash": "a6d62700f5cc",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7383,
+ "text": "कीर्तिपुरको पतनले उपत्यकाका बाँकी भागतर्फ बाटो खोलिदियो। आज पनि पुरानो सहरले आफ्ना मन्दिर र चाडपर्व जोगाएको छ, र घेराबन्दीको सम्झनास्वरूप बाघभैरव मन्दिरमा हतियारहरू झुन्ड्याइएका छन्।",
+ "seconds": 16.12,
+ "charsPerSec": 11.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

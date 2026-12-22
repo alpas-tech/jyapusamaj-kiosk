@@ -1,0 +1,18 @@
+{
+ "id": "story-bahra-chuyegu-2",
+ "hash": "7536918e1480",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7760,
+ "text": "उनले घाम वा कुनै पुरुषलाई, बुबालाई समेत, देख्नु हुँदैन। सुरुका दिनमा उनी नुन खाँदिनन् र ऐना हेर्दिनन्। कुनामा एउटा सानो आत्माको पुतली राखिएको हुन्छ।",
+ "seconds": 13.28,
+ "charsPerSec": 11.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

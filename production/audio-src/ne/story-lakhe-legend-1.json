@@ -1,0 +1,18 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "eded9256bbdd",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7499,
+ "text": "नेवार कथाहरूअनुसार, कुनै बेला उपत्यकाका सहर वरिपरिका जङ्गलमा लाखे राक्षसहरू बस्थे। तिनका डरलाग्दा राता अनुहार, दाह्रा र छरपस्ट जगर हुन्थे।",
+ "seconds": 12.72,
+ "charsPerSec": 10.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

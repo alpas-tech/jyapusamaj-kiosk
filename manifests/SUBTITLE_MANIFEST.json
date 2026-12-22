@@ -6,8 +6,8 @@
       "notYetAligned": 0
     },
     "ne": {
-      "aligned": 133,
-      "notYetAligned": 266
+      "aligned": 563,
+      "notYetAligned": 0
     },
     "en": {
       "aligned": 563,
@@ -525,15 +525,57 @@
     },
     {
       "lang": "ne",
-      "id": "story-araniko-1",
-      "meanScore": 0.554,
-      "weakWords": 12
+      "id": "story-2015-earthquake-and-recovery-4",
+      "meanScore": 0.605,
+      "weakWords": 10
     },
     {
       "lang": "ne",
-      "id": "story-araniko-4",
-      "meanScore": 0.526,
-      "weakWords": 14
+      "id": "story-asta-matrika-dance-patan-1",
+      "meanScore": 0.771,
+      "weakWords": 3
+    },
+    {
+      "lang": "ne",
+      "id": "story-bisket-jatra-3",
+      "meanScore": 0.689,
+      "weakWords": 3
+    },
+    {
+      "lang": "ne",
+      "id": "story-guthi-bill-2019-3",
+      "meanScore": 0.736,
+      "weakWords": 3
+    },
+    {
+      "lang": "ne",
+      "id": "story-krishna-mandir-4",
+      "meanScore": 0.762,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "story-mahabouddha-temple-4",
+      "meanScore": 0.741,
+      "weakWords": 4
+    },
+    {
+      "lang": "ne",
+      "id": "story-nepal-bhasa-revival-3",
+      "meanScore": 0.748,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "story-nepal-bhasa-revival-5",
+      "meanScore": 0.752,
+      "weakWords": 4
+    },
+    {
+      "lang": "ne",
+      "id": "story-newar-heritage-preservation-5",
+      "meanScore": 0.712,
+      "weakWords": 3
     },
     {
       "lang": "ne",
@@ -543,33 +585,39 @@
     },
     {
       "lang": "ne",
-      "id": "topic-2015-earthquake-and-recovery",
-      "meanScore": 0.294,
-      "weakWords": 34
+      "id": "story-patan-durbar-square-4",
+      "meanScore": 0.711,
+      "weakWords": 7
+    },
+    {
+      "lang": "ne",
+      "id": "story-rana-period-5",
+      "meanScore": 0.724,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "story-samyak-mahadan-1",
+      "meanScore": 0.778,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "story-shah-unification-2",
+      "meanScore": 0.732,
+      "weakWords": 5
+    },
+    {
+      "lang": "ne",
+      "id": "story-theravada-revival-4",
+      "meanScore": 0.759,
+      "weakWords": 6
     },
     {
       "lang": "ne",
       "id": "topic-araniko",
       "meanScore": 0.782,
       "weakWords": 9
-    },
-    {
-      "lang": "ne",
-      "id": "topic-bahal-courtyard",
-      "meanScore": 0.322,
-      "weakWords": 29
-    },
-    {
-      "lang": "ne",
-      "id": "topic-bara-wo",
-      "meanScore": 0.509,
-      "weakWords": 22
-    },
-    {
-      "lang": "ne",
-      "id": "topic-bhadgaule-topi",
-      "meanScore": 0.282,
-      "weakWords": 25
     },
     {
       "lang": "ne",
@@ -585,24 +633,6 @@
     },
     {
       "lang": "ne",
-      "id": "topic-chaitya",
-      "meanScore": 0.274,
-      "weakWords": 35
-    },
-    {
-      "lang": "ne",
-      "id": "topic-charya-nritya",
-      "meanScore": 0.61,
-      "weakWords": 11
-    },
-    {
-      "lang": "ne",
-      "id": "topic-devi-pyakhan",
-      "meanScore": 0.307,
-      "weakWords": 20
-    },
-    {
-      "lang": "ne",
       "id": "topic-dyo-pyakhan-bode",
       "meanScore": 0.543,
       "weakWords": 13
@@ -612,12 +642,6 @@
       "id": "topic-gai-jatra-saparu",
       "meanScore": 0.656,
       "weakWords": 8
-    },
-    {
-      "lang": "ne",
-      "id": "topic-golden-temple-hiranya-varna-mahavihar",
-      "meanScore": 0.413,
-      "weakWords": 29
     },
     {
       "lang": "ne",
@@ -634,103 +658,13 @@
     {
       "lang": "ne",
       "id": "topic-guthi-bill-2019",
-      "meanScore": 0.366,
-      "weakWords": 37
-    },
-    {
-      "lang": "ne",
-      "id": "topic-guthi-system",
-      "meanScore": 0.38,
-      "weakWords": 24
-    },
-    {
-      "lang": "ne",
-      "id": "topic-haku-patasi",
-      "meanScore": 0.543,
-      "weakWords": 16
-    },
-    {
-      "lang": "ne",
-      "id": "topic-halchowk-bhairab-dance",
-      "meanScore": 0.523,
-      "weakWords": 17
-    },
-    {
-      "lang": "ne",
-      "id": "topic-hiti-water-system",
-      "meanScore": 0.38,
-      "weakWords": 26
-    },
-    {
-      "lang": "ne",
-      "id": "topic-holi-in-newar-tradition",
-      "meanScore": 0.431,
-      "weakWords": 19
-    },
-    {
-      "lang": "ne",
-      "id": "topic-ihi-attire",
-      "meanScore": 0.52,
-      "weakWords": 15
-    },
-    {
-      "lang": "ne",
-      "id": "topic-janku-attire",
-      "meanScore": 0.4,
-      "weakWords": 24
-    },
-    {
-      "lang": "ne",
-      "id": "topic-jyapu-agriculture",
-      "meanScore": 0.374,
-      "weakWords": 22
-    },
-    {
-      "lang": "ne",
-      "id": "topic-jyapu-attire-female",
-      "meanScore": 0.44,
-      "weakWords": 17
-    },
-    {
-      "lang": "ne",
-      "id": "topic-jyapu-attire-male",
-      "meanScore": 0.328,
-      "weakWords": 24
+      "meanScore": 0.721,
+      "weakWords": 11
     },
     {
       "lang": "ne",
       "id": "topic-jyapu-identity-movement",
       "meanScore": 0.613,
-      "weakWords": 14
-    },
-    {
-      "lang": "ne",
-      "id": "topic-jyapu-museum-lalitpur",
-      "meanScore": 0.346,
-      "weakWords": 22
-    },
-    {
-      "lang": "ne",
-      "id": "topic-jyapu-samaj-lalitpur",
-      "meanScore": 0.273,
-      "weakWords": 37
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kachila",
-      "meanScore": 0.491,
-      "weakWords": 14
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kartik-nach",
-      "meanScore": 0.277,
-      "weakWords": 27
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kathmandu-valley",
-      "meanScore": 0.437,
       "weakWords": 14
     },
     {
@@ -741,57 +675,15 @@
     },
     {
       "lang": "ne",
-      "id": "topic-krishna-mandir",
-      "meanScore": 0.349,
-      "weakWords": 27
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kuber-singh",
-      "meanScore": 0.299,
-      "weakWords": 32
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kumari-attire",
-      "meanScore": 0.472,
-      "weakWords": 17
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kumbheshwar-janai-purnima-mela",
-      "meanScore": 0.355,
-      "weakWords": 19
-    },
-    {
-      "lang": "ne",
-      "id": "topic-kumha-pyakhan",
-      "meanScore": 0.401,
-      "weakWords": 22
-    },
-    {
-      "lang": "ne",
-      "id": "topic-lakhamari",
-      "meanScore": 0.538,
-      "weakWords": 12
-    },
-    {
-      "lang": "ne",
       "id": "topic-lakhe-dance",
       "meanScore": 0.615,
       "weakWords": 9
     },
     {
       "lang": "ne",
-      "id": "topic-lost-wax-metal-casting",
-      "meanScore": 0.477,
-      "weakWords": 18
-    },
-    {
-      "lang": "ne",
-      "id": "topic-mahabouddha-temple",
-      "meanScore": 0.514,
-      "weakWords": 11
+      "id": "topic-licchavi-period",
+      "meanScore": 0.523,
+      "weakWords": 17
     },
     {
       "lang": "ne",
@@ -807,57 +699,27 @@
     },
     {
       "lang": "ne",
-      "id": "topic-nag-panchami",
-      "meanScore": 0.307,
-      "weakWords": 22
-    },
-    {
-      "lang": "ne",
       "id": "topic-navadurga-dance",
       "meanScore": 0.403,
       "weakWords": 20
     },
     {
       "lang": "ne",
-      "id": "topic-nepal-bhasa-revival",
-      "meanScore": 0.348,
-      "weakWords": 25
-    },
-    {
-      "lang": "ne",
-      "id": "topic-newar-buffalo-dishes",
-      "meanScore": 0.379,
-      "weakWords": 30
-    },
-    {
-      "lang": "ne",
-      "id": "topic-newar-handloom-weaving",
-      "meanScore": 0.66,
-      "weakWords": 9
+      "id": "topic-nepal-sambat-era",
+      "meanScore": 0.791,
+      "weakWords": 8
     },
     {
       "lang": "ne",
       "id": "topic-newar-heritage-preservation",
-      "meanScore": 0.23,
-      "weakWords": 37
+      "meanScore": 0.745,
+      "weakWords": 11
     },
     {
       "lang": "ne",
       "id": "topic-newar-jewellery",
       "meanScore": 0.668,
       "weakWords": 12
-    },
-    {
-      "lang": "ne",
-      "id": "topic-newar-mask-making",
-      "meanScore": 0.392,
-      "weakWords": 26
-    },
-    {
-      "lang": "ne",
-      "id": "topic-newar-pottery",
-      "meanScore": 0.438,
-      "weakWords": 25
     },
     {
       "lang": "ne",
@@ -879,18 +741,6 @@
     },
     {
       "lang": "ne",
-      "id": "topic-patan-durbar-square",
-      "meanScore": 0.35,
-      "weakWords": 26
-    },
-    {
-      "lang": "ne",
-      "id": "topic-patan-rajkulo",
-      "meanScore": 0.272,
-      "weakWords": 30
-    },
-    {
-      "lang": "ne",
       "id": "topic-paubha-painting",
       "meanScore": 0.68,
       "weakWords": 13
@@ -903,9 +753,9 @@
     },
     {
       "lang": "ne",
-      "id": "topic-pulukisi",
-      "meanScore": 0.369,
-      "weakWords": 15
+      "id": "topic-rana-period",
+      "meanScore": 0.68,
+      "weakWords": 14
     },
     {
       "lang": "ne",
@@ -915,39 +765,9 @@
     },
     {
       "lang": "ne",
-      "id": "topic-repousse-metalwork",
-      "meanScore": 0.394,
-      "weakWords": 23
-    },
-    {
-      "lang": "ne",
-      "id": "topic-rice-cultivation",
-      "meanScore": 0.551,
-      "weakWords": 15
-    },
-    {
-      "lang": "ne",
-      "id": "topic-rice-planting-rituals",
-      "meanScore": 0.406,
-      "weakWords": 27
-    },
-    {
-      "lang": "ne",
-      "id": "topic-ropain-transplanting",
-      "meanScore": 0.589,
-      "weakWords": 13
-    },
-    {
-      "lang": "ne",
-      "id": "topic-sapu-mhicha",
-      "meanScore": 0.43,
-      "weakWords": 15
-    },
-    {
-      "lang": "ne",
-      "id": "topic-stone-carving",
-      "meanScore": 0.441,
-      "weakWords": 24
+      "id": "topic-shah-unification",
+      "meanScore": 0.536,
+      "weakWords": 25
     },
     {
       "lang": "ne",
@@ -957,21 +777,15 @@
     },
     {
       "lang": "ne",
-      "id": "topic-takha",
-      "meanScore": 0.378,
-      "weakWords": 26
+      "id": "topic-swasthani-shree-panchami-sila-chahre",
+      "meanScore": 0.768,
+      "weakWords": 5
     },
     {
       "lang": "ne",
       "id": "topic-tayo-necklace",
       "meanScore": 0.662,
       "weakWords": 10
-    },
-    {
-      "lang": "ne",
-      "id": "topic-tiki-jhya-window",
-      "meanScore": 0.432,
-      "weakWords": 22
     },
     {
       "lang": "zh",

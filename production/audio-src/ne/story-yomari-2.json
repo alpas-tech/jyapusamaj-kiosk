@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-2",
+ "hash": "d25e47e3e49c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7274,
+ "text": "उनीहरूले चामलको पिठोलाई डल्लो बनाए, भित्र गुलियो चाकु र तिल भरे, र बाफमा पकाए। छिमेकीलाई बाँडे, सबैलाई निकै मन पर्यो।",
+ "seconds": 11.04,
+ "charsPerSec": 10.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "2e0e2cdf2a12",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7475,
+ "text": "समयसँगै धेरै परिवारले मसलेदार भैंसीको मासु र थोरै ऐला थपे। लाखामरिजस्ता मिठाई त सन् उन्नाइस सय सत्तरीको दशकमा मात्र थालमा थपिएको भनिन्छ।",
+ "seconds": 12.56,
+ "charsPerSec": 10.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

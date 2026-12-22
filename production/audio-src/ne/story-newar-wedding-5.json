@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "f95420c8a89e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7683,
+ "text": "केही दिनपछि माइतीहरू दुलहीको मुख हेर्न र उपहार लिएर आउँछन्, र नवदम्पती सँगै कुनै देवीको मन्दिर जान्छन्।",
+ "seconds": 9.68,
+ "charsPerSec": 10.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-3",
+ "hash": "6c9d46b6270d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7855,
+ "text": "धनका देवता कुबेर भेष बदलेर त्यहीँबाट जाँदै थिए। दम्पतीले उनलाई पनि योमरी दिए। उनीहरूको उदारताले खुसी भएर कुबेरले आफ्नो वास्तविक रूप देखाए र समृद्धिको आशीर्वाद दिए।",
+ "seconds": 15.24,
+ "charsPerSec": 10.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

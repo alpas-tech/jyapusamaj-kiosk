@@ -1,0 +1,18 @@
+{
+ "id": "story-kwati-1",
+ "hash": "4a88e3474341",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7759,
+ "text": "वर्षायाममा किसानहरू हिलाम्मे खेतमा धान रोप्दै लामा दिन बिताउँथे। अर्को बाली भित्र्याउनुअघि नै भकारीको धान सकिन लाग्थ्यो।",
+ "seconds": 8.96,
+ "charsPerSec": 13.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "8ffd7d99cd1e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7105,
+ "text": "उनका छोरा जीवराजले त्यो मन्दिरलाई बोधगयाको महान् मन्दिरको नमुनामा अग्लो शिखर बनाए, जसलाई बुद्धका आकृति कुँदिएका इँटाले ढाकिएको छ।",
+ "seconds": 10.96,
+ "charsPerSec": 11.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

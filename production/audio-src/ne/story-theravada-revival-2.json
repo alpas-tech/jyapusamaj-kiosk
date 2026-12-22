@@ -1,0 +1,18 @@
+{
+ "id": "story-theravada-revival-2",
+ "hash": "9e466cd48f04",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7823,
+ "text": "काठमाडौं उपत्यका फर्केपछि उनीहरूले धर्मोपदेश दिए, भिक्षा मागे र नेपाल भाषामा पुस्तक लेखे। राणा शासकले यसलाई खतराका रूपमा हेरे।",
+ "seconds": 11.12,
+ "charsPerSec": 11.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-1",
+ "hash": "90fc41e8ee1d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7624,
+ "text": "सन् अठार सय छयालीसमा कोतपर्व भनेर सम्झिने रक्तपातपूर्ण रातपछि जङ्गबहादुर राणाले सत्ता लिए। सय वर्षभन्दा बढी उनको परिवारले प्रधानमन्त्रीका रूपमा नेपालमा शासन गर्यो, राजाहरूको भने खासै केही चल्दैनथ्यो।",
+ "seconds": 14.44,
+ "charsPerSec": 13.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

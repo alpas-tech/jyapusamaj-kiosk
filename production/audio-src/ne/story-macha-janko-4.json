@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-4",
+ "hash": "1de0105a2b3d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7473,
+ "text": "शिशुको अगाडि कलम, किताब, माटोको डल्लो र अलिकति सुन राखिन्छ। शिशुले पहिले कुन चिज समात्छ भनेर सबैले हेर्छन्, र त्यसको अर्थ के होला भनेर हाँसोठट्टा गर्छन्।",
+ "seconds": 13.8,
+ "charsPerSec": 11.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-krishna-mandir-1",
+ "hash": "9c49f16a98ec",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7455,
+ "text": "किंवदन्तीअनुसार पाटनका राजा सिद्धिनरसिंह मल्लले सपनामा भगवान् कृष्ण र राधालाई ठीक आफ्नो दरबारअगाडि उभिएको देखे।",
+ "seconds": 10.16,
+ "charsPerSec": 10.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

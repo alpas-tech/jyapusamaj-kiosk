@@ -1,0 +1,18 @@
+{
+ "id": "story-guthi-bill-2019-4",
+ "hash": "3cb7c271649c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7027,
+ "text": "भोलिपल्ट काठमाडौंको माइतीघर मण्डलावरिपरि हजारौं मानिस झन्डा, प्लेकार्ड र परम्परागत बाजासहित भेला भए, र विधेयक सधैंका लागि खारेज गर्न माग गरे।",
+ "seconds": 10.32,
+ "charsPerSec": 13.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

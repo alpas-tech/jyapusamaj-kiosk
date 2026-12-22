@@ -1,0 +1,18 @@
+{
+ "id": "story-nasa-dyah-2",
+ "hash": "3712ab1b2f47",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7128,
+ "text": "कहिलेकाहीँ तीनवटा प्वाल हुन्छन्, एउटा देवताका लागि र दुईवटा उनका बाजा बजाउनेहरूका लागि। कहिलेकाहीँ पाँचवटा पनि हुन्छन्।",
+ "seconds": 9.28,
+ "charsPerSec": 12.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "2c821c7a7caf",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7761,
+ "text": "मसलेदार मासु, तरकारी, बोडी, आलु र अचार पालैपालो आउँछन्। मासुको झोल चिउरामाथि खन्याइन्छ, र आलु तामा पातकै दुनामा आउँछ।",
+ "seconds": 11.36,
+ "charsPerSec": 10.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-shiva-2",
+ "hash": "2179697cdfb5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7324,
+ "text": "मन्दिरको पोखरीमा टाढा पहाडमा रहेको पवित्र ताल गोसाइँकुण्डको पानी आउँछ भन्ने विश्वास छ। त्यसैले यहाँ स्नान गर्नु त्यो लामो तीर्थयात्रा गरेसरह मानिन्छ।",
+ "seconds": 11.36,
+ "charsPerSec": 13.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

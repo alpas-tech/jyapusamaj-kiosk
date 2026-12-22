@@ -1,0 +1,18 @@
+{
+ "id": "story-shah-unification-3",
+ "hash": "9af2bdc6579f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7454,
+ "text": "सन् सत्र सय अठसट्ठीमै पछि पाटन गाभियो। विवरणहरू फरक छन्, कतिपयले शान्तिपूर्ण कब्जाको कुरा गर्छन्, अरूले घेराबन्दी र पाटनका भारदारसँगको सम्झौताको, जसलाई पछि मारियो।",
+ "seconds": 13.48,
+ "charsPerSec": 12.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

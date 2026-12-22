@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-3",
+ "hash": "33cfac4ecaaf",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7087,
+ "text": "बीसौं शताब्दीको सुरुतिर अदालतमा नेपाल भाषाका कागजात मान्य हुन छाडे। नेवार लेखकहरूले आफ्नो भाषामा किताब र पत्रिका छाप्न थालेपछि शासकहरू शङ्कालु बने।",
+ "seconds": 12.8,
+ "charsPerSec": 11.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

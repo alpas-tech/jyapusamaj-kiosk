@@ -1,0 +1,18 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "411e6f94598a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7777,
+ "text": "नातिनातिनाहरूले बाजागाजासहित रथ तानेर वा बोकेर सहर घुमाउँछन्, र एक जना कुचीकारले बाटो सफा गर्दै जान्छन्, ठ्याक्कै देवताको जात्राजस्तै।",
+ "seconds": 11.44,
+ "charsPerSec": 11.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

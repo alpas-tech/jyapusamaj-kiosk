@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "40156487f3f1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7442,
+ "text": "नेवार शिशु करिब पाँच वा छ महिनाको हुँदा परिवारले पुजारी वा ज्योतिषीलाई पहिलो पटक भात खुवाउने शुभ दिन जुराउन लगाउँछ। यसलाई मचा जंको भनिन्छ।",
+ "seconds": 13.6,
+ "charsPerSec": 10.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

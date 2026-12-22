@@ -1,0 +1,18 @@
+{
+ "id": "story-takha-5",
+ "hash": "98ee80e5dbeb",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7552,
+ "text": "झोललाई कचौरामा खन्याएर रातभर राखिन्छ। बिहानसम्म यो जमेर जेलीजस्तो बन्छ, र गुठीका सदस्यबीच बाँडिन्छ।",
+ "seconds": 8.0,
+ "charsPerSec": 12.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-era-3",
+ "hash": "c0a51a89ffa3",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7835,
+ "text": "यही कामको सम्झनामा नयाँ संवत् सुरु गरियो। इतिहासकारहरूले नेपाल संवत्को सुरुवात सन् आठ सय उनासी अक्टोबर बीस गते मानेका छन्, यद्यपि शंखधर साँच्चै बाँचेका थिए कि थिएनन् भन्नेबारे अझै बहस हुन्छ।",
+ "seconds": 16.52,
+ "charsPerSec": 11.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "433157c8408e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7201,
+ "text": "आज बाह्र वर्षभन्दा कम उमेरका एक बालकले एक महिनासम्म मुख्य पुजारीको काम गर्छन्। दिनमा दुई पटक उनी घण्टी बजाउँदै परिसर घुम्छन्, र बाँकी समय मौन बस्छन्।",
+ "seconds": 14.16,
+ "charsPerSec": 10.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

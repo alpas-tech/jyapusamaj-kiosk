@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-2",
+ "hash": "12a6033b6de3",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7132,
+ "text": "सन् सत्र सय सन्ताउन्नमा सहरका रक्षकहरूले गोरखाली सेनालाई धपाए, र गोरखाली सेनापति कालु पाँडे मारिए। सन् सत्र सय चौसट्ठीमा उनीहरूले दोस्रो रात्रि आक्रमण पनि रोके।",
+ "seconds": 14.28,
+ "charsPerSec": 11.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

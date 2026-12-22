@@ -1,0 +1,18 @@
+{
+ "id": "story-ihi-bel-bibaha-2",
+ "hash": "d9e9b4beb09b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7951,
+ "text": "ईहीमा केटीको विवाह देवतासँग गरिन्छ। गोलो बेलको फलले दैवी बेहुलाको प्रतिनिधित्व गर्छ, वा विवाहको साक्षी बन्छ।",
+ "seconds": 10.32,
+ "charsPerSec": 10.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

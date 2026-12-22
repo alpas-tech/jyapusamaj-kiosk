@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-calendar-2",
+ "hash": "7d9ba0af0e1c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7981,
+ "text": "नेवार परम्परामा शंखधर साख्वाः नामका एक व्यापारीको कथा छ। भनिन्छ, उनले किनेको बालुवा सुनमा परिणत भएको थाहा पाए, र त्यसैले उपत्यकाका सबै जनताको ऋण तिरिदिए। उनी वास्तविक व्यक्ति थिए कि थिएनन् भन्नेबारे इतिहासकारहरू अझै बहस गर्छन्।",
+ "seconds": 20.72,
+ "charsPerSec": 10.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

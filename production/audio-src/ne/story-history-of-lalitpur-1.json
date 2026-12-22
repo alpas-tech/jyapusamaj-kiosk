@@ -1,0 +1,18 @@
+{
+ "id": "story-history-of-lalitpur-1",
+ "hash": "eaf99625a36b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7598,
+ "text": "नेपाल भाषामा यल भनिने पाटन लिच्छवि कालमै व्यापार र धर्मको केन्द्र बनिसकेको थियो। यसको चारैतिर किनारमा चारवटा ठूला माटोका स्तूप अझै उभिएका छन्।",
+ "seconds": 12.48,
+ "charsPerSec": 11.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

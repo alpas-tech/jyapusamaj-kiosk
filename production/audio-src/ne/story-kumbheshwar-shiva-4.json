@@ -1,0 +1,18 @@
+{
+ "id": "story-kumbheshwar-shiva-4",
+ "hash": "5ca72dd3da95",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7786,
+ "text": "भोलिपल्ट भीडले स्नान गर्छ, जनै र डोरो बाँध्छ, र ढ्याङ्ग्रोको तालमा नाच्ने झाँक्रीहरू हेर्छ। नेवार परिवारहरू घर फर्केर टुसाएका गेडागुडीको झोल, क्वाँटी, खान्छन्।",
+ "seconds": 13.8,
+ "charsPerSec": 11.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-1",
+ "hash": "2465b0ecd889",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7977,
+ "text": "धेरै पहिले, कथाअनुसार, अहिले पनौती भनिने सहर पाञ्चालका एक दम्पती आफ्नो खेतको नयाँ धानबाट केही नयाँ परिकार बनाउन चाहन्थे।",
+ "seconds": 11.92,
+ "charsPerSec": 10.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

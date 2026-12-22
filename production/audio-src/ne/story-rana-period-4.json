@@ -1,0 +1,18 @@
+{
+ "id": "story-rana-period-4",
+ "hash": "12c777866545",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7976,
+ "text": "सन् उन्नाइस सय चालीसमा सरकारले धेरै लेखकलाई जेल हाल्यो। नेपाल भाषामा कविता लेखेकै कारण थुनिएका कवि चित्तधर हृदयले जेलमै बुद्धको जीवनबारे लामो महाकाव्य रचे।",
+ "seconds": 13.24,
+ "charsPerSec": 11.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

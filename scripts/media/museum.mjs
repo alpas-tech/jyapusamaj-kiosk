@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Museum open-access curation: Art Institute of Chicago (public-domain works, CC0 images via IIIF) and the
-// Cleveland Museum of Art (CC0 open access). No API keys. Only objects whose origin is Nepal / the Kathmandu Valley
+// Museum open-access curation: Art Institute of Chicago (public-domain works, CC0 images via IIIF), the
+// Cleveland Museum of Art (CC0 open access) and the Metropolitan Museum of Art (isPublicDomain objects only,
+// CC0; `--met-max N` caps object lookups, default 60; `--met-geo Nepal` filters by geography; `--no-met` skips it). No API keys. Only objects whose origin is Nepal / the Kathmandu Valley
 // and whose image is public domain / CC0 are offered.
 //   node scripts/media/museum.mjs find <entityId> "<terms>"             → build/museum/<entityId>/candidates.json + contact-sheet.png
 //   node scripts/media/museum.mjs select <entityId> <n> --role hero|gallery|story [--scene <audioId>] --caption "…"
@@ -59,11 +60,35 @@ async function cma(q) {
   }));
 }
 
+// Metropolitan Museum of Art open access (no key). Only isPublicDomain objects (Met Open Access = CC0) whose
+// culture/country/geography names Nepal or the Kathmandu Valley. One request at a time; --met-max caps object lookups.
+async function met(q) {
+  // v1/search was retired on 2026-10-01; v1.1/search is paginated (offset, limit). --met-geo Nepal narrows by geography.
+  const max = +flag('--met-max', 60), geo = flag('--met-geo'); const ids = [];
+  for (let off = 0; ids.length < max; off += 100) {
+    const s = await get(`https://collectionapi.metmuseum.org/public/collection/v1.1/search?hasImages=true&q=${encodeURIComponent(q)}${geo ? `&geoLocation=${encodeURIComponent(geo)}` : ''}&limit=100&offset=${off}`);
+    ids.push(...(s.objectIDs ?? [])); if ((s.objectIDs ?? []).length < 100) break; await sleep(1000);
+  }
+  ids.splice(max); const out = [];
+  for (const oid of ids) {
+    let x; try { x = await get(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${oid}`); } catch { continue; } finally { await sleep(400); }
+    const where = [x.culture, x.country, x.region, x.subregion, x.city, x.locale, x.geographyType].filter(Boolean).join('; ');
+    if (!x.isPublicDomain || !x.primaryImage || !ORIGIN.test(`${where} ${x.title}`)) continue;
+    out.push({
+      museum: 'The Metropolitan Museum of Art', objectId: x.objectID, title: x.title, origin: where, date: x.objectDate, medium: x.medium,
+      creator: x.artistDisplayName || null, width: null, height: null, pageUrl: x.objectURL, image: x.primaryImage,
+      preview: x.primaryImageSmall || x.primaryImage, licence: 'CC0 1.0 (public-domain work, The Met Open Access)',
+      licenceUrl: 'https://creativecommons.org/publicdomain/zero/1.0/', credit: x.creditLine, accession: x.accessionNumber,
+    });
+  }
+  return out;
+}
+
 async function find() {
   const [id, q] = [args[1], args[2]]; if (!id || !q) throw new Error('find <entityId> "<terms>"');
   const dir = path.join(ROOT, 'build/museum', id); fs.mkdirSync(dir, { recursive: true });
   const seen = new Set();
-  const all = [...await aic(q), ...await cma(q)].filter(c => !seen.has(c.pageUrl) && seen.add(c.pageUrl)).map((c, i) => ({ n: i + 1, ...c }));
+  const all = [...await aic(q), ...await cma(q), ...(args.includes('--no-met') ? [] : await met(q))].filter(c => !seen.has(c.pageUrl) && seen.add(c.pageUrl)).map((c, i) => ({ n: i + 1, ...c }));
   fs.writeFileSync(path.join(dir, 'candidates.json'), JSON.stringify({ id, query: q, candidates: all }, null, 2));
   // contact sheet of numbered previews (downloaded data is untrusted: only decoded as images by ImageMagick)
   // optional: --sheet a-b limits which candidates get previews (default first 40); one sheet per 40

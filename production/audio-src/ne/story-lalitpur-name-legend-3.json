@@ -1,0 +1,18 @@
+{
+ "id": "story-lalitpur-name-legend-3",
+ "hash": "21c17b813673",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7873,
+ "text": "राजाले किसानमा रोगको कुनै चिह्न देखेनन्। किसान यति सुन्दर देखिए कि राजाले उनको नाम ललित राखिदिए, जसको अर्थ सुन्दर हो। अनि त्यो मूलमा ढुङ्गेधारा बनाउन आदेश दिए।",
+ "seconds": 12.68,
+ "charsPerSec": 12.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

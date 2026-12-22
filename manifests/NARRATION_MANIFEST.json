@@ -8,7 +8,7 @@
   "codec": "AAC-LC mono 48 kHz 96 kb/s",
   "counts": {
     "new": 156,
-    "ne": 399,
+    "ne": 563,
     "en": 563,
     "hi": 563,
     "zh": 563,
@@ -20,7 +20,7 @@
   },
   "minutes": {
     "new": 9,
-    "ne": 113,
+    "ne": 145,
     "en": 147,
     "hi": 164,
     "zh": 131,
@@ -90179,6 +90179,206 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-2015-earthquake-and-recovery-1",
+      "lang": "ne",
+      "hash": "f08c2b735e6f",
+      "file": "media/narration/ne/story-2015-earthquake-and-recovery-1.m4a",
+      "duration": 12.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.61,
+      "chars": 165,
+      "loudness": {
+        "inputLUFS": -27.4,
+        "outputLUFS": -16.01,
+        "outputTP": -2.7,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-2015-earthquake-and-recovery-2",
+      "lang": "ne",
+      "hash": "7e300bcaeb15",
+      "file": "media/narration/ne/story-2015-earthquake-and-recovery-2.m4a",
+      "duration": 10.24,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.79,
+      "chars": 131,
+      "loudness": {
+        "inputLUFS": -26.82,
+        "outputLUFS": -16.03,
+        "outputTP": -2.89,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-2015-earthquake-and-recovery-3",
+      "lang": "ne",
+      "hash": "bb9d14882c31",
+      "file": "media/narration/ne/story-2015-earthquake-and-recovery-3.m4a",
+      "duration": 11.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.31,
+      "chars": 157,
+      "loudness": {
+        "inputLUFS": -26.6,
+        "outputLUFS": -16.01,
+        "outputTP": -2.74,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-2015-earthquake-and-recovery-4",
+      "lang": "ne",
+      "hash": "5cc85fee769f",
+      "file": "media/narration/ne/story-2015-earthquake-and-recovery-4.m4a",
+      "duration": 17.32,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.43,
+      "chars": 198,
+      "loudness": {
+        "inputLUFS": -26.3,
+        "outputLUFS": -16.01,
+        "outputTP": -2.56,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ajima-mother-goddesses-1",
+      "lang": "ne",
+      "hash": "b063d9593728",
+      "file": "media/narration/ne/story-ajima-mother-goddesses-1.m4a",
+      "duration": 13.04,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.04,
+      "chars": 144,
+      "loudness": {
+        "inputLUFS": -27.78,
+        "outputLUFS": -16,
+        "outputTP": -1.22,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ajima-mother-goddesses-2",
+      "lang": "ne",
+      "hash": "e0452ade03e5",
+      "file": "media/narration/ne/story-ajima-mother-goddesses-2.m4a",
+      "duration": 10.24,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.62,
+      "chars": 119,
+      "loudness": {
+        "inputLUFS": -28.15,
+        "outputLUFS": -16.02,
+        "outputTP": -3.09,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ajima-mother-goddesses-3",
+      "lang": "ne",
+      "hash": "474213b3c43b",
+      "file": "media/narration/ne/story-ajima-mother-goddesses-3.m4a",
+      "duration": 10.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.6,
+      "chars": 131,
+      "loudness": {
+        "inputLUFS": -28.52,
+        "outputLUFS": -16.01,
+        "outputTP": -3.14,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ajima-mother-goddesses-4",
+      "lang": "ne",
+      "hash": "01e69cd5f77f",
+      "file": "media/narration/ne/story-ajima-mother-goddesses-4.m4a",
+      "duration": 11.68,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.87,
+      "chars": 127,
+      "loudness": {
+        "inputLUFS": -24.15,
+        "outputLUFS": -16.03,
+        "outputTP": -3.16,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-araniko-1",
       "lang": "ne",
       "hash": "491c81c959fe",
@@ -90393,6 +90593,231 @@
         "inputLUFS": -27.23,
         "outputLUFS": -16.02,
         "outputTP": -3,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bahra-chuyegu-1",
+      "lang": "ne",
+      "hash": "9d8de8a17224",
+      "file": "media/narration/ne/story-bahra-chuyegu-1.m4a",
+      "duration": 10.56,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.84,
+      "chars": 125,
+      "loudness": {
+        "inputLUFS": -30.22,
+        "outputLUFS": -16.01,
+        "outputTP": -2.95,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bahra-chuyegu-2",
+      "lang": "ne",
+      "hash": "7536918e1480",
+      "file": "media/narration/ne/story-bahra-chuyegu-2.m4a",
+      "duration": 13.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.14,
+      "chars": 148,
+      "loudness": {
+        "inputLUFS": -27.42,
+        "outputLUFS": -16.02,
+        "outputTP": -1.42,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bahra-chuyegu-3",
+      "lang": "ne",
+      "hash": "3af59aebf9b3",
+      "file": "media/narration/ne/story-bahra-chuyegu-3.m4a",
+      "duration": 10.32,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.11,
+      "chars": 125,
+      "loudness": {
+        "inputLUFS": -27.1,
+        "outputLUFS": -16.04,
+        "outputTP": -3.04,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bahra-chuyegu-4",
+      "lang": "ne",
+      "hash": "fb847a1ece51",
+      "file": "media/narration/ne/story-bahra-chuyegu-4.m4a",
+      "duration": 13.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.01,
+      "chars": 161,
+      "loudness": {
+        "inputLUFS": -25.18,
+        "outputLUFS": -16.02,
+        "outputTP": -3.15,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bare-chuyegu-1",
+      "lang": "ne",
+      "hash": "80513593f119",
+      "file": "media/narration/ne/story-bare-chuyegu-1.m4a",
+      "duration": 15.56,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.93,
+      "chars": 170,
+      "loudness": {
+        "inputLUFS": -28.53,
+        "outputLUFS": -16,
+        "outputTP": -2.76,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bare-chuyegu-2",
+      "lang": "ne",
+      "hash": "c86d15bca8d8",
+      "file": "media/narration/ne/story-bare-chuyegu-2.m4a",
+      "duration": 8.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.9,
+      "chars": 100,
+      "loudness": {
+        "inputLUFS": -32.95,
+        "outputLUFS": -16.01,
+        "outputTP": -3.16,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bare-chuyegu-3",
+      "lang": "ne",
+      "hash": "27c7a7c470b9",
+      "file": "media/narration/ne/story-bare-chuyegu-3.m4a",
+      "duration": 9.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.97,
+      "chars": 114,
+      "loudness": {
+        "inputLUFS": -25.52,
+        "outputLUFS": -16.03,
+        "outputTP": -3.3,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bare-chuyegu-4",
+      "lang": "ne",
+      "hash": "03acfb62ead8",
+      "file": "media/narration/ne/story-bare-chuyegu-4.m4a",
+      "duration": 8.88,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.81,
+      "chars": 96,
+      "loudness": {
+        "inputLUFS": -27.78,
+        "outputLUFS": -16.01,
+        "outputTP": -2.91,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-bare-chuyegu-5",
+      "lang": "ne",
+      "hash": "86468ac6a1f8",
+      "file": "media/narration/ne/story-bare-chuyegu-5.m4a",
+      "duration": 9.44,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.59,
+      "chars": 100,
+      "loudness": {
+        "inputLUFS": -28.26,
+        "outputLUFS": -16.01,
+        "outputTP": -2.98,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -91051,6 +91476,106 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-golden-temple-hiranya-varna-mahavihar-1",
+      "lang": "ne",
+      "hash": "306bae4d4e6b",
+      "file": "media/narration/ne/story-golden-temple-hiranya-varna-mahavihar-1.m4a",
+      "duration": 8.08,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.37,
+      "chars": 108,
+      "loudness": {
+        "inputLUFS": -26,
+        "outputLUFS": -16.04,
+        "outputTP": -3.02,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-golden-temple-hiranya-varna-mahavihar-2",
+      "lang": "ne",
+      "hash": "5d8935bad579",
+      "file": "media/narration/ne/story-golden-temple-hiranya-varna-mahavihar-2.m4a",
+      "duration": 11.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.32,
+      "chars": 140,
+      "loudness": {
+        "inputLUFS": -26.23,
+        "outputLUFS": -16.02,
+        "outputTP": -2,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-golden-temple-hiranya-varna-mahavihar-3",
+      "lang": "ne",
+      "hash": "7f9b6b4d1719",
+      "file": "media/narration/ne/story-golden-temple-hiranya-varna-mahavihar-3.m4a",
+      "duration": 5.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.79,
+      "chars": 66,
+      "loudness": {
+        "inputLUFS": -24.88,
+        "outputLUFS": -16.05,
+        "outputTP": -3.04,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+      "lang": "ne",
+      "hash": "433157c8408e",
+      "file": "media/narration/ne/story-golden-temple-hiranya-varna-mahavihar-4.m4a",
+      "duration": 14.16,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.52,
+      "chars": 149,
+      "loudness": {
+        "inputLUFS": -28.4,
+        "outputLUFS": -16,
+        "outputTP": -1.81,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-gunla-1",
       "lang": "ne",
       "hash": "6904b6cd5aa8",
@@ -91168,6 +91693,206 @@
         "inputLUFS": -27,
         "outputLUFS": -16.03,
         "outputTP": -2.89,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-gurumapa-legend-2",
+      "lang": "ne",
+      "hash": "6d843afaa612",
+      "file": "media/narration/ne/story-gurumapa-legend-2.m4a",
+      "duration": 9.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.18,
+      "chars": 110,
+      "loudness": {
+        "inputLUFS": -27.83,
+        "outputLUFS": -16.1,
+        "outputTP": -2.42,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-gurumapa-legend-3",
+      "lang": "ne",
+      "hash": "dc342da196f6",
+      "file": "media/narration/ne/story-gurumapa-legend-3.m4a",
+      "duration": 14.76,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.4,
+      "chars": 183,
+      "loudness": {
+        "inputLUFS": -25.29,
+        "outputLUFS": -16.05,
+        "outputTP": -2.9,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-gurumapa-legend-4",
+      "lang": "ne",
+      "hash": "6536460621d9",
+      "file": "media/narration/ne/story-gurumapa-legend-4.m4a",
+      "duration": 8.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.5,
+      "chars": 110,
+      "loudness": {
+        "inputLUFS": -27.24,
+        "outputLUFS": -16.02,
+        "outputTP": -3.05,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-gurumapa-legend-5",
+      "lang": "ne",
+      "hash": "afe89d693634",
+      "file": "media/narration/ne/story-gurumapa-legend-5.m4a",
+      "duration": 12.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.53,
+      "chars": 134,
+      "loudness": {
+        "inputLUFS": -26.85,
+        "outputLUFS": -16.04,
+        "outputTP": -2.44,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-guthi-bill-2019-1",
+      "lang": "ne",
+      "hash": "8fa19576300a",
+      "file": "media/narration/ne/story-guthi-bill-2019-1.m4a",
+      "duration": 20.76,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.02,
+      "chars": 208,
+      "loudness": {
+        "inputLUFS": -28.92,
+        "outputLUFS": -16.02,
+        "outputTP": -2.67,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-guthi-bill-2019-2",
+      "lang": "ne",
+      "hash": "4525baa40771",
+      "file": "media/narration/ne/story-guthi-bill-2019-2.m4a",
+      "duration": 11.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.16,
+      "chars": 144,
+      "loudness": {
+        "inputLUFS": -25.83,
+        "outputLUFS": -16.03,
+        "outputTP": -2.81,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-guthi-bill-2019-3",
+      "lang": "ne",
+      "hash": "b2a1b8ec355b",
+      "file": "media/narration/ne/story-guthi-bill-2019-3.m4a",
+      "duration": 8.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.62,
+      "chars": 107,
+      "loudness": {
+        "inputLUFS": -27.34,
+        "outputLUFS": -16.02,
+        "outputTP": -2.57,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-guthi-bill-2019-4",
+      "lang": "ne",
+      "hash": "3cb7c271649c",
+      "file": "media/narration/ne/story-guthi-bill-2019-4.m4a",
+      "duration": 10.32,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.66,
+      "chars": 141,
+      "loudness": {
+        "inputLUFS": -25.14,
+        "outputLUFS": -16.04,
+        "outputTP": -2.67,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -91516,6 +92241,131 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-history-of-lalitpur-1",
+      "lang": "ne",
+      "hash": "eaf99625a36b",
+      "file": "media/narration/ne/story-history-of-lalitpur-1.m4a",
+      "duration": 12.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.38,
+      "chars": 142,
+      "loudness": {
+        "inputLUFS": -30.43,
+        "outputLUFS": -16.02,
+        "outputTP": -3.13,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-history-of-lalitpur-2",
+      "lang": "ne",
+      "hash": "b863e00d61bd",
+      "file": "media/narration/ne/story-history-of-lalitpur-2.m4a",
+      "duration": 11.2,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.04,
+      "chars": 146,
+      "loudness": {
+        "inputLUFS": -26.53,
+        "outputLUFS": -16.04,
+        "outputTP": -3.12,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-history-of-lalitpur-3",
+      "lang": "ne",
+      "hash": "d6c5a0a1a701",
+      "file": "media/narration/ne/story-history-of-lalitpur-3.m4a",
+      "duration": 14.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.64,
+      "chars": 170,
+      "loudness": {
+        "inputLUFS": -26.03,
+        "outputLUFS": -16.03,
+        "outputTP": -2.54,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-history-of-lalitpur-4",
+      "lang": "ne",
+      "hash": "c839b7a0e4cd",
+      "file": "media/narration/ne/story-history-of-lalitpur-4.m4a",
+      "duration": 11.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.88,
+      "chars": 134,
+      "loudness": {
+        "inputLUFS": -26.2,
+        "outputLUFS": -16.03,
+        "outputTP": -2.96,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-history-of-lalitpur-5",
+      "lang": "ne",
+      "hash": "1fcab73e505c",
+      "file": "media/narration/ne/story-history-of-lalitpur-5.m4a",
+      "duration": 12.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.61,
+      "chars": 144,
+      "loudness": {
+        "inputLUFS": -26.87,
+        "outputLUFS": -16.02,
+        "outputTP": -2.58,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-holi-in-newar-tradition-1",
       "lang": "ne",
       "hash": "630951df9752",
@@ -91610,6 +92460,231 @@
         "outputTP": -4.28,
         "limited": true,
         "masterCeiling": -4.5,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ihi-bel-bibaha-1",
+      "lang": "ne",
+      "hash": "31063d53ab4e",
+      "file": "media/narration/ne/story-ihi-bel-bibaha-1.m4a",
+      "duration": 10.08,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12,
+      "chars": 121,
+      "loudness": {
+        "inputLUFS": -27.16,
+        "outputLUFS": -16.02,
+        "outputTP": -3.21,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ihi-bel-bibaha-2",
+      "lang": "ne",
+      "hash": "d9e9b4beb09b",
+      "file": "media/narration/ne/story-ihi-bel-bibaha-2.m4a",
+      "duration": 10.32,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.47,
+      "chars": 108,
+      "loudness": {
+        "inputLUFS": -29.16,
+        "outputLUFS": -16,
+        "outputTP": -2.83,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ihi-bel-bibaha-3",
+      "lang": "ne",
+      "hash": "39b67a7494d3",
+      "file": "media/narration/ne/story-ihi-bel-bibaha-3.m4a",
+      "duration": 11.76,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.59,
+      "chars": 148,
+      "loudness": {
+        "inputLUFS": -26.89,
+        "outputLUFS": -16.01,
+        "outputTP": -3.03,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-ihi-bel-bibaha-4",
+      "lang": "ne",
+      "hash": "7c6841b07c98",
+      "file": "media/narration/ne/story-ihi-bel-bibaha-4.m4a",
+      "duration": 12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.25,
+      "chars": 147,
+      "loudness": {
+        "inputLUFS": -35.33,
+        "outputLUFS": -16.22,
+        "outputTP": -2.91,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-janku-ceremony-1",
+      "lang": "ne",
+      "hash": "a4c42aa020ab",
+      "file": "media/narration/ne/story-janku-ceremony-1.m4a",
+      "duration": 11.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.22,
+      "chars": 121,
+      "loudness": {
+        "inputLUFS": -32.67,
+        "outputLUFS": -16.01,
+        "outputTP": -3.03,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-janku-ceremony-2",
+      "lang": "ne",
+      "hash": "d044fac37615",
+      "file": "media/narration/ne/story-janku-ceremony-2.m4a",
+      "duration": 10.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.02,
+      "chars": 126,
+      "loudness": {
+        "inputLUFS": -27.64,
+        "outputLUFS": -15.99,
+        "outputTP": -2.84,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-janku-ceremony-3",
+      "lang": "ne",
+      "hash": "c23d7ebe457f",
+      "file": "media/narration/ne/story-janku-ceremony-3.m4a",
+      "duration": 8.56,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.92,
+      "chars": 102,
+      "loudness": {
+        "inputLUFS": -26.9,
+        "outputLUFS": -15.99,
+        "outputTP": -1.43,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-janku-ceremony-4",
+      "lang": "ne",
+      "hash": "411e6f94598a",
+      "file": "media/narration/ne/story-janku-ceremony-4.m4a",
+      "duration": 11.44,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.71,
+      "chars": 134,
+      "loudness": {
+        "inputLUFS": -29.73,
+        "outputLUFS": -16.02,
+        "outputTP": -2.9,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-janku-ceremony-5",
+      "lang": "ne",
+      "hash": "a7d262f1abea",
+      "file": "media/narration/ne/story-janku-ceremony-5.m4a",
+      "duration": 10.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.97,
+      "chars": 115,
+      "loudness": {
+        "inputLUFS": -26.84,
+        "outputLUFS": -16.02,
+        "outputTP": -3.25,
+        "limited": true,
+        "masterCeiling": -3,
         "measured": "delivered-file"
       },
       "label": "synthetic-voice-draft-translation",
@@ -91741,6 +92816,206 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-kayta-puja-1",
+      "lang": "ne",
+      "hash": "4dd463fd064b",
+      "file": "media/narration/ne/story-kayta-puja-1.m4a",
+      "duration": 12.64,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.05,
+      "chars": 127,
+      "loudness": {
+        "inputLUFS": -28.77,
+        "outputLUFS": -16.02,
+        "outputTP": -2.99,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kayta-puja-2",
+      "lang": "ne",
+      "hash": "5a885631935d",
+      "file": "media/narration/ne/story-kayta-puja-2.m4a",
+      "duration": 12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.92,
+      "chars": 131,
+      "loudness": {
+        "inputLUFS": -27.37,
+        "outputLUFS": -16.03,
+        "outputTP": -3.35,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kayta-puja-3",
+      "lang": "ne",
+      "hash": "5bd504ee1471",
+      "file": "media/narration/ne/story-kayta-puja-3.m4a",
+      "duration": 10.08,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.81,
+      "chars": 109,
+      "loudness": {
+        "inputLUFS": -28.8,
+        "outputLUFS": -16,
+        "outputTP": -2.78,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kayta-puja-4",
+      "lang": "ne",
+      "hash": "2fcc367ca816",
+      "file": "media/narration/ne/story-kayta-puja-4.m4a",
+      "duration": 10.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.41,
+      "chars": 134,
+      "loudness": {
+        "inputLUFS": -32.86,
+        "outputLUFS": -16.04,
+        "outputTP": -3.33,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kirtipur-1",
+      "lang": "ne",
+      "hash": "0cf069686142",
+      "file": "media/narration/ne/story-kirtipur-1.m4a",
+      "duration": 16.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.14,
+      "chars": 185,
+      "loudness": {
+        "inputLUFS": -27.11,
+        "outputLUFS": -16.04,
+        "outputTP": -2.21,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kirtipur-2",
+      "lang": "ne",
+      "hash": "12a6033b6de3",
+      "file": "media/narration/ne/story-kirtipur-2.m4a",
+      "duration": 14.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.2,
+      "chars": 160,
+      "loudness": {
+        "inputLUFS": -26.35,
+        "outputLUFS": -16.03,
+        "outputTP": -2.99,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kirtipur-3",
+      "lang": "ne",
+      "hash": "03cb32e3e86f",
+      "file": "media/narration/ne/story-kirtipur-3.m4a",
+      "duration": 19.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.22,
+      "chars": 224,
+      "loudness": {
+        "inputLUFS": -26.55,
+        "outputLUFS": -16.03,
+        "outputTP": -2.5,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kirtipur-4",
+      "lang": "ne",
+      "hash": "a6d62700f5cc",
+      "file": "media/narration/ne/story-kirtipur-4.m4a",
+      "duration": 16.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.29,
+      "chars": 182,
+      "loudness": {
+        "inputLUFS": -27.88,
+        "outputLUFS": -16.2,
+        "outputTP": -4.05,
+        "limited": true,
+        "masterCeiling": -4.5,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-krishna-janmashtami-patan-1",
       "lang": "ne",
       "hash": "d06d07a5a673",
@@ -91841,6 +93116,106 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-krishna-mandir-1",
+      "lang": "ne",
+      "hash": "9c49f16a98ec",
+      "file": "media/narration/ne/story-krishna-mandir-1.m4a",
+      "duration": 10.16,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.93,
+      "chars": 111,
+      "loudness": {
+        "inputLUFS": -27.21,
+        "outputLUFS": -16.05,
+        "outputTP": -2.71,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-krishna-mandir-2",
+      "lang": "ne",
+      "hash": "6abc1d5753b0",
+      "file": "media/narration/ne/story-krishna-mandir-2.m4a",
+      "duration": 10.64,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.94,
+      "chars": 127,
+      "loudness": {
+        "inputLUFS": -27.07,
+        "outputLUFS": -16.03,
+        "outputTP": -1.33,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-krishna-mandir-3",
+      "lang": "ne",
+      "hash": "677e49a93f5c",
+      "file": "media/narration/ne/story-krishna-mandir-3.m4a",
+      "duration": 10.64,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.5,
+      "chars": 133,
+      "loudness": {
+        "inputLUFS": -26.06,
+        "outputLUFS": -16.02,
+        "outputTP": -2.97,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-krishna-mandir-4",
+      "lang": "ne",
+      "hash": "003f2936a692",
+      "file": "media/narration/ne/story-krishna-mandir-4.m4a",
+      "duration": 15.24,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.66,
+      "chars": 193,
+      "loudness": {
+        "inputLUFS": -25.92,
+        "outputLUFS": -16.02,
+        "outputTP": -1.41,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-kuber-singh-1",
       "lang": "ne",
       "hash": "172099f4cbaa",
@@ -91932,6 +93307,106 @@
         "inputLUFS": -28.08,
         "outputLUFS": -16.02,
         "outputTP": -2.75,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumari-legend-1",
+      "lang": "ne",
+      "hash": "a9241166747c",
+      "file": "media/narration/ne/story-kumari-legend-1.m4a",
+      "duration": 11.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.41,
+      "chars": 144,
+      "loudness": {
+        "inputLUFS": -26.57,
+        "outputLUFS": -16.02,
+        "outputTP": -2.85,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumari-legend-2",
+      "lang": "ne",
+      "hash": "afe7c331ab85",
+      "file": "media/narration/ne/story-kumari-legend-2.m4a",
+      "duration": 7.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.01,
+      "chars": 102,
+      "loudness": {
+        "inputLUFS": -25.51,
+        "outputLUFS": -16.02,
+        "outputTP": -2.94,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumari-legend-3",
+      "lang": "ne",
+      "hash": "2bc9f208c7e8",
+      "file": "media/narration/ne/story-kumari-legend-3.m4a",
+      "duration": 11.04,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 9.87,
+      "chars": 109,
+      "loudness": {
+        "inputLUFS": -31.43,
+        "outputLUFS": -16.21,
+        "outputTP": -2.58,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumari-legend-4",
+      "lang": "ne",
+      "hash": "506d45b86d87",
+      "file": "media/narration/ne/story-kumari-legend-4.m4a",
+      "duration": 14.16,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.59,
+      "chars": 150,
+      "loudness": {
+        "inputLUFS": -29.82,
+        "outputLUFS": -16.05,
+        "outputTP": -2.96,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -92040,6 +93515,106 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-kumbheshwar-shiva-1",
+      "lang": "ne",
+      "hash": "3311769482e1",
+      "file": "media/narration/ne/story-kumbheshwar-shiva-1.m4a",
+      "duration": 10.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.75,
+      "chars": 126,
+      "loudness": {
+        "inputLUFS": -24.72,
+        "outputLUFS": -16.02,
+        "outputTP": -3.12,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumbheshwar-shiva-2",
+      "lang": "ne",
+      "hash": "2179697cdfb5",
+      "file": "media/narration/ne/story-kumbheshwar-shiva-2.m4a",
+      "duration": 11.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.12,
+      "chars": 149,
+      "loudness": {
+        "inputLUFS": -33.14,
+        "outputLUFS": -16.02,
+        "outputTP": -2.63,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumbheshwar-shiva-3",
+      "lang": "ne",
+      "hash": "5efbc542daf4",
+      "file": "media/narration/ne/story-kumbheshwar-shiva-3.m4a",
+      "duration": 6.88,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.23,
+      "chars": 91,
+      "loudness": {
+        "inputLUFS": -28.83,
+        "outputLUFS": -16.02,
+        "outputTP": -2.88,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kumbheshwar-shiva-4",
+      "lang": "ne",
+      "hash": "5ca72dd3da95",
+      "file": "media/narration/ne/story-kumbheshwar-shiva-4.m4a",
+      "duration": 13.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.52,
+      "chars": 159,
+      "loudness": {
+        "inputLUFS": -26.21,
+        "outputLUFS": -16.03,
+        "outputTP": -3.15,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-kumha-pyakhan-1",
       "lang": "ne",
       "hash": "bc7f3bb9716b",
@@ -92132,6 +93707,131 @@
         "inputLUFS": -26.12,
         "outputLUFS": -16.02,
         "outputTP": -3.1,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kwati-1",
+      "lang": "ne",
+      "hash": "4a88e3474341",
+      "file": "media/narration/ne/story-kwati-1.m4a",
+      "duration": 8.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.39,
+      "chars": 120,
+      "loudness": {
+        "inputLUFS": -29.27,
+        "outputLUFS": -16.01,
+        "outputTP": -3.16,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kwati-2",
+      "lang": "ne",
+      "hash": "b131e1f79efa",
+      "file": "media/narration/ne/story-kwati-2.m4a",
+      "duration": 14.76,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.53,
+      "chars": 185,
+      "loudness": {
+        "inputLUFS": -27.12,
+        "outputLUFS": -16.03,
+        "outputTP": -3.25,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kwati-3",
+      "lang": "ne",
+      "hash": "b72b7d159701",
+      "file": "media/narration/ne/story-kwati-3.m4a",
+      "duration": 9.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.43,
+      "chars": 107,
+      "loudness": {
+        "inputLUFS": -28.13,
+        "outputLUFS": -16.01,
+        "outputTP": -1.24,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kwati-4",
+      "lang": "ne",
+      "hash": "9b737c46b1c1",
+      "file": "media/narration/ne/story-kwati-4.m4a",
+      "duration": 14.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.97,
+      "chars": 169,
+      "loudness": {
+        "inputLUFS": -28.02,
+        "outputLUFS": -16.01,
+        "outputTP": -2.9,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-kwati-5",
+      "lang": "ne",
+      "hash": "63304e079aa1",
+      "file": "media/narration/ne/story-kwati-5.m4a",
+      "duration": 12.32,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.71,
+      "chars": 132,
+      "loudness": {
+        "inputLUFS": -26.23,
+        "outputLUFS": -16.04,
+        "outputTP": -3.03,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -92265,6 +93965,206 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-lakhe-legend-1",
+      "lang": "ne",
+      "hash": "eded9256bbdd",
+      "file": "media/narration/ne/story-lakhe-legend-1.m4a",
+      "duration": 12.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.85,
+      "chars": 138,
+      "loudness": {
+        "inputLUFS": -28.84,
+        "outputLUFS": -16.59,
+        "outputTP": -1.34,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lakhe-legend-2",
+      "lang": "ne",
+      "hash": "c9a1eb7e42c5",
+      "file": "media/narration/ne/story-lakhe-legend-2.m4a",
+      "duration": 7.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 14.54,
+      "chars": 107,
+      "loudness": {
+        "inputLUFS": -26.51,
+        "outputLUFS": -16.03,
+        "outputTP": -3.13,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lakhe-legend-3",
+      "lang": "ne",
+      "hash": "60105343c4ce",
+      "file": "media/narration/ne/story-lakhe-legend-3.m4a",
+      "duration": 11.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.15,
+      "chars": 140,
+      "loudness": {
+        "inputLUFS": -26.96,
+        "outputLUFS": -16,
+        "outputTP": -1.92,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lakhe-legend-4",
+      "lang": "ne",
+      "hash": "5f3cd1d49fef",
+      "file": "media/narration/ne/story-lakhe-legend-4.m4a",
+      "duration": 13.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.09,
+      "chars": 163,
+      "loudness": {
+        "inputLUFS": -26.65,
+        "outputLUFS": -16.09,
+        "outputTP": -2.43,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lalitpur-name-legend-1",
+      "lang": "ne",
+      "hash": "8d5f9f96e8e2",
+      "file": "media/narration/ne/story-lalitpur-name-legend-1.m4a",
+      "duration": 12.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.7,
+      "chars": 146,
+      "loudness": {
+        "inputLUFS": -26.88,
+        "outputLUFS": -16.01,
+        "outputTP": -2.7,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lalitpur-name-legend-2",
+      "lang": "ne",
+      "hash": "77f2b5d99235",
+      "file": "media/narration/ne/story-lalitpur-name-legend-2.m4a",
+      "duration": 8.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.26,
+      "chars": 103,
+      "loudness": {
+        "inputLUFS": -25.74,
+        "outputLUFS": -16.04,
+        "outputTP": -2.76,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lalitpur-name-legend-3",
+      "lang": "ne",
+      "hash": "21c17b813673",
+      "file": "media/narration/ne/story-lalitpur-name-legend-3.m4a",
+      "duration": 12.68,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.54,
+      "chars": 159,
+      "loudness": {
+        "inputLUFS": -26.96,
+        "outputLUFS": -16.06,
+        "outputTP": -3.01,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-lalitpur-name-legend-4",
+      "lang": "ne",
+      "hash": "ab6326e25a91",
+      "file": "media/narration/ne/story-lalitpur-name-legend-4.m4a",
+      "duration": 12.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.23,
+      "chars": 157,
+      "loudness": {
+        "inputLUFS": -27.26,
+        "outputLUFS": -16.02,
+        "outputTP": -2.99,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-lost-wax-metal-casting-1",
       "lang": "ne",
       "hash": "c05845407314",
@@ -92390,6 +94290,231 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-macha-janko-1",
+      "lang": "ne",
+      "hash": "40156487f3f1",
+      "file": "media/narration/ne/story-macha-janko-1.m4a",
+      "duration": 13.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.15,
+      "chars": 138,
+      "loudness": {
+        "inputLUFS": -27.64,
+        "outputLUFS": -15.99,
+        "outputTP": -2.96,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-macha-janko-2",
+      "lang": "ne",
+      "hash": "5fd7b6fac85f",
+      "file": "media/narration/ne/story-macha-janko-2.m4a",
+      "duration": 8.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.86,
+      "chars": 108,
+      "loudness": {
+        "inputLUFS": -27.76,
+        "outputLUFS": -16.02,
+        "outputTP": -3.25,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-macha-janko-3",
+      "lang": "ne",
+      "hash": "7e321194e7e7",
+      "file": "media/narration/ne/story-macha-janko-3.m4a",
+      "duration": 14.68,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.49,
+      "chars": 154,
+      "loudness": {
+        "inputLUFS": -28.03,
+        "outputLUFS": -16.02,
+        "outputTP": -2.97,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-macha-janko-4",
+      "lang": "ne",
+      "hash": "1de0105a2b3d",
+      "file": "media/narration/ne/story-macha-janko-4.m4a",
+      "duration": 13.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.09,
+      "chars": 153,
+      "loudness": {
+        "inputLUFS": -30.98,
+        "outputLUFS": -16.08,
+        "outputTP": -1.96,
+        "limited": true,
+        "masterCeiling": -3.77,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-macha-janko-5",
+      "lang": "ne",
+      "hash": "2634bfd5559f",
+      "file": "media/narration/ne/story-macha-janko-5.m4a",
+      "duration": 8.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.24,
+      "chars": 98,
+      "loudness": {
+        "inputLUFS": -28.12,
+        "outputLUFS": -16,
+        "outputTP": -2.88,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-mahabouddha-temple-1",
+      "lang": "ne",
+      "hash": "0662d131b5d1",
+      "file": "media/narration/ne/story-mahabouddha-temple-1.m4a",
+      "duration": 9.04,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.17,
+      "chars": 110,
+      "loudness": {
+        "inputLUFS": -26.71,
+        "outputLUFS": -16.03,
+        "outputTP": -2.41,
+        "limited": true,
+        "masterCeiling": -3.83,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-mahabouddha-temple-2",
+      "lang": "ne",
+      "hash": "fde1f960b616",
+      "file": "media/narration/ne/story-mahabouddha-temple-2.m4a",
+      "duration": 7.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.14,
+      "chars": 82,
+      "loudness": {
+        "inputLUFS": -26.87,
+        "outputLUFS": -16.05,
+        "outputTP": -1.69,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-mahabouddha-temple-3",
+      "lang": "ne",
+      "hash": "8ffd7d99cd1e",
+      "file": "media/narration/ne/story-mahabouddha-temple-3.m4a",
+      "duration": 10.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.77,
+      "chars": 129,
+      "loudness": {
+        "inputLUFS": -26.04,
+        "outputLUFS": -16,
+        "outputTP": -2.21,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-mahabouddha-temple-4",
+      "lang": "ne",
+      "hash": "e2b9a050e3b0",
+      "file": "media/narration/ne/story-mahabouddha-temple-4.m4a",
+      "duration": 12.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.54,
+      "chars": 144,
+      "loudness": {
+        "inputLUFS": -27.63,
+        "outputLUFS": -16.02,
+        "outputTP": -2.89,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-mahakali-pyakhan-1",
       "lang": "ne",
       "hash": "6044958f2cce",
@@ -92482,6 +94607,131 @@
         "inputLUFS": -28.05,
         "outputLUFS": -16.02,
         "outputTP": -2.82,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-malla-period-1",
+      "lang": "ne",
+      "hash": "4484f37d69be",
+      "file": "media/narration/ne/story-malla-period-1.m4a",
+      "duration": 11.68,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.76,
+      "chars": 149,
+      "loudness": {
+        "inputLUFS": -26.68,
+        "outputLUFS": -16.04,
+        "outputTP": -2.91,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-malla-period-2",
+      "lang": "ne",
+      "hash": "d7ed3cad7916",
+      "file": "media/narration/ne/story-malla-period-2.m4a",
+      "duration": 13.32,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.24,
+      "chars": 163,
+      "loudness": {
+        "inputLUFS": -25.79,
+        "outputLUFS": -16.03,
+        "outputTP": -3.05,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-malla-period-3",
+      "lang": "ne",
+      "hash": "97e67bc20e4b",
+      "file": "media/narration/ne/story-malla-period-3.m4a",
+      "duration": 12.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.14,
+      "chars": 139,
+      "loudness": {
+        "inputLUFS": -26.04,
+        "outputLUFS": -16.02,
+        "outputTP": -2.53,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-malla-period-4",
+      "lang": "ne",
+      "hash": "58a24f6dfae1",
+      "file": "media/narration/ne/story-malla-period-4.m4a",
+      "duration": 14.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.12,
+      "chars": 177,
+      "loudness": {
+        "inputLUFS": -26.44,
+        "outputLUFS": -15.99,
+        "outputTP": -1.84,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-malla-period-5",
+      "lang": "ne",
+      "hash": "1afacc93a834",
+      "file": "media/narration/ne/story-malla-period-5.m4a",
+      "duration": 11.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.32,
+      "chars": 134,
+      "loudness": {
+        "inputLUFS": -28.78,
+        "outputLUFS": -16.01,
+        "outputTP": -1.82,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -92940,6 +95190,106 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-nasa-dyah-1",
+      "lang": "ne",
+      "hash": "b685b8834c4a",
+      "file": "media/narration/ne/story-nasa-dyah-1.m4a",
+      "duration": 13.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.9,
+      "chars": 143,
+      "loudness": {
+        "inputLUFS": -31.73,
+        "outputLUFS": -16.01,
+        "outputTP": -3.01,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nasa-dyah-2",
+      "lang": "ne",
+      "hash": "3712ab1b2f47",
+      "file": "media/narration/ne/story-nasa-dyah-2.m4a",
+      "duration": 9.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.82,
+      "chars": 119,
+      "loudness": {
+        "inputLUFS": -25.49,
+        "outputLUFS": -16.02,
+        "outputTP": -2.36,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nasa-dyah-3",
+      "lang": "ne",
+      "hash": "ab76d30df139",
+      "file": "media/narration/ne/story-nasa-dyah-3.m4a",
+      "duration": 12.64,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.79,
+      "chars": 149,
+      "loudness": {
+        "inputLUFS": -27.29,
+        "outputLUFS": -16,
+        "outputTP": -2.36,
+        "limited": true,
+        "masterCeiling": -3.33,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nasa-dyah-4",
+      "lang": "ne",
+      "hash": "6deed2ec6d54",
+      "file": "media/narration/ne/story-nasa-dyah-4.m4a",
+      "duration": 6.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.35,
+      "chars": 83,
+      "loudness": {
+        "inputLUFS": -30.76,
+        "outputLUFS": -15.99,
+        "outputTP": -2.6,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-navadurga-dance-1",
       "lang": "ne",
       "hash": "1358ca0b1f02",
@@ -93157,6 +95507,231 @@
         "inputLUFS": -27.2,
         "outputLUFS": -16.02,
         "outputTP": -2.68,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-calendar-1",
+      "lang": "ne",
+      "hash": "0a2a6994f682",
+      "file": "media/narration/ne/story-nepal-sambat-calendar-1.m4a",
+      "duration": 11.2,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "guide",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.89,
+      "chars": 122,
+      "loudness": {
+        "inputLUFS": -32.7,
+        "outputLUFS": -16.01,
+        "outputTP": -2.79,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-calendar-2",
+      "lang": "ne",
+      "hash": "7d9ba0af0e1c",
+      "file": "media/narration/ne/story-nepal-sambat-calendar-2.m4a",
+      "duration": 20.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "guide",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.96,
+      "chars": 227,
+      "loudness": {
+        "inputLUFS": -28.88,
+        "outputLUFS": -16.01,
+        "outputTP": -2.68,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-calendar-3",
+      "lang": "ne",
+      "hash": "56cfa2b14a99",
+      "file": "media/narration/ne/story-nepal-sambat-calendar-3.m4a",
+      "duration": 13.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "guide",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.93,
+      "chars": 146,
+      "loudness": {
+        "inputLUFS": -29.14,
+        "outputLUFS": -16.01,
+        "outputTP": -3.15,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-calendar-4",
+      "lang": "ne",
+      "hash": "e595cc54cd4c",
+      "file": "media/narration/ne/story-nepal-sambat-calendar-4.m4a",
+      "duration": 11.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "guide",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.91,
+      "chars": 141,
+      "loudness": {
+        "inputLUFS": -29.61,
+        "outputLUFS": -16.08,
+        "outputTP": -4.04,
+        "limited": true,
+        "masterCeiling": -4.5,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-calendar-5",
+      "lang": "ne",
+      "hash": "dfe8bf5a23d0",
+      "file": "media/narration/ne/story-nepal-sambat-calendar-5.m4a",
+      "duration": 14.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "guide",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.51,
+      "chars": 168,
+      "loudness": {
+        "inputLUFS": -26.61,
+        "outputLUFS": -16.03,
+        "outputTP": -3.17,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-era-1",
+      "lang": "ne",
+      "hash": "4724f59333ca",
+      "file": "media/narration/ne/story-nepal-sambat-era-1.m4a",
+      "duration": 10.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.54,
+      "chars": 120,
+      "loudness": {
+        "inputLUFS": -27.15,
+        "outputLUFS": -16.02,
+        "outputTP": -3.12,
+        "limited": true,
+        "masterCeiling": -3.35,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-era-2",
+      "lang": "ne",
+      "hash": "bfc625059972",
+      "file": "media/narration/ne/story-nepal-sambat-era-2.m4a",
+      "duration": 12.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.49,
+      "chars": 136,
+      "loudness": {
+        "inputLUFS": -26.34,
+        "outputLUFS": -16.02,
+        "outputTP": -2.64,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-era-3",
+      "lang": "ne",
+      "hash": "c0a51a89ffa3",
+      "file": "media/narration/ne/story-nepal-sambat-era-3.m4a",
+      "duration": 16.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.5,
+      "chars": 190,
+      "loudness": {
+        "inputLUFS": -27.52,
+        "outputLUFS": -16.04,
+        "outputTP": -1.96,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-nepal-sambat-era-4",
+      "lang": "ne",
+      "hash": "113ca5b4f16d",
+      "file": "media/narration/ne/story-nepal-sambat-era-4.m4a",
+      "duration": 18.2,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.6,
+      "chars": 193,
+      "loudness": {
+        "inputLUFS": -27.07,
+        "outputLUFS": -16.03,
+        "outputTP": -3.01,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -93635,6 +96210,256 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-newar-wedding-1",
+      "lang": "ne",
+      "hash": "58ba3eff4e4c",
+      "file": "media/narration/ne/story-newar-wedding-1.m4a",
+      "duration": 8.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.5,
+      "chars": 103,
+      "loudness": {
+        "inputLUFS": -26.72,
+        "outputLUFS": -16.02,
+        "outputTP": -3.15,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newar-wedding-2",
+      "lang": "ne",
+      "hash": "0c21631cc3f7",
+      "file": "media/narration/ne/story-newar-wedding-2.m4a",
+      "duration": 10.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.93,
+      "chars": 125,
+      "loudness": {
+        "inputLUFS": -28,
+        "outputLUFS": -16.02,
+        "outputTP": -2.99,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newar-wedding-3",
+      "lang": "ne",
+      "hash": "35669662d839",
+      "file": "media/narration/ne/story-newar-wedding-3.m4a",
+      "duration": 12.08,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.18,
+      "chars": 135,
+      "loudness": {
+        "inputLUFS": -27.41,
+        "outputLUFS": -16.02,
+        "outputTP": -3.62,
+        "limited": true,
+        "masterCeiling": -4.5,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newar-wedding-4",
+      "lang": "ne",
+      "hash": "7beeaf5eda33",
+      "file": "media/narration/ne/story-newar-wedding-4.m4a",
+      "duration": 12.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.87,
+      "chars": 158,
+      "loudness": {
+        "inputLUFS": -27.33,
+        "outputLUFS": -16.03,
+        "outputTP": -3.14,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newar-wedding-5",
+      "lang": "ne",
+      "hash": "f95420c8a89e",
+      "file": "media/narration/ne/story-newar-wedding-5.m4a",
+      "duration": 9.68,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.64,
+      "chars": 103,
+      "loudness": {
+        "inputLUFS": -24.14,
+        "outputLUFS": -16.03,
+        "outputTP": -3.3,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newari-bhoj-1",
+      "lang": "ne",
+      "hash": "94b39b8a12ff",
+      "file": "media/narration/ne/story-newari-bhoj-1.m4a",
+      "duration": 11.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.72,
+      "chars": 135,
+      "loudness": {
+        "inputLUFS": -29.13,
+        "outputLUFS": -16,
+        "outputTP": -2.06,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newari-bhoj-2",
+      "lang": "ne",
+      "hash": "e727f4412e33",
+      "file": "media/narration/ne/story-newari-bhoj-2.m4a",
+      "duration": 6.56,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.98,
+      "chars": 72,
+      "loudness": {
+        "inputLUFS": -27.22,
+        "outputLUFS": -16.02,
+        "outputTP": -1.05,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newari-bhoj-3",
+      "lang": "ne",
+      "hash": "2c821c7a7caf",
+      "file": "media/narration/ne/story-newari-bhoj-3.m4a",
+      "duration": 11.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.3,
+      "chars": 117,
+      "loudness": {
+        "inputLUFS": -23.66,
+        "outputLUFS": -16.04,
+        "outputTP": -3.33,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newari-bhoj-4",
+      "lang": "ne",
+      "hash": "cb56b15023b3",
+      "file": "media/narration/ne/story-newari-bhoj-4.m4a",
+      "duration": 8.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.07,
+      "chars": 93,
+      "loudness": {
+        "inputLUFS": -26.68,
+        "outputLUFS": -16.02,
+        "outputTP": -3.12,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-newari-bhoj-5",
+      "lang": "ne",
+      "hash": "66a7cf191a94",
+      "file": "media/narration/ne/story-newari-bhoj-5.m4a",
+      "duration": 12.08,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.02,
+      "chars": 121,
+      "loudness": {
+        "inputLUFS": -25.77,
+        "outputLUFS": -16.02,
+        "outputTP": -2.25,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-pahan-charhe-1",
       "lang": "ne",
       "hash": "7d5a460df3d1",
@@ -93810,6 +96635,106 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-patan-durbar-square-1",
+      "lang": "ne",
+      "hash": "04773d897c39",
+      "file": "media/narration/ne/story-patan-durbar-square-1.m4a",
+      "duration": 11.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.06,
+      "chars": 137,
+      "loudness": {
+        "inputLUFS": -26.59,
+        "outputLUFS": -16.03,
+        "outputTP": -2.95,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-patan-durbar-square-2",
+      "lang": "ne",
+      "hash": "1a058068ea00",
+      "file": "media/narration/ne/story-patan-durbar-square-2.m4a",
+      "duration": 13.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.61,
+      "chars": 173,
+      "loudness": {
+        "inputLUFS": -26.13,
+        "outputLUFS": -16.02,
+        "outputTP": -1.38,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-patan-durbar-square-3",
+      "lang": "ne",
+      "hash": "ad389549077e",
+      "file": "media/narration/ne/story-patan-durbar-square-3.m4a",
+      "duration": 13.88,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.68,
+      "chars": 176,
+      "loudness": {
+        "inputLUFS": -25.82,
+        "outputLUFS": -16.02,
+        "outputTP": -2.86,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-patan-durbar-square-4",
+      "lang": "ne",
+      "hash": "2c3492e56517",
+      "file": "media/narration/ne/story-patan-durbar-square-4.m4a",
+      "duration": 13.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.81,
+      "chars": 162,
+      "loudness": {
+        "inputLUFS": -25.62,
+        "outputLUFS": -16.03,
+        "outputTP": -2.7,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-paubha-painting-1",
       "lang": "ne",
       "hash": "aadf8c619b33",
@@ -93900,6 +96825,106 @@
         "outputLUFS": -16.04,
         "outputTP": -2.73,
         "limited": false,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-pimbahal-pokhari-1",
+      "lang": "ne",
+      "hash": "0eaf3024f090",
+      "file": "media/narration/ne/story-pimbahal-pokhari-1.m4a",
+      "duration": 6.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.22,
+      "chars": 92,
+      "loudness": {
+        "inputLUFS": -26.08,
+        "outputLUFS": -16,
+        "outputTP": -2.39,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-pimbahal-pokhari-2",
+      "lang": "ne",
+      "hash": "d338271aa6df",
+      "file": "media/narration/ne/story-pimbahal-pokhari-2.m4a",
+      "duration": 9.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.33,
+      "chars": 128,
+      "loudness": {
+        "inputLUFS": -27.3,
+        "outputLUFS": -15.99,
+        "outputTP": -2.7,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-pimbahal-pokhari-3",
+      "lang": "ne",
+      "hash": "d3074efaf764",
+      "file": "media/narration/ne/story-pimbahal-pokhari-3.m4a",
+      "duration": 6.16,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.82,
+      "chars": 79,
+      "loudness": {
+        "inputLUFS": -26.37,
+        "outputLUFS": -16.04,
+        "outputTP": -3,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-pimbahal-pokhari-4",
+      "lang": "ne",
+      "hash": "dc9a6ab51d92",
+      "file": "media/narration/ne/story-pimbahal-pokhari-4.m4a",
+      "duration": 14.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.61,
+      "chars": 164,
+      "loudness": {
+        "inputLUFS": -26.15,
+        "outputLUFS": -16.02,
+        "outputTP": -1.71,
+        "limited": true,
+        "masterCeiling": -3,
         "measured": "delivered-file"
       },
       "label": "synthetic-voice-draft-translation",
@@ -93998,6 +97023,256 @@
         "inputLUFS": -28.45,
         "outputLUFS": -16.43,
         "outputTP": -2.78,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rana-period-1",
+      "lang": "ne",
+      "hash": "90fc41e8ee1d",
+      "file": "media/narration/ne/story-rana-period-1.m4a",
+      "duration": 14.44,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.78,
+      "chars": 199,
+      "loudness": {
+        "inputLUFS": -26.71,
+        "outputLUFS": -16.03,
+        "outputTP": -2.85,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rana-period-2",
+      "lang": "ne",
+      "hash": "adc6f89db9c1",
+      "file": "media/narration/ne/story-rana-period-2.m4a",
+      "duration": 15.16,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.06,
+      "chars": 198,
+      "loudness": {
+        "inputLUFS": -25.64,
+        "outputLUFS": -16.03,
+        "outputTP": -3.04,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rana-period-3",
+      "lang": "ne",
+      "hash": "33cfac4ecaaf",
+      "file": "media/narration/ne/story-rana-period-3.m4a",
+      "duration": 12.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.48,
+      "chars": 147,
+      "loudness": {
+        "inputLUFS": -25.36,
+        "outputLUFS": -16,
+        "outputTP": -3.05,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rana-period-4",
+      "lang": "ne",
+      "hash": "12c777866545",
+      "file": "media/narration/ne/story-rana-period-4.m4a",
+      "duration": 13.24,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.71,
+      "chars": 155,
+      "loudness": {
+        "inputLUFS": -27.75,
+        "outputLUFS": -16.04,
+        "outputTP": -3.01,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rana-period-5",
+      "lang": "ne",
+      "hash": "9aaa8a3f68e7",
+      "file": "media/narration/ne/story-rana-period-5.m4a",
+      "duration": 14.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.33,
+      "chars": 179,
+      "loudness": {
+        "inputLUFS": -27.85,
+        "outputLUFS": -16.02,
+        "outputTP": -2.79,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-bunga-dyah-1",
+      "lang": "ne",
+      "hash": "c08209211325",
+      "file": "media/narration/ne/story-rato-machhindranath-bunga-dyah-1.m4a",
+      "duration": 12.92,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.76,
+      "chars": 152,
+      "loudness": {
+        "inputLUFS": -27.14,
+        "outputLUFS": -16.02,
+        "outputTP": -2.75,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-bunga-dyah-2",
+      "lang": "ne",
+      "hash": "1f429a751ef4",
+      "file": "media/narration/ne/story-rato-machhindranath-bunga-dyah-2.m4a",
+      "duration": 11.36,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.5,
+      "chars": 142,
+      "loudness": {
+        "inputLUFS": -31.3,
+        "outputLUFS": -16.03,
+        "outputTP": -4.3,
+        "limited": true,
+        "masterCeiling": -4.5,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-bunga-dyah-3",
+      "lang": "ne",
+      "hash": "17bd0d37a82e",
+      "file": "media/narration/ne/story-rato-machhindranath-bunga-dyah-3.m4a",
+      "duration": 13.2,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 9.55,
+      "chars": 126,
+      "loudness": {
+        "inputLUFS": -25.6,
+        "outputLUFS": -16.03,
+        "outputTP": -3.34,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-bunga-dyah-4",
+      "lang": "ne",
+      "hash": "d9b64240fc6f",
+      "file": "media/narration/ne/story-rato-machhindranath-bunga-dyah-4.m4a",
+      "duration": 12.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.05,
+      "chars": 137,
+      "loudness": {
+        "inputLUFS": -27.45,
+        "outputLUFS": -16.01,
+        "outputTP": -2.19,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-bunga-dyah-5",
+      "lang": "ne",
+      "hash": "494451724e2c",
+      "file": "media/narration/ne/story-rato-machhindranath-bunga-dyah-5.m4a",
+      "duration": 7.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.7,
+      "chars": 88,
+      "loudness": {
+        "inputLUFS": -27.69,
+        "outputLUFS": -16.01,
+        "outputTP": -2.89,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -94123,6 +97398,156 @@
         "inputLUFS": -29.08,
         "outputLUFS": -16.02,
         "outputTP": -3.09,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-legend-1",
+      "lang": "ne",
+      "hash": "9046468fc76e",
+      "file": "media/narration/ne/story-rato-machhindranath-legend-1.m4a",
+      "duration": 10.88,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.41,
+      "chars": 135,
+      "loudness": {
+        "inputLUFS": -26.87,
+        "outputLUFS": -16.02,
+        "outputTP": -3.14,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-legend-2",
+      "lang": "ne",
+      "hash": "403b283e81ac",
+      "file": "media/narration/ne/story-rato-machhindranath-legend-2.m4a",
+      "duration": 10.64,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.06,
+      "chars": 139,
+      "loudness": {
+        "inputLUFS": -26.11,
+        "outputLUFS": -16.01,
+        "outputTP": -2.67,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-legend-3",
+      "lang": "ne",
+      "hash": "49b64eee0536",
+      "file": "media/narration/ne/story-rato-machhindranath-legend-3.m4a",
+      "duration": 14.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.82,
+      "chars": 181,
+      "loudness": {
+        "inputLUFS": -26.37,
+        "outputLUFS": -16.02,
+        "outputTP": -2.55,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-legend-4",
+      "lang": "ne",
+      "hash": "3560f0abfe74",
+      "file": "media/narration/ne/story-rato-machhindranath-legend-4.m4a",
+      "duration": 8.72,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.04,
+      "chars": 105,
+      "loudness": {
+        "inputLUFS": -25.71,
+        "outputLUFS": -16.01,
+        "outputTP": -2.08,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-legend-5",
+      "lang": "ne",
+      "hash": "7205dacbc732",
+      "file": "media/narration/ne/story-rato-machhindranath-legend-5.m4a",
+      "duration": 15.8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.52,
+      "chars": 182,
+      "loudness": {
+        "inputLUFS": -24.71,
+        "outputLUFS": -16.04,
+        "outputTP": -2.94,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-rato-machhindranath-legend-6",
+      "lang": "ne",
+      "hash": "b8eed5536c65",
+      "file": "media/narration/ne/story-rato-machhindranath-legend-6.m4a",
+      "duration": 17.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.53,
+      "chars": 225,
+      "loudness": {
+        "inputLUFS": -28.04,
+        "outputLUFS": -16.03,
+        "outputTP": -2.68,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -94448,6 +97873,131 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-samay-baji-1",
+      "lang": "ne",
+      "hash": "82c604261322",
+      "file": "media/narration/ne/story-samay-baji-1.m4a",
+      "duration": 10.56,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.55,
+      "chars": 122,
+      "loudness": {
+        "inputLUFS": -32.15,
+        "outputLUFS": -16.09,
+        "outputTP": -4.39,
+        "limited": true,
+        "masterCeiling": -4.5,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-samay-baji-2",
+      "lang": "ne",
+      "hash": "68a097c09374",
+      "file": "media/narration/ne/story-samay-baji-2.m4a",
+      "duration": 14.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.85,
+      "chars": 155,
+      "loudness": {
+        "inputLUFS": -29.44,
+        "outputLUFS": -16.17,
+        "outputTP": -1.81,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-samay-baji-3",
+      "lang": "ne",
+      "hash": "2e0e2cdf2a12",
+      "file": "media/narration/ne/story-samay-baji-3.m4a",
+      "duration": 12.56,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.83,
+      "chars": 136,
+      "loudness": {
+        "inputLUFS": -29.66,
+        "outputLUFS": -16.02,
+        "outputTP": -2.91,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-samay-baji-4",
+      "lang": "ne",
+      "hash": "334364dfacb6",
+      "file": "media/narration/ne/story-samay-baji-4.m4a",
+      "duration": 11.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.28,
+      "chars": 130,
+      "loudness": {
+        "inputLUFS": -25.24,
+        "outputLUFS": -16.04,
+        "outputTP": -3.17,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-samay-baji-5",
+      "lang": "ne",
+      "hash": "63ef05604ca7",
+      "file": "media/narration/ne/story-samay-baji-5.m4a",
+      "duration": 9.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.99,
+      "chars": 102,
+      "loudness": {
+        "inputLUFS": -27.22,
+        "outputLUFS": -16.04,
+        "outputTP": -3.31,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-samyak-mahadan-1",
       "lang": "ne",
       "hash": "bae477acda03",
@@ -94715,6 +98265,206 @@
         "inputLUFS": -25.22,
         "outputLUFS": -16.03,
         "outputTP": -3.13,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-shah-unification-1",
+      "lang": "ne",
+      "hash": "993ae8b9ca6b",
+      "file": "media/narration/ne/story-shah-unification-1.m4a",
+      "duration": 9.68,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.43,
+      "chars": 101,
+      "loudness": {
+        "inputLUFS": -28.51,
+        "outputLUFS": -16.8,
+        "outputTP": -3.65,
+        "limited": true,
+        "masterCeiling": -5.09,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-shah-unification-2",
+      "lang": "ne",
+      "hash": "f798ebed8db4",
+      "file": "media/narration/ne/story-shah-unification-2.m4a",
+      "duration": 9.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 13.01,
+      "chars": 128,
+      "loudness": {
+        "inputLUFS": -25.84,
+        "outputLUFS": -16.01,
+        "outputTP": -2.92,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-shah-unification-3",
+      "lang": "ne",
+      "hash": "9af2bdc6579f",
+      "file": "media/narration/ne/story-shah-unification-3.m4a",
+      "duration": 13.48,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.09,
+      "chars": 163,
+      "loudness": {
+        "inputLUFS": -26.64,
+        "outputLUFS": -16.02,
+        "outputTP": -2.56,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-shah-unification-4",
+      "lang": "ne",
+      "hash": "d217bfb61eff",
+      "file": "media/narration/ne/story-shah-unification-4.m4a",
+      "duration": 11.44,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.59,
+      "chars": 144,
+      "loudness": {
+        "inputLUFS": -27.49,
+        "outputLUFS": -16.03,
+        "outputTP": -2.92,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-siddhi-narasimha-malla-1",
+      "lang": "ne",
+      "hash": "17bf427af976",
+      "file": "media/narration/ne/story-siddhi-narasimha-malla-1.m4a",
+      "duration": 13.88,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.89,
+      "chars": 165,
+      "loudness": {
+        "inputLUFS": -26.16,
+        "outputLUFS": -16.03,
+        "outputTP": -2.97,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-siddhi-narasimha-malla-2",
+      "lang": "ne",
+      "hash": "cdba102b9720",
+      "file": "media/narration/ne/story-siddhi-narasimha-malla-2.m4a",
+      "duration": 12.24,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.54,
+      "chars": 129,
+      "loudness": {
+        "inputLUFS": -26.67,
+        "outputLUFS": -16.1,
+        "outputTP": -3.31,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-siddhi-narasimha-malla-3",
+      "lang": "ne",
+      "hash": "8ee28b43b7ed",
+      "file": "media/narration/ne/story-siddhi-narasimha-malla-3.m4a",
+      "duration": 15.4,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.36,
+      "chars": 175,
+      "loudness": {
+        "inputLUFS": -26.61,
+        "outputLUFS": -16.02,
+        "outputTP": -2.68,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-siddhi-narasimha-malla-4",
+      "lang": "ne",
+      "hash": "3114c6182c51",
+      "file": "media/narration/ne/story-siddhi-narasimha-malla-4.m4a",
+      "duration": 13.52,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandfather",
+        "voice": "nepal_male"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.95,
+      "chars": 148,
+      "loudness": {
+        "inputLUFS": -26.54,
+        "outputLUFS": -16.04,
+        "outputTP": -2.8,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -95148,6 +98898,231 @@
       "modelLicence": "Apache-2.0"
     },
     {
+      "id": "story-takha-1",
+      "lang": "ne",
+      "hash": "d7fcda63871b",
+      "file": "media/narration/ne/story-takha-1.m4a",
+      "duration": 7.84,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.63,
+      "chars": 99,
+      "loudness": {
+        "inputLUFS": -28.85,
+        "outputLUFS": -16.01,
+        "outputTP": -2.88,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-takha-2",
+      "lang": "ne",
+      "hash": "ad87a6572e28",
+      "file": "media/narration/ne/story-takha-2.m4a",
+      "duration": 9.2,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.3,
+      "chars": 104,
+      "loudness": {
+        "inputLUFS": -26.98,
+        "outputLUFS": -16.02,
+        "outputTP": -3.35,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-takha-3",
+      "lang": "ne",
+      "hash": "5c371ea4f7a9",
+      "file": "media/narration/ne/story-takha-3.m4a",
+      "duration": 9.6,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.52,
+      "chars": 101,
+      "loudness": {
+        "inputLUFS": -27.62,
+        "outputLUFS": -16.11,
+        "outputTP": -3.5,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-takha-4",
+      "lang": "ne",
+      "hash": "5e7e894058ea",
+      "file": "media/narration/ne/story-takha-4.m4a",
+      "duration": 9.04,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 9.73,
+      "chars": 88,
+      "loudness": {
+        "inputLUFS": -26.72,
+        "outputLUFS": -16.11,
+        "outputTP": -3.27,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-takha-5",
+      "lang": "ne",
+      "hash": "98ee80e5dbeb",
+      "file": "media/narration/ne/story-takha-5.m4a",
+      "duration": 8,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 12.38,
+      "chars": 99,
+      "loudness": {
+        "inputLUFS": -25.27,
+        "outputLUFS": -16.03,
+        "outputTP": -2.89,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-theravada-revival-1",
+      "lang": "ne",
+      "hash": "bae6526b7588",
+      "file": "media/narration/ne/story-theravada-revival-1.m4a",
+      "duration": 11.76,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.56,
+      "chars": 136,
+      "loudness": {
+        "inputLUFS": -27.88,
+        "outputLUFS": -16.03,
+        "outputTP": -2.86,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-theravada-revival-2",
+      "lang": "ne",
+      "hash": "9e466cd48f04",
+      "file": "media/narration/ne/story-theravada-revival-2.m4a",
+      "duration": 11.12,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.33,
+      "chars": 126,
+      "loudness": {
+        "inputLUFS": -25.24,
+        "outputLUFS": -16.04,
+        "outputTP": -3.03,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-theravada-revival-3",
+      "lang": "ne",
+      "hash": "57dbba9ba40b",
+      "file": "media/narration/ne/story-theravada-revival-3.m4a",
+      "duration": 14.92,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.46,
+      "chars": 171,
+      "loudness": {
+        "inputLUFS": -27.26,
+        "outputLUFS": -16.02,
+        "outputTP": -3.14,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-theravada-revival-4",
+      "lang": "ne",
+      "hash": "f1ed35da6286",
+      "file": "media/narration/ne/story-theravada-revival-4.m4a",
+      "duration": 20.28,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.9,
+      "chars": 221,
+      "loudness": {
+        "inputLUFS": -25.95,
+        "outputLUFS": -16.03,
+        "outputTP": -2.79,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
       "id": "story-yenya-indra-jatra-1",
       "lang": "ne",
       "hash": "96e4dcdc090d",
@@ -95265,6 +99240,131 @@
         "inputLUFS": -27.37,
         "outputLUFS": -15.98,
         "outputTP": -1.15,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-yomari-1",
+      "lang": "ne",
+      "hash": "2465b0ecd889",
+      "file": "media/narration/ne/story-yomari-1.m4a",
+      "duration": 11.92,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.07,
+      "chars": 120,
+      "loudness": {
+        "inputLUFS": -24.56,
+        "outputLUFS": -16.04,
+        "outputTP": -3.27,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-yomari-2",
+      "lang": "ne",
+      "hash": "d25e47e3e49c",
+      "file": "media/narration/ne/story-yomari-2.m4a",
+      "duration": 11.04,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.6,
+      "chars": 117,
+      "loudness": {
+        "inputLUFS": -30.49,
+        "outputLUFS": -16,
+        "outputTP": -2.23,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-yomari-3",
+      "lang": "ne",
+      "hash": "6c9d46b6270d",
+      "file": "media/narration/ne/story-yomari-3.m4a",
+      "duration": 15.24,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 10.7,
+      "chars": 163,
+      "loudness": {
+        "inputLUFS": -27.98,
+        "outputLUFS": -16.01,
+        "outputTP": -2.03,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-yomari-4",
+      "lang": "ne",
+      "hash": "d976e374679d",
+      "file": "media/narration/ne/story-yomari-4.m4a",
+      "duration": 14.04,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.25,
+      "chars": 158,
+      "loudness": {
+        "inputLUFS": -27.71,
+        "outputLUFS": -16.02,
+        "outputTP": -3,
+        "limited": true,
+        "masterCeiling": -3,
+        "measured": "delivered-file"
+      },
+      "label": "synthetic-voice-draft-translation",
+      "modelLicence": "Apache-2.0"
+    },
+    {
+      "id": "story-yomari-5",
+      "lang": "ne",
+      "hash": "fe75c57fee11",
+      "file": "media/narration/ne/story-yomari-5.m4a",
+      "duration": 12.96,
+      "engine": "ngo-nepali-tts-v1",
+      "voice": {
+        "character": "grandmother",
+        "voice": "nepal_female"
+      },
+      "rateCheck": "pass",
+      "charsPerSec": 11.5,
+      "chars": 149,
+      "loudness": {
+        "inputLUFS": -28.05,
+        "outputLUFS": -16.03,
+        "outputTP": -3.01,
         "limited": true,
         "masterCeiling": -3,
         "measured": "delivered-file"
@@ -97550,23 +101650,23 @@
     {
       "id": "topic-kumbheshwar-temple",
       "lang": "ne",
-      "hash": "454c63e0e78d",
+      "hash": "ff1d693bc91f",
       "file": "media/narration/ne/topic-kumbheshwar-temple.m4a",
-      "duration": 26.72,
+      "duration": 27.52,
       "engine": "ngo-nepali-tts-v1",
       "voice": {
         "character": "guide",
         "voice": "nepal_female"
       },
       "rateCheck": "pass",
-      "charsPerSec": 11.23,
+      "charsPerSec": 11.3,
       "chars": 311,
       "loudness": {
-        "inputLUFS": -28.02,
-        "outputLUFS": -16.01,
-        "outputTP": -3.98,
+        "inputLUFS": -26.33,
+        "outputLUFS": -16.03,
+        "outputTP": -3.24,
         "limited": true,
-        "masterCeiling": -4.3500000000000005,
+        "masterCeiling": -3,
         "measured": "delivered-file"
       },
       "label": "synthetic-voice-draft-translation",

@@ -1,0 +1,18 @@
+{
+ "id": "story-pimbahal-pokhari-2",
+ "hash": "d338271aa6df",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7897,
+ "text": "किंवदन्तीअनुसार उनले लाखे राक्षसहरूलाई बोलाएर पोखरी खन्न लगाए। कोही भन्छन्, उनीहरूले रातरात खने, अरू भन्छन्, यो एकै रातमा सकियो।",
+ "seconds": 9.6,
+ "charsPerSec": 13.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-bahra-chuyegu-1",
+ "hash": "9d8de8a17224",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7457,
+ "text": "नेवार बालिका रजस्वला हुनुअघि बराह संस्कार गर्छिन्। करिब बाह्र दिनसम्म उनी मानिसहरूले गुफा भन्ने एउटा अँध्यारो कोठामा बस्छिन्।",
+ "seconds": 10.56,
+ "charsPerSec": 11.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

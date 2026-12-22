@@ -1,0 +1,18 @@
+{
+ "id": "story-theravada-revival-1",
+ "hash": "bae6526b7588",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7267,
+ "text": "बीसौं शताब्दीको सुरुतिर केही नेवार युवा ब्रह्मचारी बौद्ध भिक्षु भएर बाँच्न चाहन्थे। थेरवाद परम्परामा दीक्षित हुन उनीहरू भारत र बर्मा गए।",
+ "seconds": 11.76,
+ "charsPerSec": 11.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

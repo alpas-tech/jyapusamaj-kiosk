@@ -1,0 +1,18 @@
+{
+ "id": "story-newari-bhoj-4",
+ "hash": "cb56b15023b3",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7033,
+ "text": "भोजमा वयस्कहरूका लागि अन्ति भनिने टुटीदार भाँडोबाट ऐला र जाँड माटाका साना सलिँचामा खन्याइन्छ।",
+ "seconds": 8.4,
+ "charsPerSec": 11.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

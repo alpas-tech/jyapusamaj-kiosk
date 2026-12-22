@@ -1,0 +1,18 @@
+{
+ "id": "story-kayta-puja-2",
+ "hash": "5a885631935d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7269,
+ "text": "मामाहरूले उसको कपाल खौरिदिन्छन् र सानो टुप्पी मात्र छोड्छन्, अनि फुपूहरूले कपाल बटुल्छन्। त्यसपछि ऊ कयता भनिने साधारण कौपिन लगाउँछ।",
+ "seconds": 12.0,
+ "charsPerSec": 10.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

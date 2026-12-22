@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-wedding-1",
+ "hash": "58ba3eff4e4c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7161,
+ "text": "परम्परागत नेवार विवाह लमी भनिने मध्यस्थबाट सुरु हुन्छ, जसले दुई परिवारबीच विवाहको प्रस्ताव पुर्याउँछन्।",
+ "seconds": 8.96,
+ "charsPerSec": 11.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-kayta-puja-4",
+ "hash": "2fcc367ca816",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7369,
+ "text": "मामाले उसलाई फर्काउन बोलाउँछन् र पैसा दिन्छन्। केटो घरमै बसेर आफ्नो जिम्मेवारी सम्हाल्न राजी हुन्छ, र परिवार भोज गरेर खुसियाली मनाउँछ।",
+ "seconds": 10.8,
+ "charsPerSec": 12.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

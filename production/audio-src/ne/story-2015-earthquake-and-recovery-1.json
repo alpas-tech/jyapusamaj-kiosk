@@ -1,0 +1,18 @@
+{
+ "id": "story-2015-earthquake-and-recovery-1",
+ "hash": "f08c2b735e6f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7900,
+ "text": "सन् दुई हजार पन्ध्र अप्रिल पच्चीस गतेको दिउँसो एउटा शक्तिशाली भूकम्पले नेपाललाई हल्लायो। करिब पैंतालीस सेकेन्डमै पाटन दरबार क्षेत्रका सयौं वर्ष पुराना मन्दिरहरू ढले।",
+ "seconds": 12.12,
+ "charsPerSec": 13.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

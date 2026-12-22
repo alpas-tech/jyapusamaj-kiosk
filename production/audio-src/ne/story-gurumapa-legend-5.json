@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-5",
+ "hash": "afe89d693634",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7468,
+ "text": "उनीहरूले गुरुमापालाई टुँडिखेलको खुला चौरमा सर्न मनाए। बदलामा हरेक वर्ष उनीहरू उसका लागि भात र राँगाको मासुको ठूलो भोज बोकेर लैजान्छन्।",
+ "seconds": 12.72,
+ "charsPerSec": 10.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

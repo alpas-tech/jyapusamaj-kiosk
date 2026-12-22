@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-1",
+ "hash": "82c604261322",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7628,
+ "text": "हरेक समय् बजिको सुरुआत बजि, अर्थात् चिउराबाट हुन्छ। नेवारहरू यो साधारण खानालाई पवित्र मान्छन्, र यही पूरै थालको आधार बन्छ।",
+ "seconds": 10.56,
+ "charsPerSec": 11.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

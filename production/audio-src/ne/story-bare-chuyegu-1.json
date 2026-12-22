@@ -1,0 +1,18 @@
+{
+ "id": "story-bare-chuyegu-1",
+ "hash": "80513593f119",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7355,
+ "text": "पाटन र अन्य नेवार सहरहरूमा शाक्य र वज्राचार्य परिवारहरू बहाः भनिने बौद्ध विहारहरूसँग आबद्ध हुन्छन्। उनीहरूका छोराहरू बरे छुयेगु भन्ने संस्कारमार्फत विहारमा प्रवेश गर्छन्।",
+ "seconds": 15.56,
+ "charsPerSec": 10.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

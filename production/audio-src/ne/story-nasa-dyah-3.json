@@ -1,0 +1,18 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "ab76d30df139",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7171,
+ "text": "साना बाजा बजाउनेहरूले सिक्न थाल्दा गुरुले देवताको थानबाट आशीर्वाद सिकाइ हुने घरमा ल्याउँछन्, र विद्यार्थीहरू हरेक दिन माटोको सानो पालाको पूजा गर्छन्।",
+ "seconds": 12.64,
+ "charsPerSec": 11.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

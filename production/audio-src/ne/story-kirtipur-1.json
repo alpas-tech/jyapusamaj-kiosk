@@ -1,0 +1,18 @@
+{
+ "id": "story-kirtipur-1",
+ "hash": "0cf069686142",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7648,
+ "text": "कीर्तिपुर उपत्यकाको छेउमा एउटा डाँडामा थियो र ललितपुर राज्यअन्तर्गत पर्थ्यो। सन् सत्र सय पचासको दशकमा गोरखाली राजा पृथ्वीनारायण शाह उपत्यका जित्न निस्के, र कीर्तिपुरले उनको बाटो छेक्यो।",
+ "seconds": 16.6,
+ "charsPerSec": 11.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

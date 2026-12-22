@@ -1,0 +1,18 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-2",
+ "hash": "5d8935bad579",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7710,
+ "text": "त्यो ठाउँमा कहिल्यै नसुक्ने पोखरी हुनेछ, र त्यहाँ मुसाले बिरालोलाई लखेट्नेछ। राजाले मुसाले बिरालो लखेटिरहेको देखे र त्यही ठाउँमा विहार बनाए।",
+ "seconds": 11.36,
+ "charsPerSec": 12.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

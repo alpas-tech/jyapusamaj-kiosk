@@ -1,0 +1,18 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-3",
+ "hash": "7f9b6b4d1719",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7465,
+ "text": "यो कथा सम्झन आज पनि हरेक दिन चोक बन्द हुनुअघि मुसाहरूलाई खुवाइन्छ।",
+ "seconds": 5.6,
+ "charsPerSec": 11.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

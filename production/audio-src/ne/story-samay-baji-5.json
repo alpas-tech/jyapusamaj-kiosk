@@ -1,0 +1,18 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "63ef05604ca7",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7105,
+ "text": "चढाइसकेपछि यो खाना जात्रा पछ्याउने भीडसँग बाँडिन्छ। राम्रो र भरिपूर्ण थाल बलियो समुदायको चिनो मानिन्छ।",
+ "seconds": 9.28,
+ "charsPerSec": 10.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

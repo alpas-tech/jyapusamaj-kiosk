@@ -1,0 +1,18 @@
+{
+ "id": "story-yomari-4",
+ "hash": "d976e374679d",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7387,
+ "text": "कुबेरले भने, थिंलाको पूर्णिमामा देवताको आकारमा योमरी बनाउने जोकोहीले यस्तै आशीर्वाद पाउनेछ। त्यसैले परिवारहरू आज पनि हरेक डिसेम्बरमा योमरी बनाउन भेला हुन्छन्।",
+ "seconds": 14.04,
+ "charsPerSec": 11.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

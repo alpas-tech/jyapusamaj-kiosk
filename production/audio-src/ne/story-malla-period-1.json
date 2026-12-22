@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-1",
+ "hash": "4484f37d69be",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7305,
+ "text": "करिब सन् बाह्र सयतिर राजा अरिमल्ल मल्ल नाम प्रयोग गर्ने पहिलो शासक बने। संस्कृतमा मल्लको अर्थ पहलवान हो। व्यापार फेरि फस्टायो र उपत्यकाका सहरहरू बढे।",
+ "seconds": 11.68,
+ "charsPerSec": 12.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-janku-ceremony-5",
+ "hash": "a7d262f1abea",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7524,
+ "text": "साँझ ज्येष्ठ व्यक्तिले पूरै परिवारलाई आशीर्वाद दिन्छन् र उपहार ग्रहण गर्छन्। अझ बढी उमेरमा थप जंकु पनि गर्न सकिन्छ।",
+ "seconds": 10.48,
+ "charsPerSec": 10.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

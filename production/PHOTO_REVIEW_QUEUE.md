@@ -53,3 +53,50 @@ Bhaktapur: Bisket, Navadurga, bhusya, Shah scene 4. Changu Narayan: licchavi.
 - Nyatamaru Ajima Pyakhan and Bhairab/Nyatabhulu Ajima Naach (different dances from asta-matrika and halchowk-bhairab).
 - Navadurga dancers dressed as Mahakali (a different dance from mahakali-pyakhan).
 - Gandharva sarangi and Bhaktapur snake-charmer recordings (not Newar).
+
+## Media round 3, agent r3b (heritage, spirituality, history, clothing, crafts, arts, architecture, language, scripts, community, Jyapu)
+Records are in `research/staging/photos-r3b.json`, gaps in `research/staging/photo-gaps-r3b.json`. None of these has been reviewed by a human.
+
+| Item | Doubt |
+|---|---|
+| nepal-scripts-revival hero (`Anna gyanmala.jpg`, Asan, Kathmandu) | Commons calls it the signboard of a bhajan group; that the upper line is Ranjana is the curator's reading. A community signboard (Vikram Sambat 2031 on the board), not one of the new municipal signboards the topic mentions |
+| `Invitation card.jpg` (Ranjana wedding card, 2012) | **Not used.** Marked CC0 but author and source unknown and the design is a printed card; licence doubtful |
+| jyapu-livelihoods-today hero (Khokana fields) and 2 gallery (threshing in Bungamati, 2014) | Commons calls Khokana a Newar village and names the work, but never says the farmers are Jyapu; the link is from the topic sources |
+| saptapatal-pond scene 1 (southern Ashoka stupa, Lagankhel) | Setting only: the stupa named in the narration, not the pond |
+| newar-handloom-weaving gallery (`Cottage industry.jpg`, Mahalaxmi, Lalitpur, 2020) | A handloom workshop in Lalitpur; Commons does not say the weaver or cloth is Newar |
+| nasa-dyah gallery (`Nrityanath Temple, Bhaktapur`) | Identified as a Nasa Dyah shrine only through the name Nrityanath and the Commons category "Nasa Devi Mandir, Mako Galli, Bhaktapur" |
+| araniko scene 3 (posthumous portrait of Kublai Khan, National Palace Museum, Taipei) | Commons gives "Araniko" as the author. The topic says attributions of portable works to him are unproven; the caption does not make the claim, but the credit line will show Commons' author field. Reviewer: decide the credit (e.g. "attributed to Araniko" or "Yuan court painter") |
+| history-of-lalitpur scene 5 and malla-period scene 5 (Prithvi Narayan Shah) | Portrait from a 1928 publication, artist unknown; not a contemporary likeness |
+| golden-temple gallery (`Ceylon1961-082 hg.jpg`) | The year 1961 comes from the file series name; the Commons date is the 2012 scan |
+| 2015-earthquake gallery (`Patan Durbar Sqaure 6.jpg`) | "Empty plinth where a temple had stood" is read from the picture; Commons only says it was taken after the earthquake |
+| newar-heritage-preservation scene 5 | Photo of December 2020, about 18 months before the July 2022 figure the scene gives |
+| guthi-bill-2019 scene 3 | Protest of 19 June 2019, the day after the withdrawal announcement the scene narrates |
+| lost-wax-metal-casting gallery (The Met 1988.282) | A cast gilt-copper image; the museum record does not itself name the casting method |
+| newar-mask-making gallery (The Met 1986.511.5) | A Nepalese repoussé copper processional mask; the Met does not say it is from Patan |
+| pimbahal-pokhari: `Pimbahal Pokhari, Patan, 1884-5.jpg` (British Library) | **Not used**: Commons gives "No restrictions" (Flickr Commons), which the licence check rejects. A good historical view if a reviewer confirms public-domain status |
+| kirtipur: `Kirtipur swords.jpg` (18th-century swords at Bagh Bhairav) | **Not used** for the battle scenes: Commons does not link the swords to the 1757–1767 sieges |
+
+Non-Patan instances (stated in each caption and location): Kathmandu: nepal-bhasa-basic-vocabulary hero (Makhan Tole inscription, now in the Patan Museum) and Kamalachhi gallery, nepal-scripts-revival hero (Asan), nepal-sambat-era and nepal-sambat-calendar inscriptions, guthi-bill scene 3 (Maitighar). Bhaktapur: nasa-dyah, tiki-jhya-window gallery. Abroad: mahabouddha-temple scene 1 (Bodh Gaya), araniko (Beijing, Taipei), ranjana-script gallery (Hohhot, China).
+
+## Media round 3, agent r3a (festivals, dances, rituals, food, folklore, agriculture)
+
+| Item | Doubt |
+|---|---|
+| choila hero (`Chhwela.jpg`) | 960×638, below the 900 px-short-side guideline for a hero; the only identified choila photo. Replace when a larger one exists |
+| asta-matrika-dance-patan hero (`Kaumari; Ga Pyakha.jpg`) | Commons does not state the place; Patan is inferred from the Ga Pyakha name. Low light |
+| kayta-puja hero and gallery (`Ketya Jatra in Bhaktapur 06.jpg`, `Ketya Puja Bhaktapur (3).jpg`) | Public Ketya procession in Bhaktapur (stated in caption). A reviewer should confirm it may stand for the topic's Kayta Puja, which is a private boyhood rite; the photos show the public street part only |
+| yomari-punhi gallery (giant yomari model, Tanga Hiti) | Caption says "at Yomari Punhi, December 2023", but the Commons date is two days after the full moon; the model may have stood on after the day |
+| pahan-charhe scene 2 (`Nyatamaru ajima pyakhan.jpg`) | Shows the Nyata Ajima dance; Commons does not confirm it was Pahan Charhe night |
+| rato-machhindranath-jatra scene 4 (`The Chariot of Red Machindranath (3561690028).jpg`) | Chariot pullers are not identified as Jyapu Samaj, as the narration says |
+| sikali-jatra gallery (`Sikali temple khokana lalitpur.jpg`) | Taken 21 Oct 2012, within Dashain, but Commons does not say the jatra was on; caption names only the temple |
+| rato-machhindranath-legend gallery (Bungamati 2005, Patan Ta Bahal) | Setting only: the god's two temples, not the legend's events |
+| ghya-chaku gallery (`Chaku and Laddu.jpg`) | "Ghee" is read from the picture; Commons says chaku and puffed-rice laddu for Maghe Sankranti |
+| dhau-baji gallery (`Dhau.JPG`) | Curd only, no beaten rice; 903 px |
+| mha-puja gallery (`Mhapuja bwa.jpg`) | The Mha Puja link comes from the file name and the uploader's Mha Puja series; the description says only "Newar feast" |
+| beaten-rice-baji gallery | Devanagari Commons title produced an empty slug: file is `public/media/photos/beaten-rice-baji/-70267b-*.jpg`. Works, but a reviewer may rename |
+| thwon: `A girl drinking thwo (Newari Alcoholic Drink).jpg` (Lawwwson, 2018) | **Not used**: the only identified thwon photo shows a young girl being given alcohol |
+| sikali-jatra: `Sikalijatra.jpg` (Aquafortis1) | **Not used**: "priest resting at Sikali ground during Sikali Jatra", but the date is July 2023, not the Dashain period |
+| dhau-baji: Gaurav Dhwaj Khadka's `Dahi Chiura *.jpg` series | **Not used**: curd with beaten rice, but home plates not identified as Newar dhau baji |
+| navadurga-dance: `Nawa Durga Bhaktapur 1978.jpg`, `Navadurga.jpg` (2025) | **Not used**: the topic is Thecho; these are Bhaktapur or unplaced |
+
+Non-Patan instances (stated in each caption and location): Bhaktapur: kayta-puja, gai-jatra-saparu, pancha-dan, bisket-jatra. Kathmandu: seto-machhindranath-jatra, nag-panchami (Nag Pokhari), yenya-indra-jatra, pulukisi, kwati, yomari-punhi (one of two), samyak-mahadan (Bhuikhel, 1952 and 2002), gunla (Asan), lakhe-legend, pahan-charhe scene 2 (Nyata). Khokana: beaten-rice-baji, sikali-jatra. Bungamati: rato-machhindranath-legend.

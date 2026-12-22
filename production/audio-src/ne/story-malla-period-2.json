@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-2",
+ "hash": "d7ed3cad7916",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7137,
+ "text": "सन् तेह्र सय बयासीदेखि तेह्र सय पन्चानब्बेसम्म सम्पूर्ण उपत्यकामा शासन गरेका जयस्थिति मल्ल कानुन लिपिबद्ध गराएकोमा सम्झिइन्छन्, जसमा जातीय व्यवस्थाका नियम पनि थिए।",
+ "seconds": 13.32,
+ "charsPerSec": 12.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

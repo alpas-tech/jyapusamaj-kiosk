@@ -1,0 +1,18 @@
+{
+ "id": "story-kumari-legend-2",
+ "hash": "afe7c331ab85",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7130,
+ "text": "एक रात राजाको परिवारकै कसैले उनलाई पछ्याएर देवीलाई देखिदियो। गोप्यता भङ्ग भएकोमा रिसाएर देवी अलप भइन्।",
+ "seconds": 7.84,
+ "charsPerSec": 13.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

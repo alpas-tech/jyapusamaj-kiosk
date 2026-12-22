@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-calendar-1",
+ "hash": "0a2a6994f682",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7309,
+ "text": "सन् आठ सय उनासीमा काठमाडौं उपत्यकामा वर्ष गन्ने नयाँ तरिका सुरु भयो। यसलाई नेपाल संवत्, अर्थात् नेपालको संवत् भन्न थालियो।",
+ "seconds": 11.2,
+ "charsPerSec": 10.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

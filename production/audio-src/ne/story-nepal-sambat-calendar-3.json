@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-calendar-3",
+ "hash": "56cfa2b14a99",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7198,
+ "text": "यो पात्रो चन्द्रमाको गतिमा चल्छ। यसका बाह्र महिना कछलादेखि कौलासम्म हुन्छन्, र चाडपर्व आफ्नै ऋतुमा परून् भनेर कुनैकुनै वर्ष एउटा थप महिना जोडिन्छ।",
+ "seconds": 13.36,
+ "charsPerSec": 10.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

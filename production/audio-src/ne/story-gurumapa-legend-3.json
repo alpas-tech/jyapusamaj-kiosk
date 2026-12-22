@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-3",
+ "hash": "dc342da196f6",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7475,
+ "text": "गुरुमापा नामको मान्छे खाने एउटा राक्षस नजिकै आयो। केशचन्द्रले उसलाई काका भनेर सुन घरसम्म बोकिदिन अनुरोध गरे, र बदलामा भोज र आमाबुबाले उसको नाम लिएर बोलाएका जुनसुकै बच्चा दिने वचन दिए।",
+ "seconds": 14.76,
+ "charsPerSec": 12.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

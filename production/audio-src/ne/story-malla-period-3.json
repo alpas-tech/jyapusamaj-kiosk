@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-3",
+ "hash": "97e67bc20e4b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7804,
+ "text": "सन् चौध सय बयासीमा राजा यक्ष मल्लको मृत्युपछि उपत्यका उनका उत्तराधिकारीहरूबीच बाँडियो। काठमाडौं, पाटन र भक्तपुर तीन प्रतिस्पर्धी राज्य बने।",
+ "seconds": 12.48,
+ "charsPerSec": 11.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

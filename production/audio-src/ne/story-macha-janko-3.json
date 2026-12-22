@@ -1,0 +1,18 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "7e321194e7e7",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7443,
+ "text": "एक जना बुढापाकाले खीरको पहिलो गाँस खुवाउनुहुन्छ। त्यसपछि आफन्तहरू पालैपालो शिशुलाई खुवाउँछन्, र पित्तलको थालमा राखिएका थरीथरीका परिकारबाट अलिअलि चखाउँछन्।",
+ "seconds": 14.68,
+ "charsPerSec": 10.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

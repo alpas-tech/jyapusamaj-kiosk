@@ -1,0 +1,18 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "6d843afaa612",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7756,
+ "text": "लाजले उनी खाना लिएर जङ्गल गए र त्यहीँ निदाए। परेवाहरूले त्यो खाना खाए, र दया लागेर बीट छाडे, जुन सुनमा बदलियो।",
+ "seconds": 9.84,
+ "charsPerSec": 11.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

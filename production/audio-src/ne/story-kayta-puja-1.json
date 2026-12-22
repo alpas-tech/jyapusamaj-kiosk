@@ -1,0 +1,18 @@
+{
+ "id": "story-kayta-puja-1",
+ "hash": "4dd463fd064b",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7821,
+ "text": "नेवार केटो चार देखि तेह्र वर्षको बीचमा पुगेपछि उसको परिवारले कयता पूजा गर्छ। यो संस्कारले उसलाई आफ्नो वंशको पूर्ण सदस्य बनाउँछ।",
+ "seconds": 12.64,
+ "charsPerSec": 10.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-kwati-4",
+ "hash": "9b737c46b1c1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7296,
+ "text": "धेरैले क्वाँटीमा नौ थरी गेडा चाहिन्छ भन्छन्। तर नेवार अग्रजहरूले काठमाडौं पोस्टलाई बताएअनुसार यसको कुनै निश्चित नियम कहिल्यै थिएन, र कतिपयले त दर्जनभन्दा बढी थरी गन्छन्।",
+ "seconds": 14.12,
+ "charsPerSec": 11.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

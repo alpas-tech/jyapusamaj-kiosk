@@ -1,0 +1,18 @@
+{
+ "id": "story-janku-ceremony-3",
+ "hash": "c23d7ebe457f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7125,
+ "text": "मुख्य दिन ज्येष्ठ व्यक्ति सजाइएको काठको रथमा चढ्छन्, जसका पाङ्ग्रामा रक्षा गर्ने आँखा कोरिएका हुन्छन्।",
+ "seconds": 8.56,
+ "charsPerSec": 11.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

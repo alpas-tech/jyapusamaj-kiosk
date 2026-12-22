@@ -1,0 +1,18 @@
+{
+ "id": "story-shah-unification-2",
+ "hash": "f798ebed8db4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7623,
+ "text": "सन् सत्र सय अठसट्ठी सेप्टेम्बर छब्बीस गतेको रात उनका सेना काठमाडौं पसे। आफ्नै भारदारबाट धोका पाएका राजा जयप्रकाश मल्ल पाटन भागे।",
+ "seconds": 9.84,
+ "charsPerSec": 13.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "dc9a6ab51d92",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7443,
+ "text": "भूकम्पले पोखरीलाई क्षति पुर्यायो, र सन् उन्नाइस सय सतसट्ठीमा यसमाथि बजार बनाउने योजना आयो। बासिन्दाहरूले मानेनन्, र आज यो पोखरी फेरि पानीछेउ भेला हुने ठाउँ बनेको छ।",
+ "seconds": 14.12,
+ "charsPerSec": 11.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

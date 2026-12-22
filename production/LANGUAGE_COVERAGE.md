@@ -2,7 +2,7 @@
 
 Measured by `node scripts/run.mjs i18n:report` from the files on disk. A language is offered to visitors only at 100 % text, narration and subtitles.
 
-| Language | Status | Text (9550 strings) | Narration | Subtitles | Terms (92) | Topics complete (190) | Voice engine | Review |
+| Language | Status | Text (9552 strings) | Narration | Subtitles | Terms (92) | Topics complete (190) | Voice engine | Review |
 |---|---|---|---|---|---|---|---|---|
 | Hindi (hi) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | Chinese (Simplified) (zh-Hans) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |

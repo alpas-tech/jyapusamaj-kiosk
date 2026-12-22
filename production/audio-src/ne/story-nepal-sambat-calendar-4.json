@@ -1,0 +1,18 @@
+{
+ "id": "story-nepal-sambat-calendar-4",
+ "hash": "e595cc54cd4c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7472,
+ "text": "स्वन्तीका बेला शुक्ल पक्षको पहिलो दिन नेवारहरू म्हपुजासँगै नयाँ वर्ष मनाउँछन्। यो आफ्नै शरीर र आत्माको पूजा हो, जसमा दीर्घायुको कामना गरिन्छ।",
+ "seconds": 11.84,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

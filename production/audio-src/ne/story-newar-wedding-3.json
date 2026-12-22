@@ -1,0 +1,18 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "35669662d839",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7192,
+ "text": "विवाहको दिन दुलहीले आफन्तहरूलाई सुपारी दिन्छिन्। उनका मामा वा दाजुभाइले उनलाई बोकेर गाडीसम्म पुर्याउँछन् र गाडीलाई तीन फन्को घुमाउँछन्।",
+ "seconds": 12.08,
+ "charsPerSec": 11.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

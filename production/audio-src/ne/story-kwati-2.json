@@ -1,0 +1,18 @@
+{
+ "id": "story-kwati-2",
+ "hash": "b131e1f79efa",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandmother",
+  "voice": "nepal_female"
+ },
+ "seed": 7793,
+ "text": "पाटनका एक प्राध्यापकले सुनाएको एउटा व्याख्याअनुसार परालको छानाबाट चुहिएको पानी भण्डार गरिएका गेडागुडीका डालामा पर्थ्यो। गेडा टुसाउँथे, र केही खेर नजाओस् भनेर परिवारहरूले तिनलाई पकाउँथे।",
+ "seconds": 14.76,
+ "charsPerSec": 12.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

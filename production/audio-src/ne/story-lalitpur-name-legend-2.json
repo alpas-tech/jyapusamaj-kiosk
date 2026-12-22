@@ -1,0 +1,18 @@
+{
+ "id": "story-lalitpur-name-legend-2",
+ "hash": "77f2b5d99235",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7431,
+ "text": "उनले जमिनमा काठको एउटा किला गाडे, र त्यहाँबाट पानी फुटेर निस्कियो। त्यही साँझ त्यस बाटो एक राजा भएर गए।",
+ "seconds": 8.4,
+ "charsPerSec": 12.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

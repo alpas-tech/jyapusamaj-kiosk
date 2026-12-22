@@ -1,0 +1,18 @@
+{
+ "id": "story-mahabouddha-temple-1",
+ "hash": "0662d131b5d1",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7914,
+ "text": "सोह्रौँ शताब्दीमा पाटनका अभयराज नामका एक नेवार बौद्ध भारतको बोधगया पुगे, जहाँ बुद्धले ज्ञान प्राप्त गरेका थिए।",
+ "seconds": 9.04,
+ "charsPerSec": 12.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

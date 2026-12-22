@@ -1,0 +1,18 @@
+{
+ "id": "story-2015-earthquake-and-recovery-2",
+ "hash": "7e300bcaeb15",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7719,
+ "text": "एक हप्ताभित्रै स्थानीय स्वयंसेवकहरूले भग्नावशेषबाट कुँदिएका काठ र ढुङ्गाका टुक्राहरू बटुले र पाटन सङ्ग्रहालयको चोकमा सुरक्षित राखे।",
+ "seconds": 10.24,
+ "charsPerSec": 12.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

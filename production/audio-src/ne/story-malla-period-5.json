@@ -1,0 +1,18 @@
+{
+ "id": "story-malla-period-5",
+ "hash": "1afacc93a834",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "grandfather",
+  "voice": "nepal_male"
+ },
+ "seed": 7853,
+ "text": "सन् सत्र सय अठसट्ठी र सत्र सय उनान्सत्तरीमा गोरखाका पृथ्वीनारायण शाहले तीनै सहर जिते, र पाँच शताब्दीभन्दा लामो मल्ल शासनको अन्त्य भयो।",
+ "seconds": 11.84,
+ "charsPerSec": 11.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

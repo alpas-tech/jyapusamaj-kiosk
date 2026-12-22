@@ -1,0 +1,32 @@
+[
+  {
+    "entityId": "ihi-attire",
+    "searched": ["Commons search 'Ihi Newar'", "Commons categories 'Ihi', 'Ihi ceremony', 'Bel bibaha', 'Traditional clothing of Nepal', 'Jewellery of Nepal'", "Commons 'Dhaka topi' category (holds two 'बेल विवाह (इंहि)' photos)", "Met / Art Institute of Chicago / Cleveland open access: 'anklet', 'jewelry', 'silver', 'necklace' (Nepal)"],
+    "reason": "Every photograph of Ihi on Commons (Bel Marriage, Bel Marriage02, Ihi welcome 2011, 'Newar girls performing the Ihi Ceremony' (British Library, early 20th century), 'बेल विवाह (इंहि)' 1 and 2) shows identifiable children during the rite itself, which protocol rule 4 excludes. No photograph of the garments or jewellery alone, and no museum object identified as Ihi dress, was found. The labelled drawing stays."
+  },
+  {
+    "entityId": "kalli-anklets",
+    "searched": ["Commons categories 'Anklets', 'Jewellery of Nepal', 'Bracelets of Nepal'", "Met open access (geoLocation Nepal): 'anklet', 'ankle', 'jewelry', 'silver'", "Art Institute of Chicago and Cleveland: same terms", "earlier round: 'kalli anklet', 'silver anklets Newar', 'Newar ornaments'"],
+    "reason": "No file or museum object is identified as a kalli or as a Newar anklet. Museum results are deity figures wearing anklets as ornament and unrelated jewellery (earrings, brooches, necklaces). The labelled drawing stays."
+  },
+  {
+    "entityId": "saptapatal-pond",
+    "searched": ["Commons 'Saptapatal OR सप्तपाताल' (search engine repeatedly too busy; categories used instead)", "Category:Lagankhel, Patan", "Category:Southern Ashok Stupa", "Category:Ponds in Patan, Nepal"],
+    "reason": "No photograph of the pond itself, before or after the August 2026 restoration. 'Lagankhel Buspark.jpg' says the bus park 'used to be a pond' but does not name Saptapatal, so it is not used. Scene 1 now has a photograph of the southern Ashoka stupa beside which the pond lay (setting only); the hero and scenes 2-4 keep their drawings."
+  },
+  {
+    "entityId": "chwasa",
+    "searched": ["Commons search 'chwasa OR chhwasa OR chhwasha OR chowasa OR chhoasa OR chwasah'", "Commons search 'छ्वासा OR छ्वास OR छ्वासः'", "Commons search 'Chhwasa Ajima', 'Chwasa Ajima', 'Ajima crossroads stone', 'placenta stone Kathmandu', 'crossroads stone Newar'", "earlier round: 'Category:Newar culture'"],
+    "reason": "No Commons file is identified as a chwasa stone or the Chhwasa Ajima shrine. A generic crossroads stone could not be identified as one, so none is used."
+  },
+  {
+    "entityId": "nepal-scripts-revival",
+    "searched": ["Category:Ranjana script (all subcategories)", "Category:Newar script, Category:Noto Sans Newa, Category:Rabison 2 Nepal Lipi, Category:Ranjana fonts", "Category:Nepal Bhasa inscriptions", "Category:Ranjana inscriptions"],
+    "reason": "Hero found (a present-day signboard with the name in Ranjana, Asan). Still missing: photographs of the revival itself (classes, school lessons, apps, municipal signboards). 'Invitation card.jpg' (a 2012 Ranjana wedding card, marked CC0 but with unknown author and source) was not used because the licence is doubtful; it is in the review queue. Font categories hold only SVG glyph charts."
+  },
+  {
+    "entityId": "jyapu-livelihoods-today",
+    "searched": ["Commons search 'Jyapu', 'Maharjan farmer', 'Khokana farmer OR field OR farming', 'Kirtipur farmer OR farming', 'Bungamati farmer OR field', 'Lalitpur farmer vegetables'", "Category:Khokana, Category:Bungamati, Category:Kirtipur"],
+    "reason": "Hero and two gallery photographs added (Khokana fields; grain threshing in Bungamati). No Commons photograph names its subjects as Jyapu, and none shows the shift to business, salaried work or renting that the topic describes."
+  }
+]
