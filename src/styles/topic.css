@@ -116,3 +116,9 @@
 :root[data-scale='1.3'] .tp-head h1 { font-size: var(--t-2); } :root[data-scale='1.3'] .tp-head h1.long { font-size: var(--t-3, 2rem); }
 :root[data-scale='1.3'] .tp-head .alt { display: none; } :root[data-scale='1.3'] .tp-sum { -webkit-line-clamp: 2; }
 :root[data-scale='1.15'] .tp-sum { -webkit-line-clamp: 3; }
+/* sources as cards, each with its scannable code */
+.src-hint { display: flex; align-items: center; gap: .6rem; margin: .2rem 0 .8rem; color: var(--ink-3); font-size: var(--t-small); } .src-hint .icon { width: 1.3rem; height: 1.3rem; flex: none; }
+.sources .src-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1rem; align-items: center; padding: .7rem .7rem .7rem 1.1rem; margin-bottom: .6rem; border: 0; border-radius: var(--r); background: var(--surface-2); }
+.src-card > div { display: grid; gap: .1rem; min-width: 0; } .src-card small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.src-card:has(.src-alt) { grid-template-columns: minmax(0, 1fr) auto auto; }
+.src-alt { display: grid; justify-items: center; gap: .2rem; } .src-alt small { font-size: var(--t-micro); color: var(--ink-3); white-space: nowrap; }

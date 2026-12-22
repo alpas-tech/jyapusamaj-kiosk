@@ -7,6 +7,10 @@ import { P, ROOT, CATEGORY_ORDER, readJSON, writeJSON, writeText, stage, walk, r
 
 const B = f => readJSON(path.join(P.build, f));
 const M = (f, fb) => readJSON(path.join(P.manifests, f), fb);
+let QRMAP = null; // source page → local scannable code, written by media:qr
+const qrOf = u => (QRMAP ??= readJSON(path.join(P.build, 'qr.json'), {}))[u] ?? null;
+let LL = null; // other-language Wikipedia articles for an English Wikipedia source: { lang: { title, url, qr } }
+const altOf = u => { const m = (LL ??= readJSON(path.join(P.staging, 'wikipedia-langlinks.json'), { articles: {} }).articles)[u]; return m && Object.keys(m).length ? Object.fromEntries(Object.entries(m).map(([l, x]) => [l, { ...x, qr: qrOf(x.url) }])) : null; };
 const pub = f => '/' + path.relative(P.public, path.join(ROOT, f)).split(path.sep).join('/'); // public URL
 
 export function integrate() {
@@ -23,7 +27,7 @@ export function integrate() {
       const wp = k => { const w = r.files[k].replace(/\.jpg$/, '.webp'); return fs.existsSync(path.join(P.public, w)) ? w : null; };
       const webp = wp('master') && wp('large') && wp('small') ? { master: wp('master'), large: wp('large'), small: wp('small') } : null;
       return { id: r.id, small: r.files.small, large: r.files.large, master: r.files.master, webp, depth: r.depth, w: r.width, h: r.height,
-        caption: r.caption, captionNe: T('ne', 'long.json')?.captions?.[r.id] ?? null, location: r.location, creator: r.creator, licence: r.licence, licenceUrl: r.licenceUrl, sourceUrl: r.sourceUrl,
+        caption: r.caption, captionNe: T('ne', 'long.json')?.captions?.[r.id] ?? null, location: r.location, creator: r.creator, licence: r.licence, licenceUrl: r.licenceUrl, sourceUrl: r.sourceUrl, qr: qrOf(r.sourceUrl),
         credit: `${r.creator ?? 'Unknown creator'} · ${r.licence} · ${r.source ?? 'Wikimedia Commons'}`, source: r.source ?? 'Wikimedia Commons', kind: r.kind ?? 'photograph' }; };
     const narr = new Map(M('NARRATION_MANIFEST.json', { clips: [] }).clips.map(c => [`${c.lang}/${c.id}`, c]));
     const voiced = id => Object.fromEntries(['new', 'ne', 'en'].map(l => { const c = narr.get(`${l}/${id}`); if (!c) return [l, null];
@@ -59,9 +63,9 @@ export function integrate() {
         hotspots: hotspots[e.id] ?? [],
         voice: voiced(derived[e.id].narration.id),
         recordings: RECS.filter(r => r.entityIds.includes(e.id) && fs.existsSync(path.join(P.public, r.file))).map(r => ({ id: r.id, title: r.title, description: r.description, file: r.file,
-          duration: r.duration, place: r.place, recorded: r.recorded, recordist: r.recordist, source: r.source, sourceUrl: r.sourceUrl, licence: r.licence, kind: r.kind })),
+          duration: r.duration, place: r.place, recorded: r.recorded, recordist: r.recordist, source: r.source, sourceUrl: r.sourceUrl, qr: qrOf(r.sourceUrl), licence: r.licence, kind: r.kind })),
         videos: VIDS.filter(v => v.entityIds.includes(e.id) && fs.existsSync(path.join(P.public, v.file))).map(v => ({ id: v.id, title: v.title, description: v.description, file: v.file, poster: v.poster,
-          duration: v.processing.duration, width: v.processing.width, height: v.processing.height, place: v.place, recorded: v.recorded, creator: v.creator, licence: v.licence, source: v.source, sourceUrl: v.sourceUrl })),
+          duration: v.processing.duration, width: v.processing.width, height: v.processing.height, place: v.place, recorded: v.recorded, creator: v.creator, licence: v.licence, source: v.source, sourceUrl: v.sourceUrl, qr: qrOf(v.sourceUrl) })),
         photos: { hero: photo(PH.byEntity[e.id]?.hero), gallery: (PH.byEntity[e.id]?.gallery ?? []).map(photo).filter(Boolean),
           scenes: Object.values(PH.byEntity[e.id]?.scenes ?? {}).map(photo).filter(Boolean) },
         i18n: {
@@ -86,9 +90,9 @@ export function integrate() {
       subcategories: [...new Set(entities.filter(e => e.category === c.id).map(e => e.subcategory))] })).filter(c => c.count > 0);
     const bundle = {
       generated: new Date().toISOString(), contentVersion: entities.reduce((n, e) => n + e.version, 0),
-      notice: 'All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; photographs shown with depth motion are animated, not original footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.',
+      notice: 'All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; some photographs drift slowly: the whole picture is zoomed and panned, nothing in it is changed, and it is not film footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.',
       categories, entities, stories, timeline, quiz, vocab, texts: neL?.texts ?? {},
-      sources: reg.sources.filter(s => usedSources.has(s.id)).map(({ aliases, usedBy, ...s }) => s),
+      sources: reg.sources.filter(s => usedSources.has(s.id)).map(({ aliases, usedBy, ...s }) => ({ ...s, qr: qrOf(s.url), alt: altOf(s.url) })),
     };
     writeJSON(path.join(P.data, 'knowledge.json'), bundle);
     const nwUI = T('new', 'ui.json') ?? {};

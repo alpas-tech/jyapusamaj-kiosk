@@ -231,5 +231,7 @@
  "appearance": "Appearance",
  "themeDusk": "Dusk",
  "themeDay": "Day",
- "themeAuto": "Auto"
+ "themeAuto": "Auto",
+ "scanToRead": "Scan to read online",
+ "scanNote": "Point your phone's camera at a code to open the source on your phone. This kiosk itself stays offline."
 }

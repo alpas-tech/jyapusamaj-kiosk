@@ -8,7 +8,7 @@ import { Icon } from '../ui/icons';
 import { getConfig, getSettings, useSettings } from '../core/store';
 
 // ---------------------------------------------------------------- quality profile
-// high: WebGL depth parallax + 1080p film · balanced: CSS Ken Burns · low: static images, no motion.
+// high and balanced: a slow pan and zoom of the whole picture · low: static images, no motion.
 export type Quality = 'high' | 'balanced' | 'low';
 export function quality(): Quality {
   if (getSettings().reduced) return 'low';
@@ -47,63 +47,18 @@ export function Credit({ p, animated = false }: { p: Photo; animated?: boolean }
   const t = useT();
   if (p.kind === 'object') return <span className="credit"><Icon name="frame" size={14} /> {t('museumObject')} · {p.source} · {p.licence}</span>;
   if (p.kind === 'artwork') return <span className="credit"><Icon name="frame" size={14} /> {t('artworkReproduction')} · {p.creator ?? t('unknownArtist')} · {p.licence}</span>;
-  return <span className="credit"><Icon name="camera" size={14} /> {p.creator ?? t('unknownCreator')} · {p.licence}{animated && <> · {t('animatedPhoto')}</>}</span>;
+  return <span className="credit"><Icon name="camera" size={14} /> {p.creator ?? t('unknownCreator')} · {p.licence}</span>;
 }
 
-// ---------------------------------------------------------------- living photograph (depth parallax)
-const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;v.y=1.-v.y;gl_Position=vec4(p,0.,1.);}';
-const FS = `precision mediump float;varying vec2 v;uniform sampler2D img;uniform sampler2D dep;uniform vec2 cam;uniform vec2 sc;uniform float zoom;uniform float fade;
-void main(){vec2 uv=(v-.5)*sc/zoom+.5;float d=texture2D(dep,uv).r;vec2 o=cam*(d-.5);vec4 c=texture2D(img,clamp(uv+o,0.002,.998));gl_FragColor=vec4(c.rgb*fade,1.);}`;
-
-function loadImg(src: string) { return new Promise<HTMLImageElement>((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = src; }); }
-
-/** A photograph gently animated by its depth map. Falls back to a slow CSS push-in (balanced) or a still (low). */
+// ---------------------------------------------------------------- living photograph
+/** A photograph with a slow, gentle camera move: the whole picture is zoomed and panned as one, so nothing in it
+ *  is bent, layered or smeared (the earlier depth-map parallax warped faces and edges). Still on low quality and
+ *  with reduced motion (CSS). */
 export function LivingPhoto({ p, playing = true, seed = 0, className = '', children }: { p: Photo; playing?: boolean; seed?: number; className?: string; children?: ReactNode }) {
-  const q = quality(); const canvas = useRef<HTMLCanvasElement>(null); const [gl, setGl] = useState<'pending' | 'on' | 'off'>(q === 'high' && p.depth ? 'pending' : 'off');
-  const play = useRef(playing); play.current = playing;
-  useEffect(() => {
-    if (gl === 'off' || !p.depth) return;
-    const c = canvas.current!; const g = c.getContext('webgl', { antialias: false, premultipliedAlpha: false, powerPreference: 'low-power' });
-    if (!g) { setGl('off'); return; }
-    let raf = 0, alive = true, t0 = performance.now(), paused = 0, last = t0;
-    const sh = (type: number, src: string) => { const s = g.createShader(type)!; g.shaderSource(s, src); g.compileShader(s); return s; };
-    const pr = g.createProgram()!; g.attachShader(pr, sh(g.VERTEX_SHADER, VS)); g.attachShader(pr, sh(g.FRAGMENT_SHADER, FS)); g.linkProgram(pr);
-    if (!g.getProgramParameter(pr, g.LINK_STATUS)) { setGl('off'); return; }
-    g.useProgram(pr);
-    const b = g.createBuffer(); g.bindBuffer(g.ARRAY_BUFFER, b); g.bufferData(g.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), g.STATIC_DRAW);
-    const loc = g.getAttribLocation(pr, 'p'); g.enableVertexAttribArray(loc); g.vertexAttribPointer(loc, 2, g.FLOAT, false, 0, 0);
-    const tex = (unit: number, im: HTMLImageElement) => { const tx = g.createTexture(); g.activeTexture(g.TEXTURE0 + unit); g.bindTexture(g.TEXTURE_2D, tx);
-      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_S, g.CLAMP_TO_EDGE); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_WRAP_T, g.CLAMP_TO_EDGE);
-      g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MIN_FILTER, g.LINEAR); g.texParameteri(g.TEXTURE_2D, g.TEXTURE_MAG_FILTER, g.LINEAR);
-      g.texImage2D(g.TEXTURE_2D, 0, g.RGB, g.RGB, g.UNSIGNED_BYTE, im); };
-    Promise.all([loadImg(url(p.large)), loadImg(url(p.depth!))]).then(([im, dm]) => {
-      if (!alive) return;
-      tex(0, im); tex(1, dm);
-      g.uniform1i(g.getUniformLocation(pr, 'img'), 0); g.uniform1i(g.getUniformLocation(pr, 'dep'), 1);
-      const uCam = g.getUniformLocation(pr, 'cam'), uSc = g.getUniformLocation(pr, 'sc'), uZ = g.getUniformLocation(pr, 'zoom'), uF = g.getUniformLocation(pr, 'fade');
-      setGl('on');
-      const frame = (now: number) => {
-        if (!alive) return;
-        const dpr = Math.min(devicePixelRatio, 1.5); const w = Math.round(c.clientWidth * dpr), h = Math.round(c.clientHeight * dpr);
-        if (c.width !== w || c.height !== h) { c.width = w; c.height = h; g.viewport(0, 0, w, h); }
-        if (!play.current) paused += now - last; last = now;
-        const t = (now - t0 - paused) / 1000 + seed * 7;
-        const ca = w / h, ia = im.width / im.height;
-        g.uniform2f(uSc, ca > ia ? 1 : ca / ia, ca > ia ? ia / ca : 1);
-        g.uniform1f(uZ, 1.07 + 0.03 * Math.sin(t * 0.05));
-        g.uniform2f(uCam, 0.028 * Math.sin(t * 0.11 + seed), 0.012 * Math.sin(t * 0.07 + seed * 2));
-        g.uniform1f(uF, Math.min(1, (now - t0) / 900));
-        g.drawArrays(g.TRIANGLE_STRIP, 0, 4);
-        raf = requestAnimationFrame(frame);
-      };
-      raf = requestAnimationFrame(frame);
-    }).catch(() => setGl('off'));
-    return () => { alive = false; cancelAnimationFrame(raf); g.getExtension('WEBGL_lose_context')?.loseContext(); };
-  }, [p.id, gl === 'off']);
+  const q = quality();
   return (
-    <div className={`living ${className} ${q === 'balanced' && gl === 'off' && playing ? 'kenburns' : ''} kb${seed % 3}`}>
-      {gl !== 'on' && <Picture p={p} eager />}
-      {gl !== 'off' && <canvas ref={canvas} className={gl === 'on' ? 'on' : ''} aria-label={p.caption} role="img" />}
+    <div className={`living ${className} ${q !== 'low' && playing ? 'kenburns' : ''} kb${seed % 3}`}>
+      <Picture p={p} eager />
       {children}
     </div>
   );

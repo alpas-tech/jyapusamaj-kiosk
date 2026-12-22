@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { useData, useLang, useT, useText } from '../data';
-import { Btn, Cover, Credit, Icon, LangNote, Listen, LivingPhoto, Paged, Picture, Tx, TopicTile, Rail, htmlLang } from '../ui/kit';
+import { useData, useLang, useT, useText, langName } from '../data';
+import { Btn, Cover, Credit, Icon, LangNote, ScanCode, Listen, LivingPhoto, Paged, Picture, Tx, TopicTile, Rail, htmlLang } from '../ui/kit';
 import { Anatomy, Steps } from '../ui/Anatomy';
 import { PhotoViewer, VideoStage, RecordingCard } from '../ui/Viewer';
 import { say } from '../core/media';
@@ -35,7 +35,7 @@ export function TopicScreen({ id, tab }: { id: string; tab?: string }) {
     e.hotspots.length && { id: 'anatomy', label: 'lookClosely', icon: 'search', body: <Anatomy e={e} />, wide: true },
     terms.length && { id: 'words', label: 'terms', icon: 'sound', body: <dl className="words">{terms.map((w, i) => { const v = vocab(w.term, w.romanized); return <div key={i} className="keep">{v && <Btn icon="volume" kind="quiet" onClick={() => say(url(v.audio))} aria-label={`${t('listen')}: ${w.romanized}`} />}<dt>{w.term && <b lang="new">{w.term}</b>}<i>{w.romanized}</i></dt><Tx txt={tx.or(w.meaning, k.vocab.find(v => v.meaning === w.meaning)?.meaningNe)} as="dd" /></div>; })}<p className="muted keep">{t('syntheticVoice')} · {t('statusUnverified')}</p></dl> },
     { id: 'related', label: 'related', icon: 'grid', body: <div className="rel" data-stagger>{e.connections.slice(0, 9).map(r => byId.get(r.id)).filter(Boolean).map(r => <TopicTile key={r!.id} e={r!} />)}{!e.connections.length && e.recommendations.slice(0, 6).map(r => byId.get(r.id)).filter(Boolean).map(r => <TopicTile key={r!.id} e={r!} />)}</div>, wide: true },
-    { id: 'sources', label: 'sources', icon: 'source', body: <><p className="muted">{e.verification === 'corroborated' ? t('verified') : t('singleSource')} · {t('reviewPending')}</p><ol className="sources" lang="en">{e.sources.map(s => k.sources.find(x => x.id === s)).filter(Boolean).map(s => <li key={s!.id} className="keep"><b>{s!.title}</b>{s!.publisher && <span> {s!.publisher}</span>}{s!.url && <small>{s!.url}</small>}</li>)}</ol></> },
+    { id: 'sources', label: 'sources', icon: 'source', body: <><p className="muted">{e.verification === 'corroborated' ? t('verified') : t('singleSource')} · {t('reviewPending')}</p><p className="src-hint"><Icon name="phone" />{t('scanNote')}</p><ol className="sources" lang="en">{e.sources.map(s => k.sources.find(x => x.id === s)).filter(Boolean).map(s => <li key={s!.id} className="keep src-card"><div><b>{s!.title}</b>{s!.publisher && <span>{s!.publisher}</span>}{s!.url && <small dir="ltr">{s!.url.replace(/^https?:\/\/(www\.)?/, '').slice(0, 70)}</small>}</div><ScanCode qr={s!.qr} url={s!.url} title={s!.title} small />{lang !== 'en' && s!.alt?.[lang] && <div className="src-alt"><ScanCode qr={s!.alt[lang].qr} url={s!.alt[lang].url} title={s!.alt[lang].title} small /><small lang={htmlLang(lang)}>Wikipedia · {langName(lang)}</small></div>}</li>)}</ol></> },
   ].filter(Boolean) as any;
   const cur = chapters.find(x => x.id === tab) ?? chapters[0]; const hero = pics[pic] ?? null;
   // One discreet provenance line per section: language shown, and whether it is a draft or awaits review.

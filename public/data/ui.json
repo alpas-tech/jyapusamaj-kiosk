@@ -232,7 +232,9 @@
     "appearance": "Appearance",
     "themeDusk": "Dusk",
     "themeDay": "Day",
-    "themeAuto": "Auto"
+    "themeAuto": "Auto",
+    "scanToRead": "Scan to read online",
+    "scanNote": "Point your phone's camera at a code to open the source on your phone. This kiosk itself stays offline."
   },
   "ne": {
     "_status": "draft-needs-review",
@@ -468,7 +470,9 @@
     "appearance": "रूप",
     "themeDusk": "साँझ",
     "themeDay": "दिउँसो",
-    "themeAuto": "स्वतः"
+    "themeAuto": "स्वतः",
+    "scanToRead": "अनलाइन पढ्न स्क्यान गर्नुहोस्",
+    "scanNote": "स्रोत आफ्नो फोनमा खोल्न फोनको क्यामेरा कोडतिर देखाउनुहोस्। यो किओस्क आफैँ अफलाइन रहन्छ।"
   },
   "new": {
     "home": "मू पौ",

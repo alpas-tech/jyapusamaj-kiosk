@@ -104,3 +104,13 @@ export function Listen({ v, big = false }: { v: { audio: string; timing: string 
 }
 export { Icon, Tx, LangNote, Picture, Credit, LivingPhoto, htmlLang };
 export const useOnce = <T,>(f: () => T) => useMemo(f, []);
+
+/** A scannable code for a source page. The kiosk stays offline: the visitor's own phone opens the page.
+ *  Tapping the tile shows the code large, with the address written out. */
+export function ScanCode({ qr, url: link, title, small = false }: { qr?: string | null; url?: string | null; title: string; small?: boolean }) {
+  const t = useT(); const [big, setBig] = useState(false);
+  if (!qr || !link) return null;
+  const host = (() => { try { return new URL(link).hostname.replace(/^www\./, ''); } catch { return link; } })();
+  return <><button className={`scan ${small ? 'scan-s' : ''}`} onClick={e => { e.stopPropagation(); setBig(true); }} aria-label={`${t('scanToRead')}: ${title}`}><img src={url(qr)} alt="" draggable={false} />{!small && <span><Icon name="phone" />{t('scanToRead')}</span>}</button>
+    {big && <Sheet title={t('scanToRead')} onClose={() => setBig(false)} className="scan-sheet"><div className="scan-big"><img src={url(qr)} alt="" /><div><b lang="en">{title}</b><small lang="en" dir="ltr">{host}</small><p>{t('scanNote')}</p></div></div></Sheet>}</>;
+}

@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type PointerEvent as PE } from 'react';
 import { createPortal } from 'react-dom';
 import type { Entity, Photo, Recording, VideoClip, Lang } from '../types';
 import { url, useT, useText, useLang, langName, htmlLang } from '../data';
-import { Btn, Icon, mmss, Tx } from './kit';
+import { Btn, Icon, mmss, Tx, ScanCode } from './kit';
 import { Credit, useAudioClock } from '../components/media';
 import { VolumeControl } from '../App';
 import { href } from '../router';
@@ -23,7 +23,7 @@ export function PhotoViewer({ list, start, onClose }: { list: { p: Photo; e: Ent
     <div className="viewer-pic" onPointerDown={ev => { x0.current = ev.clientX; pts.current.set(ev.pointerId, [ev.clientX, ev.clientY]); }} onPointerMove={move} onPointerUp={up} onPointerCancel={ev => pts.current.delete(ev.pointerId)}>
       <img key={p.id} src={url(p.webp?.master ?? p.master)} onError={ev => { const el = ev.currentTarget; if (!el.src.endsWith('.jpg')) el.src = url(p.master); }} alt={p.caption} draggable={false} style={{ transform: `translate(${v.x}%, ${v.y}%) scale(${v.z})` }} /></div>
     <div className="viewer-bar"><Btn icon="prev" kind="glass" onClick={() => go(-1)} aria-label={t('previous')} disabled={list.length < 2} /><span className="viewer-n" dir="ltr">{i + 1} / {list.length}</span><Btn icon="next" kind="glass" onClick={() => go(1)} aria-label={t('next')} disabled={list.length < 2} />
-      <div className="viewer-cap"><a href={href(`topic/${e.id}`)} onClick={onClose}><Tx txt={tx.title(e)} as="b" /></a><Tx txt={tx.or(p.caption, p.captionNe)} /><Credit p={p} /></div>
+      <div className="viewer-cap"><a href={href(`topic/${e.id}`)} onClick={onClose}><Tx txt={tx.title(e)} as="b" /></a><Tx txt={tx.or(p.caption, p.captionNe)} /><Credit p={p} /><ScanCode qr={p.qr} url={p.sourceUrl} title={p.caption} /></div>
       <Btn icon="minus" kind="glass" onClick={() => setV(s => clamp(Math.max(1, s.z - .6), s.x, s.y))} aria-label={t('zoomOut')} disabled={v.z === 1} /><Btn icon="plus" kind="glass" onClick={() => setV(s => clamp(Math.min(4, s.z + .6), s.x, s.y))} aria-label={t('zoomIn')} disabled={v.z >= 4} /><Btn icon="close" kind="primary" onClick={onClose}>{t('close')}</Btn></div>
   </div>, document.body);
 }

@@ -5,13 +5,13 @@ export interface Voice { audio: string; subtitles: string | null; timing: string
 export type Voices = Partial<Record<Lang, Voice>>;
 export interface Photo {
   id: string; small: string; large: string; master: string; webp: { master: string; large: string; small: string } | null; depth: string | null; w: number; h: number;
-  caption: string; captionNe?: string | null; location: string | null; creator: string | null; licence: string; licenceUrl: string | null; sourceUrl: string;
+  caption: string; captionNe?: string | null; location: string | null; creator: string | null; licence: string; licenceUrl: string | null; sourceUrl: string; qr?: string | null;
   credit: string; source: string; kind: 'photograph' | 'artwork' | 'object';
 }
 export interface Recording { id: string; title: string; description: string; file: string; duration: number; place: string; recorded: string | null;
-  recordist: string; source: string; sourceUrl: string; licence: string; kind: 'field-recording' | 'music' }
+  recordist: string; source: string; sourceUrl: string; qr?: string | null; licence: string; kind: 'field-recording' | 'music' }
 export interface VideoClip { id: string; title: string; description: string; file: string; poster: string; duration: number; width: number; height: number;
-  place: string; recorded: string | null; creator: string; licence: string; source: string; sourceUrl: string }
+  place: string; recorded: string | null; creator: string; licence: string; source: string; sourceUrl: string ; qr?: string | null }
 export interface Category { id: string; order: number; title: L10n; blurb: string; icon: string; count: number; subcategories: string[];
   i18n?: { ne: { title: string; blurb: string } | null; neSubcategories?: Record<string, string> } }
 /** Draft Nepali versions of the longer topic texts (content/translations/ne/long.json). */
@@ -49,7 +49,7 @@ export interface Story {
   i18n: { ne: { title: string; status: string } | null };
   scenes: Scene[];
 }
-export interface Source { id: string; title: string; publisher: string | null; url: string | null; accessed: string | null; type: string; reliability: string; notes: string | null }
+export interface Source { id: string; title: string; publisher: string | null; url: string | null; qr?: string | null; alt?: Record<string, { title: string; url: string; qr: string | null }> | null; accessed: string | null; type: string; reliability: string; notes: string | null }
 export interface QuizQ { id: string; entityId: string; category: string; q: string; options: string[]; answer: number; explain: string;
   i18n: { ne: { q: string; options: string[]; explain: string } | null } }
 export interface Knowledge {

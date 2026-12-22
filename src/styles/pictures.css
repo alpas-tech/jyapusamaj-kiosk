@@ -1,8 +1,10 @@
 /* ---------- pictures ---------- */
 .backdrop { z-index: -1; } picture > source { display: none; }
 .living, .backdrop, .home-env, .time-env, .cal-env, .about-env { position: absolute; inset: 0; overflow: hidden; } .living img, .living canvas, .backdrop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .living canvas { opacity: 0; } .living canvas.on { opacity: 1; }
-.kenburns img { animation: kb0 34s ease-in-out infinite alternate; } .kenburns.kb1 img { animation-name: kb1; } .kenburns.kb2 img { animation-name: kb2; }
-@keyframes kb0 { from { transform: scale(1.02); } to { transform: scale(1.13) translate(-1.6%, 1.2%); } } @keyframes kb1 { from { transform: scale(1.13) translate(1.6%, 0); } to { transform: scale(1.03); } } @keyframes kb2 { from { transform: scale(1.04) translateY(1%); } to { transform: scale(1.12) translate(1.2%, -1.4%); } }
+.kenburns img { animation: kb0 40s cubic-bezier(.45,0,.55,1) infinite alternate; transform-origin: 50% 45%; will-change: transform; backface-visibility: hidden; } .kenburns.kb1 img { animation-name: kb1; } .kenburns.kb2 img { animation-name: kb2; }
+/* one rigid move of the whole picture: at most 7 % zoom and 1 % drift, so it never looks stretched or soft */
+@keyframes kb0 { from { transform: scale(1.01); } to { transform: scale(1.07) translate(-.8%, .5%); } } @keyframes kb1 { from { transform: scale(1.07) translate(.8%, 0); } to { transform: scale(1.01); } } @keyframes kb2 { from { transform: scale(1.02) translateY(.4%); } to { transform: scale(1.06) translate(.6%, -.6%); } }
+:root[data-motion=reduced] .kenburns img { animation: none; }
 .backdrop > .credit { position: absolute; inset-inline-end: var(--safe); bottom: .5rem; opacity: .6; } .backdrop-shade { position: absolute; inset: 0; background: rgb(var(--scrim) / .5); } .backdrop.dark .backdrop-shade { background: linear-gradient(180deg, rgb(var(--scrim) / .9), rgb(var(--scrim) / .8)); } .backdrop.dark img { filter: saturate(.8); } .backdrop.stage .backdrop-shade { background: radial-gradient(70% 90% at 28% 45%, rgb(23 21 19 / .55), rgb(23 21 19 / .97)); } .backdrop.blur img { filter: blur(1.2rem) brightness(.5); transform: scale(1.1); }
 :root[data-contrast=high] .backdrop img, :root[data-contrast=high] .backdrop .credit { display: none; }
 .home-env, .time-env, .cal-env, .home-feature, .time-now, .walk-t { animation: fade var(--d-slow) var(--ease) both; } @keyframes fade { from { opacity: 0; } } @keyframes rise { from { opacity: 0; transform: translateY(1.2rem); } }

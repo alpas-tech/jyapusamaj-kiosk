@@ -23,3 +23,15 @@
 .boot { height: 100%; display: grid; place-content: center; }
 /* cards: one surface style for every list item and panel */
 .card { background: var(--surface); border-radius: var(--r); box-shadow: inset 0 0 0 1px var(--line); }
+
+/* scannable source codes: always dark on white so phones read them, in every theme */
+.scan { display: inline-flex; align-items: center; gap: .7rem; padding: .45rem .9rem .45rem .45rem; border-radius: var(--r); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line); color: var(--ink-2); font-size: var(--t-small); font-weight: 560; transition: transform var(--d) var(--spring); }
+.scan img { width: 4.4rem; height: 4.4rem; padding: .3rem; border-radius: var(--r-sm); background: #fff; image-rendering: pixelated; }
+.scan span { display: inline-flex; align-items: center; gap: .4rem; } .scan .icon { width: 1.2rem; height: 1.2rem; }
+.scan:active { transform: scale(.96); }
+.scan-s { padding: .3rem; } .scan-s img { width: 4rem; height: 4rem; }
+.scan-sheet { max-width: 44rem; }
+.scan-big { display: grid; grid-template-columns: auto 1fr; gap: 1.6rem; align-items: center; }
+.scan-big img { width: 18rem; height: 18rem; padding: .8rem; border-radius: var(--r); background: #fff; image-rendering: pixelated; box-shadow: var(--e1); }
+.scan-big b { display: block; font: 600 1.4rem/1.25 var(--display); color: var(--ink); } .scan-big small { display: block; margin-top: .3rem; color: var(--ink-3); } .scan-big p { margin-top: 1rem; color: var(--ink-2); line-height: 1.45; }
+@media (orientation: portrait) { .scan-big { grid-template-columns: 1fr; justify-items: center; text-align: center; } }

@@ -4,7 +4,7 @@
 1. Only photographs with a recorded licence, creator and source page. The record is `manifests/MEDIA_PROVENANCE.json`; the visitor sees it under the picture and in Sources and credits.
 2. The caption says what is really there. A Bhaktapur picture is captioned Bhaktapur, not Patan.
 3. If an identification is doubtful it goes to `production/PHOTO_REVIEW_QUEUE.md`.
-4. Cropping, resizing, dark scrims and the slow "depth" camera move are allowed. The move is labelled "animated photograph". Nothing is painted in, removed or generated.
+4. Cropping, resizing, dark scrims and a slow pan and zoom of the whole picture are allowed (at most 7 % zoom). The depth-map parallax was removed in December 2026 because it warped faces and edges. Nothing is painted in, removed or generated.
 5. A drawing is labelled as an artistic reconstruction.
 6. No restricted rites, and no private ceremony without permission.
 

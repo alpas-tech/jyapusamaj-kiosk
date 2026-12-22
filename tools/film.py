@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]; PUB = ROOT / "public"
 args = [a for a in sys.argv[1:] if not a.startswith("--")]; DRAFT = "--draft" in sys.argv
 LANG, ONLY = args[0], set(args[1:])
-RENDER_VERSION = 5  # bump when the renderer's output changes
+RENDER_VERSION = 6  # bump when the renderer's output changes
 W, H = (960, 540) if DRAFT else (1920, 1080); FPS = 30; XF = 1.0; TAIL = 1.2
 OUT = PUB / "media/films" / LANG; OUT.mkdir(parents=True, exist_ok=True)
 K = json.loads((PUB / "data/knowledge.json").read_text())
@@ -36,13 +36,13 @@ def cover(img, w, h, zoom):
     return r[y:y + h, x:x + w]
 
 class Shot:
-    """One scene's moving picture. Parallax when a depth map exists, else a slow push-in."""
+    """One scene's moving picture: a slow push-in and drift of the whole, unaltered picture."""
     def __init__(self, photo, image, seed, dur):
         self.dur, self.seed = dur, seed
         if photo:
             src = cv2.imread(str(PUB / photo["master"]), cv2.IMREAD_COLOR)
             self.img = cover(src, int(W * 1.12), int(H * 1.12), 1.0).astype(np.float32)
-            d = cv2.imread(str(PUB / photo["depth"]), cv2.IMREAD_GRAYSCALE) if photo.get("depth") else None
+            d = None  # depth-map parallax removed (it warped faces and edges); the whole picture zooms and pans as one
             self.depth = (cover(d, int(W * 1.12), int(H * 1.12), 1.0).astype(np.float32) / 255 - 0.5) if d is not None else None
             self.kind = photo.get('kind') or 'photograph'
             cap = photo['caption'] if len(photo['caption']) <= 110 else photo['caption'][:108].rsplit(' ', 1)[0].rstrip(',;:') + '…'
