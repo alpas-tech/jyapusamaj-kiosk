@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-4",
+ "hash": "b83d1401b94b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7776,
+ "text": "艾拉酒和米酒从一个带壶嘴、名叫安蒂的容器中，倒进小陶碗里，给宴席上的成年人。",
+ "seconds": 8.1,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

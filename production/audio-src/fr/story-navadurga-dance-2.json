@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-2",
+ "hash": "33b9d7c31a27",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7288,
+ "text": "Avant la danse, les interprètes prient dans la maison de la divinité et revêtent les masques, les costumes et les bijoux des déesses et de leurs compagnons.",
+ "seconds": 9.125,
+ "charsPerSec": 17.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

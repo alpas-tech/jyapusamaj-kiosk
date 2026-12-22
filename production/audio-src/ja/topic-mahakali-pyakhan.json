@@ -1,0 +1,20 @@
+{
+ "id": "topic-mahakali-pyakhan",
+ "hash": "6d30d37cff6d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7890,
+ "text": "マハカリ・ピャカン。 マハカリ・ピャカンは、バクタプルの仮面舞踊で、女神マハカリ、マハラクシュミ、クマリが悪魔シュンバとニシュンバと戦います。カトマンズではインドラ・ジャトラの間に、バクタプルではガイ・ジャトラの間に演じられます。",
+ "seconds": 19.765,
+ "charsPerSec": 5.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

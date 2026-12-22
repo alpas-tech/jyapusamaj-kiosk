@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "cd8917cece29",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7019,
+ "text": "Quando un neonato newar ha circa cinque o sei mesi, la famiglia chiede a un sacerdote o a un astrologo di scegliere un giorno fortunato per la prima pappa di riso, chiamata Macha Janko.",
+ "seconds": 11.375,
+ "charsPerSec": 16.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

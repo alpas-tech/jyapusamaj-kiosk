@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-1",
+ "hash": "7218713305a8",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7669,
+ "text": "Gli ospiti siedono a gambe incrociate in una lunga fila su stuoie di paglia. La fila segue l'anzianità, così il più anziano siede per primo ed è servito per primo.",
+ "seconds": 10.57,
+ "charsPerSec": 15.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

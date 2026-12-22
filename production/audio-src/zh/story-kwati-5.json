@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-5",
+ "hash": "be661277f2f1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7664,
+ "text": "在衮胡月圆节，即衮拉的月圆之日，家人一起吃夸蒂，有些人会先拿出一点供给雨季田里的青蛙。",
+ "seconds": 9.175,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

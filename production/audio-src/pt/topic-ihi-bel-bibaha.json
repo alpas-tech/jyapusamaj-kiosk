@@ -1,0 +1,20 @@
+{
+ "id": "topic-ihi-bel-bibaha",
+ "hash": "953766012c84",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7737,
+ "text": "Ihi (Bel Bibaha). O Ihi é uma cerimônia Newar na qual meninas, em geral de cinco a nove anos, são simbolicamente casadas com um noivo divino, representado por um fruto bel (maçã-de-madeira). Torna a menina um membro pleno de sua família e de sua casta.",
+ "seconds": 15.89,
+ "charsPerSec": 15.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

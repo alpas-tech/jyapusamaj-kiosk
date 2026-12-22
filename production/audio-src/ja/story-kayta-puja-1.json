@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-1",
+ "hash": "456714e5d306",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7633,
+ "text": "ネワールの男の子が4歳から13歳のあいだになると、家族はカイタ・プジャを行い、少年は家系の正式な一員となります。",
+ "seconds": 13.1,
+ "charsPerSec": 4.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

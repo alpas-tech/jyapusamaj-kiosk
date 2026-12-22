@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-heritage-preservation",
+ "hash": "08ff51a1de12",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7085,
+ "text": "La tutela del patrimonio edificato di Patan. Dai primi anni 1990, conservatori, artigiani newar e donatori hanno restaurato i templi e i cortili del palazzo della Piazza Durbar di Patan. Dopo che il terremoto del 2015 distrusse diversi monumenti, una campagna sostenuta dalla comunità ha restaurato entro il 2022 più del 90% del patrimonio edificato del Durbar di Patan.",
+ "seconds": 28.365,
+ "charsPerSec": 13.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

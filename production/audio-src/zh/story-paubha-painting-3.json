@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-3",
+ "hash": "ced5861d6e32",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7876,
+ "text": "颜料由石头和植物研磨而成，最亮的细节用金色。画师遵循严格的比例规则。",
+ "seconds": 9.47,
+ "charsPerSec": 3.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

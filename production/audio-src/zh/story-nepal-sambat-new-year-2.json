@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-2",
+ "hash": "da96d5d2bd8a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7628,
+ "text": "尼泊尔桑巴特纪元始于公元879年。它成为谷地各王国的历法，一直到普里特维·纳拉扬·沙阿的时代仍在官方使用。",
+ "seconds": 11.87,
+ "charsPerSec": 4.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

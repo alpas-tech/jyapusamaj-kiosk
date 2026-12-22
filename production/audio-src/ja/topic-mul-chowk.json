@@ -1,0 +1,20 @@
+{
+ "id": "topic-mul-chowk",
+ "hash": "08bb013f48d2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7095,
+ "text": "ムル・チョーク。 パタン王宮で最大かつ最も神聖な中庭で、1666年にシュリニヴァサ・マッラ王が築きました。マッラ王家の個人的な女神ヤンタジュの小さな金色の祠と、河の女神ガンガーとヤムナーが両脇を固める、金張りの銅の黄金の門があります。",
+ "seconds": 24.44,
+ "charsPerSec": 4.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

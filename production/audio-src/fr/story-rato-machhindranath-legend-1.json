@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-1",
+ "hash": "4edcac83921f",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7102,
+ "text": "Il y a longtemps, la vallée de Katmandou devint sèche. Les rivières diminuèrent et les champs se fendirent. La sécheresse dura des années, et les gens ne savaient pas pourquoi.",
+ "seconds": 11.34,
+ "charsPerSec": 15.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

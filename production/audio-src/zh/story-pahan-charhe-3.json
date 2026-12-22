@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-3",
+ "hash": "1d4dc47f3494",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7408,
+ "text": "第二天深夜，母神们的轿子聚集在通迪凯尔，她们的追随者互相交换燃烧的火把。",
+ "seconds": 7.675,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

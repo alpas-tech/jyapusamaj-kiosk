@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-4",
+ "hash": "c4ee092352ed",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7708,
+ "text": "Dal 1756 i carri della Kumari, di Ganesh e di Bhairav percorrono la città vecchia in tre giorni. Danzatori mascherati Lakhey e Pulu Kisi vagano per le strade.",
+ "seconds": 12.395,
+ "charsPerSec": 12.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

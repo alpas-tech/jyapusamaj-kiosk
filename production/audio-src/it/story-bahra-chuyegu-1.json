@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-1",
+ "hash": "d3f7fcd30fd7",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7728,
+ "text": "Prima di raggiungere la pubertà una bambina newar attraversa il Bahra. Per circa dodici giorni resta in una stanza in ombra che la gente chiama la grotta.",
+ "seconds": 10.02,
+ "charsPerSec": 15.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

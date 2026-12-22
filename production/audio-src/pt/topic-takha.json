@@ -1,0 +1,20 @@
+{
+ "id": "topic-takha",
+ "hash": "2b513fd15b5e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7946,
+ "text": "Takha e sanyakhuna (caldos de carne em gelatina). O takha é um prato Newar de inverno, de carne, pele e cartilagem de búfalo fervidas por muitas horas e deixadas durante a noite para firmar em gelatina. Sua irmã picante, o sanyakhuna, acrescenta peixe seco frito. Os guthis ainda o preparam em enormes quantidades para os festivais.",
+ "seconds": 21.81,
+ "charsPerSec": 15.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

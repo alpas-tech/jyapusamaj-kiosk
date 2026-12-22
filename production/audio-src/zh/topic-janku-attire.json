@@ -1,0 +1,20 @@
+{
+ "id": "topic-janku-attire",
+ "hash": "56b36a752be4",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7043,
+ "text": "詹库礼服（喂饭礼与高寿礼的服饰）。 詹库既指婴儿的初次喂饭礼，也指从77岁7个月又7天起举行的高寿礼。婴儿会得到新衣服和金线织物或锦缎的帽子；长者受到敬重，寡妇则重新获准穿红色衣服、戴金饰。",
+ "seconds": 21.715,
+ "charsPerSec": 4.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-2",
+ "hash": "b392317f0af4",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7824,
+ "text": "I suoi guru dissero che il sogno era un avvertimento. Per proteggere la città dalle otto grandi paure, come il fuoco, le inondazioni, i serpenti e i ladri, la danza delle dee doveva essere eseguita davanti al popolo.",
+ "seconds": 15.37,
+ "charsPerSec": 14.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

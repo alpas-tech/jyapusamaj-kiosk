@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "538fb92b0033",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7793,
+ "text": "年長者が、ご飯のプディングを最初のひと口として差し出します。それから親戚が順番に赤ちゃんに食べさせ、真鍮の皿にのった多くの食べ物を、少しずつ味わわせます。",
+ "seconds": 17.345,
+ "charsPerSec": 4.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

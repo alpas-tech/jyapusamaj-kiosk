@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-1",
+ "hash": "b7e3f31e86c7",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7765,
+ "text": "Em Patan e em outras cidades Newar, as famílias shakya e vajracharya pertencem a mosteiros budistas chamados baha. Seus filhos entram por meio de um rito chamado bare chuyegu.",
+ "seconds": 11.195,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

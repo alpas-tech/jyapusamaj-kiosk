@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-3",
+ "hash": "2359fd98c1dd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7731,
+ "text": "市民が兵士、警察官、専門家とともに働いて瓦礫を取り除き、彫刻や鋳造の品を何百点も救い出しました。元の部材を再び使えるようにするためです。",
+ "seconds": 16.17,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

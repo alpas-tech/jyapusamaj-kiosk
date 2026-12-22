@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-4",
+ "hash": "f5a053d4b0d6",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7722,
+ "text": "I terremoti del 1934 e del 2015 fecero crollare tetti e interi templi. Artigiani locali e gruppi per la conservazione li hanno ricostruiti con mattoni, legno e pietra tradizionali.",
+ "seconds": 16.045,
+ "charsPerSec": 11.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

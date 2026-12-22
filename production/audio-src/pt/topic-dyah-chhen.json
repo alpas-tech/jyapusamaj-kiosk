@@ -1,0 +1,20 @@
+{
+ "id": "topic-dyah-chhen",
+ "hash": "507fe44439b4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7328,
+ "text": "Dyah Chhen (casa do deus). Um dyah chhen, ou casa do deus, é um edifício que abriga uma divindade, muitas vezes com a aparência de uma casa Newar comum. Muitos estão ligados a divindades tântricas, e seus santuários interiores e ritos são abertos apenas aos iniciados.",
+ "seconds": 17.615,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

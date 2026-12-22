@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-1",
+ "hash": "a9090157d6ef",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7176,
+ "text": "Dans l’après-midi du 25 avril 2015, un puissant séisme a secoué le Népal. En quelque quarante-cinq secondes, des temples vieux de plusieurs siècles de la place Durbar de Patan se sont effondrés.",
+ "seconds": 13.47,
+ "charsPerSec": 14.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhe-legend",
+ "hash": "7b4092b93adf",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7769,
+ "text": "守护恶魔拉凯。 拉凯是纽瓦尔民间传说中长着獠牙、披头散发的恶魔。传说他们原本住在森林里，后来成了城镇的守护者。最有名的故事讲一个拉凯爱上了城里的姑娘，条件是他要守护城里的孩子，才得以免于被杀。",
+ "seconds": 22.835,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-2",
+ "hash": "9173210ed950",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7375,
+ "text": "L’ère du Nepal Sambat a commencé en 879 de notre ère. Elle devint le calendrier des royaumes de la vallée et resta en usage officiel jusqu’à l’époque de Prithvi Narayan Shah.",
+ "seconds": 12.995,
+ "charsPerSec": 13.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

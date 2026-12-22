@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-5",
+ "hash": "3c04d6bb7a8a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7461,
+ "text": "Le soir, l’ancien bénit toute la famille et reçoit des cadeaux. D’autres Janku peuvent suivre à des âges plus avancés.",
+ "seconds": 7.745,
+ "charsPerSec": 15.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "accff84d60ff",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7202,
+ "text": "マンダラは、白い粉で描かれた8枚の花びらを持つ蓮で、中心に油の円があり、米と豆の輪が囲みます。死の使者のために、さらに2つのマンダラが描かれます。",
+ "seconds": 16.895,
+ "charsPerSec": 4.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

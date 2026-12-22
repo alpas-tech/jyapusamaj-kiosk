@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-3",
+ "hash": "59a0c48594e6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7366,
+ "text": "1619年，悉地纳罗辛哈马拉宣布帕坦独立。他建造了石砌的克里希纳神庙，用尼泊尔巴萨语写剧本，后来舍弃王位，走上修行之路。",
+ "seconds": 13.445,
+ "charsPerSec": 4.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

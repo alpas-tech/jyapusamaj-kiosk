@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-1",
+ "hash": "b171dc701e6f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7321,
+ "text": "祭りの物語によると、神インドラは捕らえられ、カトマンズ盆地に閉じ込められました。",
+ "seconds": 8.0,
+ "charsPerSec": 5.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

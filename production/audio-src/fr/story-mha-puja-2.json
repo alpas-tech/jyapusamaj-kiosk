@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "a13d8a3959ae",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7855,
+ "text": "Chaque mandala est un lotus à huit pétales tracé à la poudre blanche, avec un cercle d’huile au centre et des anneaux de riz et de lentilles. Deux mandalas supplémentaires sont tracés pour les messagers de la mort.",
+ "seconds": 13.37,
+ "charsPerSec": 16.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

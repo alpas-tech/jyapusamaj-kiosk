@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-1",
+ "hash": "fff0cf406780",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7979,
+ "text": "A lenda diz que a deusa Taleju visitava um rei Malla toda noite para jogar um jogo de dados chamado tripasa. Sua única condição era que ele não contasse a ninguém.",
+ "seconds": 10.695,
+ "charsPerSec": 15.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

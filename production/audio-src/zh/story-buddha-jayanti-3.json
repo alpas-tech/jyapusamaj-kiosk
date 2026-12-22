@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-3",
+ "hash": "5a37ca5b9e68",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7512,
+ "text": "在加德满都谷地，人们前往斯瓦扬布和博达哈，那里点满酥油灯，光芒闪耀；纽瓦尔佛教徒把这一天称为斯万亚月圆节来庆祝。",
+ "seconds": 11.325,
+ "charsPerSec": 4.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-2",
+ "hash": "b8b1d90ace41",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7872,
+ "text": "カトマンズ盆地に戻ると、彼らは説法をし、托鉢をし、ネパール・バサで本を書きました。ラナの支配者はこれを脅威と見なしました。",
+ "seconds": 13.82,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

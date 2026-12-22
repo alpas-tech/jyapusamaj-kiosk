@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-4",
+ "hash": "17ad86f2b641",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7453,
+ "text": "十八世纪，名叫普拉丹的强大贵族家族把持王位，常常更换国王，使王国变得衰弱。",
+ "seconds": 8.4,
+ "charsPerSec": 4.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

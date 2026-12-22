@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-2",
+ "hash": "9601c4f57524",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7720,
+ "text": "Todos os dias, ele adorava Nasadyah, o deus da dança. Não podia comer cebola nem frango, dormir fora de casa nem sair do vale.",
+ "seconds": 8.72,
+ "charsPerSec": 14.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

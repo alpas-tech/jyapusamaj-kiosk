@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-3",
+ "hash": "744dc5ee7e52",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7916,
+ "text": "Chaque printemps, les charpentiers barahi rassemblent le bois et construisent à Pulchowk un char haut d’environ soixante pieds, avec des assemblages de bois au lieu de clous. Les spécialistes des cordes yawal le lient avec du rotin, et la divinité est installée à l’intérieur.",
+ "seconds": 16.995,
+ "charsPerSec": 16.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-ihi-attire",
+ "hash": "132586960e84",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7995,
+ "text": "イヒとバフラの装い（少女の通過儀礼の衣装）。 幼い少女の象徴的な結婚であるイヒと、その後のバフラの儀礼では、ネワの少女は花嫁のように赤と金の衣装をまとい、金の装身具を着けます。ジャプの間では、イヒの少女は子ども時代の衣装の終わりを示すイヒ・パルシを受け取ります。",
+ "seconds": 26.165,
+ "charsPerSec": 5.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

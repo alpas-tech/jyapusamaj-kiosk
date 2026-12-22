@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-3",
+ "hash": "226137cf8c40",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7581,
+ "text": "2004年、地元の住民プルナ・スタピットが最高裁判所に訴えました。審理は何度も延期されましたが、2019年に裁判所は、その土地は池のものだと判決しました。",
+ "seconds": 17.12,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

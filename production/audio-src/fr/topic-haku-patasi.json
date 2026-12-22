@@ -1,0 +1,20 @@
+{
+ "id": "topic-haku-patasi",
+ "hash": "5e2888d33293",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7295,
+ "text": "Haku patasi (sari noir à bordure rouge). Le haku patasi, littéralement « sari noir », est un sari de coton noir à large bordure rouge. C’est le vêtement le plus connu des femmes newa, et il est surtout associé aux paysannes jyapu de Lalitpur et de la vallée de Katmandou.",
+ "seconds": 18.265,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

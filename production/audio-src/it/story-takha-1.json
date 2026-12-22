@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-1",
+ "hash": "e78fd8ec40ca",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7496,
+ "text": "Per il Thecho Jatra un guthi newar accende il fuoco al mattino presto sotto una pentola di circa 300 litri d'acqua.",
+ "seconds": 7.35,
+ "charsPerSec": 15.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

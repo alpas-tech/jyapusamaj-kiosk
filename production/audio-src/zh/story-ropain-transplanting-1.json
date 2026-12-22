@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "7df3f09768d3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7869,
+ "text": "雨季来到谷地时，苗床里的稻秧已经长好。现在必须尽快把它们移到灌满水的田里。",
+ "seconds": 9.445,
+ "charsPerSec": 3.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

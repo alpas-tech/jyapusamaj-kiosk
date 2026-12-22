@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-4",
+ "hash": "32468a01068f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7720,
+ "text": "アイラと米のビールは、アンティと呼ばれる注ぎ口付きの器から、宴の大人たちのために小さな素焼きの碗に注がれます。",
+ "seconds": 11.7,
+ "charsPerSec": 4.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

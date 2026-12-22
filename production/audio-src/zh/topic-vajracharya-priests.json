@@ -1,0 +1,20 @@
+{
+ "id": "topic-vajracharya-priests",
+ "hash": "6a629658746a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7482,
+ "text": "瓦杰拉查里亚祭司（古巴久）。 瓦杰拉查里亚是纽瓦尔人世袭的已婚佛教祭司。作为家族祭司（古巴久），他们为佛教徒和许多贾普家庭主持人生礼仪、房屋和店铺的仪式以及神庙礼拜。",
+ "seconds": 18.315,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

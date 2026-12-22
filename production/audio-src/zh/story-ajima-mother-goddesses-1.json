@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-1",
+ "hash": "ce960be5fb03",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7644,
+ "text": "故事说，很久以前有个女罗刹名叫哈拉蒂，自己有几百个孩子。可她偷走并伤害别人的孩子。",
+ "seconds": 10.295,
+ "charsPerSec": 3.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-4",
+ "hash": "9554c2fa0770",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7200,
+ "text": "1週間後のホーリー・プンヒに、人々は色をかけ合って遊びます。その夜、チルは降ろされて燃やされ、善が残酷さに勝つことを表します。",
+ "seconds": 14.745,
+ "charsPerSec": 4.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-2",
+ "hash": "fb5f229f560b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7556,
+ "text": "1854年，一部新法典把所有纽瓦尔人归入同一个种姓类别。一些纽瓦尔家庭作为官员为统治者效力，但直到1951年，纽瓦尔人都不得加入军队。",
+ "seconds": 14.895,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-1",
+ "hash": "53cbb5fb4929",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7372,
+ "text": "2006年から、保存の専門家たちは10年をかけて、パタン王宮のスンダリ・チョークを修復し、伝統的な姿を保ちながら壁を補強しました。",
+ "seconds": 13.95,
+ "charsPerSec": 4.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

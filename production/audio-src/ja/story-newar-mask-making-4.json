@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-4",
+ "hash": "ae6a183c906f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7540,
+ "text": "仮面が完成すると、聖別されます。ネワールの人々は神と仮面に同じ言葉を使い、踊り手がそれをつけると、神が人々の中で踊ると信じられています。",
+ "seconds": 15.595,
+ "charsPerSec": 4.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-5",
+ "hash": "05549fdbadf5",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7980,
+ "text": "À la fin, il rend ses robes, son bol et son bâton. Il est désormais membre à part entière de son monastère pour la vie.",
+ "seconds": 8.17,
+ "charsPerSec": 14.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

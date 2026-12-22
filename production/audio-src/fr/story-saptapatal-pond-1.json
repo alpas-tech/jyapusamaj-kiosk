@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-1",
+ "hash": "8a1276bc8caf",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7434,
+ "text": "À côté d’une stupa blanche d’Ashoka à Lagankhel se trouvait un grand bassin, dit remonter à l’époque licchavi. Un canal royal lui apportait l’eau des collines du sud.",
+ "seconds": 11.02,
+ "charsPerSec": 15.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-takha",
+ "hash": "412bd7454fd3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7662,
+ "text": "塔卡与萨尼亚库纳（肉冻汤）。 塔卡是纽瓦尔的冬季菜肴：把水牛肉、皮和软骨熬煮许多小时，放置过夜凝结成冻。它的辣味姊妹菜萨尼亚库纳还加入炸小干鱼。古提至今仍为节日大锅烹制。",
+ "seconds": 20.885,
+ "charsPerSec": 4.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

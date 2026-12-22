@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-1",
+ "hash": "e02152d072cd",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7269,
+ "text": "传说女神塔莱珠每天夜里来到一位马拉国王身边，玩一种叫特里帕萨的骰子游戏。她唯一的条件是国王不能告诉任何人。",
+ "seconds": 12.77,
+ "charsPerSec": 4.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

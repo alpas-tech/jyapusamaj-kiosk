@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "d8a64db3ac6c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7848,
+ "text": "Quelques jours plus tard, sa famille lui rend visite pour voir son visage et apporter des cadeaux, et le couple se rend ensemble dans un temple de déesse.",
+ "seconds": 9.375,
+ "charsPerSec": 16.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

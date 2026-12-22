@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-2",
+ "hash": "4f779f085f27",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7921,
+ "text": "クリシュナの熱心な信者だった彼は、1630年代に、パタン・ダルバール広場にシカラ様式の石造寺院を建てました。今日、クリシュナ寺院として知られています。",
+ "seconds": 15.42,
+ "charsPerSec": 4.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

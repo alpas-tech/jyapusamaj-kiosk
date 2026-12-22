@@ -1,0 +1,20 @@
+{
+ "id": "topic-krishna-mandir",
+ "hash": "80efa6a201f7",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7037,
+ "text": "帕坦克里希纳神庙。 帕坦杜巴广场上的一座三层石砌希卡拉式神庙，由悉地纳罗辛哈马拉国王所建，1637年竣工。顶上有21座金色塔尖，上层的石质饰带刻着《摩诃婆罗多》和《罗摩衍那》的场景。",
+ "seconds": 20.815,
+ "charsPerSec": 4.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-keshav-narayan-chowk-patan-museum",
+ "hash": "b58314f6ecde",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7357,
+ "text": "ケシャヴ・ナラヤン・チョークとパタン博物館。 パタン王宮の最も北にある中庭で、1734年に現在の姿になり、中央のヴィシュヌ寺院にちなんで名付けられました。オーストリアとネパールによる修復を経て、1997年にパタン博物館として開館し、鋳造の青銅像と金張りの銅の打ち出し細工で知られます。",
+ "seconds": 28.94,
+ "charsPerSec": 4.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

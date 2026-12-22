@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-4",
+ "hash": "04bfadbfa2cd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7009,
+ "text": "スリランカからの親善使節団が彼らのために声を上げたのち、僧たちは1946年に戻りました。1951年にラナの支配が終わると、自由に教えられるようになり、カトマンズとパタンに僧院が増えました。",
+ "seconds": 22.995,
+ "charsPerSec": 4.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

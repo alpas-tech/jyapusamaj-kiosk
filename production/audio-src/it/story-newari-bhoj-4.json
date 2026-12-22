@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-4",
+ "hash": "c5cb9899a4e8",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7376,
+ "text": "L'aila e la birra di riso vengono versate da un recipiente con il becco chiamato anti in piccole ciotole di terracotta per gli adulti del banchetto.",
+ "seconds": 9.3,
+ "charsPerSec": 15.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

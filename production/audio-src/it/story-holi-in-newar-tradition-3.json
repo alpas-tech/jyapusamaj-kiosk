@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-3",
+ "hash": "849da7da1ef6",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7948,
+ "text": "L'ottavo giorno della metà luminosa di Falgun il Chir viene innalzato a Basantapur, e stoffa colorata viene appesa al tempio di Krishna a Patan.",
+ "seconds": 9.175,
+ "charsPerSec": 15.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

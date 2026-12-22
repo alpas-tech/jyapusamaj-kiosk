@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-4",
+ "hash": "9da8044d860c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7745,
+ "text": "Depois do banquete, começa uma estação tranquila. Por cerca de sete semanas, até o Gathamuga, os instrumentos musicais ficam guardados.",
+ "seconds": 8.97,
+ "charsPerSec": 15.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

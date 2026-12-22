@@ -1,0 +1,20 @@
+{
+ "id": "topic-golden-temple-hiranya-varna-mahavihar",
+ "hash": "27918b42fac0",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7007,
+ "text": "金庙（希兰亚瓦尔纳大寺）。 帕坦北部的一处纽瓦尔佛教僧院庭院，以镀金的三层屋顶主殿著称。它的梵文名称意为“金色大寺”。十二岁以下的男孩每次轮流担任一个月的祭司，寺中还保存着一部数百年前用金粉书写的般若波罗蜜多手抄本。",
+ "seconds": 24.51,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

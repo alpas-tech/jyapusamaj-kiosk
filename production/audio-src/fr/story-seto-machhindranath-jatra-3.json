@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-3",
+ "hash": "7544700cb9af",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7354,
+ "text": "Pendant trois jours, des foules tirent le char à travers Asan, la place Durbar et jusqu’à Lagan, en offrant des lampes et des fleurs de marjolaine douce.",
+ "seconds": 8.975,
+ "charsPerSec": 17.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

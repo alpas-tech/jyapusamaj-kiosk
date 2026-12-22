@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-4",
+ "hash": "cb2d33c4d09a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7667,
+ "text": "ネパール暦は1769年まで公式の暦でした。ネワールの人々はそれを守り続け、1999年にシャンカダルは国民的英雄と宣言されました。今日、ふたたび政府の文書に載っています。",
+ "seconds": 21.715,
+ "charsPerSec": 3.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

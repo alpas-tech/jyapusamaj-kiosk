@@ -1,0 +1,20 @@
+{
+ "id": "topic-kartik-nach",
+ "hash": "0f836a70048a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7914,
+ "text": "卡尔蒂克舞。 卡尔蒂克舞是纽瓦尔的舞剧，每年卡尔蒂克月（10至11月）在帕坦杜巴广场的卡尔蒂克高台上演出。它由悉地纳罗辛哈马拉国王于1641年创立，结尾是毗湿奴的那罗辛哈化身杀死恶魔希兰亚卡西普。",
+ "seconds": 21.29,
+ "charsPerSec": 4.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

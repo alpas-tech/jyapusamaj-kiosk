@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-1",
+ "hash": "6270b0a72132",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7457,
+ "text": "当尼泊尔大部分地区庆祝德赛节时，拉利特布尔的纽瓦尔村庄霍卡纳却过自己的节日，名叫西卡利游行节。",
+ "seconds": 9.875,
+ "charsPerSec": 4.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

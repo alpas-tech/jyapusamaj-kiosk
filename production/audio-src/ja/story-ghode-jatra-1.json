@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-1",
+ "hash": "cad5eb09583d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7025,
+ "text": "伝説によると、グルマパという悪魔が、トゥンディケルの草原の木に住み、カトマンズの子どもたちを襲っていました。",
+ "seconds": 10.45,
+ "charsPerSec": 5.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

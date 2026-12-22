@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-2",
+ "hash": "8ee5f8703ce6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7706,
+ "text": "1482年亚克沙马拉国王去世后，加德满都谷地被分裂。帕坦成了一个独立的王国，与加德满都和巴德岗竞争。",
+ "seconds": 12.17,
+ "charsPerSec": 4.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

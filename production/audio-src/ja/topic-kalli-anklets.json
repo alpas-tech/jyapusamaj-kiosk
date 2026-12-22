@@ -1,0 +1,20 @@
+{
+ "id": "topic-kalli-anklets",
+ "hash": "bc24407ba60a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7980,
+ "text": "カリ（銀の足首飾り）。 カリは太い銀の足首飾りで、膝丈のハク・パタシの下で目を引きます。種類には、獅子の顔をしたシンハクワ・カリがあり、特別な一対であるトゥティバギは、新しい花嫁を夫の家族に迎え入れるものです。",
+ "seconds": 21.215,
+ "charsPerSec": 4.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

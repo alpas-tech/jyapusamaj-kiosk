@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-2",
+ "hash": "18269f0c1af1",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7652,
+ "text": "パタンでは、雨季の前の何週間か、そびえる山車がラトー・マチェンドラナートを乗せて通りを巡ります。人々は、雨の神に豊作を祈ります。",
+ "seconds": 13.395,
+ "charsPerSec": 4.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

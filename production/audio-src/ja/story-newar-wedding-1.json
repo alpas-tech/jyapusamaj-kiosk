@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-1",
+ "hash": "2518ef17b450",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7982,
+ "text": "伝統的なネワールの結婚は、ラミと呼ばれる仲人から始まり、二つの家の間で縁談を取り次ぎます。",
+ "seconds": 10.9,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

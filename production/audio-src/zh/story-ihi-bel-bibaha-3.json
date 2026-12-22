@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-3",
+ "hash": "7f3a2ef66018",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7490,
+ "text": "祭司用两天时间主持仪式。每位父亲把女儿抱在膝上，把她交给神，女孩象征性地走七步。",
+ "seconds": 10.195,
+ "charsPerSec": 3.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

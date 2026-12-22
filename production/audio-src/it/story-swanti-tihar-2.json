@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "7158ab720df2",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7507,
+ "text": "Il terzo giorno si onorano le mucche e di notte le famiglie collocano un nuovo dipinto di Lakshmi, disegnano un mandala di sabbia e offrono monete per la prosperità.",
+ "seconds": 9.825,
+ "charsPerSec": 16.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-2",
+ "hash": "dec9d1033249",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7877,
+ "text": "1854年、新しい法典が、すべてのネワールの人々を一つのカースト区分に入れました。ネワールの家のなかには役人として支配者に仕えた家もありましたが、1951年まで軍に入ることは許されませんでした。",
+ "seconds": 22.92,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-1",
+ "hash": "777cc8624d6f",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7473,
+ "text": "Nel Gunla, il mese buddhista più sacro per i Newar, il giorno dopo il Gai Jatra è speciale a Patan. È il giorno del Mataya, la processione delle luci.",
+ "seconds": 9.995,
+ "charsPerSec": 15.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

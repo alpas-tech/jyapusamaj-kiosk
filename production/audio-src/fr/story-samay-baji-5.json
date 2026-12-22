@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "b3aaacd413c8",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7656,
+ "text": "Après l’offrande, la nourriture est partagée avec les foules qui suivent les processions, et une assiette bien pleine est signe d’une communauté forte.",
+ "seconds": 8.75,
+ "charsPerSec": 17.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

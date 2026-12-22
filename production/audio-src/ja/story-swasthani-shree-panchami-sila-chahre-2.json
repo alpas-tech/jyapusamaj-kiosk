@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-2",
+ "hash": "79910f682364",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7172,
+ "text": "月の毎晩、信者は断食し、スワスタニの物語を読みます。シャンクでは、サリ川で沐浴し、市に集います。",
+ "seconds": 12.095,
+ "charsPerSec": 3.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

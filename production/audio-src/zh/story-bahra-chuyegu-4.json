@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-4",
+ "hash": "cf1f468afb94",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7057,
+ "text": "最后一天早晨，她在黎明前沐浴，打扮成新娘。她先看到水中映出的太阳，然后抬头望向太阳，家人一起庆祝。",
+ "seconds": 12.095,
+ "charsPerSec": 4.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "63a48c27b334",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7354,
+ "text": "Les récits newar disent que les démons Lakhe vivaient jadis dans les forêts autour des villes de la vallée, avec de féroces visages rouges, des crocs et de sauvages crinières.",
+ "seconds": 9.95,
+ "charsPerSec": 17.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

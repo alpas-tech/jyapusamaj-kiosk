@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-1",
+ "hash": "bda1bd8795d3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7158,
+ "text": "奇拉月黑半月的第十四天，家人敬拜卢库玛哈迪亚，那是供在坑中的一种湿婆形象，并与朋友和客人共享宴席。",
+ "seconds": 10.2,
+ "charsPerSec": 4.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-4",
+ "hash": "0f2d2f681278",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7055,
+ "text": "信者は米、お菓子、お金を施します。この祭りは1805年までは毎年行われ、今日、パタンでは5年に1度行われます。",
+ "seconds": 14.92,
+ "charsPerSec": 3.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

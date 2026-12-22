@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-6",
+ "hash": "08256cb35217",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7991,
+ "text": "另一则故事讲到，一位贾普农夫得到蛇王赠送的一件缀满宝石的背心。当背心的归属有争议时，它被交给了神，每年博托节时都要把它举起，让真正的主人来认领。",
+ "seconds": 15.97,
+ "charsPerSec": 4.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

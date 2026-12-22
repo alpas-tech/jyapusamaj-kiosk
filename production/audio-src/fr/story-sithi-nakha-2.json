@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-2",
+ "hash": "b9650ea44f60",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7693,
+ "text": "Ensemble, ils nettoient puits, bassins et vieilles fontaines de pierre, en enlevant la boue et les feuilles pour que les pluies à venir les remplissent d’une eau propre.",
+ "seconds": 8.825,
+ "charsPerSec": 19.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-4",
+ "hash": "81d550d68e15",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7865,
+ "text": "Com tambores, pratos e um portador de tocha, Pulukisi dança diante do carro da deusa viva Kumari e ajuda a abrir caminho.",
+ "seconds": 7.75,
+ "charsPerSec": 15.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

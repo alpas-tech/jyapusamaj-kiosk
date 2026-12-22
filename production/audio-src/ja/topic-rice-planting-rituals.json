@@ -1,0 +1,20 @@
+{
+ "id": "topic-rice-planting-rituals",
+ "hash": "dbf5c6eaa762",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7137,
+ "text": "田植えの儀礼とカエルへの餌やり。 ネワールの農家にとって、田植えは儀礼に包まれています。雨季の前に田んぼと水源に祈りを捧げ、娘婿を田植えの手伝いに招きます。植え付けの後、グンラの満月の日には田んぼへ出向き、カエルに米と豆を与えて、害虫を食べて雨を呼んでくれることに感謝します。",
+ "seconds": 27.71,
+ "charsPerSec": 4.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

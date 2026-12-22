@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-3",
+ "hash": "77c67b18b3e8",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7397,
+ "text": "第九天，人们礼敬养活自己的工具：秤、织机、机器和车辆。加德满都杜巴广场的塔莱珠神庙只在这一天向公众开放；至于帕坦的神庙，各种资料说法不一。",
+ "seconds": 15.07,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-4",
+ "hash": "d49b1bb36d85",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7923,
+ "text": "宴の後、静かな季節が始まります。ガタムガまでの約7週間、楽器はしまわれます。",
+ "seconds": 9.495,
+ "charsPerSec": 4.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

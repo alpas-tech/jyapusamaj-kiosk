@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-2",
+ "hash": "ecea9b5ce27d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7162,
+ "text": "Ogni giorno venerava Nasadyah, il dio della danza. Non poteva mangiare cipolle né pollo, dormire fuori casa o lasciare la valle.",
+ "seconds": 9.695,
+ "charsPerSec": 13.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

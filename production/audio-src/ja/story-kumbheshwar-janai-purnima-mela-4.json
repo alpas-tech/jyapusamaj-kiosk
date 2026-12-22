@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-4",
+ "hash": "949151aceb97",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7657,
+ "text": "一日じゅう、バラモンは聖なる糸を新しくし、ほかの人々は手首に糸を結び、信者は沐浴します。日没後、リンガは寺院に戻されます。",
+ "seconds": 15.32,
+ "charsPerSec": 3.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

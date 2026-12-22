@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-3",
+ "hash": "37d16df42b46",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7919,
+ "text": "後に、女神は夢の中で王のもとへ来ました。彼女は、自分が宿る幼い少女を探し、その少女を拝むようにと告げました。",
+ "seconds": 12.595,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

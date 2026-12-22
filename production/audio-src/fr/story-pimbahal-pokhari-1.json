@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-1",
+ "hash": "39526dbc62d0",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7152,
+ "text": "Il y a longtemps vivait à Patan Gaya Bajya, un brahmane dit doté de grands pouvoirs tantriques.",
+ "seconds": 6.15,
+ "charsPerSec": 15.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

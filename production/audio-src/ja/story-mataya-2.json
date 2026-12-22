@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-2",
+ "hash": "ad2a3b60dadd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7465,
+ "text": "ボランティアは、それより前の夜に路地を歩き、それぞれの祠に朱と米で印を付けてあります。夜明けに、角笛奏者と太鼓奏者が、歩く人々を先導して出発します。",
+ "seconds": 17.27,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

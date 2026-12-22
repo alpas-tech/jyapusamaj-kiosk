@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "383978a6ceb5",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7153,
+ "text": "Gli scultori riempirono le travi di scene dei due grandi poemi, il Mahabharata e il Ramayana. Di fronte al tempio, Garuda sta inginocchiato su una colonna.",
+ "seconds": 10.97,
+ "charsPerSec": 14.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

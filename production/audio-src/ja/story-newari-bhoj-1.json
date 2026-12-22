@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-1",
+ "hash": "f3582f10bb17",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7639,
+ "text": "客は、わらのむしろに長い列をなして、あぐらをかいて座ります。列は年功の順で、最年長が最初に座り、最初に給仕されます。",
+ "seconds": 14.57,
+ "charsPerSec": 3.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

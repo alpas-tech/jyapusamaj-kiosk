@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-3",
+ "hash": "1ad57ed4e2de",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7197,
+ "text": "2019年6月18日，在广泛的批评之后，政府宣布将从国民议会撤回这项法案。",
+ "seconds": 8.3,
+ "charsPerSec": 4.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

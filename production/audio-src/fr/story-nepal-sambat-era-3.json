@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-3",
+ "hash": "683e952ff180",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7878,
+ "text": "Une nouvelle ère fut instaurée pour marquer ce geste. Les historiens datent le début du Nepal Sambat du 20 octobre 879, mais on débat toujours pour savoir si Sankhadhar a réellement existé.",
+ "seconds": 14.145,
+ "charsPerSec": 13.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

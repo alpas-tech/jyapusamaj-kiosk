@@ -1,0 +1,20 @@
+{
+ "id": "topic-rice-cultivation",
+ "hash": "56cce76bf89d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7885,
+ "text": "L’année du riz dans la vallée de Katmandou. Pour les paysans newar, l’année du riz est liée aux fêtes : on nettoie les sources d’eau à Sithi Nakha, on honore Rato Machhindranath comme celui qui apporte la pluie, on repique les plants vers le 15 Asar, puis les champs inondés laissent plus tard la place aux légumes d’hiver.",
+ "seconds": 17.97,
+ "charsPerSec": 17.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

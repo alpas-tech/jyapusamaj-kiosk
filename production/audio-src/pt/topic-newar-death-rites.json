@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-death-rites",
+ "hash": "4cde79b7887f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7958,
+ "text": "Os ritos fúnebres Newar. Os ritos fúnebres Newar são organizados por associações funerárias hereditárias (sanah guthi e si guthi), cujos membros levam o corpo a um local de cremação às margens de um rio. Seguem-se os costumes de luto, e os mortos são lembrados no Gai Jatra e nos ritos anuais dos ancestrais.",
+ "seconds": 20.04,
+ "charsPerSec": 15.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

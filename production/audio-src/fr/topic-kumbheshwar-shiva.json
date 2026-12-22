@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumbheshwar-shiva",
+ "hash": "e29acbb744db",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7051,
+ "text": "Kumbheshwar Shiva et Janai Purnima. Kumbheshwar est la forme de Shiva vénérée dans le plus ancien temple de Patan. À Janai Purnima, des milliers de personnes se baignent dans son bassin, que l’on croit alimenté par le lac sacré de Gosainkunda, tandis qu’un linga d’or est placé dans l’eau et que des chamanes dansent.",
+ "seconds": 19.965,
+ "charsPerSec": 15.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-4",
+ "hash": "7beeedc5e579",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7581,
+ "text": "Depuis lors, à la fin de la fête du char, le gilet est brandi des quatre côtés du char. Le chef de l’État regarde, et le gilet attend que son véritable propriétaire se présente.",
+ "seconds": 11.82,
+ "charsPerSec": 14.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

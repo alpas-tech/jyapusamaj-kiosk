@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-3",
+ "hash": "bd93e5f3fa98",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7616,
+ "text": "胜利十日那天，戴面具的神灵在帕坦杜巴广场旧王宫的庭院穆尔乔克起舞，随后前往芒加尔集市。",
+ "seconds": 9.125,
+ "charsPerSec": 4.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

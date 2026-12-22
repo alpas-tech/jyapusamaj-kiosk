@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "c42b3e09fcdf",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7398,
+ "text": "Aujourd’hui, un garçon de moins de douze ans sert de prêtre principal pendant un mois. Deux fois par jour, il fait le tour du quartier en sonnant une cloche, et le reste du temps il garde le silence.",
+ "seconds": 12.445,
+ "charsPerSec": 15.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

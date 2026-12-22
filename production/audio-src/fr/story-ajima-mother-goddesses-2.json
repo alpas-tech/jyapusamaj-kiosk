@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-2",
+ "hash": "caebe92e3a6e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7416,
+ "text": "Le Bouddha cacha ses enfants. Affolée, Harati chercha partout, et finit par comprendre ce qu’avaient ressenti les autres mères.",
+ "seconds": 8.47,
+ "charsPerSec": 14.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

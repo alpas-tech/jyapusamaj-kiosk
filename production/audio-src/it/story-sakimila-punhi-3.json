@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-3",
+ "hash": "838698be3ccc",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7270,
+ "text": "La sera precedente gruppi dispongono davanti ai santuari mais tostato, soia, grano e piselli a formare immagini di divinità e di templi.",
+ "seconds": 9.125,
+ "charsPerSec": 14.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

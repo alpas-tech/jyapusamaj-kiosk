@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-1",
+ "hash": "ad85b941f4c8",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7647,
+ "text": "从2006年起，文物保护人员花了十年时间修复帕坦王宫的孙达里乔克，加固墙体，同时保留它传统的面貌。",
+ "seconds": 10.3,
+ "charsPerSec": 4.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

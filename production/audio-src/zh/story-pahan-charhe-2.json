@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-2",
+ "hash": "d28ca04d708e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7284,
+ "text": "在加德满都的尼亚塔，阿吉玛女神的面具舞者通宵表演。",
+ "seconds": 5.65,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

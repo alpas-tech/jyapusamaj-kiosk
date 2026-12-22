@@ -1,0 +1,20 @@
+{
+ "id": "topic-gwaramari",
+ "hash": "53a074865153",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7579,
+ "text": "Gwaramari. Le gwaramari (« pain rond ») est une petite boule de pâte gonflée et frite, croustillante dehors et moelleuse dedans. C’est un aliment du matin à Patan et à Katmandou, mangé chaud avec du thé au lait, et vite épuisé.",
+ "seconds": 15.215,
+ "charsPerSec": 14.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

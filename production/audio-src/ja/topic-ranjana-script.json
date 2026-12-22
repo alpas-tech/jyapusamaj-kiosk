@@ -1,0 +1,20 @@
+{
+ "id": "topic-ranjana-script",
+ "hash": "dde7f6f95f9b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7775,
+ "text": "ランジャナ文字。 ランジャナは、およそ西暦1100年から使われてきた装飾的なネパールの文字で、仏教の経典、真言、ネパール・バサとサンスクリット語の碑文に用いられます。チベットではランツァと呼ばれ、今はカトマンズ、ラリトプル、バクタプルの看板や便箋で復活しつつあります。",
+ "seconds": 25.215,
+ "charsPerSec": 5.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

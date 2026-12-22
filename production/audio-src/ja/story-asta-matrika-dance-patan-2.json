@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-2",
+ "hash": "34977d7df7b9",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7036,
+ "text": "導師たちは、その夢は警告だと言いました。火事、洪水、蛇、盗賊といった八つの大きな恐れから町を守るため、女神たちの踊りを人々のために演じなければならないというのです。",
+ "seconds": 18.12,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

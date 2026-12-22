@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-1",
+ "hash": "644fa2c2a902",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7445,
+ "text": "伝説では、蛇の王カルコタカ・ナーガの妻が病気になりました。ジャプの農夫が彼女を治しました。薬草を使ったという人もいれば、自分の肌から落とした垢だけを使ったという人もいます。",
+ "seconds": 18.69,
+ "charsPerSec": 4.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

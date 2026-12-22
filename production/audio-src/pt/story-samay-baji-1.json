@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-1",
+ "hash": "bc64f75a22d7",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7044,
+ "text": "Todo samay baji começa com o baji, o arroz batido. Os Newar tratam esse alimento simples como sagrado, e ele forma a base de toda a bandeja.",
+ "seconds": 9.57,
+ "charsPerSec": 14.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

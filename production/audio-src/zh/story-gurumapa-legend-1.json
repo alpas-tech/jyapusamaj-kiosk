@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-1",
+ "hash": "f490763dba56",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7375,
+ "text": "加德满都老城的伊图姆巴哈尔住着一个名叫凯什·钱德拉的赌徒。他输光了一切，连盘子也没了，姐姐只好把饭盛在地上给他吃。",
+ "seconds": 13.07,
+ "charsPerSec": 4.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

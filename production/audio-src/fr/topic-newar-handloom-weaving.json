@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-handloom-weaving",
+ "hash": "4ca1fe854af0",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7370,
+ "text": "Le tissage et la teinture newa sur métier à main. Le tissage fut longtemps une grande industrie domestique de la vallée de Katmandou. Beaucoup de maisons newa avaient des métiers à main, les familles jyapu tissaient leur propre patasi noir, et les teinturiers chhipa (Ranjitkar) coloraient les étoffes.",
+ "seconds": 18.99,
+ "charsPerSec": 15.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

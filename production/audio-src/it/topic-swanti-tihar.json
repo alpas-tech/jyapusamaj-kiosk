@@ -1,0 +1,20 @@
+{
+ "id": "topic-swanti-tihar",
+ "hash": "b6b7ebe1d12f",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7580,
+ "text": "Swanti (il Tihar newar). La festa newar delle luci, controparte del Tihar, che onora i corvi, i cani, le mucche, la dea Lakshmi, il sé (Mha Puja, che apre il Capodanno del Nepal Sambat) e i fratelli (Kija Puja).",
+ "seconds": 13.445,
+ "charsPerSec": 15.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

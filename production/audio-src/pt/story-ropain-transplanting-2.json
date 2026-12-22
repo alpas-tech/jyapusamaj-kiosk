@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-2",
+ "hash": "71ba38852af3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7442,
+ "text": "Os agricultores Jyapu chamam essa estação de sinajya, que as pessoas entendem como trabalho duro numa situação de tudo ou nada. Diz-se que, durante o sinajya, eles põem de lado até os festivais e o luto para terminar o plantio.",
+ "seconds": 14.32,
+ "charsPerSec": 15.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

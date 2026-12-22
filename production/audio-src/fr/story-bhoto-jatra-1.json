@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-1",
+ "hash": "147be58ad298",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7326,
+ "text": "Dans la légende, la femme de Karkotaka Naga, le roi des serpents, tomba malade. Un paysan jyapu la guérit. Certains disent qu’il utilisa des herbes médicinales, d’autres qu’il n’employa que la crasse frottée sur sa propre peau.",
+ "seconds": 15.515,
+ "charsPerSec": 14.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

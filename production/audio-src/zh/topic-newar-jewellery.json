@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-jewellery",
+ "hash": "cea6495a8ae5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7787,
+ "text": "纽瓦传统首饰。 纽瓦首饰种类繁多，有金、银和珊瑚制成的头饰、耳饰、颈饰、手饰和脚饰，许多与人生礼仪相关。纽瓦金匠曾以锤揲、金丝工艺和镶嵌宝石闻名整个喜马拉雅地区。",
+ "seconds": 19.015,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

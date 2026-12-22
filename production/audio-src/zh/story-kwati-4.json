@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "e68385580952",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7049,
+ "text": "许多人说夸蒂需要九种豆子。但纽瓦尔长辈告诉加德满都邮报，从来没有固定的规矩，有人数出的甚至超过十几种。",
+ "seconds": 12.095,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

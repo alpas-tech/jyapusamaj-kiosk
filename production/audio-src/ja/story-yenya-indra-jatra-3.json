@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-3",
+ "hash": "6a742bb77c44",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7788,
+ "text": "毎年、祭りは、カトマンズのハヌマン・ドカの前に、インドラの旗を掲げた高い柱が立てられて始まります。",
+ "seconds": 10.7,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

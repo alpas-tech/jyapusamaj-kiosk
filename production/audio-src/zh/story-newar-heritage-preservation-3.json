@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-3",
+ "hash": "8072c74ab29e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7829,
+ "text": "市民与士兵、警察和专家并肩清理瓦砾，抢救出数以百计的雕刻和铸造文物，让原有的构件可以重新使用。",
+ "seconds": 10.15,
+ "charsPerSec": 4.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

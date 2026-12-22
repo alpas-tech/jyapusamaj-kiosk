@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-2",
+ "hash": "b0a2c2e0a0ab",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7140,
+ "text": "Nel Seicento il re Siddhi Narasimha Malla e suo figlio Srinivasa Malla ricostruirono il palazzo e riempirono la piazza di templi. Nel 1637 fu completato il Krishna Mandir in pietra.",
+ "seconds": 15.095,
+ "charsPerSec": 11.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

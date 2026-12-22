@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-1",
+ "hash": "49aa1a2f51e5",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7307,
+ "text": "伝説では、インドラは母のためにパリジャートの花を摘もうと、農夫に変装して地上へ降りてきました。マルの人々は、彼を泥棒として捕らえて縛りました。",
+ "seconds": 15.745,
+ "charsPerSec": 4.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

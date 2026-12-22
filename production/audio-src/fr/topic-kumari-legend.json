@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumari-legend",
+ "hash": "51ed4511e996",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7559,
+ "text": "La légende de la Kumari, la déesse vivante. La légende la plus populaire de la Kumari raconte que la déesse Taleju jouait aux dés chaque nuit avec un roi malla jusqu’au jour où il la vit ; elle lui ordonna alors de l’adorer dans une jeune fille. Patan a sa propre Kumari, choisie dans les familles bajracharya.",
+ "seconds": 19.79,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

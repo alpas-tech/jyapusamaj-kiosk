@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-1",
+ "hash": "6f690b02f9dd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7501,
+ "text": "シュラーワン月の暗い半月の14日目に、近所の人々が、わらと葦で、ガタムガ、またはガンタカルナと呼ばれる悪魔を作り、交差点に立てます。",
+ "seconds": 14.575,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "4e9339ae90e0",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7183,
+ "text": "Quando il monsone raggiunge la valle, le giovani piantine di riso nei semenzai sono pronte. Ora devono essere spostate in fretta nei campi allagati.",
+ "seconds": 11.02,
+ "charsPerSec": 13.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

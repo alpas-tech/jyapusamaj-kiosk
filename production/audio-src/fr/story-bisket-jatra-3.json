@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-3",
+ "hash": "26a9070cc61d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7829,
+ "text": "Les habitants de la moitié haute et de la moitié basse de la ville tirent les cordes du char dans des directions opposées. Les gagnants l’emmènent de leur côté.",
+ "seconds": 9.87,
+ "charsPerSec": 16.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

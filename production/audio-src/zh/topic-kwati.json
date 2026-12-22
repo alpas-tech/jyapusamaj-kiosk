@@ -1,0 +1,20 @@
+{
+ "id": "topic-kwati",
+ "hash": "895a1f5332bf",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7255,
+ "text": "夸蒂（什锦发芽豆汤）。 夸蒂是用多种发芽豆煮成的浓汤，在衮胡月圆节食用，那是与圣线节重合的衮拉月圆之日。它是农人在插秧季节的暖身食物，常说要用九种豆子，不过长辈们对确切的数目有不同看法。",
+ "seconds": 21.24,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

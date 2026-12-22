@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-1",
+ "hash": "79025c9c0d55",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7909,
+ "text": "À Patan et dans d’autres villes newar, les familles shakya et vajracharya appartiennent à des monastères bouddhiques appelés baha. Leurs fils y entrent par un rite appelé bare chuyegu.",
+ "seconds": 10.97,
+ "charsPerSec": 16.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

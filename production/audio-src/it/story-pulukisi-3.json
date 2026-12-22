@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-3",
+ "hash": "3d351e55c65c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7027,
+ "text": "Durante l'Indra Jatra due danzatori del tole di Kilagal diventano l'elefante e si lanciano tra la folla, a volte facendo cadere le persone.",
+ "seconds": 10.025,
+ "charsPerSec": 13.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

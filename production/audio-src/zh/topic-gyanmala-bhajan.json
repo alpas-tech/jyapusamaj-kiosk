@@ -1,0 +1,20 @@
+{
+ "id": "topic-gyanmala-bhajan",
+ "hash": "a3d6f0c2a087",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7128,
+ "text": "吉扬马拉赞歌。 吉扬马拉赞歌是1937年在加德满都的斯瓦扬布创立的佛教赞歌演唱运动。尽管在拉纳政权下屡遭逮捕，成员们仍用尼泊尔巴萨语演唱佛教赞歌，如今它在尼泊尔各地和海外都设有分会。",
+ "seconds": 21.24,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

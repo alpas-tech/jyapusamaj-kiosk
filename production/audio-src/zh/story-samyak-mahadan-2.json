@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-2",
+ "hash": "c3a7585fbf6d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7955,
+ "text": "节日前两天，手持伞盖的长者走过帕坦、加德满都、基尔蒂布尔和巴德岗的僧院，在鼓声中宣读邀请。",
+ "seconds": 9.6,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

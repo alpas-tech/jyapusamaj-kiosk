@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-2",
+ "hash": "7a7bffd62238",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7031,
+ "text": "祭りの2日前、傘を持った長老たちが、パタン、カトマンズ、キルティプル、バクタプルの僧院を歩き、太鼓の音に合わせて招待状を読み上げます。",
+ "seconds": 14.625,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

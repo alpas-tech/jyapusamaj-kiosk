@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-1",
+ "hash": "c1878827c365",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7388,
+ "text": "伝説によると、あるマッラの王は、女神が現れて、悪魔たちとの戦いを人々に見せてほしい、そうすれば国に平和が戻る、と頼む夢を見ました。",
+ "seconds": 14.225,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

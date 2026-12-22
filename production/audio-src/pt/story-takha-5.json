@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-5",
+ "hash": "435cb518262e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7762,
+ "text": "Os caldos são despejados em tigelas e deixados durante a noite. Pela manhã, firmaram em gelatina, que é repartida entre os membros do guthi.",
+ "seconds": 8.895,
+ "charsPerSec": 15.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

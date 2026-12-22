@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-4",
+ "hash": "7cbb5033f34f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7953,
+ "text": "毎年のダサインに、ガタスターパナから11日間、仮面をつけた女神たちがムル・チョークとマンガル・バザールで踊ります。最終日には、全員がそろって踊ります。",
+ "seconds": 14.645,
+ "charsPerSec": 5.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

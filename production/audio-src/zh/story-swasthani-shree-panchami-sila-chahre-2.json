@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-2",
+ "hash": "cae5a747e117",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7585,
+ "text": "整个月里，每天傍晚，信徒斋戒并诵读斯瓦斯塔尼的故事。在桑库，人们在萨利河中沐浴，并聚集赶集。",
+ "seconds": 11.295,
+ "charsPerSec": 4.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

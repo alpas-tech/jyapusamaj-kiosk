@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "4964d47b135b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7181,
+ "text": "雨季が盆地に訪れるころ、苗床の若い稲の苗は植え替えの時を迎えます。今度は、水を張った田へすばやく移さなければなりません。",
+ "seconds": 12.995,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

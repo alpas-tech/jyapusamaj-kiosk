@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-2",
+ "hash": "2ec09e7a4923",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7561,
+ "text": "志愿者在前几个夜晚已经走遍巷子，用朱砂和米给每座神龛做好标记。黎明时分，号手和鼓手带领行者出发。",
+ "seconds": 12.22,
+ "charsPerSec": 3.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

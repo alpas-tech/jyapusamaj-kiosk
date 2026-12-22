@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "e5b43f9c528d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7209,
+ "text": "Molti dicono che il kwati richieda nove fagioli. Ma gli anziani newar hanno detto al Kathmandu Post che non c'è mai stata una regola fissa, e alcuni ne contano più di una dozzina.",
+ "seconds": 11.845,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

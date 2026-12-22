@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-2",
+ "hash": "0ea868971dbb",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7390,
+ "text": "为了感谢他，蛇王送给农夫一件缀满宝石的黑色背心。可是有一天，背心不见了。",
+ "seconds": 9.27,
+ "charsPerSec": 3.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

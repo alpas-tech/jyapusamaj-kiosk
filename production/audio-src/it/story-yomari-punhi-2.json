@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-2",
+ "hash": "f32704e9283a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7496,
+ "text": "Una leggenda locale dice che una coppia di Panchal, l'odierna Panauti, preparò per la prima volta lo yomari. Kubera, dio della ricchezza, venne travestito da mendicante, mangiò il loro yomari e li benedisse con la ricchezza.",
+ "seconds": 13.97,
+ "charsPerSec": 16.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

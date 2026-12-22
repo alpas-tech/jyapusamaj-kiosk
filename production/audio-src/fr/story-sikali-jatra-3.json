@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-3",
+ "hash": "2d31350be82f",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7017,
+ "text": "Des prêtres en robes blanches mènent la procession tandis que la déesse est portée à travers le village dans un char de bois et déposée devant le temple de Sikali.",
+ "seconds": 9.975,
+ "charsPerSec": 16.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

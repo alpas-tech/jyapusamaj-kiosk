@@ -1,0 +1,20 @@
+{
+ "id": "topic-stone-carving",
+ "hash": "f8aebae0f8cb",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7689,
+ "text": "纽瓦尔石雕。 加德满都谷地的石雕可追溯到李查维时期，那是尼泊尔艺术最早的辉煌时代。在帕坦，它造就了李查维时期的佛像、支提、摩羯形水口、图沙希提的72尊神像，以及全部用石头建成的克里希纳神庙。如今，石雕匠人仍在巷中工作，并修复古迹。",
+ "seconds": 26.31,
+ "charsPerSec": 4.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

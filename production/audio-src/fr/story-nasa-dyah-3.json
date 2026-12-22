@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "07ba9c940a65",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7737,
+ "text": "Quand de jeunes tambourinaires commencent à apprendre, leur maître apporte la bénédiction du dieu depuis son sanctuaire jusqu’à la maison d’apprentissage, et les élèves vénèrent chaque jour une petite soucoupe d’argile.",
+ "seconds": 12.75,
+ "charsPerSec": 17.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

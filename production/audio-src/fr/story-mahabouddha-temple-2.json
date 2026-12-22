@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-2",
+ "hash": "bbb0676490fe",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7585,
+ "text": "Il rentra chez lui avec une statue du Bouddha et lui construisit un petit sanctuaire à Patan.",
+ "seconds": 6.0,
+ "charsPerSec": 15.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

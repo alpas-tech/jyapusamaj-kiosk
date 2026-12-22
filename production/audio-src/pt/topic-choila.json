@@ -1,0 +1,20 @@
+{
+ "id": "topic-choila",
+ "hash": "3b3c24285d23",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7909,
+ "text": "Choila (Chhoyala). O choila é carne de búfalo temperada, comida com arroz batido. Sua forma mais conhecida, o haku chhoyala (\"carne assada preta\"), é chamuscada numa fogueira de palha de arroz e trigo e depois misturada com gengibre, alho, pimenta e óleo de mostarda. É indispensável nos festivais e banquetes Newar.",
+ "seconds": 20.635,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

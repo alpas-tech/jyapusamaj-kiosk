@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "ace92da5b8be",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7528,
+ "text": "他的儿子吉瓦拉贾把神龛改建成一座高塔，仿照菩提伽耶的大神庙，塔身贴满印有佛像的砖。",
+ "seconds": 8.875,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

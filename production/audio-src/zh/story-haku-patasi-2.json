@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "dbb93c6c9180",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7524,
+ "text": "在家里，卡法尔树的树皮与水一起放进名叫福西的铜锅里煮。水慢慢变成了深黑色。",
+ "seconds": 9.82,
+ "charsPerSec": 3.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

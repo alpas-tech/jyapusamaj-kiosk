@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-1",
+ "hash": "1004d127591e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7106,
+ "text": "Ao lado de uma estupa branca de Ashoka, em Lagankhel, ficava um grande lago, que se diz datar da era Licchavi. Um canal real levava até ele água das colinas ao sul.",
+ "seconds": 10.295,
+ "charsPerSec": 15.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

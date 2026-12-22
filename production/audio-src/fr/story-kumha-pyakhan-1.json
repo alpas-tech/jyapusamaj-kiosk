@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-1",
+ "hash": "871ca2a3032c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7125,
+ "text": "Un jeune garçon de la communauté tuladhar ou kansakar de Katmandou était choisi pour devenir Kumha, un dieu vivant, pendant environ cinq ans.",
+ "seconds": 9.0,
+ "charsPerSec": 15.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

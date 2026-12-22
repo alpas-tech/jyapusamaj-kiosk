@@ -1,0 +1,20 @@
+{
+ "id": "topic-paun-kwa",
+ "hash": "59aad7c07523",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7441,
+ "text": "Paun kwa (zuppa acida di prugna da maiale). Il paun kwa è una zuppa o salsa agrodolce ricavata dalla polpa del lapsi, la prugna da maiale nepalese. Si serve verso la fine di un banchetto newar per aiutare la digestione.",
+ "seconds": 15.09,
+ "charsPerSec": 14.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

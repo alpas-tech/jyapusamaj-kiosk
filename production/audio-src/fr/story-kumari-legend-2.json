@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-2",
+ "hash": "2da31bd0e046",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7703,
+ "text": "Une nuit, quelqu’un de la maison du roi le suivit et vit la déesse. En colère que le secret fût rompu, elle disparut.",
+ "seconds": 7.595,
+ "charsPerSec": 15.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

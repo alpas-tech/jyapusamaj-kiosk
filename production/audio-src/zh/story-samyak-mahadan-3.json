@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-3",
+ "hash": "718339e51a28",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7925,
+ "text": "燃灯佛像从帕坦各处被抬到纳格巴哈尔的庭院，在这里成排而坐，披着华丽的布料。",
+ "seconds": 8.15,
+ "charsPerSec": 4.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-3",
+ "hash": "7e31c8bcaf10",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7143,
+ "text": "La stoffa finita andava ai tintori Chhipa, oggi chiamati Ranjitkar. A Lalitpur gli agricoltori tingevano anche il filato di nero a casa con corteccia di kafal bollita.",
+ "seconds": 12.445,
+ "charsPerSec": 13.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

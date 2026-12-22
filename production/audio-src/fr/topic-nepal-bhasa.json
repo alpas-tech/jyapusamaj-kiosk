@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-bhasa",
+ "hash": "c950b7cfe71f",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7627,
+ "text": "Nepal bhasa (langue newar). Le nepal bhasa est la langue maternelle du peuple newar de la vallée de Katmandou. Langue sino-tibétaine attestée par écrit depuis 1114 de notre ère, elle fut la langue de cour des royaumes malla et est aujourd’hui langue officielle de la province de Bagmati et de la métropole de Lalitpur.",
+ "seconds": 21.29,
+ "charsPerSec": 14.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

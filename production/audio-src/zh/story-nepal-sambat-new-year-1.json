@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "411e1591fc7d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7500,
+ "text": "民间传说讲到商人桑卡达尔萨克瓦，据说他把沙子变成黄金，用来替谷地所有的人还清了债务。",
+ "seconds": 9.325,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

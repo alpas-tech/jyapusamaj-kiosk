@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-4",
+ "hash": "fcaa501c7e5f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7728,
+ "text": "Quando Machhindranath chegou, Gorakhnath se levantou para honrar seu mestre. As serpentes se soltaram, e a chuva voltou a cair sobre o vale.",
+ "seconds": 8.845,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-2",
+ "hash": "635fe5907c54",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7614,
+ "text": "他的舅舅们给他剃头，只留下一小撮头发，姨妈和姑姑们则把头发收起来。然后他穿上名叫卡伊塔的简单腰布。",
+ "seconds": 11.92,
+ "charsPerSec": 4.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

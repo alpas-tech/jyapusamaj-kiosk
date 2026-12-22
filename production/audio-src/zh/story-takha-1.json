@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-1",
+ "hash": "ce0190a6d947",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7404,
+ "text": "为了泰乔游行节，一个纽瓦尔古提一大早就点起火，在锅下烧着约300升的水。",
+ "seconds": 7.9,
+ "charsPerSec": 4.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

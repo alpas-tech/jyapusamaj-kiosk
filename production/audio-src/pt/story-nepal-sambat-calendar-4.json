@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-4",
+ "hash": "f9ed31c24849",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7676,
+ "text": "No primeiro dia da lua crescente durante o Swanti, os Newar celebram o Ano-Novo com o Mha Puja, um culto ao próprio corpo e à própria alma, rezando por vida longa.",
+ "seconds": 9.8,
+ "charsPerSec": 16.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

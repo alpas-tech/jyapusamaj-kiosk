@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-3",
+ "hash": "ec5f4d5b37b2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7366,
+ "text": "8月月圆的前一天傍晚，一座形如盘蛇的金色林伽在游行中被抬出，安放在水池里的基座上。",
+ "seconds": 8.825,
+ "charsPerSec": 4.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

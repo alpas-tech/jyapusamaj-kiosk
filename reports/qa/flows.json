@@ -1,118 +1,117 @@
 {
- "ran": "2026-12-21T09:35:25.220Z",
- "passed": 21,
+ "ran": "2026-12-22T07:05:58.450Z",
+ "passed": 22,
  "total": 22,
  "results": [
   {
    "test": "attract to welcome to home, Nepal Bhasa by default",
    "ok": true,
-   "ms": 2718
+   "ms": 3745
   },
   {
    "test": "the warning can be dismissed",
    "ok": true,
-   "ms": 5335
-  },
-  {
-   "test": "changing language keeps the topic",
-   "ok": true,
-   "ms": 957
+   "ms": 5265
   },
   {
    "test": "idle session warns, then resets everything",
    "ok": true,
-   "ms": 7131
+   "ms": 6853
+  },
+  {
+   "test": "changing language keeps the topic",
+   "ok": true,
+   "ms": 1823
   },
   {
    "test": "subtitles follow the narration clock",
    "ok": true,
-   "ms": 1883
-  },
-  {
-   "test": "a broken recording does not hold the session open",
-   "ok": true,
-   "ms": 6333
+   "ms": 2037
   },
   {
    "test": "changing language keeps the place in a story",
    "ok": true,
-   "ms": 2901
+   "ms": 3254
   },
   {
-   "test": "the page holds no PIN, no admin screen and no way to unlock",
+   "test": "a broken recording does not hold the session open",
    "ok": true,
-   "ms": 606
+   "ms": 6746
   },
   {
    "test": "no reset while a video plays",
    "ok": true,
-   "ms": 10147
+   "ms": 11277
+  },
+  {
+   "test": "the page holds no PIN, no admin screen and no way to unlock",
+   "ok": true,
+   "ms": 1496
   },
   {
    "test": "configuration from the native app is applied live",
    "ok": true,
-   "ms": 1297
+   "ms": 1589
   },
   {
    "test": "volume and mute reach the native app",
    "ok": true,
-   "ms": 1013
+   "ms": 1730
   },
   {
    "test": "native pause and resume hold the story",
    "ok": true,
-   "ms": 1600
-  },
-  {
-   "test": "quiz can be finished",
-   "ok": true,
-   "ms": 1232
-  },
-  {
-   "test": "puzzle can be solved",
-   "ok": true,
-   "ms": 1037
-  },
-  {
-   "test": "only one voice at a time",
-   "ok": true,
-   "ms": 2520
-  },
-  {
-   "test": "search finds a topic with the on-screen keyboard",
-   "ok": true,
-   "ms": 375
+   "ms": 1985
   },
   {
    "test": "no reset while narration plays; reset after it stops",
    "ok": true,
-   "ms": 13825
+   "ms": 14966
   },
   {
-   "test": "an unknown address offers a way home",
+   "test": "only one voice at a time",
    "ok": true,
-   "ms": 517
+   "ms": 3245
   },
   {
-   "test": "ordering game can be won",
+   "test": "quiz can be finished",
    "ok": true,
-   "ms": 1441
+   "ms": 3626
   },
   {
    "test": "holding the mark for five seconds asks the native app, a short press does not",
    "ok": true,
-   "ms": 8296
+   "ms": 8553
+  },
+  {
+   "test": "an unknown address offers a way home",
+   "ok": true,
+   "ms": 1210
+  },
+  {
+   "test": "search finds a topic with the on-screen keyboard",
+   "ok": true,
+   "ms": 3131
+  },
+  {
+   "test": "ordering game can be won",
+   "ok": true,
+   "ms": 4890
+  },
+  {
+   "test": "puzzle can be solved",
+   "ok": true,
+   "ms": 6962
+  },
+  {
+   "test": "works with the network cut after the first load",
+   "ok": true,
+   "ms": 9906
   },
   {
    "test": "memory game can be won",
    "ok": true,
-   "ms": 11166
-  },
-  {
-   "test": "works with the network cut after the first load",
-   "ok": false,
-   "ms": 180436,
-   "error": "Runtime.callFunctionOn timed out. Increase the 'protocolTimeout' setting in launch/connect calls for a higher timeout if needed."
+   "ms": 15093
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-2",
+ "hash": "4c2a9d619f90",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7591,
+ "text": "等水沸腾后才放入水牛肉。它要炖十二到十四个小时，直到汤变得浓郁。",
+ "seconds": 8.97,
+ "charsPerSec": 3.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

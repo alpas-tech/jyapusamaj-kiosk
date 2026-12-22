@@ -1,0 +1,20 @@
+{
+ "id": "topic-saptapatal-pond",
+ "hash": "086d89e37110",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7175,
+ "text": "サプタパタル池（サプタパタル・ポカリ）の再生。 サプタパタル・ポカリは、ラリトプルのラガンケルにある歴史ある池で、出典ではリッチャヴィ時代やパタンの古い水利システムと結びつけられています。侵入によって失われかけた後、住民が約15年にわたる法廷闘争を続け、ラリトプル大都市圏が池を修復して、2026年8月に開放しました。",
+ "seconds": 30.79,
+ "charsPerSec": 5.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

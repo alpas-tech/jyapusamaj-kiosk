@@ -1,0 +1,20 @@
+{
+ "id": "topic-guthi-bill-2019",
+ "hash": "72d572825dc6",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7042,
+ "text": "Os protestos contra o projeto de lei dos guthis de 2019. Em 2019, um projeto de lei do governo que propunha nacionalizar os guthis do Nepal desencadeou protestos em massa, liderados pela comunidade Newar. O governo anunciou a retirada do projeto em 18 de junho de 2019, e em 19 de junho milhares de pessoas ainda se reuniram em Maitighar Mandala, em Katmandu, exigindo que ele fosse totalmente descartado.",
+ "seconds": 28.765,
+ "charsPerSec": 14.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

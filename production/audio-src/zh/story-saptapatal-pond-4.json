@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-4",
+ "hash": "10397a02e73d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7001,
+ "text": "拉利特布尔大都市重建了水塘，修了步道、花园和歇脚平台。水塘于2026年8月开放，如今城市正在修复那条古老的水渠。",
+ "seconds": 13.32,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

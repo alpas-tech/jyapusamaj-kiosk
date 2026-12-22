@@ -1,0 +1,20 @@
+{
+ "id": "topic-devi-pyakhan",
+ "hash": "f6362256198e",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7575,
+ "text": "デヴィ・ピャカン（デヴィ・ナーチ、カトマンズ）。 デヴィ・ピャカンは、カトマンズのキラガルに伝わる女神の仮面舞踊で、インドラ・ジャトラの公式の踊りの一つです。金属の仮面をつけた踊り手が、クマリの山車が通るときに5か所で踊り、その中で悪魔は殺されずに逃げ去ります。",
+ "seconds": 23.09,
+ "charsPerSec": 5.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

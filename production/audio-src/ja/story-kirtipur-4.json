@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-4",
+ "hash": "c7f4ce82275a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7829,
+ "text": "キルティプルの陥落は、盆地のほかの地域への道を開きました。今日も旧市街には寺院や祭りが残り、バグ・バイラブ寺院には、包囲戦を思い起こさせる武器が掛けられています。",
+ "seconds": 16.795,
+ "charsPerSec": 4.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

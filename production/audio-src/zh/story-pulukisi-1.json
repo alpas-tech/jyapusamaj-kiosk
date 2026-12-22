@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-1",
+ "hash": "c420efd99086",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7166,
+ "text": "节日的故事讲道，天神因陀罗在加德满都谷地被俘并遭囚禁。",
+ "seconds": 6.35,
+ "charsPerSec": 4.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-kathmandu-valley",
+ "hash": "135323d0b2cf",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7068,
+ "text": "加德满都谷地。 尼泊尔中部一处碗状的谷地，由加德满都、拉利特布尔和巴德岗三个县管辖。这里是纽瓦尔人的家园，拥有七处联合国教科文组织世界遗产古迹区，包括帕坦杜巴广场。",
+ "seconds": 18.84,
+ "charsPerSec": 4.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

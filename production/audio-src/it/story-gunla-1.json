@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-1",
+ "hash": "224d3e4b1ef5",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7252,
+ "text": "Ai tempi del Buddha i monaci restavano in un unico luogo durante le piogge. I buddhisti newar continuano questa stagione come Gunla, il decimo mese del loro calendario.",
+ "seconds": 11.52,
+ "charsPerSec": 14.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

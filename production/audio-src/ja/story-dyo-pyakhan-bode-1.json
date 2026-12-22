@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-1",
+ "hash": "d6509e22afbe",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7608,
+ "text": "ボデの民話では、女神ニル・バラヒが農夫をティギニの森へ連れていき、神々の踊りを教えました。",
+ "seconds": 9.375,
+ "charsPerSec": 4.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

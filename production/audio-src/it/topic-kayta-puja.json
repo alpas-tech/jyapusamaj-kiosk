@@ -1,0 +1,20 @@
+{
+ "id": "topic-kayta-puja",
+ "hash": "a3cb17ef8814",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7481,
+ "text": "Kayta Puja (il rito del perizoma dei ragazzi). Il Kayta Puja è il rito newar di passaggio all'età adulta per i ragazzi, che prende il nome dal perizoma (kayta) che il ragazzo riceve. Gli viene rasata la testa, lascia simbolicamente la casa come asceta e suo zio materno lo riporta indietro.",
+ "seconds": 19.54,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

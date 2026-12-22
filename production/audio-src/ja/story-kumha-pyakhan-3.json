@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-3",
+ "hash": "6237909736c8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7669,
+ "text": "ダサインの7日目、女神タレジュが寺院から出るとき、クンハは弓矢を持って踊って彼女を守り、戻るときにもまた踊りました。",
+ "seconds": 11.8,
+ "charsPerSec": 4.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

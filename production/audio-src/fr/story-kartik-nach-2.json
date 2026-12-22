@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-2",
+ "hash": "7eff00013b2b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7052,
+ "text": "En 1641, le roi lança un drame dansé au mois de Kartik. Des acteurs raconteraient les histoires des dieux sur une scène de pierre de la place Durbar de Patan, et la représentation elle-même protégerait le royaume.",
+ "seconds": 14.37,
+ "charsPerSec": 14.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

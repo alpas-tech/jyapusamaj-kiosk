@@ -1,0 +1,20 @@
+{
+ "id": "topic-mahakali-pyakhan",
+ "hash": "b75a7c49791c",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7850,
+ "text": "玛哈卡利舞。 玛哈卡利舞是来自巴德岗的面具舞，表现玛哈卡利、玛哈拉克希米和库玛丽三位女神与恶魔苏姆巴和尼苏姆巴交战。它在加德满都于因陀罗节期间表演，在巴德岗则于牛节期间表演。",
+ "seconds": 20.04,
+ "charsPerSec": 4.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

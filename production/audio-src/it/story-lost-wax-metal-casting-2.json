@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-2",
+ "hash": "82b4cb49742e",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7888,
+ "text": "La figura di cera viene ricoperta di argilla fine mescolata a sterco di vacca, poi di argilla più spessa con lolla di riso. Ogni strato deve asciugare prima del successivo.",
+ "seconds": 12.42,
+ "charsPerSec": 13.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

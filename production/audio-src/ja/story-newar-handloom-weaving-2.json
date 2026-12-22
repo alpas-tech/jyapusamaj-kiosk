@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-2",
+ "hash": "d447f1f157df",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7044,
+ "text": "女性たちは長い縦糸を通りに沿って張り渡しました。20世紀半ばまで、盆地の町で見られるありふれた光景でした。",
+ "seconds": 12.545,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

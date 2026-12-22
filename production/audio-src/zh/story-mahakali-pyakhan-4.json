@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-4",
+ "hash": "78ad5712c991",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7210,
+ "text": "恶魔被打败之后，毛茸茸的夜间精灵恰克和恰基尼欢快起舞，表明和平已经恢复。",
+ "seconds": 7.825,
+ "charsPerSec": 4.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

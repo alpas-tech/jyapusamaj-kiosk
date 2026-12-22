@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-2",
+ "hash": "341163eb4360",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7369,
+ "text": "Les femmes tendaient de longs fils de chaîne le long de la rue, un spectacle courant dans les villes de la vallée jusqu’au milieu du vingtième siècle.",
+ "seconds": 8.225,
+ "charsPerSec": 18.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

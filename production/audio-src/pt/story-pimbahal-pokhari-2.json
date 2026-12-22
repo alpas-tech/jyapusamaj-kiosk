@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-2",
+ "hash": "5082a56f2225",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7669,
+ "text": "A lenda diz que ele convocou os demônios Lakhe e os fez cavar um lago. Alguns dizem que cavaram noite após noite; outros, que ficou pronto numa só noite.",
+ "seconds": 9.87,
+ "charsPerSec": 15.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

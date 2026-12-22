@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-4",
+ "hash": "db9c8db14c25",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7834,
+ "text": "Une semaine plus tard, à Holi Punhi, on joue avec les couleurs. Ce soir-là, le Chir est abattu et brûlé, signe du bien qui l’emporte sur la cruauté.",
+ "seconds": 9.845,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-2",
+ "hash": "49d7317dbfc8",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7392,
+ "text": "Todo ano, no oitavo dia da quinzena escura de Bhadra, os devotos começam a fazer fila antes do nascer do sol. As mulheres se alinham de um lado e os homens do outro.",
+ "seconds": 10.27,
+ "charsPerSec": 16.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

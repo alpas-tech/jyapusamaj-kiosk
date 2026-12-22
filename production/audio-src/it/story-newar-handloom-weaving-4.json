@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-4",
+ "hash": "b184ff43d3b0",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7744,
+ "text": "Nelle ore libere, uomini e donne jyapu sedevano ai telai a mano e tessevano il sari nero con il bordo rosso.",
+ "seconds": 7.425,
+ "charsPerSec": 14.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

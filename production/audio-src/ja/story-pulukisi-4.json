@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-4",
+ "hash": "c24d23e05952",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7029,
+ "text": "太鼓、シンバル、松明持ちとともに、プルキシは生き神クマリの山車の前で踊り、道を開ける手伝いをします。",
+ "seconds": 10.275,
+ "charsPerSec": 4.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

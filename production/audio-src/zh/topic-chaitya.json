@@ -1,0 +1,20 @@
+{
+ "id": "topic-chaitya",
+ "hash": "cbe1d49e35db",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7031,
+ "text": "支提：供奉佛塔。 支提是用石头或砖砌成的小型佛教纪念建筑，通常高1.5至2米，既是纪念物，也是礼拜的对象。帕坦有500多座支提，其中一百多座建于李查维时期。帕坦的工匠创造了新的样式，邻近的城市纷纷仿效。",
+ "seconds": 23.86,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

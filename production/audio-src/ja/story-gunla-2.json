@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-2",
+ "hash": "ba6c4405ad14",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7748,
+ "text": "毎朝、地区の楽団が、スワヤンブナートへ歩きながらグンラ・バジャンを演奏します。伝統では、この音楽が、長い雨の間、人々の心を励ましたといわれます。",
+ "seconds": 16.42,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

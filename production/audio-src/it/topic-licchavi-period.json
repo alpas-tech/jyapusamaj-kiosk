@@ -1,0 +1,20 @@
+{
+ "id": "topic-licchavi-period",
+ "hash": "6b3e58115409",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7925,
+ "text": "Il periodo Licchavi. La dinastia Licchavi governò la Valle di Kathmandu dal 400 circa all'879 d.C., creando il primo Stato nepalese ben documentato. Le sue iscrizioni in sanscrito, a cominciare da quella del re Manadeva del 464 d.C., sono le più antiche testimonianze scritte della valle.",
+ "seconds": 23.09,
+ "charsPerSec": 12.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

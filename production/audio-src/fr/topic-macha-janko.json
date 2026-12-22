@@ -1,0 +1,20 @@
+{
+ "id": "topic-macha-janko",
+ "hash": "8c3fec465efe",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7359,
+ "text": "Macha janko (premier repas de riz). Le Macha Janko est la cérémonie newar où un bébé mange pour la première fois un aliment solide, le riz. Elle a lieu généralement vers cinq mois pour les filles et vers six ou sept mois pour les garçons, un jour choisi par un prêtre ou un astrologue.",
+ "seconds": 18.765,
+ "charsPerSec": 15.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

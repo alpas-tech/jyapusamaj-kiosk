@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-handloom-weaving",
+ "hash": "f17b008a116a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7496,
+ "text": "纽瓦手工织布与染色。 织布曾是加德满都谷地重要的家庭手工业。许多纽瓦人家里都有手工织机，贾普家庭自己织黑色帕塔西，奇帕（兰吉特卡尔）染匠则为布料染色。",
+ "seconds": 18.115,
+ "charsPerSec": 4.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

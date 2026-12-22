@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-5",
+ "hash": "af4d65f17f32",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7595,
+ "text": "1990年民主回归之后，第一所尼泊尔巴萨语学校开办。2024年，这种语言成为巴格马蒂省的官方语言。",
+ "seconds": 11.445,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

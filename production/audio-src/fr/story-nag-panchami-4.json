@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "5f3af0b1c4fa",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7145,
+ "text": "Le cinquième jour de la quinzaine claire de Shrawan, le chef de chaque foyer colle l’image au-dessus de la porte principale et offre du lait et de l’herbe aux dieux serpents.",
+ "seconds": 10.3,
+ "charsPerSec": 16.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

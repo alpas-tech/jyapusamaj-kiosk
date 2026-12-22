@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-1",
+ "hash": "a0683367c9b1",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7147,
+ "text": "Une histoire populaire parle d’une princesse dont les fiancés mouraient les uns après les autres, tués par deux serpents. Avec l’aide de la déesse Bhadrakali, un jeune homme courageux les vainquit et fonda la fête.",
+ "seconds": 12.845,
+ "charsPerSec": 16.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

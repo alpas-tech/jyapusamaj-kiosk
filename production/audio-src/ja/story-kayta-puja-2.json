@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-2",
+ "hash": "0602ed76a594",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7895,
+ "text": "母方のおじたちが少年の頭を剃り、小さな房を残し、おばたちが髪を集めます。その後、少年はカイタと呼ばれる簡素な腰布を身に着けます。",
+ "seconds": 15.17,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

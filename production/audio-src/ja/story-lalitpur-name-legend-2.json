@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-2",
+ "hash": "7925ef0ac4a4",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7610,
+ "text": "彼が木の杭を地面に打ち込むと、水が湧き出しました。その夕方、一人の王が通りかかりました。",
+ "seconds": 9.995,
+ "charsPerSec": 4.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

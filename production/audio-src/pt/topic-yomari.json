@@ -1,0 +1,20 @@
+{
+ "id": "topic-yomari",
+ "hash": "3ba13cd2e0ed",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7033,
+ "text": "Yomari. O yomari é um bolinho cozido no vapor, de farinha de arroz da nova colheita, em forma de gota e recheado com chaku (melaço) e gergelim ou com khuwa. É o coração do Yomari Punhi, o festival de dezembro, na lua cheia, de agradecimento pela colheita do arroz.",
+ "seconds": 16.515,
+ "charsPerSec": 15.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

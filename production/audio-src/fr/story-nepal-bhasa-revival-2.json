@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-2",
+ "hash": "bb7a8f0bee7b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7977,
+ "text": "En 1909, Nisthananda Bajracharya a imprimé le premier livre en nepal bhasa avec des caractères mobiles. Lui et trois autres écrivains sont restés dans les mémoires comme les Quatre Piliers du nepal bhasa.",
+ "seconds": 13.995,
+ "charsPerSec": 14.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

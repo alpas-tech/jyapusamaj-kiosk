@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-3",
+ "hash": "631a7a80b003",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7496,
+ "text": "I fili venivano immersi nella tintura, strizzati e battuti con martelli di legno. Lo si faceva tre o quattro volte, poi il filato veniva fatto asciugare.",
+ "seconds": 10.695,
+ "charsPerSec": 14.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

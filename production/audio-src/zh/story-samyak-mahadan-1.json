@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-1",
+ "hash": "b17c96174fa2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7420,
+ "text": "传统认为，第一次萨迈克大布施举行于尼泊尔桑巴特历135年，即公元1015年。有一则传说讲到一位王子，他的虔信把牛粪变成了黄金，他再把黄金分给所有人。",
+ "seconds": 16.445,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

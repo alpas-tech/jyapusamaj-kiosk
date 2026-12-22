@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-3",
+ "hash": "ac011b41282c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7716,
+ "text": "Quand les pluies arrivent, les familles se précipitent dans les champs. Vers le quinze Asar, on repique les plants dans la boue. Les paysans jyapu appellent cette saison chargée sinajya, le travail qui ne peut pas attendre.",
+ "seconds": 13.965,
+ "charsPerSec": 15.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

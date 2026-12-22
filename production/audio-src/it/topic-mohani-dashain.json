@@ -1,0 +1,20 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "fa6beaea674c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7383,
+ "text": "Mohani (il Dashain newar). La celebrazione newar del Dashain, che si tiene nella quindicina luminosa di Kaula, con la semina dell'orzo, banchetti familiari in ordine di età, venerazione degli attrezzi, benedizioni con germogli d'orzo e un tika nero, e la danza mascherata delle otto dee madri di Patan.",
+ "seconds": 18.62,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

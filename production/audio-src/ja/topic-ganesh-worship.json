@@ -1,0 +1,20 @@
+{
+ "id": "topic-ganesh-worship",
+ "hash": "3e7defb81d04",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7044,
+ "text": "ネワールの人々のガネーシャ信仰。 象の頭を持つ障害を除く神ガネーシャは、ヒンドゥー教徒も仏教徒も、ネワールのあらゆる儀礼で最初に礼拝されます。ネワールのどの地区にも独自のガネーシャの祠があり、4つの大きなビナヤクの寺院が盆地を守っています。",
+ "seconds": 23.49,
+ "charsPerSec": 5.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-1",
+ "hash": "4444af42360c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7224,
+ "text": "La légende dit qu’un astrologue prédit que le sable d’une rivière près de Katmandou se changerait en or à une heure précise.",
+ "seconds": 7.85,
+ "charsPerSec": 15.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

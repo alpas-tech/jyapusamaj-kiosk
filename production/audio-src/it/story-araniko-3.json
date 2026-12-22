@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-3",
+ "hash": "5bbf355715a3",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7108,
+ "text": "Araniko conquistò la fiducia dell'imperatore riparando una statua di bronzo danneggiata. Col tempo divenne direttore di tutti gli artigiani dell'impero e in seguito ricevette il titolo di Duca di Liang.",
+ "seconds": 14.67,
+ "charsPerSec": 13.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

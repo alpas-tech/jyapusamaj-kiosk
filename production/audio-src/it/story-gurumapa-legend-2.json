@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "65c03d30674b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7442,
+ "text": "Pieno di vergogna, portò il cibo nella foresta e si addormentò. I piccioni lo mangiarono e, per pietà, lasciarono escrementi che si trasformarono in oro.",
+ "seconds": 10.52,
+ "charsPerSec": 14.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

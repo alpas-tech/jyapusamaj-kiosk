@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-1",
+ "hash": "e9c0d8a79cc9",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7085,
+ "text": "斯拉万月黑半月的第十四天，邻居们用稻草和芦苇扎成一个名叫加塔姆加，也叫衮塔卡尔纳的恶魔，把它立在十字路口。",
+ "seconds": 10.675,
+ "charsPerSec": 4.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

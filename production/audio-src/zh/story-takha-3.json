@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-3",
+ "hash": "5f09ee633268",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7445,
+ "text": "加入油和香料后，汤变成了玛塔卡。最年长的成员塔卡利，会做一场小小的祭礼为它祝福。",
+ "seconds": 10.12,
+ "charsPerSec": 3.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-handloom-weaving",
+ "hash": "14a6dc65d663",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7542,
+ "text": "ネワの手織りと染色。 織物はかつて、カトマンズ盆地の主要な家内工業でした。ネワの家の多くに手織り機があり、ジャプの家々は自分たちの黒いパタシを織り、チッパ（ランジトカール）の染色職人が布を染めました。",
+ "seconds": 20.19,
+ "charsPerSec": 4.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

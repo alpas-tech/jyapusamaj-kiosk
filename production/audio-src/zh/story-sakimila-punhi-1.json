@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-1",
+ "hash": "cb03a7fc3b05",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7719,
+ "text": "萨基米拉月圆节落在尼泊尔桑巴特年的第一个月卡恰拉月的月圆之日，与卡尔蒂克月圆同时。",
+ "seconds": 8.775,
+ "charsPerSec": 4.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

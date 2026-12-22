@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "bb07a251a019",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7036,
+ "text": "年轻的鼓手开始学艺时，老师把神的祝福从神龛带到学堂，学生们每天礼拜一只小小的黏土碟。",
+ "seconds": 9.225,
+ "charsPerSec": 4.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

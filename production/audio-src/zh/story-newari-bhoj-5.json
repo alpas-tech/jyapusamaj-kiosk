@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-5",
+ "hash": "794c688ab286",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7218,
+ "text": "一碗酸枣汤帮助消化，接着是酸奶，最后是撒了一撮盐的水果片，正式为宴席画上句号。",
+ "seconds": 8.525,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-ropain-transplanting",
+ "hash": "593aed4bcd9f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7240,
+ "text": "插秧与西纳贾。 雨季开始时插下稻秧，是农事一年中最繁重的时刻。贾普农人把它叫作西纳贾。阿萨尔月15日如今是全国水稻节，人们在这一天玩泥巴、唱歌，并享用酸奶拌捶米。",
+ "seconds": 20.61,
+ "charsPerSec": 3.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

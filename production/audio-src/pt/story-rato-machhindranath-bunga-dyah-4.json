@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-4",
+ "hash": "5e85534a1d11",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7380,
+ "text": "Todo ano, sua imagem percorre Patan num alto carro por cerca de dois meses, terminando em Jawalakhel, onde seu colete sagrado é mostrado à multidão.",
+ "seconds": 8.975,
+ "charsPerSec": 16.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumbheshwar-temple",
+ "hash": "324f2f4eeb2c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7979,
+ "text": "Tempio di Kumbheshwar. Un tempio a pagoda a cinque piani dedicato a Shiva nel nord di Patan, uno dei soli due templi isolati a cinque piani della Valle di Kathmandu; l'altro è il Nyatapola di Bhaktapur. Si crede che i suoi stagni alimentati da sorgenti attingano acqua dal lago sacro di Gosaikunda, e richiamano folle enormi al Janai Purnima.",
+ "seconds": 22.54,
+ "charsPerSec": 15.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

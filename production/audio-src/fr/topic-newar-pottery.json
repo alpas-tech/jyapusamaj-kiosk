@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-pottery",
+ "hash": "90dcb51ceb65",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7444,
+ "text": "La poterie newar. La poterie newar est l’artisanat héréditaire de la communauté prajapati, surtout célèbre à Thimi et à Bhaktapur. Les potiers extraient l’argile sous les rizières, la pétrissent avec les pieds, la tournent sur un lourd tour actionné à la main et la cuisent dans des fours ouverts à la paille et aux cendres. Cet artisanat décline à mesure que les matériaux se raréfient.",
+ "seconds": 25.16,
+ "charsPerSec": 15.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-5",
+ "hash": "7154d4f067b6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7726,
+ "text": "1946年，禁止用尼泊尔巴萨语写作的禁令被解除，1951年，拉纳统治结束。让自己的语言延续下来的作家们，成了纽瓦尔文化的英雄。",
+ "seconds": 13.92,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

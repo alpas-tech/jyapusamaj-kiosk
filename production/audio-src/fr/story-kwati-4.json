@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "dee6d37e9c81",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7831,
+ "text": "Beaucoup disent que le kwati demande neuf sortes de haricots. Mais des anciens newar ont dit au Kathmandu Post qu’il n’y a jamais eu de règle fixe, et certains en comptent plus d’une douzaine.",
+ "seconds": 11.97,
+ "charsPerSec": 16.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

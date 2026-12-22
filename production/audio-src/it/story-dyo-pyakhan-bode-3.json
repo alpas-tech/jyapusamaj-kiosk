@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "ab98c40e2d6a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7083,
+ "text": "Mentre danzano, i danzatori non mangiano, non parlano e non si siedono. Gli assistenti li portano e massaggiano loro i piedi, e una lampada arde per tutto il tempo.",
+ "seconds": 11.695,
+ "charsPerSec": 14.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

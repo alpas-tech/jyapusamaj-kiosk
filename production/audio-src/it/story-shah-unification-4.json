@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-4",
+ "hash": "ab65f0826037",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7523,
+ "text": "I re Malla si radunarono a Bhaktapur, ma questa cadde nel 1769. L'epoca Malla era finita e Kathmandu divenne la capitale di un nuovo Nepal unificato.",
+ "seconds": 12.92,
+ "charsPerSec": 11.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

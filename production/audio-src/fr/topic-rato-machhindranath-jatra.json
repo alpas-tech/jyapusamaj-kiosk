@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-jatra",
+ "hash": "eee6ce8a244d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7911,
+ "text": "Rato Machhindranath Jatra (Bunga Dyah Jatra). La grande fête des chars de Lalitpur : un char de bois monumental du dieu de la pluie Bunga Dyah (Rato Machhindranath) est construit à Pulchowk puis tiré à travers Patan pendant environ un mois, jusqu’à la Bhoto Jatra à Jawalakhel.",
+ "seconds": 18.495,
+ "charsPerSec": 14.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-2",
+ "hash": "281cfb821b7c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7579,
+ "text": "Jayasthiti Malla, que governou todo o vale de 1382 a 1395, é lembrado por ter posto as leis por escrito, incluindo as regras da ordem de castas.",
+ "seconds": 11.7,
+ "charsPerSec": 12.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

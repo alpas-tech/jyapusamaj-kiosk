@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-5",
+ "hash": "153e8143f9c3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7353,
+ "text": "即便如此，古提至今仍在主持谷地的许多盛大游行，包括帕坦的拉托马钦德拉纳特神车节。2019年，数千人在加德满都集会，为古提辩护。",
+ "seconds": 14.02,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

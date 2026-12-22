@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-3",
+ "hash": "155853640657",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7079,
+ "text": "O molde é aquecido. A cera derrete e escorre, deixando um vazio com a forma exata da figura.",
+ "seconds": 6.595,
+ "charsPerSec": 13.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-1",
+ "hash": "4f2340fedda6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7966,
+ "text": "走在纽瓦尔城镇的一条老巷子里，你也许会看到墙上有小小的三角形孔洞。那是纳萨迪亚的神龛，他是音乐与舞蹈之神。",
+ "seconds": 12.22,
+ "charsPerSec": 4.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

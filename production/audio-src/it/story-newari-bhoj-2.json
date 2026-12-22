@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-2",
+ "hash": "24e7e97cb9f0",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7809,
+ "text": "Davanti a ogni ospite viene posto un piatto di foglie e il banchetto comincia con due manciate di riso schiacciato.",
+ "seconds": 7.35,
+ "charsPerSec": 15.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

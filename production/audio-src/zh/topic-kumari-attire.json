@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumari-attire",
+ "hash": "6e552d4b5e74",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7471,
+ "text": "库玛丽（活女神）的服饰。 在公开场合，加德满都、帕坦和巴德岗的活女神库玛丽只穿红色，梳发髻，眼线描黑，额上画有第三只眼，佩戴银饰和金饰，包括塔约和那伽链。",
+ "seconds": 16.27,
+ "charsPerSec": 4.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

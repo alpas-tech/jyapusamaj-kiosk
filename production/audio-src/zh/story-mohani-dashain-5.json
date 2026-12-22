@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-5",
+ "hash": "0e226238f2a5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7378,
+ "text": "在帕坦的王宫庭院里，戴面具的舞者表演八母神之舞，据说这一传统可追溯到十七世纪。",
+ "seconds": 8.4,
+ "charsPerSec": 4.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

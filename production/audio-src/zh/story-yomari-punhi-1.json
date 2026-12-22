@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-1",
+ "hash": "e249c6c99a2c",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7178,
+ "text": "稻子收完之后，纽瓦尔家庭用约玛丽月圆节来纪念廷拉月的月圆。",
+ "seconds": 6.625,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

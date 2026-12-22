@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-4",
+ "hash": "8cff5e20e1bf",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7828,
+ "text": "Toute la journée, les brahmanes renouvellent leur cordon sacré, d’autres nouent des fils à leur poignet, et les fidèles se baignent. Après le coucher du soleil, le linga retourne dans le temple.",
+ "seconds": 11.545,
+ "charsPerSec": 16.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

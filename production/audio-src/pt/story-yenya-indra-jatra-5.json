@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-5",
+ "hash": "fa01ed566f7c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7365,
+ "text": "Depois de oito dias, o mastro é baixado, e o festival termina por mais um ano.",
+ "seconds": 4.9,
+ "charsPerSec": 15.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

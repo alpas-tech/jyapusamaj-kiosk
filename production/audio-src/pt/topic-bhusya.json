@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhusya",
+ "hash": "932eacfeb5e3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7646,
+ "text": "Pratos bhusya. Os bhusya são um par de grandes pratos de metal que marcam o ciclo rítmico dos grupos de tambores dhime e dha. Em Katmandu, os dois pratos são deliberadamente desiguais e seguros de maneiras diferentes.",
+ "seconds": 14.265,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

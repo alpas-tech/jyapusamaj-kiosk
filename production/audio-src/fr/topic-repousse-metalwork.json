@@ -1,0 +1,20 @@
+{
+ "id": "topic-repousse-metalwork",
+ "hash": "a2a8f0c63c0d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7650,
+ "text": "Le travail du métal au repoussé. Dans le repoussé (thojya, « travail au marteau »), les artisans newar battent une feuille de cuivre des deux côtés sur un support de résine, d’huile et de poussière de brique pour faire naître des reliefs. Cette méthode a produit à Patan des portes dorées, des toranas et des revêtements de sanctuaire, comme la Porte d’or de Mul Chowk.",
+ "seconds": 21.94,
+ "charsPerSec": 16.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

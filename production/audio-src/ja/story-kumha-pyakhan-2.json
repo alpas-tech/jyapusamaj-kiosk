@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-2",
+ "hash": "8bf67857e68a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7801,
+ "text": "毎日、彼は踊りの神ナサデヤを拝みました。玉ねぎも鶏肉も食べられず、家以外で眠ることも、盆地を出ることもできませんでした。",
+ "seconds": 13.57,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

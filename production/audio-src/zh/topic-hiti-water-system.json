@@ -1,0 +1,20 @@
+{
+ "id": "topic-hiti-water-system",
+ "hash": "f531538b853a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7453,
+ "text": "希提：石质水口。 希提是下沉式的石质水口，自李查维时期起就为加德满都谷地的城镇供应饮用水。水塘、王渠（拉杰库洛）、地下水道和简易过滤设施为它们供水。帕坦的芒加希提建于公元570年，是有记录可查的仍在使用的最古老的一座。",
+ "seconds": 25.785,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

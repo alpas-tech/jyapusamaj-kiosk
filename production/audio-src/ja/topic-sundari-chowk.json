@@ -1,0 +1,20 @@
+{
+ "id": "topic-sundari-chowk",
+ "hash": "696847e4ac95",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7098,
+ "text": "スンダリ・チョークとトゥシャ・ヒティ。 シッディ・ナラシンハ・マッラ王の治世に築かれたパタン王宮の中庭で、トゥシャ・ヒティと呼ばれる沈んだ階段井戸を囲んでいます。井戸には72体の石彫の神々が並び、頂には、クリシュナ寺院の手本とされる小さな石の寺院が載っています。",
+ "seconds": 24.19,
+ "charsPerSec": 5.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

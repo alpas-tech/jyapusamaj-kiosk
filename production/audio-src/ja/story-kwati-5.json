@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-5",
+ "hash": "4f51d1155900",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7012,
+ "text": "グンラの満月、グンフ・プンヒに、家族は一緒にクワティを食べ、その前に、雨季の田んぼのカエルに少しだけ供える人もいます。",
+ "seconds": 11.725,
+ "charsPerSec": 5.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

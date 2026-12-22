@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-1",
+ "hash": "bd623993b656",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7980,
+ "text": "Tanto tempo fa a Patan viveva Gaya Bajya, un bramino che si diceva avesse grandi poteri tantrici.",
+ "seconds": 7.175,
+ "charsPerSec": 13.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

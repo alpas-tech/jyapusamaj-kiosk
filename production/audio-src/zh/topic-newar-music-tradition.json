@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-music-tradition",
+ "hash": "30289e3d943c",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7924,
+ "text": "纽瓦尔音乐传统。 纽瓦尔音乐是加德满都谷地纽瓦尔人的传统音乐，根植于印度教和佛教的古典音乐以及本地民歌。以鼓和管乐器为主，音乐融入仪式、节日、四季，以及音乐之神纳萨迪亚的信仰之中。",
+ "seconds": 20.115,
+ "charsPerSec": 4.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-4",
+ "hash": "44bc8812eae1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7466,
+ "text": "来自斯里兰卡的亲善使团为他们说话之后，僧人们于1946年回来。1951年拉纳统治结束，他们得以自由传法，加德满都和帕坦的僧院随之发展起来。",
+ "seconds": 15.395,
+ "charsPerSec": 4.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

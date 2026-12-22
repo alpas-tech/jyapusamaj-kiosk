@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-1",
+ "hash": "d6a1b48468dc",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7124,
+ "text": "1881年前后，一个名叫库贝尔·辛格的男孩出生在帕坦玛哈博达神庙附近。他的家族世世代代制作神圣的金属造像。",
+ "seconds": 12.72,
+ "charsPerSec": 4.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

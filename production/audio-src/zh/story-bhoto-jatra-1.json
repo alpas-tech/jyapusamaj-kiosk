@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-1",
+ "hash": "61d615e30fb5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7387,
+ "text": "传说中，蛇王卡尔科塔卡的妻子病倒了。一位贾普农夫治好了她。有人说他用的是草药，也有人说他用的只是从自己皮肤上搓下来的污垢。",
+ "seconds": 15.34,
+ "charsPerSec": 3.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-3",
+ "hash": "bbd34ebf0bce",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7542,
+ "text": "后来，在贾瓦拉克尔，农夫看到一个陌生人穿着他的背心。两个人都无法证明背心是自己的，于是背心被交给崩加迪亚神保管。",
+ "seconds": 13.07,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

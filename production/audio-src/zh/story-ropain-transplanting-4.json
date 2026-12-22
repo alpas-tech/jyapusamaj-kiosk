@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "60fe0746d795",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7525,
+ "text": "长辈把拌着捶米的酸奶分给疲惫的插秧人。人们相信它能让人在田里忙了一整天之后恢复力气。",
+ "seconds": 10.47,
+ "charsPerSec": 4.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

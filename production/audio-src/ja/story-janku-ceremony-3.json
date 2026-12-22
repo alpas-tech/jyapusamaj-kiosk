@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-3",
+ "hash": "ff4af2d0c282",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7559,
+ "text": "本番の日に、長老は、車輪に守りの目が付いた、飾られた木の山車に乗り込みます。",
+ "seconds": 8.475,
+ "charsPerSec": 4.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

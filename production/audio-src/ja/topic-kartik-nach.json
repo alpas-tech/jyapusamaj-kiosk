@@ -1,0 +1,20 @@
+{
+ "id": "topic-kartik-nach",
+ "hash": "36be07975341",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7242,
+ "text": "カルティク・ナーチ。 カルティク・ナーチは、ネワールの舞踊劇で、毎年カルティク月（10～11月）にパタン・ダルバール広場のカルティク・ダバリの舞台で上演されます。1641年にシッディ・ナラシンハ・マッラ王が始め、ヴィシュヌのナラシンハの化身が悪魔ヒラニヤカシプを倒して幕を閉じます。",
+ "seconds": 25.19,
+ "charsPerSec": 5.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

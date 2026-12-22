@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-seasonal-folk-songs",
+ "hash": "020c1fe26b89",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7692,
+ "text": "纽瓦尔的时令歌与民歌。 纽瓦尔民歌随着四季和农事之年展开，从插秧歌到虔诚的达帕赞歌，从西塔拉玛珠这样的哀歌到深受喜爱的叙事歌《拉贾马蒂》。许多歌曲由贾普农人的歌班演唱。",
+ "seconds": 18.665,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

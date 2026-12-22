@@ -1,0 +1,20 @@
+{
+ "id": "topic-buddha-jayanti",
+ "hash": "e36923e41a38",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7212,
+ "text": "佛诞节（斯万亚月圆节）。 吠舍佉月的月圆之日（通常在5月），尼泊尔的佛教徒，包括称之为斯万亚月圆节的纽瓦尔佛教徒，在这一天纪念佛陀的诞生、悟道和涅槃。",
+ "seconds": 15.82,
+ "charsPerSec": 4.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

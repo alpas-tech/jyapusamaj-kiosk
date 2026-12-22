@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-2",
+ "hash": "b477073acccf",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7528,
+ "text": "Anche dopo che fu scacciato, la gente temeva che il suo spirito sarebbe tornato. Così ogni anno nella luna nuova di Chaitra i cavalli galoppano sul terreno per tenerlo sotto.",
+ "seconds": 11.82,
+ "charsPerSec": 14.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

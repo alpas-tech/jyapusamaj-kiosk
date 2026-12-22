@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-1",
+ "hash": "bc297fd9cd93",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7940,
+ "text": "Quando muore qualcuno in una famiglia newar, la famiglia si prepara al Sa Paru, che si tiene il giorno dopo il plenilunio di Gunla.",
+ "seconds": 7.9,
+ "charsPerSec": 16.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

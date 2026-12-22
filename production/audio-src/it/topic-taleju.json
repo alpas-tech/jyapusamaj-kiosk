@@ -1,0 +1,20 @@
+{
+ "id": "topic-taleju",
+ "hash": "ebc50f17f53d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7621,
+ "text": "Taleju Bhawani. Taleju è la dea reale dei re Malla, con templi che si ergono sopra i palazzi di Kathmandu, Patan e Bhaktapur. Il suo culto è gelosamente custodito. Il tempio di Kathmandu resta chiuso per la maggior parte dell'anno e apre al pubblico solo il nono giorno del Dashain. La dea vivente Kumari è considerata la sua forma umana.",
+ "seconds": 24.58,
+ "charsPerSec": 13.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

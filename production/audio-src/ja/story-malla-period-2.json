@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-2",
+ "hash": "d1f51f12d9a8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7523,
+ "text": "1382年から1395年まで盆地全体を治めたジャヤスティティ・マッラは、カースト制の決まりも含む法を書き記したことで記憶されています。",
+ "seconds": 15.725,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

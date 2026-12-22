@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-3",
+ "hash": "e04b68c99dee",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7285,
+ "text": "Les haricots germés devinrent le kwati, qui veut dire soupe chaude. Il donnait chaleur et force aux gens qui travaillaient aux champs.",
+ "seconds": 7.995,
+ "charsPerSec": 16.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

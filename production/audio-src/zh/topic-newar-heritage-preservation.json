@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-heritage-preservation",
+ "hash": "9a49c913f5be",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7456,
+ "text": "保护帕坦的建筑遗产。 自1990年代初以来，文物保护人士、纽瓦尔工匠和捐助者一直在修复帕坦杜巴广场的神庙和宫殿庭院。2015年地震摧毁了数处古迹之后，一场得到社区支持的行动，到2022年修复了帕坦杜巴90%以上的建筑遗产。",
+ "seconds": 25.115,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

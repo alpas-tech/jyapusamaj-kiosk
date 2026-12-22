@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-1",
+ "hash": "8d0c79011312",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7503,
+ "text": "考拉月白半月的第一天，每户纽瓦尔人家在佛堂里把大麦种子播在沙里。九天里，它们长成金色的嫩苗。",
+ "seconds": 10.92,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

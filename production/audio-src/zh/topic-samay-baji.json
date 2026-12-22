@@ -1,0 +1,20 @@
+{
+ "id": "topic-samay-baji",
+ "hash": "97e2059b028e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7826,
+ "text": "萨迈巴吉。 萨迈巴吉是以捶米为底的经典纽瓦尔仪式拼盘，配烤黑大豆、姜、扁豆饼和青菜，许多家庭还加上香料水牛肉和艾拉酒。它供奉给神灵，并在节日里分享，尤其是在耶尼亚（因陀罗节）。",
+ "seconds": 19.79,
+ "charsPerSec": 4.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

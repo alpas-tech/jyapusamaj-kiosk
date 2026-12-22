@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-5",
+ "hash": "217f97b8689d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7707,
+ "text": "À Patan, le Mi Pwa Lakhe crache du vrai feu en allant de Saugal à Mangal Bazar à Gathemangal, un rite pour protéger la ville. Après des décennies de silence, il a été ressuscité en 2017.",
+ "seconds": 13.02,
+ "charsPerSec": 14.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-4",
+ "hash": "39b56ad22bd4",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7986,
+ "text": "Le séisme de 2015 a fissuré ses piliers et ses pierres d’angle. Des artisans de Patan et de Bhaktapur ont reposé chaque pierre d’angle dans un mortier de chaux, et en 2018 les pèlerins sont revenus.",
+ "seconds": 13.27,
+ "charsPerSec": 14.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

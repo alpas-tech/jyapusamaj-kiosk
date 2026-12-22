@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-2",
+ "hash": "d692374590fe",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7316,
+ "text": "父の工房で、彼は打ち出し細工を学びました。銅と銀の板を表と裏から叩き、神々や仏陀が金属から浮かび上がるまで続けます。",
+ "seconds": 14.27,
+ "charsPerSec": 4.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

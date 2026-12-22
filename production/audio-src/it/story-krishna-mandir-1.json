@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-1",
+ "hash": "4b4b4e8fcaa1",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7083,
+ "text": "La leggenda dice che il re Siddhi Narasimha Malla di Patan sognò che il dio Krishna e Radha stessero proprio davanti al suo palazzo.",
+ "seconds": 8.925,
+ "charsPerSec": 14.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

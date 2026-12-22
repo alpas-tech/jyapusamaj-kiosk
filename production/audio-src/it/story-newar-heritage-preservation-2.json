@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-2",
+ "hash": "3ad10e2e241d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7614,
+ "text": "Nell'aprile del 2015 un potente terremoto colpì il paese. Nella Piazza Durbar di Patan crollarono templi come il Char Narayan e l'Hari Shankar. Le ali restaurate del Sundari Chowk resistettero, ma l'ala non restaurata crollò.",
+ "seconds": 17.365,
+ "charsPerSec": 12.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

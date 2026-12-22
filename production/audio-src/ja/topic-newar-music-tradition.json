@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-music-tradition",
+ "hash": "253b491961a0",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7081,
+ "text": "ネワールの音楽の伝統。 ネワールの音楽は、カトマンズ盆地のネワールの人々の伝統音楽で、ヒンドゥー教と仏教の古典音楽と土地の民謡に根ざしています。太鼓と管楽器が中心で、音楽は儀礼、祭り、季節、そして音楽の神ナサ・デヤに織り込まれています。",
+ "seconds": 24.015,
+ "charsPerSec": 4.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

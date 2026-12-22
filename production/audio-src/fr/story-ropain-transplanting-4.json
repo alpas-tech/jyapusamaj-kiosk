@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "64d22ddaa8be",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7107,
+ "text": "Les anciens distribuent du lait caillé mêlé de riz battu aux planteurs fatigués. On croit qu’il leur rend leurs forces après une longue journée dans les champs.",
+ "seconds": 9.545,
+ "charsPerSec": 16.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

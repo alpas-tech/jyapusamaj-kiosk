@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-4",
+ "hash": "95b300607629",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7139,
+ "text": "这些有亲缘关系的王室，用神庙和宫殿竞争，不亚于用军队较量。他们的杜巴广场逐渐成形，古提让艺术和宗教典籍得以延续。",
+ "seconds": 13.495,
+ "charsPerSec": 4.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

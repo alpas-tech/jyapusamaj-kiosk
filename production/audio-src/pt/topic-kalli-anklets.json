@@ -1,0 +1,20 @@
+{
+ "id": "topic-kalli-anklets",
+ "hash": "6351b3a3f6d5",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7481,
+ "text": "Kalli (tornozeleiras de prata). As kalli são tornozeleiras de prata, grossas, que se destacam sob o haku patasi, que chega aos joelhos. Entre as variedades estão a sinhakhwa kalli, com rosto de leão, e um par especial, o tutibaggi, que recebe a nova noiva na família do marido.",
+ "seconds": 17.365,
+ "charsPerSec": 15.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

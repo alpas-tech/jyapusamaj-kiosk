@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-2",
+ "hash": "c1bdbc621bf4",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7327,
+ "text": "Per ringraziarlo, il re dei serpenti diede al contadino un gilet nero coperto di gioielli. Ma un giorno il gilet sparì.",
+ "seconds": 8.52,
+ "charsPerSec": 13.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

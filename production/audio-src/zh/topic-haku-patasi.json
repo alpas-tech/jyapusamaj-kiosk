@@ -1,0 +1,20 @@
+{
+ "id": "topic-haku-patasi",
+ "hash": "799bef802612",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7742,
+ "text": "哈库帕塔西（红边黑纱丽）。 哈库帕塔西，字面意思是“黑纱丽”，是一种带宽阔红边的黑色棉质纱丽。它是纽瓦女子最广为人知的服饰，与拉利特布尔及加德满都谷地的贾普农妇尤其密切相关。",
+ "seconds": 19.215,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

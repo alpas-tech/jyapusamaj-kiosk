@@ -1,0 +1,20 @@
+{
+ "id": "story-pancha-dan-1",
+ "hash": "410e19da21d9",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7178,
+ "text": "佛教故事讲到，人们向燃灯佛献上礼物，他是释迦牟尼之前二十四位佛陀中的第一位。五施节正是纪念这样的布施。",
+ "seconds": 11.845,
+ "charsPerSec": 4.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

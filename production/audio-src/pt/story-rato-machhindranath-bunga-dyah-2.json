@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-2",
+ "hash": "ae0ca18ff6fa",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7425,
+ "text": "Os estudiosos pensam que ele começou como um antigo deus da chuva dos agricultores do vale. O arroz precisa das monções, por isso sua bênção é muito importante.",
+ "seconds": 9.995,
+ "charsPerSec": 16.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

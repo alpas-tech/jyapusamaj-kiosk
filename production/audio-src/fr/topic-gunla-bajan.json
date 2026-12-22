@@ -1,0 +1,20 @@
+{
+ "id": "topic-gunla-bajan",
+ "hash": "0c33bff760bf",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7364,
+ "text": "Gunla Bajan. Le Gunla Bajan est la musique dévotionnelle bouddhique que les Newar jouent en procession pendant Gunla, le dixième mois sacré du Nepal Sambat (vers août). Des groupes menés par des tambours dha font le tour de Swayambhu et visitent les stupas et les bahal à l’aube.",
+ "seconds": 18.79,
+ "charsPerSec": 14.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

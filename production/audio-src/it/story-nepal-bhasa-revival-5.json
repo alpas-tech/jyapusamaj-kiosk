@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-5",
+ "hash": "dd2f847fb619",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7558,
+ "text": "Dopo il ritorno della democrazia nel 1990 aprì la prima scuola di nepal bhasa. Nel 2024 la lingua è diventata lingua ufficiale della Provincia di Bagmati.",
+ "seconds": 13.945,
+ "charsPerSec": 11.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

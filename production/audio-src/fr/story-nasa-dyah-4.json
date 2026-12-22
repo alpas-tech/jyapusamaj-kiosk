@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-4",
+ "hash": "851158d0c87c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7311,
+ "text": "Pour les paysans jyapu qui font vivre cette tradition, le battement du tambour dhime est la voix même de Nasa Dyah.",
+ "seconds": 7.05,
+ "charsPerSec": 16.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

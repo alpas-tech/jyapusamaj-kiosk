@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-5",
+ "hash": "9d5beb8b5369",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7089,
+ "text": "Alla fine restituisce la tunica, la ciotola e il bastone. Ora è un membro a pieno titolo del suo monastero per tutta la vita.",
+ "seconds": 8.695,
+ "charsPerSec": 14.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

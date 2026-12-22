@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "4f72d2d62dbd",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7084,
+ "text": "I bambini tendono corde attraverso la strada e chiedono monete ai passanti. A casa le famiglie portano erbe fumanti attraverso le stanze e inchiodano amuleti sopra le porte.",
+ "seconds": 11.745,
+ "charsPerSec": 14.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

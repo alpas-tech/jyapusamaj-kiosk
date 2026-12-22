@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "ad6134de08e9",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7335,
+ "text": "Le storie newar dicono che un tempo i demoni Lakhe vivevano nelle foreste intorno alle città della valle, con volti rossi e feroci, zanne e criniere di capelli scarmigliati.",
+ "seconds": 11.5,
+ "charsPerSec": 15.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

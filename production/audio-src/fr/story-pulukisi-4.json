@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-4",
+ "hash": "09fdcfbc3ff8",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7473,
+ "text": "Avec des tambours, des cymbales et un porteur de torche, Pulukisi danse devant le char de la déesse vivante Kumari et aide à dégager le passage.",
+ "seconds": 9.375,
+ "charsPerSec": 15.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

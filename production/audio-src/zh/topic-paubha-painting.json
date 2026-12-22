@@ -1,0 +1,20 @@
+{
+ "id": "topic-paubha-painting",
+ "hash": "573a9942e0b6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7737,
+ "text": "保巴画。 保巴画是纽瓦尔的神圣布画，描绘印度教与佛教的神灵和曼荼罗，用于礼拜和冥想。它们依照严格的规范，用矿物与植物颜料和金粉绘成，是藏族唐卡的前身。已知最古老的作品出自11世纪。",
+ "seconds": 21.935,
+ "charsPerSec": 4.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-3",
+ "hash": "41574da9617e",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7675,
+ "text": "Alla vigilia del plenilunio del Janai Purnima un linga dorato viene portato fuori e collocato su un piedistallo al centro dello stagno.",
+ "seconds": 8.925,
+ "charsPerSec": 15.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

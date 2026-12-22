@@ -1,0 +1,20 @@
+{
+ "id": "topic-bahra-chuyegu",
+ "hash": "44b9395fb5f1",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7195,
+ "text": "Bahra chuyegu (rite de réclusion des filles). Le Bahra est un rite newar célébré avant les premières règles d’une fille. Elle reste onze ou douze jours environ dans une pièce obscure, à l’abri de la lumière du soleil et du regard des hommes, puis en sort habillée en mariée et salue le soleil.",
+ "seconds": 19.24,
+ "charsPerSec": 15.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

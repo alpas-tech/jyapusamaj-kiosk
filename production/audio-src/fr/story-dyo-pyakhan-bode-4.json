@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-4",
+ "hash": "0dec0f41cc09",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7716,
+ "text": "Des archives disent qu’un roi malla commanda des danses apparentées en 1514, et qu’en 1718 le roi Bhupatindra Malla offrit un sceptre qui existe encore.",
+ "seconds": 11.225,
+ "charsPerSec": 13.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

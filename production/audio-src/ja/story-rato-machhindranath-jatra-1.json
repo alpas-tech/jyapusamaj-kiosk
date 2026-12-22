@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-1",
+ "hash": "a09a2eecf9e7",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7989,
+ "text": "昔、伝説によれば、盆地は12年間雨が降らず苦しみました。人々は、雨をもたらす蛇が、瞑想する導師ゴラクナートに押さえつけられていると信じていました。蛇を解き放てるのはマチェンドラナートだけでした。",
+ "seconds": 22.215,
+ "charsPerSec": 4.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

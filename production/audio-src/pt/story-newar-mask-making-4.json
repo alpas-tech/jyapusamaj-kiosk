@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-4",
+ "hash": "0fbaf0e09c9a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7049,
+ "text": "Quando a máscara fica pronta, ela é consagrada. Os Newar usam a mesma palavra para deus e para máscara, e, quando um dançarino a veste, acredita-se que o deus dança entre as pessoas.",
+ "seconds": 11.87,
+ "charsPerSec": 15.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

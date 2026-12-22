@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-4",
+ "hash": "a6a02edac834",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7087,
+ "text": "第三天，三位姐妹女神在阿桑古老的集市广场相会，人们从屋顶上抛下米饼。",
+ "seconds": 7.65,
+ "charsPerSec": 4.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

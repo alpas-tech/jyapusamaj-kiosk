@@ -1,0 +1,20 @@
+{
+ "id": "topic-gyanmala-bhajan",
+ "hash": "efa3c210061c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7444,
+ "text": "Gyanmala Bhajan. Il Gyanmala Bhajan è un movimento di canto di inni buddhisti fondato a Swayambhu, a Kathmandu, nel 1937. I suoi membri cantavano inni buddhisti in nepal bhasa nonostante gli arresti sotto il regime Rana, e oggi ha sezioni in tutto il Nepal e all'estero.",
+ "seconds": 19.84,
+ "charsPerSec": 13.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

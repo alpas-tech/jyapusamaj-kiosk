@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-4",
+ "hash": "374f9ec7fe10",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7349,
+ "text": "暗い半月の14日目の夜であるシラ・チャレには、信者は断食して眠らずに過ごし、シヴァをたたえてパシュパティナートを訪れます。",
+ "seconds": 12.925,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

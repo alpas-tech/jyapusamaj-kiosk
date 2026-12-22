@@ -1,0 +1,20 @@
+{
+ "id": "topic-ponga",
+ "hash": "f4eb50b7fc96",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7441,
+ "text": "蓬加号。 蓬加是一种细长笔直的自然号，由铜管制成，约一米长，架在竹支架上。它与德希梅鼓乐队、达帕虔诚歌曲以及加德满都的面具舞一起演奏。",
+ "seconds": 16.215,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

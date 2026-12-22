@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-community",
+ "hash": "a6ab3d1d62f8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7661,
+ "text": "ジャプのコミュニティ。 ジャプはネワールの伝統的な農耕のコミュニティで、ネワール社会で最大の集団です。多くはラリトプル（パタン）、キルティプル、カトマンズ、バクタプルに暮らし、盆地の祭り、音楽、山車の行列で中心的な役割を担っています。",
+ "seconds": 22.24,
+ "charsPerSec": 5.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

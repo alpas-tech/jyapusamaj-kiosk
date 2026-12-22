@@ -1,0 +1,20 @@
+{
+ "id": "topic-shakya-community",
+ "hash": "7816786224b5",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7300,
+ "text": "A comunidade shakya. Os shakyas são Newar budistas que pertencem, por nascimento, aos mosteiros (baha) de Patan e de outras cidades. Iniciados como monges na infância, vivem como chefes de família casados e são tradicionalmente conhecidos como ourives e artesãos.",
+ "seconds": 17.465,
+ "charsPerSec": 15.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

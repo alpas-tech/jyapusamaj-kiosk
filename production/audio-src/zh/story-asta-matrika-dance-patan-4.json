@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-4",
+ "hash": "d243f08843c1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7237,
+ "text": "每年德赛节，从加塔斯塔帕纳开始连续十一天，戴面具的女神们在穆尔乔克和芒加尔集市起舞。最后一天，她们一起共舞。",
+ "seconds": 12.32,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

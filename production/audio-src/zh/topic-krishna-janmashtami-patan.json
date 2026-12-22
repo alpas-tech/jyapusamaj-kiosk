@@ -1,0 +1,20 @@
+{
+ "id": "topic-krishna-janmashtami-patan",
+ "hash": "b80d9719d342",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7116,
+ "text": "帕坦克里希纳神庙的黑天诞辰节。 克里希纳的生日，在巴德拉月黑半月第八天庆祝，数千人在帕坦杜巴广场17世纪的石砌克里希纳神庙前排队，一支克里希纳游行队伍穿过全城。",
+ "seconds": 17.345,
+ "charsPerSec": 4.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

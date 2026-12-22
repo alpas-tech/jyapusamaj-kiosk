@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "240de51be717",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7266,
+ "text": "供えた後、その食べ物は行列について歩く群衆に分けられ、よくたっぷり盛られた皿は、コミュニティが強いしるしです。",
+ "seconds": 11.625,
+ "charsPerSec": 4.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

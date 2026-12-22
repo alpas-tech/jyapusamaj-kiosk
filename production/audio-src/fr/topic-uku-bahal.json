@@ -1,0 +1,20 @@
+{
+ "id": "topic-uku-bahal",
+ "hash": "4f6ae7977efa",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7680,
+ "text": "Uku Bahal (Rudravarna Mahavihar). Ancienne cour de monastère bouddhique, richement décorée, à Patan. La tradition dit qu’elle fut fondée par le roi licchavi Shivadeva, puis renouvelée par Rudradeva. Sa cour est peuplée d’animaux gardiens et de Garuda en métal, et son quartier est l’un des principaux centres de fonte à la cire perdue de Patan.",
+ "seconds": 22.885,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-4",
+ "hash": "09168aed838d",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7697,
+ "text": "Os terremotos de 1934 e de 2015 derrubaram telhados e templos inteiros. Artesãos locais e grupos de preservação os reconstruíram com tijolo, madeira e pedra tradicionais.",
+ "seconds": 13.695,
+ "charsPerSec": 12.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-4",
+ "hash": "c48c64cee321",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7777,
+ "text": "在最后一步，要通过一种名叫米卡恰耶克古的仪式画上神灵的眼睛。此时，这幅画才可以被礼拜。",
+ "seconds": 10.795,
+ "charsPerSec": 3.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

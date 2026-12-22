@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-5",
+ "hash": "8e4446acd7c0",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7028,
+ "text": "I brodi vengono versati in ciotole e lasciati per la notte. Al mattino si sono rappresi in gelatina, che viene divisa tra i membri del guthi.",
+ "seconds": 9.57,
+ "charsPerSec": 14.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

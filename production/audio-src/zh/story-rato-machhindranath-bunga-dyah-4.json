@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-4",
+ "hash": "b6539ea386ad",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7270,
+ "text": "每年，他的神像乘坐高大的神车穿过帕坦，历时约两个月，终点在贾瓦拉克尔，在那里他神圣的背心向人群展示。",
+ "seconds": 10.475,
+ "charsPerSec": 4.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

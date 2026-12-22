@@ -1,0 +1,20 @@
+{
+ "id": "topic-ghya-chaku",
+ "hash": "dd62dcaf3519",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7563,
+ "text": "吉亚恰库（酥油与糖浆）。 恰库是用甘蔗红糖熬煮后反复拉扯数百次做成的有光泽的太妃糖。在玛格月第一天的吉亚恰库节（吉亚恰库桑胡）与酥油一同食用，人们相信它能在深冬将尽时让身体暖和起来。恰库也是约玛丽的馅料。",
+ "seconds": 24.585,
+ "charsPerSec": 4.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

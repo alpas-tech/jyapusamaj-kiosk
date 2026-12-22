@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-3",
+ "hash": "ad0dac19e132",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7932,
+ "text": "Le palais fut bâti autour de cours appelées chowk. Mul Chowk en était le cœur rituel, Sundari Chowk abritait un puits à degrés royal sculpté, et Keshav Narayan Chowk abrite aujourd’hui le Musée de Patan.",
+ "seconds": 13.595,
+ "charsPerSec": 14.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

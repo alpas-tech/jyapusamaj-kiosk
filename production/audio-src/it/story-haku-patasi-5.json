@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-5",
+ "hash": "ae9f7f8731eb",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7620,
+ "text": "Il patasi finito veniva plissettato e portato appena sotto il ginocchio, lasciando le gambe libere per lavorare. Oggi risplende alle feste come il Capodanno del Nepal Sambat.",
+ "seconds": 11.67,
+ "charsPerSec": 14.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

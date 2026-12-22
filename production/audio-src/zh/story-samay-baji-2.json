@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-2",
+ "hash": "85be15aaf1ae",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7807,
+ "text": "米饭周围放着姜、烤黑大豆、扁豆饼和青菜。加德满都邮报的一篇报道把这几样核心食物各与五方佛中的一尊联系起来。",
+ "seconds": 12.495,
+ "charsPerSec": 4.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

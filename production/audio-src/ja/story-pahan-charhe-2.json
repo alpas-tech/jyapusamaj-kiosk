@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-2",
+ "hash": "74e324499dbd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7787,
+ "text": "カトマンズのニャタでは、女神アジマの仮面の踊り手が夜通し踊ります。",
+ "seconds": 6.9,
+ "charsPerSec": 4.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

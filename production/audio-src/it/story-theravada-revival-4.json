@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-4",
+ "hash": "5fc74a7ce93b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7160,
+ "text": "Dopo che una missione di buona volontà dallo Sri Lanka prese le loro parti, i monaci tornarono nel 1946. Quando il dominio Rana finì nel 1951, poterono insegnare liberamente, e i monasteri crebbero a Kathmandu e a Patan.",
+ "seconds": 17.17,
+ "charsPerSec": 12.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

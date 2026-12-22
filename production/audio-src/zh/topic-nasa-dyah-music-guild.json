@@ -1,0 +1,20 @@
+{
+ "id": "topic-nasa-dyah-music-guild",
+ "hash": "b420e992cba1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7448,
+ "text": "纳萨迪亚乐社与师徒传承。 纽瓦尔音乐传统上通过供奉音乐之神纳萨迪亚的街区古提传承。教学以礼拜开始、以礼拜结束，遵循农事历法，对贾普鼓手来说，学艺是一种成年礼。",
+ "seconds": 18.965,
+ "charsPerSec": 4.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-1",
+ "hash": "bc3d1849ecbe",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7734,
+ "text": "Tanto tempo fa, dice la leggenda, la valle soffrì dodici anni senza pioggia. La gente credeva che i serpenti che portano la pioggia fossero stati immobilizzati dal guru Gorakhnath in meditazione. Solo Machhindranath poteva liberarli.",
+ "seconds": 16.04,
+ "charsPerSec": 14.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

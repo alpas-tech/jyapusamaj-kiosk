@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-2",
+ "hash": "aa0097843192",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7892,
+ "text": "传说他召来拉凯恶魔，让他们挖一个水塘。有人说他们夜复一夜地挖；也有人说它在一夜之间就挖好了。",
+ "seconds": 10.945,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

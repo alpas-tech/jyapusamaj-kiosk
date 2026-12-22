@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "64f7b739f63d",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7285,
+ "text": "Diz-se que algumas serpentes continuam vivendo em lagos sagrados como o Taudaha e o Nag Pokhari, que os devotos visitam no Nag Panchami.",
+ "seconds": 7.775,
+ "charsPerSec": 17.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

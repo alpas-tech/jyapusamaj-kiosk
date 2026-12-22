@@ -1,0 +1,20 @@
+{
+ "id": "topic-halchowk-bhairab-dance",
+ "hash": "fb042d56201a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7701,
+ "text": "ハルチョークのアカシュ・バイラブの踊り（サワ・バック）。 アカシュ・バイラブと、赤い顔の二人の供であるチャンディ・クマールとチャンディ・クマリの仮面舞踊で、インドラ・ジャトラの間にクマリの山車を先導するため、毎年カトマンズ西端のハルチョークから運ばれます。プトゥワールのコミュニティが受け継いでいます。",
+ "seconds": 23.515,
+ "charsPerSec": 6.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

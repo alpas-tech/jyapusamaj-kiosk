@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-1",
+ "hash": "4d78a5e143c5",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7080,
+ "text": "ネワールの舞踊団はそれぞれ、伝統的に自分たち専属のチトラカールの絵師の家と仕事をします。彼らは、どの神の顔がどうあるべきかを正確に示す、折りたたみ式の手本帳を家に保管しています。",
+ "seconds": 19.27,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

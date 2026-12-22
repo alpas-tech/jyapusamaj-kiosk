@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "894c8ef5c2e9",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7086,
+ "text": "Le folklore parle du marchand Sankhadhar Sakhwa, qui aurait changé du sable en or et s’en serait servi pour payer les dettes de tous les habitants de la vallée.",
+ "seconds": 9.475,
+ "charsPerSec": 16.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

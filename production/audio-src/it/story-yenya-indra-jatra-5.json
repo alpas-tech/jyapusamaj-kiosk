@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-5",
+ "hash": "7ab0836d1ac9",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7798,
+ "text": "Dopo otto giorni il palo viene abbassato e la festa finisce per un altro anno.",
+ "seconds": 5.075,
+ "charsPerSec": 15.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

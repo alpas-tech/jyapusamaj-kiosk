@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhujimol-script",
+ "hash": "1e5f2625802d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7853,
+ "text": "ブジモール文字。 「イエバエの頭」を意味するブジモールは、ネパール文字の最古の形とされています。字頭の印がハエの羽のように見え、最も古い年代入りの碑文は、バクタプルのタウマディにある1005年のものです。",
+ "seconds": 19.365,
+ "charsPerSec": 5.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

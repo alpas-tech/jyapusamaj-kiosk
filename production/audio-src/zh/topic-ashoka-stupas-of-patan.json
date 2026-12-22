@@ -1,0 +1,20 @@
+{
+ "id": "topic-ashoka-stupas-of-patan",
+ "hash": "0149ee3a22eb",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7645,
+ "text": "帕坦的四座阿育王佛塔。 四座古老的土丘式佛塔立在帕坦老城四周：南边的拉甘、西边普尔乔克的普乔、东边的泰塔，以及北边的伊巴希（又名央皮）。传统上认为是阿育王所建，但历史学家对其年代持谨慎态度。",
+ "seconds": 21.165,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-3",
+ "hash": "ac2f53728d15",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7274,
+ "text": "第四天是姆哈普迦，每个人坐在自己的曼荼罗前，被奉为神圣。这一天也是尼泊尔桑巴特新年的第一天。",
+ "seconds": 11.22,
+ "charsPerSec": 4.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-keshav-narayan-chowk-patan-museum",
+ "hash": "c45a492b6552",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7641,
+ "text": "Keshav Narayan Chowk e il Museo di Patan. Il cortile più a nord del palazzo di Patan, che assunse la forma attuale nel 1734 e prende il nome dal tempio di Vishnu al suo centro. Dopo un restauro austro-nepalese è diventato il Museo di Patan, aperto nel 1997, noto per i bronzi fusi e per i rilievi a sbalzo in rame dorato.",
+ "seconds": 24.84,
+ "charsPerSec": 12.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

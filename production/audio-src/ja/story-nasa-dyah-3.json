@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "975032b37efb",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7372,
+ "text": "若い太鼓奏者が習い始めるとき、師が祠から神の祝福を稽古の場へ持ち帰り、弟子たちは毎日、粘土の小さな皿を拝みます。",
+ "seconds": 14.075,
+ "charsPerSec": 3.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

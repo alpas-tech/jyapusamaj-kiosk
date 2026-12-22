@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-4",
+ "hash": "3813fb93e329",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7237,
+ "text": "Le lendemain, la foule se baigne, noue des fils sacrés et regarde les chamanes jhankri danser au son de leurs tambours. Les familles newar rentrent chez elles manger du kwati, une soupe de haricots germés.",
+ "seconds": 12.445,
+ "charsPerSec": 16.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

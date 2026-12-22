@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-4",
+ "hash": "2b8e3f281337",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7613,
+ "text": "Après que le séisme de 1934 l’eut détruit, le temple fut reconstruit. Les descendants du fondateur en prennent soin depuis plus de quatre cents ans.",
+ "seconds": 10.62,
+ "charsPerSec": 13.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-ihi-bel-bibaha",
+ "hash": "e3ce817ee771",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7694,
+ "text": "イヒ（ベル・ビバハ）。 イヒは、通常5歳から9歳の幼い少女が、ベル（ウッドアップル）の実で表される神の花婿と象徴的に結婚する、ネワールの儀式です。これにより少女は、家とカーストの正式な一員となります。",
+ "seconds": 20.24,
+ "charsPerSec": 4.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-buddha-jayanti",
+ "hash": "33d6f55a4de5",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7658,
+ "text": "Buddha Jayanti (Swanya Punhi). A lua cheia de Vaisakha (em geral em maio), quando os budistas do Nepal, inclusive os budistas Newar, que a chamam de Swanya Punhi, comemoram o nascimento, a iluminação e a morte do Buda.",
+ "seconds": 12.645,
+ "charsPerSec": 17.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

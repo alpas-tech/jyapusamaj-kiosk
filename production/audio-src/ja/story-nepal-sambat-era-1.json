@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-1",
+ "hash": "75840311ad36",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7625,
+ "text": "伝説によると、ある占星術師が、カトマンズ近くの川の砂が、特別な時刻に金に変わると予言しました。",
+ "seconds": 10.575,
+ "charsPerSec": 4.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

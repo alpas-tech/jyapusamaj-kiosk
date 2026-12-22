@@ -1,0 +1,20 @@
+{
+ "id": "topic-shakya-community",
+ "hash": "cd5f6af48296",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7804,
+ "text": "La communauté shakya. Les Shakya sont des Newar bouddhistes qui appartiennent de naissance aux monastères (baha) de Patan et d’autres villes. Initiés comme moines dans leur enfance, ils vivent en laïcs mariés et sont traditionnellement connus comme orfèvres et artisans.",
+ "seconds": 17.34,
+ "charsPerSec": 15.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-2",
+ "hash": "0b744dc52682",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7990,
+ "text": "在帕坦，雨季来临前的几个星期里，一辆高耸的神车载着拉托马钦德拉纳特走遍街巷。人们向这位雨神祈祷，盼望丰收。",
+ "seconds": 12.095,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

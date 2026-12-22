@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-3",
+ "hash": "2271f7f0e08b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7151,
+ "text": "Aujourd’hui, l’armée népalaise donne des démonstrations équestres à Tundikhel devant le chef de l’État, tandis que les familles newar festoient chez elles. À Lalitpur, un seul cheval fait la course à Bal Kumari.",
+ "seconds": 12.995,
+ "charsPerSec": 16.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-khin",
+ "hash": "3c59846fade1",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7950,
+ "text": "Tambor khin (dapha khin / lala khin). O khin é um tambor em forma de barril, de duas peles, tocado com as palmas das mãos. Como lala khin, é o tambor central do canto devocional dapha, e em Patan o dapha khin é especialmente valorizado.",
+ "seconds": 14.99,
+ "charsPerSec": 15.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

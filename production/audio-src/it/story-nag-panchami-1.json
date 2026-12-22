@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-1",
+ "hash": "7cdeb6e846bb",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7570,
+ "text": "La leggenda dice che la Valle di Kathmandu fu un tempo un lago pieno di serpenti, finché Manjushree tagliò la cresta di Chobhar e l'acqua defluì.",
+ "seconds": 8.725,
+ "charsPerSec": 16.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

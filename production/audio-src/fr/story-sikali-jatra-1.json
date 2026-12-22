@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-1",
+ "hash": "87a30e70c542",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7901,
+ "text": "Quand la plus grande partie du Népal célèbre Dashain, le village newar de Khokana, à Lalitpur, garde à la place sa propre fête, appelée Sikali Jatra.",
+ "seconds": 9.925,
+ "charsPerSec": 15.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

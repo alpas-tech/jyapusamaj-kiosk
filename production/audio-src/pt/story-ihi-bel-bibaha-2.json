@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-2",
+ "hash": "eaca7796b80b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7535,
+ "text": "No Ihi, a menina se casa com um deus. Uma fruta bel redonda, também chamada maçã-de-madeira, representa o noivo divino ou testemunha o casamento.",
+ "seconds": 9.47,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

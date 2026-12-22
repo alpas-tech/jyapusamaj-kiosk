@@ -1,0 +1,20 @@
+{
+ "id": "topic-guthi-bill-2019",
+ "hash": "be366da57ca3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7126,
+ "text": "2019年古提法案抗议。 2019年，政府提出将尼泊尔的古提信托收归国有的法案，引发了由纽瓦尔社区带头的大规模抗议。政府于2019年6月18日宣布撤回法案，但6月19日仍有数千人聚集在加德满都的迈蒂加尔曼达拉，要求将其彻底废止。",
+ "seconds": 24.565,
+ "charsPerSec": 4.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

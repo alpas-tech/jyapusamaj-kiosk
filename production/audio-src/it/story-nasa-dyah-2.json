@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-2",
+ "hash": "9143137f9ad2",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7884,
+ "text": "A volte i fori sono tre: uno per il dio e due per i suoi musicisti. A volte sono cinque.",
+ "seconds": 6.995,
+ "charsPerSec": 12.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

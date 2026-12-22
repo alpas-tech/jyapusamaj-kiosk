@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "c2377bcf025b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7438,
+ "text": "几天后，她的娘家人来探望，看她的脸并带来礼物，新婚夫妇则一同前往女神庙。",
+ "seconds": 7.675,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-5",
+ "hash": "d797a4120ddd",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7339,
+ "text": "Araniko mourut en Chine en 1306. Le Népal se souvient de lui par des timbres et par la route Araniko, et on l’honore comme l’une des figures nationales du pays.",
+ "seconds": 10.87,
+ "charsPerSec": 14.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-4",
+ "hash": "83e415fce030",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7178,
+ "text": "白天，纽瓦社区的人们身着传统服装，伴着鼓声和舞蹈，用宾图纳游行挤满街道，庆祝新年。",
+ "seconds": 8.725,
+ "charsPerSec": 4.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

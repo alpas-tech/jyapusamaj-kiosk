@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-1",
+ "hash": "8493edf258c6",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7638,
+ "text": "Les Manandhar dhaalasikwo d’Ason, à Katmandou, ont le devoir de fabriquer le Chir, le mât qui ouvre Holi. Ils disent que ce devoir remonte au temps des rois malla.",
+ "seconds": 10.57,
+ "charsPerSec": 15.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

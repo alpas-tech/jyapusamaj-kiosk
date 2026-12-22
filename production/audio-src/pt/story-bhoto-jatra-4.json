@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-4",
+ "hash": "c04cc23f0f15",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7029,
+ "text": "Desde então, no fim do festival do carro sagrado, o colete é erguido nos quatro lados do carro. O chefe de Estado assiste, e o colete espera que seu verdadeiro dono se apresente.",
+ "seconds": 10.995,
+ "charsPerSec": 16.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

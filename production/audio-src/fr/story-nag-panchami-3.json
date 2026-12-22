@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-3",
+ "hash": "112cfa39fe1e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7130,
+ "text": "Les peintres chitrakar impriment des contours de serpents avec des blocs de bois et les colorent à la main, prêts pour la fête.",
+ "seconds": 7.375,
+ "charsPerSec": 17.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

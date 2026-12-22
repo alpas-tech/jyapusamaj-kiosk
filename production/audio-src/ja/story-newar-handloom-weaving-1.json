@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-1",
+ "hash": "1f8357c6d70a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7380,
+ "text": "昔のネワの家では、花嫁は糸車と種を分ける道具を贈られました。布を作ることは、家を切り盛りする一部でした。",
+ "seconds": 12.17,
+ "charsPerSec": 4.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

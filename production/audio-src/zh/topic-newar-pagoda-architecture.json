@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-pagoda-architecture",
+ "hash": "8c53a8128634",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7141,
+ "text": "纽瓦尔塔式建筑。 纽瓦尔塔式神庙是用砖和木料砌成的方形神殿，屋顶层层收小，有一至五层。神庙立在阶梯状的台基上，宽大的屋檐由名为图纳拉的雕花木撑拱托住。帕坦的广场上随处可见，从两层屋顶的小神殿到五层的昆贝什瓦尔神庙都有。",
+ "seconds": 25.41,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

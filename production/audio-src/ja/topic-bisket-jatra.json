@@ -1,0 +1,20 @@
+{
+ "id": "topic-bisket-jatra",
+ "hash": "eb1af1e37225",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7845,
+ "text": "ビスケット・ジャトラ（バクタプル）。 4月半ばのネパールの太陽暦の新年を中心にバクタプルで9日間続く新年の祭りで、上町と下町がバイラブの山車を引き合う綱引きと、高い柱の伐り倒しがあります。バクタプルの伝統であり、ラリトプルのものではありません。",
+ "seconds": 23.79,
+ "charsPerSec": 5.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

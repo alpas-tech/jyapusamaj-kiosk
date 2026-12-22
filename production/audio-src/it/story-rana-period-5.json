@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-5",
+ "hash": "df02af9ceba1",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7108,
+ "text": "Il divieto di scrivere in nepal bhasa fu revocato nel 1946 e nel 1951 il dominio Rana ebbe fine. Gli scrittori che avevano mantenuto viva la loro lingua divennero eroi della cultura newar.",
+ "seconds": 16.97,
+ "charsPerSec": 11.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

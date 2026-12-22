@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "3f4f80c89372",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7055,
+ "text": "每幅曼荼罗都是用白粉画成的八瓣莲花，中央是一圈油，外面是一圈圈米粒和扁豆。另外还要为死神的使者画两幅曼荼罗。",
+ "seconds": 12.745,
+ "charsPerSec": 4.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

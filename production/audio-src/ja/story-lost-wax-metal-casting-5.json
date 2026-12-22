@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-5",
+ "hash": "085331107f04",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7340,
+ "text": "仕上げの職人が細部を鏨で彫り、金細工師が金箔を施すこともあり、最後に僧が聖別して、神が中に宿れるようにします。",
+ "seconds": 13.05,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

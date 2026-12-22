@@ -1,0 +1,20 @@
+{
+ "id": "topic-araniko",
+ "hash": "cc5f4d941c25",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7799,
+ "text": "アラニコ、ネワールの芸術家。 アラニコ（1244/45年ごろ～1306年）は、カトマンズ盆地出身のネワールの芸術家で、ネパールの職人たちを率いてチベットへ渡り、その後、中国のモンゴル帝国・元の宮廷に仕え、北京の白塔を設計しました。同時代のヒマラヤの芸術家の中で最も記録が残っており、ネパールの国民的象徴です。",
+ "seconds": 32.99,
+ "charsPerSec": 4.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

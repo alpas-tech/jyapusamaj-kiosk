@@ -1,0 +1,20 @@
+{
+ "id": "topic-mahabouddha-temple",
+ "hash": "2fad2aa65902",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7433,
+ "text": "Tempio di Mahabouddha. Un alto tempio buddhista in stile shikhara incastonato in un cortile di Patan, modellato sul tempio di Mahabodhi a Bodh Gaya, in India. I suoi mattoni di terracotta recano ciascuno l'impronta di un'immagine del Buddha, il che gli dà il nome di «Tempio dei mille Buddha».",
+ "seconds": 19.265,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

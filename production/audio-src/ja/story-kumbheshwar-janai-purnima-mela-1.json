@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-1",
+ "hash": "21c0d46f6a76",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7283,
+ "text": "1392年ごろ、ジャヤスティティ・マッラ王がパタンにクンベシュワル寺院を建てました。今も、盆地に2つしかない独立した5層の寺院の一つです。",
+ "seconds": 15.345,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

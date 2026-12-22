@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-3",
+ "hash": "43596d81be1c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7518,
+ "text": "Molte donne digiunano e cantano sui gradini del tempio. Alcune restano sveglie fino a mezzanotte, l'ora in cui si dice sia nato Krishna.",
+ "seconds": 9.195,
+ "charsPerSec": 14.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

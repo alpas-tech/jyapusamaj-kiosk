@@ -1,0 +1,20 @@
+{
+ "id": "topic-seto-machhindranath-jatra",
+ "hash": "fcbe84e9feb1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7714,
+ "text": "白马钦德拉纳特游行节（贾纳巴哈迪亚游行节）。 加德满都为期三天的神车节，供奉贾纳巴哈迪亚（白马钦德拉纳特，即白色的卡鲁纳玛雅），在乔拉月白半月的第8至10天举行，是帕坦崩加迪亚游行节在加德满都的对应节日。",
+ "seconds": 20.07,
+ "charsPerSec": 5.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

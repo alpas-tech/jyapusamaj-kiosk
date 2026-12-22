@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-2",
+ "hash": "9fb6092c376a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7500,
+ "text": "面具匠把黏土与手工纸、黄麻和棉花混合，压入黏土模具中塑出面容。在帕坦，许多古老的面具是用铜或黄铜制成的。",
+ "seconds": 12.97,
+ "charsPerSec": 4.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

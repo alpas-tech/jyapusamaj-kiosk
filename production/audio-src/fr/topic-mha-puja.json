@@ -1,0 +1,20 @@
+{
+ "id": "topic-mha-puja",
+ "hash": "f7efd752173f",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7873,
+ "text": "Mha Puja. Rituel newar d’adoration de son propre corps et de soi-même, célébré le soir du premier jour de l’année du Nepal Sambat pendant Swanti, avec un mandala dessiné pour chaque membre de la famille.",
+ "seconds": 13.745,
+ "charsPerSec": 14.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-5",
+ "hash": "cfc8cd85c3da",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7205,
+ "text": "人々はグルマパを説得して、トゥンディケルの広い野原に移ってもらいました。その代わりに、毎年、米と水牛の肉の大きな宴を彼のもとへ運びます。",
+ "seconds": 14.795,
+ "charsPerSec": 4.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

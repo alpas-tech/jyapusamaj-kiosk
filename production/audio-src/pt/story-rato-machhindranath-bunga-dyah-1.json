@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-1",
+ "hash": "2f8d0651e03a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7658,
+ "text": "Em Patan, o deus mais amado é Bunga Dyah, uma divindade de rosto vermelho. Os budistas o chamam de Karunamaya, o compassivo, e os hindus, de Rato Machhindranath.",
+ "seconds": 10.295,
+ "charsPerSec": 15.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -7,7 +7,7 @@
     },
     "ne": {
       "aligned": 133,
-      "notYetAligned": 265
+      "notYetAligned": 266
     },
     "en": {
       "aligned": 563,
@@ -17,7 +17,27 @@
       "aligned": 563,
       "notYetAligned": 0
     },
+    "zh": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
+    "ja": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
     "es": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
+    "fr": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
+    "it": {
+      "aligned": 563,
+      "notYetAligned": 0
+    },
+    "pt": {
       "aligned": 563,
       "notYetAligned": 0
     }
@@ -954,9 +974,147 @@
       "weakWords": 22
     },
     {
+      "lang": "zh",
+      "id": "story-sakimila-punhi-2",
+      "meanScore": 0.798,
+      "weakWords": 4
+    },
+    {
+      "lang": "zh",
+      "id": "topic-ga-shawl",
+      "meanScore": 0.809,
+      "weakWords": 7
+    },
+    {
+      "lang": "zh",
+      "id": "topic-newar-buddhism",
+      "meanScore": 0.787,
+      "weakWords": 8
+    },
+    {
+      "lang": "zh",
+      "id": "topic-pulukisi",
+      "meanScore": 0.845,
+      "weakWords": 6
+    },
+    {
+      "lang": "zh",
+      "id": "topic-swanti-tihar",
+      "meanScore": 0.755,
+      "weakWords": 7
+    },
+    {
+      "lang": "ja",
+      "id": "story-gai-jatra-saparu-4",
+      "meanScore": 0.634,
+      "weakWords": 6
+    },
+    {
+      "lang": "ja",
+      "id": "story-kuber-singh-2",
+      "meanScore": 0.679,
+      "weakWords": 5
+    },
+    {
+      "lang": "ja",
+      "id": "story-mataya-1",
+      "meanScore": 0.687,
+      "weakWords": 6
+    },
+    {
+      "lang": "ja",
+      "id": "story-mohani-dashain-4",
+      "meanScore": 0.635,
+      "weakWords": 6
+    },
+    {
+      "lang": "ja",
+      "id": "story-nag-panchami-4",
+      "meanScore": 0.662,
+      "weakWords": 5
+    },
+    {
+      "lang": "ja",
+      "id": "story-nasa-dyah-1",
+      "meanScore": 0.748,
+      "weakWords": 6
+    },
+    {
+      "lang": "ja",
+      "id": "story-newar-mask-making-3",
+      "meanScore": 0.65,
+      "weakWords": 6
+    },
+    {
+      "lang": "ja",
+      "id": "story-newar-wedding-2",
+      "meanScore": 0.587,
+      "weakWords": 9
+    },
+    {
+      "lang": "ja",
+      "id": "story-newar-wedding-5",
+      "meanScore": 0.619,
+      "weakWords": 4
+    },
+    {
+      "lang": "ja",
+      "id": "story-pulukisi-3",
+      "meanScore": 0.711,
+      "weakWords": 5
+    },
+    {
+      "lang": "ja",
+      "id": "story-rato-machhindranath-bunga-dyah-4",
+      "meanScore": 0.715,
+      "weakWords": 6
+    },
+    {
+      "lang": "ja",
+      "id": "story-ropain-transplanting-3",
+      "meanScore": 0.666,
+      "weakWords": 7
+    },
+    {
+      "lang": "ja",
+      "id": "story-yenya-indra-jatra-5",
+      "meanScore": 0.644,
+      "weakWords": 3
+    },
+    {
+      "lang": "ja",
+      "id": "topic-hindu-buddhist-syncretism",
+      "meanScore": 0.686,
+      "weakWords": 11
+    },
+    {
       "lang": "es",
       "id": "topic-newar-handloom-weaving",
       "meanScore": 0.813,
+      "weakWords": 7
+    },
+    {
+      "lang": "pt",
+      "id": "story-nasa-dyah-2",
+      "meanScore": 0.754,
+      "weakWords": 4
+    },
+    {
+      "lang": "pt",
+      "id": "topic-bhairav-worship",
+      "meanScore": 0.81,
+      "weakWords": 9
+    },
+    {
+      "lang": "pt",
+      "id": "topic-haku-patasi",
+      "meanScore": 0.81,
+      "weakWords": 7
+    },
+    {
+      "lang": "pt",
+      "id": "topic-pulukisi",
+      "meanScore": 0.827,
       "weakWords": 7
     }
   ]

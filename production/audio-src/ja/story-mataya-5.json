@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-5",
+ "hash": "8a1ae2f60fb9",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7128,
+ "text": "旧市街と4つのアショーカ王の仏塔を巡った後、歩く人々は夜遅く疲れて帰ってきます。供物は、道中の約1400の祠に捧げられています。",
+ "seconds": 15.645,
+ "charsPerSec": 4.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

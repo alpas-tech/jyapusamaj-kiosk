@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-identity-movement",
+ "hash": "24e8d1bb87c3",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7309,
+ "text": "ジャプのアイデンティティと文化への誇り。 カトマンズ、ラリトプル、バクタプルのネワールの農耕のコミュニティであるジャプは、古くからの社会的な偏見に対抗し、ジャプ・サマジ、ジャプ博物館、ヨマリ・プンヒに開かれる毎年の全国ジャプの日を通じて、自らの遺産を祝うために組織をつくってきました。",
+ "seconds": 25.07,
+ "charsPerSec": 5.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

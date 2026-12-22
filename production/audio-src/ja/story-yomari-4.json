@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-4",
+ "hash": "e49064189ae5",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7946,
+ "text": "クベーラは、ティンラ月の満月に、神々の形のヨマリを作る人は、誰でも同じように祝福されると言いました。だから家族は今も、毎年12月に集まってヨマリを作ります。",
+ "seconds": 17.67,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

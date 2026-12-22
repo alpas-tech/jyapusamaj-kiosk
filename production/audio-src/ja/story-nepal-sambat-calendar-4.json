@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-4",
+ "hash": "f67b51a0501a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7550,
+ "text": "スワンティの間の、月が満ちていく最初の日に、ネワールの人々は、長寿を祈って自分の体と魂を拝むンハ・プジャで新年を祝います。",
+ "seconds": 12.0,
+ "charsPerSec": 5.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

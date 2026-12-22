@@ -1,0 +1,20 @@
+{
+ "id": "topic-dapha-bhajan",
+ "hash": "46a0e3ad81cd",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7699,
+ "text": "Dapha bhajan. O dapha é o canto devocional clássico dos Newar, baseado em raga e tala, cantado por grupos (khala) com tambores, pratos e flautas. Considerada a música devocional mais antiga ainda viva no Nepal, nasceu nas cortes Malla e hoje é cantada principalmente por agricultores.",
+ "seconds": 18.215,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

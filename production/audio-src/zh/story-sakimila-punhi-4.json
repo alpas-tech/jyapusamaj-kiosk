@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-4",
+ "hash": "c0980d679a25",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7164,
+ "text": "傍晚，赞歌班演唱达帕赞歌，之后，图案上的谷粒作为受过祝福的食物分给信众。",
+ "seconds": 7.85,
+ "charsPerSec": 4.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

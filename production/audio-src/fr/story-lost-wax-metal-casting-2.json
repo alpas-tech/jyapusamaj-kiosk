@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-2",
+ "hash": "b1cf850c9600",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7956,
+ "text": "La figure de cire est recouverte d’une argile fine mêlée de bouse de vache, puis d’une argile plus épaisse mêlée de balle de riz. Chaque couche doit sécher avant la suivante.",
+ "seconds": 10.995,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

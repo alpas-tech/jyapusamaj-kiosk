@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-3",
+ "hash": "7f3410747e4f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7147,
+ "text": "一个吃人的食人魔古鲁马帕走近了。凯什·钱德拉叫他舅舅，请他把黄金扛回家，并许诺给他一场盛宴，以及任何一个父母喊出他名字的孩子。",
+ "seconds": 13.795,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-5",
+ "hash": "460be932f768",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7541,
+ "text": "如今，有些约玛丽被捏成拉克希米、甘尼什或俱毗罗的形状，放进谷仓，感谢丰收，孩子们则挨家挨户唱着歌讨一份。",
+ "seconds": 10.65,
+ "charsPerSec": 4.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

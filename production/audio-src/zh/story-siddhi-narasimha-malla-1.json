@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-1",
+ "hash": "04d588b95dc5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7333,
+ "text": "悉地纳罗辛哈马拉1606年出生在帕坦。1619年，加德满都的国王去世时，他宣布帕坦独立，自己成为国王。",
+ "seconds": 12.22,
+ "charsPerSec": 4.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhusya",
+ "hash": "e396b08d85b8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7200,
+ "text": "ブシャのシンバル。 ブシャは、ディメとダーの太鼓の合奏のリズムの周期を刻む、一対の大きな金属のシンバルです。カトマンズでは、2枚の板がわざと不揃いで、持ち方も異なります。",
+ "seconds": 17.14,
+ "charsPerSec": 4.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

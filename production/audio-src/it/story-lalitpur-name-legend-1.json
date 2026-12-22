@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-1",
+ "hash": "5fb88aa7799f",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7238,
+ "text": "Tanto tempo fa un contadino di Kathmandu malato di lebbra portò la sua mucca a pascolare dove l'erba era migliore, vicino all'odierno Kumbheshwar a Patan.",
+ "seconds": 10.425,
+ "charsPerSec": 14.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

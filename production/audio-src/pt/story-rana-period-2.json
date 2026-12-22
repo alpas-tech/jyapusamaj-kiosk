@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-2",
+ "hash": "af2dc1740f85",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7582,
+ "text": "Em 1854, um novo código de leis colocou todos os Newar numa única categoria de casta. Algumas famílias Newar serviram aos governantes como funcionários, mas os Newar não puderam entrar no exército até 1951.",
+ "seconds": 16.695,
+ "charsPerSec": 12.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

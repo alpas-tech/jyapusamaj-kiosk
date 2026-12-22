@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-4",
+ "hash": "041eb07bb525",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7962,
+ "text": "Il primo giorno della luna crescente durante lo Swanti i Newar celebrano il Capodanno con il Mha Puja, un culto del proprio corpo e della propria anima, pregando per una lunga vita.",
+ "seconds": 11.425,
+ "charsPerSec": 15.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

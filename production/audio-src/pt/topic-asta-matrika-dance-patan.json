@@ -1,0 +1,20 @@
+{
+ "id": "topic-asta-matrika-dance-patan",
+ "hash": "85bc2ba28e49",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7862,
+ "text": "Dança Asta Matrika de Patan (Gaan Pyakhan). A dança Asta Matrika (Gaan Pyakhan) de Patan é uma dança mascarada de 11 dias durante o Dashain, apresentada por dançarinos shakya e bajracharya no Mul Chowk e no Mangal Bazar. Representa as oito deusas-mães e outras divindades, para afastar os \"oito grandes medos\".",
+ "seconds": 20.015,
+ "charsPerSec": 15.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

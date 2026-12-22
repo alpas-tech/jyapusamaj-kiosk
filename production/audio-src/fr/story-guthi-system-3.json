@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-3",
+ "hash": "1a06a8c00eb2",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7850,
+ "text": "Quand un membre mourait, les autres membres du guthi venaient aider la famille à organiser les funérailles et les rites qui suivaient. Des guthi funéraires existent dans toutes les castes newar.",
+ "seconds": 11.845,
+ "charsPerSec": 16.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

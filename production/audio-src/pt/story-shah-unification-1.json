@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-1",
+ "hash": "ed9bf714be2b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7857,
+ "text": "Prithvi Narayan Shah, rei do estado montanhês de Gorkha, passou muitos anos tentando conquistar as ricas cidades do Vale de Katmandu.",
+ "seconds": 8.075,
+ "charsPerSec": 16.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

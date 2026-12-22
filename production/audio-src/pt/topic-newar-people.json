@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-people",
+ "hash": "cfac45dce142",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7337,
+ "text": "O povo Newar (Newa). Os Newar são o povo indígena do Vale de Katmandu e de seus arredores. Suas cidades, templos, ofícios, festivais e língua, o Nepal Bhasa, formam grande parte do patrimônio histórico do Nepal, incluindo a cidade de Lalitpur (Patan).",
+ "seconds": 16.39,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

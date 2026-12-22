@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-2",
+ "hash": "c7b54f31864a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7990,
+ "text": "子どもが牛の格好をしたり、家族が竹で背の高い牛を作ったりします。亡くなった人は、牛の尻尾につかまって、あの世の川を渡ると信じられています。",
+ "seconds": 15.595,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

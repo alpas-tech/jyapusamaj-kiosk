@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "14396c317c2a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7340,
+ "text": "孫たちが、山車を引いたり担いだりして町を巡り、音楽が奏でられ、掃除をする人が道を清めます。神の祭りとまったく同じです。",
+ "seconds": 14.27,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

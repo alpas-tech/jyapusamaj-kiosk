@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-1",
+ "hash": "cae0faf18a7d",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7174,
+ "text": "Caminhe por um beco antigo numa cidade Newar e você poderá encontrar pequenos buracos triangulares numa parede. É um santuário de Nasa Dyah, deus da música e da dança.",
+ "seconds": 10.72,
+ "charsPerSec": 15.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

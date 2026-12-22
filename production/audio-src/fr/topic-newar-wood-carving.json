@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-wood-carving",
+ "hash": "ea7b52cc6c94",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7341,
+ "text": "La sculpture sur bois newar. Les sculpteurs newar ont rempli la vallée de Katmandou de jambes de force de toit, de toranas au-dessus des portes, de fenêtres et de piliers sculptés. Le plus ancien torana en bois connu est daté au radiocarbone de 900–1030 de notre ère. Les familles shilpakar (« travailleurs du bois ») de Bhaktapur et de Patan et les ateliers de Bungamati maintiennent cet art en vie.",
+ "seconds": 26.86,
+ "charsPerSec": 14.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

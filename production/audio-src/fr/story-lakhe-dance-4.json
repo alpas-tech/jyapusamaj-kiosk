@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-4",
+ "hash": "3bd46282a792",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7628,
+ "text": "Un petit garçon appelé Jhyalincha taquine le Lakhe et s’enfuit. Le Lakhe le poursuit, mais le garçon lui échappe toujours dans la foule. On dit que le garçon représente les maladies que le Lakhe chasse de la ville.",
+ "seconds": 13.84,
+ "charsPerSec": 15.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

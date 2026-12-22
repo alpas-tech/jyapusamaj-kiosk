@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-day",
+ "hash": "b8c08292476e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7681,
+ "text": "贾普日（贾普迪瓦斯）。 贾普日是庆祝贾普人身份与文化的年度节日，在约玛丽月圆节，即孟西尔月（11至12月）的月圆之日举行。加德满都的主要活动包括配有传统音乐的文化游行，以及在巴桑塔布尔举办的活动，国家领导人出席。",
+ "seconds": 23.465,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-5",
+ "hash": "4561cce179cd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7611,
+ "text": "8日後に柱が降ろされ、祭りはまた一年、幕を閉じます。",
+ "seconds": 6.8,
+ "charsPerSec": 3.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

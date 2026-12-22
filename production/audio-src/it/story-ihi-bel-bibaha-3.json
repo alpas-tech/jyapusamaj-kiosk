@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-3",
+ "hash": "603e829dea0b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7014,
+ "text": "Nell'arco di due giorni il sacerdote guida i riti. Ogni padre tiene la figlia sulle ginocchia e la dona al dio, e la bambina compie sette passi simbolici.",
+ "seconds": 10.645,
+ "charsPerSec": 14.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-2",
+ "hash": "c892861bb970",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7573,
+ "text": "他把一根木桩打进地里，水涌了出来。那天傍晚，一位国王经过这里。",
+ "seconds": 8.395,
+ "charsPerSec": 3.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

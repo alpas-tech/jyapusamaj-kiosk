@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-3",
+ "hash": "58807592cc13",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7790,
+ "text": "圣线节月圆的前夜，一座金色的林伽被抬出来，安放在水池中央的基座上。",
+ "seconds": 7.475,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

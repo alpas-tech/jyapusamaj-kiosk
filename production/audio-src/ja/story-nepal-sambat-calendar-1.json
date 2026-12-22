@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-1",
+ "hash": "8b8a2503fcc6",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7256,
+ "text": "879年、カトマンズ盆地で、年の新しい数え方が始まりました。これはネパール暦、ネパールの紀元と呼ばれるようになりました。",
+ "seconds": 13.32,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

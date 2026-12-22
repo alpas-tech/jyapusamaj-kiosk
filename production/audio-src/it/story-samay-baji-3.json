@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "95d835fa1fde",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7794,
+ "text": "Con il tempo molte famiglie hanno aggiunto carne di bufalo speziata e un po' di aila. Si dice che dolci come il lakhamari si siano uniti al piatto solo negli anni 1970.",
+ "seconds": 12.47,
+ "charsPerSec": 13.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

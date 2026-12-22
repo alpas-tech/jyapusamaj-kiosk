@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-1",
+ "hash": "483143057326",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7436,
+ "text": "Avant que la peinture ne touche le tissu, le peintre choisit une divinité et l’étudie dans les anciens textes sanskrits, pour que chaque main, chaque couleur et chaque symbole soit juste.",
+ "seconds": 10.75,
+ "charsPerSec": 17.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-2",
+ "hash": "7eaf5241c8a4",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7116,
+ "text": "一位仪式主持者、奇特拉卡尔画师和陶工，为仪式准备彩绘的陶罐、一座小小的泥佛塔和一幅特别的画。",
+ "seconds": 9.9,
+ "charsPerSec": 4.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

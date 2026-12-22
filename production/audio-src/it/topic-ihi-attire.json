@@ -1,0 +1,20 @@
+{
+ "id": "topic-ihi-attire",
+ "hash": "fe36560e0654",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7522,
+ "text": "Abiti dell'Ihi e del Bahra (abito del rito di passaggio delle bambine). All'Ihi, il matrimonio simbolico di una bambina, e al successivo rito del Bahra, le bambine newa vengono vestite come spose di rosso e oro, con gioielli d'oro. Tra i Jyapu, la bambina dell'Ihi riceve un ihi parsi che segna la fine dell'abbigliamento infantile.",
+ "seconds": 20.89,
+ "charsPerSec": 15.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

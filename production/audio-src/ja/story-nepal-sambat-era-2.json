@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-2",
+ "hash": "b3eb9e9fcfa2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7224,
+ "text": "シャンカダル・サクワという商人が砂を集めました。それが金に変わったとき、彼はそれを自分のものにせず、人々の借金を返すために使いました。",
+ "seconds": 14.37,
+ "charsPerSec": 4.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-2",
+ "hash": "0bb1ef235e43",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7885,
+ "text": "As mulheres esticavam longos fios de urdidura ao longo da rua, uma cena comum nas cidades do vale até meados do século vinte.",
+ "seconds": 8.2,
+ "charsPerSec": 15.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

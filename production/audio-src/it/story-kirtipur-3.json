@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-3",
+ "hash": "81f13e4ae447",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7895,
+ "text": "Nel 1767, dopo un lungo assedio e un tradimento dall'interno, Kirtipur si arrese con la promessa di clemenza. Invece il re ordinò di tagliare il naso a molte persone. Da allora gli scrittori hanno registrato questa crudele punizione.",
+ "seconds": 19.165,
+ "charsPerSec": 12.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

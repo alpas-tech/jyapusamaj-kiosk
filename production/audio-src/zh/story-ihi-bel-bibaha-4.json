@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-4",
+ "hash": "19a5f9af9376",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7121,
+ "text": "因为她的第一位丈夫是一位不死的神，许多人说纽瓦尔女子永远不算真正的寡妇。伊希之后，她成为家庭和种姓的正式成员。",
+ "seconds": 13.045,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

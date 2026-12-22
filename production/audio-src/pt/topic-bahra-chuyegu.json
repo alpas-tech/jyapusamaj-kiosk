@@ -1,0 +1,20 @@
+{
+ "id": "topic-bahra-chuyegu",
+ "hash": "7af02b6858f7",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7588,
+ "text": "Bahra Chuyegu (o rito de reclusão das meninas). O Bahra é um rito Newar realizado antes da primeira menstruação da menina. Ela fica em um quarto escuro, longe da luz do sol e dos homens, por cerca de onze ou doze dias, e depois sai vestida de noiva e saúda o sol.",
+ "seconds": 16.69,
+ "charsPerSec": 15.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

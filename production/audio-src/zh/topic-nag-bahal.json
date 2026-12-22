@@ -1,0 +1,20 @@
+{
+ "id": "topic-nag-bahal",
+ "hash": "3f5992ecee86",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7109,
+ "text": "纳格巴哈尔。 纳格巴哈尔是帕坦中心一座开阔的大庭院，原是一座佛教僧院。这里有李查维时期的雕塑和一处古老的石质水口，也是每五年一次的萨迈克大布施的举办地。这里的居民是帕坦两个传统佛教金属铸造社区之一。",
+ "seconds": 23.56,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

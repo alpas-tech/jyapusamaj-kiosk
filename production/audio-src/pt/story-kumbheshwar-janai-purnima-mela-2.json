@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-2",
+ "hash": "a2d5e20d1914",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7841,
+ "text": "As pessoas acreditam que seu lago é alimentado por Gosainkunda, um lago sagrado do Himalaia. Uma história local conta que o Senhor Ram atirou uma flecha aqui e trouxe essa água para Patan.",
+ "seconds": 11.645,
+ "charsPerSec": 16.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "b9cd7d99180b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7786,
+ "text": "Um idoso oferece a primeira porção de pudim de arroz. Depois, os parentes se revezam para alimentar o bebê e lhe dão pequenas provas de uma travessa de latão com muitas comidas.",
+ "seconds": 11.295,
+ "charsPerSec": 15.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

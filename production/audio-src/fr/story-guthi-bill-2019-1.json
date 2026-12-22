@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-1",
+ "hash": "331ba1da401d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7061,
+ "text": "Le 29 avril 2019, un projet de loi a été déposé à l’Assemblée nationale du Népal. Il proposait une nouvelle commission qui pourrait reprendre à la fois les guthi publics et privés, les fondations qui font vivre les temples et les fêtes.",
+ "seconds": 16.27,
+ "charsPerSec": 14.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

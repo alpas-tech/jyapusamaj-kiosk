@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-2",
+ "hash": "ca4067693960",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7837,
+ "text": "Seu elefante branco, Pulukisi, ficou sozinho e começou a vagar pelas ruas, procurando seu dono.",
+ "seconds": 6.05,
+ "charsPerSec": 15.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

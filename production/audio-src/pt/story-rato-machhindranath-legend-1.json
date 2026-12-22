@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-1",
+ "hash": "ee90eb70e656",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7619,
+ "text": "Há muito tempo, o Vale de Katmandu secou. Os rios diminuíram e os campos racharam. A seca durou anos, e as pessoas não sabiam por quê.",
+ "seconds": 9.84,
+ "charsPerSec": 13.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

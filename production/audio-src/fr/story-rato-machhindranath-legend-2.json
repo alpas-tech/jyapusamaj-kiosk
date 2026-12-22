@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-2",
+ "hash": "6085ad046146",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7568,
+ "text": "Des sages découvrirent la cause. Le grand yogi Gorakhnath méditait assis sur les serpents dont la tâche était d’apporter la pluie. Tant qu’il restait assis, aucune pluie ne pouvait tomber.",
+ "seconds": 12.715,
+ "charsPerSec": 14.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "8cf7cda24123",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7753,
+ "text": "Lapte (prato de folha). O lapte é o prato de folha em que se serve o banquete Newar, feito costurando folhas da árvore sal. Dá nome ao banquete tradicional, lapte bhwey, e é uma louça sem plástico e compostável.",
+ "seconds": 13.515,
+ "charsPerSec": 15.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

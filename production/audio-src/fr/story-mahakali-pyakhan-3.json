@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-3",
+ "hash": "cf89b4da529e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7931,
+ "text": "Mahakali, Kumari et Mahalakshmi, avec leurs suivantes, préparent leur attaque. L’une après l’autre, elles combattent les démons, et entre les combats leurs suivantes dansent.",
+ "seconds": 10.345,
+ "charsPerSec": 16.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

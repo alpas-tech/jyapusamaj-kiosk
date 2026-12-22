@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-day",
+ "hash": "08c0526d3f85",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7903,
+ "text": "Giornata jyapu (Jyapu Diwas). La Giornata jyapu è una celebrazione annuale dell'identità e della cultura jyapu che si tiene a Yomari Punhi, il plenilunio di Mangsir (novembre–dicembre). L'evento principale a Kathmandu comprende un corteo culturale con musica tradizionale e un programma a Basantapur, con la presenza di leader nazionali.",
+ "seconds": 22.265,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

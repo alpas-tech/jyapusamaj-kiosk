@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-5",
+ "hash": "e0f5881b5a77",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7470,
+ "text": "A proibição de escrever em Nepal Bhasa foi suspensa em 1946, e em 1951 o domínio Rana chegou ao fim. Os escritores que haviam mantido viva a sua língua tornaram-se heróis da cultura Newar.",
+ "seconds": 14.595,
+ "charsPerSec": 12.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-3",
+ "hash": "9882a45e6f23",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7165,
+ "text": "Nel giorno principale l'anziano sale su un carro di legno decorato, con occhi protettivi sulle ruote.",
+ "seconds": 6.7,
+ "charsPerSec": 15.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

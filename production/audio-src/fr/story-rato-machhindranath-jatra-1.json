@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-1",
+ "hash": "cc059b73de23",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7743,
+ "text": "Il y a longtemps, dit la légende, la vallée connut douze ans sans pluie. On croyait que les serpents qui apportent la pluie étaient retenus immobiles par le gourou en méditation Gorakhnath. Seul Machhindranath pouvait les libérer.",
+ "seconds": 14.365,
+ "charsPerSec": 16.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

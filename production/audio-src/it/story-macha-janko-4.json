@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-4",
+ "hash": "7d86ff013b6e",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7111,
+ "text": "Davanti al neonato si mettono una penna, un libro, un pezzo di argilla e un po' d'oro. Tutti guardano quale afferrerà per primo e ridono su cosa potrebbe significare.",
+ "seconds": 10.895,
+ "charsPerSec": 15.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

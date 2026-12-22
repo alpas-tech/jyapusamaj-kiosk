@@ -1,0 +1,20 @@
+{
+ "id": "topic-ta",
+ "hash": "9df4231cff6a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7292,
+ "text": "Pratos ta (tah). O ta é um pequeno par de pratos unidos por um cordão. Marca o tempo no canto dapha e na música de Gunla, e pequenos ta acompanham as canções sagradas da dança Charya.",
+ "seconds": 11.99,
+ "charsPerSec": 15.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

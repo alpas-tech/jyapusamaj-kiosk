@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-3",
+ "hash": "17a891ae2907",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7179,
+ "text": "整整一天，人们从一个庭院走到另一个庭院，在每座小支提前留下灯、米和硬币。许多人赤脚而行并斋戒。一位祭司邀请佛陀降临每一站。",
+ "seconds": 15.74,
+ "charsPerSec": 3.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

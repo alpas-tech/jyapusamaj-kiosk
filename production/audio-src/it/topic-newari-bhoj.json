@@ -1,0 +1,20 @@
+{
+ "id": "topic-newari-bhoj",
+ "hash": "24e70d8d3919",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7391,
+ "text": "Il banchetto newar (bhwey). Il banchetto newar (bhwey o bhoj) è un lungo pasto ordinato, servito su piatti di foglie a ospiti seduti in fila su stuoie di paglia, dal più anziano. I piatti arrivano in una sequenza fissa, che comincia con il riso schiacciato e finisce con lo yogurt e la frutta fresca.",
+ "seconds": 19.59,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

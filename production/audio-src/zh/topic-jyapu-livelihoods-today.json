@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-livelihoods-today",
+ "hash": "7046d220d5f8",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7529,
+ "text": "贾普人的生计：从田野到城市。 几个世纪以来，贾普人在加德满都谷地的平原上耕种，种出了加德满都大部分的新鲜蔬菜。自1960年代土地改革以来，地价上涨、教育普及和城市扩张，让许多贾普家庭转向经商、领薪水的工作和出租房产，而农耕本身则越来越难以维持。",
+ "seconds": 26.415,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

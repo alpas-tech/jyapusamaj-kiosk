@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-2",
+ "hash": "f49d860b5af3",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7005,
+ "text": "Nel 1641 il re diede inizio a un dramma danzato nel mese di Kartik. Gli attori avrebbero raccontato le storie degli dèi su un palcoscenico di pietra nella Piazza Durbar di Patan, e la rappresentazione stessa avrebbe protetto il regno.",
+ "seconds": 17.995,
+ "charsPerSec": 13.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

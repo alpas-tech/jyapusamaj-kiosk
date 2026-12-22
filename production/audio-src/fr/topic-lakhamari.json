@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhamari",
+ "hash": "d6e7121a8d2a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7296,
+ "text": "Lakhamari. Le lakhamari est une grande sucrerie newar croustillante, en pâte frite enrobée de sucre, que l’on fait en de nombreuses formes. Il est surtout connu comme sucrerie de mariage : la famille du marié l’envoie à la famille de la mariée avec le faire-part de mariage.",
+ "seconds": 18.24,
+ "charsPerSec": 15.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "631c82e409bc",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7651,
+ "text": "Avec le temps, beaucoup de familles ont ajouté de la viande de buffle épicée et un peu d’aila. On dit que des sucreries comme le lakhamari ne se sont jointes au plateau que dans les années 1970.",
+ "seconds": 13.045,
+ "charsPerSec": 14.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-4",
+ "hash": "9745942cc0f8",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7188,
+ "text": "Todo Dashain, do Ghatasthapana em diante, por onze dias, as deusas mascaradas dançam no Mul Chowk e no Mangal Bazar. No último dia, todas dançam juntas.",
+ "seconds": 10.145,
+ "charsPerSec": 14.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

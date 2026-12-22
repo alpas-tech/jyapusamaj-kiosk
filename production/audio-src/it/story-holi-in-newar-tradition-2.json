@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-2",
+ "hash": "22e8ba61c44c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7704,
+ "text": "Una lunga canna di bambù viene avvolta in stoffa gialla e sormontata da un ombrello a tre piani di stoffa colorata e da un ramo di melograno.",
+ "seconds": 9.025,
+ "charsPerSec": 15.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

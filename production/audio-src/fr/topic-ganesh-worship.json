@@ -1,0 +1,20 @@
+{
+ "id": "topic-ganesh-worship",
+ "hash": "fb3b2ffc299e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7544,
+ "text": "Le culte de Ganesh chez les Newar. Ganesh, le dieu à tête d’éléphant qui écarte les obstacles, est vénéré en premier dans tous les rites newar, par les hindous comme par les bouddhistes. Chaque quartier newar a son sanctuaire de Ganesh, et quatre grands temples de Binayak gardent la vallée.",
+ "seconds": 18.015,
+ "charsPerSec": 16.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

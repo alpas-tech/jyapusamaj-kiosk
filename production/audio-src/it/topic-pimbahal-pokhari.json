@@ -1,0 +1,20 @@
+{
+ "id": "topic-pimbahal-pokhari",
+ "hash": "0aea99e2e6ed",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7085,
+ "text": "Pimbahal Pokhari. Un grande stagno storico nella parte occidentale di Patan, dominato da un tempio a pagoda a tre tetti dedicato alla dea Chandeshwari (1663) e da un'antica stupa bianca. La leggenda dice che i demoni Lakhe lo scavarono per ordine di un maestro tantrico, Gaya Bajya.",
+ "seconds": 20.59,
+ "charsPerSec": 13.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

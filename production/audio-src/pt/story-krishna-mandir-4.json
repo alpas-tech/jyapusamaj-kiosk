@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-4",
+ "hash": "9c45f8edb619",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7015,
+ "text": "O terremoto de 2015 rachou seus pilares e suas pedras de canto. Artesãos de Patan e de Bhaktapur reassentaram cada pedra de canto com argamassa de cal, e em 2018 os peregrinos voltaram.",
+ "seconds": 13.57,
+ "charsPerSec": 13.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

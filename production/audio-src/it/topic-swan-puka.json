@@ -1,0 +1,20 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "2cb7dac4cae1",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7278,
+ "text": "Swan puka. Lo swan puka è un piatto da banchetto newar di polmoni riempiti con una pastella speziata, bolliti, affettati e fritti. Tradizionalmente si serve alle cene speciali dopo la portata principale e prima del dessert.",
+ "seconds": 15.715,
+ "charsPerSec": 14.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-1",
+ "hash": "e4829db0bc87",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7314,
+ "text": "テチョ・ジャトラのために、ネワールのグティは、朝早くから、約300リットルの水が入った鍋の下に火を入れます。",
+ "seconds": 11.275,
+ "charsPerSec": 4.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

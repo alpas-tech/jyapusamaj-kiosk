@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-5",
+ "hash": "6a94addf8965",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7376,
+ "text": "Depois de circundar a cidade velha e suas quatro estupas de Ashoka, os caminhantes voltam tarde da noite, cansados, tendo deixado suas oferendas em cerca de 1.400 santuários pelo caminho.",
+ "seconds": 12.175,
+ "charsPerSec": 15.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

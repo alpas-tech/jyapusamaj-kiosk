@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-2",
+ "hash": "bae3bc1dd37f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7402,
+ "text": "布に水牛のにかわと白い粘土を塗り、絵の具をのせる準備ができるまで、石でなめらかにこすります。",
+ "seconds": 9.275,
+ "charsPerSec": 4.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

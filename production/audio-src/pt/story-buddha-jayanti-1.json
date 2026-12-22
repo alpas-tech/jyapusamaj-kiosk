@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-1",
+ "hash": "fe5f2416d8aa",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7167,
+ "text": "O Buda nasceu em Lumbini, que fica no atual Nepal. Os budistas lembram seu nascimento na lua cheia de Vaisakha.",
+ "seconds": 7.27,
+ "charsPerSec": 15.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

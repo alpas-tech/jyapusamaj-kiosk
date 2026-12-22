@@ -1,0 +1,20 @@
+{
+ "id": "topic-saptapatal-pond",
+ "hash": "692a49abef1b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7711,
+ "text": "Renascimento do lago Saptapatal (Saptapatal Pokhari). Saptapatal Pokhari é um lago histórico em Lagankhel, Lalitpur, ligado pelas fontes à era Licchavi e ao antigo sistema de águas de Patan. Depois de quase ser perdido por invasões, os moradores travaram uma batalha judicial de cerca de 15 anos, e a Prefeitura Metropolitana de Lalitpur restaurou o lago e o abriu em agosto de 2026.",
+ "seconds": 24.94,
+ "charsPerSec": 15.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

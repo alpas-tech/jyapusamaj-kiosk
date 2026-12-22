@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-4",
+ "hash": "b5d16637bbc2",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7606,
+ "text": "Chaque année, sa statue parcourt Patan dans un haut char pendant environ deux mois, jusqu’à Jawalakhel, où son gilet sacré est montré à la foule.",
+ "seconds": 8.775,
+ "charsPerSec": 16.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

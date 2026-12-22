@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-3",
+ "hash": "a3e9bad70180",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7349,
+ "text": "Só o próprio mestre de Gorakhnath, Machhindranath, podia fazê-lo se levantar. Numa versão, o rei de Bhaktapur, um tântrico de Katmandu e um agricultor de Patan partiram juntos para trazer o deus ao vale.",
+ "seconds": 12.62,
+ "charsPerSec": 16.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

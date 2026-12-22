@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-2",
+ "hash": "d67ee5eca733",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7726,
+ "text": "Voltou para casa com uma imagem do Buda e construiu para ela um pequeno santuário em Patan.",
+ "seconds": 5.475,
+ "charsPerSec": 16.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

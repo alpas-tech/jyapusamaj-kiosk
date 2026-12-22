@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-1",
+ "hash": "5af97f7989b5",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7728,
+ "text": "La légende dit qu’un roi malla rêva que la déesse lui demandait de montrer au peuple son combat contre les démons, afin que la paix revienne sur le pays.",
+ "seconds": 9.075,
+ "charsPerSec": 16.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

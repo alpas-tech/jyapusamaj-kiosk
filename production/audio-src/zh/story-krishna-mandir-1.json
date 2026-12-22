@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-1",
+ "hash": "dc05b42088f2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7134,
+ "text": "传说帕坦的悉地纳罗辛哈马拉国王梦见克里希纳神和拉达就站在他的王宫前。",
+ "seconds": 7.925,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

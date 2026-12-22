@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhamari",
+ "hash": "6141f9969eba",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7680,
+ "text": "ラカマリ。 ラカマリは、揚げた生地に砂糖をまぶした大きくてさくさくしたネワールのお菓子で、さまざまな形に作られます。結婚式のお菓子として最も知られ、新郎の家が結婚式の招待状とともに新婦の家へ贈ります。",
+ "seconds": 20.44,
+ "charsPerSec": 4.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

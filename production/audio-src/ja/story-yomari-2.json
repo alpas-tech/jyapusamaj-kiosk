@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-2",
+ "hash": "7373de5b91b9",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7375,
+ "text": "二人は米粉を団子の形にして、甘い糖蜜とゴマを詰め、蒸しました。隣人たちに分けると、とても喜ばれました。",
+ "seconds": 12.345,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

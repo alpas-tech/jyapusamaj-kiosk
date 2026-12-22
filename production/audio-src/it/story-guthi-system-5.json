@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-5",
+ "hash": "0aff67c9304a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7251,
+ "text": "Eppure i guthi organizzano ancora molte delle grandi processioni della valle, tra cui la festa del carro di Rato Machhindranath a Patan. Nel 2019 migliaia di persone si radunarono a Kathmandu per difenderli.",
+ "seconds": 15.895,
+ "charsPerSec": 13.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

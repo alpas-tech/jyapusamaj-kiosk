@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "c74ff4a3b82d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7907,
+ "text": "Le troisième jour, on honore les vaches, et la nuit les familles installent une nouvelle peinture de Lakshmi, tracent un mandala de sable et offrent des pièces pour la prospérité.",
+ "seconds": 10.5,
+ "charsPerSec": 17.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

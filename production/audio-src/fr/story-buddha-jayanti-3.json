@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-3",
+ "hash": "fa6f8163b46b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7673,
+ "text": "Dans la vallée de Katmandou, on se rend à Swayambhu et à Boudhanath, qui brillent de lampes à beurre, et les bouddhistes newar célèbrent ce jour sous le nom de Swanya Punhi.",
+ "seconds": 10.275,
+ "charsPerSec": 16.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

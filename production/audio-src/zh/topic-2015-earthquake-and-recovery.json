@@ -1,0 +1,20 @@
+{
+ "id": "topic-2015-earthquake-and-recovery",
+ "hash": "fc17d02914c9",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7205,
+ "text": "2015年地震与帕坦的遗产复原。 2015年4月25日的地震摧毁或损坏了帕坦杜巴广场的许多马拉时期古迹，包括查尔那拉扬神庙和哈里尚卡尔神庙。其后十年间，当地志愿者、工匠、考古部门和加德满都谷地保护信托重建了这些古迹，大部分使用原有材料。",
+ "seconds": 26.19,
+ "charsPerSec": 4.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

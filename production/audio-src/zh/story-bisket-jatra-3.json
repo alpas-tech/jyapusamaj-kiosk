@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-3",
+ "hash": "36f2c756cf65",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7070,
+ "text": "城镇上半部和下半部的人朝相反的方向拉神车的绳索。获胜的一方把神车拉到自己这边。",
+ "seconds": 10.145,
+ "charsPerSec": 3.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

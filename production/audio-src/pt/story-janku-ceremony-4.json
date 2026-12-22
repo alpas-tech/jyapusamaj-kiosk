@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "a49610c187a4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7436,
+ "text": "Os netos puxam ou carregam o carro pela cidade, com música e um varredor limpando o caminho, como num festival de um deus.",
+ "seconds": 7.375,
+ "charsPerSec": 16.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

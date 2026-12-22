@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-day",
+ "hash": "4641d2eca6cf",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7463,
+ "text": "ジャプの日（ジャプ・ディワス）。 ジャプの日は、マンシル月（11～12月）の満月であるヨマリ・プンヒに行われる、ジャプのアイデンティティと文化を祝う毎年の催しです。カトマンズでの主な行事には、伝統音楽を伴う文化行進と、バサンタプルでの式典があり、国の指導者も出席します。",
+ "seconds": 26.015,
+ "charsPerSec": 5.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

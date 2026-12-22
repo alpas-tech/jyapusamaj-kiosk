@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-1",
+ "hash": "99bd6d2c6803",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7430,
+ "text": "民話によると、ある王女の花婿が次々に亡くなり、二匹の蛇に殺されていました。女神バドラカーリーの助けで、勇敢な若者が蛇を倒し、この祭りを始めました。",
+ "seconds": 18.12,
+ "charsPerSec": 4.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

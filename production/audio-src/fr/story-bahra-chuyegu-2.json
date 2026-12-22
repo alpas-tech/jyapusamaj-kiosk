@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-2",
+ "hash": "924973a5deca",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7167,
+ "text": "Elle ne doit voir ni le soleil ni aucun homme, pas même son père. Les premiers jours, elle ne mange pas de sel et ne se regarde pas dans un miroir. Une petite poupée-esprit est assise dans un coin.",
+ "seconds": 13.09,
+ "charsPerSec": 15.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

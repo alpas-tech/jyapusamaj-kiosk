@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-1",
+ "hash": "2de795b32c15",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7349,
+ "text": "Numa oficina doméstica de Patan, um artesão aquece cera de abelha misturada com resina e óleo e modela lentamente uma divindade em cera.",
+ "seconds": 8.825,
+ "charsPerSec": 15.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

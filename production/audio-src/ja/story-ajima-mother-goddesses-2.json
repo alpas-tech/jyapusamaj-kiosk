@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-2",
+ "hash": "ecfdba66ba1d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7208,
+ "text": "仏陀は彼女の子どもたちを隠しました。取り乱したハーラティはあちこち探し回り、ほかの母親たちがどんな気持ちだったかを、ようやく理解しました。",
+ "seconds": 14.995,
+ "charsPerSec": 4.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

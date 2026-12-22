@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-3",
+ "hash": "f9049f17c5b6",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7650,
+ "text": "この話を覚えておくために、今も毎日、閉門の前に中庭でネズミに餌が与えられます。",
+ "seconds": 9.275,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

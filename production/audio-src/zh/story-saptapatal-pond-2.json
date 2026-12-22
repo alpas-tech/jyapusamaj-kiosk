@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-2",
+ "hash": "03f8734e3b5f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7239,
+ "text": "道路切断了水渠，水塘干涸了。多年来，房屋盖到它的土地上，它缩成了一小片长着草、堆着垃圾的空地。",
+ "seconds": 11.045,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-4",
+ "hash": "eac9f7c6e433",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7582,
+ "text": "Sa dernière œuvre fut un Bouddha Shakyamuni doré de plus de trois mètres de haut, près de Swayambhu. Il mourut en 1957, et ses fils l’achevèrent.",
+ "seconds": 10.395,
+ "charsPerSec": 13.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-literature",
+ "hash": "505dd9ffa259",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7672,
+ "text": "纽瓦尔文学。 纽瓦尔文学从14世纪的医学和法律典籍，经马拉时代的宫廷诗歌和舞剧，一直延续到20世纪的文艺复兴和现代写作，其中许多作品是在审查之下，甚至在狱中写成的。",
+ "seconds": 17.67,
+ "charsPerSec": 4.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

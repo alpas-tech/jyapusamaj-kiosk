@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-4",
+ "hash": "618ae2ee06b5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7818,
+ "text": "乐手和舞棍舞者加入进来，到了晚上，喜剧演员拿领导人和社会开玩笑。在帕坦，游行较为安静，第二天则属于马塔亚。",
+ "seconds": 12.245,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

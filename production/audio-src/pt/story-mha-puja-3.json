@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-3",
+ "hash": "3b6db70eda9f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7312,
+ "text": "Sentados do mais velho ao mais novo, cada pessoa recebe o tika, um longo pavio aceso, um fio sagrado e uma cesta de frutas com cidra, para ter vida longa.",
+ "seconds": 9.375,
+ "charsPerSec": 16.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

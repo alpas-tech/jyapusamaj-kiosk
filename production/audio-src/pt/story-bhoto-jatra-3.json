@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-3",
+ "hash": "b3c01ea970e8",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7086,
+ "text": "Mais tarde, em Jawalakhel, o agricultor viu um estranho usando seu colete. Nenhum dos dois pôde provar que era seu, e então o colete foi entregue à divindade Bunga Dyah para guardar.",
+ "seconds": 11.22,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

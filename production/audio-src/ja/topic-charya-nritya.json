@@ -1,0 +1,20 @@
+{
+ "id": "topic-charya-nritya",
+ "hash": "0d2bd74b86a3",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7051,
+ "text": "チャリヤ・ニリティヤ（チャリヤの踊り）。 チャリヤ・ニリティヤは、ネワールの金剛乗仏教の瞑想的な儀礼舞踊で、伝統的にヴァジュラチャリヤとシャキャの僧が演じます。踊り手はマンジュシュリー、観音、ヴァジュラヨーギニーなどの神になりきり、チャリヤ・ギティの歌が伴います。",
+ "seconds": 22.715,
+ "charsPerSec": 5.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-2",
+ "hash": "3e64117b2990",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7118,
+ "text": "每年春天，神像从贾纳巴哈被请到杜巴大道，安放在一辆高大的神车里，伴着号角和火枪鸣放的礼炮。",
+ "seconds": 9.575,
+ "charsPerSec": 4.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "f8a0b1fec746",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7115,
+ "text": "Le riz et les loyers tirés des terres du guthi payaient les réparations des temples, les fontaines de pierre, les abris publics, les festins et les fêtes. Chaque guthi était dirigé par son plus ancien membre, appelé le thakali.",
+ "seconds": 14.22,
+ "charsPerSec": 15.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-4",
+ "hash": "00aa2ab36168",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7329,
+ "text": "忽必烈下令在都城，也就是今天的北京，建一座大白塔。阿尼哥参与了设计，白塔于1279年落成开光。塔高约五十一米，至今仍矗立在妙应寺。",
+ "seconds": 16.29,
+ "charsPerSec": 3.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

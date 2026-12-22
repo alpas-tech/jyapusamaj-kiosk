@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-1",
+ "hash": "93c5bed56f39",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7330,
+ "text": "1392年前后，贾亚斯提蒂马拉国王在帕坦建造了昆贝什瓦尔神庙，它如今是谷地仅有的两座独立五层神庙之一。",
+ "seconds": 10.775,
+ "charsPerSec": 4.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-1",
+ "hash": "f877af91ee55",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7102,
+ "text": "Le quatorzième jour de la quinzaine sombre de Shrawan, les voisins construisent un démon de paille et de roseaux appelé Gathamuga, ou Ghantakarna, et le dressent au carrefour.",
+ "seconds": 11.0,
+ "charsPerSec": 15.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

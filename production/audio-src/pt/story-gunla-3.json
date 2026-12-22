@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-3",
+ "hash": "f6aba76851e9",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7585,
+ "text": "Os devotos pressionam argila preta em moldes para fazer pequenas estupas, e os mosteiros expõem grandes imagens e pinturas do Buda em seus pátios.",
+ "seconds": 9.05,
+ "charsPerSec": 16.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-4",
+ "hash": "6265c7782377",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7002,
+ "text": "1940年，政府囚禁了许多作家。诗人奇塔达尔·赫里达亚因为用尼泊尔巴萨语写了一首诗而入狱，他在狱中写成了一部关于佛陀一生的长篇史诗。",
+ "seconds": 14.57,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

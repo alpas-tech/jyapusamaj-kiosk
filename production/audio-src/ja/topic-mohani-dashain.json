@@ -1,0 +1,20 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "798a95b781d7",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7243,
+ "text": "モハニ（ネワールのダサイン）。 カウラの明るい半月に行われる、ネワールのダサインの祝いで、大麦の種まき、年長者から順に座る家族の宴、道具への礼拝、大麦の芽と黒いティカによる祝福、パタンの八柱の母神の仮面舞踊があります。",
+ "seconds": 21.67,
+ "charsPerSec": 5.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "10422427cc30",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7779,
+ "text": "演じている間、踊り手は食べず、話さず、座りません。介添えの人たちが彼らを抱えて足をもみ、灯りが絶えず燃え続けます。",
+ "seconds": 12.045,
+ "charsPerSec": 4.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

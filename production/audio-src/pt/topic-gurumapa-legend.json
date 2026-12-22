@@ -1,0 +1,20 @@
+{
+ "id": "topic-gurumapa-legend",
+ "hash": "19d42e042bc1",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7735,
+ "text": "Gurumapa, o ogro de Itum Bahal. Gurumapa é um ogro da floresta, com presas, do folclore de Katmandu. Trazido para Itum Bahal por um jogador chamado Kesh Chandra, passou a levar crianças, até que o povo o transferiu para o campo de Tundikhel em troca de um banquete anual de arroz e carne de búfalo.",
+ "seconds": 18.34,
+ "charsPerSec": 16.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

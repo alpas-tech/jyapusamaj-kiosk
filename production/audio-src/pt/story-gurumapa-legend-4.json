@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-4",
+ "hash": "0a9871906c7c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7109,
+ "text": "Gurumapa passou a viver no sótão de Itum Bahal, e as crianças começaram a desaparecer. Os vizinhos, preocupados, tiveram de encontrar uma solução.",
+ "seconds": 10.02,
+ "charsPerSec": 14.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

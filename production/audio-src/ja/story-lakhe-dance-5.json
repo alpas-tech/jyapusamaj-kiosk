@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-5",
+ "hash": "d9b42a03827c",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7175,
+ "text": "パタンでは、ミ・プワ・ラケが、ガテマンガルの日にサウガルからマンガル・バザールへ進みながら、本物の火を吹きます。町を守るための儀礼です。数十年の沈黙の後、2017年に復活しました。",
+ "seconds": 19.19,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

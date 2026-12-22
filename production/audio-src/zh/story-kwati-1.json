@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-1",
+ "hash": "bcd119bcf38e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7898,
+ "text": "在雨季，农人整日在泥泞的田里插秧。下一次收获之前，米缸里的米越来越少。",
+ "seconds": 9.17,
+ "charsPerSec": 3.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-stone-carving",
+ "hash": "851607814d35",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7950,
+ "text": "ネワールの石彫。 カトマンズ盆地の石彫は、ネパール美術の最初の偉大な時代であるリッチャヴィ時代にさかのぼります。パタンでは、リッチャヴィ時代の仏像、チャイティヤ、マカラの吐水口、トゥシャ・ヒティの72の神々、総石造りのクリシュナ寺院が生まれました。彫刻師たちは今も路地で仕事をし、記念建造物を修復しています。",
+ "seconds": 29.56,
+ "charsPerSec": 5.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhairav-worship",
+ "hash": "c75cf9107ba3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7674,
+ "text": "O culto a Bhairav. Bhairav (Bhairab) é uma forma feroz de Shiva que os Newar honram como guardião de suas cidades e de seu povo. Hindus e budistas o adoram. Santuários de suas muitas formas se espalham pelo vale, entre eles o Batuk Bhairav, em Lagankhel, em Patan, e o Hayagriva Bhairav, em Bungamati.",
+ "seconds": 19.16,
+ "charsPerSec": 15.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

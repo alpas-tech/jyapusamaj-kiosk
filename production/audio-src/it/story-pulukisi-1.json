@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-1",
+ "hash": "d5a44d9af648",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7426,
+ "text": "La storia della festa racconta che il dio Indra fu catturato e imprigionato nella Valle di Kathmandu.",
+ "seconds": 7.1,
+ "charsPerSec": 14.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

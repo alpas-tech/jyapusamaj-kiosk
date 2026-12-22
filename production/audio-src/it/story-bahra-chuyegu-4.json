@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-4",
+ "hash": "e6fb61c1283d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7075,
+ "text": "L'ultima mattina si lava prima dell'alba e si veste da sposa. Vede il sole prima riflesso nell'acqua, poi alza lo sguardo verso di esso, e la famiglia festeggia.",
+ "seconds": 10.77,
+ "charsPerSec": 14.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "10b0f90f7d3d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7399,
+ "text": "地震损坏了水塘，1967年有人计划在它上面建一座市场。居民们拒绝了，如今这里又成了人们在水边聚会的地方。",
+ "seconds": 12.57,
+ "charsPerSec": 4.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

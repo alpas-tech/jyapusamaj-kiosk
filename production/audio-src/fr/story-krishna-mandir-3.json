@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "6a1bd7bb854b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7053,
+ "text": "Des sculpteurs ont rempli les poutres de scènes des deux grandes épopées, le Mahabharata et le Ramayana. Face au temple, Garuda est agenouillé sur une colonne.",
+ "seconds": 10.445,
+ "charsPerSec": 15.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-2",
+ "hash": "718c72ffb793",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7977,
+ "text": "4月のネパールの新年のころ、バクタプルでは、バイラブナートを乗せたパゴダ形の山車が引き出されます。",
+ "seconds": 9.75,
+ "charsPerSec": 5.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

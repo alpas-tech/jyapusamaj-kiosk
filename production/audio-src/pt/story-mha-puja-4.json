@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-4",
+ "hash": "78a5500f0ab2",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7355,
+ "text": "A dona da casa oferece o sagan de iogurte, ovo, peixe e vinho de arroz. Segue-se um banquete, com o prato disposto como um mandala, com oito pratos para as deusas-mães.",
+ "seconds": 10.545,
+ "charsPerSec": 15.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-5",
+ "hash": "15114b9447c4",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7685,
+ "text": "Infine un parente, spesso lo zio materno, porta il neonato al santuario di Ganesh del quartiere per le benedizioni.",
+ "seconds": 7.425,
+ "charsPerSec": 15.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

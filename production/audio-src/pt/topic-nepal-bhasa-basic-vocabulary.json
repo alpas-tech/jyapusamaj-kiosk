@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-bhasa-basic-vocabulary",
+ "hash": "89d688dc1583",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7745,
+ "text": "As primeiras palavras em Nepal Bhasa. Um conjunto inicial de palavras e frases cotidianas em Nepal Bhasa, da saudação \"jwajalapa\" a \"subhay\" (obrigado), reunidas de listas de frases publicadas, para que os visitantes possam cumprimentar as pessoas em Patan no idioma delas.",
+ "seconds": 17.295,
+ "charsPerSec": 15.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

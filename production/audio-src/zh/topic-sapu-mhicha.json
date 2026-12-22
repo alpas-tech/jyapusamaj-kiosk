@@ -1,0 +1,20 @@
+{
+ "id": "topic-sapu-mhicha",
+ "hash": "c6e0de869115",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7678,
+ "text": "萨普姆希恰。 萨普姆希恰是一种罕见的纽瓦尔佳肴：把骨髓塞进小袋状的水牛瓣胃，用线扎好，煮熟后再炸。它出现在特别的节日晚宴上，传统上用来款待女婿。",
+ "seconds": 17.34,
+ "charsPerSec": 4.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

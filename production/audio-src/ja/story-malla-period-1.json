@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-1",
+ "hash": "9c5b01d65506",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7862,
+ "text": "1200年ごろ、アリマッラ王が、サンスクリット語で力士を意味するマッラの名を最初に用いた統治者となりました。交易がよみがえり、盆地の町は大きくなりました。",
+ "seconds": 15.895,
+ "charsPerSec": 4.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

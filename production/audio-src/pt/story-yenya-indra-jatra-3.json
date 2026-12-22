@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-3",
+ "hash": "38040e10b876",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7005,
+ "text": "Todo ano, o festival começa quando um alto mastro com a bandeira de Indra é erguido diante do Hanuman Dhoka, em Katmandu.",
+ "seconds": 6.95,
+ "charsPerSec": 17.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

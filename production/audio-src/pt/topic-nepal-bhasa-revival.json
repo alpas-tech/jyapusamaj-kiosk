@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-bhasa-revival",
+ "hash": "f7cf0466662a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7288,
+ "text": "O movimento do Nepal Bhasa. Por mais de um século, escritores, monges e ativistas Newar lutaram para manter vivo o Nepal Bhasa, diante das proibições do regime Rana e da política de uma só língua do sistema Panchayat. Escritores foram presos, monges exilados e protestos realizados, até que a língua recuperou aos poucos um espaço oficial.",
+ "seconds": 21.865,
+ "charsPerSec": 15.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

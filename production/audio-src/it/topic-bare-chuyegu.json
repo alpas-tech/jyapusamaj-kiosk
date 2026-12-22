@@ -1,0 +1,20 @@
+{
+ "id": "topic-bare-chuyegu",
+ "hash": "4fadaef33805",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7982,
+ "text": "Bare Chuyegu (l'iniziazione monastica). Il bare chuyegu è l'iniziazione in cui i ragazzi shakya e vajracharya diventano monaci del monastero del padre per circa quattro giorni, con la testa rasata, tuniche, ciotole per le elemosine e bastoni, prima di tornare alla vita laica.",
+ "seconds": 17.895,
+ "charsPerSec": 15.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

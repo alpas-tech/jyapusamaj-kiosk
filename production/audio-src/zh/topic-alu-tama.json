@@ -1,0 +1,20 @@
+{
+ "id": "topic-alu-tama",
+ "hash": "cd34fac7ac23",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7487,
+ "text": "阿鲁塔马（土豆竹笋咖喱）。 阿鲁塔马（纽瓦尔语称乔或乔恩夸）是用土豆、竹笋和豆子做的咖喱。它出现在萨迈巴吉拼盘上，在纽瓦尔宴席上盛在树叶碗里。",
+ "seconds": 16.515,
+ "charsPerSec": 4.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

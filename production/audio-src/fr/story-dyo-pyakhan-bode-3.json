@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "3cffe42c1c47",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7393,
+ "text": "Pendant qu’ils dansent, les danseurs ne mangent pas, ne parlent pas et ne s’assoient pas. Des aides les portent et leur massent les pieds, et une lampe brûle tout le temps.",
+ "seconds": 9.595,
+ "charsPerSec": 17.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

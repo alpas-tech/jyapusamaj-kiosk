@@ -1,0 +1,20 @@
+{
+ "id": "topic-bara-wo",
+ "hash": "ae3907395e5c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7123,
+ "text": "Wo et bara (galettes de lentilles newar). Les wo (souvent appelés bara en népalais) sont des galettes salées de pâte de lentilles moulues frites à l’huile de moutarde. Elles sont incontournables dans le samay baji, centrales à la fête de Sithi Nakha, et offertes à la naissance et lors d’autres rites ; le bara existe aussi sous une forme frite en anneau, comme un beignet.",
+ "seconds": 22.99,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

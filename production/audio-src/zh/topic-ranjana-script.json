@@ -1,0 +1,20 @@
+{
+ "id": "topic-ranjana-script",
+ "hash": "b0b266da8d8a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7015,
+ "text": "兰札体。 兰札是一种华丽的尼泊尔文字，约自公元1100年起使用，用于书写佛经、真言，以及尼泊尔巴萨语和梵语的铭文。它在西藏称为兰扎，如今正在加德满都、拉利特布尔和巴德岗的招牌和信笺抬头上复兴。",
+ "seconds": 21.765,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

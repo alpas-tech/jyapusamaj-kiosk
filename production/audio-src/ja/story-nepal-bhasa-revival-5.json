@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-5",
+ "hash": "716d241ef92b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7286,
+ "text": "1990年に民主主義が戻ると、最初のネパール・バサの学校が開かれました。2024年には、この言葉はバグマティ州の公用語となりました。",
+ "seconds": 15.47,
+ "charsPerSec": 4.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

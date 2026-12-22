@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-3",
+ "hash": "8db82a6b6112",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7673,
+ "text": "Todo ano, na primavera, os carpinteiros Barahi reúnem madeira e constroem em Pulchowk um carro de cerca de sessenta pés de altura, usando encaixes de madeira em vez de pregos. Os especialistas em cordas Yawal o amarram com ratã, e a divindade é instalada dentro.",
+ "seconds": 16.12,
+ "charsPerSec": 16.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

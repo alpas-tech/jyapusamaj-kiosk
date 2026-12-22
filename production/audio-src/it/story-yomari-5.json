@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-5",
+ "hash": "951d4ef2738a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7705,
+ "text": "Oggi alcuni yomari sono modellati come Lakshmi, Ganesh o Kubera e posti nel granaio come ringraziamento per il raccolto, mentre i bambini vanno di porta in porta cantando per averne una parte.",
+ "seconds": 12.0,
+ "charsPerSec": 16.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

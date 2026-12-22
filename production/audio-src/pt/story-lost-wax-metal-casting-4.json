@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-4",
+ "hash": "84b05edb51ca",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7110,
+ "text": "A liga de cobre derretida é despejada no molde. Quando esfria, a argila é quebrada e a imagem de metal aparece.",
+ "seconds": 7.92,
+ "charsPerSec": 14.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

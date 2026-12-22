@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhau-baji",
+ "hash": "0572f498e809",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7261,
+ "text": "ダウ・バジ（ヨーグルトと干し米）。 ダウ・バジは、ヨーグルトと干し米で、ネワールの農耕と儀礼を結びつけます。アサール月15日の田植えの後に食べられ、宴のデザートとして出され、妊婦や誕生日にも与えられます。",
+ "seconds": 19.465,
+ "charsPerSec": 5.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-sakimila-punhi",
+ "hash": "36a4be51e4fe",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7083,
+ "text": "Sakimila Punhi (Sakimana Punhi). Sakimila Punhi é o nome Newar da lua cheia de Kachhala (Kartik Purnima). As famílias comem taro cozido, batata-doce e grãos torrados, e as comunidades fazem o Halimali, imagens de deuses e templos feitas de grãos, diante dos templos.",
+ "seconds": 17.265,
+ "charsPerSec": 15.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

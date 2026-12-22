@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-2",
+ "hash": "fd7f3a6bd18d",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7008,
+ "text": "Uma lenda local diz que um casal de Panchal, a atual Panauti, fez o primeiro yomari. Kubera, o deus da riqueza, veio disfarçado de mendigo, comeu o yomari deles e os abençoou com riquezas.",
+ "seconds": 11.445,
+ "charsPerSec": 16.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

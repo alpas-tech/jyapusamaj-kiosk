@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-2",
+ "hash": "b8a5fc4b73ae",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7117,
+ "text": "Dans l’atelier de son père, il apprit le repoussé : marteler des feuilles de cuivre et d’argent par l’avant et par l’arrière jusqu’à ce que des dieux et des Bouddhas surgissent du métal.",
+ "seconds": 10.45,
+ "charsPerSec": 17.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

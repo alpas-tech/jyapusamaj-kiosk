@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-4",
+ "hash": "ad86a30f8203",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7108,
+ "text": "Kublai Khan ordinò un grande stupa bianco per la sua capitale, l'odierna Pechino. Araniko contribuì a progettarlo e fu consacrato nel 1279. Alto circa cinquantuno metri, sorge ancora al Tempio Miaoying.",
+ "seconds": 17.24,
+ "charsPerSec": 11.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

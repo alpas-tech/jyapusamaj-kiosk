@@ -1,0 +1,20 @@
+{
+ "id": "story-swasthani-shree-panchami-sila-chahre-1",
+ "hash": "d23e2a49e5b7",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7366,
+ "text": "西拉是尼泊尔桑巴特历的第四个月，大约在二月。这个月里有三项重要的节庆。",
+ "seconds": 8.945,
+ "charsPerSec": 3.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-3",
+ "hash": "b8a3ce670d85",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7318,
+ "text": "新年は毎年スワンティの間にやってきます。夕方、家族はマンダラの前に座り、自己を礼拝するンハ・プジャを行います。",
+ "seconds": 12.845,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

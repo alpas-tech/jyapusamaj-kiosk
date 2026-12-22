@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-1",
+ "hash": "a9e0518dc044",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7191,
+ "text": "Il quattordicesimo giorno della quindicina oscura di Chilla le famiglie venerano Luku Mahadyah, una forma di Shiva custodita in una fossa, e banchettano con amici e ospiti.",
+ "seconds": 10.875,
+ "charsPerSec": 15.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

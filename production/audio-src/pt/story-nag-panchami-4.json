@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "0b1ca65a731c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7165,
+ "text": "No quinto dia da quinzena clara de Shrawan, o chefe de cada casa cola a imagem sobre a porta principal e oferece leite e grama aos deuses serpentes.",
+ "seconds": 8.95,
+ "charsPerSec": 16.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

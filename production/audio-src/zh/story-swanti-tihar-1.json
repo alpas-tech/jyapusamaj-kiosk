@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-1",
+ "hash": "cbb0e6d1ab87",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7744,
+ "text": "斯万提从敬奉与死亡相关的动物开始。人们把食物留在屋顶上给乌鸦吃，第二天给狗戴上花环并喂食。",
+ "seconds": 11.37,
+ "charsPerSec": 3.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-5",
+ "hash": "21767b1559be",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7084,
+ "text": "Dopo il raccolto del riso, gli agricoltori jyapu zappano i campi con la zappa ku e piantano verdure invernali, così la terra non resta mai vuota.",
+ "seconds": 10.125,
+ "charsPerSec": 14.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-kwati",
+ "hash": "173b826ebdf4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7396,
+ "text": "Kwati (sopa de feijões germinados). O kwati é uma sopa espessa de feijões germinados variados, comida no Gunhu Punhi, a lua cheia de Gunla que coincide com o Janai Purnima. Alimento que aquece os agricultores na época do plantio do arroz, costuma-se dizer que exige nove tipos de feijão, embora os mais velhos discordem de qualquer número fixo.",
+ "seconds": 21.74,
+ "charsPerSec": 15.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

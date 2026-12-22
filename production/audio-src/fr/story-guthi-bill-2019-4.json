@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-4",
+ "hash": "207dba01cc31",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7591,
+ "text": "Le lendemain, des milliers de personnes se sont rassemblées autour de Maitighar Mandala, à Katmandou, avec des drapeaux, des pancartes et des tambours traditionnels, pour demander que le projet de loi soit abandonné pour de bon.",
+ "seconds": 13.325,
+ "charsPerSec": 17.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

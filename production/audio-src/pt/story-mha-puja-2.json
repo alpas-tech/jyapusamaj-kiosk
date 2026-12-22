@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "b987dc26541e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7485,
+ "text": "Cada mandala é um lótus de oito pétalas desenhado com pó branco, com um círculo de óleo no centro e anéis de arroz e lentilhas. Dois mandalas a mais são desenhados para os mensageiros da morte.",
+ "seconds": 12.02,
+ "charsPerSec": 16.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-bara-wo",
+ "hash": "2afbf24296e7",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7200,
+ "text": "沃与巴拉（纽瓦尔扁豆饼）。 沃（在尼泊尔语中常称巴拉）是用磨碎的扁豆糊在芥子油里煎成的咸味饼。它是萨迈巴吉的固定组成部分，是西提纳卡节的核心食物，也用于出生等仪式的供奉；巴拉也指一种甜甜圈形的油炸版本。",
+ "seconds": 21.34,
+ "charsPerSec": 4.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

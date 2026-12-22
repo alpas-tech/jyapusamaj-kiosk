@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-2",
+ "hash": "6752ae9b9c8b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7067,
+ "text": "马钦德拉纳特从遥远的迦摩缕波被请到山谷。蛇获得了自由，雨又落了下来。传统认为，神车节始于那伦德拉提婆国王的时代，为的是庆祝这次到来。",
+ "seconds": 16.34,
+ "charsPerSec": 4.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

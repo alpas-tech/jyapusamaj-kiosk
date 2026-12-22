@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-6",
+ "hash": "37609e73423b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7003,
+ "text": "別の話では、ジャプの農夫が、蛇の王から宝石のベストを褒美にもらいます。持ち主をめぐって争いになったとき、ベストは神に預けられ、毎年ボト・ジャトラで、本当の持ち主が名乗り出られるよう掲げられます。",
+ "seconds": 20.02,
+ "charsPerSec": 4.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

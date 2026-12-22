@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-3",
+ "hash": "4dd5df0421fe",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7026,
+ "text": "Plus tard, à Jawalakhel, le paysan vit un inconnu qui portait son gilet. Aucun des deux hommes ne put prouver qu’il lui appartenait, et le gilet fut confié à la divinité Bunga Dyah pour qu’elle le garde en sûreté.",
+ "seconds": 13.52,
+ "charsPerSec": 15.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

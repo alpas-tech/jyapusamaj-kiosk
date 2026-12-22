@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-2",
+ "hash": "15a1d298ef62",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7558,
+ "text": "Solo quando l'acqua bolle si aggiunge la carne di bufalo. Cuoce a fuoco lento per dodici-quattordici ore finché il brodo diventa ricco.",
+ "seconds": 9.17,
+ "charsPerSec": 14.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

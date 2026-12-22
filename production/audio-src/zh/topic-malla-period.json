@@ -1,0 +1,20 @@
+{
+ "id": "topic-malla-period",
+ "hash": "b47af523c97d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7105,
+ "text": "马拉时期。 马拉国王约从1200年起统治加德满都谷地，直到1769年。1482年之后，谷地分裂为加德满都、拉利特布尔（帕坦）和巴德岗三个相互竞争的王国，它们的竞争造就了定义纽瓦尔文化的宫殿广场、神庙和节日。",
+ "seconds": 22.465,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

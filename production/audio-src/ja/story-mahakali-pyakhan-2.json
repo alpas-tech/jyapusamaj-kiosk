@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-2",
+ "hash": "34c78737f0a8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7395,
+ "text": "悪魔の兄弟シュンバとニシュンバは、神々の王インドラを破り、勝利を祝っています。",
+ "seconds": 7.55,
+ "charsPerSec": 5.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-araniko",
+ "hash": "f48c67c79bd5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7362,
+ "text": "纽瓦尔艺术家阿尼哥。 阿尼哥（约1244/45–1306年）是来自加德满都谷地的纽瓦尔艺术家。他率领尼泊尔工匠前往西藏，之后效力于中国的蒙古元朝宫廷，在北京设计了白塔。他是同时代喜马拉雅地区文献记载最详尽的艺术家，也是尼泊尔的民族象征。",
+ "seconds": 27.285,
+ "charsPerSec": 4.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

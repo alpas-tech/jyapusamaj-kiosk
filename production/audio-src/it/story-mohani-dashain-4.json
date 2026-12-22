@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "a978d43792fd",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7325,
+ "text": "Il decimo giorno, il Chalan, gli anziani danno ai giovani germogli d'orzo e il tika. In alcune città una processione di spade si snoda per le strade.",
+ "seconds": 10.045,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

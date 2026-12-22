@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-3",
+ "hash": "5c9c6543ce5c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7559,
+ "text": "Mais tarde, em 1768, Patan foi anexada. Os relatos divergem: alguns descrevem uma tomada pacífica, outros um cerco e um acordo com os nobres de Patan, que depois foram mortos.",
+ "seconds": 13.02,
+ "charsPerSec": 13.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

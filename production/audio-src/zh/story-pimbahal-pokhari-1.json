@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-1",
+ "hash": "5800c3403529",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7428,
+ "text": "很久以前，帕坦住着加亚巴迦，据说是一位拥有强大密宗法力的婆罗门。",
+ "seconds": 7.15,
+ "charsPerSec": 4.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

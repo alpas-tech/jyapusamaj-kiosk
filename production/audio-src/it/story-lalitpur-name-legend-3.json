@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-3",
+ "hash": "e2764caedaec",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7318,
+ "text": "Il re non vide alcun segno di malattia. Trovò il contadino così bello da chiamarlo Lalit, che significa bello, e ordinò di costruire una fontana alla sorgente.",
+ "seconds": 11.87,
+ "charsPerSec": 13.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

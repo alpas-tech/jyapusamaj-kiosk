@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-2",
+ "hash": "695223238e9d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7411,
+ "text": "I volontari hanno già percorso i vicoli nelle notti precedenti, segnando ogni santuario con vermiglio e riso. All'alba suonatori di corno e tamburini guidano i pellegrini fuori.",
+ "seconds": 12.045,
+ "charsPerSec": 14.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

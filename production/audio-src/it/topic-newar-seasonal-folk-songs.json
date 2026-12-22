@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-seasonal-folk-songs",
+ "hash": "a707c8fb3348",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7501,
+ "text": "Canti stagionali e popolari newar. Il canto popolare newar segue le stagioni e l'anno agricolo, dai canti del trapianto del riso agli inni devozionali dapha, ai lamenti come il Sitala Maju e all'amata ballata Rajamati. Molti sono cantati da gruppi di agricoltori jyapu.",
+ "seconds": 18.79,
+ "charsPerSec": 14.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

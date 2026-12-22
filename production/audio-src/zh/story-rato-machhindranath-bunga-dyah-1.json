@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-1",
+ "hash": "a89fb9f23a50",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7535,
+ "text": "在帕坦，最受爱戴的神是红脸的崩加迪亚。佛教徒称他为卡鲁纳玛雅，意思是慈悲者，印度教徒称他为拉托马钦德拉纳特。",
+ "seconds": 12.87,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

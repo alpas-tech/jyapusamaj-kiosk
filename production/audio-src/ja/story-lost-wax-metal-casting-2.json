@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-2",
+ "hash": "7cb2c8f05f24",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7655,
+ "text": "蝋の像に、牛の糞を混ぜた細かい粘土を、次にもみ殻を混ぜたもっと厚い粘土を重ねて覆います。次の層に進む前に、それぞれの層を乾かさなければなりません。",
+ "seconds": 15.795,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-3",
+ "hash": "538cd95fd5b2",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7205,
+ "text": "Sacerdoti in tuniche bianche guidano la processione mentre la dea è portata per il villaggio su un carro di legno e fatta riposare davanti al tempio di Sikali.",
+ "seconds": 10.075,
+ "charsPerSec": 15.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

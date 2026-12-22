@@ -1,0 +1,20 @@
+{
+ "id": "topic-monsoon-music-rest",
+ "hash": "2200b9c59340",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7944,
+ "text": "雨季停奏乐器（从西提纳卡到加塔姆加）。 从西提纳卡到加塔姆加的大约七周里，纽瓦尔乐手按传统收起乐器，因为人们相信音乐之神纳萨迪亚在这段时间休息。这段时间恰与插秧时节重合。",
+ "seconds": 19.99,
+ "charsPerSec": 4.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

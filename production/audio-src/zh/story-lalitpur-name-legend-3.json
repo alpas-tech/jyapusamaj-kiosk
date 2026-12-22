@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-3",
+ "hash": "d2dd9f4a90fd",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7195,
+ "text": "国王看不出他有任何病症。他觉得这位农夫非常英俊，就给他起名拉利特，意思是英俊，并下令在泉水边建一个水口。",
+ "seconds": 12.62,
+ "charsPerSec": 4.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

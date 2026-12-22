@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-1",
+ "hash": "b06516c48804",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7930,
+ "text": "Il y a longtemps, raconte l’histoire, il y avait une ogresse nommée Harati qui avait des centaines d’enfants à elle. Pourtant, elle volait et maltraitait les enfants des autres.",
+ "seconds": 10.595,
+ "charsPerSec": 16.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

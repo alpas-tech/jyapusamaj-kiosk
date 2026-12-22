@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "56427f3b328b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7419,
+ "text": "Quand un bébé newar a environ cinq ou six mois, la famille demande à un prêtre ou à un astrologue de choisir un jour faste pour le premier repas de riz, appelé Macha Janko.",
+ "seconds": 10.9,
+ "charsPerSec": 15.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

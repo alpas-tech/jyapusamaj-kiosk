@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-5",
+ "hash": "c31b3a1a9b68",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7497,
+ "text": "A tecelagem doméstica continuou até cerca dos anos 1960. Hoje o tecido de fábrica é comum, mas os padrões do patasi ainda guardam a memória dos teares.",
+ "seconds": 11.52,
+ "charsPerSec": 13.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

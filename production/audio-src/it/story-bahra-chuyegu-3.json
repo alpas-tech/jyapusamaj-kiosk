@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-3",
+ "hash": "216959ce3d56",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7067,
+ "text": "Dopo qualche giorno le zie, le cugine e le amiche vanno a trovarla, portando cibi gustosi, giocando e aiutandola con i trattamenti di bellezza.",
+ "seconds": 8.9,
+ "charsPerSec": 16.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

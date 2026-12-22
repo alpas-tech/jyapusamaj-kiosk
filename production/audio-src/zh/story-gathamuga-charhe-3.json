@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-3",
+ "hash": "2c55bb79f16f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7562,
+ "text": "黄昏时分，一个扮成恶魔的男子沿街乞食，身后跟着举火把的人，并围着草偶绕行三圈。",
+ "seconds": 8.4,
+ "charsPerSec": 4.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

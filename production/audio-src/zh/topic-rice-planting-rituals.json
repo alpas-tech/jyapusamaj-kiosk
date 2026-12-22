@@ -1,0 +1,20 @@
+{
+ "id": "topic-rice-planting-rituals",
+ "hash": "02f3cef42dfe",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7248,
+ "text": "插秧仪式与喂青蛙。 对纽瓦尔农人来说，插秧始终伴随着仪式。雨季来临前，人们祭拜田地和水源，并邀请女婿来帮忙插秧。插秧之后，在衮拉的月圆之日，农人来到田间，把米饭和豆子喂给青蛙，感谢它们吃掉害虫、带来雨水。",
+ "seconds": 24.01,
+ "charsPerSec": 4.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

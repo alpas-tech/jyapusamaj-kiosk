@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-2",
+ "hash": "91855424ddbe",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7736,
+ "text": "婚約は、キンマの実で結ばれます。ジャプの家では、12個の実が花嫁の父に渡され、父は10個を取り、2個を返します。",
+ "seconds": 13.67,
+ "charsPerSec": 4.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

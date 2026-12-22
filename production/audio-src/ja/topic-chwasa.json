@@ -1,0 +1,20 @@
+{
+ "id": "topic-chwasa",
+ "hash": "58f031d88a7f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7256,
+ "text": "チュワサ（交差点の供物の場）。 チュワサは、古いネワールの町の交差点にある石や穴で、新生児の胎盤や亡くなった人の衣服などが納められます。女神チュワシャ・アジマの座とされています。",
+ "seconds": 16.94,
+ "charsPerSec": 5.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

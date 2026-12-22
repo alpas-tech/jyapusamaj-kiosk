@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-1",
+ "hash": "86dedbeea4c3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7382,
+ "text": "2015年4月25日下午，一场强烈的地震撼动了尼泊尔。在大约四十五秒里，帕坦杜巴广场上有几百年历史的神庙倒塌了。",
+ "seconds": 12.92,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

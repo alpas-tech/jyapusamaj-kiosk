@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-2",
+ "hash": "6dca4874a765",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7459,
+ "text": "Dois dias antes do festival, anciãos com guarda-chuvas percorrem os mosteiros de Patan, Katmandu, Kirtipur e Bhaktapur, lendo os convites ao som de tambores.",
+ "seconds": 9.55,
+ "charsPerSec": 16.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

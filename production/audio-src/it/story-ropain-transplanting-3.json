@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-3",
+ "hash": "2e7648cc9ea4",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7816,
+ "text": "Verso il quindicesimo giorno di Asar, alla fine di giugno, la gente pianta le piantine, gioca nel fango e canta. Oggi il giorno si festeggia come Giornata nazionale del riso.",
+ "seconds": 12.645,
+ "charsPerSec": 13.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

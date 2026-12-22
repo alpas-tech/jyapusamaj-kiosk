@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-1",
+ "hash": "653dde58ee35",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7041,
+ "text": "民話に語られる商人シャンカダル・サクワは、砂を金に変え、それで盆地のすべての人々の借金を返したといわれています。",
+ "seconds": 12.0,
+ "charsPerSec": 4.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

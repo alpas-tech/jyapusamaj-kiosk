@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-pagoda-architecture",
+ "hash": "ff72f45fc81a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7299,
+ "text": "L'architettura a pagoda newar. Il tempio a pagoda newar è un santuario quadrato in mattoni e legno con da uno a cinque tetti sovrapposti sempre più piccoli. Sorge su un basamento a gradoni e le sue ampie gronde sono sostenute da mensole di legno intagliate chiamate tunala. Le piazze di Patan ne sono piene, dai santuari a due tetti al Kumbheshwar a cinque piani.",
+ "seconds": 24.535,
+ "charsPerSec": 14.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

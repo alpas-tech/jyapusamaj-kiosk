@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-2",
+ "hash": "7b5c6cc15cab",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7876,
+ "text": "Um comerciante chamado Sankhadhar Sakhwa recolheu a areia. Quando ela virou ouro, ele não a guardou para si, mas a usou para pagar as dívidas do povo.",
+ "seconds": 9.595,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-5",
+ "hash": "52a1a7e9e04a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7458,
+ "text": "Puis il est porté en palanquin jusqu’à Bungamati, tandis que les gens jettent des pétales et de l’orge le long de la route.",
+ "seconds": 7.425,
+ "charsPerSec": 16.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

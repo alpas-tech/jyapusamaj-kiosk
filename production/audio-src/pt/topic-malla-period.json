@@ -1,0 +1,20 @@
+{
+ "id": "topic-malla-period",
+ "hash": "663dc981eb20",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7668,
+ "text": "O período Malla. Os reis Malla governaram o Vale de Katmandu de cerca de 1200 até 1769. Depois de 1482, o vale se dividiu nos reinos rivais de Katmandu, Lalitpur (Patan) e Bhaktapur, cuja competição produziu as praças de palácio, os templos e os festivais que definem a cultura Newar.",
+ "seconds": 21.69,
+ "charsPerSec": 13.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

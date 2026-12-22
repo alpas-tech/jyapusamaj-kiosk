@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-buffalo-dishes",
+ "hash": "a1d55483fbe9",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7292,
+ "text": "纽瓦尔水牛菜肴：物尽其用。 纽瓦尔厨师长久以来几乎用遍了水牛的每个部位：肉、皮、脑、舌、肺、肝、肠、血和骨髓。布丹（炸肠）和森拉（肝）等内脏菜肴，与乔伊拉、卡奇拉和塔卡一起出现在宴席和纽瓦尔餐馆里。",
+ "seconds": 20.84,
+ "charsPerSec": 4.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

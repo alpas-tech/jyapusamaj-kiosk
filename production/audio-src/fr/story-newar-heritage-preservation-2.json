@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-2",
+ "hash": "4fb23cb1c768",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7557,
+ "text": "En avril 2015, un puissant séisme a frappé. Sur la place Durbar de Patan, des temples comme Char Narayan et Hari Shankar se sont effondrés. Les ailes restaurées de Sundari Chowk ont tenu, mais son aile non restaurée s’est écroulée.",
+ "seconds": 16.265,
+ "charsPerSec": 14.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

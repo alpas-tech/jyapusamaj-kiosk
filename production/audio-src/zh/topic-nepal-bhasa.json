@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-bhasa",
+ "hash": "2bcd78182f78",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7028,
+ "text": "尼泊尔巴萨语（纽瓦尔语）。 尼泊尔巴萨语是加德满都谷地纽瓦尔人的母语。它是一种汉藏语系语言，最早的文字记录可追溯到公元1114年，曾是马拉王国的宫廷语言，如今是巴格马蒂省和拉利特布尔大都市的官方语言。",
+ "seconds": 21.315,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

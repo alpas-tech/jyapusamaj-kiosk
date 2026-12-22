@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-4",
+ "hash": "79b004002673",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7051,
+ "text": "1965年、この言葉はラジオ・ネパールで禁止され、人々は通りで抗議しました。活動家たちは、雑誌や歌を発行し続けました。",
+ "seconds": 14.27,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-5",
+ "hash": "320675e865bc",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7836,
+ "text": "他们说服古鲁马帕搬到开阔的通迪凯尔原野。作为交换，每年他们都给他送去一场米饭和水牛肉的盛宴。",
+ "seconds": 11.42,
+ "charsPerSec": 4.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

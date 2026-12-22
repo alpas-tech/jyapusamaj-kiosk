@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-1",
+ "hash": "0f763c444004",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7173,
+ "text": "20世紀の初め、ラナの支配者たちは、裁判所や政府の文書でのネパール・バサを禁止しました。家族は家では話し続けましたが、人前で書くことは危険になりました。",
+ "seconds": 16.895,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

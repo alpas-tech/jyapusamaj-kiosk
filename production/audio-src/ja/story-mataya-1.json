@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-1",
+ "hash": "53bf64dfc1db",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7579,
+ "text": "ネワールの人々にとって最も神聖な仏教の月であるグンラで、ガイ・ジャトラの翌日は、パタンでは特別な日です。光の行列マタヤの日です。",
+ "seconds": 14.77,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

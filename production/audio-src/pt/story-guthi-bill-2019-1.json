@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-1",
+ "hash": "af9957e3f68e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7827,
+ "text": "Em 29 de abril de 2019, um projeto de lei foi apresentado na Assembleia Nacional do Nepal. Propunha uma nova comissão que poderia assumir guthis públicos e privados, as fundações que mantêm templos e festivais.",
+ "seconds": 15.07,
+ "charsPerSec": 13.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

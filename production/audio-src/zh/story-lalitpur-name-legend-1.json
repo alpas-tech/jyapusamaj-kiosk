@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-1",
+ "hash": "5d172d61cd99",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7386,
+ "text": "很久以前，一个来自加德满都、患麻风病的农夫，把牛赶到草更好的地方去吃草，就在今天帕坦昆贝什瓦尔附近。",
+ "seconds": 10.25,
+ "charsPerSec": 4.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

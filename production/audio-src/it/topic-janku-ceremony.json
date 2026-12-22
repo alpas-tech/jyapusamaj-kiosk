@@ -1,0 +1,20 @@
+{
+ "id": "topic-janku-ceremony",
+ "hash": "d7b06530f2f0",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7334,
+ "text": "Janku (le cerimonie della vecchiaia). Il Janku è una serie di cerimonie newar della vecchiaia. La prima, il Bhimaratha, si tiene quando un anziano raggiunge 77 anni, 7 mesi e 7 giorni; l'anziano sale su un carro decorato, trainato o portato dalla famiglia, ed è onorato come un essere divino.",
+ "seconds": 20.215,
+ "charsPerSec": 14.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

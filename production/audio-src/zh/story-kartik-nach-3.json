@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-3",
+ "hash": "7667001e2da0",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7242,
+ "text": "他的儿子斯里尼瓦萨马拉增添了诙谐的讽刺场景和更多的演出日子。后来，约加纳伦德拉马拉国王又加入新的故事，这个节日逐渐扩展到几乎占满整个月。",
+ "seconds": 14.62,
+ "charsPerSec": 4.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

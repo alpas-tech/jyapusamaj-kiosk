@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-calendar",
+ "hash": "81541a97e0dd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7191,
+ "text": "ネパール暦。 ネパール暦は、西暦879年から数えるネワールの人々の太陰暦です。マッラ王国の公式の暦で、2023年からは、ネパール政府の文書にもビクラム暦と並べて記されています。新年はスワンティ（ティハール）の間、ンハ・プジャとともに迎えます。",
+ "seconds": 26.285,
+ "charsPerSec": 4.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-5",
+ "hash": "5ad3f7f07340",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7287,
+ "text": "Aujourd’hui, certains yomari sont façonnés en Lakshmi, en Ganesh ou en Kubera et placés dans le grenier à grains en remerciement de la récolte, tandis que les enfants vont de porte en porte en chantant pour en obtenir une part.",
+ "seconds": 13.375,
+ "charsPerSec": 16.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

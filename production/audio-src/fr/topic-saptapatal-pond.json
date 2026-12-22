@@ -1,0 +1,20 @@
+{
+ "id": "topic-saptapatal-pond",
+ "hash": "a5f8bc3f6a68",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7850,
+ "text": "La renaissance du bassin de Saptapatal (Saptapatal Pokhari). Saptapatal Pokhari est un bassin historique de Lagankhel, à Lalitpur, que des sources rattachent à l’époque licchavi et à l’ancien système hydraulique de Patan. Après avoir failli disparaître sous les empiètements, il a fait l’objet d’une bataille judiciaire d’environ 15 ans menée par les habitants ; la métropole de Lalitpur l’a restauré et rouvert en août 2026.",
+ "seconds": 28.015,
+ "charsPerSec": 15.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

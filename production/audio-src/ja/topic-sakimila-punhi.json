@@ -1,0 +1,20 @@
+{
+ "id": "topic-sakimila-punhi",
+ "hash": "30e72612da74",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7597,
+ "text": "サキミラ・プンヒ（サキマナ・プンヒ）。 サキミラ・プンヒは、カチャラ月（カルティク・プルニマ）の満月を指すネワールの呼び名です。家族は茹でたサトイモ、サツマイモ、炒った穀物を食べ、コミュニティは寺院の前で、穀物で作った神々や寺院の絵ハリマリを作ります。",
+ "seconds": 21.99,
+ "charsPerSec": 5.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-1",
+ "hash": "f61964036ba7",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7841,
+ "text": "Alla fine della primavera, poco prima del monsone, i vicini newar si radunano ai pozzi, agli stagni e alle fontane di pietra per il Sithi Nakha. Li puliscono perché l'acqua resti pura all'arrivo del monsone.",
+ "seconds": 14.42,
+ "charsPerSec": 14.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

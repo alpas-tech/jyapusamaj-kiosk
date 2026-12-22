@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-5",
+ "hash": "16a8fc74079b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7833,
+ "text": "儀礼の仮面が使い古されたとき、ただ捨てられることはありません。火葬されるか川に納められ、踊り手は家族のように悼みます。",
+ "seconds": 12.845,
+ "charsPerSec": 4.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

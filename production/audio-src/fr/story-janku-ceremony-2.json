@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-2",
+ "hash": "217fd27109e5",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7576,
+ "text": "Un maître de rituel, des peintres chitrakar et des potiers préparent des pots peints, une petite stupa d’argile et une peinture spéciale pour la cérémonie.",
+ "seconds": 9.25,
+ "charsPerSec": 16.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

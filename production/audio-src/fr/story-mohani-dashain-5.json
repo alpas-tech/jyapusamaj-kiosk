@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-5",
+ "hash": "de1e30e54873",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7036,
+ "text": "Dans la cour du palais de Patan, des danseurs masqués exécutent la danse des huit déesses mères, une tradition qui remonterait au dix-septième siècle.",
+ "seconds": 8.875,
+ "charsPerSec": 16.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

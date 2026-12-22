@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-5",
+ "hash": "26b5f816bfd3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7656,
+ "text": "Em julho de 2022, mais de noventa por cento do patrimônio edificado do Durbar de Patan já tinha sido restaurado.",
+ "seconds": 8.125,
+ "charsPerSec": 13.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-5",
+ "hash": "f147003d2221",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7947,
+ "text": "家での機織りは、1960年代ごろまで続きました。今は工場の布が一般的ですが、パタシの柄は今も、機織り機の記憶を伝えています。",
+ "seconds": 15.02,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

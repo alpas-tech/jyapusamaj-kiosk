@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-4",
+ "hash": "f13b7e0de607",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7515,
+ "text": "In casa dello sposo la donna più anziana le lava i piedi con birra di riso rossa. La sposa entra reggendo un'estremità di una grande chiave, segno che ormai quella è casa sua.",
+ "seconds": 11.595,
+ "charsPerSec": 15.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

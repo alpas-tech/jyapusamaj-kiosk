@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-2",
+ "hash": "9c76489901f0",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7600,
+ "text": "ネワールの伝承には、シャンカダル・サクワという商人の話があります。買った砂が金に変わっているのを見つけ、それで盆地のすべての人々の借金を返したといわれます。歴史家は、彼が実在の人物かどうか、今も議論しています。",
+ "seconds": 20.865,
+ "charsPerSec": 5.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-4",
+ "hash": "61334c798df0",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7598,
+ "text": "No quinto dia, o Kija Puja, as irmãs adoram seus irmãos com longos pavios, fios sagrados e frutas, e os irmãos dão presentes em troca.",
+ "seconds": 8.9,
+ "charsPerSec": 15.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

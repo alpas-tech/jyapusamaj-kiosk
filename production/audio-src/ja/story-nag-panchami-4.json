@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "a512e0d39a58",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7991,
+ "text": "シュラーワン月の明るい半月の5日目に、各家の長が、絵を正面の戸口の上に貼り、蛇神に乳と草を供えます。",
+ "seconds": 11.85,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

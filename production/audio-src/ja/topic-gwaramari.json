@@ -1,0 +1,20 @@
+{
+ "id": "topic-gwaramari",
+ "hash": "908415c99085",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7833,
+ "text": "グワラマリ。 グワラマリ（「丸いパン」）は、小さくふくらんだ揚げパン生地の団子で、外はさくっと、中はやわらかく仕上がります。パタンとカトマンズの朝の食べ物で、ミルクティーとともに熱いうちに食べ、早い時間に売り切れます。",
+ "seconds": 20.215,
+ "charsPerSec": 5.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-golden-temple-hiranya-varna-mahavihar",
+ "hash": "646db589e593",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7554,
+ "text": "Tempio d'Oro (Hiranya Varna Mahavihar). Un cortile monastico buddhista newar nel nord di Patan, famoso per il tempio principale dorato a tre tetti. Il suo nome sanscrito significa «grande monastero color d'oro». Ragazzi sotto i dodici anni ne sono i sacerdoti, un mese alla volta, e custodisce un antico manoscritto della Prajnaparamita scritto in oro.",
+ "seconds": 24.285,
+ "charsPerSec": 14.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-1",
+ "hash": "93732aece131",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7540,
+ "text": "伝説によると、ジャプの農夫が、カトマンズのジャマルの畑で白いカルナマヤの像を見つけました。",
+ "seconds": 9.475,
+ "charsPerSec": 4.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

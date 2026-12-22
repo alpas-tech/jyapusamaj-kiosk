@@ -1,0 +1,20 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "862b5acb9742",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7634,
+ "text": "Swan puka. Le swan puka est un plat de festin newar : des poumons remplis d’une pâte épicée, bouillis, tranchés puis frits. On le sert traditionnellement lors des dîners de fête, après le plat principal et avant le dessert.",
+ "seconds": 15.09,
+ "charsPerSec": 14.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

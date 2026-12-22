@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-mask-making",
+ "hash": "4766f9a6752c",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7548,
+ "text": "ネワールの仮面づくり。 ネワールの仮面は、カトマンズ盆地の仮面舞踊で神々、悪魔、動物に命を吹き込みます。通常はチトラカールの絵師が粘土、紙、ジュートで作って彩色し、パタンでは金属で作ることも多くあります。仮面は聖別され、毎年塗り直され、神そのものとして扱われます。",
+ "seconds": 27.635,
+ "charsPerSec": 4.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

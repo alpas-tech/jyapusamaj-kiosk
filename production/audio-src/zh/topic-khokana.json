@@ -1,0 +1,20 @@
+{
+ "id": "topic-khokana",
+ "hash": "f154e20a58bd",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7170,
+ "text": "霍卡纳。 帕坦以南的一座传统纽瓦尔村庄，以木质榨油坊榨出的芥子油闻名。1996年，它作为民居村落和芥子油工业遗产被提名列入联合国教科文组织世界遗产。村中三层的鲁德拉亚尼神庙供奉本镇的母神。",
+ "seconds": 22.685,
+ "charsPerSec": 4.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

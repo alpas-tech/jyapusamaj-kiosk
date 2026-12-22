@@ -1,0 +1,20 @@
+{
+ "id": "topic-macha-janko",
+ "hash": "9503d137915f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7647,
+ "text": "マチャ・ジャンコ（初めてのご飯）。 マチャ・ジャンコは、赤ちゃんが初めての固形食である米を食べるネワールの儀式です。通常、女の子は生後約5か月、男の子は約6、7か月に、僧や占星術師が選んだ日に行います。",
+ "seconds": 20.39,
+ "charsPerSec": 4.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

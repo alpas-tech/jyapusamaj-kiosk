@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-5",
+ "hash": "53cb6cacc473",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7073,
+ "text": "O festival termina com banquetes comunitários, mantendo viva uma tradição que a cidade diz celebrar há séculos.",
+ "seconds": 6.975,
+ "charsPerSec": 15.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

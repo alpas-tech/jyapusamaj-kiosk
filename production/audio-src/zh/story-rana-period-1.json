@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-1",
+ "hash": "a0fe1dd7986b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7568,
+ "text": "1846年，一个被称为科特惨案的血腥之夜后，章格·巴哈杜尔·拉纳夺取了权力。一百多年里，他的家族以首相的身份统治尼泊尔，国王几乎没有发言权。",
+ "seconds": 14.945,
+ "charsPerSec": 4.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

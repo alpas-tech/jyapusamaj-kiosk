@@ -1,0 +1,20 @@
+{
+ "id": "topic-dha",
+ "hash": "e1349a086f68",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7541,
+ "text": "Tamburo dha (dhaa). Il dha è un tamburo a due pelli, un po' più piccolo del dhime, appeso a una cinghia sulla spalla. È il tamburo principale del Gunla Bajan, la musica processionale buddhista del mese sacro di Gunla.",
+ "seconds": 14.865,
+ "charsPerSec": 14.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

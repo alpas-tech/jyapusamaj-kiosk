@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-3",
+ "hash": "2d08f4837664",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7583,
+ "text": "Des sculpteurs, des métallurgistes et des maçons ont réparé des milliers de pièces. Pour le temple de Harishankar, environ quatre-vingt-dix pour cent des matériaux d’origine récupérés ont été réutilisés.",
+ "seconds": 13.02,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

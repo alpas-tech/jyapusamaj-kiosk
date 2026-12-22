@@ -1,0 +1,20 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "12082fd89cd7",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7971,
+ "text": "Lapte (assiette de feuilles). Le lapte est l’assiette de feuilles dans laquelle on sert un festin newar, faite de feuilles d’arbre sal cousues ensemble. Il donne son nom au festin traditionnel, lapte bhwey, et constitue une vaisselle sans plastique et compostable.",
+ "seconds": 16.74,
+ "charsPerSec": 15.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

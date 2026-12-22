@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-3",
+ "hash": "77511ce1f78b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7361,
+ "text": "O dia é também o aniversário de Kumar, filho de Shiva e Parvati, honrado como o bebê da chuva. As famílias o adoram, assim como à divindade de seus ancestrais.",
+ "seconds": 10.045,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

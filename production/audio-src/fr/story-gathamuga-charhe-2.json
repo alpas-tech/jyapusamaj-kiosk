@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "75c2ca04b46f",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7142,
+ "text": "Les enfants tendent des cordes en travers de la route et demandent des pièces aux passants. À la maison, les familles promènent des herbes fumantes dans les pièces et clouent des talismans au-dessus des portes.",
+ "seconds": 12.07,
+ "charsPerSec": 17.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

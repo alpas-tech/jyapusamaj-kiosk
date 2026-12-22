@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-1",
+ "hash": "706950c515cb",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7192,
+ "text": "传说一位占星师预言，加德满都附近一条河里的沙子，会在一个特殊的时辰变成黄金。",
+ "seconds": 8.3,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

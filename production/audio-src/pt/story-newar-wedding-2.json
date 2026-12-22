@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-2",
+ "hash": "af8c78c64ccd",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7452,
+ "text": "O noivado é selado com nozes-de-bétele. Nas famílias Jyapu, doze nozes são dadas ao pai da noiva, que fica com dez e devolve duas.",
+ "seconds": 9.02,
+ "charsPerSec": 14.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

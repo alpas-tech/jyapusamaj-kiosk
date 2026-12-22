@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-1",
+ "hash": "2912ff0e4150",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7389,
+ "text": "Para o Thecho Jatra, um guthi Newar acende o fogo de manhã cedo sob um panelão com cerca de 300 litros de água.",
+ "seconds": 7.125,
+ "charsPerSec": 15.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

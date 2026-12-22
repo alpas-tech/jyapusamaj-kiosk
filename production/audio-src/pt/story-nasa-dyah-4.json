@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-4",
+ "hash": "5ddbd6486285",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7614,
+ "text": "Para os agricultores Jyapu que mantêm viva essa tradição, o toque do tambor dhime é a própria voz de Nasa Dyah.",
+ "seconds": 6.6,
+ "charsPerSec": 16.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

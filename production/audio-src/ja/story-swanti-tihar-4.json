@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-4",
+ "hash": "6fc2ffa3c0f3",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7744,
+ "text": "5日目のキジャ・プジャでは、姉妹が長い灯芯、聖なる糸、果物で兄弟を拝み、兄弟はお返しに贈り物をします。",
+ "seconds": 11.975,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

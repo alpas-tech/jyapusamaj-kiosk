@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-3",
+ "hash": "4a7093cac410",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7701,
+ "text": "Na noite anterior à lua cheia de agosto, um linga dourado em forma de serpente enrolada é levado em procissão e colocado num pedestal no lago.",
+ "seconds": 8.675,
+ "charsPerSec": 16.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

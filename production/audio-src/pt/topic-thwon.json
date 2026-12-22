@@ -1,0 +1,20 @@
+{
+ "id": "topic-thwon",
+ "hash": "6766ae2c1674",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7628,
+ "text": "Thwon (a cerveja de arroz Newar). O thwon é uma cerveja de arroz caseira, leitosa e agridoce, preparada pelos Newar para festivais e ocasiões especiais. É servido nos banquetes junto com o aila e é conhecido em nepali como chhyang ou jaad. Apresentado aqui como informação cultural, não como incentivo ao consumo de álcool.",
+ "seconds": 21.31,
+ "charsPerSec": 15.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

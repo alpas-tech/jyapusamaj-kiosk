@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-2",
+ "hash": "0dadafb5e7e7",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7737,
+ "text": "客の前に葉の皿が置かれ、宴は両手に二杯分の干し米から始まります。",
+ "seconds": 8.225,
+ "charsPerSec": 3.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-chaitya",
+ "hash": "9020e609fcb5",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7061,
+ "text": "Chaitya: estupas votivas. Os chaityas são pequenos monumentos budistas de pedra ou tijolo, em geral com 1,5 a 2 m de altura, construídos como memoriais e objetos de culto. Patan tem mais de 500 deles, incluindo mais de uma centena do período Licchavi. Os artesãos de Patan criaram novos desenhos, que as cidades vizinhas copiaram.",
+ "seconds": 22.11,
+ "charsPerSec": 14.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

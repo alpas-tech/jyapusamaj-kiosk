@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-4",
+ "hash": "21dca0637684",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7356,
+ "text": "在帕坦，行者在黎明前的博吉绕行四座古老的佛塔，随后全城一起参加灯火游行马塔亚。",
+ "seconds": 8.625,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

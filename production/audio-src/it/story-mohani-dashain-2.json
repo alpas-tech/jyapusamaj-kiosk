@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-2",
+ "hash": "6f2a7bb6881a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7524,
+ "text": "L'ottavo giorno, il Kuchhi Bhoy, la famiglia si siede in una lunga fila dal più anziano al più giovane per un grande banchetto di riso schiacciato e di molti piatti.",
+ "seconds": 9.825,
+ "charsPerSec": 16.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

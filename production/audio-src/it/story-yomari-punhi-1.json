@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-1",
+ "hash": "88856682a2f0",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7780,
+ "text": "Quando finisce il raccolto del riso, le famiglie newar celebrano il plenilunio di Thinla con lo Yomari Punhi.",
+ "seconds": 6.875,
+ "charsPerSec": 15.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

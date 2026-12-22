@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-3",
+ "hash": "113e608c45af",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7407,
+ "text": "Ogni anno il Capodanno cade durante lo Swanti. La sera le famiglie siedono davanti ai loro mandala per il Mha Puja, il culto del sé.",
+ "seconds": 9.245,
+ "charsPerSec": 14.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

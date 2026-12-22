@@ -1,0 +1,20 @@
+{
+ "id": "topic-pahan-charhe",
+ "hash": "3b5e042d00a6",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7400,
+ "text": "Pahan Charhe. Una festa primaverile di tre giorni di Kathmandu che inizia il quattordicesimo giorno della quindicina oscura di Chilla, quando le dee madri (Ajima) vengono portate in portantina a incontrarsi, le famiglie banchettano con gli ospiti e le figlie sposate tornano a casa.",
+ "seconds": 17.595,
+ "charsPerSec": 16.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

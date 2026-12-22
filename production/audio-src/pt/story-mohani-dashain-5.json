@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-5",
+ "hash": "e42d6cce3a74",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7298,
+ "text": "No pátio do palácio de Patan, dançarinos mascarados apresentam a dança das oito deusas-mães, uma tradição que se diz remontar ao século dezessete.",
+ "seconds": 9.275,
+ "charsPerSec": 15.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

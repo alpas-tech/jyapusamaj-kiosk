@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "3c08c2c0f110",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7454,
+ "text": "斯拉万月白半月的第五天，每户的家长把这幅画贴在大门上方，并向蛇神供奉牛奶和青草。",
+ "seconds": 8.775,
+ "charsPerSec": 4.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

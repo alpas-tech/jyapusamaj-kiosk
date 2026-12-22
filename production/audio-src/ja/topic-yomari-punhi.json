@@ -1,0 +1,20 @@
+{
+ "id": "topic-yomari-punhi",
+ "hash": "14c4547e4735",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7099,
+ "text": "ヨマリ・プンヒ。 ティンラ月（11～12月）の満月に行われる、ネワールの稲の収穫祭です。家族は新米でヨマリの団子を作り、アンナプルナに供え、穀物かごにしまいます。",
+ "seconds": 16.79,
+ "charsPerSec": 4.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

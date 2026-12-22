@@ -1,0 +1,20 @@
+{
+ "id": "topic-ta",
+ "hash": "768e7b39a652",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7804,
+ "text": "Cymbales ta (tah). Le ta est une petite paire de cymbales reliées par une cordelette. Il marque le rythme dans le chant dapha et la musique de Gunla, et de petits ta accompagnent les chants sacrés de la danse Charya.",
+ "seconds": 14.14,
+ "charsPerSec": 15.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

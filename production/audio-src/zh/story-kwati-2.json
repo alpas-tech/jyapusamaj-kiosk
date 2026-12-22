@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-2",
+ "hash": "b36953be1e96",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7103,
+ "text": "帕坦的一位讲师讲了一种解释：雨水从稻草屋顶滴进储存豆子的篮子里，豆子发了芽，人们就把它煮来吃，免得浪费。",
+ "seconds": 10.375,
+ "charsPerSec": 5.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

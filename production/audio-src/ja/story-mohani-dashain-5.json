@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-5",
+ "hash": "c9f30d4020cd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7941,
+ "text": "パタンの宮殿の中庭では、仮面をつけた踊り手が八柱の母神の踊りを演じます。17世紀にさかのぼると言われる伝統です。",
+ "seconds": 13.195,
+ "charsPerSec": 4.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

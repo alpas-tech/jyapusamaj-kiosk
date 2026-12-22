@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-2",
+ "hash": "44171f481d49",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7992,
+ "text": "伝説によると、彼はラケの悪魔たちを呼び出し、池を掘らせました。夜ごと掘り続けたという人もいれば、たった一晩で仕上がったという人もいます。",
+ "seconds": 14.42,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

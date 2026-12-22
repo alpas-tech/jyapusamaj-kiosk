@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "1ba182afc9c4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7077,
+ "text": "As crianças esticam cordas pela rua e pedem moedas aos passantes. Em casa, as famílias levam ervas fumegantes pelos cômodos e pregam amuletos sobre as portas.",
+ "seconds": 10.695,
+ "charsPerSec": 14.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

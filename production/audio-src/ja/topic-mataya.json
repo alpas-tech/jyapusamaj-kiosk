@@ -1,0 +1,20 @@
+{
+ "id": "topic-mataya",
+ "hash": "ec063ab3da3a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7106,
+ "text": "マタヤ（パタンの光の祭り）。 パタンだけに伝わる1日がかりの仏教の行列で、聖なる月グンラのガイ・ジャトラの翌日に行われ、何千人もの人々が灯明と供物を手に、町中のすべての仏塔とチャイティヤを巡り歩きます。",
+ "seconds": 19.77,
+ "charsPerSec": 5.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

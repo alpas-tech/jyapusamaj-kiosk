@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-1",
+ "hash": "21e22c9a1d35",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7468,
+ "text": "1637年、シッディ・ナラシンハ・マッラ王は、パタンにクリシュナの寺院を完成させました。レンガと木材ではなく、彫刻を施した石で造られています。",
+ "seconds": 15.995,
+ "charsPerSec": 4.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

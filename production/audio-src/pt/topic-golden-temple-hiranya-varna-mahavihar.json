@@ -1,0 +1,20 @@
+{
+ "id": "topic-golden-temple-hiranya-varna-mahavihar",
+ "hash": "bba51d28846f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7976,
+ "text": "Templo Dourado (Hiranya Varna Mahavihar). Um pátio de mosteiro budista Newar no norte de Patan, famoso por seu templo principal dourado, de três telhados. Seu nome em sânscrito significa \"grande mosteiro cor de ouro\". Meninos com menos de doze anos servem como seus sacerdotes, um mês de cada vez, e o mosteiro guarda um manuscrito secular da Prajnaparamita escrito em ouro.",
+ "seconds": 23.785,
+ "charsPerSec": 15.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

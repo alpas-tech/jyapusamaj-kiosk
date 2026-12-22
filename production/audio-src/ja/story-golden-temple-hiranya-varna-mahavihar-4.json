@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "cb8873ee279d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7982,
+ "text": "今日、12歳未満の少年が1か月間、主任の僧を務めます。1日に2回、鈴を鳴らしながら一帯を歩き、それ以外の時間は沈黙して過ごします。",
+ "seconds": 14.895,
+ "charsPerSec": 4.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

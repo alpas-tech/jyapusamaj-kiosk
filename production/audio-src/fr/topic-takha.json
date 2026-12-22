@@ -1,0 +1,20 @@
+{
+ "id": "topic-takha",
+ "hash": "a308e70727c7",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7128,
+ "text": "Takha et sanyakhuna (bouillons de viande en gelée). Le takha est un plat d’hiver newar de viande, de peau et de cartilage de buffle bouillis pendant de longues heures, puis laissés toute la nuit pour prendre en gelée. Sa cousine épicée, le sanyakhuna, y ajoute du poisson séché frit. Les guthi le préparent encore en énormes quantités pour les fêtes.",
+ "seconds": 23.01,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

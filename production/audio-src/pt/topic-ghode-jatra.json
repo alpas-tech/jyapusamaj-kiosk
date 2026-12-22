@@ -1,0 +1,20 @@
+{
+ "id": "topic-ghode-jatra",
+ "hash": "9eb5a215ac36",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7579,
+ "text": "Ghode Jatra. O festival dos cavalos de Katmandu, na lua nova de Chaitra, quando o Exército do Nepal faz exibições de cavalos no Tundikhel diante do chefe de Estado, com raízes numa lenda sobre a expulsão do demônio Gurumapa.",
+ "seconds": 14.17,
+ "charsPerSec": 15.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

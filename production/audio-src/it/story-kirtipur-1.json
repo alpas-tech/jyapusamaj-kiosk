@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-1",
+ "hash": "78d4a5ba9757",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7806,
+ "text": "Kirtipur sorgeva su un crinale al margine della valle e apparteneva al regno di Lalitpur. Negli anni 1750 il re gorkhali Prithvi Narayan Shah si mise in marcia per conquistare la valle, e Kirtipur gli sbarrò la strada.",
+ "seconds": 17.32,
+ "charsPerSec": 12.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

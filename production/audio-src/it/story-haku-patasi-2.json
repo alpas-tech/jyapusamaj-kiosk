@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "8ac93c2f57b6",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7214,
+ "text": "A casa, la corteccia dell'albero kafal veniva bollita con acqua in una pentola di rame chiamata phosi. A poco a poco l'acqua diventava di un nero profondo.",
+ "seconds": 10.445,
+ "charsPerSec": 14.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

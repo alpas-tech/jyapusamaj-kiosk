@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-4",
+ "hash": "73ae0cc728ea",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7005,
+ "text": "La lega di rame fusa viene versata nello stampo. Quando si raffredda, l'argilla viene rotta e appare l'immagine di metallo.",
+ "seconds": 9.245,
+ "charsPerSec": 13.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

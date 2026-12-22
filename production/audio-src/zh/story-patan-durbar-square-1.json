@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-1",
+ "hash": "231ed5ae5748",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7366,
+ "text": "在王宫出现之前很久，拉利特布尔中心的这个地方就是一处十字路口。许多世纪里，人们在周围建起了神龛、水口和房屋。",
+ "seconds": 12.72,
+ "charsPerSec": 4.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

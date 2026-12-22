@@ -1,0 +1,20 @@
+{
+ "id": "topic-gurumapa-legend",
+ "hash": "027a5b515ace",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7608,
+ "text": "Gurumapa, l'orco dell'Itum Bahal. Gurumapa è un orco della foresta, con zanne, del folclore di Kathmandu. Portato nell'Itum Bahal da un giocatore d'azzardo di nome Kesh Chandra, cominciò a rapire i bambini, finché la gente lo spostò nel campo del Tundikhel in cambio di un banchetto annuale di riso e carne di bufalo.",
+ "seconds": 20.64,
+ "charsPerSec": 15.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

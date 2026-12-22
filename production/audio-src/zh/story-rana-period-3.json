@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-3",
+ "hash": "8e519f7d6732",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7481,
+ "text": "二十世纪初，尼泊尔巴萨语的文件不再被法庭接受。当纽瓦尔作家开始用自己的语言印刷书籍和杂志时，统治者变得疑心重重。",
+ "seconds": 13.395,
+ "charsPerSec": 4.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

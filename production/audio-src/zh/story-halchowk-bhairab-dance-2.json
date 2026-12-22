@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-2",
+ "hash": "b965a3efec79",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7188,
+ "text": "孩子们失踪时，他红脸的孩子钱迪·库马尔和钱迪·库玛丽被人指责。拜拉瓦找出了真正的凶手，在女神库玛丽面前证明了他们的清白。",
+ "seconds": 12.82,
+ "charsPerSec": 4.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-1",
+ "hash": "a317cdf5bb59",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7876,
+ "text": "昔、パタンに、大きなタントラの力を持つといわれるバラモン、ガヤ・バジャが住んでいました。",
+ "seconds": 7.95,
+ "charsPerSec": 5.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

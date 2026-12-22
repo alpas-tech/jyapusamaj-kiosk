@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-4",
+ "hash": "fd45f3135a07",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7930,
+ "text": "L’alliage de cuivre en fusion est versé dans le moule. Quand il refroidit, on brise l’argile et l’image de métal apparaît.",
+ "seconds": 8.295,
+ "charsPerSec": 14.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

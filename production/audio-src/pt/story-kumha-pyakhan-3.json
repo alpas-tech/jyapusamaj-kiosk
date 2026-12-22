@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-3",
+ "hash": "e902e80c686d",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7088,
+ "text": "No sétimo dia do Dashain, quando a deusa Taleju saía de seu templo, o Kumha dançava com arco e flecha para protegê-la, e de novo quando ela voltava.",
+ "seconds": 9.0,
+ "charsPerSec": 16.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

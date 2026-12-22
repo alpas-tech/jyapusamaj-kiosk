@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "dcf4ae81c204",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7282,
+ "text": "Qualche giorno dopo la sua famiglia viene a trovarla per vederla in viso e portare doni, e gli sposi vanno insieme a un tempio di una dea.",
+ "seconds": 8.575,
+ "charsPerSec": 16.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

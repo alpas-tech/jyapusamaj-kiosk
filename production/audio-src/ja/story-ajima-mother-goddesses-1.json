@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-1",
+ "hash": "d0447d5f8594",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7569,
+ "text": "昔々、ハーラティという鬼女がいて、自分には何百人もの子どもがいました。それなのに、よその人の子どもたちを盗み、傷つけていました。",
+ "seconds": 14.295,
+ "charsPerSec": 4.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

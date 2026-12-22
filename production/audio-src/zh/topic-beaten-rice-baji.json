@@ -1,0 +1,20 @@
+{
+ "id": "topic-beaten-rice-baji",
+ "hash": "89ed650a5f49",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7533,
+ "text": "巴吉（捶米）。 巴吉，即捶扁的米，是纽瓦尔仪式生活中最重要的主食。它是萨迈巴吉和每一场宴席的基础，从出生到死亡的各种仪式都要用到它。",
+ "seconds": 15.665,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

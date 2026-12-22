@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-3",
+ "hash": "08cb51af844e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7915,
+ "text": "他有两座神庙，一座在邦加马蒂村，一座在帕坦的塔巴哈，每年在两处各住一段时间。",
+ "seconds": 8.05,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

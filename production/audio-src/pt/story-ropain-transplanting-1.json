@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "d61f91f26d79",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7533,
+ "text": "Quando as monções chegam ao vale, as mudas jovens de arroz nos canteiros estão prontas. Agora elas precisam ser levadas depressa para os campos alagados.",
+ "seconds": 9.745,
+ "charsPerSec": 15.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

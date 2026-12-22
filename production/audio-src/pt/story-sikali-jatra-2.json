@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-2",
+ "hash": "96049ef0c180",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7004,
+ "text": "O festival honra a deusa Sikali, também chamada Rudrayani ou Ajima. As pessoas acreditam que ela protege as crianças e livra a cidade das desgraças.",
+ "seconds": 9.845,
+ "charsPerSec": 15.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

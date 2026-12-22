@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-4",
+ "hash": "092c38c01023",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7060,
+ "text": "马拉国王们聚集在巴德岗，但它在1769年陷落。马拉时代结束了，加德满都成为一个新的、统一的尼泊尔的首都。",
+ "seconds": 11.97,
+ "charsPerSec": 4.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

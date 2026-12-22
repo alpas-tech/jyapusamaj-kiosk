@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-4",
+ "hash": "73924a53da0f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7652,
+ "text": "一整天里，婆罗门更换圣线，其他人在手腕上系线，信徒沐浴。日落之后，林伽回到神庙里。",
+ "seconds": 10.22,
+ "charsPerSec": 4.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

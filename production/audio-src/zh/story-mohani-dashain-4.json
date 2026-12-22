@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "ab3b6ece7607",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7271,
+ "text": "第十天恰兰，长辈把大麦苗和提拉克赐给年轻人。在一些城镇，还有一支宝剑游行队伍蜿蜒穿过街道。",
+ "seconds": 11.22,
+ "charsPerSec": 4.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

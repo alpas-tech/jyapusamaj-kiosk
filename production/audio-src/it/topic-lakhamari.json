@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhamari",
+ "hash": "437c567acf2d",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7600,
+ "text": "Lakhamari. Il lakhamari è un grande dolce newar croccante di pasta fritta ricoperta di zucchero, preparato in molte forme. È noto soprattutto come dolce di nozze: la famiglia dello sposo lo manda alla famiglia della sposa insieme all'invito alle nozze.",
+ "seconds": 17.465,
+ "charsPerSec": 14.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

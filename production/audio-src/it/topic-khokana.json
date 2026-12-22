@@ -1,0 +1,20 @@
+{
+ "id": "topic-khokana",
+ "hash": "ea9eddd55992",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7146,
+ "text": "Khokana. Un villaggio newar tradizionale a sud di Patan, famoso per l'olio di senape spremuto in frantoi di legno. Nel 1996 fu candidato all'iscrizione nel Patrimonio Mondiale dell'UNESCO come villaggio vernacolare e patrimonio industriale dell'olio di senape. Il suo tempio di Rudrayani a tre piani è dedicato alla dea madre della città.",
+ "seconds": 24.76,
+ "charsPerSec": 13.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-theravada-revival",
+ "hash": "26fde45f1e44",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7476,
+ "text": "纽瓦尔人的上座部佛教复兴。 20世纪，在印度、缅甸和斯里兰卡受戒的纽瓦尔僧人把上座部佛教带到了加德满都谷地。拉纳政府驱逐了用尼泊尔巴萨语传教和写作的僧人，但1951年之后这场运动不断扩展，加德满都和帕坦出现了与传统纽瓦尔金刚乘并存的僧院。",
+ "seconds": 25.515,
+ "charsPerSec": 4.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

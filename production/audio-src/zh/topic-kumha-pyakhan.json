@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumha-pyakhan",
+ "hash": "b5fbf7ca0dc3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7772,
+ "text": "库姆哈舞（加德满都）。 库姆哈舞曾是加德满都的一支神圣舞蹈：由图拉达尔或坎萨卡尔社区的一名男孩，以神的身份生活五年，在德赛节期间守护女神塔莱珠。因为后继无人，它自1997–98年以来再未演出。",
+ "seconds": 21.665,
+ "charsPerSec": 4.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

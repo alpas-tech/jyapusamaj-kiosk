@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-2",
+ "hash": "384b096096eb",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7344,
+ "text": "La festa onora la dea Sikali, chiamata anche Rudrayani o Ajima. La gente crede che protegga i bambini e tenga la città al riparo dalle sventure.",
+ "seconds": 10.07,
+ "charsPerSec": 14.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-3",
+ "hash": "536538e392df",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7486,
+ "text": "Na véspera da lua cheia do Janai Purnima, um linga dourado é levado para fora e colocado num pedestal no meio do lago.",
+ "seconds": 7.275,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

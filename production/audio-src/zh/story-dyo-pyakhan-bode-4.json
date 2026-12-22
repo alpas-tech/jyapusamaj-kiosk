@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-4",
+ "hash": "26c83000ba64",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7720,
+ "text": "记载说，一位马拉国王在1514年下令编排了与之相关的舞蹈，1718年，布帕廷德拉·马拉国王赠送了一根权杖，至今仍保存着。",
+ "seconds": 10.85,
+ "charsPerSec": 5.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

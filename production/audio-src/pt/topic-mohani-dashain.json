@@ -1,0 +1,20 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "32356c434bef",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7481,
+ "text": "Mohani (o Dashain Newar). A celebração Newar do Dashain, realizada na quinzena clara de Kaula, com semeadura de cevada, banquetes em família por ordem de idade, culto às ferramentas, bênçãos com brotos de cevada e um tika preto, e a dança mascarada das oito deusas-mães de Patan.",
+ "seconds": 17.745,
+ "charsPerSec": 15.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

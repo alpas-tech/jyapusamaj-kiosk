@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-1",
+ "hash": "3c32f13f8161",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7745,
+ "text": "ネパール暦の年の最初の夕方、ネワールの家族は家を掃除し、床に並べて作るマンダラを準備します。",
+ "seconds": 10.7,
+ "charsPerSec": 4.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

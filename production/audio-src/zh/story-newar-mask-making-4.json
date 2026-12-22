@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-4",
+ "hash": "54cd47590f58",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7824,
+ "text": "面具做好后要经过开光。纽瓦尔人用同一个词称呼神和面具，当舞者戴上它时，人们相信神就在人群中起舞。",
+ "seconds": 12.145,
+ "charsPerSec": 3.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

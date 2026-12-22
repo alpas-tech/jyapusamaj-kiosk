@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-3",
+ "hash": "26deb72495ee",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7448,
+ "text": "Em 1619, Siddhi Narasimha Malla declarou Patan independente. Construiu o Krishna Mandir de pedra e escreveu peças em Nepal Bhasa, antes de abdicar do trono para levar uma vida religiosa.",
+ "seconds": 13.145,
+ "charsPerSec": 14.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

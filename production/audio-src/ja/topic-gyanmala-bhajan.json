@@ -1,0 +1,20 @@
+{
+ "id": "topic-gyanmala-bhajan",
+ "hash": "ce74f49c9436",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7671,
+ "text": "ギャンマラ・バジャン。 ギャンマラ・バジャンは、1937年にカトマンズのスワヤンブナートで創設された、仏教の賛歌を歌う運動です。会員はラナ政権下での逮捕にもかかわらず、ネパール・バサで仏教の賛歌を歌い、現在はネパール各地と海外に支部があります。",
+ "seconds": 23.99,
+ "charsPerSec": 5.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

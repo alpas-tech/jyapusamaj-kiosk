@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-4",
+ "hash": "cc6e89e0d858",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7327,
+ "text": "Gli anziani distribuiscono yogurt mescolato con riso schiacciato a chi ha trapiantato, stanco. Si crede che restituisca le forze dopo una lunga giornata nei campi.",
+ "seconds": 11.77,
+ "charsPerSec": 13.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

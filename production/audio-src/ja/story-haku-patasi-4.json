@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-4",
+ "hash": "8c7ff726b546",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7750,
+ "text": "ジャプの男女は、空いた時間に、手織り機で黒い布を織り、赤い縁取りを加え、橙色の筋を入れることも多くありました。",
+ "seconds": 12.025,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

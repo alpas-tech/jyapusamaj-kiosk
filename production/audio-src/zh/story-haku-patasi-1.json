@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "0e2a6f030b46",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7947,
+ "text": "在拉利特布尔的农村，家家户户买来已经染成蓝色的白棉线。这是通向黑纱丽的第一步。",
+ "seconds": 9.845,
+ "charsPerSec": 3.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

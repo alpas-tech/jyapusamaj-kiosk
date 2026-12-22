@@ -1,0 +1,20 @@
+{
+ "id": "topic-chaitya",
+ "hash": "88ccf481f762",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7794,
+ "text": "Chaitya : les stupas votifs. Les chaityas sont de petits monuments bouddhiques en pierre ou en brique, hauts le plus souvent de 1,5 à 2 m, construits comme mémoriaux et objets de vénération. Patan en compte plus de 500, dont plus d’une centaine datent de la période licchavi. Les artisans de Patan ont inventé de nouveaux modèles que les villes voisines ont copiés.",
+ "seconds": 23.635,
+ "charsPerSec": 15.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

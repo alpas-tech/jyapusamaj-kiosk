@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-3",
+ "hash": "47bf049bc2f5",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7410,
+ "text": "Pendant deux jours, le prêtre dirige les rites. Chaque père tient sa fille sur ses genoux et la donne au dieu, et la fille fait sept pas symboliques.",
+ "seconds": 9.345,
+ "charsPerSec": 15.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

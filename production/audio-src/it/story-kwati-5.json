@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-5",
+ "hash": "9a3183b527b8",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7144,
+ "text": "Al Gunhu Punhi, il plenilunio di Gunla, le famiglie mangiano insieme il kwati, e alcune prima ne offrono un po' alle rane dei campi della stagione delle piogge.",
+ "seconds": 9.65,
+ "charsPerSec": 16.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

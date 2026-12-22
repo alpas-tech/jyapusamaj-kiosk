@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-4",
+ "hash": "0f20a717c5d2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7014,
+ "text": "1940年、政府は多くの作家を投獄しました。ネパール・バサで詩を書いたために投獄された詩人チッタダル・フリダヤは、獄中で、仏陀の生涯をうたう長い叙事詩を作りました。",
+ "seconds": 17.42,
+ "charsPerSec": 4.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-3",
+ "hash": "b8d52eabd61a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7269,
+ "text": "1944年，八位僧人拒绝保证停止，被勒令离开尼泊尔。他们在印度的鹿野苑创立了一个名叫达摩达亚会的团体。",
+ "seconds": 12.095,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

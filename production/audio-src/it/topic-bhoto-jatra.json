@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhoto-jatra",
+ "hash": "8b7f9a96e11e",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7072,
+ "text": "Bhoto Jatra. La cerimonia conclusiva del Rato Machhindranath Jatra, che si tiene a Jawalakhel, a Lalitpur, in cui un gilet nero tempestato di gioielli viene sollevato dal carro davanti al capo di Stato e al pubblico.",
+ "seconds": 14.795,
+ "charsPerSec": 14.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

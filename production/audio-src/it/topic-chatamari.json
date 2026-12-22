@@ -1,0 +1,20 @@
+{
+ "id": "topic-chatamari",
+ "hash": "db35332eb6ed",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7488,
+ "text": "Chatamari. Il chatamari è una sottile crêpe di pastella di farina di riso, cotta su una padella piatta e spesso guarnita con carne macinata o uovo. Soprannominato la «pizza newa», si mangia alle feste e nelle occasioni speciali nella Valle di Kathmandu.",
+ "seconds": 17.215,
+ "charsPerSec": 14.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

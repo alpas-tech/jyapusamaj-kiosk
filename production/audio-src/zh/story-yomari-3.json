@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-3",
+ "hash": "6c5de5eac391",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7318,
+ "text": "财神俱毗罗乔装路过。夫妇也请他吃约玛丽。他对他们的慷慨十分高兴，现出真身，赐给他们富足。",
+ "seconds": 12.59,
+ "charsPerSec": 3.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

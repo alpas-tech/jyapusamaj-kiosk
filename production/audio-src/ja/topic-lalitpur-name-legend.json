@@ -1,0 +1,20 @@
+{
+ "id": "topic-lalitpur-name-legend",
+ "hash": "b748ef8e74cb",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7290,
+ "text": "ラリトプルの名前の由来。 パタンの伝説によると、ハンセン病を患っていた農夫がクンベシュワルの近くで泉を見つけ、奇跡的に病が癒えました。通りかかった王がその姿に心を打たれ、彼を「美しい」を意味するラリトと名付け、その地はラリトプルになりました。ネパール・バサでの名前はヤラです。",
+ "seconds": 26.61,
+ "charsPerSec": 5.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

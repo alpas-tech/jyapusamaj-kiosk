@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-2",
+ "hash": "f16148eba948",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7754,
+ "text": "纽瓦尔传说讲到一位名叫桑卡达尔萨克瓦的商人。据说他发现自己买来的沙子变成了黄金，就用它替谷地所有的人还清了债务。历史学家至今争论他是否真有其人。",
+ "seconds": 17.44,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

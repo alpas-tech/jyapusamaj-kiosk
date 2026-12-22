@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-4",
+ "hash": "7c56458b9727",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7264,
+ "text": "王の柱像は2016年と2017年に再び立ち、クリシュナ寺院の保存は2018年に終わり、チャール・ナラヤンは2019年10月までに再建されました。",
+ "seconds": 16.5,
+ "charsPerSec": 4.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-4",
+ "hash": "5cf2fb80f7c4",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7108,
+ "text": "Durante lo Yenya, la festa dell'Indra Jatra a Kathmandu, i quartieri costruiscono grandi cumuli di samay baji chiamati samay dwoh e li offrono agli dèi.",
+ "seconds": 9.575,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

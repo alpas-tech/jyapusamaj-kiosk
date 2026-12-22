@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-4",
+ "hash": "0156b3f1987f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7361,
+ "text": "1756年から、クマリ、ガネーシャ、バイラブの山車が、3日間かけて旧市街を巡っています。仮面のラケとプルキシの踊り手が通りを歩き回ります。",
+ "seconds": 16.495,
+ "charsPerSec": 4.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

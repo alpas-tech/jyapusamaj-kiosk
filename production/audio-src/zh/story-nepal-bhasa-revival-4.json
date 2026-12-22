@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-4",
+ "hash": "fcd70d1946e2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7044,
+ "text": "1965年，这种语言被禁止在尼泊尔广播电台使用，人们走上街头抗议。活动人士继续出版杂志和歌曲。",
+ "seconds": 11.695,
+ "charsPerSec": 4.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

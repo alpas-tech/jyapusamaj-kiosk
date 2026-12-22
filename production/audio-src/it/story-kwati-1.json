@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-1",
+ "hash": "1a596e8eba26",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7088,
+ "text": "Nel monsone gli agricoltori passavano lunghe giornate a trapiantare il riso nei campi fangosi. La scorta di riso si esauriva prima del raccolto successivo.",
+ "seconds": 10.695,
+ "charsPerSec": 14.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

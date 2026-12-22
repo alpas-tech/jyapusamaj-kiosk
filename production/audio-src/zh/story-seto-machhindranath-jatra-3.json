@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-3",
+ "hash": "714dd7163fb5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7931,
+ "text": "三天里，人群拉着神车经过阿桑、杜巴广场，再到拉甘，并献上灯和甘牛至花。",
+ "seconds": 7.625,
+ "charsPerSec": 4.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

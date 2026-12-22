@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-2",
+ "hash": "c11b585ede1f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7378,
+ "text": "Juntos, limpam poços, lagos e velhas bicas de pedra, removendo a lama e as folhas para que as chuvas que virão os encham de água limpa.",
+ "seconds": 7.925,
+ "charsPerSec": 17.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

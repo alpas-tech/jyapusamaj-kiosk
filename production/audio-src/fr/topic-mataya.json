@@ -1,0 +1,20 @@
+{
+ "id": "topic-mataya",
+ "hash": "7ee83fac60ac",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7815,
+ "text": "Mataya (la fête des lumières de Patan). Procession bouddhique d’une journée, propre à Patan, qui a lieu le lendemain de Gai Jatra pendant le mois sacré de Gunla : des milliers de personnes se rendent à pied à chaque stupa et à chaque chaitya de la ville avec des lampes et des offrandes.",
+ "seconds": 16.67,
+ "charsPerSec": 17.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

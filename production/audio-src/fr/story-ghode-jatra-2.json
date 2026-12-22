@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-2",
+ "hash": "a4e68de9072d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7677,
+ "text": "Même après qu’il a été chassé, on craignait que son esprit ne revienne. Aussi, chaque année à la nouvelle lune de Chaitra, des chevaux galopent sur le terrain pour le tenir à terre.",
+ "seconds": 11.095,
+ "charsPerSec": 16.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

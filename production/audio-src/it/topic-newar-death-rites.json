@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-death-rites",
+ "hash": "92bed2302295",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7831,
+ "text": "I riti funebri newar. I riti funebri newar sono organizzati da associazioni funerarie ereditarie (sanah guthi e si guthi) i cui membri portano il corpo a un luogo di cremazione lungo il fiume. Seguono le usanze del lutto, e i morti sono ricordati nel Gai Jatra e nei riti annuali per gli antenati.",
+ "seconds": 20.19,
+ "charsPerSec": 14.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

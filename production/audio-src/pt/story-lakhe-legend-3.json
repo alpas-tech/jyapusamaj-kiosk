@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-3",
+ "hash": "4bf712456c26",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7272,
+ "text": "Os moradores o pegaram. Mas o rei não o puniu. Ofereceu ao Lakhe uma vida com a moça, se ele parasse de comer gente e protegesse as crianças da cidade.",
+ "seconds": 11.04,
+ "charsPerSec": 13.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

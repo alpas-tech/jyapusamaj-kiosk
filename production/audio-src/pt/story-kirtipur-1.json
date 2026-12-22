@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-1",
+ "hash": "4e81e170b58a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7147,
+ "text": "Kirtipur ficava numa crista na borda do vale e pertencia ao reino de Lalitpur. Na década de 1750, o rei gorkhali Prithvi Narayan Shah partiu para conquistar o vale, e Kirtipur barrou seu caminho.",
+ "seconds": 13.52,
+ "charsPerSec": 14.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

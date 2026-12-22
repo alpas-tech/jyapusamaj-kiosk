@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-5",
+ "hash": "22d1db91335a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7466,
+ "text": "家庭织布一直延续到1960年代前后。如今工厂织的布很常见，但帕塔西的花样依然留存着织机的记忆。",
+ "seconds": 11.57,
+ "charsPerSec": 4.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

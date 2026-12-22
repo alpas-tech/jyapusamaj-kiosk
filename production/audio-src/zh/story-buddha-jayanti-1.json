@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-1",
+ "hash": "8b3cb2e9e8ef",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7794,
+ "text": "佛陀诞生于蓝毗尼，那里位于今天的尼泊尔。佛教徒在吠舍佉月的月圆之日纪念他的诞生。",
+ "seconds": 10.07,
+ "charsPerSec": 3.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

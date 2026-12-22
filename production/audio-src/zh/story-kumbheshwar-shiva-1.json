@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-1",
+ "hash": "ca3655875b31",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7245,
+ "text": "1392年前后，贾亚斯提蒂马拉国王在帕坦建立了一座供奉湿婆的神庙，称为昆贝什瓦尔。后来它发展成五层屋顶。",
+ "seconds": 12.545,
+ "charsPerSec": 4.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-3",
+ "hash": "ed0fcc503f47",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7560,
+ "text": "Imagens do Buda Dipankara são trazidas de toda Patan até o pátio de Nag Bahal, onde ficam sentadas em fileiras, vestidas com tecidos ricos.",
+ "seconds": 8.8,
+ "charsPerSec": 15.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

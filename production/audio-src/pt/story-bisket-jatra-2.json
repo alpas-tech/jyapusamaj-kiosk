@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-2",
+ "hash": "b8b9f1957e67",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7813,
+ "text": "Por volta do Ano-Novo nepalês, em abril, um carro em estilo de pagode que leva Bhairavnath é trazido para fora em Bhaktapur.",
+ "seconds": 7.375,
+ "charsPerSec": 16.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

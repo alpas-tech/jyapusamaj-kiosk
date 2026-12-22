@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-2",
+ "hash": "4a3c5e058dbb",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7874,
+ "text": "Em casa, a casca da árvore kafal era fervida com água numa panela de cobre chamada phosi. Aos poucos, a água ficava de um preto profundo.",
+ "seconds": 9.095,
+ "charsPerSec": 15.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

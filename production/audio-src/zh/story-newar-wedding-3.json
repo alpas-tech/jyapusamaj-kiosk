@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "99995a89ba42",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7572,
+ "text": "婚礼那天，新娘把槟榔分给亲戚。她的舅舅或兄弟把她抱到车边，并绕着车走三圈。",
+ "seconds": 9.745,
+ "charsPerSec": 3.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-4",
+ "hash": "2ee65b260236",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7739,
+ "text": "Da allora bambine delle famiglie newar bajracharya e shakya sono scelte come Kumari. Patan ha la propria Kumari, scelta tra le famiglie bajracharya.",
+ "seconds": 10.57,
+ "charsPerSec": 14.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

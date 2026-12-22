@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-2",
+ "hash": "35fd0653f57c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7342,
+ "text": "Autour du riz viennent le gingembre, le soja noir grillé, les galettes de lentilles et les légumes verts. Un article du Kathmandu Post relie chacun de ces aliments de base à l’un des cinq Bouddhas.",
+ "seconds": 12.945,
+ "charsPerSec": 15.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

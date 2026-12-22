@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-3",
+ "hash": "2659d8e9bac6",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7554,
+ "text": "Vers le quinzième jour d’Asar, à la fin juin, on plante les semis, on joue dans la boue et on chante. Ce jour est aujourd’hui célébré comme la Journée nationale du riz paddy.",
+ "seconds": 11.17,
+ "charsPerSec": 15.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

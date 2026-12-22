@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-5",
+ "hash": "df64c903a84d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7768,
+ "text": "仪式面具用旧之后，并不会被随手丢弃。它会被火化或放入河中，舞者像悼念家人一样为它哀悼。",
+ "seconds": 10.995,
+ "charsPerSec": 3.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

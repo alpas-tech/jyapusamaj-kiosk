@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-1",
+ "hash": "6c587dbc64f9",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7750,
+ "text": "Vers l’an 1200, le roi Arimalla fut le premier souverain à employer le nom malla, qui veut dire lutteur en sanskrit. Le commerce reprit et les villes de la vallée grandirent.",
+ "seconds": 11.045,
+ "charsPerSec": 15.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

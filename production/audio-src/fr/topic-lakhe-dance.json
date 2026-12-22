@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhe-dance",
+ "hash": "b946bd6e3d56",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7774,
+ "text": "La danse du Lakhe. Le Lakhe est un démon féroce au visage rouge, aux crocs et à la crinière de poils de yack, qui danse dans les rues pour protéger la ville. Le Majipa Lakhe de Katmandou danse à Indra Jatra ; Patan a son propre Lakhe cracheur de feu, le Mi Pwa Lakhe.",
+ "seconds": 18.215,
+ "charsPerSec": 14.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

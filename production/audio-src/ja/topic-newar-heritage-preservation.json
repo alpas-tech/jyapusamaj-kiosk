@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-heritage-preservation",
+ "hash": "fed7670a616a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7855,
+ "text": "パタンの建造物遺産の保存。 1990年代初めから、保存の専門家、ネワールの職人、寄付者たちが、パタン・ダルバール広場の寺院や宮殿の中庭を修復してきました。2015年の地震でいくつもの記念建造物が破壊された後、コミュニティが支えた取り組みにより、2022年までにパタン・ダルバールの建造物遺産の90%以上が修復されました。",
+ "seconds": 32.49,
+ "charsPerSec": 4.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

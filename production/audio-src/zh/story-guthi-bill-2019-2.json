@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-2",
+ "hash": "3f3f1841f398",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7551,
+ "text": "古提成员担心国家会控制神车、神像和仪式用的首饰，小古提将会消失。抗议在6月初开始。",
+ "seconds": 10.745,
+ "charsPerSec": 3.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-4",
+ "hash": "90efa1687bdf",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7957,
+ "text": "記録によると、マッラの王が1514年に関連する踊りを命じ、1718年にはブパティンドラ・マッラ王が王笏を贈り、それは今も残っています。",
+ "seconds": 15.475,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-4",
+ "hash": "23e785914cd6",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7244,
+ "text": "Nas horas livres, homens e mulheres Jyapu teciam o pano preto em teares manuais, acrescentando uma barra vermelha, muitas vezes com uma listra laranja.",
+ "seconds": 9.125,
+ "charsPerSec": 16.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

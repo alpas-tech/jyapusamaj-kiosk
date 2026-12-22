@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-1",
+ "hash": "43b4dac3bb48",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7555,
+ "text": "昔、カトマンズ盆地は乾いていきました。川は細り、田畑はひび割れました。干ばつは何年も続き、人々はその理由が分かりませんでした。",
+ "seconds": 15.215,
+ "charsPerSec": 4.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

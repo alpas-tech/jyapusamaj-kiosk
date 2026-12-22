@@ -1,0 +1,20 @@
+{
+ "id": "topic-khin",
+ "hash": "0afb505089fa",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7607,
+ "text": "Tambour khin (dapha khin / lala khin). Le khin est un tambour en tonneau à deux peaux, joué avec les paumes. Sous la forme du lala khin, c’est le tambour central du chant dévotionnel dapha, et à Patan, le dapha khin est particulièrement apprécié.",
+ "seconds": 15.615,
+ "charsPerSec": 15.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

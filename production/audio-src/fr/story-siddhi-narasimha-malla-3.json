@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-3",
+ "hash": "2bafe4c9d7fd",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7509,
+ "text": "Il écrivit des pièces de théâtre et des chants. Son drame de 1633 est décrit comme le premier en langue newar, et le drame dansé de Kartik qu’il lança en 1641 est encore joué chaque année.",
+ "seconds": 13.87,
+ "charsPerSec": 13.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

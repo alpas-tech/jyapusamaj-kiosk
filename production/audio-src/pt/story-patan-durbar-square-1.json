@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-1",
+ "hash": "4c46c0a04f68",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7798,
+ "text": "Muito antes do palácio, este ponto no meio de Lalitpur era uma encruzilhada. Ao longo de muitos séculos, as pessoas construíram santuários, bicas de água e casas em volta dele.",
+ "seconds": 11.445,
+ "charsPerSec": 15.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

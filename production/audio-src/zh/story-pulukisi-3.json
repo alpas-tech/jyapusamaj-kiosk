@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-3",
+ "hash": "d71ad4a7f438",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7178,
+ "text": "因陀罗节期间，来自基拉加尔街区的两名舞者扮成大象，冲入人群，有时还会撞倒人。",
+ "seconds": 7.975,
+ "charsPerSec": 4.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

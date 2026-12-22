@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-4",
+ "hash": "2ddf2e4266be",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7800,
+ "text": "纽瓦尔的工艺大师们雕刻新木料，重新砌砖，把抢救出的原有构件与新的结构加固结合起来。",
+ "seconds": 8.925,
+ "charsPerSec": 4.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

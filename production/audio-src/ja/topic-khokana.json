@@ -1,0 +1,20 @@
+{
+ "id": "topic-khokana",
+ "hash": "311071ffdc96",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7072,
+ "text": "コカナ。 パタンの南にある伝統的なネワールの村で、木製の搾油機で搾るマスタードオイルで有名です。1996年に、土地に根ざした村とマスタードオイル産業の遺産として、ユネスコ世界遺産への登録が推薦されました。3層のルドラヤニ寺院は、村の母神に捧げられています。",
+ "seconds": 27.535,
+ "charsPerSec": 4.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-1",
+ "hash": "464e9e971c16",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7763,
+ "text": "Nel Cinquecento un buddhista newar di Patan di nome Abhayaraja si recò a Bodh Gaya, in India, dove il Buddha raggiunse l'illuminazione.",
+ "seconds": 9.15,
+ "charsPerSec": 14.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-2",
+ "hash": "2cd4f2db5e33",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7113,
+ "text": "Uma criança se veste de vaca, ou a família constrói uma vaca alta de bambu. As pessoas acreditam que os mortos se seguram na cauda da vaca para atravessar o rio do mundo subterrâneo.",
+ "seconds": 11.47,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

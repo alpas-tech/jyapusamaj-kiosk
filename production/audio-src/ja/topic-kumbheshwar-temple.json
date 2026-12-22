@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumbheshwar-temple",
+ "hash": "f2d2e17e1b6f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7901,
+ "text": "クンベシュワル寺院。 パタン北部にある、シヴァを祀る5層のパゴダ寺院で、カトマンズ盆地に2つしかない独立した5層の寺院の一つです。もう一つはバクタプルのニャタポラです。泉から水を引く池は、聖なる湖ゴサインクンダから水が来ていると信じられ、ジャナイ・プルニマには大勢の人が訪れます。",
+ "seconds": 27.56,
+ "charsPerSec": 5.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

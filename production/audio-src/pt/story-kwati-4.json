@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "a94dfb7625c4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7074,
+ "text": "Muita gente diz que o kwati precisa de nove feijões. Mas os mais velhos Newar disseram ao Kathmandu Post que nunca houve uma regra fixa, e alguns contam mais de uma dúzia.",
+ "seconds": 10.92,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

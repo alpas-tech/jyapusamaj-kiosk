@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-3",
+ "hash": "cee275c01fad",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7937,
+ "text": "他写戏剧和歌曲。他1633年的剧作被认为是纽瓦尔语的第一部戏剧，而1641年他开创的卡尔蒂克舞剧至今每年仍在上演。",
+ "seconds": 12.945,
+ "charsPerSec": 4.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

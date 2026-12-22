@@ -1,0 +1,20 @@
+{
+ "id": "topic-mohani-dashain",
+ "hash": "e5d85ffa29a5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7876,
+ "text": "莫哈尼（纽瓦尔德赛节）。 这是纽瓦尔人庆祝德赛节的方式，在考拉月的白半月举行，包括播种大麦、按长幼次序的家宴、祭拜工具、用大麦苗和黑色提拉克祝福，以及帕坦的八母神面具舞。",
+ "seconds": 17.445,
+ "charsPerSec": 4.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

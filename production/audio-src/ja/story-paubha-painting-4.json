@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-4",
+ "hash": "87d40ebb0640",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7324,
+ "text": "いちばん最後に、神の目がミカ・チャイェケグという儀礼の中で描かれます。これで、その絵は礼拝されるようになります。",
+ "seconds": 11.22,
+ "charsPerSec": 4.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

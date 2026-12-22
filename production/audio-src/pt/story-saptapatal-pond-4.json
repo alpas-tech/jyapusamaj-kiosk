@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-4",
+ "hash": "146459b0c597",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7689,
+ "text": "A Cidade Metropolitana de Lalitpur reconstruiu o lago com uma passarela, jardins e plataformas de descanso. Ele foi aberto em agosto de 2026, e a cidade agora está recuperando o antigo canal.",
+ "seconds": 13.695,
+ "charsPerSec": 13.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

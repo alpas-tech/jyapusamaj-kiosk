@@ -1,0 +1,20 @@
+{
+ "id": "topic-thecho-village",
+ "hash": "57baed0c8f87",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7045,
+ "text": "泰乔。 泰乔是帕坦以南约6公里的一座纽瓦尔农耕城镇，隶属拉利特布尔的戈达瓦里市。人类学家热拉尔·托凡称它为贾普/马拉卡尔村庄。它以巴尔库玛丽和布拉玛亚尼两座女神庙、纳瓦杜尔加面具舞以及讽刺性的马塔亚游行而闻名。",
+ "seconds": 23.86,
+ "charsPerSec": 4.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

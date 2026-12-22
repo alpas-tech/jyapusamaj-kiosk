@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-3",
+ "hash": "0d70966abdee",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7390,
+ "text": "Les couleurs sont broyées à partir de pierres et de plantes, et l’or sert pour les détails les plus lumineux. Le peintre suit des règles strictes de proportion.",
+ "seconds": 10.07,
+ "charsPerSec": 15.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-2",
+ "hash": "51825d36319e",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7555,
+ "text": "その場所には、決して干上がらない池があり、そこでネズミがネコを追いかけるといいます。王は、ネズミがネコを追いかけているのを見つけ、その場所に僧院を建てました。",
+ "seconds": 14.745,
+ "charsPerSec": 5.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

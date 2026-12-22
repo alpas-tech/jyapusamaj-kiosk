@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-3",
+ "hash": "170589d8c71b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7039,
+ "text": "男孩在树叶和花瓣上走七步，假装离开家，像学生或圣者那样踏上世界之路。",
+ "seconds": 7.95,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

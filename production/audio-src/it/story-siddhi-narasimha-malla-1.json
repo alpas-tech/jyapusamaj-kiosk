@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-1",
+ "hash": "10afd3bff330",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7194,
+ "text": "Siddhi Narasimha Malla nacque a Patan nel 1606. Nel 1619, quando morì il re di Kathmandu, dichiarò Patan indipendente e ne divenne re.",
+ "seconds": 12.07,
+ "charsPerSec": 11.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

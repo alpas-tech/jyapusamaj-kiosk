@@ -1,0 +1,20 @@
+{
+ "id": "topic-thwon",
+ "hash": "bac5532459dd",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7829,
+ "text": "通酒（纽瓦尔米酒）。 通酒是纽瓦尔人为节日和特殊场合自家酿制的米酒，乳白色，酸甜相间。它与艾拉酒一同出现在宴席上，在尼泊尔语中称为琼或加德。此处仅作为文化信息介绍，并非鼓励饮酒。",
+ "seconds": 21.86,
+ "charsPerSec": 4.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

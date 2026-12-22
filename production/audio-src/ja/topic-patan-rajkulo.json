@@ -1,0 +1,20 @@
+{
+ "id": "topic-patan-rajkulo",
+ "hash": "e7b3816b7222",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7642,
+ "text": "パタンのラージクロ（王の水路）。 パタンのラージクロ、つまり「王の水路」は、ティカ・バイラブでレレ川から引いた水を約11km先のパタン・ダルバール広場まで運び、途中で田んぼを潤し、池を満たし、石の吐水口に水を送っていました。長く放置されていましたが、一部は修復されています。",
+ "seconds": 25.99,
+ "charsPerSec": 5.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

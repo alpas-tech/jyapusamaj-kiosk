@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-1",
+ "hash": "05b8551ed861",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7457,
+ "text": "ネワールの赤ちゃんが生後5、6か月になるころ、家族は僧や占星術師に、マチャ・ジャンコと呼ばれる初めてのご飯の日として、縁起のよい日を選んでもらいます。",
+ "seconds": 15.75,
+ "charsPerSec": 4.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

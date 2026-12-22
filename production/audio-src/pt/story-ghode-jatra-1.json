@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-1",
+ "hash": "ee5b1612c27c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7234,
+ "text": "A lenda conta que um demônio chamado Gurumapa vivia numa árvore no prado de Tundikhel e atacava as crianças de Katmandu.",
+ "seconds": 7.5,
+ "charsPerSec": 16.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-1",
+ "hash": "4430127d1077",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7695,
+ "text": "杰斯塔月白半月的第六天，雨季将至，纽瓦尔街区的人们一早就起来过西提纳卡。",
+ "seconds": 7.65,
+ "charsPerSec": 4.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

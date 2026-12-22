@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-4",
+ "hash": "068b1be9594f",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7560,
+ "text": "Nel Settecento potenti famiglie nobili chiamate Pradhan controllavano il trono e spesso sostituivano i re, indebolendo il regno.",
+ "seconds": 8.95,
+ "charsPerSec": 14.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

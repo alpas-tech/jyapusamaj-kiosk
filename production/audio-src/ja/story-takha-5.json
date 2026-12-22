@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-5",
+ "hash": "aef5ab03ecca",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7906,
+ "text": "スープは碗に注がれ、一晩置かれます。朝には固まってゼリー状になり、グティの会員で分けます。",
+ "seconds": 11.095,
+ "charsPerSec": 4.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-2",
+ "hash": "46a4c21194e7",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7032,
+ "text": "チベットで、アラニコは仏塔の建設を指揮しました。パグパはたいへん感心し、アラニコを弟子にして、中国の皇帝の宮廷へ送り出しました。",
+ "seconds": 13.47,
+ "charsPerSec": 4.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

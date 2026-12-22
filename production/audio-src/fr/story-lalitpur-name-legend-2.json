@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-2",
+ "hash": "c453a3200984",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7141,
+ "text": "Il enfonça un pieu de bois dans le sol, et de l’eau jaillit. Ce soir-là, un roi passa par là.",
+ "seconds": 6.67,
+ "charsPerSec": 13.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

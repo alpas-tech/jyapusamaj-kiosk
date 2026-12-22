@@ -1,0 +1,20 @@
+{
+ "id": "story-bhoto-jatra-2",
+ "hash": "275d876ad02f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7225,
+ "text": "Para agradecer, o rei das serpentes deu ao agricultor um colete preto coberto de joias. Mas um dia o colete desapareceu.",
+ "seconds": 8.12,
+ "charsPerSec": 14.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

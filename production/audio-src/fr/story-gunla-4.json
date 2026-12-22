@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-4",
+ "hash": "4f3410e4d7ae",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7287,
+ "text": "À Patan, des marcheurs font le tour des quatre anciennes stupas avant l’aube lors du Bwo-gi, puis toute la ville se joint plus tard à Mataya, la procession des lumières.",
+ "seconds": 9.575,
+ "charsPerSec": 17.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

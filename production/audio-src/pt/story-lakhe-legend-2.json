@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-2",
+ "hash": "b3d8d32279f9",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7222,
+ "text": "Em Majipa, um Lakhe se apaixonou por uma moça do lugar. Tomou forma humana e a visitava em segredo.",
+ "seconds": 6.97,
+ "charsPerSec": 14.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

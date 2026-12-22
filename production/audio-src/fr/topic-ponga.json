@@ -1,0 +1,20 @@
+{
+ "id": "topic-ponga",
+ "hash": "931bd050fc5a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7920,
+ "text": "Trompette ponga. Le ponga est une longue trompette naturelle droite en tube de cuivre, longue d’environ un mètre et posée sur un support de bambou. Il se joue avec les groupes de dhime, dans les chants dévotionnels dapha et dans les danses masquées de Katmandou.",
+ "seconds": 16.815,
+ "charsPerSec": 15.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

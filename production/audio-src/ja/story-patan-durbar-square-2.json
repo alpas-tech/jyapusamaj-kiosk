@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-2",
+ "hash": "b2e9d86522e5",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7912,
+ "text": "1600年代に、シッディ・ナラシンハ・マッラ王とその息子シュリニヴァサ・マッラが宮殿を建て直し、広場を寺院でいっぱいにしました。1637年には、石造のクリシュナ寺院が完成しました。",
+ "seconds": 18.695,
+ "charsPerSec": 4.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

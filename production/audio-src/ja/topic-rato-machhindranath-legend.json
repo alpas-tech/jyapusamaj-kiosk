@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-legend",
+ "hash": "dcee566f976d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7813,
+ "text": "ラトー・マチェンドラナートが雨をもたらした話。 有名な伝説によると、行者ゴラクナートが盆地の雨をもたらす蛇たちの上に座ったため、12年間の干ばつが起こりました。やがて師のマチェンドラナートが盆地に連れてこられ、ゴラクナートが立ち上がって迎えると、蛇たちは解き放たれ、雨が戻りました。",
+ "seconds": 26.39,
+ "charsPerSec": 5.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

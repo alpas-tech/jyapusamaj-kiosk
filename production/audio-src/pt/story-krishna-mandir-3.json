@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "ae3cf9cc7058",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7608,
+ "text": "Os entalhadores encheram as vigas com cenas de duas grandes epopeias, o Mahabharata e o Ramayana. Diante do templo, Garuda se ajoelha sobre uma coluna.",
+ "seconds": 9.87,
+ "charsPerSec": 15.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

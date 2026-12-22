@@ -1,0 +1,20 @@
+{
+ "id": "topic-guthi-system",
+ "hash": "9447883bcbc5",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7387,
+ "text": "Le système des guthi. Les guthi sont des fondations communautaires newar, souvent dotées de terres, qui financent et organisent les fêtes, l’entretien des temples, les abris publics, les fontaines de pierre et les funérailles. Remontant au Ve siècle, ils organisent encore bon nombre des grandes processions de la vallée de Katmandou, dont la fête du char de Rato Machhindranath (Bunga Dyah) à Patan.",
+ "seconds": 24.94,
+ "charsPerSec": 16.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

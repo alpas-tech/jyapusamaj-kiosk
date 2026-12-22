@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-2",
+ "hash": "9fefa1045750",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7852,
+ "text": "她不能见到太阳，也不能见任何男子，连父亲也不行。头几天她不吃盐，也不照镜子。角落里坐着一个小小的神灵娃娃。",
+ "seconds": 13.765,
+ "charsPerSec": 3.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

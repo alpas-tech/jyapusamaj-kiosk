@@ -1,0 +1,20 @@
+{
+ "id": "topic-manga-hiti",
+ "hash": "b44e37018e8f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7583,
+ "text": "マンガ・ヒティ。 パタン・ダルバール広場の脇にある、地面より低い石の吐水口で、基礎の碑文によれば西暦570年に建てられました。カトマンズ盆地で記録に残る現役の最古のヒティで、マカラの形をした吐水口から今も水が流れています。",
+ "seconds": 21.94,
+ "charsPerSec": 5.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

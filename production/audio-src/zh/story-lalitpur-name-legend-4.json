@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-4",
+ "hash": "da24c6c1cf03",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7708,
+ "text": "这个地方便被称为拉利特布尔，即拉利特之城。说书人承认这是一个传说，这座城市还有其他名字，比如帕坦，在尼泊尔巴萨语里叫亚拉。",
+ "seconds": 13.645,
+ "charsPerSec": 4.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

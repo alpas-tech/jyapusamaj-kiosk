@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-5",
+ "hash": "93b7116427f7",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7672,
+ "text": "Hoje, alguns yomari são moldados como Lakshmi, Ganesh ou Kubera e colocados no celeiro como agradecimento pela colheita, enquanto as crianças vão de porta em porta cantando para ganhar um pouco.",
+ "seconds": 11.55,
+ "charsPerSec": 16.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

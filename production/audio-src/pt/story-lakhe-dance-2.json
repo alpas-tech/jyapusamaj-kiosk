@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-2",
+ "hash": "c87acd7739d3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7642,
+ "text": "Uma lenda conta que um Lakhe seguiu as pegadas do primeiro rei Malla para encontrar a deusa Taleju. Quando Taleju apareceu como a deusa viva Kumari, o Lakhe ficou para caminhar ao lado de seu carro.",
+ "seconds": 12.045,
+ "charsPerSec": 16.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

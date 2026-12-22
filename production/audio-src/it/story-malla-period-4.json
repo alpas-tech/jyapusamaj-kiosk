@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-4",
+ "hash": "0b9037102f01",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7214,
+ "text": "Le famiglie reali imparentate gareggiavano con templi e palazzi non meno che con gli eserciti. Le loro Piazze Durbar presero forma e i guthi mantennero vivi l'arte e i testi religiosi.",
+ "seconds": 13.67,
+ "charsPerSec": 13.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

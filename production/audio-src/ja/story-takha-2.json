@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-2",
+ "hash": "25746eef2d30",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7614,
+ "text": "水が沸いて初めて、水牛の肉が加えられます。スープがこっくりとするまで、12時間から14時間とろとろ煮込みます。",
+ "seconds": 12.345,
+ "charsPerSec": 4.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

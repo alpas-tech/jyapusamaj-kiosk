@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-1",
+ "hash": "212573657892",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7580,
+ "text": "Accanto a uno stupa bianco di Ashoka a Lagankhel c'era un grande stagno, che si dice risalisse all'epoca Licchavi. Un canale reale gli portava l'acqua dalle colline a sud.",
+ "seconds": 12.045,
+ "charsPerSec": 14.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

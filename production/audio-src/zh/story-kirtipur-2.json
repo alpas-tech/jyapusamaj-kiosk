@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-2",
+ "hash": "2d92276229c2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7106,
+ "text": "1757年，城中守军击退了廓尔喀军队，廓尔喀指挥官卡卢·潘代阵亡。1764年，他们又击退了第二次夜袭。",
+ "seconds": 11.895,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

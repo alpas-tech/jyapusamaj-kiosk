@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-3",
+ "hash": "b8aa7845c326",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7685,
+ "text": "Nel 2004 un abitante del luogo, Purna Sthapit, si rivolse alla Corte Suprema. Le udienze furono rinviate più volte, ma nel 2019 la corte stabilì che il terreno apparteneva allo stagno.",
+ "seconds": 14.77,
+ "charsPerSec": 12.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

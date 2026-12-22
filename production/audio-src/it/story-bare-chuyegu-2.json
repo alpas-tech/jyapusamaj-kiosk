@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-2",
+ "hash": "ac9c11a6d694",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7741,
+ "text": "Un sacerdote taglia il ciuffo del ragazzo recitando canti, lo asperge con acqua da una conchiglia e gli dà un nuovo nome monastico.",
+ "seconds": 8.275,
+ "charsPerSec": 15.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

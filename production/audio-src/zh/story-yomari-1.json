@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-1",
+ "hash": "b0fed5492df4",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7393,
+ "text": "故事说，很久以前，潘恰尔，也就是现在叫帕瑙蒂的小镇，有一对夫妇，想用田里的新米做点新花样。",
+ "seconds": 9.25,
+ "charsPerSec": 4.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-patan-durbar-square",
+ "hash": "134e30d49226",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7856,
+ "text": "帕坦杜巴广场。 拉利特布尔马拉国王昔日的王宫广场，遍布砖木结构的塔式神庙、一座石砌希卡拉式神庙和三座宫殿庭院。它是加德满都谷地世界遗产的七处古迹区之一，1979年被联合国教科文组织列入名录。",
+ "seconds": 21.515,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

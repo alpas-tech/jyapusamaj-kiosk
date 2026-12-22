@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-2",
+ "hash": "464d5b115793",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7980,
+ "text": "那天要礼拜消除障碍之神甘尼什的像。婴儿穿上鲜艳的新衣服，戴上小饰物。",
+ "seconds": 9.145,
+ "charsPerSec": 3.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

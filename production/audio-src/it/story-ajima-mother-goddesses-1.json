@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-1",
+ "hash": "69bf5c1dbb36",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7921,
+ "text": "Tanto tempo fa, dice la storia, c'era un'orchessa di nome Harati con centinaia di figli suoi. Eppure rubava e faceva del male ai figli degli altri.",
+ "seconds": 10.145,
+ "charsPerSec": 14.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-5",
+ "hash": "b02901ca9ebf",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7352,
+ "text": "傍晚，长者为全家人祝福，并接受礼物。更高龄时还可以再举行更多场詹库。",
+ "seconds": 9.295,
+ "charsPerSec": 3.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

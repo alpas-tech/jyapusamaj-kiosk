@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-3",
+ "hash": "0d083d6ddaea",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7047,
+ "text": "神にはそれぞれ色があります。白は穏やかな神、黒は悪魔、赤は荒々しく力強い神を表します。ほとんどの神には、額に第三の目が描かれます。",
+ "seconds": 16.115,
+ "charsPerSec": 4.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

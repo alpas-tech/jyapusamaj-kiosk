@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-3",
+ "hash": "08cf14df08e8",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7655,
+ "text": "Na época do festival, a máscara do Lakhe é repintada, sua juba de pelo de iaque é escovada, e ele é adorado. Então, ao som trovejante dos tambores dhime e dos pratos retumbantes, o Lakhe salta pelas ruas.",
+ "seconds": 12.77,
+ "charsPerSec": 15.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-death-rites",
+ "hash": "2db1d82d39b3",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7116,
+ "text": "ネワールの葬送儀礼。 ネワールの葬送儀礼は、世襲の葬儀の結社（サナ・グティとシ・グティ）が取り仕切り、会員が遺体を川辺の火葬場へ運びます。その後に服喪の習わしが続き、亡くなった人はガイ・ジャトラや毎年の祖先の儀礼で偲ばれます。",
+ "seconds": 22.065,
+ "charsPerSec": 5.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

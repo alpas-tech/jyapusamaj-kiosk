@@ -1,0 +1,20 @@
+{
+ "id": "topic-kirtipur",
+ "hash": "899718d114a4",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7118,
+ "text": "Kirtipur. Kirtipur est une ville newar perchée sur une colline, à environ 5 km au sud-ouest de Katmandou, fondée vers le XIIe siècle comme avant-poste de Patan. Beaucoup de ses habitants sont des paysans jyapu. Célèbre pour sa résistance à Prithvi Narayan Shah en 1767, elle conserve ses temples de Bagh Bhairab et d’Uma Maheshwar, ses fêtes et sa vieille ville.",
+ "seconds": 26.41,
+ "charsPerSec": 13.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

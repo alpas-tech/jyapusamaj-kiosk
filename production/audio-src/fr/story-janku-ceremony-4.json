@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "788812ada56d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7488,
+ "text": "Les petits-enfants tirent ou portent le char à travers la ville, avec de la musique et un balayeur qui dégage le chemin, tout comme pour la fête d’un dieu.",
+ "seconds": 8.875,
+ "charsPerSec": 17.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

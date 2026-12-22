@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-1",
+ "hash": "aae8beb6b298",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7733,
+ "text": "1637年，悉地纳罗辛哈马拉国王在帕坦建成了一座克里希纳神庙，用雕花的石头而不是砖和木头建造。",
+ "seconds": 9.95,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "c626d6004ac2",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7563,
+ "text": "Depois da oferenda, a comida é repartida com a multidão que acompanha as procissões, e um prato bom e cheio é sinal de uma comunidade forte.",
+ "seconds": 8.675,
+ "charsPerSec": 16.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

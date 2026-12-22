@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-5",
+ "hash": "e6dfa490c348",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7667,
+ "text": "稲刈りの後、ジャプの農家はクという鍬で田を掘り返して冬野菜を植え、土地が空いたままにならないようにします。",
+ "seconds": 10.35,
+ "charsPerSec": 5.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

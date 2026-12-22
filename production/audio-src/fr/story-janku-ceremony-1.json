@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-1",
+ "hash": "07859df6d991",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7135,
+ "text": "Quand un ancien newar atteint 77 ans, 7 mois et 7 jours, la famille prépare le premier Janku, appelé Bhimaratha.",
+ "seconds": 8.25,
+ "charsPerSec": 13.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

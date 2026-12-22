@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-5",
+ "hash": "245c6c172cb6",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7429,
+ "text": "Enfin, un parent, souvent l’oncle maternel, porte le bébé au sanctuaire de Ganesh du quartier pour recevoir des bénédictions.",
+ "seconds": 7.85,
+ "charsPerSec": 15.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

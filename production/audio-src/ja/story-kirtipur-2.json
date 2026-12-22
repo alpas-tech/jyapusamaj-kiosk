@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-2",
+ "hash": "8269a6477841",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7933,
+ "text": "1757年、町の守り手はゴルカ軍を撃退し、ゴルカの司令官カル・パンデが戦死しました。1764年には、2度目の夜襲を退けました。",
+ "seconds": 16.37,
+ "charsPerSec": 3.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

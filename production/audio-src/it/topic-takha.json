@@ -1,0 +1,20 @@
+{
+ "id": "topic-takha",
+ "hash": "2c076e294a31",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7558,
+ "text": "Takha e sanyakhuna (brodi di carne in gelatina). Il takha è un piatto invernale newar di carne, pelle e cartilagine di bufalo bollite per molte ore e lasciate rapprendere in gelatina durante la notte. Il suo piccante gemello, il sanyakhuna, aggiunge pesce secco fritto. I guthi lo cucinano ancora in enormi quantità per le feste.",
+ "seconds": 22.485,
+ "charsPerSec": 14.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-dapha-bhajan",
+ "hash": "5d505a45dea8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7922,
+ "text": "ダファ・バジャン。 ダファは、ネワールの人々の古典的な信仰の歌で、ラーガとタラに基づき、太鼓、シンバル、笛を伴って、グループ（カラ）で歌われます。ネパールで現存する最古の信仰音楽とされ、マッラの宮廷で始まり、今は主に農家が歌っています。",
+ "seconds": 23.64,
+ "charsPerSec": 4.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

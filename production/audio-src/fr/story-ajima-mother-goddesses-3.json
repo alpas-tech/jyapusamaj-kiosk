@@ -1,0 +1,20 @@
+{
+ "id": "story-ajima-mother-goddesses-3",
+ "hash": "7ee1abd0b6b5",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7024,
+ "text": "Harati jura de protéger les enfants au lieu de leur nuire. Aujourd’hui, on l’honore comme une Ajima, une déesse grand-mère, à côté de la grande stupa de Swayambhu.",
+ "seconds": 10.795,
+ "charsPerSec": 15.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

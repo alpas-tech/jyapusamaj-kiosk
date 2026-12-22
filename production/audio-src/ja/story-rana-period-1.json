@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-1",
+ "hash": "506a61eac6f9",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7384,
+ "text": "1846年、コト虐殺として記憶される血なまぐさい夜の後、ジャン・バハドゥル・ラナが権力を握りました。100年以上にわたり、彼の一族が首相としてネパールを統治し、王にはほとんど発言権がありませんでした。",
+ "seconds": 22.445,
+ "charsPerSec": 4.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

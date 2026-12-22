@@ -1,0 +1,20 @@
+{
+ "id": "topic-gai-jatra-saparu",
+ "hash": "6f751cd09fd7",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7935,
+ "text": "牛节（萨帕鲁）。 这是衮拉月圆次日举行的纽瓦尔节日，当年有亲人去世的家庭加入穿城而过的牛队游行，节日以服装、幽默和讽刺闻名。",
+ "seconds": 13.72,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

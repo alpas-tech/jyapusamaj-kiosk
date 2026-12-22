@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-1",
+ "hash": "df381e365ccd",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7598,
+ "text": "Il y a environ 350 ans, Srinivasa Malla, roi de Lalitpur, rêva que les déesses mères dansaient dans la cour de son palais, à Mul Chowk.",
+ "seconds": 9.175,
+ "charsPerSec": 14.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

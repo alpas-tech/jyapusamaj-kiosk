@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-heritage-preservation-3",
+ "hash": "1693cc9c9915",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7612,
+ "text": "Des citoyens ont travaillé aux côtés de soldats, de policiers et d’experts pour dégager les gravats et sauver des centaines d’objets sculptés et coulés, afin que les pièces d’origine puissent servir de nouveau.",
+ "seconds": 12.05,
+ "charsPerSec": 17.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

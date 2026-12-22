@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-1",
+ "hash": "4705be019e87",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7957,
+ "text": "2015年4月25日の午後、強い地震がネパールを揺らしました。約45秒のうちに、パタン・ダルバール広場の何世紀も続く寺院が倒れました。",
+ "seconds": 15.42,
+ "charsPerSec": 4.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

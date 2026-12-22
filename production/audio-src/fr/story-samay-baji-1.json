@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-1",
+ "hash": "91c1b7ccaf65",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7359,
+ "text": "Tout samay baji commence par le baji, le riz battu. Les Newar tiennent cet aliment simple pour sacré, et il forme la base de tout le plateau.",
+ "seconds": 9.62,
+ "charsPerSec": 14.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

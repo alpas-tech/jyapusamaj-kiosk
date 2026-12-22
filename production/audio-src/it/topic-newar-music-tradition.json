@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-music-tradition",
+ "hash": "42437c68c5ef",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7328,
+ "text": "La tradizione musicale newar. La musica newar è la musica tradizionale dei Newar della Valle di Kathmandu, con radici nella musica classica induista e buddhista e nel canto popolare locale. Dominano tamburi e strumenti a fiato, e la musica è intrecciata ai riti, alle feste, alle stagioni e al dio della musica, Nasa Dyah.",
+ "seconds": 21.54,
+ "charsPerSec": 14.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

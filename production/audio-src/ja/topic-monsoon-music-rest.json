@@ -1,0 +1,20 @@
+{
+ "id": "topic-monsoon-music-rest",
+ "hash": "4f802e1b322f",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7030,
+ "text": "楽器を休む雨季（シティ・ナカからガタムガまで）。 シティ・ナカからガタムガまでの約7週間、音楽の神ナサ・デヤが休むと信じられているため、ネワールの音楽家は伝統的に楽器をしまいます。この時期は田植えと重なります。",
+ "seconds": 19.44,
+ "charsPerSec": 5.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

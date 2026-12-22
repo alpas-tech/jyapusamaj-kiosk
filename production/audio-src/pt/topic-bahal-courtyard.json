@@ -1,0 +1,20 @@
+{
+ "id": "topic-bahal-courtyard",
+ "hash": "388797359735",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7297,
+ "text": "Baha e bahi: os pátios monásticos Newar. Os mosteiros budistas Newar são pátios chamados baha e bahi. Casas e salas de santuário cercam uma praça aberta com um chaitya. Um texto do Museu de Patan conta 185 pátios de mosteiros na velha Patan, mantidos por famílias shakya e vajracharya, que vivem como chefes de família.",
+ "seconds": 21.81,
+ "charsPerSec": 14.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

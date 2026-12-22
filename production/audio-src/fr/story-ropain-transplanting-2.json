@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-2",
+ "hash": "a1a5429e4bb1",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7748,
+ "text": "Les paysans jyapu appellent cette saison sinajya, ce que l’on comprend comme un dur labeur où l’on joue tout. On dit que pendant le sinajya, ils mettent de côté même les fêtes et le deuil pour terminer la plantation.",
+ "seconds": 13.12,
+ "charsPerSec": 16.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

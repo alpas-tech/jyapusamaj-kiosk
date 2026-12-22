@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-3",
+ "hash": "c9f7442710e6",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7854,
+ "text": "ジャナイ・プルニマの満月の前夜、金のリンガが運び出され、池の中央の台座に据えられます。",
+ "seconds": 9.475,
+ "charsPerSec": 4.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

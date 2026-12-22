@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-2",
+ "hash": "eacb265740a2",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7026,
+ "text": "De retour dans la vallée de Katmandou, ils prêchèrent, recueillirent des aumônes et écrivirent des livres en nepal bhasa. Les dirigeants rana y virent une menace.",
+ "seconds": 10.57,
+ "charsPerSec": 15.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

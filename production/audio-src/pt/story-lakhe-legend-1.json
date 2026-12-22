@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "4bc5add9dd85",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7809,
+ "text": "As histórias Newar dizem que os demônios Lakhe viveram um dia nas florestas em volta das cidades do vale, com rostos vermelhos e ferozes, presas e jubas de cabelo selvagem.",
+ "seconds": 10.85,
+ "charsPerSec": 15.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

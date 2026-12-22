@@ -1,0 +1,20 @@
+{
+ "id": "topic-rice-cultivation",
+ "hash": "6587f2a6525e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7894,
+ "text": "O ano do arroz no Vale de Katmandu. Para os agricultores Newar, o ano do arroz está ligado aos festivais: as fontes de água são limpas no Sithi Nakha, Rato Machhindranath é honrado como o portador da chuva, as mudas são transplantadas por volta de 15 de Asar, e os campos alagados dão lugar mais tarde às hortaliças de inverno.",
+ "seconds": 19.87,
+ "charsPerSec": 16.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

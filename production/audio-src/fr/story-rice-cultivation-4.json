@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-4",
+ "hash": "200144157a91",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7658,
+ "text": "De la fin juin au début octobre, le riz pousse dans des rizières inondées. L’eau tient aussi les insectes à distance, ce qui aidera les légumes qui suivront.",
+ "seconds": 10.17,
+ "charsPerSec": 15.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

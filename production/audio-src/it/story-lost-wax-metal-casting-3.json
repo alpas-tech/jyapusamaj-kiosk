@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-3",
+ "hash": "21f50e74d77b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7871,
+ "text": "Lo stampo viene riscaldato. La cera si scioglie e cola via, lasciando un vuoto della forma esatta della figura.",
+ "seconds": 8.645,
+ "charsPerSec": 12.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

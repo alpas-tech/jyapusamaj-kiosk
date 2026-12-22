@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-3",
+ "hash": "a6f2a34ab371",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7419,
+ "text": "王には病気の跡がまったく見えませんでした。農夫があまりに美しいので、美しいを意味するラリトと名付け、泉に吐水口を造るよう命じました。",
+ "seconds": 14.495,
+ "charsPerSec": 4.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

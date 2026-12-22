@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-1",
+ "hash": "1e597919e506",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7163,
+ "text": "十七世纪，悉地纳罗辛哈马拉国王统治帕坦。据一则广为人知的说法，他的上师们警告说有不祥之兆威胁王国，并建议进行一场可怕的祭祀。作为毗湿奴的虔信者，国王选择了另一条路。",
+ "seconds": 18.19,
+ "charsPerSec": 4.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

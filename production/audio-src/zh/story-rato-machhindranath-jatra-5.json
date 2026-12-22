@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-5",
+ "hash": "114242eabf94",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7529,
+ "text": "旅程在贾瓦拉克尔以博托节结束。一件缀满宝石的背心被举起，向神车的四面展示，面对国家元首和人群。之后，神像前往邦加马蒂。",
+ "seconds": 15.54,
+ "charsPerSec": 3.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

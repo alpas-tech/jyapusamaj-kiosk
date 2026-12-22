@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-5",
+ "hash": "79bf20ee2842",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7125,
+ "text": "終わりに、彼は僧衣、鉢、杖を返します。これで彼は、生涯にわたり、僧院の正式な一員になります。",
+ "seconds": 11.195,
+ "charsPerSec": 4.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

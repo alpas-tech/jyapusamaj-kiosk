@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-2",
+ "hash": "9732d6f06e3f",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7385,
+ "text": "Due giorni prima della festa, anziani con ombrelli percorrono i monasteri di Patan, Kathmandu, Kirtipur e Bhaktapur, leggendo gli inviti al suono dei tamburi.",
+ "seconds": 10.15,
+ "charsPerSec": 15.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

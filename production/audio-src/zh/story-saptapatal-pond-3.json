@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-3",
+ "hash": "19553cd7e854",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7597,
+ "text": "2004年，当地居民普尔纳·斯塔皮特向最高法院提起诉讼。庭审一再拖延，但2019年，法院裁定这块土地属于水塘。",
+ "seconds": 12.995,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

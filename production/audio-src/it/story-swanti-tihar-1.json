@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-1",
+ "hash": "6ad332a4c58b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7613,
+ "text": "Lo Swanti comincia onorando gli animali legati alla morte. Si lascia cibo sul tetto per i corvi e il giorno dopo i cani sono inghirlandati e nutriti.",
+ "seconds": 10.245,
+ "charsPerSec": 14.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

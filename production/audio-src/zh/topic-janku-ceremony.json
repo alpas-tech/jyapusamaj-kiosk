@@ -1,0 +1,20 @@
+{
+ "id": "topic-janku-ceremony",
+ "hash": "6fff9bd99332",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7782,
+ "text": "詹库（高寿礼）。 詹库是一系列纽瓦尔的高寿仪式。第一场名叫比马拉塔，在长者满77岁7个月又7天时举行；长者坐上装饰华丽、由家人拉着或抬着的神车，被当作神来敬奉。",
+ "seconds": 18.64,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

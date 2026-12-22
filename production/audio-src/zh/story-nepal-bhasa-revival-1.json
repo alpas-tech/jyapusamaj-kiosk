@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-1",
+ "hash": "714a3fb19c88",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7244,
+ "text": "二十世纪初，拉纳统治者禁止在法庭和政府文书中使用尼泊尔巴萨语。家人们在家里仍说这种语言，但在公开场合书写它变得有风险。",
+ "seconds": 14.02,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

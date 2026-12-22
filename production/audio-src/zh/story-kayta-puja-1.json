@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-1",
+ "hash": "ab9989847807",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7480,
+ "text": "纽瓦尔男孩在四岁到十三岁之间时，家里会为他举行卡伊塔普迦，这个仪式使他成为家族世系的正式成员。",
+ "seconds": 10.4,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

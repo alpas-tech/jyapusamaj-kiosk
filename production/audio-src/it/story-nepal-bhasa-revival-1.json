@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-1",
+ "hash": "efad33973a58",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7556,
+ "text": "All'inizio del Novecento i governanti Rana vietarono il nepal bhasa nei tribunali e nei documenti del governo. Le famiglie continuarono a parlarlo in casa, ma scriverlo in pubblico diventò rischioso.",
+ "seconds": 14.545,
+ "charsPerSec": 13.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

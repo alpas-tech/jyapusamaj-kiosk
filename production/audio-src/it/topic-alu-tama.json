@@ -1,0 +1,20 @@
+{
+ "id": "topic-alu-tama",
+ "hash": "e2c21c6153a5",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7207,
+ "text": "Alu tama (curry di patate e germogli di bambù). L'alu tama (nell'uso newar chho o chhon kwa) è un curry di patate, germogli di bambù e fagioli. Compare nei piatti di samay baji e viene servito in una ciotola di foglie durante i banchetti newar.",
+ "seconds": 16.115,
+ "charsPerSec": 15.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

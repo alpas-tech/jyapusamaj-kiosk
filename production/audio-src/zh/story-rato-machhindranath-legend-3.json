@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-3",
+ "hash": "633ed893df4e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7167,
+ "text": "只有戈拉克纳特自己的老师马钦德拉纳特，才能让他起身。有一种讲法说，巴德岗的国王、加德满都的一位密宗行者和帕坦的一位农夫一起出发，要把这位神请到山谷来。",
+ "seconds": 16.245,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

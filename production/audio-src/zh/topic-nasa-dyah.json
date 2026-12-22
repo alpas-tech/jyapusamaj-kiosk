@@ -1,0 +1,20 @@
+{
+ "id": "topic-nasa-dyah",
+ "hash": "919753218627",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7787,
+ "text": "纳萨迪亚（音乐与舞蹈之神）。 纳萨迪亚是纽瓦尔人的音乐、舞蹈和表演艺术之神。几乎每个纽瓦尔街区都有他的神龛，通常不是雕像，而是墙上一个、三个或五个三角形的开口，乐手在学艺或演出之前都要向他礼拜。",
+ "seconds": 21.24,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

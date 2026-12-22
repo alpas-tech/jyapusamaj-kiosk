@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-1",
+ "hash": "2364089c7732",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7870,
+ "text": "Du temps du Bouddha, les moines restaient au même endroit pendant les pluies. Les bouddhistes newar poursuivent cette saison sous le nom de Gunla, le dixième mois de leur calendrier.",
+ "seconds": 10.795,
+ "charsPerSec": 16.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

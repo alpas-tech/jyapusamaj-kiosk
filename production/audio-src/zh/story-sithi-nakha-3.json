@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-3",
+ "hash": "34c0806c9178",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7138,
+ "text": "这一天也是库马尔的生日，他是湿婆和帕尔瓦蒂之子，被敬为雨婴。各家敬拜他和自己的祖先神。",
+ "seconds": 10.57,
+ "charsPerSec": 4.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

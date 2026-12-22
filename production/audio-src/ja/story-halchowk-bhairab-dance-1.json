@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-1",
+ "hash": "2a9e649ac3eb",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7898,
+ "text": "伝説によると、古いカトマンズに疫病が襲ったとき、アカシュ・バイラブが空から降りてきて、ハルチョークの丘に身を隠し、人々を救いました。",
+ "seconds": 13.075,
+ "charsPerSec": 5.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

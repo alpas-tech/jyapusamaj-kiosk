@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-4",
+ "hash": "0d5910a84694",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7239,
+ "text": "Son oncle maternel le rappelle et lui offre de l’argent. Le garçon accepte de rester à la maison et d’assumer ses devoirs, et la famille fait la fête avec un festin.",
+ "seconds": 11.045,
+ "charsPerSec": 14.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

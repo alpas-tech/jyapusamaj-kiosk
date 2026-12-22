@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-1",
+ "hash": "f346586c1749",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7257,
+ "text": "サメー・バジはすべて、バジ、つまり干し米から始まります。ネワールの人々は、この簡素な食べ物を神聖なものとして扱い、盛り合わせ全体の土台となります。",
+ "seconds": 17.02,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

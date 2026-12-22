@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-1",
+ "hash": "d5245f45f8c5",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7307,
+ "text": "昔、ラケは盆地を囲む森に住む悪魔だったといいます。やがて彼らは、町の人々の敵ではなく、守り手になりました。",
+ "seconds": 12.245,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-5",
+ "hash": "4d74d21f9631",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7585,
+ "text": "Malgré cela, les guthi organisent encore bon nombre des grandes processions de la vallée, dont la fête du char de Rato Machhindranath à Patan. En 2019, des milliers de personnes se sont rassemblées à Katmandou pour les défendre.",
+ "seconds": 15.195,
+ "charsPerSec": 15.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

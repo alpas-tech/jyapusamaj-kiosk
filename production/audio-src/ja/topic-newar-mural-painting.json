@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-mural-painting",
+ "hash": "34d876a362bc",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7725,
+ "text": "ネワールの壁画。 ネワールの芸術家は、パウバの巻物や装飾写本のほかに、宮殿、寺院、僧院の壁にも壁画を描きました。パタンの旧王宮、バクタプル、カトマンズのハヌマン・ドカに残る17～18世紀の作例には、神々、行列、王の肖像が描かれており、現在、丁寧に保存されています。",
+ "seconds": 28.59,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

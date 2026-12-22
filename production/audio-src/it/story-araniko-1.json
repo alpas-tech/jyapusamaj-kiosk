@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-1",
+ "hash": "c518df781daa",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7655,
+ "text": "Nel 1260 l'imperatore mongolo Kublai Khan chiese al suo maestro Phagpa di costruire uno stupa d'oro in Tibet. Phagpa chiese al re del Nepal abili artisti newar, e un adolescente di talento di nome Araniko si offrì di guidarli.",
+ "seconds": 16.895,
+ "charsPerSec": 13.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-1",
+ "hash": "da01e4550d63",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7866,
+ "text": "17世紀、シッディ・ナラシンハ・マッラ王がパタンを治めていました。よく知られた話によると、導師たちは王国を脅かす不吉な前兆を告げ、恐ろしい生贄を勧めました。ヴィシュヌの信者だった王は、別の道を選びました。",
+ "seconds": 21.84,
+ "charsPerSec": 4.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

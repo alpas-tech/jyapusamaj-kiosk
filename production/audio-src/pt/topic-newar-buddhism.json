@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-buddhism",
+ "hash": "a3343ff5a8b6",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7917,
+ "text": "O budismo Newar (Vajrayana). O budismo Newar é o budismo Vajrayana dos Newar, mantido vivo por um clero casado, de chefes de família, os vajracharyas e shakyas, nos pátios monásticos (baha). Patan é a mais budista das três cidades antigas do vale.",
+ "seconds": 16.715,
+ "charsPerSec": 14.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

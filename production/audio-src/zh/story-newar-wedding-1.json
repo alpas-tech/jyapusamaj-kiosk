@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-1",
+ "hash": "0a235f52fc1f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7585,
+ "text": "传统的纽瓦尔婚姻从一位名叫拉米的媒人开始，他在两家之间传递提亲的话。",
+ "seconds": 7.525,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

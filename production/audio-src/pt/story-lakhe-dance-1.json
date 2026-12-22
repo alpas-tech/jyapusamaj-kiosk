@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-1",
+ "hash": "334eeb26f2d3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7120,
+ "text": "Há muito tempo, diz o povo, os Lakhes eram demônios que viviam nas florestas em volta do vale. Com o tempo, tornaram-se protetores dos moradores da cidade, em vez de seus inimigos.",
+ "seconds": 11.545,
+ "charsPerSec": 15.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

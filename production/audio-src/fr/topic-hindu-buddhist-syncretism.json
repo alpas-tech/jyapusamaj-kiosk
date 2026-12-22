@@ -1,0 +1,20 @@
+{
+ "id": "topic-hindu-buddhist-syncretism",
+ "hash": "2a65c75134cb",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7608,
+ "text": "La coexistence de l’hindouisme et du bouddhisme chez les Newar. La religion newar tisse ensemble les pratiques hindoues et bouddhiques. Il existe des sacerdoces hindou et bouddhique distincts, mais la plupart des Newar, dont les paysans jyapu, prient dans les deux, et des dieux comme Bunga Dyah et la Kumari sont honorés par les deux religions.",
+ "seconds": 20.765,
+ "charsPerSec": 16.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

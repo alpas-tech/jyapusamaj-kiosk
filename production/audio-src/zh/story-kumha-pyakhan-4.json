@@ -1,0 +1,20 @@
+{
+ "id": "story-kumha-pyakhan-4",
+ "hash": "178119a72525",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7370,
+ "text": "最后一位库姆哈始于1990年。当没有新的男孩站出来时，这支舞在1990年代后期停止了。如今，他的服装可以在阿桑的一家博物馆看到。",
+ "seconds": 15.365,
+ "charsPerSec": 4.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

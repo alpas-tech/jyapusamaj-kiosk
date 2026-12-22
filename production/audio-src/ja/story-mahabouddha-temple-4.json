@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-4",
+ "hash": "a5c7308a1aac",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7019,
+ "text": "1934年の地震で壊れた後、寺院は再建されました。創建者の子孫が、400年以上、寺院を守り続けています。",
+ "seconds": 12.745,
+ "charsPerSec": 4.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

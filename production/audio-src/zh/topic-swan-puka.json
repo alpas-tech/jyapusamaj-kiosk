@@ -1,0 +1,20 @@
+{
+ "id": "topic-swan-puka",
+ "hash": "f02b37bc123e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7267,
+ "text": "斯万普卡。 斯万普卡是纽瓦尔宴席上的一道菜：把加了香料的面糊灌入肺中，煮熟、切片再煎。传统上它在特别的晚宴上，于主菜之后、甜点之前上桌。",
+ "seconds": 16.415,
+ "charsPerSec": 4.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

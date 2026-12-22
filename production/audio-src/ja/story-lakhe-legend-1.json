@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-1",
+ "hash": "b98402752673",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7372,
+ "text": "ネワールの物語では、ラケの悪魔はかつて盆地の町々を囲む森に住み、赤く恐ろしい顔、牙、乱れたたてがみを持っていたといいます。",
+ "seconds": 13.4,
+ "charsPerSec": 4.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

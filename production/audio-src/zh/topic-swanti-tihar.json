@@ -1,0 +1,20 @@
+{
+ "id": "topic-swanti-tihar",
+ "hash": "09ef1b780327",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7597,
+ "text": "斯万提（纽瓦尔提哈尔节）。 纽瓦尔的灯节，对应提哈尔节，敬奉乌鸦、狗、牛、女神拉克希米、自我（姆哈普迦，开启尼泊尔桑巴特历新年）以及兄弟（基贾普迦）。",
+ "seconds": 14.695,
+ "charsPerSec": 5.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

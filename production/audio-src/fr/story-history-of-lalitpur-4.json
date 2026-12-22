@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-4",
+ "hash": "848f7995c7e4",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7013,
+ "text": "Au dix-huitième siècle, de puissantes familles nobles appelées les Pradhan contrôlaient le trône et remplaçaient souvent les rois, ce qui affaiblissait le royaume.",
+ "seconds": 9.425,
+ "charsPerSec": 17.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

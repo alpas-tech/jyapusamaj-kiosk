@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-new-year",
+ "hash": "67914990df47",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7568,
+ "text": "尼泊尔桑巴特历新年。 尼泊尔桑巴特太阴年的第一天，在斯万提期间的姆哈普迦那天。人们在家中礼拜自我，并在街头举行宾图纳游行，身着传统服装，伴着音乐。",
+ "seconds": 17.29,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

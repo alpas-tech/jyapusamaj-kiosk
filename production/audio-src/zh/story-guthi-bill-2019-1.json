@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-1",
+ "hash": "58a141cdb307",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7240,
+ "text": "2019年4月29日，一项法案被提交到尼泊尔国民议会。它提议设立一个新的委员会，可以接管公共和私人的古提，也就是主持神庙和节日的信托。",
+ "seconds": 14.92,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-3",
+ "hash": "2e7698c13c55",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7437,
+ "text": "褒美として、クマリは3柱の神に、ガネーシャよりも先の、自分の行列の先頭の場所を与えました。",
+ "seconds": 10.15,
+ "charsPerSec": 4.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

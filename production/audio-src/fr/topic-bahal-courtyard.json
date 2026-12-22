@@ -1,0 +1,20 @@
+{
+ "id": "topic-bahal-courtyard",
+ "hash": "19d8e3de124c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7449,
+ "text": "Baha et bahi : les cours monastiques newar. Les monastères bouddhiques newar sont des cours appelées baha et bahi. Des maisons et des salles de culte entourent une place ouverte où se dresse un chaitya. Un texte du Musée de Patan dénombre 185 cours monastiques dans le vieux Patan, entretenues par des familles de laïcs shakya et vajracharya.",
+ "seconds": 22.635,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

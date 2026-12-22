@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-4",
+ "hash": "cdcd8153cdfe",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7780,
+ "text": "Le lieu devint connu sous le nom de Lalitpur, la ville de Lalit. Les conteurs reconnaissent qu’il s’agit d’une légende, et la ville a aussi d’autres noms, comme Patan et, en nepal bhasa, Yala.",
+ "seconds": 11.645,
+ "charsPerSec": 16.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

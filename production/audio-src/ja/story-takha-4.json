@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-4",
+ "hash": "0ef106405cfa",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7061,
+ "text": "スープの一部は、揚げた干し魚、柑橘、香辛料とともにもう一度煮られます。これがサニャクナになります。",
+ "seconds": 11.32,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

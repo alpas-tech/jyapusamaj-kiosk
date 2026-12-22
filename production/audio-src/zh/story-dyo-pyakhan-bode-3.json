@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-3",
+ "hash": "0c7e613e2c56",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7218,
+ "text": "表演期间，舞者不吃、不说话、不坐下。助手们扶着他们，为他们按摩双脚，一盏灯始终不熄。",
+ "seconds": 9.645,
+ "charsPerSec": 4.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

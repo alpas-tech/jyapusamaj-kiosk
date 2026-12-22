@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "62d3c9989c79",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7512,
+ "text": "On dit que certains serpents vivent encore dans des bassins sacrés comme Taudaha et Nag Pokhari, que les fidèles visitent à Nag Panchami.",
+ "seconds": 8.1,
+ "charsPerSec": 16.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "e41ce7278f6a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7187,
+ "text": "Nas aldeias agrícolas de Lalitpur, as famílias compravam fio de algodão branco que já tinha sido tingido de azul. Era o primeiro passo rumo a um sári preto.",
+ "seconds": 10.17,
+ "charsPerSec": 15.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

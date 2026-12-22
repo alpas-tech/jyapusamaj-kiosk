@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-4",
+ "hash": "c81ebfc1aeae",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7976,
+ "text": "ジャプ・サマジが、重い山車をガバハル、スンダラ、ラガンケルへと引く班を出し、ガクがブレーキを操ります。イティ・トレでの特別な1日には、女性が綱を引きます。",
+ "seconds": 16.245,
+ "charsPerSec": 4.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

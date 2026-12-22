@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "ea519ba9f022",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7797,
+ "text": "ラリトプルの農村では、家族は、すでに青く染められた白い木綿の糸を買いました。黒いサリーに向けた最初の一歩でした。",
+ "seconds": 12.245,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

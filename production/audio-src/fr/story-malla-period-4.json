@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-4",
+ "hash": "7d93adb2d55e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7682,
+ "text": "Les familles royales apparentées rivalisaient par les temples et les palais autant que par les armées. Leurs places Durbar prirent forme, et les guthi gardèrent vivants l’art et les textes religieux.",
+ "seconds": 12.12,
+ "charsPerSec": 16.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

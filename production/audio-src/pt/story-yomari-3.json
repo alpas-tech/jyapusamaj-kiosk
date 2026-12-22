@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-3",
+ "hash": "42a750ca01fe",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7001,
+ "text": "Kubera, o deus da riqueza, passava por ali disfarçado. O casal ofereceu yomari também a ele. Satisfeito com a generosidade deles, ele se revelou e os abençoou com prosperidade.",
+ "seconds": 12.315,
+ "charsPerSec": 14.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

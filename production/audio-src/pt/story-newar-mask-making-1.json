@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-1",
+ "hash": "11a9ebf37748",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7509,
+ "text": "Cada grupo de dança Newar trabalha tradicionalmente com sua própria família de pintores chitrakar. Eles guardam em casa cadernos de modelos dobrados que mostram exatamente como deve ser o rosto de cada deus.",
+ "seconds": 13.745,
+ "charsPerSec": 15.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

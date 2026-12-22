@@ -1,0 +1,20 @@
+{
+ "id": "topic-yenya-indra-jatra",
+ "hash": "8a2002f80f24",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7659,
+ "text": "耶尼亚（因陀罗节）。 加德满都在央拉月举行的八天街头节日，以在哈努曼多卡竖起因陀罗柱开场，包括活女神库玛丽的神车巡游、面具舞，以及拜拉瓦的展示。",
+ "seconds": 14.845,
+ "charsPerSec": 4.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

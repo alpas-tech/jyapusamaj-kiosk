@@ -1,0 +1,20 @@
+{
+ "id": "story-halchowk-bhairab-dance-1",
+ "hash": "f0e009024a11",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7439,
+ "text": "有一则传说：加德满都古城发生瘟疫时，阿卡什拜拉瓦从天而降，在哈尔乔克的山丘间栖身，拯救了人们。",
+ "seconds": 9.65,
+ "charsPerSec": 4.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

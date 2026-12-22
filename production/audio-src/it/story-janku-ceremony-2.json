@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-2",
+ "hash": "4575f1a2172b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7339,
+ "text": "Un maestro dei riti, pittori Chitrakar e vasai preparano vasi dipinti, un piccolo stupa di argilla e un dipinto speciale per la cerimonia.",
+ "seconds": 9.075,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

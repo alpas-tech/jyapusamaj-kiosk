@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "b515424e5b26",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7342,
+ "text": "随着时间推移，许多家庭加上了香料水牛肉和一点艾拉酒。据说拉卡马里这样的甜点是到1970年代才加入拼盘的。",
+ "seconds": 12.745,
+ "charsPerSec": 4.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

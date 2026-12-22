@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-2",
+ "hash": "3cd1604c5416",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7335,
+ "text": "1641年、王はカルティク月に舞踊劇を始めました。俳優たちがパタン・ダルバール広場の石の舞台で神々の物語を演じ、その上演そのものが王国を守るとされました。",
+ "seconds": 18.295,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-2",
+ "hash": "aa80c03705f6",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7921,
+ "text": "Ses gourous dirent que le rêve était un avertissement. Pour protéger la ville des huit grandes peurs, comme le feu, les inondations, les serpents et les voleurs, il fallait que la danse des déesses soit exécutée pour le peuple.",
+ "seconds": 13.57,
+ "charsPerSec": 16.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

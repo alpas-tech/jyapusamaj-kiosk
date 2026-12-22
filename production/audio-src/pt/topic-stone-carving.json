@@ -1,0 +1,20 @@
+{
+ "id": "topic-stone-carving",
+ "hash": "d076f09ccbf1",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7204,
+ "text": "O entalhe em pedra Newar. O entalhe em pedra no Vale de Katmandu remonta ao período Licchavi, a primeira grande era da arte nepalesa. Em Patan, produziu os Budas Licchavi, chaityas, bicas de água em forma de makara, as 72 divindades do Tusha Hiti e o Krishna Mandir, todo de pedra. Os entalhadores ainda trabalham nas vielas e hoje restauram monumentos.",
+ "seconds": 23.21,
+ "charsPerSec": 15.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

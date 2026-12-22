@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-3",
+ "hash": "0a938c7eac00",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7251,
+ "text": "No quarto dia, o Mha Puja, cada pessoa se senta diante de seu próprio mandala e é honrada como um ser sagrado. É também o primeiro dia do Ano-Novo do Nepal Sambat.",
+ "seconds": 10.32,
+ "charsPerSec": 15.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

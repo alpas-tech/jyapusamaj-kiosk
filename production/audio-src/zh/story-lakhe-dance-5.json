@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-5",
+ "hash": "c1901cd9eef2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7298,
+ "text": "在帕坦，米普瓦拉凯在加泰芒加尔那天从绍加尔走到芒加尔集市，一路喷出真正的火焰，这是一种保护城镇的仪式。沉寂了几十年之后，它在2017年得到复兴。",
+ "seconds": 15.145,
+ "charsPerSec": 4.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-1",
+ "hash": "9999f7194c2c",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7944,
+ "text": "Por volta de 1392, o rei Jayasthiti Malla fundou em Patan um templo a Shiva como Kumbheshwar. Mais tarde ele passou a ter cinco telhados.",
+ "seconds": 9.97,
+ "charsPerSec": 13.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

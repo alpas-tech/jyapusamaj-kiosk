@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-shiva-2",
+ "hash": "788caabbc023",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7749,
+ "text": "La gente crede che lo stagno del tempio sia alimentato da Gosainkunda, un lago sacro lontano sulle montagne. Fare il bagno qui equivale quindi a compiere quel lungo pellegrinaggio.",
+ "seconds": 11.995,
+ "charsPerSec": 15.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

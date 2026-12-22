@@ -1,0 +1,20 @@
+{
+ "id": "topic-krishna-mandir",
+ "hash": "6d16be5e6a11",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7671,
+ "text": "パタンのクリシュナ寺院。 パタン・ダルバール広場にある、シカラ様式の3層の石造寺院で、シッディ・ナラシンハ・マッラ王が建て、1637年に完成しました。頂には21の金色の尖塔が並び、上の階の石の帯状彫刻には、マハーバーラタとラーマーヤナの場面が表されています。",
+ "seconds": 27.115,
+ "charsPerSec": 4.76,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

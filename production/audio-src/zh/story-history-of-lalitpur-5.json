@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-5",
+ "hash": "523b0b7abb80",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7738,
+ "text": "1768年，廓尔喀的普里特维·纳拉扬·沙阿吞并了拉利特布尔。一年后巴德岗也陷落了，马拉国王的时代就此结束。",
+ "seconds": 11.795,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-legend",
+ "hash": "a48d9e7421a2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7339,
+ "text": "拉托马钦德拉纳特如何带来雨水。 一则著名的传说讲道：瑜伽行者戈拉克纳特坐在谷地中司雨的蛇神身上，造成了十二年大旱，直到他的老师马钦德拉纳特被请到谷地。戈拉克纳特起身迎接，蛇神获得自由，雨水也回来了。",
+ "seconds": 21.665,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-2",
+ "hash": "f15a3ff23e16",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7289,
+ "text": "Um longo bambu é enrolado em pano amarelo e coroado por uma sombrinha de três andares de pano colorido e um galho de romãzeira.",
+ "seconds": 7.775,
+ "charsPerSec": 16.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

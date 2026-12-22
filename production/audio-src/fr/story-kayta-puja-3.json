@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-3",
+ "hash": "76fa67c2b9e2",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7935,
+ "text": "Le garçon fait sept pas sur des feuilles et des pétales et fait semblant de quitter la maison, comme un étudiant ou un saint homme qui part dans le monde.",
+ "seconds": 8.625,
+ "charsPerSec": 17.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

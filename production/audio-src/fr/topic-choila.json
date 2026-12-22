@@ -1,0 +1,20 @@
+{
+ "id": "topic-choila",
+ "hash": "9b79a09aa78b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7244,
+ "text": "Choila (Chhoyala). Le choila est de la viande de buffle épicée, que l’on mange avec du riz battu. Sa forme la plus connue, le haku chhoyala (« viande grillée noire »), est carbonisée sur un feu de paille de riz et de blé, puis mélangée à du gingembre, de l’ail, du piment et de l’huile de moutarde. Il est indispensable aux fêtes et aux festins newar.",
+ "seconds": 22.685,
+ "charsPerSec": 15.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

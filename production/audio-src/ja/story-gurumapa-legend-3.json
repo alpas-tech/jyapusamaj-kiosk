@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-3",
+ "hash": "91a427c4e771",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7117,
+ "text": "人食い鬼のグルマパが近くにやってきました。ケシュ・チャンドラは彼をおじさんと呼び、金を家まで運んでほしいと頼み、宴と、親がその名を呼んだ子どもを一人あげると約束しました。",
+ "seconds": 17.445,
+ "charsPerSec": 4.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

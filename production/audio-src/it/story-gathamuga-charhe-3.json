@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-3",
+ "hash": "d6ee1563b345",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7483,
+ "text": "Al tramonto un uomo dipinto da demone gira chiedendo cibo, seguito da portatori di torce, e circonda tre volte il fantoccio.",
+ "seconds": 8.075,
+ "charsPerSec": 15.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

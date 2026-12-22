@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhime-baja-groups",
+ "hash": "d16f57653738",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7984,
+ "text": "Les groupes de dhime baja. Un dhime baja est un ensemble de procession composé de tambours dhime, de cymbales bhusya et d’autres instruments de rythme. Organisés par quartier, surtout parmi les paysans jyapu, ces groupes mènent les processions de fête ; en 1997, Patan en comptait 34.",
+ "seconds": 20.465,
+ "charsPerSec": 13.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

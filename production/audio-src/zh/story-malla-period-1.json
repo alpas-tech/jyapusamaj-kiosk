@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-1",
+ "hash": "1a894e48ea26",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7225,
+ "text": "大约1200年，阿里马拉国王成为第一位使用“马拉”这个名号的统治者，马拉在梵语里是摔跤手的意思。贸易复苏，谷地的城镇不断壮大。",
+ "seconds": 13.47,
+ "charsPerSec": 4.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-5",
+ "hash": "151df32f3376",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7494,
+ "text": "数日後、実家の人々が顔を見に訪れて贈り物を持ち寄り、夫婦は一緒に女神の寺院へ参ります。",
+ "seconds": 10.95,
+ "charsPerSec": 3.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

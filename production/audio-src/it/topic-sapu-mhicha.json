@@ -1,0 +1,20 @@
+{
+ "id": "topic-sapu-mhicha",
+ "hash": "6704165d6c1b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7333,
+ "text": "Sapu mhicha. Il sapu mhicha è una rara prelibatezza newar fatta di sacchetti di trippa di bufalo ripieni di midollo osseo, legati con filo, bolliti e fritti. Si serve alle cene di festa speciali, tradizionalmente in onore di un genero.",
+ "seconds": 16.29,
+ "charsPerSec": 14.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

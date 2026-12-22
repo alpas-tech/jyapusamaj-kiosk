@@ -1,0 +1,20 @@
+{
+ "id": "story-gunla-1",
+ "hash": "45cb14864ccc",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7405,
+ "text": "在佛陀的时代，僧人在雨季里驻留在一个地方。纽瓦尔佛教徒延续着这个季节，称之为衮拉，是他们历法的第十个月。",
+ "seconds": 11.87,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

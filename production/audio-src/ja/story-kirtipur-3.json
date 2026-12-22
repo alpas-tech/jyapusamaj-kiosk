@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-3",
+ "hash": "a5767ab47525",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7295,
+ "text": "1767年、長い包囲と内部からの裏切りの末、キルティプルは慈悲の約束と引き換えに降伏しました。ところが王は、多くの人の鼻を切り落とすよう命じました。作家たちは以来、この残酷な罰を書き記してきました。",
+ "seconds": 22.79,
+ "charsPerSec": 4.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

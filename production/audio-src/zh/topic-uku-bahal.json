@@ -1,0 +1,20 @@
+{
+ "id": "topic-uku-bahal",
+ "hash": "d272c6e375d6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7992,
+ "text": "乌库巴哈尔（鲁德拉瓦尔纳大寺）。 帕坦一座古老而装饰华丽的佛教僧院庭院。据传由李查维国王湿婆提婆创建，后由鲁德拉提婆重建。庭院里摆满金属守护兽和迦楼罗，周边街区是帕坦主要的失蜡法铸造中心之一。",
+ "seconds": 23.385,
+ "charsPerSec": 4.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

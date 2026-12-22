@@ -1,0 +1,20 @@
+{
+ "id": "topic-nag-bahal",
+ "hash": "2ea3f9f349c1",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7955,
+ "text": "ナグ・バハル。 ナグ・バハルは、パタンの中心にある広い開けた中庭で、かつては仏教の僧院でした。リッチャヴィ時代の彫刻と古い石の吐水口があり、5年に1度のサミャク・マハダーンの祭りの会場です。住民は、パタンに2つある伝統的な仏教徒の金属鋳造コミュニティの一つです。",
+ "seconds": 25.96,
+ "charsPerSec": 5.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

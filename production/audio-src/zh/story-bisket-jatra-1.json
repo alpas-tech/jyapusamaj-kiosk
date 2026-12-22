@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-1",
+ "hash": "4cd324400a72",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7262,
+ "text": "有一则民间故事讲，一位公主的新郎接连死去，都是被两条蛇害死的。在女神巴德拉卡利的帮助下，一位勇敢的年轻人打败了它们，并创立了这个节日。",
+ "seconds": 14.67,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-saptapatal-pond",
+ "hash": "6aa1c504d8c4",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7559,
+ "text": "萨普塔帕塔尔水塘复兴。 萨普塔帕塔尔水塘是拉利特布尔拉甘克尔的一处历史水塘，据资料记载与李查维时代及帕坦古老的水系相关。水塘几乎因被侵占而消失，居民打了约15年的官司，拉利特布尔大都市最终修复了水塘，并于2026年8月开放。",
+ "seconds": 24.715,
+ "charsPerSec": 4.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

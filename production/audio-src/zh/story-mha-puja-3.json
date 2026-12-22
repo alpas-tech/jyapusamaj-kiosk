@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-3",
+ "hash": "19bf31c9ab24",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7635,
+ "text": "大家从年长到年幼依次坐下，每个人得到提拉克、一根长长的燃灯芯、一条圣线，和一篮带香橼的水果，祝愿长寿。",
+ "seconds": 10.6,
+ "charsPerSec": 4.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

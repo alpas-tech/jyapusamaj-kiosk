@@ -1,0 +1,20 @@
+{
+ "id": "topic-repousse-metalwork",
+ "hash": "5aa8db6f38ad",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7426,
+ "text": "锤揲金属工艺。 在锤揲工艺（托加，意为“锤打的活计”）中，纽瓦尔工匠把铜片垫在树脂、油和砖粉混成的衬底上，从两面锤打，使图像凸起成浮雕。这种方法在帕坦造出了镀金的门楣、托拉纳和神龛罩，如穆尔乔克的金门。",
+ "seconds": 22.015,
+ "charsPerSec": 4.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

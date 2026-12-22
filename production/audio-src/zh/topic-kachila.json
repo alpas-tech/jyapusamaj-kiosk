@@ -1,0 +1,20 @@
+{
+ "id": "topic-kachila",
+ "hash": "047fc27ad33a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7522,
+ "text": "卡奇拉。 卡奇拉是纽瓦尔的佳肴，用生水牛肉末加香料、大蒜和浸过葫芦巴的热芥子油腌制而成。可配捶米食用，也可作为沃、巴拉和恰塔马里的浇头。",
+ "seconds": 16.09,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

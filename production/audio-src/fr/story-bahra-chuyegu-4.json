@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-4",
+ "hash": "011260674361",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7413,
+ "text": "Le dernier matin, elle se baigne avant l’aube et s’habille en mariée. Elle voit d’abord le soleil reflété dans l’eau, puis elle lève les yeux vers lui, et la famille fait la fête.",
+ "seconds": 10.57,
+ "charsPerSec": 16.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

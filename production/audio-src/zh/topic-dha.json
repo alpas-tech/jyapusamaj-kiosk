@@ -1,0 +1,20 @@
+{
+ "id": "topic-dha",
+ "hash": "31a73b776693",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7607,
+ "text": "达鼓。 达鼓是一种双面鼓，比德希梅鼓略小，用腰带挂在肩上。它是衮拉巴詹的主鼓，这是衮拉圣月的佛教巡游音乐。",
+ "seconds": 13.265,
+ "charsPerSec": 4.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

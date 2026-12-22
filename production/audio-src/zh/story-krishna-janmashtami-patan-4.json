@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-4",
+ "hash": "1bdf572a9d9d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7235,
+ "text": "第二天，克里希纳的游行队伍从孙达拉出发，经过那座大神庙。沿途人家把自己供奉的克里希纳像打开，供访客参拜。",
+ "seconds": 12.345,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-5",
+ "hash": "3edb2a922471",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7443,
+ "text": "Gli artigiani della rifinitura cesellano i dettagli fini, un orafo può dorarla e infine un sacerdote la consacra perché la divinità possa abitarvi.",
+ "seconds": 10.45,
+ "charsPerSec": 14.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

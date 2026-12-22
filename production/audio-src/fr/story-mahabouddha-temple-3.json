@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "5b77b4926c4f",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7644,
+ "text": "Son fils Jivaraja transforma le sanctuaire en une haute tour inspirée du grand temple de Bodh Gaya, couverte de briques ornées du Bouddha.",
+ "seconds": 8.625,
+ "charsPerSec": 16.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

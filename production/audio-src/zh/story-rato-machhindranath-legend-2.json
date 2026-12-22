@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-2",
+ "hash": "a7659349e064",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7466,
+ "text": "智者们发现了原因。伟大的瑜伽行者戈拉克纳特正坐在那些负责降雨的蛇身上入定。只要他坐着，雨就落不下来。",
+ "seconds": 13.615,
+ "charsPerSec": 3.67,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

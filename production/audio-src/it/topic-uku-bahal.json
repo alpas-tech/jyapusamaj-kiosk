@@ -1,0 +1,20 @@
+{
+ "id": "topic-uku-bahal",
+ "hash": "d0d2429233c1",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7291,
+ "text": "Uku Bahal (Rudravarna Mahavihar). Un antico cortile monastico buddhista riccamente decorato a Patan. La tradizione dice che fu fondato dal re licchavi Shivadeva e poi rinnovato da Rudradeva. Il cortile è affollato di animali guardiani e Garuda di metallo, e il quartiere è uno dei principali centri di fusione a cera persa di Patan.",
+ "seconds": 23.135,
+ "charsPerSec": 14.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

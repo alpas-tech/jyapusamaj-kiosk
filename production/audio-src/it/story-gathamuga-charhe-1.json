@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-1",
+ "hash": "aa99a81ce906",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7872,
+ "text": "Il quattordicesimo giorno della quindicina oscura di Shrawan, i vicini costruiscono un demone di paglia e canne chiamato Gathamuga, o Ghantakarna, e lo piantano al crocevia.",
+ "seconds": 10.9,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

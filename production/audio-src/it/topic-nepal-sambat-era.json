@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-era",
+ "hash": "3b88966b6ed1",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7907,
+ "text": "L'era Nepal Sambat. Il Nepal Sambat è l'era del calendario lunare newar, iniziata il 20 ottobre 879 d.C. Fu l'era ufficiale del Nepal fino al 1769. Riportata in vita da un movimento newar, oggi è riconosciuta come calendario nazionale e il suo Capodanno si celebra con il Mha Puja durante lo Swanti (Tihar).",
+ "seconds": 24.46,
+ "charsPerSec": 12.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

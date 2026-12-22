@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-2",
+ "hash": "3b2d9c76573a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7939,
+ "text": "Chaque août, dix-neuf danseurs portant les masques de Nil Barahi, de Bhairab, de Ganesh, de Kumari et d’autres divinités défilent depuis la maison du dieu dans les ruelles de Bode.",
+ "seconds": 11.05,
+ "charsPerSec": 16.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

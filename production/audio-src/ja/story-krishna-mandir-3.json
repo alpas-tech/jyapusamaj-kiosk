@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "0424bdf310f2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7687,
+ "text": "彫刻師たちは、梁を二大叙事詩、マハーバーラタとラーマーヤナの場面で埋めました。寺院の向かいでは、ガルーダが柱の上でひざまずいています。",
+ "seconds": 13.27,
+ "charsPerSec": 5.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

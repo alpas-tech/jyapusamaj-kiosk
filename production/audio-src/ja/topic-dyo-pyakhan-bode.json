@@ -1,0 +1,20 @@
+{
+ "id": "topic-dyo-pyakhan-bode",
+ "hash": "0225b0a1a86a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7259,
+ "text": "ボデ（ティミ）のニル・バラヒ・デョ・ピャカン。 女神ニル・バラヒを先頭に19柱の神々が登場する神聖な仮面舞踊で、毎年8月にガイ・ジャトラのころ、マディヤプル・ティミのボデで行われます。踊り手は何日にもわたって、食べず、話さず、座らずに踊ります。",
+ "seconds": 22.44,
+ "charsPerSec": 5.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-5",
+ "hash": "73bb27b830f2",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7539,
+ "text": "Por fim, um parente, muitas vezes o tio materno, leva o bebê ao santuário de Ganesh do bairro para receber bênçãos.",
+ "seconds": 6.95,
+ "charsPerSec": 16.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

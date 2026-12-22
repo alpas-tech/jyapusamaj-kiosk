@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-3",
+ "hash": "b7177562256e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7883,
+ "text": "En 1944, huit moines refusèrent de promettre d’arrêter, et on leur ordonna de quitter le Népal. À Sarnath, en Inde, ils fondèrent une société appelée Dharmodaya Sabha.",
+ "seconds": 12.245,
+ "charsPerSec": 13.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

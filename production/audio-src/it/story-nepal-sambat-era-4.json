@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-4",
+ "hash": "18afdb1c97f2",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7168,
+ "text": "Il Nepal Sambat fu l'era ufficiale fino al 1769. I Newar lo tennero vivo e nel 1999 Sankhadhar fu dichiarato eroe nazionale. Oggi compare di nuovo nei documenti del governo.",
+ "seconds": 16.89,
+ "charsPerSec": 10.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-1",
+ "hash": "1648f62f0392",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7996,
+ "text": "传说加德满都谷地从前是一片满是蛇的湖，直到文殊菩萨劈开乔巴尔山脊，湖水才流走。",
+ "seconds": 8.8,
+ "charsPerSec": 4.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-5",
+ "hash": "e7343c4e567b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7989,
+ "text": "尼泊尔桑巴特直到1769年一直是官方历法。经过长期的努力，尼泊尔政府文件从2023年11月起再次标注尼泊尔桑巴特的日期。",
+ "seconds": 13.92,
+ "charsPerSec": 4.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

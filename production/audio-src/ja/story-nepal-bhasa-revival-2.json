@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-2",
+ "hash": "fac323c5b032",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7117,
+ "text": "1909年、ニシュタナンダ・ヴァジュラチャリヤが、活字を使って最初のネパール・バサの本を印刷しました。彼とほかの3人の作家は、ネパール・バサの四本柱として記憶されています。",
+ "seconds": 17.17,
+ "charsPerSec": 5.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

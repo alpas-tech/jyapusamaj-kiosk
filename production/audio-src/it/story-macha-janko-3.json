@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-3",
+ "hash": "2c972ccd77e9",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7923,
+ "text": "Un anziano offre il primo boccone di budino di riso. Poi i parenti si danno il turno per imboccare il neonato e gli fanno assaggiare piccole porzioni da un piatto di ottone con molti cibi.",
+ "seconds": 12.395,
+ "charsPerSec": 15.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

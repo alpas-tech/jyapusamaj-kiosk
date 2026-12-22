@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-3",
+ "hash": "e8ed6e0e5a5a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7303,
+ "text": "Après quelques jours, ses tantes, ses cousines et ses amies lui rendent visite, apportant de bons plats, jouant à des jeux et l’aidant pour des soins de beauté.",
+ "seconds": 9.0,
+ "charsPerSec": 17.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

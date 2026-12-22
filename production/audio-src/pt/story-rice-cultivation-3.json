@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-3",
+ "hash": "0ab3a2b74256",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7297,
+ "text": "Quando as chuvas chegam, as famílias correm para os campos. Por volta de quinze de Asar, as mudas são transplantadas na lama. Os agricultores Jyapu chamam essa estação agitada de sinajya, o trabalho que não pode esperar.",
+ "seconds": 14.415,
+ "charsPerSec": 15.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-5",
+ "hash": "afdfaf271571",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7528,
+ "text": "Em Jawalakhel, a jornada termina com o Bhoto Jatra. Um colete cravejado de joias é erguido nos quatro lados do carro, diante do chefe de Estado e da multidão. Depois, a divindade segue para Bungamati.",
+ "seconds": 13.465,
+ "charsPerSec": 14.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

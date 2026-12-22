@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "f9265a482677",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7393,
+ "text": "Suo figlio Jivaraja trasformò il santuario in un'alta torre modellata sul grande tempio di Bodh Gaya, rivestita di mattoni con l'immagine del Buddha.",
+ "seconds": 10.25,
+ "charsPerSec": 14.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

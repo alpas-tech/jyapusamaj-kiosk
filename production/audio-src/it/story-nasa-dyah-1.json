@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-1",
+ "hash": "bde391b3b645",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7935,
+ "text": "Percorrendo un vecchio vicolo di una città newar si possono trovare piccoli fori triangolari in un muro. È un santuario di Nasa Dyah, il dio della musica e della danza.",
+ "seconds": 10.92,
+ "charsPerSec": 15.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

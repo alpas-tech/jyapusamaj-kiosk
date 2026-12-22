@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-3",
+ "hash": "9bdfbe378388",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7212,
+ "text": "Cada divindade tem a sua cor. O branco mostra um deus calmo, o preto um demônio e o vermelho um deus feroz e poderoso. A maioria dos deuses recebe um terceiro olho pintado na testa.",
+ "seconds": 12.515,
+ "charsPerSec": 14.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

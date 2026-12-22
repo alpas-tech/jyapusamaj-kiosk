@@ -1,0 +1,20 @@
+{
+ "id": "topic-hiti-water-system",
+ "hash": "31f6c889b551",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7141,
+ "text": "ヒティ：石の吐水口。 ヒティは地面より低い位置にある石の吐水口で、リッチャヴィ時代からカトマンズ盆地の町々に飲み水を供給してきました。池、王の水路（ラージクロ）、地下水路、簡単な濾過装置から水が送られます。パタンのマンガ・ヒティは西暦570年の建造で、記録上、現役で最も古いものです。",
+ "seconds": 28.16,
+ "charsPerSec": 5.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

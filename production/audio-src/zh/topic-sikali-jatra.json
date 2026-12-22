@@ -1,0 +1,20 @@
+{
+ "id": "topic-sikali-jatra",
+ "hash": "e6483c413bcf",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7947,
+ "text": "西卡利游行节（霍卡纳）。 西卡利游行节是拉利特布尔的纽瓦尔村庄霍卡纳的节日，在德赛节期间举行，取代德赛节。它以神车游行和14位面具神灵的舞蹈来敬奉女神西卡利（鲁德拉亚尼，一位阿吉玛）。",
+ "seconds": 20.365,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

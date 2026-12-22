@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-bhasa-revival-3",
+ "hash": "a5346088b9cd",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7538,
+ "text": "En 1940, le régime a emprisonné des écrivains comme Chittadhar Hridaya, qui a composé en prison un grand poème sur la vie du Bouddha. En 1944, huit moines bouddhistes ont été expulsés pour avoir écrit dans cette langue.",
+ "seconds": 16.045,
+ "charsPerSec": 13.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

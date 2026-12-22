@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-3",
+ "hash": "aa8b20a194d7",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7132,
+ "text": "Ogni divinità ha il suo colore. Il bianco mostra un dio calmo, il nero un demone, il rosso uno feroce e potente. La maggior parte degli dèi riceve un terzo occhio dipinto sulla fronte.",
+ "seconds": 13.99,
+ "charsPerSec": 13.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

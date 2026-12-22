@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-4",
+ "hash": "1162206f2966",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7021,
+ "text": "Pendant la journée, les communautés newa remplissent les rues de défilés Bhintuna en costume traditionnel, avec des tambours et des danses, pour célébrer le nouvel an.",
+ "seconds": 9.75,
+ "charsPerSec": 17.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

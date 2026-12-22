@@ -1,0 +1,20 @@
+{
+ "id": "topic-manga-hiti",
+ "hash": "b5afcebaf54a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7192,
+ "text": "Manga Hiti. Uma bica de água de pedra, em nível rebaixado, ao lado da Praça Durbar de Patan, construída em 570 d.C. segundo a inscrição de sua fundação. É o hiti em funcionamento mais antigo de que se tem registro no Vale de Katmandu, e a água ainda corre de suas bicas em forma de makara.",
+ "seconds": 19.635,
+ "charsPerSec": 14.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

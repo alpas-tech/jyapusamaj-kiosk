@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-4",
+ "hash": "5c39828e8875",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7951,
+ "text": "一根约25米高的木柱被竖起，在新年前夜被拉倒，标志着旧年已过、新年将至。",
+ "seconds": 7.75,
+ "charsPerSec": 4.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

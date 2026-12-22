@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-1",
+ "hash": "dbad8bbe2ceb",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7422,
+ "text": "Um casamento Newar tradicional começa com uma casamenteira chamada lami, que leva o pedido entre as duas famílias.",
+ "seconds": 7.0,
+ "charsPerSec": 16.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

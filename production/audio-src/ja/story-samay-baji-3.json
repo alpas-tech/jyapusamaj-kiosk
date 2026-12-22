@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "3659ff993461",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7297,
+ "text": "時とともに、多くの家庭が香辛料をきかせた水牛の肉と、少量のアイラを加えました。ラカマリのようなお菓子は、1970年代になってから盛り合わせに加わったといわれています。",
+ "seconds": 18.545,
+ "charsPerSec": 4.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-3",
+ "hash": "c04c9546bde5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7587,
+ "text": "雕刻匠在梁上刻满了两部伟大史诗《摩诃婆罗多》和《罗摩衍那》中的场景。正对着神庙，迦楼罗跪在一根石柱上。",
+ "seconds": 12.045,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-5",
+ "hash": "9cbfcccb5980",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7754,
+ "text": "Le patasi terminé était plissé et porté juste sous le genou, ce qui laissait les jambes libres pour le travail. Aujourd’hui, il brille lors de fêtes comme le nouvel an du Nepal Sambat.",
+ "seconds": 11.57,
+ "charsPerSec": 15.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

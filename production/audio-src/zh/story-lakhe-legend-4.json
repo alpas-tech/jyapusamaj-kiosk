@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-4",
+ "hash": "85baa01968df",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7664,
+ "text": "如今，拉凯戴着红色面具在街上起舞，一个名叫贾林恰的小男孩逗弄他，然后跑开。人们给他食物，敬他为守护者。",
+ "seconds": 12.17,
+ "charsPerSec": 4.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

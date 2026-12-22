@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-1",
+ "hash": "56e9a4847f53",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7332,
+ "text": "Pendant la mousson, les paysans passaient de longues journées à repiquer le riz dans des champs boueux. Les réserves de riz baissaient avant la récolte suivante.",
+ "seconds": 9.545,
+ "charsPerSec": 16.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

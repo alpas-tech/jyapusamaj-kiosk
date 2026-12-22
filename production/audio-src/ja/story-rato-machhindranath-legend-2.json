@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-2",
+ "hash": "09979cf837b8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7863,
+ "text": "賢者たちが原因を見つけました。偉大な行者ゴラクナートが、雨を降らせる役目の蛇の上に座って瞑想していたのです。彼が座っている間は、雨は降りませんでした。",
+ "seconds": 17.015,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

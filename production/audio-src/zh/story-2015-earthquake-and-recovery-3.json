@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-3",
+ "hash": "4588f1477b17",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7683,
+ "text": "雕刻匠、金属工匠和石匠修复了数以千计的构件。哈里尚卡尔神庙重新使用了找回的原有材料的约百分之九十。",
+ "seconds": 12.22,
+ "charsPerSec": 4.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

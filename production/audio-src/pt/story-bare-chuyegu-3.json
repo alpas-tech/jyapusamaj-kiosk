@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-3",
+ "hash": "b3bfe1fe56de",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7077,
+ "text": "O menino veste a túnica e recebe uma tigela de esmolas e um cajado encimado por uma pequena estupa. Ele se curva diante da divindade principal do mosteiro.",
+ "seconds": 10.145,
+ "charsPerSec": 15.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

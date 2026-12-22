@@ -1,0 +1,20 @@
+{
+ "id": "topic-holi-in-newar-tradition",
+ "hash": "47191dc7aec5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7127,
+ "text": "纽瓦尔传统中的洒红节（洒红月圆节与奇尔）。 在加德满都谷地，洒红节始于法尔衮月白半月第八天，阿森的纽瓦尔马南达尔人在巴桑塔布尔竖起奇尔，这是一根高高的竹竿，挂着三层彩布。节日在月圆之日的洒红月圆节结束，那天奇尔被放倒。",
+ "seconds": 23.665,
+ "charsPerSec": 4.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

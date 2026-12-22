@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-4",
+ "hash": "7b9399c2bb25",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7618,
+ "text": "Quando la maschera è finita, viene consacrata. I Newar usano la stessa parola per dio e per maschera, e quando un danzatore la indossa si crede che il dio danzi tra la gente.",
+ "seconds": 12.62,
+ "charsPerSec": 13.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

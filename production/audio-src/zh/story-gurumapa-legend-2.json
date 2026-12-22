@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "2ee3fc768dd8",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7896,
+ "text": "他羞愧难当，带着饭走进森林睡着了。鸽子吃了饭，出于怜悯留下的粪便变成了黄金。",
+ "seconds": 9.895,
+ "charsPerSec": 3.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "b17df5508393",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7931,
+ "text": "O arroz e o aluguel da terra do guthi pagavam os reparos dos templos, as bicas de água, as casas de repouso, os banquetes e os festivais. Cada guthi era dirigido por seu membro mais velho, chamado thakali.",
+ "seconds": 13.12,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

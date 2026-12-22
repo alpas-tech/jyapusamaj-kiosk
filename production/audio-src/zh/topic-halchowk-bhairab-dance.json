@@ -1,0 +1,20 @@
+{
+ "id": "topic-halchowk-bhairab-dance",
+ "hash": "45103e0ac1f2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7744,
+ "text": "哈尔乔克的阿卡什拜拉瓦舞（萨瓦巴库）。 阿卡什拜拉瓦和两位红脸同伴钱迪·库马尔与钱迪·库玛丽的面具舞，每年从加德满都西缘的哈尔乔克请来，在因陀罗节期间为库玛丽的神车引路。这支舞由普图瓦尔社区世代守护。",
+ "seconds": 21.665,
+ "charsPerSec": 4.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

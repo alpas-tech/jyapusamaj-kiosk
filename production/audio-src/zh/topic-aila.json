@@ -1,0 +1,20 @@
+{
+ "id": "topic-aila",
+ "hash": "31530160f5cb",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7582,
+ "text": "艾拉酒（纽瓦尔蒸馏酒）。 艾拉酒是一种烈酒，纽瓦尔家庭用发酵的稻米或小米蒸馏而成。它用来供奉神灵和祖先，在宴席上斟给客人以示敬意，也出现在耶尼亚（因陀罗节）等仪式中。此处仅作为文化信息介绍，并非鼓励饮酒。",
+ "seconds": 23.76,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-5",
+ "hash": "ab4b7711c6fc",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7278,
+ "text": "1768年と1769年、ゴルカのプリトビ・ナラヤン・シャハが三つの都市を征服し、5世紀以上続いたマッラの支配が終わりました。",
+ "seconds": 15.025,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

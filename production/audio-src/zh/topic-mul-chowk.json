@@ -1,0 +1,20 @@
+{
+ "id": "topic-mul-chowk",
+ "hash": "11f54481340b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7547,
+ "text": "穆尔乔克。 帕坦王宫中最大也最神圣的庭院，由斯里尼瓦萨马拉国王于1666年建立。院里有一座供奉扬塔珠（马拉国王的私人女神）的小型镀金神龛，还有一道镀金铜的金门，两侧是河神女神甘加和亚穆纳。",
+ "seconds": 21.29,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

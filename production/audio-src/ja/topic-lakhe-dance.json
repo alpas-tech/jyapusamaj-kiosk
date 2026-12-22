@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhe-dance",
+ "hash": "d942dd701204",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7896,
+ "text": "ラケの踊り。 ラケは、牙と、ヤクの毛のたてがみを持つ赤い顔の恐ろしい悪魔で、町を守るために通りを踊り歩きます。カトマンズのマジパ・ラケはインドラ・ジャトラで踊り、パタンには火を吹く独自のミ・プワ・ラケがいます。",
+ "seconds": 19.89,
+ "charsPerSec": 5.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-3",
+ "hash": "1627b72ec2c0",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7337,
+ "text": "Le jour principal, l’ancien monte dans un char de bois décoré, dont les roues portent des yeux protecteurs.",
+ "seconds": 6.5,
+ "charsPerSec": 16.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

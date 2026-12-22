@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-1",
+ "hash": "bc6427bbb343",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7833,
+ "text": "很久以前，加德满都谷地变得干旱。河流缩小，田地龟裂。旱灾持续了好几年，人们不知道为什么。",
+ "seconds": 12.315,
+ "charsPerSec": 3.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

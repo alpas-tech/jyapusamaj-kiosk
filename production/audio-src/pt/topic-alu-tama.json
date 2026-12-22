@@ -1,0 +1,20 @@
+{
+ "id": "topic-alu-tama",
+ "hash": "a2d706b175de",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7050,
+ "text": "Alu tama (curry de batata e broto de bambu). O alu tama (no uso Newar, chho ou chhon kwa) é um curry de batatas, brotos de bambu e feijões. Aparece nas bandejas de samay baji e é servido numa tigela de folha nos banquetes Newar.",
+ "seconds": 14.915,
+ "charsPerSec": 15.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "3ab3895a1f62",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7582,
+ "text": "香料肉、蔬菜、豆子、土豆和腌菜依次送来。肉汁浇在米饭上，土豆竹笋则盛在树叶碗里。",
+ "seconds": 10.32,
+ "charsPerSec": 3.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

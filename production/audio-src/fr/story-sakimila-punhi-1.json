@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-1",
+ "hash": "c0affa30f6f7",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7641,
+ "text": "Sakimila Punhi tombe à la pleine lune de Kachhala, le premier mois de l’année du Nepal Sambat, en même temps que Kartik Purnima.",
+ "seconds": 8.05,
+ "charsPerSec": 15.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

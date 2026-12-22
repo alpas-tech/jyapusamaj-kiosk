@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-2",
+ "hash": "45e8fbdb793a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7724,
+ "text": "Il suo elefante bianco, Pulukisi, rimase solo e cominciò a vagare per le strade in cerca del suo padrone.",
+ "seconds": 7.525,
+ "charsPerSec": 13.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

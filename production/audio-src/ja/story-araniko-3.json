@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-3",
+ "hash": "9437dcd99bbb",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7120,
+ "text": "アラニコは、傷んだ青銅像を修理して皇帝の信頼を得ました。やがて帝国のすべての職人の長となり、後に梁国公の称号を授けられました。",
+ "seconds": 14.795,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

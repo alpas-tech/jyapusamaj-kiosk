@@ -1,0 +1,20 @@
+{
+ "id": "topic-juju-dhau",
+ "hash": "0dd647b8592c",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7308,
+ "text": "ジュジュ・ダウ（バクタプル）。 ジュジュ・ダウは「ヨーグルトの王」を意味し、バクタプルの、濃くて甘いカスタードのようなヨーグルトで、釉薬をかけない素焼きの壺で固めます。ラリトプルではなくバクタプルの名物で、カトマンズ盆地の宴や祝いの席で出されます。",
+ "seconds": 21.59,
+ "charsPerSec": 5.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

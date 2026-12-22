@@ -1,0 +1,20 @@
+{
+ "id": "topic-gunla",
+ "hash": "0ee57d328441",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7446,
+ "text": "Gunla (le mois sacré bouddhique). Le mois le plus sacré pour les bouddhistes newar, le dixième mois du Nepal Sambat (vers août), rempli de musique dévotionnelle, de pèlerinages à Swayambhu, de jeûnes, d’expositions de Bouddhas et, à Patan, de Bwo-gi et de Mataya.",
+ "seconds": 16.245,
+ "charsPerSec": 16.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

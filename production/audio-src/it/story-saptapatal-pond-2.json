@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-2",
+ "hash": "ef61cc3ed0b6",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7237,
+ "text": "Le strade tagliarono il canale e lo stagno si prosciugò. Con gli anni sul suo terreno sorsero edifici, e si ridusse a un lembo d'erba e di rifiuti.",
+ "seconds": 10.695,
+ "charsPerSec": 13.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

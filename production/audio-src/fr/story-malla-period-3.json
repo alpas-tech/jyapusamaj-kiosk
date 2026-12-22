@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-3",
+ "hash": "b7d3ec8e282a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7195,
+ "text": "À la mort du roi Yaksha Malla en 1482, la vallée fut partagée entre ses héritiers. Katmandou, Patan et Bhaktapur devinrent trois royaumes rivaux.",
+ "seconds": 10.87,
+ "charsPerSec": 13.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

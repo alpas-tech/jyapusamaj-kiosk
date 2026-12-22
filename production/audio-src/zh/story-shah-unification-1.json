@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-1",
+ "hash": "eddce29c10c5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7348,
+ "text": "山地小国廓尔喀的国王普里特维·纳拉扬·沙阿花了许多年，试图夺取加德满都谷地富庶的城市。",
+ "seconds": 8.875,
+ "charsPerSec": 4.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

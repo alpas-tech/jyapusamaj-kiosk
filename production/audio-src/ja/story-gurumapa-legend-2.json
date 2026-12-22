@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "6da92de235d1",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7099,
+ "text": "恥ずかしくなった彼は、食べ物を持って森へ行き、眠り込みました。鳩がそれを食べ、哀れんで残した糞が金に変わりました。",
+ "seconds": 12.17,
+ "charsPerSec": 4.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

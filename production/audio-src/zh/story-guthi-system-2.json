@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-system-2",
+ "hash": "f1b0c436c753",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7990,
+ "text": "古提土地上的稻米和租金，用来支付神庙修缮、水口、歇脚亭、宴席和节日的开销。每个古提由年龄最长的成员领导，称为塔卡利。",
+ "seconds": 13.22,
+ "charsPerSec": 4.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

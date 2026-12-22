@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-4",
+ "hash": "e8798b333deb",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7012,
+ "text": "La maîtresse de maison offre le sagan de yaourt, d’œuf, de poisson et de vin de riz. Un festin suit, avec une assiette disposée comme un mandala, portant huit plats pour les déesses mères.",
+ "seconds": 11.845,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

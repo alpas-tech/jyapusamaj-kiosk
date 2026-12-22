@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-3",
+ "hash": "ebda642a6f99",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7009,
+ "text": "4日目のンハ・プジャでは、一人ひとりが自分のマンダラの前に座り、神聖な存在として敬われます。この日は、ネパール暦の新年の最初の日でもあります。",
+ "seconds": 15.92,
+ "charsPerSec": 4.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

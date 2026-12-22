@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-2",
+ "hash": "d1db2b5d901a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7823,
+ "text": "Un mercante di nome Sankhadhar Sakhwa raccolse la sabbia. Quando si trasformò in oro, non lo tenne per sé ma lo usò per pagare i debiti della gente.",
+ "seconds": 10.495,
+ "charsPerSec": 14.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

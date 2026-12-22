@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-3",
+ "hash": "889c25a81ecd",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7557,
+ "text": "Com o tempo, muitas famílias acrescentaram carne de búfalo temperada e um pouco de aila. Diz-se que doces como o lakhamari só entraram na bandeja nos anos 1970.",
+ "seconds": 11.42,
+ "charsPerSec": 14.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

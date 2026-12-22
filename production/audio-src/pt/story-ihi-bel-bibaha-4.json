@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-4",
+ "hash": "096f76a25c7d",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7927,
+ "text": "Como seu primeiro marido é um deus imortal, muitos dizem que uma mulher Newar nunca é de fato viúva. Depois do Ihi, ela é membro pleno de sua família e de sua casta.",
+ "seconds": 10.22,
+ "charsPerSec": 16.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

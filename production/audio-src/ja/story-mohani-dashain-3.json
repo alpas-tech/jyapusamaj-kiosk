@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-3",
+ "hash": "c362916e5e48",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7006,
+ "text": "9日目には、自分たちを養ってくれる道具をたたえます。秤、機織り機、機械、乗り物などです。カトマンズ・ダルバール広場のタレジュ寺院は、この日だけ一般に公開されます。パタンの寺院については、出典によって異なります。",
+ "seconds": 23.51,
+ "charsPerSec": 4.47,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

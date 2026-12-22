@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-5",
+ "hash": "c69baf4e61de",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7783,
+ "text": "ジャワラケルで、旅はボト・ジャトラで終わります。宝石をちりばめたベストが、国家元首と群衆の前で、山車の四方で掲げられます。その後、神はブンガマティへ向かいます。",
+ "seconds": 17.465,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

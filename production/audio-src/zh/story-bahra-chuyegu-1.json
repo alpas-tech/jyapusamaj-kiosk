@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-1",
+ "hash": "aa1d3f834d72",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7894,
+ "text": "纽瓦尔女孩在进入青春期之前，要经历巴赫拉。大约十二天里，她待在一间昏暗的房间里，人们称它为山洞。",
+ "seconds": 11.195,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

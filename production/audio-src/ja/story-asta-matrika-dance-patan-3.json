@@ -1,0 +1,20 @@
+{
+ "id": "story-asta-matrika-dance-patan-3",
+ "hash": "7048026e6aa2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7683,
+ "text": "王は、儀礼の知識があるシャキャとヴァジュラチャリヤの家を選んだといわれています。踊る前、演じる人々は頭を剃り、断食をして、身を清く保ちます。",
+ "seconds": 14.52,
+ "charsPerSec": 4.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

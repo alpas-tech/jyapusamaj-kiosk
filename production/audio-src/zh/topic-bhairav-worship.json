@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhairav-worship",
+ "hash": "bdd9716d7d2a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7888,
+ "text": "敬拜拜拉瓦。 拜拉瓦是湿婆的凶猛化身，纽瓦尔人敬他为城镇和人民的守护者。印度教徒和佛教徒都敬拜他。他的各种化身的神龛遍布谷地，包括帕坦拉甘克尔的巴图克拜拉瓦和邦加马蒂的马头拜拉瓦。",
+ "seconds": 21.81,
+ "charsPerSec": 4.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-1",
+ "hash": "58cae7d990b1",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7995,
+ "text": "Na lenda, Indra desceu à terra disfarçado de agricultor para colher flores parijat para sua mãe. O povo de Maru o pegou e o amarrou como ladrão.",
+ "seconds": 9.395,
+ "charsPerSec": 15.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

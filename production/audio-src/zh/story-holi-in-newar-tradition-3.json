@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-3",
+ "hash": "426f822d83d4",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7920,
+ "text": "法尔衮月白半月的第八天，奇尔在巴桑塔布尔竖起，彩布被挂在帕坦的克里希纳神庙上。",
+ "seconds": 8.15,
+ "charsPerSec": 4.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

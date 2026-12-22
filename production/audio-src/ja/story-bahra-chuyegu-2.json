@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-2",
+ "hash": "30268dd4a3db",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7826,
+ "text": "彼女は太陽も、父親でさえ、どんな男性も見てはいけません。最初の数日は塩を口にせず、鏡も見ません。部屋の隅には、小さな精霊の人形が座っています。",
+ "seconds": 17.515,
+ "charsPerSec": 4.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

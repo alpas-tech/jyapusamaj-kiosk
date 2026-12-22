@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-3",
+ "hash": "0ca3397fd0cf",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7991,
+ "text": "Il quarto giorno, il Mha Puja, ciascuno siede davanti al proprio mandala ed è onorato come sacro. È anche il primo giorno del Capodanno del Nepal Sambat.",
+ "seconds": 10.37,
+ "charsPerSec": 14.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

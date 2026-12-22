@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-1",
+ "hash": "2e9287e3b34d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7159,
+ "text": "十六世纪，帕坦一位名叫阿巴亚拉贾的纽瓦尔佛教徒，前往印度的菩提伽耶，佛陀在那里悟道。",
+ "seconds": 8.85,
+ "charsPerSec": 4.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

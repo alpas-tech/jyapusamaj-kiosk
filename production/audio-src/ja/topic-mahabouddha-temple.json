@@ -1,0 +1,20 @@
+{
+ "id": "topic-mahabouddha-temple",
+ "hash": "81dacbe1b2b0",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7165,
+ "text": "マハブッダ寺院。 パタンの中庭にひっそりと建つ、シカラ様式の背の高い仏教寺院で、インドのブッダガヤにあるマハーボーディ寺院を模しています。テラコッタのレンガの一つひとつに仏陀の像が刻まれており、「千仏の寺」と呼ばれます。",
+ "seconds": 20.54,
+ "charsPerSec": 5.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

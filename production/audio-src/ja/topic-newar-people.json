@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-people",
+ "hash": "04d13c9cf512",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7911,
+ "text": "ネワールの人々（ネワ）。 ネワールは、カトマンズ盆地とその周辺の先住民です。町、寺院、工芸、祭り、そして言語であるネパール・バサは、ラリトプル（パタン）の町を含め、ネパールの歴史的な遺産の大きな部分を成しています。",
+ "seconds": 20.39,
+ "charsPerSec": 5.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

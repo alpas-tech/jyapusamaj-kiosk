@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-mask-making-2",
+ "hash": "7b71d6cb73bd",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7584,
+ "text": "O fabricante de máscaras mistura argila com papel artesanal, juta e algodão e a prensa num molde de argila para dar forma ao rosto. Em Patan, muitas máscaras antigas eram feitas de cobre ou de latão.",
+ "seconds": 13.395,
+ "charsPerSec": 14.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

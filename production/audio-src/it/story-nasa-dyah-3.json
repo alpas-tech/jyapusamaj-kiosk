@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "8fe0549a6252",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7653,
+ "text": "Quando i giovani tamburini cominciano a imparare, il maestro porta la benedizione del dio dal suo santuario alla casa dell'apprendimento, e gli allievi venerano ogni giorno un piccolo piattino di argilla.",
+ "seconds": 12.575,
+ "charsPerSec": 16.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

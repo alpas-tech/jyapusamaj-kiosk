@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-4",
+ "hash": "2b90e2789fbd",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7243,
+ "text": "Durante o Yenya, o festival Indra Jatra de Katmandu, os bairros constroem grandes montes de samay baji, chamados samay dwoh, e os oferecem aos deuses.",
+ "seconds": 9.125,
+ "charsPerSec": 16.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

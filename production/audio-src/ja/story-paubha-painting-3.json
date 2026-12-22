@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-3",
+ "hash": "a7e7f2a024ab",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7425,
+ "text": "色は石や植物をすりつぶして作り、いちばん輝く細部には金を使います。絵師は、厳しい比例の決まりに従います。",
+ "seconds": 12.12,
+ "charsPerSec": 4.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

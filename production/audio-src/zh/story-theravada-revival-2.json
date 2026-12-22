@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-2",
+ "hash": "68f937c571cf",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7542,
+ "text": "回到加德满都谷地后，他们讲经、化缘，并用尼泊尔巴萨语写书。拉纳统治者把这视为威胁。",
+ "seconds": 10.145,
+ "charsPerSec": 4.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

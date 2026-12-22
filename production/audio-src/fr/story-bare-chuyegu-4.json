@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-4",
+ "hash": "1f091c281346",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7813,
+ "text": "Pendant environ quatre jours, il vit en moine, recueille des aumônes et suit les préceptes, mais il dort encore chez lui.",
+ "seconds": 7.275,
+ "charsPerSec": 16.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

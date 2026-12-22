@@ -1,0 +1,20 @@
+{
+ "id": "topic-chwasa",
+ "hash": "12b388cd35a2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7310,
+ "text": "楚瓦萨（十字路口供奉处）。 楚瓦萨是纽瓦尔古镇十字路口上的一块石头或一个洞，人们把新生儿的胎盘或逝者的衣物等放在那里。它被视为楚瓦沙阿吉玛女神的所在。",
+ "seconds": 17.165,
+ "charsPerSec": 4.37,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

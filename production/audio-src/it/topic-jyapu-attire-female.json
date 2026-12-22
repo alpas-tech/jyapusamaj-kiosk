@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-attire-female",
+ "hash": "332c417d8b16",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7481,
+ "text": "Abiti tradizionali delle donne jyapu e newa. L'abito tradizionale completo delle donne jyapu e di altre donne newa sovrappone un haku patasi nero e rosso, un panno bianco in vita, una camicetta allacciata, uno scialle in diagonale, un filo rosso tra i capelli, pantofole rosse e gioielli d'argento e corallo.",
+ "seconds": 19.045,
+ "charsPerSec": 16.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

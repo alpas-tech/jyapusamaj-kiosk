@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-4",
+ "hash": "a8e386c9e2e2",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7988,
+ "text": "次日，数千人带着旗帜、标语牌和传统的鼓，聚集在加德满都的迈蒂加尔曼达拉周围，要求这项法案彻底作废。",
+ "seconds": 10.0,
+ "charsPerSec": 4.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

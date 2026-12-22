@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-4",
+ "hash": "d0610ef16205",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7983,
+ "text": "I membri di tre guthi indossano antiche maschere, gioielli e insegne per diventare quattordici divinità. La loro danza inizia con gli dèi sollevati in alto mentre i musicisti suonano.",
+ "seconds": 12.12,
+ "charsPerSec": 15.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

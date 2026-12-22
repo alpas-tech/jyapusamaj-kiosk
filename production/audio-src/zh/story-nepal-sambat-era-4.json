@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-era-4",
+ "hash": "d0420d64002c",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7743,
+ "text": "尼泊尔桑巴特直到1769年一直是官方纪元。纽瓦尔人使它延续下来，1999年，桑卡达尔被宣布为国家英雄。如今它又重新出现在政府文件中。",
+ "seconds": 17.19,
+ "charsPerSec": 3.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

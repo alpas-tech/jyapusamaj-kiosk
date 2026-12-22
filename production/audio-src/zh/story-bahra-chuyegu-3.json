@@ -1,0 +1,20 @@
+{
+ "id": "story-bahra-chuyegu-3",
+ "hash": "5cf7eb159ffa",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7771,
+ "text": "几天后，姨妈、表姐妹和朋友来探望，带来好吃的食物，陪她玩游戏，帮她做美容护理。",
+ "seconds": 8.175,
+ "charsPerSec": 4.77,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

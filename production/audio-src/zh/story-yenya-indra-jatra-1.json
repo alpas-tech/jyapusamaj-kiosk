@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-1",
+ "hash": "d461b7fc35b5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7978,
+ "text": "传说中，因陀罗扮成农夫下到人间，为母亲采摘帕里加特花。马鲁的人们抓住了他，把他当作小偷捆了起来。",
+ "seconds": 11.545,
+ "charsPerSec": 4.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

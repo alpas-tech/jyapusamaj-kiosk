@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-3",
+ "hash": "82118191051e",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7497,
+ "text": "カトマンズ盆地では、バターの灯明が輝くスワヤンブナートとボダナートを人々が訪れ、ネワール仏教徒はこの日をスワンヤ・プンヒとして祝います。",
+ "seconds": 14.6,
+ "charsPerSec": 4.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

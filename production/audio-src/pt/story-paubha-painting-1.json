@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-1",
+ "hash": "f787e27b10d6",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7214,
+ "text": "Antes que qualquer tinta toque o tecido, o pintor escolhe uma divindade e a estuda em antigos textos em sânscrito, para que cada mão, cor e símbolo esteja certo.",
+ "seconds": 9.75,
+ "charsPerSec": 16.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

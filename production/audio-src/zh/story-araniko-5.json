@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-5",
+ "hash": "8cd111cbf06f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7577,
+ "text": "阿尼哥1306年在中国去世。尼泊尔用邮票和阿尼哥公路来纪念他，他被尊为这个国家的民族象征之一。",
+ "seconds": 11.57,
+ "charsPerSec": 4.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

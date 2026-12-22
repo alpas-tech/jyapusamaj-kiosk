@@ -1,0 +1,20 @@
+{
+ "id": "story-kwati-4",
+ "hash": "4efd1bd5476b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7646,
+ "text": "クワティには9種類の豆が必要だと言う人は多くいます。けれども、ネワールの長老たちはカトマンズ・ポストに、決まった決まりはなかったと話し、1ダース以上数える人もいます。",
+ "seconds": 18.22,
+ "charsPerSec": 4.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

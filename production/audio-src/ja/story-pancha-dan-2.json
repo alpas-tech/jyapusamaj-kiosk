@@ -1,0 +1,20 @@
+{
+ "id": "story-pancha-dan-2",
+ "hash": "3e7aba9ac379",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7828,
+ "text": "聖なる月グンラに、ヴァジュラチャリヤとシャキャの男たちが托鉢に歩き、各家庭は偈を唱えながら、米、小麦、塩、お金を施します。",
+ "seconds": 13.55,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-3",
+ "hash": "4ca921b83d1e",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7465,
+ "text": "1944年、8人の僧はやめると約束することを拒み、ネパールから出るよう命じられました。インドのサールナートで、彼らはダルモダヤ・サバという会を創設しました。",
+ "seconds": 18.12,
+ "charsPerSec": 4.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

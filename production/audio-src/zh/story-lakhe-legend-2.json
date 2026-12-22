@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-2",
+ "hash": "7ad7f96e4f89",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7358,
+ "text": "在马吉帕，一个拉凯爱上了当地的姑娘。他化作人形，悄悄去看她。",
+ "seconds": 8.42,
+ "charsPerSec": 3.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-1",
+ "hash": "2f0eacca99dc",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7307,
+ "text": "Nel Seicento regnava a Patan il re Siddhi Narasimha Malla. Secondo un racconto ben noto, i suoi guru lo avvertirono di un cattivo presagio che minacciava il regno e consigliarono un terribile sacrificio. Il re, devoto di Vishnu, scelse un'altra via.",
+ "seconds": 17.74,
+ "charsPerSec": 14.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

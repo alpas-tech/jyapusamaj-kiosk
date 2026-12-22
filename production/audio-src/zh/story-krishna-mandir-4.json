@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-mandir-4",
+ "hash": "64c2ce589e58",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7173,
+ "text": "2015年的地震震裂了它的柱子和基石。帕坦和巴德岗的工匠用石灰砂浆把每块基石重新砌好，2018年，朝圣者又回来了。",
+ "seconds": 13.395,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-4",
+ "hash": "cc9f30cddca4",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7755,
+ "text": "家の女性が、ヨーグルト、卵、魚、米の酒のサガンを渡します。続いて宴となり、その皿は、母神たちのための8品を並べて、マンダラのように盛り付けられます。",
+ "seconds": 17.67,
+ "charsPerSec": 4.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

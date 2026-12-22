@@ -1,0 +1,20 @@
+{
+ "id": "story-ropain-transplanting-1",
+ "hash": "34ddf6bd2446",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7081,
+ "text": "Quand la mousson atteint la vallée, les jeunes plants de riz des pépinières sont prêts. Il faut maintenant les déplacer vite dans les champs inondés.",
+ "seconds": 8.695,
+ "charsPerSec": 17.14,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

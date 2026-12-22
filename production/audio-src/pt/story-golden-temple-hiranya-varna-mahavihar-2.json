@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-2",
+ "hash": "0709655ec47b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7978,
+ "text": "O lugar teria um lago que nunca secava, e ali um rato perseguiria um gato. O rei encontrou um rato perseguindo um gato e construiu o mosteiro naquele lugar.",
+ "seconds": 10.295,
+ "charsPerSec": 15.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

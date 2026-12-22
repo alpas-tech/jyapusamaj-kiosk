@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-4",
+ "hash": "c50ed302ab03",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7354,
+ "text": "1934年と2015年の地震で、屋根や寺院全体が崩れました。地元の職人と保存団体が、伝統的なレンガ、木材、石で再建しました。",
+ "seconds": 16.095,
+ "charsPerSec": 3.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-paubha-painting",
+ "hash": "cb1b7f373db3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7258,
+ "text": "A pintura paubha. Os paubha são pinturas sagradas Newar sobre tecido, que mostram divindades hindus e budistas e mandalas, usadas para culto e meditação. Pintados com cores minerais e vegetais e com ouro, segundo regras rígidas, são os ancestrais dos thangka tibetanos. Os exemplos mais antigos conhecidos são do século XI.",
+ "seconds": 21.66,
+ "charsPerSec": 14.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

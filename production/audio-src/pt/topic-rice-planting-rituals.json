@@ -1,0 +1,20 @@
+{
+ "id": "topic-rice-planting-rituals",
+ "hash": "202546730aa6",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7122,
+ "text": "Rituais do plantio do arroz e a alimentação das rãs. Para os agricultores Newar, o plantio do arroz é cercado de rituais. Antes das monções, os campos e as fontes de água recebem oferendas e os genros são convidados a ajudar no transplante. Depois do plantio, na lua cheia de Gunla, os agricultores vão aos campos dar arroz e feijão às rãs, agradecendo por comerem as pragas e trazerem a chuva.",
+ "seconds": 25.11,
+ "charsPerSec": 15.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

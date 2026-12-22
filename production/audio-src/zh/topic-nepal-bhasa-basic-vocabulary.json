@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-bhasa-basic-vocabulary",
+ "hash": "264ec3125b4f",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7066,
+ "text": "尼泊尔巴萨语的第一批词语。 这是一组日常尼泊尔巴萨语词句的入门集，从问候语“朱瓦贾拉帕”到“苏巴伊”（谢谢），选自已出版的短语表，让访客可以用帕坦人自己的语言向他们问好。",
+ "seconds": 16.795,
+ "charsPerSec": 5.06,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

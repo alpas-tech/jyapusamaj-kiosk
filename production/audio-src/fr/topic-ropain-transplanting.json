@@ -1,0 +1,20 @@
+{
+ "id": "topic-ropain-transplanting",
+ "hash": "bee8b9757248",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7868,
+ "text": "Le repiquage du riz et Sinajya. Le repiquage des plants de riz au début de la mousson est le moment le plus exigeant de l’année agricole. Les paysans jyapu l’appellent sinajya, et le 15 Asar, aujourd’hui Journée nationale du riz paddy, se célèbre avec des jeux dans la boue, des chants et du lait caillé accompagné de riz battu.",
+ "seconds": 20.94,
+ "charsPerSec": 15.66,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

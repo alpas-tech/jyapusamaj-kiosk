@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-calendar",
+ "hash": "cfd8f9b3da3d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7941,
+ "text": "Le calendrier Nepal Sambat. Le Nepal Sambat est le calendrier lunaire du peuple newar, compté à partir de 879 de notre ère. Il fut le calendrier officiel des royaumes malla, et depuis 2023, les documents du gouvernement népalais le mentionnent à côté du Vikram Sambat. Son nouvel an tombe pendant Swanti (Tihar), avec Mha Puja.",
+ "seconds": 24.26,
+ "charsPerSec": 13.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

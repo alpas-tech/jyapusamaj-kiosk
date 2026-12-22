@@ -1,0 +1,20 @@
+{
+ "id": "topic-rana-period",
+ "hash": "37e7c69468b1",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7838,
+ "text": "O período Rana e os Newar (1846–1951). De 1846 a 1951, a família Rana governou o Nepal como primeiros-ministros hereditários. Para os Newar do Vale de Katmandu foi uma era de contrastes: um rígido código legal de castas, proibições de escrever em Nepal Bhasa e prisão para os escritores, mas também serviço na administração, comércio com o Tibete e a construção de palácios de estilo europeu.",
+ "seconds": 29.39,
+ "charsPerSec": 13.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

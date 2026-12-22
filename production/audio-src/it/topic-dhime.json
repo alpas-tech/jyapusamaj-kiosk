@@ -1,0 +1,20 @@
+{
+ "id": "topic-dhime",
+ "hash": "568a5224d87a",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7464,
+ "text": "Tamburo dhime (dhimay). Il dhime è un grande tamburo cilindrico a due pelli, una suonata con la mano e l'altra con una sottile bacchetta di canna o bambù. Guida le processioni newar ed è soprattutto il tamburo degli agricoltori jyapu della Valle di Kathmandu.",
+ "seconds": 17.465,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

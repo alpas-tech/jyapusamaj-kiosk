@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-3",
+ "hash": "bc38bd915850",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7918,
+ "text": "Oggi l'esercito nepalese tiene esibizioni equestri al Tundikhel davanti al capo di Stato, mentre le famiglie newar banchettano in casa. A Lalitpur un solo cavallo corre a Bal Kumari.",
+ "seconds": 12.445,
+ "charsPerSec": 14.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

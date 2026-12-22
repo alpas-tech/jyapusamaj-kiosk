@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-3",
+ "hash": "198c2ddabbd4",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7175,
+ "text": "这部历法依循月亮。它的十二个月从卡恰拉到考拉，有些年份会多加一个月，让节日保持在各自的季节里。",
+ "seconds": 11.22,
+ "charsPerSec": 4.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

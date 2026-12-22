@@ -1,0 +1,20 @@
+{
+ "id": "story-saptapatal-pond-1",
+ "hash": "b518747fc08c",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7167,
+ "text": "ラガンケルの白いアショーカ王の仏塔のそばに、リッチャヴィ時代にさかのぼるといわれる大きな池がありました。南の丘から、王の水路が水を運んでいました。",
+ "seconds": 14.92,
+ "charsPerSec": 4.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

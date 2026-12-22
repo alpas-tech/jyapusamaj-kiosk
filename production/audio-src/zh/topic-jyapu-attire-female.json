@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-attire-female",
+ "hash": "bf2f79df4601",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7270,
+ "text": "贾普与纽瓦女子的传统服饰。 贾普和其他纽瓦女子的整套传统装束，由一层层衣物组成：黑底红边的哈库帕塔西、白色腰布、系带上衣、斜披的披肩、红色发绳、红色拖鞋，以及银饰和珊瑚饰品。",
+ "seconds": 17.97,
+ "charsPerSec": 4.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

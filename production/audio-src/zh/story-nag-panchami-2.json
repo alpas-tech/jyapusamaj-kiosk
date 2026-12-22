@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-2",
+ "hash": "0e1a59cd9dbe",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7780,
+ "text": "据说有些蛇仍住在陶达哈和纳格水塘这样的圣池中，信徒在蛇节时前往参拜。",
+ "seconds": 7.9,
+ "charsPerSec": 4.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

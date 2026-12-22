@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-3",
+ "hash": "a164dd6ea35b",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7446,
+ "text": "Il secondo giorno, a notte fonda, le portantine delle dee madri si riuniscono al Tundikhel e i loro seguaci si scambiano torce fiammeggianti.",
+ "seconds": 9.075,
+ "charsPerSec": 15.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

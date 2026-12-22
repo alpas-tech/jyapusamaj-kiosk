@@ -1,0 +1,20 @@
+{
+ "id": "story-sikali-jatra-5",
+ "hash": "4fac4861999d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7718,
+ "text": "节日以公共宴席结束，延续着这座城镇说已经庆祝了几百年的传统。",
+ "seconds": 7.1,
+ "charsPerSec": 4.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

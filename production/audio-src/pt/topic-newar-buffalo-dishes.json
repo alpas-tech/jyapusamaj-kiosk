@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-buffalo-dishes",
+ "hash": "190a8fa428e4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7406,
+ "text": "Pratos Newar de búfalo: o aproveitamento do animal inteiro. Os cozinheiros Newar há muito aproveitam quase todas as partes do búfalo-d'água: carne, pele, miolo, língua, pulmões, fígado, intestinos, sangue e tutano. Pratos de miúdos como o bhuttan (intestinos fritos) e o senla (fígado) aparecem ao lado do choila, do kachila e do takha nos banquetes e nos restaurantes Newar.",
+ "seconds": 23.015,
+ "charsPerSec": 16.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

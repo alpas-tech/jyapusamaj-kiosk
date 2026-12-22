@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-4",
+ "hash": "083fafc61c03",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7070,
+ "text": "Les yomari sont offerts à Annapurna, déesse des céréales, et placés dans la corbeille à grain. Le soir, les enfants vont de porte en porte réclamer des yomari.",
+ "seconds": 10.595,
+ "charsPerSec": 15.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

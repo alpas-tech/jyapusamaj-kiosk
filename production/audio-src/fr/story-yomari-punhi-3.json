@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-punhi-3",
+ "hash": "1c578f28fa0c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7919,
+ "text": "Les familles façonnent la farine du riz nouveau en chaussons en forme de poisson et en petits dieux, les fourrent de mélasse et de sésame, et les cuisent à la vapeur.",
+ "seconds": 9.55,
+ "charsPerSec": 17.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

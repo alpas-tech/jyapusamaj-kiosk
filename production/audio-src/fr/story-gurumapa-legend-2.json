@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-2",
+ "hash": "f881d5ad7eef",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7282,
+ "text": "Honteux, il emporta sa nourriture dans la forêt et s’endormit. Des pigeons la mangèrent et, par pitié, laissèrent des fientes qui se changèrent en or.",
+ "seconds": 9.37,
+ "charsPerSec": 16.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

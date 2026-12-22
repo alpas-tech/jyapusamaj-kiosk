@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-5",
+ "hash": "57fe36e0df8d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7979,
+ "text": "À Jawalakhel, le voyage s’achève avec la Bhoto Jatra. Un gilet orné de joyaux est brandi des quatre côtés du char devant le chef de l’État et la foule. Puis la divinité part pour Bungamati.",
+ "seconds": 13.79,
+ "charsPerSec": 13.71,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

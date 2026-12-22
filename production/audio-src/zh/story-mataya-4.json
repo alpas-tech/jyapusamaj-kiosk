@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-4",
+ "hash": "7bf335ab8f92",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7671,
+ "text": "今年有亲人去世的家庭，为逝者而行，有些人把写着姓名、附有照片的字条留在神龛上。扮成魔罗大军的人，让人想起佛陀战胜诱惑。",
+ "seconds": 13.62,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

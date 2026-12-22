@@ -1,0 +1,20 @@
+{
+ "id": "story-dyo-pyakhan-bode-4",
+ "hash": "8b3a0aab66d3",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7542,
+ "text": "I documenti dicono che un re Malla commissionò danze affini nel 1514 e che nel 1718 il re Bhupatindra Malla donò uno scettro che esiste ancora.",
+ "seconds": 13.45,
+ "charsPerSec": 10.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-1",
+ "hash": "6f67e3eb5136",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7100,
+ "text": "仏陀は、現在のネパールにあるルンビニで生まれました。仏教徒は、ヴァイシャーカ月の満月に、その誕生を思い起こします。",
+ "seconds": 12.145,
+ "charsPerSec": 4.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

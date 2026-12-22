@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-1",
+ "hash": "e219a5ebbdfb",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7722,
+ "text": "La cronaca del monastero racconta che a un re fu mostrata in sogno un'immagine del Buddha e gli fu detto di costruire un monastero in un luogo speciale.",
+ "seconds": 10.35,
+ "charsPerSec": 14.69,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

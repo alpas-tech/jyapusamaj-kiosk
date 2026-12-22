@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-3",
+ "hash": "4b7cdc9661e8",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7074,
+ "text": "La sera prima del plenilunio di agosto un linga dorato a forma di serpente arrotolato viene portato in processione e posto su un piedistallo nello stagno.",
+ "seconds": 9.85,
+ "charsPerSec": 15.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

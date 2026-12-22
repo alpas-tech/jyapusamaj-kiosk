@@ -1,0 +1,20 @@
+{
+ "id": "topic-lost-wax-metal-casting",
+ "hash": "6916d0de2d04",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7269,
+ "text": "La fonte à la cire perdue. Patan est le centre traditionnel et moderne de la fonte newar à la cire perdue. Un modèle en cire est recouvert d’argile, la cire est fondue, puis le métal en fusion est coulé dans le moule creux. Les familles shakya d’Uku Bahal et de Nag Bahal fabriquent encore des images sacrées de cette façon dans des ateliers familiaux.",
+ "seconds": 23.585,
+ "charsPerSec": 14.92,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

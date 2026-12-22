@@ -1,0 +1,20 @@
+{
+ "id": "topic-gurumapa-legend",
+ "hash": "73bbb7033500",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7541,
+ "text": "伊图姆巴哈尔的食人魔古鲁马帕。 古鲁马帕是加德满都民间传说中长着獠牙的森林食人魔。一个名叫凯什·钱德拉的赌徒把他带进了伊图姆巴哈尔，他开始掳走孩子，直到人们用每年一次的米饭和水牛肉盛宴作交换，把他迁到通迪凯尔广场。",
+ "seconds": 22.69,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

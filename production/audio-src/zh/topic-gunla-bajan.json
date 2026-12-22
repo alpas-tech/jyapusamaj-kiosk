@@ -1,0 +1,20 @@
+{
+ "id": "topic-gunla-bajan",
+ "hash": "42a157c17bc6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7750,
+ "text": "衮拉巴詹。 衮拉巴詹是纽瓦尔人在衮拉月游行时演奏的佛教虔诚音乐，衮拉是尼泊尔桑巴特历的第十个圣月（约在8月）。由达鼓领头的乐队绕行斯瓦扬布，并在黎明时分走访佛塔和巴哈尔。",
+ "seconds": 19.265,
+ "charsPerSec": 4.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

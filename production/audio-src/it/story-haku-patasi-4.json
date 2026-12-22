@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-4",
+ "hash": "92af65764419",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7028,
+ "text": "Nelle ore libere, uomini e donne jyapu tessevano il tessuto nero su telai a mano, aggiungendo un bordo rosso, spesso con una striscia arancione.",
+ "seconds": 8.925,
+ "charsPerSec": 16.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

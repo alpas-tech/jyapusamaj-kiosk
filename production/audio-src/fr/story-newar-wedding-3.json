@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "7564b9eff553",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7144,
+ "text": "Le jour du mariage, la mariée donne des noix de bétel à ses parents. Son oncle maternel ou son frère la porte jusqu’à la voiture et en fait trois fois le tour.",
+ "seconds": 10.745,
+ "charsPerSec": 14.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

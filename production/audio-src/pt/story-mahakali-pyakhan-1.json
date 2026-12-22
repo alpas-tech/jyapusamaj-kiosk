@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-1",
+ "hash": "fefb7ca7bb9b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7688,
+ "text": "Diz a lenda que um rei Malla sonhou que a deusa lhe pedia que mostrasse ao povo a sua batalha contra os demônios, para que a paz voltasse à terra.",
+ "seconds": 8.325,
+ "charsPerSec": 17.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

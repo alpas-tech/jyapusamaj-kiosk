@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-4",
+ "hash": "b283c8ae4b0a",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7730,
+ "text": "No terceiro dia, três deusas irmãs se encontram na antiga praça do mercado de Asan, enquanto pessoas jogam pães de arroz dos telhados.",
+ "seconds": 8.45,
+ "charsPerSec": 15.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

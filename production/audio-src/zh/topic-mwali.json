@@ -1,0 +1,20 @@
+{
+ "id": "topic-mwali",
+ "hash": "d31d963f4adc",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7839,
+ "text": "姆瓦利（穆哈利）。 姆瓦利或穆哈利是一种带金属喇叭口的簧管乐器，在加德满都谷地与卡帕利（约吉）乐手联系在一起，他们在纽瓦尔节日和礼拜中演奏。",
+ "seconds": 14.77,
+ "charsPerSec": 4.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

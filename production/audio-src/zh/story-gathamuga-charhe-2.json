@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-2",
+ "hash": "f0677a53139b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7604,
+ "text": "孩子们在路上拉起绳子，向路人讨要硬币。在家里，家人拿着冒烟的草药走过各个房间，并在门上方钉上护符。",
+ "seconds": 11.895,
+ "charsPerSec": 4.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

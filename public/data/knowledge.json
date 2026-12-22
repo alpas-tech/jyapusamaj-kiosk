@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T04:53:58.807Z",
+  "generated": "2026-12-22T07:13:30.322Z",
   "contentVersion": 192,
   "notice": "All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; photographs shown with depth motion are animated, not original footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.",
   "categories": [
@@ -49666,7 +49666,7 @@
           "audio": "media/narration/en/topic-kumbheshwar-temple.m4a",
           "subtitles": "media/narration/en/topic-kumbheshwar-temple.vtt",
           "timing": "media/narration/en/topic-kumbheshwar-temple.timing.json",
-          "duration": 35.15,
+          "duration": 35.575,
           "label": "synthetic-voice",
           "voice": "guide"
         }
@@ -90021,6 +90021,14 @@
             "kind": "photograph"
           },
           "voice": {
+            "ne": {
+              "audio": "media/narration/ne/story-yomari-punhi-4.m4a",
+              "subtitles": null,
+              "timing": null,
+              "duration": 10.4,
+              "label": "synthetic-voice-draft-translation",
+              "voice": "grandmother"
+            },
             "en": {
               "audio": "media/narration/en/story-yomari-punhi-4.m4a",
               "subtitles": "media/narration/en/story-yomari-punhi-4.vtt",
@@ -90100,6 +90108,14 @@
             "kind": "photograph"
           },
           "voice": {
+            "ne": {
+              "audio": "media/narration/ne/story-gurumapa-legend-1.m4a",
+              "subtitles": null,
+              "timing": null,
+              "duration": 13.6,
+              "label": "synthetic-voice-draft-translation",
+              "voice": "grandfather"
+            },
             "en": {
               "audio": "media/narration/en/story-gurumapa-legend-1.m4a",
               "subtitles": "media/narration/en/story-gurumapa-legend-1.vtt",
@@ -97280,21 +97296,6 @@
       }
     },
     {
-      "date": "c. 1225 CE (NS 345)",
-      "sortYear": 1225,
-      "label": "Gold-ink Prajnaparamita manuscript in Ranjana",
-      "sources": [
-        "src-lang-002"
-      ],
-      "entityId": "ranjana-script",
-      "entityTitle": "Ranjana script",
-      "category": "scripts",
-      "ne": {
-        "label": "रञ्जना लिपिमा सुनको मसीले लेखिएको प्रज्ञापारमिता पाण्डुलिपि",
-        "date": "c. 1225 CE (NS 345)"
-      }
-    },
-    {
       "date": "Nepal Sambat 336 (1215–1216 CE)",
       "sortYear": 1216,
       "label": "Reported start of continuous celebration (Kathmandu Post)",
@@ -97307,6 +97308,21 @@
       "ne": {
         "label": "निरन्तर मनाउन थालिएको भनिएको सुरुवात (काठमाडौँ पोस्ट)",
         "date": "Nepal Sambat 336 (1215–1216 CE)"
+      }
+    },
+    {
+      "date": "c. 1225 CE (NS 345)",
+      "sortYear": 1225,
+      "label": "Gold-ink Prajnaparamita manuscript in Ranjana",
+      "sources": [
+        "src-lang-002"
+      ],
+      "entityId": "ranjana-script",
+      "entityTitle": "Ranjana script",
+      "category": "scripts",
+      "ne": {
+        "label": "रञ्जना लिपिमा सुनको मसीले लेखिएको प्रज्ञापारमिता पाण्डुलिपि",
+        "date": "c. 1225 CE (NS 345)"
       }
     },
     {
@@ -97324,6 +97340,22 @@
       "ne": {
         "label": "फग्पाका लागि सुनको स्तूप बनाउन नेपाली कलाकारलाई तिब्बत लगे (रुबिन म्युजियमले उनको निमन्त्रणा सन् १२६१ मा भएको भनेको छ)",
         "date": "सन् १२६०"
+      }
+    },
+    {
+      "date": "1260–1262 CE",
+      "sortYear": 1261,
+      "label": "Araniko leads Newar craftsmen to Tibet and later to Kublai Khan's court",
+      "sources": [
+        "src-arch-051",
+        "src-gapa-003"
+      ],
+      "entityId": "newar-pagoda-architecture",
+      "entityTitle": "Newar Pagoda Architecture",
+      "category": "architecture",
+      "ne": {
+        "label": "अरनिकोले नेवार कलाकारहरूलाई तिब्बत र पछि कुबलाई खानको दरबारसम्म डोर्याए",
+        "date": "1260–1262 CE"
       }
     },
     {
@@ -97354,22 +97386,6 @@
       "ne": {
         "label": "सबै शिल्पी वर्गको प्रमुख नियुक्त",
         "date": "सन् १२७३"
-      }
-    },
-    {
-      "date": "1260–1262 CE",
-      "sortYear": 1261,
-      "label": "Araniko leads Newar craftsmen to Tibet and later to Kublai Khan's court",
-      "sources": [
-        "src-arch-051",
-        "src-gapa-003"
-      ],
-      "entityId": "newar-pagoda-architecture",
-      "entityTitle": "Newar Pagoda Architecture",
-      "category": "architecture",
-      "ne": {
-        "label": "अरनिकोले नेवार कलाकारहरूलाई तिब्बत र पछि कुबलाई खानको दरबारसम्म डोर्याए",
-        "date": "1260–1262 CE"
       }
     },
     {
@@ -98476,21 +98492,6 @@
       }
     },
     {
-      "date": "1697–1698 CE (Nepal Sambat 818)",
-      "sortYear": 1698,
-      "label": "Inscription at Malati Chowk, Bhaktapur, records offerings to frogs",
-      "sources": [
-        "src-gapc-035"
-      ],
-      "entityId": "rice-planting-rituals",
-      "entityTitle": "Rice-Planting Rituals and the Feeding of Frogs",
-      "category": "agriculture",
-      "ne": {
-        "label": "भक्तपुरको मालती चोकको शिलालेखमा भ्यागुताको पूजाको चढावा उल्लेख छ",
-        "date": "1697–1698 CE (Nepal Sambat 818)"
-      }
-    },
-    {
       "date": "1693 CE",
       "sortYear": 1693,
       "label": "Pillar with statue of King Yoganarendra Malla erected in Patan Durbar Square",
@@ -98503,6 +98504,21 @@
       "ne": {
         "label": "पाटन दरबार क्षेत्रमा राजा योगनरेन्द्र मल्लको मूर्ति राखिएको स्तम्भ स्थापना",
         "date": "सन् १६९३"
+      }
+    },
+    {
+      "date": "1697–1698 CE (Nepal Sambat 818)",
+      "sortYear": 1698,
+      "label": "Inscription at Malati Chowk, Bhaktapur, records offerings to frogs",
+      "sources": [
+        "src-gapc-035"
+      ],
+      "entityId": "rice-planting-rituals",
+      "entityTitle": "Rice-Planting Rituals and the Feeding of Frogs",
+      "category": "agriculture",
+      "ne": {
+        "label": "भक्तपुरको मालती चोकको शिलालेखमा भ्यागुताको पूजाको चढावा उल्लेख छ",
+        "date": "1697–1698 CE (Nepal Sambat 818)"
       }
     },
     {

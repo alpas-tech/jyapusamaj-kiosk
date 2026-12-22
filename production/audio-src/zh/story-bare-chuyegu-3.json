@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-3",
+ "hash": "8058159f34dd",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7232,
+ "text": "男孩穿上僧衣，得到一只钵和一根顶端有小佛塔的锡杖。他在僧院的主神面前行礼。",
+ "seconds": 9.57,
+ "charsPerSec": 3.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

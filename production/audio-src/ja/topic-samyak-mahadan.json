@@ -1,0 +1,20 @@
+{
+ "id": "topic-samyak-mahadan",
+ "hash": "d6183763a8ff",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7269,
+ "text": "サミャク・マハダーン（パタン）。 パタンのナグ・バハルで5年に1度開かれるネワール仏教の托鉢の祭りで、100体をはるかに超えるディパンカラ仏の像が集まり、信者が像の守り手と仏教徒のコミュニティに施しをします。",
+ "seconds": 18.12,
+ "charsPerSec": 5.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

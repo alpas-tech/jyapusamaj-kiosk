@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "64ea36ae17d5",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7183,
+ "text": "Arrivano a turno carne speziata, verdure, fagioli, patate e sottaceti. Il sugo di carne viene versato sul riso, e le patate con germogli di bambù arrivano in una ciotola di foglie.",
+ "seconds": 12.47,
+ "charsPerSec": 14.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

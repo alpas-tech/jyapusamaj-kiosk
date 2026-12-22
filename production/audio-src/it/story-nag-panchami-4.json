@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-4",
+ "hash": "1c1e5b963d67",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7553,
+ "text": "Il quinto giorno della metà luminosa di Shrawan il capofamiglia incolla l'immagine sopra la porta principale e offre latte ed erba agli dèi serpente.",
+ "seconds": 9.525,
+ "charsPerSec": 15.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

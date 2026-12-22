@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-1",
+ "hash": "55dc7556cac0",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7478,
+ "text": "古いカトマンズのイトゥン・バハルに、ケシュ・チャンドラという賭博師が住んでいました。彼はすべてを失い、お皿までなくしたので、姉は彼のご飯を床に出しました。",
+ "seconds": 14.645,
+ "charsPerSec": 5.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

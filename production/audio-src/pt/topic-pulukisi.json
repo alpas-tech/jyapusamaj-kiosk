@@ -1,0 +1,20 @@
+{
+ "id": "topic-pulukisi",
+ "hash": "30a7088f5f7b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7688,
+ "text": "Pulukisi (a dança do elefante de Indra). Pulukisi é o elefante branco do deus Indra, trazido à vida por dois dançarinos durante o Indra Jatra de Katmandu. Interpretado por moradores de Kilagal, ele avança sobre a multidão como se procurasse seu dono capturado.",
+ "seconds": 17.04,
+ "charsPerSec": 15.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-1",
+ "hash": "c3ee464211db",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7335,
+ "text": "En l’an 1260, l’empereur mongol Kubilai Khan demanda à son maître Phagpa de construire une stupa d’or au Tibet. Phagpa demanda au roi du Népal des artistes newar qualifiés, et un adolescent doué nommé Araniko proposa de les conduire.",
+ "seconds": 16.32,
+ "charsPerSec": 14.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

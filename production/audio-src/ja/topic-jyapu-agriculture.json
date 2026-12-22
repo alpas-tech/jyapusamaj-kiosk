@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-agriculture",
+ "hash": "0b91fd7a8e4d",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7791,
+ "text": "ジャプの農業。 ネワールの農耕のコミュニティであるジャプは、カトマンズで売られる野菜の大半を、稲作を軸とした集約的な方法で育ててきました。クと呼ばれる鍬での手掘り、高畝と低畝、混作、丁寧な種の選別と堆肥づくりがあり、土地を休ませることはありませんでした。",
+ "seconds": 24.865,
+ "charsPerSec": 5.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

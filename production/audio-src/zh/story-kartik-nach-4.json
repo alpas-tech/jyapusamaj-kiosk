@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-4",
+ "hash": "3192fd40fe1d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7470,
+ "text": "临近尾声，迎来最著名的一夜。魔王希兰亚卡西普向毗湿奴的力量发起挑战。毗湿奴现身为那罗辛哈，半人半狮，在舞台上追逐恶魔并击败了他，观众看得兴奋不已。",
+ "seconds": 16.865,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

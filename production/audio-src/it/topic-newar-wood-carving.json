@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-wood-carving",
+ "hash": "5fae35221546",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7842,
+ "text": "L'intaglio del legno newar. Gli intagliatori newar hanno riempito la Valle di Kathmandu di mensole di tetto intagliate, torana sulle porte, finestre e pilastri. Il più antico torana di legno noto è datato al radiocarbonio al 900–1030 d.C. Le famiglie Shilpakar («lavoratori del legno») di Bhaktapur e Patan e le botteghe di Bungamati mantengono viva l'arte.",
+ "seconds": 24.935,
+ "charsPerSec": 14.32,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

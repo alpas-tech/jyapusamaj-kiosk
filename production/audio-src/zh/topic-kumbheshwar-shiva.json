@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumbheshwar-shiva",
+ "hash": "2d274e2b63c5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7267,
+ "text": "昆贝什瓦尔湿婆与圣线节。 昆贝什瓦尔是湿婆的一种形象，在帕坦最古老的神庙中受到敬奉。圣线节时，数千人在神庙的水池中沐浴，人们相信池水来自神圣的戈赛昆达湖，同时一座金色林伽被安放在水中，萨满起舞。",
+ "seconds": 22.14,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-dyah-chhen",
+ "hash": "eaf861b170f5",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7269,
+ "text": "デヤ・チェン（神の家）。 デヤ・チェン、つまり神の家は、神格を祀る建物で、普通のネワールの家に見えることもよくあります。多くはタントラの神々と結びつき、奥の祠と儀礼は入門を受けた人にしか開かれません。",
+ "seconds": 19.84,
+ "charsPerSec": 5.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

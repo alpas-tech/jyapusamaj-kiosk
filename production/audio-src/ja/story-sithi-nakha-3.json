@@ -1,0 +1,20 @@
+{
+ "id": "story-sithi-nakha-3",
+ "hash": "c95175067486",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7657,
+ "text": "この日は、シヴァとパールヴァティーの息子クマールの誕生日でもあり、雨の赤ちゃんとして敬われます。家族は彼と、家の祖霊神を拝みます。",
+ "seconds": 14.02,
+ "charsPerSec": 4.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-2",
+ "hash": "dbb76f186691",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7627,
+ "text": "Nel giro di una settimana volontari locali raccolsero dalle macerie i pezzi scolpiti di legno e di pietra e li misero al sicuro nel cortile del Museo di Patan.",
+ "seconds": 11.025,
+ "charsPerSec": 14.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

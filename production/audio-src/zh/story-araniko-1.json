@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-1",
+ "hash": "95406e0cb027",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7915,
+ "text": "1260年，蒙古皇帝忽必烈请他的上师八思巴在西藏建一座金塔。八思巴向尼泊尔国王请求派来技艺高超的纽瓦尔艺术家，一位才华出众的少年阿尼哥自愿带领他们前往。",
+ "seconds": 16.645,
+ "charsPerSec": 4.57,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

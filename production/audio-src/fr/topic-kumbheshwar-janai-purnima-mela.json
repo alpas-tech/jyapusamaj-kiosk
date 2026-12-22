@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumbheshwar-janai-purnima-mela",
+ "hash": "c0d6c4dbc759",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7827,
+ "text": "Janai Purnima à Kumbheshwar, Patan (Gun Punhi). À la pleine lune d’août (Janai Purnima, appelée Gun Punhi pendant Gunla), la foule se rassemble au temple de Kumbheshwar à Patan, où un linga d’or est placé dans le bassin du temple, dont l’eau passe pour venir du lac sacré de Gosainkunda.",
+ "seconds": 17.995,
+ "charsPerSec": 15.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

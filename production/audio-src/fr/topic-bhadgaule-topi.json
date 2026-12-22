@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhadgaule-topi",
+ "hash": "4b31eaca4030",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7660,
+ "text": "Bhadgaule topi (bonnet noir newa). Le bhadgaule topi est un bonnet noir qui tient son nom de Bhadgaon, l’ancien nom de Bhaktapur, où il est fabriqué. Porté par de nombreux hommes népalais, il est surtout associé aux hommes newa, qui le portent avec le costume traditionnel lors des fêtes.",
+ "seconds": 18.24,
+ "charsPerSec": 15.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

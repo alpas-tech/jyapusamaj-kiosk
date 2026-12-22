@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-3",
+ "hash": "0dcff90c05f2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7484,
+ "text": "多くの女性が断食し、寺院の階段で歌います。クリシュナが生まれたとされる真夜中まで起きている人もいます。",
+ "seconds": 11.195,
+ "charsPerSec": 4.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

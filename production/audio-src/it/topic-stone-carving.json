@@ -1,0 +1,20 @@
+{
+ "id": "topic-stone-carving",
+ "hash": "18fa4e474b47",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7105,
+ "text": "L'intaglio della pietra newar. La scultura in pietra nella Valle di Kathmandu risale al periodo Licchavi, la prima grande età dell'arte nepalese. A Patan produsse Buddha licchavi, chaitya, fontane makara, le 72 divinità del Tusha Hiti e il Krishna Mandir interamente in pietra. Gli scultori lavorano ancora nei vicoli e oggi restaurano i monumenti.",
+ "seconds": 24.185,
+ "charsPerSec": 14.39,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

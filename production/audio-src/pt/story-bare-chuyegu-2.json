@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-2",
+ "hash": "fbb99bd0c7ef",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7519,
+ "text": "Um sacerdote corta o topete do menino enquanto entoa cânticos, borrifa-o com água de uma concha e lhe dá um novo nome monástico.",
+ "seconds": 7.8,
+ "charsPerSec": 16.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

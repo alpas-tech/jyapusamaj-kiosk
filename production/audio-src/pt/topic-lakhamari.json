@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhamari",
+ "hash": "1011f05b5f47",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7082,
+ "text": "Lakhamari. O lakhamari é um doce Newar grande e crocante, de massa frita coberta de açúcar, feito em muitos formatos. É mais conhecido como doce de casamento: a família do noivo o envia à família da noiva junto com o convite de casamento.",
+ "seconds": 15.565,
+ "charsPerSec": 15.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

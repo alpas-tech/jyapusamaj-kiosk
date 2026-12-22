@@ -1,0 +1,20 @@
+{
+ "id": "story-bare-chuyegu-2",
+ "hash": "fea9dafa4b51",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7975,
+ "text": "僧が経を唱えながら少年のまげを切り、ほら貝の水を振りかけ、新しい僧の名を授けます。",
+ "seconds": 9.95,
+ "charsPerSec": 4.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

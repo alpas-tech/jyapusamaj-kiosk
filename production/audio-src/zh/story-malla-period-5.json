@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-5",
+ "hash": "43bcac13f5f8",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7175,
+ "text": "1768年和1769年，廓尔喀的普里特维·纳拉扬·沙阿征服了这三座城市，结束了五个多世纪的马拉统治。",
+ "seconds": 9.75,
+ "charsPerSec": 5.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

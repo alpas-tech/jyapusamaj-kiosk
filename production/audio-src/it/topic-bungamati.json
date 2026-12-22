@@ -1,0 +1,20 @@
+{
+ "id": "topic-bungamati",
+ "hash": "468f7c260e84",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7637,
+ "text": "Bungamati. Una città storica newar su uno sperone sopra il fiume Bagmati, a sud di Patan, e seconda dimora della divinità della pioggia Rato Machhindranath. È nota per il tempio di Karya Binayak ed è ampiamente descritta come il centro della scultura in legno della valle.",
+ "seconds": 18.815,
+ "charsPerSec": 14.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

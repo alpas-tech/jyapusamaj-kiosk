@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-3",
+ "hash": "7f6bc14f58b8",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7396,
+ "text": "Araniko gagna la confiance de l’empereur en réparant une statue de bronze abîmée. Avec le temps, il devint directeur de tous les artisans de l’empire, puis reçut plus tard le titre de duc de Liang.",
+ "seconds": 12.87,
+ "charsPerSec": 15.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

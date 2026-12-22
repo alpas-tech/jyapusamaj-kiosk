@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-4",
+ "hash": "8feece9b348c",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7488,
+ "text": "Si uniscono musicisti e danzatori con i bastoni, e la sera i comici prendono in giro i governanti e la società. A Patan la processione è più tranquilla, e il giorno dopo appartiene al Mataya.",
+ "seconds": 12.77,
+ "charsPerSec": 14.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

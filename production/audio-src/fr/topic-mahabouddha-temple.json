@@ -1,0 +1,20 @@
+{
+ "id": "topic-mahabouddha-temple",
+ "hash": "a22099c940e8",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7504,
+ "text": "Temple de Mahabouddha. Haut temple bouddhique de style shikhara, niché dans une cour de Patan, inspiré du temple de Mahabodhi à Bodh Gaya, en Inde. Chacune de ses briques de terre cuite porte l’empreinte d’une image du Bouddha, ce qui lui vaut le nom de « Temple des mille Bouddhas ».",
+ "seconds": 17.89,
+ "charsPerSec": 15.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

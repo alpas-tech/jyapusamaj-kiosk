@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-3",
+ "hash": "806f5d0c9525",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7792,
+ "text": "一则流传的故事说，普拉塔普马拉国王让这样的游行队伍从王宫前经过，好让悲伤的王后看到别人也失去了亲人。历史学家说，这个节日比他的统治更古老。",
+ "seconds": 15.62,
+ "charsPerSec": 4.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

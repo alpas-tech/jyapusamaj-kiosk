@@ -1,0 +1,20 @@
+{
+ "id": "topic-lakhe-dance",
+ "hash": "e336b00be665",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7691,
+ "text": "La danza Lakhe. Il Lakhe è un feroce demone dal volto rosso, con zanne e una criniera di pelo di yak, che danza per le strade per proteggere la città. Il Majipa Lakhe di Kathmandu danza all'Indra Jatra; Patan ha il suo Mi Pwa Lakhe, che sputa fuoco.",
+ "seconds": 17.14,
+ "charsPerSec": 14.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-3",
+ "hash": "a16bc1082596",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7573,
+ "text": "20世紀初め、ネパール・バサの文書は法廷で認められなくなりました。ネワールの作家が自分たちの言葉で本や雑誌を印刷し始めると、支配者は疑いを強めました。",
+ "seconds": 16.52,
+ "charsPerSec": 4.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-rato-machhindranath-jatra",
+ "hash": "6142e1a099d4",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7944,
+ "text": "ラトー・マチェンドラナート・ジャトラ（ブンガ・デヤ・ジャトラ）。 ラリトプルの大きな山車祭りで、雨の神ブンガ・デヤ（ラトー・マチェンドラナート）のそびえ立つ木造の山車がプルチョークで組まれ、約1か月かけてパタンの町を引かれ、ジャワラケルでのボト・ジャトラで幕を閉じます。",
+ "seconds": 20.72,
+ "charsPerSec": 6.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

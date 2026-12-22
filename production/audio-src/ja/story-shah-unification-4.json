@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-4",
+ "hash": "959951ccacdb",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7802,
+ "text": "マッラの王たちはバクタプルに集まりましたが、1769年に陥落しました。マッラの時代は終わり、カトマンズは、新しく統一されたネパールの首都となりました。",
+ "seconds": 16.52,
+ "charsPerSec": 4.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

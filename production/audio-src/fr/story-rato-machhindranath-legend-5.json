@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-5",
+ "hash": "ea3c51244500",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7261,
+ "text": "Les trois hommes ne s’accordaient pas sur l’endroit où le dieu devait demeurer, et l’affaire fut réglée en faveur de Patan. Depuis lors, Patan tire chaque année pour lui un char gigantesque avant la mousson, en priant pour la pluie et une bonne récolte.",
+ "seconds": 14.895,
+ "charsPerSec": 16.99,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

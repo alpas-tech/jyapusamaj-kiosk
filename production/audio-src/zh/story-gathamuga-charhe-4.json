@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-4",
+ "hash": "cc607091c4ce",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7345,
+ "text": "草偶被拖走、焚烧，再扔进河里。自西提纳卡以来沉寂了数周之后，音乐重新响起，节日季就此开始。",
+ "seconds": 11.245,
+ "charsPerSec": 4.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

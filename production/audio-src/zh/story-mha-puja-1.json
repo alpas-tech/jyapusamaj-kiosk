@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-1",
+ "hash": "a638141d112a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7569,
+ "text": "尼泊尔桑巴特新年的第一个傍晚，纽瓦尔家家户户打扫房屋，在地上摆好一排曼荼罗。",
+ "seconds": 7.9,
+ "charsPerSec": 4.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

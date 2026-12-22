@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-3",
+ "hash": "9b6c07ab931a",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7900,
+ "text": "线浸进染液，挤干，再用木槌捶打。这样做三四次，然后把线晾干。",
+ "seconds": 8.495,
+ "charsPerSec": 3.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

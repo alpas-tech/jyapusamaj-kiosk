@@ -1,0 +1,20 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "1b3d3e6ebfac",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7397,
+ "text": "Lapte (piatto di foglie). Il lapte è il piatto di foglie su cui si serve un banchetto newar, ottenuto cucendo insieme foglie dell'albero di sal. Dà il nome al banchetto tradizionale, lapte bhwey, ed è una stoviglia senza plastica e compostabile.",
+ "seconds": 16.565,
+ "charsPerSec": 14.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

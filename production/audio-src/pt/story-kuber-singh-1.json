@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-1",
+ "hash": "0588e62fbdd0",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7960,
+ "text": "Por volta de 1881, nasceu um menino chamado Kuber Singh perto do templo Mahabouddha, em Patan. Sua família fazia imagens sagradas de metal havia gerações.",
+ "seconds": 11.545,
+ "charsPerSec": 13.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

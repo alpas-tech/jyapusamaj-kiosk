@@ -1,0 +1,20 @@
+{
+ "id": "story-gathamuga-charhe-4",
+ "hash": "17297e936c7f",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7372,
+ "text": "O boneco é arrastado, queimado e jogado no rio. Depois de semanas de silêncio desde o Sithi Nakha, a música volta e começa a temporada de festivais.",
+ "seconds": 9.695,
+ "charsPerSec": 15.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

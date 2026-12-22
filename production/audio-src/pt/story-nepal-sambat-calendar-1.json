@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-1",
+ "hash": "bdca58109540",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7874,
+ "text": "No ano de 879, no Vale de Katmandu, começou uma nova forma de contar os anos. Ela passou a se chamar Nepal Sambat, a era do Nepal.",
+ "seconds": 9.845,
+ "charsPerSec": 13.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

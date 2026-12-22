@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-1",
+ "hash": "4eb435b08dfa",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7083,
+ "text": "Il y a longtemps, raconte l’histoire, un couple de Panchal, la ville aujourd’hui appelée Panauti, voulut essayer quelque chose de nouveau avec le riz frais de ses champs.",
+ "seconds": 9.925,
+ "charsPerSec": 17.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

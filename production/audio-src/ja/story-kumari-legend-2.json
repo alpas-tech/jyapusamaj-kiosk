@@ -1,0 +1,20 @@
+{
+ "id": "story-kumari-legend-2",
+ "hash": "c488b9677e60",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7934,
+ "text": "ある夜、王の家の誰かが後をつけ、女神を見ました。秘密が破られたことに怒り、彼女は姿を消しました。",
+ "seconds": 11.295,
+ "charsPerSec": 4.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

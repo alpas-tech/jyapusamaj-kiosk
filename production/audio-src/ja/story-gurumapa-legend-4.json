@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-4",
+ "hash": "446a856e638c",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7623,
+ "text": "グルマパはイトゥン・バハルの屋根裏に住みつき、子どもたちがいなくなり始めました。心配した近所の人々は、解決策を見つけなければなりませんでした。",
+ "seconds": 14.82,
+ "charsPerSec": 4.79,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

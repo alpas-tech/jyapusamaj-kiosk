@@ -1,0 +1,20 @@
+{
+ "id": "story-patan-durbar-square-3",
+ "hash": "25fafb66bcc0",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7435,
+ "text": "王宫围绕名叫乔克的庭院而建。穆尔乔克是仪式的中心，孙达里乔克有一口雕花的王家阶梯水井，克沙夫纳拉扬乔克如今是帕坦博物馆。",
+ "seconds": 14.12,
+ "charsPerSec": 4.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

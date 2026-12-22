@@ -1,0 +1,20 @@
+{
+ "id": "topic-seto-machhindranath-jatra",
+ "hash": "71626d10c7ea",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7749,
+ "text": "Seto Machhindranath Jatra (Jana Baha Dyah Jatra). La fête des chars de trois jours de Katmandou en l’honneur de Jana Baha Dyah (Seto Machhindranath, le Karunamaya blanc), du 8e au 10e jour de la quinzaine claire de Chaula, équivalent de la Bunga Dyah Jatra de Patan.",
+ "seconds": 17.845,
+ "charsPerSec": 14.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

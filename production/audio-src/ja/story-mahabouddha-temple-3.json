@@ -1,0 +1,20 @@
+{
+ "id": "story-mahabouddha-temple-3",
+ "hash": "76789fa6fcb8",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7759,
+ "text": "息子のジヴァラージャは、その祠を、ブッダガヤの大寺院を手本にした高い塔に造り変え、仏陀を表したレンガで覆いました。",
+ "seconds": 11.325,
+ "charsPerSec": 5.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

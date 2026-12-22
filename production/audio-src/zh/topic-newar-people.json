@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-people",
+ "hash": "873cfe63a1d1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7257,
+ "text": "纽瓦尔人（纽瓦人）。 纽瓦尔人是加德满都谷地及其周边的原住民。他们的城镇、神庙、工艺、节日和语言尼泊尔巴萨语，构成了尼泊尔历史遗产的主体，包括拉利特布尔（帕坦）这座城市。",
+ "seconds": 18.265,
+ "charsPerSec": 4.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

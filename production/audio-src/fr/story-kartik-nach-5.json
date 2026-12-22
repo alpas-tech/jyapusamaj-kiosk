@@ -1,0 +1,20 @@
+{
+ "id": "story-kartik-nach-5",
+ "hash": "808fbd32a381",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7460,
+ "text": "Au fil des siècles, la pièce a rétréci puis grandi de nouveau. Même après que le séisme de 2015 a endommagé la place, les danseurs ont joué pendant dix nuits. Aujourd’hui, un comité de sauvegarde et de jeunes artistes de Patan maintiennent la tradition.",
+ "seconds": 17.315,
+ "charsPerSec": 14.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-2",
+ "hash": "2b4c8a5394d2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7903,
+ "text": "悪魔が追い払われた後も、人々はその霊が戻ってくることを恐れました。そのため毎年、チャイトラ月の新月の日に、馬が地面の上を駆け、霊を押さえつけます。",
+ "seconds": 17.12,
+ "charsPerSec": 4.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

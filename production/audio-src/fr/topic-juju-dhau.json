@@ -1,0 +1,20 @@
+{
+ "id": "topic-juju-dhau",
+ "hash": "23c3db09dd2d",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7831,
+ "text": "Juju dhau (Bhaktapur). Le juju dhau, « roi des laits caillés », est un yaourt épais, sucré, proche d’une crème, de Bhaktapur, pris dans des pots d’argile non émaillés. C’est une spécialité de Bhaktapur, et non de Lalitpur, servie lors des festins et des fêtes dans toute la vallée de Katmandou.",
+ "seconds": 18.965,
+ "charsPerSec": 15.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

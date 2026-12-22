@@ -1,0 +1,20 @@
+{
+ "id": "topic-devi-pyakhan",
+ "hash": "372dc3a6cfaf",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7169,
+ "text": "Devi Pyakhan (Devi Naach, Katmandou). Devi Pyakhan est la danse masquée de la déesse de Kilagal, à Katmandou, l’une des danses officielles d’Indra Jatra. Des danseurs en masques de métal se produisent en cinq lieux au passage du char de la Kumari ; dans cette danse, le démon s’échappe au lieu d’être tué.",
+ "seconds": 20.415,
+ "charsPerSec": 14.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

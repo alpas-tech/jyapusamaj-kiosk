@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-pagoda-architecture",
+ "hash": "e8e65593c670",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7312,
+ "text": "ネワールのパゴダ建築。 ネワールのパゴダ寺院は、レンガと木材でできた四角い祠で、上に向かって小さくなる屋根が1層から5層まで重なります。階段状の基壇の上に建ち、広く張り出した軒は、トゥナラと呼ばれる彫刻入りの木製の支え材で支えられています。パタンの広場には、屋根が2層の祠から5層のクンベシュワルまで、数多くあります。",
+ "seconds": 31.785,
+ "charsPerSec": 5.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

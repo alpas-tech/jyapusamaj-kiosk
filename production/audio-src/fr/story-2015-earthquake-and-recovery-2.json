@@ -1,0 +1,20 @@
+{
+ "id": "story-2015-earthquake-and-recovery-2",
+ "hash": "23edcc02e04a",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7706,
+ "text": "En une semaine, des bénévoles locaux ont rassemblé dans les gravats les pièces de bois et de pierre sculptées et les ont mises en sûreté dans la cour du Musée de Patan.",
+ "seconds": 9.95,
+ "charsPerSec": 16.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-ihi-bel-bibaha-3",
+ "hash": "fb8e1290a4dc",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7150,
+ "text": "僧は2日間にわたって儀式を進めます。父親はそれぞれ、娘をひざに乗せて神に捧げ、少女は象徴的に7歩進みます。",
+ "seconds": 14.12,
+ "charsPerSec": 3.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

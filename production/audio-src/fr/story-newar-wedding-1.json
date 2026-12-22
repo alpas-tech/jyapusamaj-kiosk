@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-1",
+ "hash": "cd36d4f0cdb1",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7536,
+ "text": "Un mariage newar traditionnel commence par un entremetteur appelé lami, qui porte la demande entre les deux familles.",
+ "seconds": 7.2,
+ "charsPerSec": 16.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

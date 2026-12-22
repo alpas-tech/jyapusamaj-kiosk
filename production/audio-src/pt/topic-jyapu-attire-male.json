@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-attire-male",
+ "hash": "ea477ec020fa",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7507,
+ "text": "Traje tradicional dos homens Newa: tapālan e suruwā. O traje tradicional dos homens Newa é uma camisa longa chamada tapālan com calças justas chamadas suruwā, muitas vezes com colete ou casaco e um gorro. É usado por homens Jyapu e outros homens Newa em festivais, desfiles e casamentos.",
+ "seconds": 18.84,
+ "charsPerSec": 15.23,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

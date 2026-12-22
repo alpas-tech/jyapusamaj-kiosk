@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-1",
+ "hash": "ef1e51bfa378",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7297,
+ "text": "ラリトプルのネワールの村テチョにある、ナヴァドゥルガ・バワニの寺院には、一柱として礼拝される9柱の力強い女神がいます。",
+ "seconds": 11.85,
+ "charsPerSec": 4.98,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

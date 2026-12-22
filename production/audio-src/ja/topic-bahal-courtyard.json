@@ -1,0 +1,20 @@
+{
+ "id": "topic-bahal-courtyard",
+ "hash": "17dcb37d4a6b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7976,
+ "text": "バハとバヒ：ネワールの僧院の中庭。 ネワール仏教の僧院は、バハやバヒと呼ばれる中庭です。住居と祠の部屋が、チャイティヤのある開かれた四角い広場を囲んでいます。パタン博物館の文書によると、旧パタンには僧院の中庭が185あり、シャキャとヴァジュラチャリヤの在家の家系が維持しています。",
+ "seconds": 28.21,
+ "charsPerSec": 4.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-legend-4",
+ "hash": "c8a9ca83e90c",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7873,
+ "text": "今日、ラケは赤い仮面をつけて通りを踊り歩き、ジャリンチャという小さな男の子が彼をからかって逃げます。人々は食べ物を供え、守り神として彼をたたえます。",
+ "seconds": 15.67,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

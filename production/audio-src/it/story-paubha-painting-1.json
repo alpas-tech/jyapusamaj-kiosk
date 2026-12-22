@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-1",
+ "hash": "6540ea90bcb6",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7685,
+ "text": "Prima che il colore tocchi la tela, il pittore sceglie una divinità e la studia negli antichi testi sanscriti, così che ogni mano, colore e simbolo sia giusto.",
+ "seconds": 10.525,
+ "charsPerSec": 15.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

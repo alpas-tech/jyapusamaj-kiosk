@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-1",
+ "hash": "1412ae80c3e4",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7034,
+ "text": "A Thecho, un villaggio newar di Lalitpur, il tempio di Navadurga Bhawani ospita nove potenti dee venerate come una sola.",
+ "seconds": 8.275,
+ "charsPerSec": 14.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

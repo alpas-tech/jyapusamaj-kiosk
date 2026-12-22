@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "bc61dfe76b8b",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7407,
+ "text": "Terremotos danificaram o lago, e em 1967 houve um plano de construir um mercado sobre ele. Os moradores recusaram, e hoje o lago é de novo um lugar para se reunir à beira da água.",
+ "seconds": 12.97,
+ "charsPerSec": 13.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

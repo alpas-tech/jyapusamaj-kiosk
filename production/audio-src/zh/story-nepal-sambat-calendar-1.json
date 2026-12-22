@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-1",
+ "hash": "f34e4d87f8c6",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7014,
+ "text": "879年，在加德满都谷地，一种新的纪年方式开始了。它后来被称为尼泊尔桑巴特，即尼泊尔的纪元。",
+ "seconds": 10.77,
+ "charsPerSec": 4.27,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

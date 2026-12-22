@@ -1,0 +1,20 @@
+{
+ "id": "story-lalitpur-name-legend-1",
+ "hash": "c7049b23b378",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7961,
+ "text": "Il y a longtemps, un paysan de Katmandou atteint de la lèpre amena sa vache brouter là où l’herbe était meilleure, près de l’actuel Kumbheshwar à Patan.",
+ "seconds": 8.975,
+ "charsPerSec": 16.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

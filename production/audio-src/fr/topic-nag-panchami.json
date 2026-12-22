@@ -1,0 +1,20 @@
+{
+ "id": "topic-nag-panchami",
+ "hash": "37f3c0257248",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7349,
+ "text": "Nag Panchami dans la vallée de Katmandou. Nag Panchami, le cinquième jour de la quinzaine claire de Shrawan, honore les divinités serpents (nagas) liées à l’eau et à la pluie. Dans la vallée de Katmandou, les foyers collent au-dessus de leur porte une image de serpent imprimée et coloriée à la main, une coutume que les sources disent propre à la vallée.",
+ "seconds": 21.39,
+ "charsPerSec": 16.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

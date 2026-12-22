@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-scripts-revival",
+ "hash": "bc2fa0997b62",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7795,
+ "text": "Far rinascere il Ranjana e il Nepal Lipi. Dopo decenni di declino, le scritture newar Ranjana e Prachalit (Nepal Lipi) stanno tornando attraverso laboratori, lezioni scolastiche, caratteri digitali, app e cartelli municipali a Kathmandu, Lalitpur e Bhaktapur.",
+ "seconds": 17.02,
+ "charsPerSec": 15.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

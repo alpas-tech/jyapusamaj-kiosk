@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-4",
+ "hash": "b324c8df9442",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7452,
+ "text": "一周后，在洒红月圆节，人们互相抹彩。当晚奇尔被放倒焚烧，象征善战胜残暴。",
+ "seconds": 9.645,
+ "charsPerSec": 3.73,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

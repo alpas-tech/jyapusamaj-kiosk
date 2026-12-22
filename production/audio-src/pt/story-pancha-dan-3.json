@@ -1,0 +1,20 @@
+{
+ "id": "story-pancha-dan-3",
+ "hash": "b6df33d672b8",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7382,
+ "text": "Imagens de Dipankara e pinturas paubha são expostas nos pátios. Em Patan, a procissão termina com as figuras de Dipankara em Nag Bahal.",
+ "seconds": 8.695,
+ "charsPerSec": 15.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

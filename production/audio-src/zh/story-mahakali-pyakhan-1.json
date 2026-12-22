@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-1",
+ "hash": "69355d8026d3",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunxi"
+ },
+ "seed": 7398,
+ "text": "传说一位马拉国王梦见女神请他向民众展示她与恶魔的战斗，好让和平重回大地。",
+ "seconds": 7.9,
+ "charsPerSec": 4.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

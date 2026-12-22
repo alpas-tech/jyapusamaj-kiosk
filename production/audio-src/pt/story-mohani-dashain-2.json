@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-2",
+ "hash": "93eeb51aadcc",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7721,
+ "text": "No oitavo dia, o Kuchhi Bhoy, a família se senta em uma longa fila, do mais velho ao mais novo, para um grande banquete de arroz batido e muitos pratos.",
+ "seconds": 9.025,
+ "charsPerSec": 16.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-bunga-dyah-3",
+ "hash": "91477313e191",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7853,
+ "text": "彼には二つの寺院があり、一つはブンガマティの村に、もう一つはパタンのタ・バハにあり、毎年それぞれで一定の期間を過ごします。",
+ "seconds": 13.325,
+ "charsPerSec": 4.58,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

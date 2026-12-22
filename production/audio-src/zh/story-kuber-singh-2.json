@@ -1,0 +1,20 @@
+{
+ "id": "story-kuber-singh-2",
+ "hash": "bb03dedda70d",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7538,
+ "text": "在父亲的作坊里，他学会了锤揲工艺：从正反两面锤打铜片和银片，直到神像和佛像从金属中凸现出来。",
+ "seconds": 10.25,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

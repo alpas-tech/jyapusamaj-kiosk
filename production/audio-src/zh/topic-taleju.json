@@ -1,0 +1,20 @@
+{
+ "id": "topic-taleju",
+ "hash": "3e9e55479b07",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7859,
+ "text": "塔莱珠巴瓦尼。 塔莱珠是马拉国王的王室女神，她的神庙矗立在加德满都、帕坦和巴德岗的王宫之上。对她的敬拜受到严格保守。加德满都的神庙一年中大部分时间关闭，只在德赛节的第九天向公众开放。活女神库玛丽被视为她的人间化身。",
+ "seconds": 26.73,
+ "charsPerSec": 4.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

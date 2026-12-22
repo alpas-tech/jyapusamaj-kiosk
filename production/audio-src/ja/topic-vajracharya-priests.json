@@ -1,0 +1,20 @@
+{
+ "id": "topic-vajracharya-priests",
+ "hash": "ceba7a3a63dd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7936,
+ "text": "ヴァジュラチャリヤの僧（グバジュ）。 ヴァジュラチャリヤは、ネワールの人々の世襲で妻帯する仏教の僧です。家付きの僧（グバジュ）として、人生の節目の儀式、家や店の儀礼、寺院での礼拝を、仏教徒の家と多くのジャプの家のために執り行います。",
+ "seconds": 22.34,
+ "charsPerSec": 5.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

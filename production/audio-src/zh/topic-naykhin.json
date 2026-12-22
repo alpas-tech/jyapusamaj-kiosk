@@ -1,0 +1,20 @@
+{
+ "id": "topic-naykhin",
+ "hash": "eb4bb3127e8e",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7925,
+ "text": "奈钦鼓。 奈钦是一种双面圆筒鼓，与卡德吉（奈亚）社区相关联。演奏时一手持棍敲鼓身，一手用掌拍鼓面，伴奏节日、神灵礼拜和送葬队伍。",
+ "seconds": 15.815,
+ "charsPerSec": 4.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

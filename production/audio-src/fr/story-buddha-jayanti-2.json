@@ -1,0 +1,20 @@
+{
+ "id": "story-buddha-jayanti-2",
+ "hash": "a58250e62fea",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7443,
+ "text": "La tradition veut que son éveil et sa mort soient tombés eux aussi ce même jour de pleine lune.",
+ "seconds": 6.075,
+ "charsPerSec": 15.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

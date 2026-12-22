@@ -1,0 +1,20 @@
+{
+ "id": "story-nag-panchami-3",
+ "hash": "8bd4facbb8f5",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7090,
+ "text": "奇特拉卡尔画师用木刻版印出蛇的轮廓，再用手上色，为节日做好准备。",
+ "seconds": 7.2,
+ "charsPerSec": 4.44,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

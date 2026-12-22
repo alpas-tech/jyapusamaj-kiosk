@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-legend-2",
+ "hash": "d45b09041125",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7302,
+ "text": "I saggi scoprirono la causa. Il grande yogi Gorakhnath meditava seduto sui serpenti il cui compito era portare la pioggia. Finché lui restava seduto, non poteva cadere pioggia.",
+ "seconds": 13.815,
+ "charsPerSec": 12.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

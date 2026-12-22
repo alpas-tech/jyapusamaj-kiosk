@@ -1,0 +1,20 @@
+{
+ "id": "story-pahan-charhe-4",
+ "hash": "9b2f8c4caa6b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7112,
+ "text": "Le troisième jour, trois déesses sœurs se rencontrent sur l’ancienne place du marché d’Asan, tandis que les gens lancent des pains de riz depuis les toits.",
+ "seconds": 8.45,
+ "charsPerSec": 18.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

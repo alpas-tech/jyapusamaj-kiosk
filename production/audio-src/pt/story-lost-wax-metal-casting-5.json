@@ -1,0 +1,20 @@
+{
+ "id": "story-lost-wax-metal-casting-5",
+ "hash": "0e4a0042eb2e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7039,
+ "text": "Os acabadores cinzelam os detalhes finos, um ourives pode dourá-la e, por fim, um sacerdote a consagra para que a divindade possa habitar nela.",
+ "seconds": 8.85,
+ "charsPerSec": 16.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

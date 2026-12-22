@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "627f59261360",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7039,
+ "text": "香辛料をきかせた肉、野菜、豆、ジャガイモ、漬物が順に届きます。肉のグレービーがご飯にかけられ、ジャガイモとタケノコは葉の器で出ます。",
+ "seconds": 15.57,
+ "charsPerSec": 4.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

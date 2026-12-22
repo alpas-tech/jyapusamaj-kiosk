@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-1",
+ "hash": "3a64350705c7",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7883,
+ "text": "Nel 1637 il re Siddhi Narasimha Malla completò a Patan un tempio dedicato a Krishna, costruito in pietra scolpita invece che in mattoni e legno.",
+ "seconds": 10.8,
+ "charsPerSec": 13.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

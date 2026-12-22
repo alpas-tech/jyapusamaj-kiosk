@@ -1,0 +1,20 @@
+{
+ "id": "story-kirtipur-1",
+ "hash": "ab6b6a259eea",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7569,
+ "text": "Kirtipur se dressait sur une crête au bord de la vallée et appartenait au royaume de Lalitpur. Dans les années 1750, le roi gorkhali Prithvi Narayan Shah partit à la conquête de la vallée, et Kirtipur lui barra la route.",
+ "seconds": 15.22,
+ "charsPerSec": 14.45,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

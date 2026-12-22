@@ -1,0 +1,20 @@
+{
+ "id": "topic-nasa-dyah",
+ "hash": "8915ddc2cfaf",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7909,
+ "text": "ナサ・デヤ（音楽と舞踊の神）。 ナサ・デヤは、ネワールの音楽、舞踊、舞台芸術の神です。ネワールのほぼすべての地区に祠があり、たいていは像ではなく、壁にある1つ、3つ、または5つの三角形の開口部で、音楽家は習う前や演奏する前に礼拝します。",
+ "seconds": 24.49,
+ "charsPerSec": 4.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

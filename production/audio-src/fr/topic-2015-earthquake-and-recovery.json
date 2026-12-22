@@ -1,0 +1,20 @@
+{
+ "id": "topic-2015-earthquake-and-recovery",
+ "hash": "23098563ec9c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7444,
+ "text": "Le séisme de 2015 et le relèvement du patrimoine de Patan. Le séisme du 25 avril 2015 a détruit ou endommagé de nombreux monuments de l’époque malla sur la place Durbar de Patan, dont les temples de Char Narayan et de Harishankar. Des bénévoles locaux, des artisans, le Département d’archéologie et le Kathmandu Valley Preservation Trust ont passé la décennie suivante à les reconstruire, en grande partie avec les matériaux d’origine.",
+ "seconds": 29.74,
+ "charsPerSec": 14.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

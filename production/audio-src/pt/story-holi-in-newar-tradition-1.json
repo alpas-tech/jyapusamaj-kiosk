@@ -1,0 +1,20 @@
+{
+ "id": "story-holi-in-newar-tradition-1",
+ "hash": "6389894e34a4",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7194,
+ "text": "Os Manandhar Dhaalasikwo de Ason, em Katmandu, têm o dever de fazer o Chir, o mastro que abre o Holi. Dizem que esse dever vem do tempo dos reis Malla.",
+ "seconds": 9.345,
+ "charsPerSec": 16.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

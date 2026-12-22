@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-1",
+ "hash": "caf28c17977e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7215,
+ "text": "No início do século vinte, alguns jovens Newar quiseram viver como monges budistas celibatários. Viajaram à Índia e a Mianmar para serem ordenados na tradição Theravada.",
+ "seconds": 10.92,
+ "charsPerSec": 15.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

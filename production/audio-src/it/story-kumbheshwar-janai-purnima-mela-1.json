@@ -1,0 +1,20 @@
+{
+ "id": "story-kumbheshwar-janai-purnima-mela-1",
+ "hash": "73ca886e15d5",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7666,
+ "text": "Verso il 1392 il re Jayasthiti Malla costruì il tempio di Kumbheshwar a Patan, oggi uno dei due soli templi isolati a cinque piani della valle.",
+ "seconds": 10.375,
+ "charsPerSec": 13.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

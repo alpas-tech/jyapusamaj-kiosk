@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-1",
+ "hash": "20711df431a8",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7693,
+ "text": "Dans une vieille ruelle d’une ville newar, vous pouvez trouver de petits trous triangulaires dans un mur. C’est un sanctuaire de Nasa Dyah, dieu de la musique et de la danse.",
+ "seconds": 10.37,
+ "charsPerSec": 16.78,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-pulukisi",
+ "hash": "5d77ba838a34",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7597,
+ "text": "プルキシ（インドラの象の踊り）。 プルキシは、神インドラの白い象で、カトマンズのインドラ・ジャトラで二人の踊り手によって命を吹き込まれます。キラガルの住民が演じ、捕らえられた主人を探すかのように群衆の中へ突進します。",
+ "seconds": 20.19,
+ "charsPerSec": 5.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

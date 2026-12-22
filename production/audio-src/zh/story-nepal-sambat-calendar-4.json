@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-calendar-4",
+ "hash": "252acfcdc091",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7641,
+ "text": "在斯万提期间，月亮渐盈的第一天，纽瓦尔人用姆哈普迦庆祝新年，这是对自己身体与灵魂的礼拜，祈求长寿。",
+ "seconds": 10.025,
+ "charsPerSec": 4.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

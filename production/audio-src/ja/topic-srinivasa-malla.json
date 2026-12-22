@@ -1,0 +1,20 @@
+{
+ "id": "topic-srinivasa-malla",
+ "hash": "7d308c6abe22",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7933,
+ "text": "シュリニヴァサ・マッラ。 パタンの王で、シッディ・ナラシンハ・マッラの息子です。1641年から父と統治を分かち合い、1661年に即位し、1680年代に息子ヨガナレンドラに譲位しました。カトマンズやバクタプルと同盟や戦争を重ね、パタンのカルティクの舞踊劇に手を加えました。",
+ "seconds": 27.785,
+ "charsPerSec": 4.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

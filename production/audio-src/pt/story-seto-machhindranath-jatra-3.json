@@ -1,0 +1,20 @@
+{
+ "id": "story-seto-machhindranath-jatra-3",
+ "hash": "9dda516180a3",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7297,
+ "text": "Durante três dias, multidões puxam o carro por Asan e pela Praça Durbar, seguindo até Lagan, oferecendo lamparinas e flores de manjerona.",
+ "seconds": 8.3,
+ "charsPerSec": 16.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "topic-rana-period",
+ "hash": "dd3fd1377298",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7767,
+ "text": "La période rana et les Newar (1846–1951). De 1846 à 1951, la famille rana a gouverné le Népal comme premiers ministres héréditaires. Pour les Newar de la vallée de Katmandou, ce fut une époque contrastée : un code juridique rigide des castes, l’interdiction d’écrire en nepal bhasa et la prison pour les écrivains, mais aussi des postes dans l’administration, le commerce avec le Tibet et la construction de palais de style européen.",
+ "seconds": 30.69,
+ "charsPerSec": 14.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

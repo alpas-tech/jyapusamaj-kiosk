@@ -1,0 +1,20 @@
+{
+ "id": "story-yenya-indra-jatra-2",
+ "hash": "971f6cb27a38",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7487,
+ "text": "Sa mère le chercha dans toute la ville. Quand les gens apprirent qui il était, ils le libérèrent, et elle leur promit de la rosée pour aider leurs cultures d’hiver à pousser.",
+ "seconds": 10.095,
+ "charsPerSec": 17.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

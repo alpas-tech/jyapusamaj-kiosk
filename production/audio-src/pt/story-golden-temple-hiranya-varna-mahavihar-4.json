@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "629e09812366",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7980,
+ "text": "Hoje, um menino com menos de doze anos serve como sacerdote principal por um mês. Duas vezes por dia ele percorre a área tocando um sino, e no resto do tempo fica em silêncio.",
+ "seconds": 11.57,
+ "charsPerSec": 15.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

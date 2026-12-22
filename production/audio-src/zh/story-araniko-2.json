@@ -1,0 +1,20 @@
+{
+ "id": "story-araniko-2",
+ "hash": "c979256a2714",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7919,
+ "text": "在西藏，阿尼哥主持修建这座佛塔。八思巴深为赞赏，收阿尼哥为弟子，并送他前往中国的皇帝宫廷。",
+ "seconds": 11.345,
+ "charsPerSec": 3.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

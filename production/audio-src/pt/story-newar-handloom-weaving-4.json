@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-handloom-weaving-4",
+ "hash": "a6934a464e37",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7229,
+ "text": "Nas horas livres, homens e mulheres Jyapu sentavam-se em teares manuais e teciam o sári preto de barra vermelha.",
+ "seconds": 7.225,
+ "charsPerSec": 15.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

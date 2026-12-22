@@ -1,0 +1,20 @@
+{
+ "id": "topic-swasthani-shree-panchami-sila-chahre",
+ "hash": "e682ebd319e7",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7827,
+ "text": "スワスタニ、シュリー・パンチャミ、シラ・チャレ（シラの祭り）。 ネパール暦の4番目の月であるシラには、3つの行事があります。1か月にわたるスワスタニの朗読、春を迎えるサラスヴァティーとマンジュシュリーの日であるシュリー・パンチャミ、そしてマハ・シヴァラートリのネワールでの呼び名であるシラ・チャレです。",
+ "seconds": 24.29,
+ "charsPerSec": 6.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

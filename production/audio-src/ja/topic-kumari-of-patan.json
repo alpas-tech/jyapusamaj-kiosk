@@ -1,0 +1,20 @@
+{
+ "id": "topic-kumari-of-patan",
+ "hash": "80e02d9e7625",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7809,
+ "text": "パタンのクマリ。 パタンのクマリは、ハカ・バハルの仏教徒ヴァジュラチャリヤの家系から選ばれる少女で、初潮を迎えるまで生き神として礼拝されます。ヒンドゥー教徒は女神タレジュと見なし、仏教徒はヴァジュラデーヴィーと見なします。",
+ "seconds": 20.015,
+ "charsPerSec": 5.55,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

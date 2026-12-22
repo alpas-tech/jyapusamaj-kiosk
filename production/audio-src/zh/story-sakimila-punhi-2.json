@@ -1,0 +1,20 @@
+{
+ "id": "story-sakimila-punhi-2",
+ "hash": "f8c68375888c",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7220,
+ "text": "“萨基”的意思是芋头。人们把芋头、红薯和红糖煮熟，先供奉给家神，再吃下去，为即将到来的冬天积蓄力量。",
+ "seconds": 11.845,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-mohani-dashain-4",
+ "hash": "d4cd909f1f41",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7404,
+ "text": "10日目のチャランには、年長者が若者に大麦の芽とティカを授けます。いくつかの町では、剣の行列が通りを巡ります。",
+ "seconds": 13.395,
+ "charsPerSec": 4.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

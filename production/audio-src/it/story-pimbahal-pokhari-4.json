@@ -1,0 +1,20 @@
+{
+ "id": "story-pimbahal-pokhari-4",
+ "hash": "63c24fce6ed9",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7668,
+ "text": "I terremoti danneggiarono lo stagno e nel 1967 si pensò di costruirvi sopra un mercato. Gli abitanti rifiutarono e oggi lo stagno è di nuovo un luogo in cui ritrovarsi accanto all'acqua.",
+ "seconds": 15.62,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

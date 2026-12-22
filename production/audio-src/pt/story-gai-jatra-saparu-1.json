@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-1",
+ "hash": "7328b522dc30",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7372,
+ "text": "Quando alguém de uma família Newar morre, a família se prepara para o Sa Paru, realizado no dia seguinte à lua cheia de Gunla.",
+ "seconds": 7.025,
+ "charsPerSec": 17.94,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

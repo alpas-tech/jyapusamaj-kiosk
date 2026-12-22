@@ -1,0 +1,20 @@
+{
+ "id": "topic-lost-wax-metal-casting",
+ "hash": "33cdb702b1cd",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7725,
+ "text": "ロストワックス鋳造。 パタンはネワールのロストワックス鋳造の伝統的で現代でも中心となる地です。蝋の原型を粘土で覆い、蝋を溶かし出して、空洞になった型に溶けた金属を流し込みます。ウク・バハルとナグ・バハル周辺のシャキャの家々では今も、自宅の工房でこの方法により聖像を作っています。",
+ "seconds": 27.685,
+ "charsPerSec": 5.02,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

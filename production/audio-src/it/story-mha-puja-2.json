@@ -1,0 +1,20 @@
+{
+ "id": "story-mha-puja-2",
+ "hash": "566fe8c6de17",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7388,
+ "text": "Ogni mandala è un loto a otto petali disegnato con polvere bianca, con un cerchio d'olio al centro e anelli di riso e lenticchie. Due mandala in più sono disegnati per i messaggeri della morte.",
+ "seconds": 12.795,
+ "charsPerSec": 15.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

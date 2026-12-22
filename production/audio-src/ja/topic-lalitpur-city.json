@@ -1,0 +1,20 @@
+{
+ "id": "topic-lalitpur-city",
+ "hash": "f8decd4a2223",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_alpha"
+ },
+ "seed": 7383,
+ "text": "ラリトプル（パタン、ヤラ）。 ラリトプルは、パタンとも、ネパール・バサではヤラとも呼ばれ、カトマンズ盆地の3つの歴史ある王都の一つで、バグマティ川を挟んでカトマンズのすぐ南に位置します。仏教の僧院、ダルバール広場、金属、石、木の工芸で名高い町です。",
+ "seconds": 23.14,
+ "charsPerSec": 5.36,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

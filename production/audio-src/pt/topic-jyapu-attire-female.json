@@ -1,0 +1,20 @@
+{
+ "id": "topic-jyapu-attire-female",
+ "hash": "d27dde9996ea",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7666,
+ "text": "Traje tradicional das mulheres Jyapu e Newa. O traje tradicional completo das mulheres Jyapu e de outras mulheres Newa combina, em camadas, um haku patasi preto e vermelho, um pano branco na cintura, uma blusa amarrada com laços, um xale na diagonal, um fio vermelho nos cabelos, chinelos vermelhos e joias de prata e coral.",
+ "seconds": 19.82,
+ "charsPerSec": 16.35,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

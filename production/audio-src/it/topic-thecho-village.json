@@ -1,0 +1,20 @@
+{
+ "id": "topic-thecho-village",
+ "hash": "0bc433ef453f",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7016,
+ "text": "Thecho. Thecho è una città agricola newar a circa 6 km a sud di Patan, nel comune di Godawari, a Lalitpur. Descritto dall'antropologo Gérard Toffin come un villaggio jyapu/malakar, è noto per i templi delle dee Balkumari e Brahmayani, per le danze mascherate Navadurga e per una processione satirica del Mataya.",
+ "seconds": 21.815,
+ "charsPerSec": 14.26,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

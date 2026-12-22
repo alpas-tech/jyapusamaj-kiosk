@@ -1,0 +1,20 @@
+{
+ "id": "topic-lapte-leaf-plate",
+ "hash": "8d3bb3786d14",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7950,
+ "text": "拉普特（树叶盘）。 拉普特是盛放纽瓦尔宴席食物的树叶盘，用娑罗树叶缝缀而成。传统宴席因它得名拉普特巴耶，它还是不含塑料、可堆肥的餐具。",
+ "seconds": 16.04,
+ "charsPerSec": 4.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

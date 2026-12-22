@@ -1,0 +1,20 @@
+{
+ "id": "story-janku-ceremony-4",
+ "hash": "20b9f262452b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7326,
+ "text": "孙辈们拉着或抬着神车穿过城镇，伴着音乐，还有一位清扫的人在前面清路，就像为神举行的节日一样。",
+ "seconds": 9.7,
+ "charsPerSec": 4.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

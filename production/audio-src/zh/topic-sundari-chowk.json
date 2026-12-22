@@ -1,0 +1,20 @@
+{
+ "id": "topic-sundari-chowk",
+ "hash": "b8d783416401",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7613,
+ "text": "孙达里乔克与图沙希提。 帕坦王宫的一座王家庭院，建于悉地纳罗辛哈马拉国王时期，围绕着一口名叫图沙希提的下沉式阶梯水井。井壁镶嵌着72尊雕刻的石质神像，顶上是一座微型石庙，据说是克里希纳神庙的原型。",
+ "seconds": 22.615,
+ "charsPerSec": 4.33,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

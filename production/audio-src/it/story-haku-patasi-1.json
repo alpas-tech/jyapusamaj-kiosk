@@ -1,0 +1,20 @@
+{
+ "id": "story-haku-patasi-1",
+ "hash": "f8367181c028",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7191,
+ "text": "Nei villaggi agricoli di Lalitpur le famiglie compravano filato di cotone bianco già tinto di blu. Era il primo passo verso un sari nero.",
+ "seconds": 9.62,
+ "charsPerSec": 14.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

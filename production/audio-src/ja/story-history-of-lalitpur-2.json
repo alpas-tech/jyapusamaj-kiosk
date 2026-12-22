@@ -1,0 +1,20 @@
+{
+ "id": "story-history-of-lalitpur-2",
+ "hash": "cfc541bf7bfc",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7496,
+ "text": "1482年にヤクシャ・マッラ王が亡くなった後、カトマンズ盆地は分割されました。パタンは独立した王国となり、カトマンズやバクタプルと競い合いました。",
+ "seconds": 16.145,
+ "charsPerSec": 4.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

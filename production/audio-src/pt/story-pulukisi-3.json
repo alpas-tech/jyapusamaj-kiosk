@@ -1,0 +1,20 @@
+{
+ "id": "story-pulukisi-3",
+ "hash": "e30db57fb490",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7717,
+ "text": "Durante o Indra Jatra, dois dançarinos do bairro de Kilagal se tornam o elefante e avançam sobre a multidão, às vezes derrubando pessoas.",
+ "seconds": 8.625,
+ "charsPerSec": 15.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

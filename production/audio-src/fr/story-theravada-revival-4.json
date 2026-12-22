@@ -1,0 +1,20 @@
+{
+ "id": "story-theravada-revival-4",
+ "hash": "6cbabaee81ed",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7443,
+ "text": "Après qu’une mission de bonne volonté venue du Sri Lanka eut plaidé pour eux, les moines revinrent en 1946. Quand le règne des Rana prit fin en 1951, ils purent enseigner librement, et des monastères se développèrent à Katmandou et à Patan.",
+ "seconds": 17.02,
+ "charsPerSec": 14.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

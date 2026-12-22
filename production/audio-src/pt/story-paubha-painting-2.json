@@ -1,0 +1,20 @@
+{
+ "id": "story-paubha-painting-2",
+ "hash": "e333015f0aec",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "artisan",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7677,
+ "text": "O tecido é coberto com cola de búfalo e argila branca e depois esfregado com uma pedra até a superfície ficar pronta para a tinta.",
+ "seconds": 8.525,
+ "charsPerSec": 15.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

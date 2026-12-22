@@ -1,0 +1,20 @@
+{
+ "id": "story-siddhi-narasimha-malla-4",
+ "hash": "4452422cd5b2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7449,
+ "text": "1657年、彼は権力を息子のシュリニヴァサに譲り、ガンジス川のほとりで宗教的な暮らしを送るために去りました。1661年にヴァーラーナシーで亡くなりました。",
+ "seconds": 17.97,
+ "charsPerSec": 4.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

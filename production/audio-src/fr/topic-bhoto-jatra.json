@@ -1,0 +1,20 @@
+{
+ "id": "topic-bhoto-jatra",
+ "hash": "9aea17283f8c",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7625,
+ "text": "Bhoto Jatra. La cérémonie de clôture de la Rato Machhindranath Jatra, qui a lieu à Jawalakhel, à Lalitpur : un gilet noir incrusté de joyaux est brandi depuis le char devant le chef de l’État et le public.",
+ "seconds": 14.745,
+ "charsPerSec": 13.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

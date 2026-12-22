@@ -1,0 +1,20 @@
+{
+ "id": "topic-keshav-narayan-chowk-patan-museum",
+ "hash": "c82c9943d29b",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7817,
+ "text": "克沙夫纳拉扬乔克与帕坦博物馆。 帕坦王宫最北端的庭院，在1734年形成现在的样貌，因中央的毗湿奴神庙而得名。经奥地利与尼泊尔合作修复后，它成为1997年开放的帕坦博物馆，以铸铜像和镀金铜锤揲工艺闻名。",
+ "seconds": 22.265,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

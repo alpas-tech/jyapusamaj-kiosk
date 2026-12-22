@@ -1,0 +1,20 @@
+{
+ "id": "topic-dapha-bhajan",
+ "hash": "ff171b7c4336",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7564,
+ "text": "达帕赞歌。 达帕是纽瓦尔人的古典虔诚歌唱，以拉格和塔拉为基础，由歌班（卡拉）配合鼓、铙钹和笛子演唱。它被认为是尼泊尔现存最古老的虔诚音乐，始于马拉宫廷，如今主要由农人演唱。",
+ "seconds": 19.565,
+ "charsPerSec": 4.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-shah-unification-2",
+ "hash": "decd1f17149c",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7359,
+ "text": "1768年9月26日夜里，他的军队进入加德满都。国王贾亚·普拉卡什·马拉被贵族出卖，逃往帕坦。",
+ "seconds": 11.32,
+ "charsPerSec": 4.15,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

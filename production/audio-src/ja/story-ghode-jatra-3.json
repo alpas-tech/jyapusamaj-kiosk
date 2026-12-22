@@ -1,0 +1,20 @@
+{
+ "id": "story-ghode-jatra-3",
+ "hash": "0d382004d6a7",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7200,
+ "text": "今日では、ネパール軍がトゥンディケルで国家元首の前で馬術を披露し、ネワールの家族は家で宴を開きます。ラリトプルでは、バル・クマリで1頭の馬が走ります。",
+ "seconds": 16.695,
+ "charsPerSec": 4.49,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

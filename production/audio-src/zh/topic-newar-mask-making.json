@@ -1,0 +1,20 @@
+{
+ "id": "topic-newar-mask-making",
+ "hash": "3cccc5ac25f1",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7637,
+ "text": "纽瓦尔面具制作。 纽瓦尔面具让神灵、恶魔和动物在加德满都谷地的面具舞中活起来。面具通常由奇特拉卡尔画师用黏土、纸张和黄麻制成并彩绘；在帕坦，则常用金属制作。面具要经过开光，每年重新上色，并被视为神灵本身。",
+ "seconds": 24.26,
+ "charsPerSec": 4.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

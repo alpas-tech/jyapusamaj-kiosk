@@ -1,0 +1,20 @@
+{
+ "id": "story-rice-cultivation-1",
+ "hash": "c4348af6749b",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "farmer",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7030,
+ "text": "À la fin du printemps, juste avant la mousson, les voisins newar se réunissent autour des puits, des bassins et des fontaines de pierre pour Sithi Nakha. Ils les nettoient pour que l’eau reste pure à l’arrivée de la mousson.",
+ "seconds": 12.945,
+ "charsPerSec": 17.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

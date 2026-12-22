@@ -1,0 +1,20 @@
+{
+ "id": "story-newar-wedding-3",
+ "hash": "7f9cfe770d0e",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7417,
+ "text": "No dia do casamento, a noiva dá nozes-de-bétele a seus parentes. Seu tio materno ou seu irmão a leva até o carro e dá três voltas em torno dele.",
+ "seconds": 9.57,
+ "charsPerSec": 15.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

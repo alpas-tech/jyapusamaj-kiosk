@@ -1,0 +1,20 @@
+{
+ "id": "topic-nepal-sambat-calendar",
+ "hash": "3157815dea45",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoxiao"
+ },
+ "seed": 7783,
+ "text": "尼泊尔桑巴特历。 尼泊尔桑巴特是纽瓦尔人的太阴历，从公元879年起算。它是马拉王国的官方历法，自2023年起，尼泊尔政府文件在维克拉姆历之外也标注这种历法。它的新年在斯万提（提哈尔节）期间，与姆哈普迦同时。",
+ "seconds": 23.96,
+ "charsPerSec": 4.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

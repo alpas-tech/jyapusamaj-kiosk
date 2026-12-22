@@ -1,0 +1,20 @@
+{
+ "id": "story-gai-jatra-saparu-2",
+ "hash": "7d8f120cb146",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7468,
+ "text": "一个孩子扮成牛，或者家人扎一头高高的竹牛。人们相信亡者会抓着牛尾巴渡过冥界的河。",
+ "seconds": 10.22,
+ "charsPerSec": 3.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

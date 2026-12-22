@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-4",
+ "hash": "e8eb54d44a5e",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7258,
+ "text": "母方のおじが彼を呼び戻し、お金を差し出します。少年は家にとどまって務めを果たすことに同意し、家族は宴を開いて祝います。",
+ "seconds": 14.395,
+ "charsPerSec": 4.1,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

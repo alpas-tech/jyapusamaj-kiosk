@@ -1,0 +1,20 @@
+{
+ "id": "story-guthi-bill-2019-1",
+ "hash": "9d37e77f5beb",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7796,
+ "text": "2019年4月29日、ネパールの国民議会に法案が提出されました。それは、寺院や祭りを運営する信託組織であるグティの、公のものも私のものも引き継げる新しい委員会を設けるという内容でした。",
+ "seconds": 21.87,
+ "charsPerSec": 4.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

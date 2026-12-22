@@ -1,0 +1,20 @@
+{
+ "id": "story-mataya-1",
+ "hash": "b69dc3b63104",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7770,
+ "text": "衮拉是纽瓦尔人最神圣的佛教月份，牛节的次日在帕坦格外特别。那是马塔亚，也就是灯火游行的日子。",
+ "seconds": 10.895,
+ "charsPerSec": 4.22,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

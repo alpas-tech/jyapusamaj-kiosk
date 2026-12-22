@@ -1,0 +1,20 @@
+{
+ "id": "story-lakhe-dance-4",
+ "hash": "e4689eb0edae",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jm_kumo"
+ },
+ "seed": 7442,
+ "text": "ジャリンチャという小さな男の子が、ラケをからかって逃げます。ラケは追いかけますが、男の子はいつも人ごみに逃げ込みます。この男の子は、ラケが町から追い出す病を表している、と人々は言います。",
+ "seconds": 20.065,
+ "charsPerSec": 4.63,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

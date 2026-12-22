@@ -1,0 +1,20 @@
+{
+ "id": "story-nasa-dyah-3",
+ "hash": "553e3b0ed611",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7957,
+ "text": "Quando jovens tamborileiros começam a aprender, o mestre traz a bênção do deus de seu santuário para a casa de aprendizado, e os alunos adoram todos os dias um pequeno pires de argila.",
+ "seconds": 11.05,
+ "charsPerSec": 16.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

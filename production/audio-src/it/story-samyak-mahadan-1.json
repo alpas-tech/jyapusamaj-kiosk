@@ -1,0 +1,20 @@
+{
+ "id": "story-samyak-mahadan-1",
+ "hash": "6e263907f0cb",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7041,
+ "text": "La tradizione dice che il primo Samyak Mahadan si tenne in Nepal Sambat 135, cioè nel 1015 d.C. Una leggenda racconta di un principe la cui fede trasformò lo sterco di vacca in oro, che poi condivise con tutti.",
+ "seconds": 14.97,
+ "charsPerSec": 14.03,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

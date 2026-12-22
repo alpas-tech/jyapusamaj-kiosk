@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-3",
+ "hash": "0012d268ef66",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7971,
+ "text": "Un ogre mangeur d’hommes appelé Gurumapa s’approcha. Kesh Chandra l’appela oncle et lui demanda de porter l’or à la maison, lui promettant un festin et tout enfant dont les parents prononceraient son nom.",
+ "seconds": 12.62,
+ "charsPerSec": 16.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

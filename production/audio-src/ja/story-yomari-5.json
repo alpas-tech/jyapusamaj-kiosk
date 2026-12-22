@@ -1,0 +1,20 @@
+{
+ "id": "story-yomari-5",
+ "hash": "a9b152b5c1e2",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7095,
+ "text": "今日では、ラクシュミー、ガネーシャ、クベーラの形に作ったヨマリを、収穫への感謝として穀物の蔵に納めます。子どもたちは、お裾分けをもらおうと、歌いながら家々を回ります。",
+ "seconds": 18.02,
+ "charsPerSec": 4.61,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-gurumapa-legend-4",
+ "hash": "ae95b1ba8dda",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7884,
+ "text": "古鲁马帕住在伊图姆巴哈尔的阁楼里，孩子们开始失踪。忧心忡忡的邻居们必须想出办法。",
+ "seconds": 10.095,
+ "charsPerSec": 3.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

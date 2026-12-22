@@ -1,0 +1,20 @@
+{
+ "id": "story-bisket-jatra-2",
+ "hash": "639889f2c6d8",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "if_sara"
+ },
+ "seed": 7512,
+ "text": "Intorno al Capodanno nepalese, in aprile, a Bhaktapur viene portato fuori un carro a pagoda con Bhairavnath.",
+ "seconds": 6.9,
+ "charsPerSec": 15.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

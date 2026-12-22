@@ -1,0 +1,20 @@
+{
+ "id": "story-takha-5",
+ "hash": "e97d06afe67e",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7149,
+ "text": "Les bouillons sont versés dans des bols et laissés toute la nuit. Au matin, ils ont pris en gelée, qui est partagée entre les membres du guthi.",
+ "seconds": 8.62,
+ "charsPerSec": 16.59,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

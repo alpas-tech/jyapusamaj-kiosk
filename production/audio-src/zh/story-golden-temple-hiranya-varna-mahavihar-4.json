@@ -1,0 +1,20 @@
+{
+ "id": "story-golden-temple-hiranya-varna-mahavihar-4",
+ "hash": "d73b456a7c25",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7623,
+ "text": "如今，一个十二岁以下的男孩担任主祭司，任期一个月。他每天两次摇着铃绕行这一带，其余时间保持沉默。",
+ "seconds": 11.47,
+ "charsPerSec": 4.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

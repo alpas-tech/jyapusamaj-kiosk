@@ -1,0 +1,20 @@
+{
+ "id": "story-kayta-puja-4",
+ "hash": "7c1673f534dd",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7892,
+ "text": "他的舅舅把他叫回来，并给他钱。男孩同意留在家里，承担自己的责任，家人以宴席庆祝。",
+ "seconds": 9.87,
+ "charsPerSec": 4.05,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

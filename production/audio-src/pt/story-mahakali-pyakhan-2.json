@@ -1,0 +1,20 @@
+{
+ "id": "story-mahakali-pyakhan-2",
+ "hash": "00d11e1804ea",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_alex"
+ },
+ "seed": 7332,
+ "text": "Os irmãos demônios Shumbha e Nishumbha derrotaram Indra, rei dos deuses, e comemoram a vitória.",
+ "seconds": 5.825,
+ "charsPerSec": 16.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

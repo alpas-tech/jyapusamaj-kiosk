@@ -1,0 +1,20 @@
+{
+ "id": "story-nepal-sambat-new-year-2",
+ "hash": "ddb45f988240",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7573,
+ "text": "ネパール暦は西暦879年に始まりました。盆地の王国の暦となり、プリトビ・ナラヤン・シャハの時代まで国の公式の暦として使われ続けました。",
+ "seconds": 16.77,
+ "charsPerSec": 4.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

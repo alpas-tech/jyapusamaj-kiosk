@@ -1,0 +1,20 @@
+{
+ "id": "story-krishna-janmashtami-patan-2",
+ "hash": "05fefe66ef77",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7147,
+ "text": "每年巴德拉月黑半月的第八天，信徒从日出前就开始排队。女子排在一侧，男子排在另一侧。",
+ "seconds": 10.595,
+ "charsPerSec": 3.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

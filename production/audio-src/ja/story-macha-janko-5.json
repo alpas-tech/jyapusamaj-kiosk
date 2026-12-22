@@ -1,0 +1,20 @@
+{
+ "id": "story-macha-janko-5",
+ "hash": "407f466a345a",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7715,
+ "text": "最後に、親戚、多くは母方のおじが、赤ちゃんを近所のガネーシャの祠へ抱いていき、祝福を受けます。",
+ "seconds": 11.075,
+ "charsPerSec": 4.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

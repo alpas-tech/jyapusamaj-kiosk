@@ -1,0 +1,20 @@
+{
+ "id": "story-rana-period-3",
+ "hash": "d31f709b62ac",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pm_santa"
+ },
+ "seed": 7780,
+ "text": "No início do século vinte, os documentos em Nepal Bhasa deixaram de ser aceitos nos tribunais. Quando escritores Newar começaram a imprimir livros e revistas em sua língua, os governantes ficaram desconfiados.",
+ "seconds": 13.47,
+ "charsPerSec": 15.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

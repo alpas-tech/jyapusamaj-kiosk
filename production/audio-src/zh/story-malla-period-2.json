@@ -1,0 +1,20 @@
+{
+ "id": "story-malla-period-2",
+ "hash": "ff963b7b0e82",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandfather",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zm_yunjian"
+ },
+ "seed": 7720,
+ "text": "贾亚斯提蒂马拉在1382年至1395年间统治整个谷地，他以编写法律而被铭记，其中包括关于种姓秩序的规定。",
+ "seconds": 10.775,
+ "charsPerSec": 4.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

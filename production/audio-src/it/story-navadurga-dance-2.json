@@ -1,0 +1,20 @@
+{
+ "id": "story-navadurga-dance-2",
+ "hash": "bb95e4b08831",
+ "lang": "it",
+ "engine": "kokoro-82m+lexb1d614",
+ "voice": {
+  "character": "musician",
+  "engine": "kokoro",
+  "code": "i",
+  "voice": "im_nicola"
+ },
+ "seed": 7276,
+ "text": "Prima della danza gli esecutori pregano nella casa della divinità e indossano le maschere, i costumi e i gioielli delle dee e delle loro compagne.",
+ "seconds": 10.2,
+ "charsPerSec": 14.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

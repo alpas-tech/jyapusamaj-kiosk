@@ -1,0 +1,20 @@
+{
+ "id": "topic-krishna-mandir",
+ "hash": "9ea573e4c151",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7411,
+ "text": "Krishna Mandir, Patan. Temple de pierre de style shikhara à trois étages sur la place Durbar de Patan, construit par le roi Siddhi Narasimha Malla et achevé en 1637. Il est couronné de 21 pinacles dorés, et des frises de pierre aux étages supérieurs montrent des scènes du Mahabharata et du Ramayana.",
+ "seconds": 20.99,
+ "charsPerSec": 14.29,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "story-newari-bhoj-3",
+ "hash": "5ebf54ad1854",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7645,
+ "text": "De la viande épicée, des légumes, des haricots, des pommes de terre et des pickles arrivent tour à tour. La sauce de viande est versée sur le riz, et la pomme de terre aux pousses de bambou vient dans un bol de feuille.",
+ "seconds": 12.92,
+ "charsPerSec": 16.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

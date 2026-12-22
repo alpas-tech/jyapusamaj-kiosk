@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "0c3630a67d69",
+ "lang": "pt",
+ "engine": "kokoro-82m+lex421f22",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "p",
+  "voice": "pf_dora"
+ },
+ "seed": 7271,
+ "text": "No terceiro dia, honram-se as vacas, e à noite as famílias instalam uma nova pintura de Lakshmi, desenham um mandala de areia e oferecem moedas pela prosperidade.",
+ "seconds": 10.025,
+ "charsPerSec": 16.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

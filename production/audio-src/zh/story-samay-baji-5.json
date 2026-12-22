@@ -1,0 +1,20 @@
+{
+ "id": "story-samay-baji-5",
+ "hash": "f79ca6b656f7",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7879,
+ "text": "供奉之后，食物分给跟随游行队伍的人群，一盘满满的好饭是社区兴旺的标志。",
+ "seconds": 7.775,
+ "charsPerSec": 4.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

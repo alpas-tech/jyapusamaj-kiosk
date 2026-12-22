@@ -1,0 +1,20 @@
+{
+ "id": "topic-lalitpur-name-legend",
+ "hash": "dba9284de6f7",
+ "lang": "fr",
+ "engine": "kokoro-82m+lex04a88f",
+ "voice": {
+  "character": "guide",
+  "engine": "kokoro",
+  "code": "f",
+  "voice": "ff_siwis"
+ },
+ "seed": 7256,
+ "text": "Comment Lalitpur a reçu son nom. Une légende de Patan raconte qu’un paysan atteint de la lèpre trouva une source près de Kumbheshwar et fut guéri par miracle. Un roi de passage, frappé par son apparence, le nomma Lalit, « beau », et le lieu devint Lalitpur. Son nom en nepal bhasa est Yala.",
+ "seconds": 19.56,
+ "charsPerSec": 14.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

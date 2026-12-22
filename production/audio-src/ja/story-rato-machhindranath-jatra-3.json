@@ -1,0 +1,20 @@
+{
+ "id": "story-rato-machhindranath-jatra-3",
+ "hash": "0d72a1c4ba3b",
+ "lang": "ja",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "j",
+  "voice": "jf_tebukuro"
+ },
+ "seed": 7057,
+ "text": "毎年春に、バラヒの大工が木材を集め、プルチョークで高さ約60フィートの山車を、釘ではなく木の継ぎ手を使って造ります。ヤワルの綱の専門家が籐で縛り、神が中に据えられます。",
+ "seconds": 19.195,
+ "charsPerSec": 4.38,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}

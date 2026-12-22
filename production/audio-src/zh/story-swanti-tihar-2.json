@@ -1,0 +1,20 @@
+{
+ "id": "story-swanti-tihar-2",
+ "hash": "aa7781448765",
+ "lang": "zh",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "grandmother",
+  "engine": "kokoro",
+  "code": "z",
+  "voice": "zf_xiaoyi"
+ },
+ "seed": 7924,
+ "text": "第三天敬奉牛，夜里，家家户户安放一幅新的拉克希米画像，画一幅沙曼荼罗，并供上硬币以祈求繁荣。",
+ "seconds": 9.75,
+ "charsPerSec": 4.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-22"
+}
