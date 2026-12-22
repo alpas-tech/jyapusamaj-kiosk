@@ -12,6 +12,8 @@ public final class KioskConfig {
     public static final List<String> LANGS = Arrays.asList("new", "ne", "en");
     public static final List<String> SOURCES = Arrays.asList("videos", "photos", "features");
     public static final List<String> QUALITIES = Arrays.asList("high", "balanced", "low");
+    /** Starting look of the exhibit; "auto" follows the device clock (Day 06:00 to 18:00). */
+    public static final List<String> THEMES = Arrays.asList("day", "dusk", "auto");
     public static final List<String> ORIENTATIONS = Arrays.asList("landscape", "reverse-landscape", "portrait", "reverse-portrait");
     public static final double[] TEXT_SCALES = {1, 1.15, 1.3};
 
@@ -35,6 +37,7 @@ public final class KioskConfig {
     public boolean reducedMotion = false;
     public boolean captions = true;
     public String quality = "balanced";
+    public String theme = "day";
     public boolean scheduleEnabled = false;
     public String open = "09:00";
     public String close = "17:00";
@@ -65,6 +68,7 @@ public final class KioskConfig {
         for (double t : TEXT_SCALES) if (Math.abs(t - textScale) < Math.abs(best - textScale)) best = t;
         textScale = best;
         if (!QUALITIES.contains(quality)) quality = "balanced";
+        if (!THEMES.contains(theme)) theme = "day";
         if (Schedule.parse(open) < 0) open = "09:00";
         if (Schedule.parse(close) < 0) close = "17:00";
         if (days == null || days.length != 7) days = new boolean[] {true, true, true, true, true, true, true};
@@ -98,7 +102,7 @@ public final class KioskConfig {
                         .put("secondsPerItem", attractSeconds).put("sound", attractSound).put("volume", attractVolume))
                 .put("accessibility", new JSONObject().put("textScale", textScale).put("highContrast", highContrast)
                         .put("reducedMotion", reducedMotion).put("captions", captions))
-                .put("quality", quality)
+                .put("quality", quality).put("theme", theme)
                 .put("schedule", new JSONObject().put("enabled", scheduleEnabled).put("open", open).put("close", close)
                         .put("days", daysJson()));
     }
@@ -153,6 +157,7 @@ public final class KioskConfig {
             c.captions = x.optBoolean("captions", c.captions);
         }
         c.quality = o.optString("quality", c.quality);
+        c.theme = o.optString("theme", c.theme);
         JSONObject s = o.optJSONObject("schedule");
         if (s != null) {
             c.scheduleEnabled = s.optBoolean("enabled");

@@ -130,6 +130,11 @@
     <string name="quality_high">उच्च</string>
     <string name="quality_balanced">सन्तुलित</string>
     <string name="quality_low">कम</string>
+    <string name="theme">सुरुको रूप</string>
+    <string name="theme_hint">आगन्तुकले बदल्न सक्छन्; हरेक नयाँ आगन्तुक यही रूपबाट सुरु हुन्छ।</string>
+    <string name="theme_day">दिउँसो (उज्यालो)</string>
+    <string name="theme_dusk">साँझ (अँध्यारो)</string>
+    <string name="theme_auto">समयअनुसार</string>
     <string name="nav_overview">सारांश</string>
     <string name="nav_display">स्क्रिन र ध्वनि</string>
     <string name="nav_language">भाषा र पहुँच</string>

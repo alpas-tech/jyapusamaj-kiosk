@@ -30,7 +30,7 @@ After five wrong entries you have to wait: 30 seconds at first, then longer. A r
 | Page | Contents |
 |---|---|
 | Overview | State of the kiosk, warnings |
-| Screen and sound | Orientation, brightness, volume, visual quality |
+| Screen and sound | Orientation, brightness, volume, visual quality, starting look (Day, Dusk or by time of day) |
 | Language and access | Starting language, accessibility defaults |
 | Visitors | Time until reset, attract loop |
 | Opening hours | Hours and days, clock, time zone |

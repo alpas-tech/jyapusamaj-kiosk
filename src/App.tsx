@@ -2,7 +2,7 @@ import { Component, useCallback, useEffect, useRef, useState, type ReactNode } f
 import { useRoute, go } from './router';
 import { useT, useLang, langName, htmlLang, CORE } from './data';
 import { LanguageSheet, useLanguages } from './ui/Languages';
-import { getConfig, native, set, useSettings, useConfig, logError } from './core/store';
+import { getConfig, native, set, useSettings, useConfig, logError, shownTheme } from './core/store';
 import { useSession, useHeartbeat } from './core/session';
 import { useVolumeSync, stopAll } from './core/media';
 import { quality } from './components/media';
@@ -22,9 +22,10 @@ import { PlayScreen, QuizScreen } from './screens/Play';
 import { GuidesScreen, ConnectionsScreen, SearchScreen, CharactersScreen } from './screens/Discover';
 import { AboutScreen, CreditsScreen } from './screens/About';
 
+/** Nepal Bhasa, Nepali and English one tap away; in a pack language the pill holds Nepal Bhasa and the visitor's language, the rest are first in the chooser. */
 export function LangSwitch() {
   const { lang, setLang } = useLang(); const t = useT(); const all = useLanguages(); const [open, setOpen] = useState(false); const more = all.length > CORE.length, other = !CORE.includes(lang);
-  return <><div className="lang-switch" role="radiogroup" aria-label={t('chooseLanguage')}>{CORE.map(l => <button key={l} role="radio" aria-checked={lang === l} lang={htmlLang(l)} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{langName(l)}</button>)}
+  return <><div className="lang-switch" role="radiogroup" aria-label={t('chooseLanguage')}>{(other ? CORE.filter(l => l === 'new') : CORE).map(l => <button key={l} role="radio" aria-checked={lang === l} lang={htmlLang(l)} className={lang === l ? 'on' : ''} onClick={() => setLang(l)}>{langName(l)}</button>)}
     {more && <button className={`lang-more ${other ? 'on' : ''}`} onClick={() => setOpen(true)} aria-haspopup="dialog" aria-label={t('otherLanguages')}><Icon name="globe" />{other && <span lang={htmlLang(lang)}>{langName(lang)}</span>}</button>}</div>
     {open && <LanguageSheet onClose={() => setOpen(false)} />}</>;
 }
@@ -41,7 +42,7 @@ export function AccessSheet({ onClose }: { onClose: () => void }) {
   return <Sheet title={t('accessibility')} onClose={onClose}><div className="access">
     <h3><Icon name="text" />{t('textSize')}</h3><div className="access-size" role="radiogroup">{[1, 1.15, 1.3].map((v, i) => <button key={v} role="radio" aria-checked={s.textScale === v} className={s.textScale === v ? 'on' : ''} onClick={() => set({ textScale: v })} style={{ fontSize: `${1.4 + i * .5}rem` }}>{t('textSample')}</button>)}</div>
     <Toggle k="contrast" icon="contrast" label={t('highContrast')} /><Toggle k="captions" icon="cc" label={t('captions')} /><Toggle k="reduced" icon="motion" label={t('reducedMotion')} />
-    <h3><Icon name="contrast" />{t('appearance')}</h3><div className="seg access-theme" role="radiogroup">{(['dusk', 'day'] as const).map(v => <button key={v} role="radio" aria-checked={s.theme === v} className={s.theme === v ? 'on' : ''} onClick={() => set({ theme: v })}>{t(v === 'dusk' ? 'themeDusk' : 'themeDay')}</button>)}</div>
+    <h3><Icon name="contrast" />{t('appearance')}</h3><div className="seg access-theme" role="radiogroup">{THEMES.map(v => <button key={v.id} role="radio" aria-checked={s.theme === v.id} className={s.theme === v.id ? 'on' : ''} onClick={() => set({ theme: v.id })}><Icon name={v.icon} />{t(v.k)}</button>)}</div>
     <p className="muted">{t('accessNote')}</p></div></Sheet>;
 }
 /** Five-second press on the mark asks the native app for its PIN screen. The web page has no PIN, no admin
@@ -69,6 +70,12 @@ function Rooms({ page }: { page?: string }) {
   if (!sec || sec.rooms.length < 2 || !sec.rooms.some(r => r.to === page)) return null;
   return <nav className="rooms" aria-label={t(sec.k)}>{sec.rooms.map(r => <a key={r.to} href={`#/${r.to}`} className={r.to === page ? 'on' : ''} aria-current={r.to === page ? 'page' : undefined}><Icon name={r.icon} /><span>{t(r.k)}</span></a>)}</nav>;
 }
+const THEMES = [{ id: 'day', icon: 'sun', k: 'themeDay' }, { id: 'dusk', icon: 'moon', k: 'themeDusk' }, { id: 'auto', icon: 'autotheme', k: 'themeAuto' }] as const;
+/** One tap between Day and Dusk; the shown theme decides, so 'auto' flips to the other fixed mode. */
+function ThemeToggle() {
+  const t = useT(); const s = useSettings(); const day = shownTheme(s.theme) === 'day';
+  return <Btn icon={day ? 'moon' : 'sun'} kind="quiet dock-theme" onClick={() => set({ theme: day ? 'dusk' : 'day' })} aria-label={`${t('appearance')}: ${t(day ? 'themeDusk' : 'themeDay')}`} />;
+}
 function Dock({ page, onAccess, onEnd }: { page?: string; onAccess: () => void; onEnd: () => void }) {
   const t = useT(); const cur = SECTION_OF[page ?? ''];
   return <nav className="sill dock" aria-label={t('controls')}>
@@ -76,7 +83,7 @@ function Dock({ page, onAccess, onEnd }: { page?: string; onAccess: () => void; 
     <Btn icon="back" kind="quiet dock-back" disabled={!page} onClick={() => history.length > 1 ? history.back() : go('')} aria-label={t('back')} />
     <div className="dock-nav">{SECTIONS.map(s => <a key={s.id} href={`#/${s.to}`} className={`dock-i ${cur === s.id ? 'on' : ''}`} aria-current={cur === s.id ? 'page' : undefined}><Icon name={s.icon} /><span>{t(s.k)}</span></a>)}</div>
     <span className="sill-gap" />
-    <LangSwitch /><VolumeControl />
+    <LangSwitch /><VolumeControl /><ThemeToggle />
     <Btn icon="access" kind="quiet" onClick={onAccess} aria-label={t('accessibility')} />
     <Btn icon="close" kind="dock-end" onClick={onEnd}>{t('finish')}</Btn>
   </nav>;

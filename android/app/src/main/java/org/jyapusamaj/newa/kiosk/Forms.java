@@ -149,5 +149,8 @@ final class Forms {
         ui.choice(card, ui.s(R.string.quality), ui.s(R.string.quality_hint),
                 labels(R.string.quality_high, R.string.quality_balanced, R.string.quality_low),
                 KioskConfig.QUALITIES.indexOf(app.config().quality), i -> edit(k -> k.quality = KioskConfig.QUALITIES.get(i)));
+        ui.choice(card, ui.s(R.string.theme), ui.s(R.string.theme_hint),
+                labels(R.string.theme_day, R.string.theme_dusk, R.string.theme_auto),
+                KioskConfig.THEMES.indexOf(app.config().theme), i -> edit(k -> k.theme = KioskConfig.THEMES.get(i)));
     }
 }

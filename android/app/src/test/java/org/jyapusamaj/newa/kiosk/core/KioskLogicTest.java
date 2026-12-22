@@ -48,7 +48,7 @@ public class KioskLogicTest {
     }
     @Test public void configIsClamped() throws Exception {
         KioskConfig c = KioskConfig.fromJson("{\"volume\":500,\"maxVolume\":70,\"idleSeconds\":1,\"warnSeconds\":900,\"defaultLang\":\"../en\","
-                + "\"orientation\":\"up\",\"quality\":7,\"brightness\":1,\"attract\":{\"sources\":[\"nope\"],\"volume\":99,\"secondsPerItem\":-4},"
+                + "\"orientation\":\"up\",\"quality\":7,\"theme\":\"neon\",\"brightness\":1,\"attract\":{\"sources\":[\"nope\"],\"volume\":99,\"secondsPerItem\":-4},"
                 + "\"accessibility\":{\"textScale\":9},\"schedule\":{\"enabled\":true,\"open\":\"25:00\",\"days\":[9,-1]}}");
         assertEquals(70, c.volume);
         assertEquals(70, c.attractVolume);
@@ -57,6 +57,7 @@ public class KioskLogicTest {
         assertEquals("new", c.defaultLang);
         assertEquals("landscape", c.orientation);
         assertEquals("balanced", c.quality);
+        assertEquals("day", c.theme);
         assertEquals(5, c.brightness);
         assertTrue(c.attractSources[1]);
         assertEquals(4, c.attractSeconds);

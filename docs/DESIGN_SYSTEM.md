@@ -19,8 +19,8 @@
 | Search | — |
 
 ## Colour
-Two themes, chosen in Accessibility → Appearance; both reset at the end of a visit.
-| Token | Dusk (default) | Day |
+Two themes. **Day is the default.** Visitors switch with the sun/moon button in the dock (one tap, Day ↔ Dusk) or in Accessibility → Appearance (Day, Dusk, Auto). Auto follows the kiosk's own clock: Day from 06:00 to 18:00, Dusk otherwise; nothing is fetched. Staff set the starting look in the Android admin (Screen and sound → Starting look); every new visitor starts with it. The theme on screen is `html[data-theme]`; the chosen mode is `html[data-theme-mode]`. The `--ok` and `--bad` colours are darker in Day so they stay readable on white.
+| Token | Dusk | Day (default) |
 |---|---|---|
 | `--bg` / `--surface` / `--surface-2` / `--surface-3` | #0E0C0B / #1C1815 / #26211C / #312A24 | #F3EDE4 / #FFFDF9 / #F4EEE5 / #E9E0D3 |
 | `--ink` / `--ink-2` / `--ink-3` | #F5EFE6 / #C9BEB1 / #978B7E | #1E1813 / #5A4E44 / #7A6E63 |

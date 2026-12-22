@@ -130,6 +130,11 @@
     <string name="quality_high">High</string>
     <string name="quality_balanced">Balanced</string>
     <string name="quality_low">Low</string>
+    <string name="theme">Starting look</string>
+    <string name="theme_hint">Visitors can still change it; each new visitor starts with this one.</string>
+    <string name="theme_day">Day (light)</string>
+    <string name="theme_dusk">Dusk (dark)</string>
+    <string name="theme_auto">By time of day</string>
     <string name="nav_overview">Overview</string>
     <string name="nav_display">Screen and sound</string>
     <string name="nav_language">Language and access</string>

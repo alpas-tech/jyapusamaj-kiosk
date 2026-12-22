@@ -231,7 +231,8 @@
     "timePlace": "Time & Place",
     "appearance": "Appearance",
     "themeDusk": "Dusk",
-    "themeDay": "Day"
+    "themeDay": "Day",
+    "themeAuto": "Auto"
   },
   "ne": {
     "_status": "draft-needs-review",
@@ -466,7 +467,8 @@
     "timePlace": "समय र स्थान",
     "appearance": "रूप",
     "themeDusk": "साँझ",
-    "themeDay": "दिउँसो"
+    "themeDay": "दिउँसो",
+    "themeAuto": "स्वतः"
   },
   "new": {
     "home": "मू पौ",
