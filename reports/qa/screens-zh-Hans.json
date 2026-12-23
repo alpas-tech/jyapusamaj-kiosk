@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23T08:33:21.129Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "credits/photos",
+   "name": "credits_photos-zh-Hans",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "资料来源与致谢"
+  },
+  {
+   "route": "topic/patan-durbar-square",
+   "name": "topic_patan-durbar-square-zh-Hans",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "帕坦杜巴广场"
+  }
+ ]
+}
