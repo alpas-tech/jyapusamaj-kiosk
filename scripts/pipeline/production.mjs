@@ -42,7 +42,7 @@ export function photos() {
     const recs = recs0.filter(r => !review[r.id]?.withdraw).map(r => {
       const o = review[r.id] ?? {}; const kind = o.kind ?? r.kind ?? 'photograph';
       const creator = cleanCreator(r.creator);
-      return { ...r, creator, creatorRaw: creator !== r.creator ? r.creator : undefined, ...(o.caption ? { caption: o.caption } : {}), kind,
+      return { ...r, creator, creatorRaw: creator !== r.creator ? r.creator : undefined, ...(o.caption ? { caption: o.caption, captionNe: o.captionNe } : {}), kind,
         authenticity: kind === 'artwork' ? 'reproduction-of-artwork' : kind === 'object' ? 'museum-object-photograph' : r.authenticity, reviewNote: o.note ?? null };
     });
     const gaps = fs.readdirSync(P.staging).filter(f => /^photo-gaps-.*\.json$/.test(f)).flatMap(f => readJSON(path.join(P.staging, f)));

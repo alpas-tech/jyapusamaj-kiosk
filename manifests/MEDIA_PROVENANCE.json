@@ -1,18 +1,18 @@
 {
   "_note": "Every photograph shipped in the kiosk: source, creator, licence, modifications. Generated reconstructions are listed in ASSET_MANIFEST.json and labelled in the UI.",
-  "count": 538,
+  "count": 533,
   "artworks": 23,
   "objects": 12,
-  "entitiesWithPhotos": 167,
+  "entitiesWithPhotos": 165,
   "licences": {
     "CC BY 2.0": 42,
-    "CC BY-SA 4.0": 284,
+    "CC BY-SA 4.0": 283,
     "CC BY-SA 2.0": 11,
-    "CC BY-SA 3.0": 118,
+    "CC BY-SA 3.0": 116,
     "CC BY 3.0": 4,
     "CC0": 26,
     "Public domain": 30,
-    "CC BY 4.0": 5,
+    "CC BY 4.0": 3,
     "CC0 1.0 (public-domain work, AIC open access)": 10,
     "CC0 1.0 (CMA open access)": 2,
     "Public Domain Mark 1.0": 2,
@@ -783,6 +783,18 @@
         "Not searched again beyond 'Newar funeral procession'"
       ],
       "reason": "Deliberate gap under protocol rule 4 (no private funerals).",
+      "round": "media round 3 (r3a)",
+      "date": "2026-12-22"
+    },
+    {
+      "entityId": "ihi-bel-bibaha",
+      "kind": "gallery (fewer than 2 gallery photos)",
+      "searched": [
+        "Wiki Loves Folklore 2021–2026 in Nepal titles (5,052)",
+        "Commons title-prefix lists and category browsing for the topic name and its spellings",
+        "Commons full-text search where the search service answered"
+      ],
+      "reason": "Deliberately not filled: children as subject of a private rite (protocol rule 4).",
       "round": "media round 3 (r3a)",
       "date": "2026-12-22"
     },
@@ -2430,7 +2442,7 @@
       "id": "photo-patan-durbar-square-durbar-square-patan-n-pal-8607410916",
       "entityId": "patan-durbar-square",
       "role": "story",
-      "caption": "Patan Durbar Square from the south entrance, with the stone Krishna Mandir of 1637 and Malla-era temples",
+      "caption": "Patan Durbar Square from the south entrance in 2013, with the octagonal stone Krishna temple (Chyasin Dega) and the palace on the right",
       "files": {
         "master": "media/photos/patan-durbar-square/durbar-square-patan-n-pal-8607410916-master.jpg",
         "large": "media/photos/patan-durbar-square/durbar-square-patan-n-pal-8607410916-large.jpg",
@@ -2463,7 +2475,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
-      "reviewNote": null,
+      "reviewNote": "recaptioned: The stone temple in the foreground is the octagonal, bulbous-domed Chyasin Dega (octagonal Krishna temple, 1723) at the south end of the square, not the 1637 Krishna Mandir, which is a tall shikhara with pillared pavilion storeys. The Commons description only says \"seen from the south entrance\". Pho photo audit 2026-12-23 (research/staging/photo-audit-r4.json)",
       "depth": null
     },
     {
@@ -4467,46 +4479,6 @@
       "depth": null
     },
     {
-      "id": "photo-jyapu-community-olaofboysfromjyapucommunitypachalibhairav20181014-104702",
-      "entityId": "jyapu-community",
-      "role": "hero",
-      "caption": "Boys of the Jyapu community of Kathmandu at an Ola ceremony during the Pachali Bhairav festival, 2018",
-      "files": {
-        "master": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-master.jpg",
-        "large": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-large.jpg",
-        "small": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-small.jpg"
-      },
-      "width": 1600,
-      "height": 960,
-      "source": "Wikimedia Commons",
-      "sourceTitle": "File:OlaOfboysfromJyapuCommunityPachaliBhairav20181014 104702.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OlaOfboysfromJyapuCommunityPachaliBhairav20181014_104702.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/OlaOfboysfromJyapuCommunityPachaliBhairav20181014_104702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Setoghoda",
-      "credit": "Own work",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "licenceKind": "CC BY-SA",
-      "attributionRequired": true,
-      "shareAlike": true,
-      "dateTaken": "2018-10-14 10:47:01",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG"
-      ],
-      "scene": null,
-      "location": "Pachali Bhairav, Kathmandu (not Patan)",
-      "identificationEvidence": "Commons description 'Newar boys from Jyapu Community of Kathmandu in Ola ceremony during the Pachali Bhairav Festival'; file date 2018-10-14; public festival gathering",
-      "authenticity": "authentic-photograph",
-      "curatedBy": "research agent (grpA)",
-      "kind": "photograph",
-      "reviewNote": null,
-      "depth": null
-    },
-    {
       "id": "photo-jyapu-day-yomari",
       "entityId": "jyapu-day",
       "role": "hero",
@@ -4748,7 +4720,7 @@
       "id": "photo-rato-machhindranath-jatra-patan-36-festwagen-1976-gje",
       "entityId": "rato-machhindranath-jatra",
       "role": "gallery",
-      "caption": "The Bunga Dyah chariot in Patan in 1976, with men climbing its tall tower.",
+      "caption": "Two festival chariots of the Bunga Dyah (Rato Machhindranath) Jatra in Patan, 1976, with men climbing their towers",
       "files": {
         "master": "media/photos/rato-machhindranath-jatra/patan-36-festwagen-1976-gje-master.jpg",
         "large": "media/photos/rato-machhindranath-jatra/patan-36-festwagen-1976-gje-large.jpg",
@@ -4780,7 +4752,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
-      "reviewNote": null,
+      "reviewNote": "recaptioned: The caption says \"the Bunga Dyah chariot\" (singular), but two tall chariots stand side by side, men climbing both. The second is presumably the companion chariot (Chakuwa Dyah / Minnath), but this was not checked. Commons dates it 1976-08-18, which is unusually late for this festival; worth a note. photo audit 2026-12-23 (research/staging/photo-audit-r4.json)",
       "depth": null
     },
     {
@@ -8507,7 +8479,7 @@
       "id": "photo-rato-machhindranath-legend-patan-38-festwagen-1976-gje-scene-5",
       "entityId": "rato-machhindranath-legend",
       "role": "story",
-      "caption": "Patan's towering chariot of Rato Machhindranath (Bunga Dyah) in 1976.",
+      "caption": "The towering festival chariots of the Bunga Dyah (Rato Machhindranath) Jatra in Patan, 1976",
       "files": {
         "master": "media/photos/rato-machhindranath-legend/patan-38-festwagen-1976-gje-master.jpg",
         "large": "media/photos/rato-machhindranath-legend/patan-38-festwagen-1976-gje-large.jpg",
@@ -8540,7 +8512,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
-      "reviewNote": null,
+      "reviewNote": "recaptioned: Same 1976 series as 97: two chariot towers are visible, not one. The caption presents it as a single chariot. photo audit 2026-12-23 (research/staging/photo-audit-r4.json)",
       "depth": null
     },
     {
@@ -9539,46 +9511,6 @@
       "depth": null
     },
     {
-      "id": "photo-bara-wo-bara-33428",
-      "entityId": "bara-wo",
-      "role": "hero",
-      "caption": "Wo (bara), a savoury fried lentil cake of the Newar people",
-      "files": {
-        "master": "media/photos/bara-wo/bara-33428-master.jpg",
-        "large": "media/photos/bara-wo/bara-33428-large.jpg",
-        "small": "media/photos/bara-wo/bara-33428-small.jpg"
-      },
-      "width": 1600,
-      "height": 1202,
-      "source": "Wikimedia Commons",
-      "sourceTitle": "File:Bara (33428).jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_(33428).jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bara_%2833428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Janak Bhatta",
-      "credit": "Own work",
-      "licence": "CC BY 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-      "licenceKind": "CC BY",
-      "attributionRequired": true,
-      "shareAlike": false,
-      "dateTaken": "22 August 2025 (according to Exif data)",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG"
-      ],
-      "scene": null,
-      "location": "Nepal (place not stated on Commons)",
-      "identificationEvidence": "Commons description 'Bara (or Wo) is a popular savory, thick pancake or fritter from the Newari people of Nepal'; Category:Newar cuisine; round fried lentil cakes visible",
-      "authenticity": "authentic-photograph",
-      "curatedBy": "research agent (grpC)",
-      "kind": "photograph",
-      "reviewNote": null,
-      "depth": null
-    },
-    {
       "id": "photo-bara-wo-bara-99226",
       "entityId": "bara-wo",
       "role": "gallery",
@@ -10182,7 +10114,7 @@
       "id": "photo-jyapu-agriculture-bhaktapur-nepal-2016-31453984870",
       "entityId": "jyapu-agriculture",
       "role": "hero",
-      "caption": "A Newar woman in a black patasi spreads harvested grain to dry in a Bhaktapur square, November 2016",
+      "caption": "A woman spreads harvested grain to dry in Bhaktapur, November 2016",
       "files": {
         "master": "media/photos/jyapu-agriculture/bhaktapur-nepal-2016-31453984870-master.jpg",
         "large": "media/photos/jyapu-agriculture/bhaktapur-nepal-2016-31453984870-large.jpg",
@@ -10215,7 +10147,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
-      "reviewNote": null,
+      "reviewNote": "recaptioned: The woman spreading the grain wears a floral printed skirt and a red top, not a black patasi. The setting is open ground with tin-roofed sheds and a modern house; Commons does file it under \"Squares in Bhaktapur\". photo audit 2026-12-23 (research/staging/photo-audit-r4.json)",
       "depth": null
     },
     {
@@ -10263,7 +10195,7 @@
       "id": "photo-jyapu-agriculture-bhaktapur-woman-sorting-rice-23440373162",
       "entityId": "jyapu-agriculture",
       "role": "gallery",
-      "caption": "A Bhaktapur woman sorting rice beside the Khauma stone spout",
+      "caption": "A Bhaktapur woman sorting rice beside a stone Nandi near Khauma, November 2015",
       "files": {
         "master": "media/photos/jyapu-agriculture/bhaktapur-woman-sorting-rice-23440373162-master.jpg",
         "large": "media/photos/jyapu-agriculture/bhaktapur-woman-sorting-rice-23440373162-large.jpg",
@@ -10296,7 +10228,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
-      "reviewNote": null,
+      "reviewNote": "recaptioned: There is no stone spout in the frame. The woman sits beside a stone Nandi (bull) inside a wooden frame. Commons lists it under \"Khauma Dhunge Dhara\" (where it was taken) and \"Nandi in Nepal\". photo audit 2026-12-23 (research/staging/photo-audit-r4.json)",
       "depth": null
     },
     {
@@ -16105,86 +16037,6 @@
       "depth": null
     },
     {
-      "id": "photo-ihi-bel-bibaha-ihi-welcome-2011",
-      "entityId": "ihi-bel-bibaha",
-      "role": "hero",
-      "caption": "A Newar girl is welcomed home with a grain measure filled with rice after her Ihi ceremony, 2011",
-      "files": {
-        "master": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-master.jpg",
-        "large": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-large.jpg",
-        "small": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-small.jpg"
-      },
-      "width": 1280,
-      "height": 1200,
-      "source": "Wikimedia Commons",
-      "sourceTitle": "File:Ihi welcome 2011.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ihi_welcome_2011.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ihi_welcome_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Kamal Ratna Tuladhar",
-      "credit": "Family collection",
-      "licence": "CC BY-SA 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "licenceKind": "CC BY-SA",
-      "attributionRequired": true,
-      "shareAlike": true,
-      "dateTaken": "2011",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG"
-      ],
-      "scene": null,
-      "location": "Kathmandu Valley (place not recorded)",
-      "identificationEvidence": "Commons description: girl welcomed at the front door of her house after the Ihi ceremony",
-      "authenticity": "authentic-photograph",
-      "curatedBy": "research agent (grpD)",
-      "kind": "photograph",
-      "reviewNote": null,
-      "depth": null
-    },
-    {
-      "id": "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4",
-      "entityId": "ihi-bel-bibaha",
-      "role": "story",
-      "caption": "Family welcome at the door for a Newar girl after her Ihi ceremony",
-      "files": {
-        "master": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-master.jpg",
-        "large": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-large.jpg",
-        "small": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-small.jpg"
-      },
-      "width": 1280,
-      "height": 1200,
-      "source": "Wikimedia Commons",
-      "sourceTitle": "File:Ihi welcome 2011.jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ihi_welcome_2011.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ihi_welcome_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Kamal Ratna Tuladhar",
-      "credit": "Family collection",
-      "licence": "CC BY-SA 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "licenceKind": "CC BY-SA",
-      "attributionRequired": true,
-      "shareAlike": true,
-      "dateTaken": "2011",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG"
-      ],
-      "scene": "story-ihi-bel-bibaha-4",
-      "location": "Kathmandu Valley (place not recorded)",
-      "identificationEvidence": "Commons description: girl welcomed at the front door of her house after the Ihi ceremony",
-      "authenticity": "authentic-photograph",
-      "curatedBy": "research agent (grpD)",
-      "kind": "photograph",
-      "reviewNote": null,
-      "depth": null
-    },
-    {
       "id": "photo-jyapu-identity-movement-jyapu-academy-lalitpur",
       "entityId": "jyapu-identity-movement",
       "role": "hero",
@@ -19017,47 +18869,6 @@
       "scene": null,
       "location": "Sunakothi, Lalitpur",
       "identificationEvidence": "Photographer's description (Janak Bhatta): 'Samaya Baji during Bhiumshen jatra at Sunakethi, Lalitpur.'",
-      "curationNote": null,
-      "kind": "photograph",
-      "authenticity": "authentic-photograph",
-      "curatedBy": "research agent (r3a)",
-      "reviewNote": null,
-      "depth": null
-    },
-    {
-      "id": "photo-bara-wo-bara-72602-62f74b",
-      "entityId": "bara-wo",
-      "role": "gallery",
-      "caption": "Bara (wo), lentil patties, on the griddle",
-      "files": {
-        "master": "media/photos/bara-wo/bara-72602-62f74b-master.jpg",
-        "large": "media/photos/bara-wo/bara-72602-62f74b-large.jpg",
-        "small": "media/photos/bara-wo/bara-72602-62f74b-small.jpg"
-      },
-      "width": 1600,
-      "height": 1202,
-      "source": "Wikimedia Commons",
-      "sourceTitle": "File:Bara (72602).jpg",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_(72602).jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bara_%2872602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Janak Bhatta",
-      "credit": "Own work",
-      "licence": "CC BY 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-      "licenceKind": "CC BY",
-      "attributionRequired": true,
-      "shareAlike": false,
-      "dateTaken": "22 August 2025 (according to Exif data)",
-      "downloaded": "2026-12-22",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG"
-      ],
-      "scene": null,
-      "location": "Nepal (place not stated)",
-      "identificationEvidence": "In Commons Category:Newar cuisine; photographer's title (Janak Bhatta): 'Bara'; same series as the bara photos already used, whose description says Bara (Wo) is a Newar fritter.",
       "curationNote": null,
       "kind": "photograph",
       "authenticity": "authentic-photograph",
