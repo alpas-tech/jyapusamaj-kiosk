@@ -8,7 +8,7 @@ Measured by `node scripts/run.mjs i18n:report` from the files on disk. A languag
 | Chinese (Simplified) (zh-Hans) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | Chinese (Traditional) (zh-Hant) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | Japanese (ja) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
-| Korean (ko) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
+| Korean (ko) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Bengali (bn) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
 | Thai (th) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
 | Vietnamese (vi) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
@@ -32,7 +32,7 @@ Three separate stages. Only the third makes a translation "reviewed", and only a
 | Chinese (Simplified) (zh-Hans) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 5 low-confidence subtitle alignments to listen to | not reviewed |
 | Chinese (Traditional) (zh-Hant) | OpenCC s2tw conversion of the zh-Hans draft; converted from zh-Hans with OpenCC | complete: 100 % text, narration and subtitles; 5 low-confidence subtitle alignments to listen to | not reviewed |
 | Japanese (ja) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 14 low-confidence subtitle alignments to listen to | not reviewed |
-| Korean (ko) | not started | not started | not reviewed |
+| Korean (ko) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Bengali (bn) | not started | not started | not reviewed |
 | Thai (th) | not started | not started | not reviewed |
 | Vietnamese (vi) | not started | not started | not reviewed |

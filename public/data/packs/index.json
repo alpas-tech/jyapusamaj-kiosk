@@ -88,6 +88,29 @@
       }
     },
     {
+      "code": "ko",
+      "file": "data/packs/ko.json",
+      "format": 1,
+      "version": "f8225c37d1c1",
+      "bytes": 1110733,
+      "sha256": "b27606fecd58f560b9aa80587f7908cbd2427f8ba09f9e31f9a742690d571f68",
+      "offered": false,
+      "review": "draft",
+      "fonts": [
+        {
+          "family": "Pack Text",
+          "file": "fonts/packs/ko.woff2",
+          "role": "text"
+        }
+      ],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
       "code": "es",
       "file": "data/packs/es.json",
       "format": 1,
