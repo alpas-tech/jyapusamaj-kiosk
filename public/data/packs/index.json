@@ -111,6 +111,29 @@
       }
     },
     {
+      "code": "th",
+      "file": "data/packs/th.json",
+      "format": 1,
+      "version": "cad9f9b26a85",
+      "bytes": 2085195,
+      "sha256": "9ff3047dd8e331ff1fa17bcaade8476d29bcdcd07637fd1921dc24ec0b560bf4",
+      "offered": false,
+      "review": "draft",
+      "fonts": [
+        {
+          "family": "Pack Text",
+          "file": "fonts/packs/th.woff2",
+          "role": "text"
+        }
+      ],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
       "code": "vi",
       "file": "data/packs/vi.json",
       "format": 1,
