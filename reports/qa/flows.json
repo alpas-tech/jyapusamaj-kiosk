@@ -1,117 +1,117 @@
 {
- "ran": "2026-12-23T07:55:51.980Z",
+ "ran": "2026-12-23T08:03:34.090Z",
  "passed": 22,
  "total": 22,
  "results": [
   {
    "test": "the page holds no PIN, no admin screen and no way to unlock",
    "ok": true,
-   "ms": 10066
+   "ms": 10174
   },
   {
    "test": "changing language keeps the topic",
    "ok": true,
-   "ms": 11394
+   "ms": 11424
   },
   {
    "test": "subtitles follow the narration clock",
    "ok": true,
-   "ms": 11569
+   "ms": 11605
   },
   {
    "test": "configuration from the native app is applied live",
    "ok": true,
-   "ms": 1593
+   "ms": 1430
   },
   {
    "test": "changing language keeps the place in a story",
    "ok": true,
-   "ms": 13050
+   "ms": 12899
   },
   {
    "test": "volume and mute reach the native app",
    "ok": true,
-   "ms": 2010
+   "ms": 1595
   },
   {
    "test": "native pause and resume hold the story",
    "ok": true,
-   "ms": 2752
-  },
-  {
-   "test": "quiz can be finished",
-   "ok": true,
-   "ms": 3170
+   "ms": 2269
   },
   {
    "test": "only one voice at a time",
    "ok": true,
-   "ms": 4601
+   "ms": 3245
+  },
+  {
+   "test": "quiz can be finished",
+   "ok": true,
+   "ms": 2851
   },
   {
    "test": "search finds a topic with the on-screen keyboard",
    "ok": true,
-   "ms": 1696
-  },
-  {
-   "test": "holding the mark for five seconds asks the native app, a short press does not",
-   "ok": true,
-   "ms": 18306
+   "ms": 1297
   },
   {
    "test": "an unknown address offers a way home",
    "ok": true,
-   "ms": 1170
+   "ms": 362
   },
   {
    "test": "puzzle can be solved",
    "ok": true,
-   "ms": 6301
+   "ms": 5093
+  },
+  {
+   "test": "holding the mark for five seconds asks the native app, a short press does not",
+   "ok": true,
+   "ms": 18334
   },
   {
    "test": "ordering game can be won",
    "ok": true,
-   "ms": 3649
+   "ms": 3965
   },
   {
    "test": "memory game can be won",
    "ok": true,
-   "ms": 14608
+   "ms": 14649
   },
   {
    "test": "works with the network cut after the first load",
    "ok": true,
-   "ms": 12790
+   "ms": 13191
   },
   {
    "test": "attract to welcome to home, Nepal Bhasa by default",
    "ok": true,
-   "ms": 1128
+   "ms": 1224
   },
   {
    "test": "idle session warns, then resets everything",
    "ok": true,
-   "ms": 6247
+   "ms": 6233
   },
   {
    "test": "the warning can be dismissed",
    "ok": true,
-   "ms": 4953
+   "ms": 4634
   },
   {
    "test": "no reset while narration plays; reset after it stops",
    "ok": true,
-   "ms": 12238
+   "ms": 12787
   },
   {
    "test": "no reset while a video plays",
    "ok": true,
-   "ms": 8685
+   "ms": 8664
   },
   {
    "test": "a broken recording does not hold the session open",
    "ok": true,
-   "ms": 6225
+   "ms": 6331
   }
  ]
 }

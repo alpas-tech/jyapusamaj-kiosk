@@ -103,3 +103,27 @@ video::cue { background: rgb(var(--scrim) / .72); color: var(--on-photo); font-s
 .viewer-cap a { justify-self: start; } .viewer-cap .scan { justify-self: start; margin-top: .5rem; } .viewer-cap b { font: 600 1.45rem/1.2 var(--display); color: var(--ink); }
 .viewer-cap > span:not(.credit) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .viewer-cap .credit { color: var(--ink-3); opacity: 1; }
+
+/* ---------- shots: one rigid camera move per scene, timed to its narration ---------- */
+.shot { position: absolute; inset: 0; overflow: hidden; background: var(--charcoal); }
+.shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 45%; backface-visibility: hidden; }
+.shot.mv > picture img, .shot.mv > img { will-change: transform; animation: var(--mv, mv0) var(--shot, 12s) cubic-bezier(.33, 0, .3, 1) both; animation-play-state: var(--ps, running); }
+.shot.mv0 { --mv: mv0; } .shot.mv1 { --mv: mv1; } .shot.mv2 { --mv: mv2; } .shot.mv3 { --mv: mv3; } .shot.mv4 { --mv: mv4; } .shot.mv5 { --mv: mv5; }
+.shot.mv1 img { transform-origin: 50% 30%; }
+@keyframes mv0 { from { transform: scale(1); } to { transform: scale(1.08); } }                                   /* slow push in */
+@keyframes mv1 { from { transform: scale(1.01); } to { transform: scale(1.08); } }                                /* push towards the upper third */
+@keyframes mv2 { from { transform: scale(1.08); } to { transform: scale(1); } }                                   /* pull back to reveal */
+@keyframes mv3 { from { transform: scale(1.08) translateX(-2.5%); } to { transform: scale(1.08) translateX(2.5%); } } /* pan */
+@keyframes mv4 { from { transform: scale(1.08) translateX(2.5%); } to { transform: scale(1.08) translateX(-2.5%); } } /* pan back */
+@keyframes mv5 { from { transform: scale(1.08) translateY(2%); } to { transform: scale(1.08) translateY(-2%); } }     /* rise */
+/* upright or square photographs: the whole picture, over a soft fill of itself; the move is a gentle push only */
+.shot-fit > picture img, .shot-fit > img { object-fit: contain; }
+.shot-fit.mv { --mv: mv0 !important; } .shot-fit.mv img { transform-origin: 50% 50%; }
+.shot-fill { position: absolute; inset: -4%; } .shot-fill img { object-fit: cover; filter: blur(2.4rem) brightness(.42) saturate(.85); animation: none !important; }
+:root[data-motion=reduced] .shot img { animation: none !important; }
+:root[data-quality=low] .shot-fill img { filter: brightness(.35); }
+/* opening title card */
+.story-card { position: absolute; inset-inline: 0; top: 34%; z-index: 3; display: grid; justify-items: center; gap: .6rem; text-align: center; pointer-events: none; color: var(--on-photo); text-shadow: 0 .2rem 2rem rgb(0 0 0 / .6); animation: card 5.2s var(--ease) both; }
+.story-card .kicker { font-size: 1.35rem; letter-spacing: .18em; text-transform: uppercase; opacity: .85; } .story-card h2 { font-family: var(--display); font-size: 4.6rem; line-height: 1.05; max-width: 70%; }
+@keyframes card { 0% { opacity: 0; transform: translateY(.8rem); } 14% { opacity: 1; transform: none; } 72% { opacity: 1; } 100% { opacity: 0; } }
+:root[data-motion=reduced] .story-card { animation: card-still 5.2s linear both; } @keyframes card-still { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }

@@ -44,14 +44,19 @@ const sign = () => document.documentElement.dir === 'rtl' ? -1 : 1;
 /** Flows its children into screen-sized pages (CSS columns) so long text is read like a book, not a web page. */
 export function Paged({ children, id, className = '' }: { children: ReactNode; id: string; className?: string }) {
   const box = useRef<HTMLDivElement>(null); const [n, setN] = useState(1); const [i, setI] = useState(0); const t = useT(); const x0 = useRef<number | null>(null);
+  // Columns flow in the direction of their container. When every text inside runs the other way from the screen (English shown
+  // in an Arabic layout, say), the pages follow the text, so the reader starts at the right page.
+  const [dir, setDir] = useState<string | undefined>(); const sg = () => dir ? (dir === 'rtl' ? -1 : 1) : sign();
+  useLayoutEffect(() => { const b = box.current; if (!b) return; const ds = [...b.querySelectorAll('[dir]')].map(x => x.getAttribute('dir')); const doc = document.documentElement.dir || 'ltr';
+    const own = ds.length && ds.every(d => d === ds[0]) && ds[0] !== doc ? ds[0]! : undefined; if (own !== dir) setDir(own); });
   const gap = () => parseFloat(getComputedStyle(box.current!).columnGap) || 0;
   const measure = useCallback(() => { const b = box.current; if (!b) return; const c = Math.max(1, Math.round((b.scrollWidth + gap()) / (b.clientWidth + gap()))); setN(c); setI(v => Math.min(v, c - 1)); }, []);
   useLayoutEffect(() => { setI(0); measure(); const ro = new ResizeObserver(measure); ro.observe(box.current!); document.fonts?.ready.then(measure); return () => ro.disconnect(); }, [id, measure]);
   useLayoutEffect(measure);
-  useEffect(() => { const b = box.current; if (b) b.scrollTo({ left: sign() * i * (b.clientWidth + gap()), behavior: i === 0 && Math.abs(b.scrollLeft) < 2 ? 'auto' : 'smooth' }); }, [i, n]);
+  useEffect(() => { const b = box.current; if (b) b.scrollTo({ left: sg() * i * (b.clientWidth + gap()), behavior: i === 0 && Math.abs(b.scrollLeft) < 2 ? 'auto' : 'smooth' }); }, [i, n, dir]);
   const go = (d: number) => setI(v => Math.max(0, Math.min(n - 1, v + d)));
   return <div className={`paged ${className}`}>
-    <div className="paged-box" ref={box} onPointerDown={e => { x0.current = e.clientX; }} onPointerUp={e => { if (x0.current !== null && Math.abs(e.clientX - x0.current) > 60) go((e.clientX < x0.current ? 1 : -1) * sign()); x0.current = null; }}>{children}</div>
+    <div className="paged-box" dir={dir} ref={box} onPointerDown={e => { x0.current = e.clientX; }} onPointerUp={e => { if (x0.current !== null && Math.abs(e.clientX - x0.current) > 60) go((e.clientX < x0.current ? 1 : -1) * sg()); x0.current = null; }}>{children}</div>
     {n > 1 && <div className="pager"><Btn icon="prev" kind="quiet" disabled={i === 0} onClick={() => go(-1)} aria-label={t('previous')} /><span className="pager-n" dir="ltr">{i + 1} / {n}</span><Btn icon="next" kind="quiet" disabled={i >= n - 1} onClick={() => go(1)} aria-label={t('next')} /></div>}
   </div>;
 }

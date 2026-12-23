@@ -3,20 +3,32 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useData, useT, useText, url, useLang, htmlLang } from '../data';
 import { go } from '../router';
-import { Btn, Icon, LangNote, LivingPhoto, Credit, Tx, mmss } from '../ui/kit';
+import { Btn, Icon, LangNote, Credit, Tx, mmss } from '../ui/kit';
 import { Seek, SPEEDS, VideoStage } from '../ui/Viewer';
-import { quality, Subtitle, loadTiming, useAudioClock, type Timing } from '../components/media';
+import { quality, Subtitle, loadTiming, useAudioClock, Picture, type Timing } from '../components/media';
 import { Narrator } from '../components/Narrator';
 import { LangSwitch, VolumeControl, NotFound } from '../App';
 import { set, useSettings } from '../core/store';
 import { playBed, duck, stopBed } from '../components/bed';
 import type { Photo, Story, Entity } from '../types';
 
+// A scene shows its own photograph; otherwise one of the topic's, but never the picture of the scene before: then the scene's
+// own labelled drawing tells its part instead, so a story with one photograph is not the same image five times.
 function sceneVisual(s: Story, e: Entity, n: number): { photo: Photo | null; image: string } {
   const sc = s.scenes[n]; if (sc.photo) return { photo: sc.photo, image: sc.image };
-  const pool = [e.photos.hero, ...e.photos.gallery].filter(Boolean) as Photo[]; return { photo: pool.length ? pool[n % pool.length] : null, image: sc.image };
+  const pool = [e.photos.hero, ...e.photos.gallery].filter(Boolean) as Photo[]; const p = pool.length ? pool[n % pool.length] : null;
+  const before = n > 0 ? sceneVisual(s, e, n - 1).photo : null;
+  return { photo: p && before && p.id === before.id && sc.image ? null : p, image: sc.image };
 }
 const RETURN = 15;
+/** One camera move per scene, the length of its narration, so each shot lands instead of looping. Always a rigid move of the whole
+ *  photograph (≤ 8 % zoom); upright and square photographs are shown whole over a soft fill of themselves, so no one is cropped. */
+const hash = (x: string) => [...x].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+function Shot({ p, move, dur, playing }: { p: Photo; move: number; dur: number; playing: boolean }) {
+  const fit = p.w / p.h < 1.25; const moving = quality() !== 'low';
+  return <div className={`shot ${fit ? 'shot-fit' : ''} ${moving ? `mv mv${move}` : ''}`} style={{ ['--shot' as string]: `${Math.max(6, dur + 1.5)}s`, ['--ps' as string]: playing ? 'running' : 'paused' }}>
+    {fit && <div className="shot-fill" aria-hidden="true"><img src={url(p.webp?.small ?? p.small)} alt="" /></div>}<Picture p={p} eager /></div>;
+}
 export function StoryPlayer({ id }: { id: string }) { const { storyById } = useData(); const s = storyById.get(id); return s ? <Player key={s.id} s={s} /> : <NotFound />; }
 function Player({ s }: { s: Story }) {
   const { byId } = useData(); const t = useT(); const tx = useText(); const { lang } = useLang(); const { captions, reduced } = useSettings(); const e = byId.get(s.entityId)!;
@@ -51,8 +63,9 @@ function Player({ s }: { s: Story }) {
   const inScene = pending.current ?? now;
   const sceneDur = v?.duration ?? 0; const ns = s.scenes.length; const fs = document.fullscreenEnabled;
   return <div className={`story ${ui || !playing || ended ? 'ui' : ''} ${playing && !ended ? 'playing' : ''}`} onPointerMove={wake} onPointerDown={wake}>
-    <div className="story-stage" onClick={() => playing ? (ui ? setPlaying(false) : wake()) : toggle()}>{s.scenes.map((sc, i) => { if (Math.abs(i - n) > 1) return null; const x = sceneVisual(s, e, i); return <div key={sc.n} className={`scene ${i === n ? 'on' : ''}`}>{x.photo ? <LivingPhoto p={x.photo} seed={i} playing={i === n && playing} /> : <img src={url(x.image)} alt="" className="scene-recon" />}</div>; })}</div>
+    <div className="story-stage" onClick={() => playing ? (ui ? setPlaying(false) : wake()) : toggle()}>{s.scenes.map((sc, i) => { if (Math.abs(i - n) > 1) return null; const x = sceneVisual(s, e, i); return <div key={sc.n} className={`scene ${i === n ? 'on' : ''}`}>{x.photo ? <Shot p={x.photo} move={(i + hash(s.id)) % 6} dur={voices[i]?.duration ?? 8} playing={i === n && playing} /> : <img src={url(x.image)} alt="" className="scene-recon" />}</div>; })}</div>
     <div className="story-shade" />
+    {n === 0 && !ended && <div className="story-card" aria-hidden="true" key={lang}><Tx txt={tx.title(e)} as="span" className="kicker" /><Tx txt={title} as="h2" /></div>}
     <header className="story-head"><Btn icon="back" kind="glass" onClick={close}>{t('back')}</Btn>
       <div className="story-title"><Tx txt={title} as="span" className="kicker" /><Tx key={`${n}${heading.lang}`} txt={heading} as="h1" />
         <div className="story-scenes">{s.scenes.map((sc, i) => <button key={sc.n} className={i < n || ended ? 'done' : i === n ? 'on' : ''} onClick={() => { to(i); setPlaying(true); }} aria-label={`${t('scene')} ${i + 1}`} aria-current={i === n ? 'step' : undefined}><i style={i === n && !ended ? { width: `${sceneDur ? Math.min(100, inScene / sceneDur * 100) : 0}%` } : undefined} /></button>)}<span className="story-n">{t('scene')} {n + 1} / {ns}</span></div></div>
