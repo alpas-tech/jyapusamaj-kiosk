@@ -82,7 +82,7 @@ export function registry() {
       }
     }
     writeJSON(path.join(P.manifests, 'VIDEO_MANIFEST.json'), { generated: today,
-      _note: 'authenticFootage: licensed third-party video, unedited apart from transcoding and audio level-matching. films: original story productions assembled from the licensed photographs in IMAGE_MANIFEST, with synthetic narration and labelled depth-parallax motion.',
+      _note: 'authenticFootage: licensed third-party video, unedited apart from transcoding and audio level-matching. films: original story productions assembled from the licensed photographs in IMAGE_MANIFEST, with synthetic narration; photographs move only by whole-picture pan and zoom.',
       authenticFootage: AV.map(v => ({ id: v.id, entityIds: v.entityIds, file: v.file, poster: v.poster, bytes: v.bytes, ...v.processing, creator: v.creator, licence: v.licence, sourceUrl: v.sourceUrl, originalFile: v.originalFile, originalSha256: v.originalSha256, authenticity: v.authenticity })), films, totals: Object.fromEntries(['new', 'ne', 'en'].map(l => [l, { films: films.filter(x => x.lang === l).length, minutes: +(films.filter(x => x.lang === l).reduce((s, x) => s + x.duration, 0) / 60).toFixed(1), bytes: films.filter(x => x.lang === l).reduce((s, x) => s + (x.bytes ?? 0), 0) }])) });
 
     // ---------------- audio
@@ -110,7 +110,7 @@ export function registry() {
     for (const c of narr.clips) (engines[`${c.engine}|${c.modelLicence}`] ??= []).push(`${c.lang}/${c.id}`);
     for (const [k, ids] of Object.entries(engines)) { const [engine, l] = k.split('|'); const L = licenceInfo(l); (lic[`model:${engine}`] = { ...L, family: l, engine, labels: new Set([l]), assets: { image: [], audio: ids, model: [engine] } }); }
     const obligations = {
-      'CC BY-SA': 'Credit creator + licence on screen (Credit line) and in the About screen; adapted derivatives (resized, WebP, depth parallax, film frames) are distributed under the same licence.',
+      'CC BY-SA': 'Credit creator + licence on screen (Credit line) and in the About screen; adapted derivatives (resized, WebP, film frames) are distributed under the same licence.',
       'CC BY': 'Credit creator + licence on screen and in the About screen.',
       'CC-BY-NC-4.0': 'NON-COMMERCIAL: the Nepal Bhasa narration produced with this model may not be used commercially. A public/commercial deployment needs a commercially licensed Nepal Bhasa voice or human recordings.',
     };

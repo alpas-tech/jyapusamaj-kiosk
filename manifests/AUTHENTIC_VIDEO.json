@@ -102,6 +102,67 @@
           "audio static gain -9.19 dB + −1.5 dBTP limiter"
         ]
       }
+    },
+    {
+      "id": "vid-kartik-naach-pakhrin",
+      "entityIds": [
+        "kartik-nach"
+      ],
+      "title": "Kartik Naach performance",
+      "description": "Costumed dancers perform a scene of Kartik Naach on the open-air stage at night before a seated audience; drummers play two-headed barrel drums behind them.",
+      "place": "Kartik Naach stage (the source names only the event; Kartik Naach is staged in Patan Durbar Square). Post-2015 scaffolding is visible on the temple behind.",
+      "recorded": "Not stated; published on Flickr by 2019-04-07 (Commons date). The same photographer's Kartik Naach photographs are dated November 2018.",
+      "creator": "S Pakhrin",
+      "source": "Wikimedia Commons (from Flickr, licence confirmed by FlickreviewR/Victuallers 2020-06-04)",
+      "sourceTitle": "File:Kartik Naach video.ogv",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kartik_Naach_video.ogv",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Kartik_Naach_video.ogv",
+      "flickrUrl": "https://www.flickr.com/photos/kathmandu/33682671818/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "permissions": {
+        "commercial": true,
+        "modification": true,
+        "redistribution": true,
+        "attributionRequired": true,
+        "shareAlike": false
+      },
+      "sourceFile": {
+        "name": "Kartik_Naach_video.ogv",
+        "format": "Theora 1920x1080 30 fps + Vorbis 48 kHz stereo, 81.5 s",
+        "bytes": 156598075,
+        "sha1": "b97b1d9be41911fbcdbde0900b3b5ea149dc35b5",
+        "sha1MatchesCommons": true,
+        "sha256": "69f0a9b858d3a72701a20324a16b42c1884f0dbf658d5315283178213838167a",
+        "deleted": "after transcoding (disk budget); re-download from originalUrl"
+      },
+      "originalFile": "production/video-src/kartik-naach-video.mp4",
+      "originalSha256": "f6907896156b84f493c6ab249a321627129aea7aff3c0f1d6f262f18909edf43",
+      "originalNote": "Full-length H.264 High CRF 19 (≤10 Mb/s) 1920x1080 + AAC 192 kb/s transcode of the source; no cut, no level change.",
+      "downloaded": "2026-12-22",
+      "authenticity": "authentic-video",
+      "consent": "Public festival performance on an open stage before a large audience; published openly by the videographer under CC BY. Some dancers appear young: this is their public role in the festival, not a private rite.",
+      "culturalContext": "Kartik Naach is a public dance-drama of Patan; use only on the kartik-nach topic and its story, not as generic background.",
+      "identificationEvidence": "Commons title and description 'Kartik Naach video', category Kartik dance; frames show the costumed Kartik Naach dancers on the stage with khin-type drummers, matching the same photographer's 'Kartik Naach 2018' photographs.",
+      "curatedBy": "media agent r3c2 (media round 3)",
+      "file": "media/video/vid-kartik-naach-pakhrin.mp4",
+      "poster": "media/video/vid-kartik-naach-pakhrin.jpg",
+      "bytes": 47644880,
+      "processing": {
+        "sha256": "f6907896156b84f493c6ab249a321627129aea7aff3c0f1d6f262f18909edf43",
+        "duration": 81.5,
+        "width": 1920,
+        "height": 1080,
+        "gainDb": -5.48,
+        "inputLUFS": -12.52,
+        "outputLUFS": -18.08,
+        "outputTP": -3.85,
+        "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+        "modifications": [
+          "transcoded to H.264/AAC",
+          "audio static gain -5.48 dB + −1.5 dBTP limiter"
+        ]
+      }
     }
   ]
 }

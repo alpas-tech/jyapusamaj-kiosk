@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-23",
   "_note": "Traceability per topic: research source ids (see public/data/knowledge.json sources) → topic → images (IMAGE_MANIFEST ids) / recordings → narration per language → story and films → kiosk route.",
   "topics": [
     {
@@ -65,7 +65,8 @@
       },
       "story": null,
       "gaps": [
-        "No Commons file identifies the Patan Rajkulo canal. \"Rajkulo\" returns only a Muktinath water stream; \"Raj Kulo\" matches only low-resolution Sankhu temple photos. Stone spouts (hiti) of Patan exist but show the end-points, not the canal."
+        "No Commons file identifies the Patan Rajkulo canal. \"Rajkulo\" returns only a Muktinath water stream; \"Raj Kulo\" matches only low-resolution Sankhu temple photos. Stone spouts (hiti) of Patan exist but show the end-points, not the canal.",
+        "No licensed photo identifies the Patan Rajkulo canal. Only a Muktinath stream ('Rajkulo' keyword) and a 2009 photo of the Tika Bhairab temple at Lele (the canal's source, not the canal) were found; the temple is setting only and was not used."
       ]
     },
     {
@@ -106,6 +107,7 @@
         "id": "story-rice-cultivation",
         "route": "#/story/story-rice-cultivation",
         "films": {
+          "ne": "media/films/ne/story-rice-cultivation.mp4",
           "en": "media/films/en/story-rice-cultivation.mp4"
         }
       },
@@ -140,7 +142,8 @@
       },
       "story": null,
       "gaps": [
-        "No photo of a Newar planting ritual or of feeding the frogs (byanja nakegu). Category:Rice planting in Nepal holds generic planting outside the valley (Jhapa, Ramechhap, Sauraha) or unlocated; \"Asar Pandhra Celebration.jpg\" is unlocated and not Newar. Plain transplanting photos are already used for ropain-transplanting."
+        "No photo of a Newar planting ritual or of feeding the frogs (byanja nakegu). Category:Rice planting in Nepal holds generic planting outside the valley (Jhapa, Ramechhap, Sauraha) or unlocated; \"Asar Pandhra Celebration.jpg\" is unlocated and not Newar. Plain transplanting photos are already used for ropain-transplanting.",
+        "No photo of a Newar planting ritual or of feeding the frogs. Rice-planting photos on Commons are from Jhapa, Ramechhap, Sarlahi, Chitwan or unidentified places, and the Bungamati/Khokana 2014 harvest photos show wheat threshing in May, not rice rituals."
       ]
     },
     {
@@ -178,6 +181,7 @@
         "id": "story-ropain-transplanting",
         "route": "#/story/story-ropain-transplanting",
         "films": {
+          "ne": "media/films/ne/story-ropain-transplanting.mp4",
           "en": "media/films/en/story-ropain-transplanting.mp4"
         }
       },
@@ -327,7 +331,10 @@
         "src-arch-054"
       ],
       "hero": "photo-pati-rest-house-durbar-square-de-patan-avant-le-s-isme-2-16717682704",
-      "gallery": [],
+      "gallery": [
+        "photo-pati-rest-house-pati-at-chysal-lalitpur-682b88",
+        "photo-pati-rest-house-konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
@@ -358,7 +365,10 @@
         "src-arch-050"
       ],
       "hero": "photo-tiki-jhya-window-patan-durbar-squar-img-3191",
-      "gallery": [],
+      "gallery": [
+        "photo-tiki-jhya-window-view-out-from-a-window-in-patan-966909",
+        "photo-tiki-jhya-window-wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
@@ -388,10 +398,14 @@
         "src-gapa-003"
       ],
       "hero": "photo-araniko-beijing-baitasi-2017-a",
-      "gallery": [],
+      "gallery": [
+        "photo-araniko-une-rue-de-pekin-96023f",
+        "photo-araniko-2021-1-e200b6"
+      ],
       "sceneImages": {
         "story-araniko-4": "photo-araniko-beijing-baitasi-2017-f",
-        "story-araniko-5": "photo-araniko-statue-of-araniko"
+        "story-araniko-5": "photo-araniko-statue-of-araniko",
+        "story-araniko-3": "photo-araniko-yuanemperoralbumkhubilaiportrait-9c01a4-scene-3"
       },
       "recordings": [],
       "videos": [],
@@ -411,6 +425,7 @@
         "id": "story-araniko",
         "route": "#/story/story-araniko",
         "films": {
+          "ne": "media/films/ne/story-araniko.mp4",
           "en": "media/films/en/story-araniko.mp4"
         }
       },
@@ -430,7 +445,9 @@
         "src-gapa-023"
       ],
       "hero": "photo-newar-mask-making-goddess-mahakali-nava-durga",
-      "gallery": [],
+      "gallery": [
+        "photo-newar-mask-making-processional-mask-of-hindu-deity-7ac586"
+      ],
       "sceneImages": {
         "story-newar-mask-making-4": "photo-newar-mask-making-a-newar-g-th-actor-dressed-as-the-goddess-mahakali-performin",
         "story-newar-mask-making-3": "photo-newar-mask-making-collection-of-traditional-nepalese-masks"
@@ -453,6 +470,7 @@
         "id": "story-newar-mask-making",
         "route": "#/story/story-newar-mask-making",
         "films": {
+          "ne": "media/films/ne/story-newar-mask-making.mp4",
           "en": "media/films/en/story-newar-mask-making.mp4"
         }
       },
@@ -503,7 +521,9 @@
       ],
       "hero": "photo-paubha-painting-anonymous-painted-banner-paubha-of-goddess-ushnishavijaya-wi",
       "gallery": [
-        "photo-paubha-painting-paubha-painting-of-bejeweled-buddha-preaching-1648-ce-nepal"
+        "photo-paubha-painting-paubha-painting-of-bejeweled-buddha-preaching-1648-ce-nepal",
+        "photo-paubha-painting-vasudhara-mandala-e3fb81",
+        "photo-paubha-painting-mandala-of-chandra-god-of-the-moon-4ed85a"
       ],
       "sceneImages": {
         "story-paubha-painting-3": "photo-paubha-painting-paubha-waumha-tara"
@@ -529,6 +549,7 @@
         "id": "story-paubha-painting",
         "route": "#/story/story-paubha-painting",
         "films": {
+          "ne": "media/films/ne/story-paubha-painting.mp4",
           "en": "media/films/en/story-paubha-painting.mp4"
         }
       },
@@ -637,6 +658,7 @@
         "id": "story-haku-patasi",
         "route": "#/story/story-haku-patasi",
         "films": {
+          "ne": "media/films/ne/story-haku-patasi.mp4",
           "en": "media/films/en/story-haku-patasi.mp4"
         }
       },
@@ -673,6 +695,7 @@
       },
       "story": null,
       "gaps": [
+        "Every photograph of Ihi on Commons (Bel Marriage, Bel Marriage02, Ihi welcome 2011, 'Newar girls performing the Ihi Ceremony' (British Library, early 20th century), 'बेल विवाह (इंहि)' 1 and 2) shows identifiable children during the rite itself, which protocol rule 4 excludes. No photograph of the garments or jewellery alone, and no museum object identified as Ihi dress, was found. The labelled drawing stays.",
         "Withdrawn at review: the only photos show an identifiable girl at the conclusion of the Bahra seclusion rite, a private rite of passage (protocol rule 4, children). The topic uses its labelled reconstruction illustration."
       ]
     },
@@ -812,7 +835,8 @@
       },
       "story": null,
       "gaps": [
-        "No file identified as Newar kalli. \"Kalii.jpg\" is a temple door in Panauti; \"Bala jewelry\" files are generic antique bangles; museum bronze figures only wear anklets as ornament."
+        "No file identified as Newar kalli. \"Kalii.jpg\" is a temple door in Panauti; \"Bala jewelry\" files are generic antique bangles; museum bronze figures only wear anklets as ornament.",
+        "No file or museum object is identified as a kalli or as a Newar anklet. Museum results are deity figures wearing anklets as ornament and unrelated jewellery (earrings, brooches, necklaces). The labelled drawing stays."
       ]
     },
     {
@@ -993,6 +1017,7 @@
         "id": "story-guthi-system",
         "route": "#/story/story-guthi-system",
         "films": {
+          "ne": "media/films/ne/story-guthi-system.mp4",
           "en": "media/films/en/story-guthi-system.mp4"
         }
       },
@@ -1097,6 +1122,7 @@
         "id": "story-kuber-singh",
         "route": "#/story/story-kuber-singh",
         "films": {
+          "ne": "media/films/ne/story-kuber-singh.mp4",
           "en": "media/films/en/story-kuber-singh.mp4"
         }
       },
@@ -1122,7 +1148,8 @@
       ],
       "hero": "photo-lost-wax-metal-casting-idols-of-patan-museum-20180922-161701",
       "gallery": [
-        "photo-lost-wax-metal-casting-bodhisattva-avalokiteshvara-seated-with-hand-b7afa8"
+        "photo-lost-wax-metal-casting-bodhisattva-avalokiteshvara-seated-with-hand-b7afa8",
+        "photo-lost-wax-metal-casting-avalokiteshvara-the-bodhisattva-of-infinite--bcaa72"
       ],
       "sceneImages": {},
       "recordings": [],
@@ -1143,6 +1170,7 @@
         "id": "story-lost-wax-metal-casting",
         "route": "#/story/story-lost-wax-metal-casting",
         "films": {
+          "ne": "media/films/ne/story-lost-wax-metal-casting.mp4",
           "en": "media/films/en/story-lost-wax-metal-casting.mp4"
         }
       },
@@ -1160,7 +1188,9 @@
         "src-cloth-009"
       ],
       "hero": "photo-newar-handloom-weaving-newar-women-weavers-1920s",
-      "gallery": [],
+      "gallery": [
+        "photo-newar-handloom-weaving-cottage-industry-edee4c"
+      ],
       "sceneImages": {
         "story-newar-handloom-weaving-4": "photo-newar-handloom-weaving-newar-women-weavers-1920s-scene-4"
       },
@@ -1182,6 +1212,7 @@
         "id": "story-newar-handloom-weaving",
         "route": "#/story/story-newar-handloom-weaving",
         "films": {
+          "ne": "media/films/ne/story-newar-handloom-weaving.mp4",
           "en": "media/films/en/story-newar-handloom-weaving.mp4"
         }
       },
@@ -1276,7 +1307,9 @@
         "photo-repousse-metalwork-patan-durbar-squar-img-3177"
       ],
       "sceneImages": {},
-      "recordings": [],
+      "recordings": [
+        "rec-boudha-metalworkers-2014"
+      ],
       "videos": [],
       "illustration": "/media/illustrations/repousse-metalwork.svg",
       "narration": {
@@ -1400,6 +1433,7 @@
         "id": "story-nepal-bhasa-revival",
         "route": "#/story/story-nepal-bhasa-revival",
         "films": {
+          "ne": "media/films/ne/story-nepal-bhasa-revival.mp4",
           "en": "media/films/en/story-nepal-bhasa-revival.mp4"
         }
       },
@@ -1423,7 +1457,8 @@
       ],
       "sceneImages": {
         "story-newar-heritage-preservation-2": "photo-newar-heritage-preservation-building-after-earthquake-pathan-darbar-square",
-        "story-newar-heritage-preservation-4": "photo-newar-heritage-preservation-bhai-dega-temple-under-reconstruction-patan-durbar-square"
+        "story-newar-heritage-preservation-4": "photo-newar-heritage-preservation-bhai-dega-temple-under-reconstruction-patan-durbar-square",
+        "story-newar-heritage-preservation-5": "photo-newar-heritage-preservation-patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-scene-5"
       },
       "recordings": [],
       "videos": [],
@@ -1443,6 +1478,7 @@
         "id": "story-newar-heritage-preservation",
         "route": "#/story/story-newar-heritage-preservation",
         "films": {
+          "ne": "media/films/ne/story-newar-heritage-preservation.mp4",
           "en": "media/films/en/story-newar-heritage-preservation.mp4"
         }
       },
@@ -1460,7 +1496,9 @@
       ],
       "hero": null,
       "gallery": [],
-      "sceneImages": {},
+      "sceneImages": {
+        "story-saptapatal-pond-1": "photo-saptapatal-pond-lagan-thura-southern-stupa-b4f15b-scene-1"
+      },
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/saptapatal-pond.svg",
@@ -1479,11 +1517,13 @@
         "id": "story-saptapatal-pond",
         "route": "#/story/story-saptapatal-pond",
         "films": {
+          "ne": "media/films/ne/story-saptapatal-pond.mp4",
           "en": "media/films/en/story-saptapatal-pond.mp4"
         }
       },
       "gaps": [
-        "No Commons photo of the pond itself (before or after the 2020s revival); Lagankhel category holds only bus park, market and temple views."
+        "No Commons photo of the pond itself (before or after the 2020s revival); Lagankhel category holds only bus park, market and temple views.",
+        "No photograph of the pond itself, before or after the August 2026 restoration. 'Lagankhel Buspark.jpg' says the bus park 'used to be a pond' but does not name Saptapatal, so it is not used. Scene 1 now has a photograph of the southern Ashoka stupa beside which the pond lay (setting only); the hero and scenes 2-4 keep their drawings."
       ]
     },
     {
@@ -1496,7 +1536,7 @@
         "src-music-027",
         "src-music-026"
       ],
-      "hero": null,
+      "hero": "photo-asta-matrika-dance-patan-kaumari-ga-pyakha-f9736c",
       "gallery": [],
       "sceneImages": {
         "story-asta-matrika-dance-patan-1": "photo-asta-matrika-dance-patan-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-scene-1",
@@ -1520,12 +1560,11 @@
         "id": "story-asta-matrika-dance-patan",
         "route": "#/story/story-asta-matrika-dance-patan",
         "films": {
+          "ne": "media/films/ne/story-asta-matrika-dance-patan.mp4",
           "en": "media/films/en/story-asta-matrika-dance-patan.mp4"
         }
       },
-      "gaps": [
-        "Re-checked after the search outage: no photo of the Patan Asta Matrika (Gaan Pyakhan) dance on Commons. 'Nyatamaru Ajima Pyakhan' (Kathmandu) is a different dance, so not used. Mul Chowk setting photos cover scenes 1 and 4 only."
-      ]
+      "gaps": []
     },
     {
       "id": "charya-nritya",
@@ -1559,7 +1598,8 @@
       },
       "story": null,
       "gaps": [
-        "Re-checked after the outage: the only Charya Nritya photos (Pranata.jpg, Nibedana.jpg) show the Assamese Gaud-kamrupi form, not Newar Charya Nritya."
+        "Re-checked after the outage: the only Charya Nritya photos (Pranata.jpg, Nibedana.jpg) show the Assamese Gaud-kamrupi form, not Newar Charya Nritya.",
+        "Only Assamese Gaud-kamrupi Charya Nritya photos (Pranata.jpg, Nibedana.jpg) and Tibetan sculptures of Vajrayogini exist; no photo of Newar Charya Nritya."
       ]
     },
     {
@@ -1621,11 +1661,13 @@
         "id": "story-dyo-pyakhan-bode",
         "route": "#/story/story-dyo-pyakhan-bode",
         "films": {
+          "ne": "media/films/ne/story-dyo-pyakhan-bode.mp4",
           "en": "media/films/en/story-dyo-pyakhan-bode.mp4"
         }
       },
       "gaps": [
-        "Re-checked after the outage: only Nil Barahi temple photos in Kathmandu and Bode/Thimi Bisket photos turn up. No photo of the Bode Nil Barahi dance."
+        "Re-checked after the outage: only Nil Barahi temple photos in Kathmandu and Bode/Thimi Bisket photos turn up. No photo of the Bode Nil Barahi dance.",
+        "No photo of the Bode Nil Barahi dance. Category:Bode, Nepal holds village views; 'Bode 2026' photos show a temple and sky; the Nil Barahi temple category is the Kathmandu Hanuman Dhoka temple; 'नीलबाराही मन्दिर.jpg' has no place stated."
       ]
     },
     {
@@ -1660,11 +1702,13 @@
         "id": "story-halchowk-bhairab-dance",
         "route": "#/story/story-halchowk-bhairab-dance",
         "films": {
+          "ne": "media/films/ne/story-halchowk-bhairab-dance.mp4",
           "en": "media/films/en/story-halchowk-bhairab-dance.mp4"
         }
       },
       "gaps": [
-        "Re-checked after the outage: Category:Bhairab Naach fails the licence filter. 'Bhairab, Nyatabhulu Ajima Naach' shows a different (Naradevi) dance. Halchok hits are landscape views only."
+        "Re-checked after the outage: Category:Bhairab Naach fails the licence filter. 'Bhairab, Nyatabhulu Ajima Naach' shows a different (Naradevi) dance. Halchok hits are landscape views only.",
+        "No photo identified as the Halchok Akash Bhairab (Sawa Bhakku) dance. 'Akash Bhairab, Hanuman Dhoka' (2026) shows the Indra Chowk mask, not the dance; 'Indrajatra dance.jpg' shows unnamed masked deities (used for yenya-indra-jatra instead)."
       ]
     },
     {
@@ -1681,14 +1725,20 @@
         "src-gapb-040"
       ],
       "hero": "photo-kartik-nach-kartik-naach-32231763927",
-      "gallery": [],
+      "gallery": [
+        "photo-kartik-nach-kartik-naach-32231585887-c5ae54",
+        "photo-kartik-nach-kartik-naach-32231450667-0c63cd",
+        "photo-kartik-nach-kartik-dance-03-743efa"
+      ],
       "sceneImages": {
         "story-kartik-nach-2": "photo-kartik-nach-kartik-naach-47351359422",
         "story-kartik-nach-3": "photo-kartik-nach-kartik-naach-47173446421",
         "story-kartik-nach-5": "photo-kartik-nach-kartik-naach-46488801075"
       },
       "recordings": [],
-      "videos": [],
+      "videos": [
+        "vid-kartik-naach-pakhrin"
+      ],
       "illustration": "/media/illustrations/kartik-nach.svg",
       "narration": {
         "new": null,
@@ -1705,6 +1755,7 @@
         "id": "story-kartik-nach",
         "route": "#/story/story-kartik-nach",
         "films": {
+          "ne": "media/films/ne/story-kartik-nach.mp4",
           "en": "media/films/en/story-kartik-nach.mp4"
         }
       },
@@ -1740,6 +1791,7 @@
         "id": "story-kumha-pyakhan",
         "route": "#/story/story-kumha-pyakhan",
         "films": {
+          "ne": "media/films/ne/story-kumha-pyakhan.mp4",
           "en": "media/films/en/story-kumha-pyakhan.mp4"
         }
       },
@@ -1759,7 +1811,9 @@
       ],
       "hero": "photo-lakhe-dance-mipwa-lakhey-patan-lalitpur",
       "gallery": [
-        "photo-lakhe-dance-croud-durind-the-lakhe-dance"
+        "photo-lakhe-dance-croud-durind-the-lakhe-dance",
+        "photo-lakhe-dance-mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2",
+        "photo-lakhe-dance-mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378"
       ],
       "sceneImages": {
         "story-lakhe-dance-5": "photo-lakhe-dance-mipwa-lakhey-performing-at-patan-durbar-square2-lalitpur-nep",
@@ -1783,6 +1837,7 @@
         "id": "story-lakhe-dance",
         "route": "#/story/story-lakhe-dance",
         "films": {
+          "ne": "media/films/ne/story-lakhe-dance.mp4",
           "en": "media/films/en/story-lakhe-dance.mp4"
         }
       },
@@ -1818,11 +1873,13 @@
         "id": "story-mahakali-pyakhan",
         "route": "#/story/story-mahakali-pyakhan",
         "films": {
+          "ne": "media/films/ne/story-mahakali-pyakhan.mp4",
           "en": "media/films/en/story-mahakali-pyakhan.mp4"
         }
       },
       "gaps": [
-        "Re-checked after the outage: all hits are Bhaktapur Navadurga (Gatha) dancers dressed as Mahakali. That is a different dance from Mahakali Pyakhan, so none was used."
+        "Re-checked after the outage: all hits are Bhaktapur Navadurga (Gatha) dancers dressed as Mahakali. That is a different dance from Mahakali Pyakhan, so none was used.",
+        "All Nepalese hits are Bhaktapur Navadurga (Gatha) dancers dressed as Mahakali, which is a different dance; none shows the Mahakali Pyakhan."
       ]
     },
     {
@@ -1860,6 +1917,7 @@
         "id": "story-navadurga-dance",
         "route": "#/story/story-navadurga-dance",
         "films": {
+          "ne": "media/films/ne/story-navadurga-dance.mp4",
           "en": "media/films/en/story-navadurga-dance.mp4"
         }
       },
@@ -1875,7 +1933,9 @@
         "src-fest-009"
       ],
       "hero": "photo-pulukisi-pulu-kisi-dance",
-      "gallery": [],
+      "gallery": [
+        "photo-pulukisi-pulukisi-in-the-streets-371c34"
+      ],
       "sceneImages": {
         "story-pulukisi-3": "photo-pulukisi-pulukishi"
       },
@@ -1897,6 +1957,7 @@
         "id": "story-pulukisi",
         "route": "#/story/story-pulukisi",
         "films": {
+          "ne": "media/films/ne/story-pulukisi.mp4",
           "en": "media/films/en/story-pulukisi.mp4"
         }
       },
@@ -1914,7 +1975,11 @@
         "src-fest-008"
       ],
       "hero": "photo-bhoto-jatra-bhoto-jatra",
-      "gallery": [],
+      "gallery": [
+        "photo-bhoto-jatra-bhoto-jatra-6d0700",
+        "photo-bhoto-jatra-bhoto-jatra4-020c1b",
+        "photo-bhoto-jatra-matsyendranath10-6984df"
+      ],
       "sceneImages": {
         "story-bhoto-jatra-4": "photo-bhoto-jatra-bhoto-jatra5",
         "story-bhoto-jatra-3": "photo-bhoto-jatra-matsyendranath3"
@@ -1937,6 +2002,7 @@
         "id": "story-bhoto-jatra",
         "route": "#/story/story-bhoto-jatra",
         "films": {
+          "ne": "media/films/ne/story-bhoto-jatra.mp4",
           "en": "media/films/en/story-bhoto-jatra.mp4"
         }
       },
@@ -1952,7 +2018,10 @@
         "src-fest-042"
       ],
       "hero": "photo-bisket-jatra-bhairabhnath-and-bisket-jatra",
-      "gallery": [],
+      "gallery": [
+        "photo-bisket-jatra-biskaa-jatra-celebration-903bb5",
+        "photo-bisket-jatra-biska-jatra-of-bhaktapur-7f4b3f"
+      ],
       "sceneImages": {
         "story-bisket-jatra-2": "photo-bisket-jatra-bisket-jatra-chariot-bhaktapur",
         "story-bisket-jatra-3": "photo-bisket-jatra-bisket-jatra-at-taumadhi",
@@ -1979,6 +2048,7 @@
         "id": "story-bisket-jatra",
         "route": "#/story/story-bisket-jatra",
         "films": {
+          "ne": "media/films/ne/story-bisket-jatra.mp4",
           "en": "media/films/en/story-bisket-jatra.mp4"
         }
       },
@@ -2016,6 +2086,7 @@
         "id": "story-buddha-jayanti",
         "route": "#/story/story-buddha-jayanti",
         "films": {
+          "ne": "media/films/ne/story-buddha-jayanti.mp4",
           "en": "media/films/en/story-buddha-jayanti.mp4"
         }
       },
@@ -2033,7 +2104,9 @@
       ],
       "hero": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116064577",
       "gallery": [
-        "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116103935"
+        "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116103935",
+        "photo-gai-jatra-saparu-gai-jatra-at-bhaktapur-9be1ee",
+        "photo-gai-jatra-saparu-people-watching-gai-jatra-at-bhaktapur-f5468b"
       ],
       "sceneImages": {
         "story-gai-jatra-saparu-2": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116072471",
@@ -2061,6 +2134,7 @@
         "id": "story-gai-jatra-saparu",
         "route": "#/story/story-gai-jatra-saparu",
         "films": {
+          "ne": "media/films/ne/story-gai-jatra-saparu.mp4",
           "en": "media/films/en/story-gai-jatra-saparu.mp4"
         }
       },
@@ -2077,7 +2151,8 @@
       ],
       "hero": "photo-gathamuga-charhe-ghantakarna",
       "gallery": [
-        "photo-gathamuga-charhe-plaque-with-local-deity-ghantakarna-and-spou-44e07a"
+        "photo-gathamuga-charhe-plaque-with-local-deity-ghantakarna-and-spou-44e07a",
+        "photo-gathamuga-charhe-mi-pwa-lakhe-3456e8"
       ],
       "sceneImages": {
         "story-gathamuga-charhe-4": "photo-gathamuga-charhe-ghantakarna-gathe-muga"
@@ -2100,6 +2175,7 @@
         "id": "story-gathamuga-charhe",
         "route": "#/story/story-gathamuga-charhe",
         "films": {
+          "ne": "media/films/ne/story-gathamuga-charhe.mp4",
           "en": "media/films/en/story-gathamuga-charhe.mp4"
         }
       },
@@ -2136,11 +2212,13 @@
         "id": "story-ghode-jatra",
         "route": "#/story/story-ghode-jatra",
         "films": {
+          "ne": "media/films/ne/story-ghode-jatra.mp4",
           "en": "media/films/en/story-ghode-jatra.mp4"
         }
       },
       "gaps": [
-        "Re-checked with working search: no Ghode Jatra photo on Commons. The only hit is a photo of the Nepal Army cavalry, not the festival. Tundikhel photos show other events."
+        "Re-checked with working search: no Ghode Jatra photo on Commons. The only hit is a photo of the Nepal Army cavalry, not the festival. Tundikhel photos show other events.",
+        "No photo of Ghode Jatra. Hits are a 2020 cavalry portrait (not the festival), equestrian statues at Tundikhel, a c.1930s Tundikhel view (675 px) and Balkumari Jatra in Thimi (a different festival)."
       ]
     },
     {
@@ -2154,7 +2232,8 @@
       ],
       "hero": "photo-gunla-gunla-festival-at-swayambhunath-stupa",
       "gallery": [
-        "photo-gunla-gunla-bajan-2012"
+        "photo-gunla-gunla-bajan-2012",
+        "photo-gunla-asan-gunla-bajan-da4931"
       ],
       "sceneImages": {
         "story-gunla-2": "photo-gunla-gunla-bajan-swayambhu-scene-2",
@@ -2181,6 +2260,7 @@
         "id": "story-gunla",
         "route": "#/story/story-gunla",
         "films": {
+          "ne": "media/films/ne/story-gunla.mp4",
           "en": "media/films/en/story-gunla.mp4"
         }
       },
@@ -2200,7 +2280,10 @@
         "src-fest-052"
       ],
       "hero": "photo-holi-in-newar-tradition-preparing-for-holi-ritual-in-basantapur-durbar-square-5",
-      "gallery": [],
+      "gallery": [
+        "photo-holi-in-newar-tradition-mangal-bazar-during-holi-festival-1-bb7855",
+        "photo-holi-in-newar-tradition-mangal-bazar-during-holi-festival-3-a271ae"
+      ],
       "sceneImages": {
         "story-holi-in-newar-tradition-2": "photo-holi-in-newar-tradition-preparing-for-holi-ritual-in-basantapur-durbar-square-4",
         "story-holi-in-newar-tradition-3": "photo-holi-in-newar-tradition-preparing-for-holi-ritual-in-basantapur-durbar-square-2",
@@ -2224,6 +2307,7 @@
         "id": "story-holi-in-newar-tradition",
         "route": "#/story/story-holi-in-newar-tradition",
         "films": {
+          "ne": "media/films/ne/story-holi-in-newar-tradition.mp4",
           "en": "media/films/en/story-holi-in-newar-tradition.mp4"
         }
       },
@@ -2242,7 +2326,9 @@
         "src-fest-017"
       ],
       "hero": "photo-krishna-janmashtami-patan-krishna-mandir-patan-durbar-square",
-      "gallery": [],
+      "gallery": [
+        "photo-krishna-janmashtami-patan-hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16"
+      ],
       "sceneImages": {
         "story-krishna-janmashtami-patan-1": "photo-krishna-janmashtami-patan-krishna-mandir-patan-sunita-1-scene-1"
       },
@@ -2264,6 +2350,7 @@
         "id": "story-krishna-janmashtami-patan",
         "route": "#/story/story-krishna-janmashtami-patan",
         "films": {
+          "ne": "media/films/ne/story-krishna-janmashtami-patan.mp4",
           "en": "media/films/en/story-krishna-janmashtami-patan.mp4"
         }
       },
@@ -2281,7 +2368,11 @@
         "src-fest-017"
       ],
       "hero": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp",
-      "gallery": [],
+      "gallery": [
+        "photo-kumbheshwar-janai-purnima-mela-crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577",
+        "photo-kumbheshwar-janai-purnima-mela-women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882",
+        "photo-kumbheshwar-janai-purnima-mela-crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0"
+      ],
       "sceneImages": {
         "story-kumbheshwar-janai-purnima-mela-1": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp3",
         "story-kumbheshwar-janai-purnima-mela-2": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp9",
@@ -2306,6 +2397,7 @@
         "id": "story-kumbheshwar-janai-purnima-mela",
         "route": "#/story/story-kumbheshwar-janai-purnima-mela",
         "films": {
+          "ne": "media/films/ne/story-kumbheshwar-janai-purnima-mela.mp4",
           "en": "media/films/en/story-kumbheshwar-janai-purnima-mela.mp4"
         }
       },
@@ -2343,11 +2435,13 @@
         "id": "story-mataya",
         "route": "#/story/story-mataya",
         "films": {
+          "ne": "media/films/ne/story-mataya.mp4",
           "en": "media/films/en/story-mataya.mp4"
         }
       },
       "gaps": [
-        "Re-checked with working search: no Mataya photos. The 'Mataya' hits are unrelated (people's surnames)."
+        "Re-checked with working search: no Mataya photos. The 'Mataya' hits are unrelated (people's surnames).",
+        "No Mataya photo on Commons; 'Mataya'/'Matya' hits are surnames and Hungarian 'Mátyás' items."
       ]
     },
     {
@@ -2361,7 +2455,10 @@
         "src-fest-032"
       ],
       "hero": "photo-mha-puja-mhapuja-mandala",
-      "gallery": [],
+      "gallery": [
+        "photo-mha-puja-mha-pooja-food-ea47ca",
+        "photo-mha-puja-mhapuja-bwa-15f917"
+      ],
       "sceneImages": {
         "story-mha-puja-2": "photo-mha-puja-mhapuja-mandala-mould",
         "story-mha-puja-4": "photo-mha-puja-mhapuja-bhoy"
@@ -2387,6 +2484,7 @@
         "id": "story-mha-puja",
         "route": "#/story/story-mha-puja",
         "films": {
+          "ne": "media/films/ne/story-mha-puja.mp4",
           "en": "media/films/en/story-mha-puja.mp4"
         }
       },
@@ -2427,6 +2525,7 @@
         "id": "story-mohani-dashain",
         "route": "#/story/story-mohani-dashain",
         "films": {
+          "ne": "media/films/ne/story-mohani-dashain.mp4",
           "en": "media/films/en/story-mohani-dashain.mp4"
         }
       },
@@ -2444,7 +2543,9 @@
       ],
       "hero": "photo-nag-panchami-nag-panchami-at-nag-pokhari-naxal-kathmandu-nepal-070a0773",
       "gallery": [
-        "photo-nag-panchami-tray-snake-poster-naga-panchami"
+        "photo-nag-panchami-tray-snake-poster-naga-panchami",
+        "photo-nag-panchami-devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544",
+        "photo-nag-panchami-devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be"
       ],
       "sceneImages": {
         "story-nag-panchami-2": "photo-nag-panchami-devotees-gathered-to-offer-prayers-during-nag-panchami-festi",
@@ -2468,6 +2569,7 @@
         "id": "story-nag-panchami",
         "route": "#/story/story-nag-panchami",
         "films": {
+          "ne": "media/films/ne/story-nag-panchami.mp4",
           "en": "media/films/en/story-nag-panchami.mp4"
         }
       },
@@ -2511,6 +2613,7 @@
         "id": "story-nepal-sambat-new-year",
         "route": "#/story/story-nepal-sambat-new-year",
         "films": {
+          "ne": "media/films/ne/story-nepal-sambat-new-year.mp4",
           "en": "media/films/en/story-nepal-sambat-new-year.mp4"
         }
       },
@@ -2528,7 +2631,9 @@
       ],
       "hero": "photo-pahan-charhe-pahachare-jatra",
       "gallery": [],
-      "sceneImages": {},
+      "sceneImages": {
+        "story-pahan-charhe-2": "photo-pahan-charhe-nyatamaru-ajima-pyakhan-4f9cca-scene-2"
+      },
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/pahan-charhe.svg",
@@ -2550,6 +2655,7 @@
         "id": "story-pahan-charhe",
         "route": "#/story/story-pahan-charhe",
         "films": {
+          "ne": "media/films/ne/story-pahan-charhe.mp4",
           "en": "media/films/en/story-pahan-charhe.mp4"
         }
       },
@@ -2565,7 +2671,9 @@
         "src-fest-017"
       ],
       "hero": "photo-pancha-dan-dipankar-asan-wk",
-      "gallery": [],
+      "gallery": [
+        "photo-pancha-dan-pancha-dan-festival-in-nepal-4c016c"
+      ],
       "sceneImages": {
         "story-pancha-dan-3": "photo-pancha-dan-dipankar-asan-wk-scene-3"
       },
@@ -2587,6 +2695,7 @@
         "id": "story-pancha-dan",
         "route": "#/story/story-pancha-dan",
         "films": {
+          "ne": "media/films/ne/story-pancha-dan.mp4",
           "en": "media/films/en/story-pancha-dan.mp4"
         }
       },
@@ -2608,11 +2717,14 @@
       ],
       "hero": "photo-rato-machhindranath-jatra-matsyendranath9",
       "gallery": [
-        "photo-rato-machhindranath-jatra-patan-36-festwagen-1976-gje"
+        "photo-rato-machhindranath-jatra-patan-36-festwagen-1976-gje",
+        "photo-rato-machhindranath-jatra-the-idol-of-rato-machhindranath-being-carried-from-t-5e3873",
+        "photo-rato-machhindranath-jatra-rato-machindranath-jatra-1b9d5e"
       ],
       "sceneImages": {
         "story-rato-machhindranath-jatra-3": "photo-rato-machhindranath-jatra-bungadyah-rath",
-        "story-rato-machhindranath-jatra-5": "photo-rato-machhindranath-jatra-bhoto-jatra2"
+        "story-rato-machhindranath-jatra-5": "photo-rato-machhindranath-jatra-bhoto-jatra2",
+        "story-rato-machhindranath-jatra-4": "photo-rato-machhindranath-jatra-the-chariot-of-red-machindranath-3561690028-b42e4b-scene-4"
       },
       "recordings": [],
       "videos": [],
@@ -2635,6 +2747,7 @@
         "id": "story-rato-machhindranath-jatra",
         "route": "#/story/story-rato-machhindranath-jatra",
         "films": {
+          "ne": "media/films/ne/story-rato-machhindranath-jatra.mp4",
           "en": "media/films/en/story-rato-machhindranath-jatra.mp4"
         }
       },
@@ -2666,7 +2779,7 @@
         "new": null,
         "ne": {
           "file": "media/narration/ne/topic-sakimila-punhi.m4a",
-          "subtitles": false
+          "subtitles": true
         },
         "en": {
           "file": "media/narration/en/topic-sakimila-punhi.m4a",
@@ -2677,6 +2790,7 @@
         "id": "story-sakimila-punhi",
         "route": "#/story/story-sakimila-punhi",
         "films": {
+          "ne": "media/films/ne/story-sakimila-punhi.mp4",
           "en": "media/films/en/story-sakimila-punhi.mp4"
         }
       },
@@ -2694,7 +2808,9 @@
       ],
       "hero": "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-01",
       "gallery": [
-        "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-04"
+        "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-04",
+        "photo-samyak-mahadan-samyak-2002-511083",
+        "photo-samyak-mahadan-samyak-dyah-jatra-1952-94ba74"
       ],
       "sceneImages": {
         "story-samyak-mahadan-3": "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-05"
@@ -2720,6 +2836,7 @@
         "id": "story-samyak-mahadan",
         "route": "#/story/story-samyak-mahadan",
         "films": {
+          "ne": "media/films/ne/story-samyak-mahadan.mp4",
           "en": "media/films/en/story-samyak-mahadan.mp4"
         }
       },
@@ -2735,7 +2852,9 @@
       ],
       "hero": "photo-seto-machhindranath-jatra-charriot-and-the-temple-of-annapurna",
       "gallery": [
-        "photo-seto-machhindranath-jatra-katmandu-procession-4"
+        "photo-seto-machhindranath-jatra-katmandu-procession-4",
+        "photo-seto-machhindranath-jatra-seto-machindranath-9ae0d1",
+        "photo-seto-machhindranath-jatra-seto-machindranath-jatra-2082-b-s-d891e4"
       ],
       "sceneImages": {
         "story-seto-machhindranath-jatra-2": "photo-seto-machhindranath-jatra-janabaha-durbar",
@@ -2746,7 +2865,10 @@
       "illustration": "/media/illustrations/seto-machhindranath-jatra.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-seto-machhindranath-jatra.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-seto-machhindranath-jatra.m4a",
           "subtitles": true
@@ -2756,6 +2878,7 @@
         "id": "story-seto-machhindranath-jatra",
         "route": "#/story/story-seto-machhindranath-jatra",
         "films": {
+          "ne": "media/films/ne/story-seto-machhindranath-jatra.mp4",
           "en": "media/films/en/story-seto-machhindranath-jatra.mp4"
         }
       },
@@ -2772,7 +2895,9 @@
         "src-gapb-003"
       ],
       "hero": "photo-sikali-jatra-sikali-temple-khokana-lalitpur",
-      "gallery": [],
+      "gallery": [
+        "photo-sikali-jatra-sikali-temple-khokana-lalitpur-a7cf1b"
+      ],
       "sceneImages": {
         "story-sikali-jatra-2": "photo-sikali-jatra-sikali-temple-khokana-lalitpur-scene-2"
       },
@@ -2794,6 +2919,7 @@
         "id": "story-sikali-jatra",
         "route": "#/story/story-sikali-jatra",
         "films": {
+          "ne": "media/films/ne/story-sikali-jatra.mp4",
           "en": "media/films/en/story-sikali-jatra.mp4"
         }
       },
@@ -2822,7 +2948,10 @@
           "file": "media/narration/new/topic-sithi-nakha.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-sithi-nakha.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-sithi-nakha.m4a",
           "subtitles": true
@@ -2832,6 +2961,7 @@
         "id": "story-sithi-nakha",
         "route": "#/story/story-sithi-nakha",
         "films": {
+          "ne": "media/films/ne/story-sithi-nakha.mp4",
           "en": "media/films/en/story-sithi-nakha.mp4"
         }
       },
@@ -2875,6 +3005,7 @@
         "id": "story-swanti-tihar",
         "route": "#/story/story-swanti-tihar",
         "films": {
+          "ne": "media/films/ne/story-swanti-tihar.mp4",
           "en": "media/films/en/story-swanti-tihar.mp4"
         }
       },
@@ -2904,7 +3035,10 @@
       "illustration": "/media/illustrations/swasthani-shree-panchami-sila-chahre.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-swasthani-shree-panchami-sila-chahre.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-swasthani-shree-panchami-sila-chahre.m4a",
           "subtitles": true
@@ -2914,6 +3048,7 @@
         "id": "story-swasthani-shree-panchami-sila-chahre",
         "route": "#/story/story-swasthani-shree-panchami-sila-chahre",
         "films": {
+          "ne": "media/films/ne/story-swasthani-shree-panchami-sila-chahre.mp4",
           "en": "media/films/en/story-swasthani-shree-panchami-sila-chahre.mp4"
         }
       },
@@ -2931,7 +3066,9 @@
       ],
       "hero": "photo-yenya-indra-jatra-chariot-procession-indra-jatra-kathmandu-durbar-square",
       "gallery": [
-        "photo-yenya-indra-jatra-akash-bhairab-during-indra-jatra"
+        "photo-yenya-indra-jatra-akash-bhairab-during-indra-jatra",
+        "photo-yenya-indra-jatra-marking-of-indra-jatra-bf43db",
+        "photo-yenya-indra-jatra-indrajatra-dance-937c1c"
       ],
       "sceneImages": {
         "story-yenya-indra-jatra-1": "photo-yenya-indra-jatra-indra-god-indrajatra-maru-tole-hanumandhoka-kathmandu-nepal-",
@@ -2959,6 +3096,7 @@
         "id": "story-yenya-indra-jatra",
         "route": "#/story/story-yenya-indra-jatra",
         "films": {
+          "ne": "media/films/ne/story-yenya-indra-jatra.mp4",
           "en": "media/films/en/story-yenya-indra-jatra.mp4"
         }
       },
@@ -2975,7 +3113,9 @@
       ],
       "hero": "photo-yomari-punhi-yomari",
       "gallery": [
-        "photo-yomari-punhi-yomari-inside"
+        "photo-yomari-punhi-yomari-inside",
+        "photo-yomari-punhi-yomari-punhi-b96172",
+        "photo-yomari-punhi-yomari-4-90541a"
       ],
       "sceneImages": {
         "story-yomari-punhi-3": "photo-yomari-punhi-yomari-ready-to-cook",
@@ -2989,7 +3129,10 @@
           "file": "media/narration/new/topic-yomari-punhi.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-yomari-punhi.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-yomari-punhi.m4a",
           "subtitles": true
@@ -2999,6 +3142,7 @@
         "id": "story-yomari-punhi",
         "route": "#/story/story-yomari-punhi",
         "films": {
+          "ne": "media/films/ne/story-yomari-punhi.mp4",
           "en": "media/films/en/story-yomari-punhi.mp4"
         }
       },
@@ -3037,6 +3181,7 @@
         "id": "story-gurumapa-legend",
         "route": "#/story/story-gurumapa-legend",
         "films": {
+          "ne": "media/films/ne/story-gurumapa-legend.mp4",
           "en": "media/films/en/story-gurumapa-legend.mp4"
         }
       },
@@ -3065,7 +3210,10 @@
       "illustration": "/media/illustrations/kumari-legend.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kumari-legend.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kumari-legend.m4a",
           "subtitles": true
@@ -3075,6 +3223,7 @@
         "id": "story-kumari-legend",
         "route": "#/story/story-kumari-legend",
         "films": {
+          "ne": "media/films/ne/story-kumari-legend.mp4",
           "en": "media/films/en/story-kumari-legend.mp4"
         }
       },
@@ -3090,7 +3239,10 @@
         "src-lang-019"
       ],
       "hero": "photo-lakhe-legend-mipwa-lakhey-performing-patan-lalitpur",
-      "gallery": [],
+      "gallery": [
+        "photo-lakhe-legend-nepalese-lakhe-dancer-f1ed5a",
+        "photo-lakhe-legend-newari-lakhe-dance-fd3c33"
+      ],
       "sceneImages": {
         "story-lakhe-legend-1": "photo-lakhe-legend-the-mask-of-expressions",
         "story-lakhe-legend-4": "photo-lakhe-legend-lakhey-dance"
@@ -3113,6 +3265,7 @@
         "id": "story-lakhe-legend",
         "route": "#/story/story-lakhe-legend",
         "films": {
+          "ne": "media/films/ne/story-lakhe-legend.mp4",
           "en": "media/films/en/story-lakhe-legend.mp4"
         }
       },
@@ -3139,7 +3292,10 @@
       "illustration": "/media/illustrations/lalitpur-name-legend.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-lalitpur-name-legend.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-lalitpur-name-legend.m4a",
           "subtitles": true
@@ -3149,6 +3305,7 @@
         "id": "story-lalitpur-name-legend",
         "route": "#/story/story-lalitpur-name-legend",
         "films": {
+          "ne": "media/films/ne/story-lalitpur-name-legend.mp4",
           "en": "media/films/en/story-lalitpur-name-legend.mp4"
         }
       },
@@ -3198,7 +3355,10 @@
         "src-lang-041"
       ],
       "hero": "photo-rato-machhindranath-legend-rato-machhindranath-temple-bungmati-lalitpur-nepal-rajesh-dh",
-      "gallery": [],
+      "gallery": [
+        "photo-rato-machhindranath-legend-rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df",
+        "photo-rato-machhindranath-legend-rato-machhindranath-temple-patan-lalitpur-01-d35814"
+      ],
       "sceneImages": {
         "story-rato-machhindranath-legend-5": "photo-rato-machhindranath-legend-patan-38-festwagen-1976-gje-scene-5"
       },
@@ -3207,7 +3367,10 @@
       "illustration": "/media/illustrations/rato-machhindranath-legend.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-rato-machhindranath-legend.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-rato-machhindranath-legend.m4a",
           "subtitles": true
@@ -3217,6 +3380,7 @@
         "id": "story-rato-machhindranath-legend",
         "route": "#/story/story-rato-machhindranath-legend",
         "films": {
+          "ne": "media/films/ne/story-rato-machhindranath-legend.mp4",
           "en": "media/films/en/story-rato-machhindranath-legend.mp4"
         }
       },
@@ -3275,7 +3439,10 @@
       "illustration": "/media/illustrations/alu-tama.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-alu-tama.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-alu-tama.m4a",
           "subtitles": true
@@ -3300,7 +3467,8 @@
       ],
       "hero": "photo-bara-wo-bara-33428",
       "gallery": [
-        "photo-bara-wo-bara-99226"
+        "photo-bara-wo-bara-99226",
+        "photo-bara-wo-bara-72602-62f74b"
       ],
       "sceneImages": {},
       "recordings": [],
@@ -3334,7 +3502,8 @@
       ],
       "hero": "photo-beaten-rice-baji-newari-khaja-set",
       "gallery": [
-        "photo-beaten-rice-baji-chiura"
+        "photo-beaten-rice-baji-chiura",
+        "photo-beaten-rice-baji--70267b"
       ],
       "sceneImages": {},
       "recordings": [],
@@ -3342,7 +3511,10 @@
       "illustration": "/media/illustrations/beaten-rice-baji.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-beaten-rice-baji.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-beaten-rice-baji.m4a",
           "subtitles": true
@@ -3397,24 +3569,27 @@
         "src-food-001",
         "src-food-019"
       ],
-      "hero": null,
-      "gallery": [],
+      "hero": "photo-choila-chhwela-0217d7",
+      "gallery": [
+        "photo-choila-yomari-chhoila-and-aalu-f2189d"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/choila.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-choila.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-choila.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "Re-checked with working search. Category:Choila: US food-conference pork choila, a New Zealand chicken choila, a Finnish restaurant tandoori \"kukhura ko chhoila\", and a Bhaktapur thali where choila is a minor item (already used in newari-bhoj). None shows Newar buffalo choila as the subject."
-      ]
+      "gaps": []
     },
     {
       "id": "dhau-baji",
@@ -3428,7 +3603,9 @@
         "src-food-012"
       ],
       "hero": "photo-dhau-baji-dahi-chiura",
-      "gallery": [],
+      "gallery": [
+        "photo-dhau-baji-dhau-632ad2"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
@@ -3458,14 +3635,20 @@
         "src-food-033"
       ],
       "hero": "photo-ghya-chaku-ghee-chaku",
-      "gallery": [],
+      "gallery": [
+        "photo-ghya-chaku-chaku-and-laddu-edcf3c",
+        "photo-ghya-chaku-chaku-np-6f12ce"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/ghya-chaku.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ghya-chaku.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ghya-chaku.m4a",
           "subtitles": true
@@ -3503,6 +3686,7 @@
       },
       "story": null,
       "gaps": [
+        "No Commons file depicts or names gwaramari.",
         "No Commons file depicts or names gwaramari."
       ]
     },
@@ -3520,7 +3704,9 @@
       ],
       "hero": "photo-juju-dhau-making-of-juju-dhau-the-king-of-curds",
       "gallery": [
-        "photo-juju-dhau-juju-dhau"
+        "photo-juju-dhau-juju-dhau",
+        "photo-juju-dhau-ju-ju-dhau-5fb154",
+        "photo-juju-dhau-juju-dhau-1-f6cfa4"
       ],
       "sceneImages": {},
       "recordings": [],
@@ -3528,7 +3714,10 @@
       "illustration": "/media/illustrations/juju-dhau.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-juju-dhau.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-juju-dhau.m4a",
           "subtitles": true
@@ -3568,7 +3757,8 @@
       },
       "story": null,
       "gaps": [
-        "\"kachila\" only matches people named Kachila (footballers); no image of the dish."
+        "\"kachila\" only matches people named Kachila (footballers); no image of the dish.",
+        "No image of the dish."
       ]
     },
     {
@@ -3584,7 +3774,10 @@
         "src-food-001"
       ],
       "hero": "photo-kwati-a-bowl-of-kwati",
-      "gallery": [],
+      "gallery": [
+        "photo-kwati-kwati-04-d04816",
+        "photo-kwati-buba-kwati-058379"
+      ],
       "sceneImages": {
         "story-kwati-2": "photo-kwati-kwati",
         "story-kwati-4": "photo-kwati-kwati-03",
@@ -3598,7 +3791,10 @@
           "file": "media/narration/new/topic-kwati.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kwati.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kwati.m4a",
           "subtitles": true
@@ -3608,6 +3804,7 @@
         "id": "story-kwati",
         "route": "#/story/story-kwati",
         "films": {
+          "ne": "media/films/ne/story-kwati.mp4",
           "en": "media/films/en/story-kwati.mp4"
         }
       },
@@ -3667,7 +3864,10 @@
       "illustration": "/media/illustrations/lapte-leaf-plate.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-lapte-leaf-plate.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-lapte-leaf-plate.m4a",
           "subtitles": true
@@ -3736,7 +3936,10 @@
           "file": "media/narration/new/topic-newari-bhoj.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newari-bhoj.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newari-bhoj.m4a",
           "subtitles": true
@@ -3746,6 +3949,7 @@
         "id": "story-newari-bhoj",
         "route": "#/story/story-newari-bhoj",
         "films": {
+          "ne": "media/films/ne/story-newari-bhoj.mp4",
           "en": "media/films/en/story-newari-bhoj.mp4"
         }
       },
@@ -3782,7 +3986,8 @@
       },
       "story": null,
       "gaps": [
-        "No image of paun kwa. Choerospondias axillaris (lapsi fruit) photos exist but show the raw fruit, not the Newar soup."
+        "No image of paun kwa. Choerospondias axillaris (lapsi fruit) photos exist but show the raw fruit, not the Newar soup.",
+        "No image of paun kwa."
       ]
     },
     {
@@ -3801,7 +4006,8 @@
       ],
       "hero": "photo-samay-baji-samaya-baji",
       "gallery": [
-        "photo-samay-baji-samaya-baji3"
+        "photo-samay-baji-samaya-baji3",
+        "photo-samay-baji-samaya-baji2-9e3b66"
       ],
       "sceneImages": {
         "story-samay-baji-4": "photo-samay-baji-samaya-baji1"
@@ -3811,7 +4017,10 @@
       "illustration": "/media/illustrations/samay-baji.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-samay-baji.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-samay-baji.m4a",
           "subtitles": true
@@ -3821,6 +4030,7 @@
         "id": "story-samay-baji",
         "route": "#/story/story-samay-baji",
         "films": {
+          "ne": "media/films/ne/story-samay-baji.mp4",
           "en": "media/films/en/story-samay-baji.mp4"
         }
       },
@@ -3877,7 +4087,10 @@
       "illustration": "/media/illustrations/swan-puka.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-swan-puka.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-swan-puka.m4a",
           "subtitles": true
@@ -3885,6 +4098,7 @@
       },
       "story": null,
       "gaps": [
+        "No Commons file depicts or names swan puka.",
         "No Commons file depicts or names swan puka."
       ]
     },
@@ -3922,6 +4136,7 @@
         "id": "story-takha",
         "route": "#/story/story-takha",
         "films": {
+          "ne": "media/films/ne/story-takha.mp4",
           "en": "media/films/en/story-takha.mp4"
         }
       },
@@ -3952,7 +4167,10 @@
       "illustration": "/media/illustrations/thwon.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-thwon.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-thwon.m4a",
           "subtitles": true
@@ -3960,7 +4178,8 @@
       },
       "story": null,
       "gaps": [
-        "Category:Chhaang holds Tibetan/Chinese barley beer, a Dolakha chhaang and an unlocated Flickr glass; none is identified as Newar thwon."
+        "Category:Chhaang holds Tibetan/Chinese barley beer, a Dolakha chhaang and an unlocated Flickr glass; none is identified as Newar thwon.",
+        "One identified photo exists: 'A girl drinking thwo (Newari Alcoholic Drink).jpg' (Lawwwson, 2018). It shows a young girl being given the drink, so it was not used and is listed in PHOTO_REVIEW_QUEUE.md. 'Choila.jpg' mentions thwon but is 500 px and shows a whole meal."
       ]
     },
     {
@@ -3979,7 +4198,8 @@
       ],
       "hero": "photo-yomari-yomari",
       "gallery": [
-        "photo-yomari-yomari-ready-to-cook"
+        "photo-yomari-yomari-ready-to-cook",
+        "photo-yomari-yomari-double-6b137a"
       ],
       "sceneImages": {
         "story-yomari-2": "photo-yomari-yomari-inside",
@@ -4006,6 +4226,7 @@
         "id": "story-yomari",
         "route": "#/story/story-yomari",
         "films": {
+          "ne": "media/films/ne/story-yomari.mp4",
           "en": "media/films/en/story-yomari.mp4"
         }
       },
@@ -4023,7 +4244,10 @@
         "src-arch-042"
       ],
       "hero": "photo-bungamati-rato-machhindranath-temple-bungmati-lalitpur-nepal-rajesh-dh",
-      "gallery": [],
+      "gallery": [
+        "photo-bungamati-bungamati-60-hauptplatz-2014-gje-2f3b12",
+        "photo-bungamati-bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
@@ -4033,7 +4257,10 @@
           "file": "media/narration/new/topic-bungamati.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bungamati.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bungamati.m4a",
           "subtitles": true
@@ -4053,7 +4280,10 @@
         "src-arch-007"
       ],
       "hero": "photo-golden-temple-hiranya-varna-mahavihar-2015-03-30-04-15-nepal-926-patan-lalitpur-golden-temple-1676",
-      "gallery": [],
+      "gallery": [
+        "photo-golden-temple-hiranya-varna-mahavihar-ceylon1961-082-hg-7aea7d",
+        "photo-golden-temple-hiranya-varna-mahavihar-golden-temple-patan1-9ccc41"
+      ],
       "sceneImages": {
         "story-golden-temple-hiranya-varna-mahavihar-2": "photo-golden-temple-hiranya-varna-mahavihar-golden-temple-hiranya-varna-mahavihar",
         "story-golden-temple-hiranya-varna-mahavihar-3": "photo-golden-temple-hiranya-varna-mahavihar-golden-temple-hiranyavarna-mahavihara"
@@ -4079,6 +4309,7 @@
         "id": "story-golden-temple-hiranya-varna-mahavihar",
         "route": "#/story/story-golden-temple-hiranya-varna-mahavihar",
         "films": {
+          "ne": "media/films/ne/story-golden-temple-hiranya-varna-mahavihar.mp4",
           "en": "media/films/en/story-golden-temple-hiranya-varna-mahavihar.mp4"
         }
       },
@@ -4107,7 +4338,10 @@
       "illustration": "/media/illustrations/keshav-narayan-chowk-patan-museum.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-keshav-narayan-chowk-patan-museum.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-keshav-narayan-chowk-patan-museum.m4a",
           "subtitles": true
@@ -4165,16 +4399,23 @@
         "src-gapa-034"
       ],
       "hero": "photo-kirtipur-bagh-bhairab-kritipur-img-8037-16",
-      "gallery": [],
+      "gallery": [
+        "photo-kirtipur-kirtipur-nepal-23636628701-c6efda",
+        "photo-kirtipur-kirtipur-gate-8cb10a"
+      ],
       "sceneImages": {
-        "story-kirtipur-4": "photo-kirtipur-bagh-bhairab-temple-and-the-ancient-weapons"
+        "story-kirtipur-4": "photo-kirtipur-bagh-bhairab-temple-and-the-ancient-weapons",
+        "story-kirtipur-1": "photo-kirtipur-kirtipur-from-a-distance-14b19c-scene-1"
       },
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/kirtipur.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kirtipur.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kirtipur.m4a",
           "subtitles": true
@@ -4184,6 +4425,7 @@
         "id": "story-kirtipur",
         "route": "#/story/story-kirtipur",
         "films": {
+          "ne": "media/films/ne/story-kirtipur.mp4",
           "en": "media/films/en/story-kirtipur.mp4"
         }
       },
@@ -4233,6 +4475,7 @@
         "id": "story-krishna-mandir",
         "route": "#/story/story-krishna-mandir",
         "films": {
+          "ne": "media/films/ne/story-krishna-mandir.mp4",
           "en": "media/films/en/story-krishna-mandir.mp4"
         }
       },
@@ -4250,7 +4493,9 @@
       ],
       "hero": "photo-kumbheshwar-temple-kumbheshwor-mahadev-temple-banglamukhi-lalitpur-02",
       "gallery": [
-        "photo-kumbheshwar-temple-kunti-pokharai-baglamukhi-temple-pata-lalitpur-kathmandu-nep"
+        "photo-kumbheshwar-temple-kunti-pokharai-baglamukhi-temple-pata-lalitpur-kathmandu-nep",
+        "photo-kumbheshwar-temple-kumbeswar-temple-595512",
+        "photo-kumbheshwar-temple-bangalamukhi-temple-patan-img-5105-pano-97ef36"
       ],
       "sceneImages": {},
       "recordings": [],
@@ -4258,7 +4503,10 @@
       "illustration": "/media/illustrations/kumbheshwar-temple.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kumbheshwar-temple.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kumbheshwar-temple.m4a",
           "subtitles": true
@@ -4280,10 +4528,14 @@
         "src-arch-057"
       ],
       "hero": "photo-mahabouddha-temple-mahaboudha-9651389724",
-      "gallery": [],
+      "gallery": [
+        "photo-mahabouddha-temple-mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e",
+        "photo-mahabouddha-temple-mahabuddha-temple-patan-img-2881-17956875173-55a77f"
+      ],
       "sceneImages": {
         "story-mahabouddha-temple-3": "photo-mahabouddha-temple-mahabuddha-patan-2016-04-10c",
-        "story-mahabouddha-temple-4": "photo-mahabouddha-temple-information-sign-mahabuddha-temple-patan"
+        "story-mahabouddha-temple-4": "photo-mahabouddha-temple-information-sign-mahabuddha-temple-patan",
+        "story-mahabouddha-temple-1": "photo-mahabouddha-temple-mahabodhi-temple-bodh-gaya-1-51a28e-scene-1"
       },
       "recordings": [],
       "videos": [],
@@ -4303,6 +4555,7 @@
         "id": "story-mahabouddha-temple",
         "route": "#/story/story-mahabouddha-temple",
         "films": {
+          "ne": "media/films/ne/story-mahabouddha-temple.mp4",
           "en": "media/films/en/story-mahabouddha-temple.mp4"
         }
       },
@@ -4331,7 +4584,10 @@
       "illustration": "/media/illustrations/manga-hiti.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-manga-hiti.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-manga-hiti.m4a",
           "subtitles": true
@@ -4395,7 +4651,10 @@
       "illustration": "/media/illustrations/nag-bahal.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nag-bahal.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nag-bahal.m4a",
           "subtitles": true
@@ -4420,11 +4679,15 @@
         "src-arch-023"
       ],
       "hero": "photo-patan-durbar-square-nepal-patan-mangal",
-      "gallery": [],
+      "gallery": [
+        "photo-patan-durbar-square-poo078-kathmandu-pathan-4d65d5",
+        "photo-patan-durbar-square-kurt-boeck-indien-nepal-272a-19753c"
+      ],
       "sceneImages": {
         "story-patan-durbar-square-1": "photo-patan-durbar-square-nepal-patan-durbar-square-1-or",
         "story-patan-durbar-square-2": "photo-patan-durbar-square-durbar-square-patan-n-pal-8607410916",
-        "story-patan-durbar-square-3": "photo-patan-durbar-square-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur"
+        "story-patan-durbar-square-3": "photo-patan-durbar-square-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur",
+        "story-patan-durbar-square-4": "photo-patan-durbar-square-krishna-mandir-debris-973c30-scene-4"
       },
       "recordings": [],
       "videos": [],
@@ -4444,6 +4707,7 @@
         "id": "story-patan-durbar-square",
         "route": "#/story/story-patan-durbar-square",
         "films": {
+          "ne": "media/films/ne/story-patan-durbar-square.mp4",
           "en": "media/films/en/story-patan-durbar-square.mp4"
         }
       },
@@ -4460,7 +4724,9 @@
         "src-arch-055"
       ],
       "hero": "photo-pimbahal-pokhari-pimbahal-pokhari-patan-16507578860",
-      "gallery": [],
+      "gallery": [
+        "photo-pimbahal-pokhari-pimbahal-patan-9646463154-8c1e06"
+      ],
       "sceneImages": {
         "story-pimbahal-pokhari-2": "photo-pimbahal-pokhari-pimbal-pond-chabahal-patan-lalitpur-nepal-rajesh-dhungana-2",
         "story-pimbahal-pokhari-3": "photo-pimbahal-pokhari-pimbahal-pond-chandeswori-temple-and-phalcha",
@@ -4471,7 +4737,10 @@
       "illustration": "/media/illustrations/pimbahal-pokhari.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-pimbahal-pokhari.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-pimbahal-pokhari.m4a",
           "subtitles": true
@@ -4481,6 +4750,7 @@
         "id": "story-pimbahal-pokhari",
         "route": "#/story/story-pimbahal-pokhari",
         "films": {
+          "ne": "media/films/ne/story-pimbahal-pokhari.mp4",
           "en": "media/films/en/story-pimbahal-pokhari.mp4"
         }
       },
@@ -4546,7 +4816,10 @@
           "file": "media/narration/new/topic-uku-bahal.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-uku-bahal.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-uku-bahal.m4a",
           "subtitles": true
@@ -4567,7 +4840,10 @@
         "src-hist-002"
       ],
       "hero": "photo-2015-earthquake-and-recovery-patan-durbar-square01",
-      "gallery": [],
+      "gallery": [
+        "photo-2015-earthquake-and-recovery-patan-durbar-sqaure-6-76c9cf",
+        "photo-2015-earthquake-and-recovery-patan-durbar-sqaure-5-660c28"
+      ],
       "sceneImages": {
         "story-2015-earthquake-and-recovery-1": "photo-2015-earthquake-and-recovery-patan-after-earthquake",
         "story-2015-earthquake-and-recovery-2": "photo-2015-earthquake-and-recovery-destruction-of-heritage-and-culture",
@@ -4592,6 +4868,7 @@
         "id": "story-2015-earthquake-and-recovery",
         "route": "#/story/story-2015-earthquake-and-recovery",
         "films": {
+          "ne": "media/films/ne/story-2015-earthquake-and-recovery.mp4",
           "en": "media/films/en/story-2015-earthquake-and-recovery.mp4"
         }
       },
@@ -4618,7 +4895,10 @@
       "illustration": "/media/illustrations/ashoka-stupas-of-patan.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ashoka-stupas-of-patan.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ashoka-stupas-of-patan.m4a",
           "subtitles": true
@@ -4643,7 +4923,8 @@
       "gallery": [],
       "sceneImages": {
         "story-guthi-bill-2019-2": "photo-guthi-bill-2019-guthi-bill-protest-asking-for-autonomy",
-        "story-guthi-bill-2019-4": "photo-guthi-bill-2019-rukshana-kapali-at-guthi-bill-protest"
+        "story-guthi-bill-2019-4": "photo-guthi-bill-2019-rukshana-kapali-at-guthi-bill-protest",
+        "story-guthi-bill-2019-3": "photo-guthi-bill-2019-guthi-bill-protest-asserting-all-government-land-is--598678-scene-3"
       },
       "recordings": [],
       "videos": [],
@@ -4663,6 +4944,7 @@
         "id": "story-guthi-bill-2019",
         "route": "#/story/story-guthi-bill-2019",
         "films": {
+          "ne": "media/films/ne/story-guthi-bill-2019.mp4",
           "en": "media/films/en/story-guthi-bill-2019.mp4"
         }
       },
@@ -4695,14 +4977,18 @@
       "sceneImages": {
         "story-history-of-lalitpur-1": "photo-history-of-lalitpur-lagan-thura-southern-stupa",
         "story-history-of-lalitpur-2": "photo-history-of-lalitpur-patan-palace-and-durbar-square-12679602355",
-        "story-history-of-lalitpur-3": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square"
+        "story-history-of-lalitpur-3": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
+        "story-history-of-lalitpur-5": "photo-history-of-lalitpur-maharajadhiraja-prithivi-narayan-shah-cropped-a55418-scene-5"
       },
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/history-of-lalitpur.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-history-of-lalitpur.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-history-of-lalitpur.m4a",
           "subtitles": true
@@ -4712,6 +4998,7 @@
         "id": "story-history-of-lalitpur",
         "route": "#/story/story-history-of-lalitpur",
         "films": {
+          "ne": "media/films/ne/story-history-of-lalitpur.mp4",
           "en": "media/films/en/story-history-of-lalitpur.mp4"
         }
       },
@@ -4770,7 +5057,8 @@
       ],
       "hero": "photo-lalitpur-city-patan-06-dachlandschaft-2007-gje",
       "gallery": [
-        "photo-lalitpur-city-patan-nepal-23021586034"
+        "photo-lalitpur-city-patan-nepal-23021586034",
+        "photo-lalitpur-city-kurt-boeck-indien-nepal-271-286cb4"
       ],
       "sceneImages": {},
       "recordings": [
@@ -4783,7 +5071,10 @@
           "file": "media/narration/new/topic-lalitpur-city.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-lalitpur-city.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-lalitpur-city.m4a",
           "subtitles": true
@@ -4815,7 +5106,7 @@
         "new": null,
         "ne": {
           "file": "media/narration/ne/topic-licchavi-period.m4a",
-          "subtitles": false
+          "subtitles": true
         },
         "en": {
           "file": "media/narration/en/topic-licchavi-period.m4a",
@@ -4839,17 +5130,23 @@
         "src-hist-045"
       ],
       "hero": "photo-malla-period-king-yog-narendra-malla-statue-pillar-patan-durbar-square-pa",
-      "gallery": [],
+      "gallery": [
+        "photo-malla-period-necklace-inscribed-with-the-name-of-king-pra-623a65"
+      ],
       "sceneImages": {
         "story-malla-period-4": "photo-malla-period-yog-narendra-malla-statue",
-        "story-malla-period-3": "photo-malla-period-bhaktapur-durbar-square-02"
+        "story-malla-period-3": "photo-malla-period-bhaktapur-durbar-square-02",
+        "story-malla-period-5": "photo-malla-period-maharajadhiraja-prithivi-narayan-shah-cropped-a55418-scene-5"
       },
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/malla-period.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-malla-period.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-malla-period.m4a",
           "subtitles": true
@@ -4859,6 +5156,7 @@
         "id": "story-malla-period",
         "route": "#/story/story-malla-period",
         "films": {
+          "ne": "media/films/ne/story-malla-period.mp4",
           "en": "media/films/en/story-malla-period.mp4"
         }
       },
@@ -4880,7 +5178,10 @@
         "src-hist-001"
       ],
       "hero": "photo-nepal-sambat-era-nepal-bhasa-inscription-dated-nepal-sambat-902",
-      "gallery": [],
+      "gallery": [
+        "photo-nepal-sambat-era-inscription-in-nepal-script-dated-nepal-era-821-51e2bc",
+        "photo-nepal-sambat-era-dhalasikwa-inscription-of-nepal-era-1021-6a8817"
+      ],
       "sceneImages": {
         "story-nepal-sambat-era-3": "photo-nepal-sambat-era-nepal-lipi-inscription-1952",
         "story-nepal-sambat-era-4": "photo-nepal-sambat-era-nepal-sambat-1141-kachhala",
@@ -4896,7 +5197,7 @@
         },
         "ne": {
           "file": "media/narration/ne/topic-nepal-sambat-era.m4a",
-          "subtitles": false
+          "subtitles": true
         },
         "en": {
           "file": "media/narration/en/topic-nepal-sambat-era.m4a",
@@ -4907,6 +5208,7 @@
         "id": "story-nepal-sambat-era",
         "route": "#/story/story-nepal-sambat-era",
         "films": {
+          "ne": "media/films/ne/story-nepal-sambat-era.mp4",
           "en": "media/films/en/story-nepal-sambat-era.mp4"
         }
       },
@@ -4940,7 +5242,10 @@
           "file": "media/narration/new/topic-newar-people.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newar-people.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newar-people.m4a",
           "subtitles": true
@@ -4965,18 +5270,23 @@
       ],
       "hero": "photo-rana-period-primeminister-s-office-01",
       "gallery": [
-        "photo-rana-period-nag-bahal-courtyard-hiti-and-rana-building"
+        "photo-rana-period-nag-bahal-courtyard-hiti-and-rana-building",
+        "photo-rana-period-jung-bahadur-6f336e"
       ],
       "sceneImages": {
         "story-rana-period-4": "photo-rana-period-hridaya-jail",
-        "story-rana-period-5": "photo-rana-period-mishra-and-hridaya"
+        "story-rana-period-5": "photo-rana-period-mishra-and-hridaya",
+        "story-rana-period-1": "photo-rana-period-jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-scene-1"
       },
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/rana-period.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-rana-period.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-rana-period.m4a",
           "subtitles": true
@@ -4986,6 +5296,7 @@
         "id": "story-rana-period",
         "route": "#/story/story-rana-period",
         "films": {
+          "ne": "media/films/ne/story-rana-period.mp4",
           "en": "media/films/en/story-rana-period.mp4"
         }
       },
@@ -5025,7 +5336,10 @@
           "file": "media/narration/new/topic-shah-unification.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-shah-unification.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-shah-unification.m4a",
           "subtitles": true
@@ -5035,6 +5349,7 @@
         "id": "story-shah-unification",
         "route": "#/story/story-shah-unification",
         "films": {
+          "ne": "media/films/ne/story-shah-unification.mp4",
           "en": "media/films/en/story-shah-unification.mp4"
         }
       },
@@ -5052,9 +5367,12 @@
         "src-hist-002"
       ],
       "hero": "photo-siddhi-narasimha-malla-durbar-square-2010",
-      "gallery": [],
+      "gallery": [
+        "photo-siddhi-narasimha-malla-krishna-mandir-patan-sunita-1-ea230e"
+      ],
       "sceneImages": {
-        "story-siddhi-narasimha-malla-2": "photo-siddhi-narasimha-malla-krishna-mandir-by-srijana-timsina"
+        "story-siddhi-narasimha-malla-2": "photo-siddhi-narasimha-malla-krishna-mandir-by-srijana-timsina",
+        "story-siddhi-narasimha-malla-3": "photo-siddhi-narasimha-malla-kartik-naach-32231763927-57f638-scene-3"
       },
       "recordings": [],
       "videos": [],
@@ -5064,7 +5382,10 @@
           "file": "media/narration/new/topic-siddhi-narasimha-malla.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-siddhi-narasimha-malla.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-siddhi-narasimha-malla.m4a",
           "subtitles": true
@@ -5074,6 +5395,7 @@
         "id": "story-siddhi-narasimha-malla",
         "route": "#/story/story-siddhi-narasimha-malla",
         "films": {
+          "ne": "media/films/ne/story-siddhi-narasimha-malla.mp4",
           "en": "media/films/en/story-siddhi-narasimha-malla.mp4"
         }
       },
@@ -5093,14 +5415,19 @@
         "src-hist-024"
       ],
       "hero": "photo-srinivasa-malla-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur",
-      "gallery": [],
+      "gallery": [
+        "photo-srinivasa-malla-treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/srinivasa-malla.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-srinivasa-malla.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-srinivasa-malla.m4a",
           "subtitles": true
@@ -5123,8 +5450,10 @@
         "src-music-025",
         "src-music-002"
       ],
-      "hero": null,
-      "gallery": [],
+      "hero": "photo-bansuri-newari-cultural-dress2-0327c7",
+      "gallery": [
+        "photo-bansuri-newari-cultural-dress3-df345c"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [
@@ -5136,16 +5465,17 @@
           "file": "media/narration/new/topic-bansuri.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bansuri.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bansuri.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "Only generic or Indian bansuri photos and a Kathmandu flute seller; none shows a bansuri in a Newar dapha or flute ensemble."
-      ]
+      "gaps": []
     },
     {
       "id": "bhusya",
@@ -5167,7 +5497,10 @@
       "illustration": "/media/illustrations/bhusya.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bhusya.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bhusya.m4a",
           "subtitles": true
@@ -5199,7 +5532,10 @@
       "illustration": "/media/illustrations/dha.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-dha.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-dha.m4a",
           "subtitles": true
@@ -5231,7 +5567,10 @@
       "illustration": "/media/illustrations/dhime.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-dhime.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-dhime.m4a",
           "subtitles": true
@@ -5254,7 +5593,7 @@
         "src-gapb-036",
         "src-music-016"
       ],
-      "hero": null,
+      "hero": "photo-khin-kartik-naach-2018-32639757867-9c306c",
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -5262,16 +5601,17 @@
       "illustration": "/media/illustrations/khin.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-khin.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-khin.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "Drum photos are Rai/Kirati (Sakela) or unlabelled Kartik Naach drums; none identified as khin, dapha khin or lala khin."
-      ]
+      "gaps": []
     },
     {
       "id": "mwali",
@@ -5291,7 +5631,10 @@
       "illustration": "/media/illustrations/mwali.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-mwali.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-mwali.m4a",
           "subtitles": true
@@ -5313,7 +5656,7 @@
         "src-gapb-034",
         "src-music-002"
       ],
-      "hero": null,
+      "hero": "photo-naykhin-naykhin-musicians-in-kathmandu-3c1048",
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -5321,16 +5664,17 @@
       "illustration": "/media/illustrations/naykhin.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-naykhin.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-naykhin.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "No photo identified as naykhin."
-      ]
+      "gaps": []
     },
     {
       "id": "ponga",
@@ -5342,7 +5686,7 @@
         "src-gapb-036",
         "src-gapb-013"
       ],
-      "hero": null,
+      "hero": "photo-ponga-kumah-pyakhan-dance-754404",
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -5350,16 +5694,17 @@
       "illustration": "/media/illustrations/ponga.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ponga.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ponga.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "Trumpets of Nepal holds only Tibetan monastery long horns, not the Newar ponga."
-      ]
+      "gaps": []
     },
     {
       "id": "ta",
@@ -5382,7 +5727,10 @@
       "illustration": "/media/illustrations/ta.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ta.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ta.m4a",
           "subtitles": true
@@ -5405,14 +5753,19 @@
         "src-gapa-033"
       ],
       "hero": "photo-harisiddhi-harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-dhungana-",
-      "gallery": [],
+      "gallery": [
+        "photo-harisiddhi-harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/harisiddhi.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-harisiddhi.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-harisiddhi.m4a",
           "subtitles": true
@@ -5446,7 +5799,10 @@
       "illustration": "/media/illustrations/jyapu-community.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-jyapu-community.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-jyapu-community.m4a",
           "subtitles": true
@@ -5473,7 +5829,10 @@
       "illustration": "/media/illustrations/jyapu-day.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-jyapu-day.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-jyapu-day.m4a",
           "subtitles": true
@@ -5495,24 +5854,28 @@
         "src-gapa-032",
         "src-gapa-016"
       ],
-      "hero": null,
-      "gallery": [],
+      "hero": "photo-jyapu-livelihoods-today-majestic-khokana-e09052",
+      "gallery": [
+        "photo-jyapu-livelihoods-today-bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f",
+        "photo-jyapu-livelihoods-today-bungamati-34-getreide-dreschen-2014-gje-d4b536"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/jyapu-livelihoods-today.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-jyapu-livelihoods-today.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-jyapu-livelihoods-today.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "Whole entity: no Commons photo found that is identified as Jyapu farmers or Kathmandu Valley Newar farming; generic Nepali rice-planting images would be non-identified substitutes."
-      ]
+      "gaps": []
     },
     {
       "id": "thecho-village",
@@ -5538,7 +5901,10 @@
       "illustration": "/media/illustrations/thecho-village.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-thecho-village.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-thecho-village.m4a",
           "subtitles": true
@@ -5557,24 +5923,28 @@
         "src-lang-028",
         "src-lang-029"
       ],
-      "hero": null,
-      "gallery": [],
+      "hero": "photo-nepal-bhasa-basic-vocabulary-newar-language-stone-inscription-from-makhan-tole-of-bc1115",
+      "gallery": [
+        "photo-nepal-bhasa-basic-vocabulary-bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1",
+        "photo-nepal-bhasa-basic-vocabulary-kamalachhi-inscription-4a0bb4"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/nepal-bhasa-basic-vocabulary.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nepal-bhasa-basic-vocabulary.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nepal-bhasa-basic-vocabulary.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "No Patan signage in Nepal Bhasa found; category holds manuscripts already used for other topics."
-      ]
+      "gaps": []
     },
     {
       "id": "nepal-bhasa",
@@ -5601,7 +5971,10 @@
           "file": "media/narration/new/topic-nepal-bhasa.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nepal-bhasa.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nepal-bhasa.m4a",
           "subtitles": true
@@ -5620,11 +5993,14 @@
         "src-lang-001"
       ],
       "hero": "photo-nepal-sambat-calendar-nepal-lipi-inscription-1952",
-      "gallery": [],
+      "gallery": [
+        "photo-nepal-sambat-calendar-asan-inscription-nepal-sambat-1044-c1a748"
+      ],
       "sceneImages": {
         "story-nepal-sambat-calendar-1": "photo-nepal-sambat-calendar-nepal-bhasa-inscription-dated-nepal-sambat-902",
         "story-nepal-sambat-calendar-4": "photo-nepal-sambat-calendar-mhapuja-mandala-mould",
-        "story-nepal-sambat-calendar-3": "photo-nepal-sambat-calendar-nepal-sambat-1141-kachhala"
+        "story-nepal-sambat-calendar-3": "photo-nepal-sambat-calendar-nepal-sambat-1141-kachhala",
+        "story-nepal-sambat-calendar-2": "photo-nepal-sambat-calendar-sankhadhar-statue-002b8d-scene-2"
       },
       "recordings": [],
       "videos": [],
@@ -5634,7 +6010,10 @@
           "file": "media/narration/new/topic-nepal-sambat-calendar.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nepal-sambat-calendar.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nepal-sambat-calendar.m4a",
           "subtitles": true
@@ -5644,6 +6023,7 @@
         "id": "story-nepal-sambat-calendar",
         "route": "#/story/story-nepal-sambat-calendar",
         "films": {
+          "ne": "media/films/ne/story-nepal-sambat-calendar.mp4",
           "en": "media/films/en/story-nepal-sambat-calendar.mp4"
         }
       },
@@ -5674,7 +6054,10 @@
           "file": "media/narration/new/topic-newar-literature.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newar-literature.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newar-literature.m4a",
           "subtitles": true
@@ -5695,7 +6078,7 @@
         "src-music-002",
         "src-gapb-034"
       ],
-      "hero": null,
+      "hero": "photo-dapha-bhajan-poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b",
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -5706,16 +6089,17 @@
           "file": "media/narration/new/topic-dapha-bhajan.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-dapha-bhajan.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-dapha-bhajan.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "No licensed dapha performance photo; the one Dapha songbook image (PNG) failed licence/size filter or could not be retrieved."
-      ]
+      "gaps": []
     },
     {
       "id": "dhime-baja-groups",
@@ -5738,7 +6122,10 @@
       "illustration": "/media/illustrations/dhime-baja-groups.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-dhime-baja-groups.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-dhime-baja-groups.m4a",
           "subtitles": true
@@ -5770,7 +6157,10 @@
       "illustration": "/media/illustrations/gunla-bajan.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-gunla-bajan.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-gunla-bajan.m4a",
           "subtitles": true
@@ -5796,7 +6186,10 @@
       "illustration": "/media/illustrations/gyanmala-bhajan.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-gyanmala-bhajan.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-gyanmala-bhajan.m4a",
           "subtitles": true
@@ -5823,7 +6216,10 @@
       "illustration": "/media/illustrations/monsoon-music-rest.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-monsoon-music-rest.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-monsoon-music-rest.m4a",
           "subtitles": true
@@ -5855,7 +6251,10 @@
       "illustration": "/media/illustrations/nasa-dyah-music-guild.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nasa-dyah-music-guild.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nasa-dyah-music-guild.m4a",
           "subtitles": true
@@ -5895,7 +6294,10 @@
           "file": "media/narration/new/topic-newar-music-tradition.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newar-music-tradition.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newar-music-tradition.m4a",
           "subtitles": true
@@ -5925,7 +6327,10 @@
       "illustration": "/media/illustrations/bahra-chuyegu.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bahra-chuyegu.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bahra-chuyegu.m4a",
           "subtitles": true
@@ -5935,11 +6340,13 @@
         "id": "story-bahra-chuyegu",
         "route": "#/story/story-bahra-chuyegu",
         "films": {
+          "ne": "media/films/ne/story-bahra-chuyegu.mp4",
           "en": "media/films/en/story-bahra-chuyegu.mp4"
         }
       },
       "gaps": [
-        "No photos on Commons; rite is private (girls hidden in a room), so a gap is also the respectful outcome."
+        "No photos on Commons; rite is private (girls hidden in a room), so a gap is also the respectful outcome.",
+        "Deliberate gap: private rite of girls; protocol rule 4 (children) and the earlier withdrawal stand."
       ]
     },
     {
@@ -5965,7 +6372,10 @@
       "illustration": "/media/illustrations/bare-chuyegu.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bare-chuyegu.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bare-chuyegu.m4a",
           "subtitles": true
@@ -5975,6 +6385,7 @@
         "id": "story-bare-chuyegu",
         "route": "#/story/story-bare-chuyegu",
         "films": {
+          "ne": "media/films/ne/story-bare-chuyegu.mp4",
           "en": "media/films/en/story-bare-chuyegu.mp4"
         }
       },
@@ -5997,7 +6408,10 @@
       "illustration": "/media/illustrations/digu-dyah.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-digu-dyah.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-digu-dyah.m4a",
           "subtitles": true
@@ -6005,7 +6419,8 @@
       },
       "story": null,
       "gaps": [
-        "No Commons photo of Digu Puja found."
+        "No Commons photo of Digu Puja found.",
+        "No photo of Digu Puja; lineage-deity worship is a family rite and nothing public was found."
       ]
     },
     {
@@ -6031,7 +6446,10 @@
       "illustration": "/media/illustrations/ihi-bel-bibaha.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ihi-bel-bibaha.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ihi-bel-bibaha.m4a",
           "subtitles": true
@@ -6041,6 +6459,7 @@
         "id": "story-ihi-bel-bibaha",
         "route": "#/story/story-ihi-bel-bibaha",
         "films": {
+          "ne": "media/films/ne/story-ihi-bel-bibaha.mp4",
           "en": "media/films/en/story-ihi-bel-bibaha.mp4"
         }
       },
@@ -6060,7 +6479,8 @@
       ],
       "hero": "photo-janku-ceremony-celebration-of-janko-and-upanayana-40",
       "gallery": [
-        "photo-janku-ceremony-janko-plaque"
+        "photo-janku-ceremony-janko-plaque",
+        "photo-janku-ceremony-janku-festival-85af08"
       ],
       "sceneImages": {
         "story-janku-ceremony-2": "photo-janku-ceremony-making-of-nava-ghraha-mandal-at-bhima-ratharohana-puja-by-th",
@@ -6071,7 +6491,10 @@
       "illustration": "/media/illustrations/janku-ceremony.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-janku-ceremony.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-janku-ceremony.m4a",
           "subtitles": true
@@ -6081,6 +6504,7 @@
         "id": "story-janku-ceremony",
         "route": "#/story/story-janku-ceremony",
         "films": {
+          "ne": "media/films/ne/story-janku-ceremony.mp4",
           "en": "media/films/en/story-janku-ceremony.mp4"
         }
       },
@@ -6097,15 +6521,20 @@
         "src-rit-045",
         "src-cloth-001"
       ],
-      "hero": null,
-      "gallery": [],
+      "hero": "photo-kayta-puja-ketya-jatra-in-bhaktapur-06-f4a982",
+      "gallery": [
+        "photo-kayta-puja-ketya-puja-bhaktapur-3-38f37b"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/kayta-puja.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kayta-puja.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kayta-puja.m4a",
           "subtitles": true
@@ -6115,12 +6544,11 @@
         "id": "story-kayta-puja",
         "route": "#/story/story-kayta-puja",
         "films": {
+          "ne": "media/films/ne/story-kayta-puja.mp4",
           "en": "media/films/en/story-kayta-puja.mp4"
         }
       },
-      "gaps": [
-        "Withdrawn at review: the only candidate (File:Patan-Hiranyabarna Mahavihar-10-Fest-2007-gje.jpg, described on Commons as a Bratabandha at Kwa Baha) shows a rite at a Buddhist baha, which is more likely Bare chuyegu than Kayta Puja. Not shown under either topic until a knowledgeable reviewer identifies it."
-      ]
+      "gaps": []
     },
     {
       "id": "macha-janko",
@@ -6144,7 +6572,10 @@
       "illustration": "/media/illustrations/macha-janko.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-macha-janko.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-macha-janko.m4a",
           "subtitles": true
@@ -6154,11 +6585,13 @@
         "id": "story-macha-janko",
         "route": "#/story/story-macha-janko",
         "films": {
+          "ne": "media/films/ne/story-macha-janko.mp4",
           "en": "media/films/en/story-macha-janko.mp4"
         }
       },
       "gaps": [
-        "Partial gap: no photo of the rice-feeding rite itself, so no hero. Scenes 2 and 5 use Patan Ganesh shrine photos."
+        "Partial gap: no photo of the rice-feeding rite itself, so no hero. Scenes 2 and 5 use Patan Ganesh shrine photos.",
+        "Deliberate gap: the only photos are of babies at a (non-Newar-identified) rice feeding at Budhanilkantha; a child as subject of a private rite is excluded by protocol rule 4."
       ]
     },
     {
@@ -6182,7 +6615,10 @@
       "illustration": "/media/illustrations/newar-death-rites.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newar-death-rites.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newar-death-rites.m4a",
           "subtitles": true
@@ -6190,7 +6626,8 @@
       },
       "story": null,
       "gaps": [
-        "Deliberate gap under protocol rule 4: only death-ritual material (e.g. third-day mandala) or non-Newar funerals; no public, non-intrusive Newar image."
+        "Deliberate gap under protocol rule 4: only death-ritual material (e.g. third-day mandala) or non-Newar funerals; no public, non-intrusive Newar image.",
+        "Deliberate gap under protocol rule 4 (no private funerals)."
       ]
     },
     {
@@ -6203,7 +6640,7 @@
         "src-cloth-009",
         "src-rit-044"
       ],
-      "hero": null,
+      "hero": "photo-newar-wedding-newa-bride-1d073a",
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -6211,7 +6648,10 @@
       "illustration": "/media/illustrations/newar-wedding.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newar-wedding.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newar-wedding.m4a",
           "subtitles": true
@@ -6221,12 +6661,11 @@
         "id": "story-newar-wedding",
         "route": "#/story/story-newar-wedding",
         "films": {
+          "ne": "media/films/ne/story-newar-wedding.mp4",
           "en": "media/films/en/story-newar-wedding.mp4"
         }
       },
-      "gaps": [
-        "Wedding photos on Commons are generic Nepali/Hindu (Lalitpur inter-caste wedding with no Newar-specific rite identified); none shows Newar wedding rites."
-      ]
+      "gaps": []
     },
     {
       "id": "bhujimol-script",
@@ -6251,7 +6690,10 @@
           "file": "media/narration/new/topic-bhujimol-script.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bhujimol-script.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bhujimol-script.m4a",
           "subtitles": true
@@ -6271,7 +6713,7 @@
         "src-lang-002",
         "src-lang-004"
       ],
-      "hero": null,
+      "hero": "photo-nepal-scripts-revival-anna-gyanmala-08f8c9",
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -6279,16 +6721,17 @@
       "illustration": "/media/illustrations/nepal-scripts-revival.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nepal-scripts-revival.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nepal-scripts-revival.m4a",
           "subtitles": true
         }
       },
       "story": null,
-      "gaps": [
-        "No photo of modern Ranjana/Nepal Lipi signboards, classes or apps; categories hold historic manuscripts only."
-      ]
+      "gaps": []
     },
     {
       "id": "prachalit-script",
@@ -6311,7 +6754,10 @@
       "illustration": "/media/illustrations/prachalit-script.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-prachalit-script.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-prachalit-script.m4a",
           "subtitles": true
@@ -6331,7 +6777,9 @@
         "src-lang-026"
       ],
       "hero": "photo-ranjana-script-soyambhu-kathmandu-nepal-8528963265",
-      "gallery": [],
+      "gallery": [
+        "photo-ranjana-script-hohhot-dazhao-temple-bell-600c61"
+      ],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
@@ -6341,7 +6789,10 @@
           "file": "media/narration/new/topic-ranjana-script.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ranjana-script.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ranjana-script.m4a",
           "subtitles": true
@@ -6379,7 +6830,10 @@
           "file": "media/narration/new/topic-ajima-mother-goddesses.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ajima-mother-goddesses.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ajima-mother-goddesses.m4a",
           "subtitles": true
@@ -6389,6 +6843,7 @@
         "id": "story-ajima-mother-goddesses",
         "route": "#/story/story-ajima-mother-goddesses",
         "films": {
+          "ne": "media/films/ne/story-ajima-mother-goddesses.mp4",
           "en": "media/films/en/story-ajima-mother-goddesses.mp4"
         }
       },
@@ -6418,7 +6873,10 @@
       "illustration": "/media/illustrations/bhairav-worship.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-bhairav-worship.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-bhairav-worship.m4a",
           "subtitles": true
@@ -6443,7 +6901,10 @@
       "illustration": "/media/illustrations/chwasa.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-chwasa.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-chwasa.m4a",
           "subtitles": true
@@ -6451,7 +6912,8 @@
       },
       "story": null,
       "gaps": [
-        "No Commons photo of a chwasa stone found."
+        "No Commons photo of a chwasa stone found.",
+        "No Commons file is identified as a chwasa stone or the Chhwasa Ajima shrine. A generic crossroads stone could not be identified as one, so none is used."
       ]
     },
     {
@@ -6471,7 +6933,10 @@
       "illustration": "/media/illustrations/dyah-chhen.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-dyah-chhen.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-dyah-chhen.m4a",
           "subtitles": true
@@ -6508,7 +6973,10 @@
       "illustration": "/media/illustrations/ganesh-worship.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-ganesh-worship.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-ganesh-worship.m4a",
           "subtitles": true
@@ -6540,7 +7008,10 @@
       "illustration": "/media/illustrations/hindu-buddhist-syncretism.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-hindu-buddhist-syncretism.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-hindu-buddhist-syncretism.m4a",
           "subtitles": true
@@ -6571,7 +7042,10 @@
       "illustration": "/media/illustrations/kumari-of-patan.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kumari-of-patan.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kumari-of-patan.m4a",
           "subtitles": true
@@ -6594,7 +7068,9 @@
         "src-cloth-017"
       ],
       "hero": "photo-kumbheshwar-shiva-kumbheshwor-mela-gp8",
-      "gallery": [],
+      "gallery": [
+        "photo-kumbheshwar-shiva-bangalamukhi-temple-patan-img-5099-458d76"
+      ],
       "sceneImages": {
         "story-kumbheshwar-shiva-1": "photo-kumbheshwar-shiva-kumbheshwor-mela-gp3",
         "story-kumbheshwar-shiva-2": "photo-kumbheshwar-shiva-kumbheshwor-mela-gp10",
@@ -6606,7 +7082,10 @@
       "illustration": "/media/illustrations/kumbheshwar-shiva.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-kumbheshwar-shiva.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-kumbheshwar-shiva.m4a",
           "subtitles": true
@@ -6616,6 +7095,7 @@
         "id": "story-kumbheshwar-shiva",
         "route": "#/story/story-kumbheshwar-shiva",
         "films": {
+          "ne": "media/films/ne/story-kumbheshwar-shiva.mp4",
           "en": "media/films/en/story-kumbheshwar-shiva.mp4"
         }
       },
@@ -6632,7 +7112,9 @@
         "src-lang-043"
       ],
       "hero": "photo-nasa-dyah-nrityanath-temple-bhaktapur-nepal-01",
-      "gallery": [],
+      "gallery": [
+        "photo-nasa-dyah-nrityanath-temple-bhaktapur-nepal-01-917e91"
+      ],
       "sceneImages": {
         "story-nasa-dyah-4": "photo-nasa-dyah-musiker-nepal-02"
       },
@@ -6641,7 +7123,10 @@
       "illustration": "/media/illustrations/nasa-dyah.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-nasa-dyah.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-nasa-dyah.m4a",
           "subtitles": true
@@ -6651,6 +7136,7 @@
         "id": "story-nasa-dyah",
         "route": "#/story/story-nasa-dyah",
         "films": {
+          "ne": "media/films/ne/story-nasa-dyah.mp4",
           "en": "media/films/en/story-nasa-dyah.mp4"
         }
       },
@@ -6683,7 +7169,10 @@
       "illustration": "/media/illustrations/newar-buddhism.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-newar-buddhism.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-newar-buddhism.m4a",
           "subtitles": true
@@ -6717,7 +7206,10 @@
       "illustration": "/media/illustrations/rato-machhindranath-bunga-dyah.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-rato-machhindranath-bunga-dyah.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-rato-machhindranath-bunga-dyah.m4a",
           "subtitles": true
@@ -6727,6 +7219,7 @@
         "id": "story-rato-machhindranath-bunga-dyah",
         "route": "#/story/story-rato-machhindranath-bunga-dyah",
         "films": {
+          "ne": "media/films/ne/story-rato-machhindranath-bunga-dyah.mp4",
           "en": "media/films/en/story-rato-machhindranath-bunga-dyah.mp4"
         }
       },
@@ -6752,7 +7245,10 @@
       "illustration": "/media/illustrations/shakya-community.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-shakya-community.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-shakya-community.m4a",
           "subtitles": true
@@ -6787,7 +7283,10 @@
           "file": "media/narration/new/topic-taleju.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-taleju.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-taleju.m4a",
           "subtitles": true
@@ -6818,7 +7317,10 @@
       "illustration": "/media/illustrations/theravada-revival.svg",
       "narration": {
         "new": null,
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-theravada-revival.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-theravada-revival.m4a",
           "subtitles": true
@@ -6828,6 +7330,7 @@
         "id": "story-theravada-revival",
         "route": "#/story/story-theravada-revival",
         "films": {
+          "ne": "media/films/ne/story-theravada-revival.mp4",
           "en": "media/films/en/story-theravada-revival.mp4"
         }
       },
@@ -6860,7 +7363,10 @@
           "file": "media/narration/new/topic-vajracharya-priests.m4a",
           "subtitles": true
         },
-        "ne": null,
+        "ne": {
+          "file": "media/narration/ne/topic-vajracharya-priests.m4a",
+          "subtitles": true
+        },
         "en": {
           "file": "media/narration/en/topic-vajracharya-priests.m4a",
           "subtitles": true

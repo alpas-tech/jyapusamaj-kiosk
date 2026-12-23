@@ -1,17 +1,17 @@
 {
   "_note": "Every photograph shipped in the kiosk: source, creator, licence, modifications. Generated reconstructions are listed in ASSET_MANIFEST.json and labelled in the UI.",
-  "count": 532,
-  "artworks": 22,
+  "count": 538,
+  "artworks": 23,
   "objects": 12,
-  "entitiesWithPhotos": 162,
+  "entitiesWithPhotos": 167,
   "licences": {
-    "CC BY 2.0": 40,
-    "CC BY-SA 4.0": 283,
+    "CC BY 2.0": 41,
+    "CC BY-SA 4.0": 285,
     "CC BY-SA 2.0": 11,
-    "CC BY-SA 3.0": 116,
+    "CC BY-SA 3.0": 118,
     "CC BY 3.0": 4,
     "CC0": 26,
-    "Public domain": 29,
+    "Public domain": 30,
     "CC BY 4.0": 5,
     "CC0 1.0 (public-domain work, AIC open access)": 10,
     "CC0 1.0 (CMA open access)": 2,
@@ -524,23 +524,6 @@
       "reason": "No Commons photo of the pond itself (before or after the 2020s revival); Lagankhel category holds only bus park, market and temple views."
     },
     {
-      "entityId": "bansuri",
-      "searched": [
-        "Category:Bansuri",
-        "Category:Flutes of Nepal",
-        "Newar flute bansuri"
-      ],
-      "reason": "Only generic or Indian bansuri photos and a Kathmandu flute seller; none shows a bansuri in a Newar dapha or flute ensemble."
-    },
-    {
-      "entityId": "khin",
-      "searched": [
-        "Category:Drums of Nepal",
-        "Category:Musical instruments of Nepal"
-      ],
-      "reason": "Drum photos are Rai/Kirati (Sakela) or unlabelled Kartik Naach drums; none identified as khin, dapha khin or lala khin."
-    },
-    {
       "entityId": "mwali",
       "searched": [
         "Muhali OR mwali OR mohali",
@@ -549,37 +532,11 @@
       "reason": "No licensed photo identified as the Newar mwali/muhali (search largely unavailable due to Commons rate limiting)."
     },
     {
-      "entityId": "naykhin",
-      "searched": [
-        "Naykhin OR nayakhin OR \"naya khin\"",
-        "Category:Drums of Nepal"
-      ],
-      "reason": "No photo identified as naykhin."
-    },
-    {
-      "entityId": "ponga",
-      "searched": [
-        "Category:Trumpets of Nepal",
-        "Category:Musical instruments of Nepal"
-      ],
-      "reason": "Trumpets of Nepal holds only Tibetan monastery long horns, not the Newar ponga."
-    },
-    {
       "entityId": "ta",
       "searched": [
         "Category:Cymbals of Nepal"
       ],
       "reason": "Cymbal photos are mostly Rai Sakela festival; no small Newar ta identified with certainty."
-    },
-    {
-      "entityId": "dapha-bhajan",
-      "searched": [
-        "Dapha bhajan",
-        "Dapha Newar",
-        "Dapha Songbook",
-        "Category:Dapha (none)"
-      ],
-      "reason": "No licensed dapha performance photo; the one Dapha songbook image (PNG) failed licence/size filter or could not be retrieved."
     },
     {
       "entityId": "monsoon-music-rest",
@@ -912,7 +869,7 @@
       "curatedBy": "research agent (arch)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-mandir/krishna-temple-at-patan-nepal-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bahal-courtyard-tanga-baha-lalitpur-img-4922",
@@ -951,7 +908,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bahal-courtyard/tanga-baha-lalitpur-img-4922-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bahal-courtyard-tanga-baha-lalitpur-img-4886",
@@ -990,7 +947,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bahal-courtyard/tanga-baha-lalitpur-img-4886-depth.png"
+      "depth": null
     },
     {
       "id": "photo-chaitya-patan-durbar-square-img-4390",
@@ -1029,7 +986,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/chaitya/patan-durbar-square-img-4390-depth.png"
+      "depth": null
     },
     {
       "id": "photo-hiti-water-system-dhunge-dhara-nagbahal-patan-9642808969",
@@ -1068,7 +1025,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/hiti-water-system/dhunge-dhara-nagbahal-patan-9642808969-depth.png"
+      "depth": null
     },
     {
       "id": "photo-hiti-water-system-sundhara-patan",
@@ -1107,7 +1064,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/hiti-water-system/sundhara-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-tiki-jhya-window-patan-durbar-squar-img-3191",
@@ -1147,7 +1104,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/tiki-jhya-window/patan-durbar-squar-img-3191-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-pagoda-architecture-bhimsen-temple-patan-sunita-1",
@@ -1187,7 +1144,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-pagoda-architecture/bhimsen-temple-patan-sunita-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pati-rest-house-durbar-square-de-patan-avant-le-s-isme-2-16717682704",
@@ -1227,7 +1184,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pati-rest-house/durbar-square-de-patan-avant-le-s-isme-2-16717682704-depth.png"
+      "depth": null
     },
     {
       "id": "photo-guthi-system-matsyendranath2",
@@ -1267,7 +1224,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/guthi-system/matsyendranath2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-guthi-system-matsyendranath9",
@@ -1307,7 +1264,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/guthi-system/matsyendranath9-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-museum-lalitpur-jyapu-academy-lalitpur",
@@ -1347,7 +1304,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-museum-lalitpur/jyapu-academy-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-samaj-lalitpur-jyapu-academy",
@@ -1387,7 +1344,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-samaj-lalitpur/jyapu-academy-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bungamati-rato-machhindranath-temple-bungmati-lalitpur-nepal-rajesh-dh",
@@ -1427,7 +1384,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bungamati/rato-machhindranath-temple-bungmati-lalitpur-nepal-rajesh-dh-depth.png"
+      "depth": null
     },
     {
       "id": "photo-golden-temple-hiranya-varna-mahavihar-2015-03-30-04-15-nepal-926-patan-lalitpur-golden-temple-1676",
@@ -1467,7 +1424,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/golden-temple-hiranya-varna-mahavihar/2015-03-30-04-15-nepal-926-patan-lalitpur-golden-temple-1676-depth.png"
+      "depth": null
     },
     {
       "id": "photo-golden-temple-hiranya-varna-mahavihar-golden-temple-hiranya-varna-mahavihar",
@@ -1507,7 +1464,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-hiranya-varna-mahavihar-depth.png"
+      "depth": null
     },
     {
       "id": "photo-golden-temple-hiranya-varna-mahavihar-golden-temple-hiranyavarna-mahavihara",
@@ -1547,7 +1504,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-hiranyavarna-mahavihara-depth.png"
+      "depth": null
     },
     {
       "id": "photo-keshav-narayan-chowk-patan-museum-keshav-narayan-chowk-patan-durbar-square-lalitpur-nepal",
@@ -1587,7 +1544,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/keshav-narayan-chowk-patan-museum/keshav-narayan-chowk-patan-durbar-square-lalitpur-nepal-depth.png"
+      "depth": null
     },
     {
       "id": "photo-keshav-narayan-chowk-patan-museum-interior-courtyard-of-patan-museum-12679516375",
@@ -1627,7 +1584,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/keshav-narayan-chowk-patan-museum/interior-courtyard-of-patan-museum-12679516375-depth.png"
+      "depth": null
     },
     {
       "id": "photo-khokana-khokana-rudrayani-tempel-02-2014-gje",
@@ -1667,7 +1624,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/khokana/khokana-rudrayani-tempel-02-2014-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-khokana-khokana-62-oelmuehle-2014-gje",
@@ -1707,7 +1664,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/khokana/khokana-62-oelmuehle-2014-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kirtipur-bagh-bhairab-kritipur-img-8037-16",
@@ -1747,7 +1704,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kirtipur/bagh-bhairab-kritipur-img-8037-16-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kirtipur-bagh-bhairab-temple-and-the-ancient-weapons",
@@ -1787,7 +1744,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kirtipur/bagh-bhairab-temple-and-the-ancient-weapons-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-mandir-krishna-mandir-101",
@@ -1827,7 +1784,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-mandir/krishna-mandir-101-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-mandir-2009-03-kathmandu-22",
@@ -1867,7 +1824,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-mandir/2009-03-kathmandu-22-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-mandir-21-gajure-krishna-mandir",
@@ -1907,7 +1864,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-mandir/21-gajure-krishna-mandir-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-mandir-krishna-mandir-and-garuda-patan-durbar-square",
@@ -1947,7 +1904,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-mandir/krishna-mandir-and-garuda-patan-durbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-mandir-guarding-krishna",
@@ -1987,7 +1944,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-mandir/guarding-krishna-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-temple-kumbheshwor-mahadev-temple-banglamukhi-lalitpur-02",
@@ -2027,7 +1984,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-temple/kumbheshwor-mahadev-temple-banglamukhi-lalitpur-02-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-temple-kunti-pokharai-baglamukhi-temple-pata-lalitpur-kathmandu-nep",
@@ -2067,7 +2024,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-temple/kunti-pokharai-baglamukhi-temple-pata-lalitpur-kathmandu-nep-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mahabouddha-temple-mahaboudha-9651389724",
@@ -2107,7 +2064,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mahabouddha-temple/mahaboudha-9651389724-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mahabouddha-temple-mahabuddha-patan-2016-04-10c",
@@ -2147,7 +2104,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mahabouddha-temple/mahabuddha-patan-2016-04-10c-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mahabouddha-temple-information-sign-mahabuddha-temple-patan",
@@ -2187,7 +2144,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mahabouddha-temple/information-sign-mahabuddha-temple-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-manga-hiti-free-water-an-ancient-water-supply-system-at-patan-durbar-sq",
@@ -2227,7 +2184,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/manga-hiti/free-water-an-ancient-water-supply-system-at-patan-durbar-sq-depth.png"
+      "depth": null
     },
     {
       "id": "photo-manga-hiti-manga-hiti-patan-durbar-square",
@@ -2267,7 +2224,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/manga-hiti/manga-hiti-patan-durbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mul-chowk-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur",
@@ -2307,7 +2264,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mul-chowk/mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nag-bahal-nag-bahal-08",
@@ -2347,7 +2304,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nag-bahal/nag-bahal-08-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nag-bahal-buddha-statue-patan",
@@ -2387,7 +2344,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nag-bahal/buddha-statue-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-patan-durbar-square-nepal-patan-mangal",
@@ -2427,7 +2384,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/patan-durbar-square/nepal-patan-mangal-depth.png"
+      "depth": null
     },
     {
       "id": "photo-patan-durbar-square-nepal-patan-durbar-square-1-or",
@@ -2467,7 +2424,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/patan-durbar-square/nepal-patan-durbar-square-1-or-depth.png"
+      "depth": null
     },
     {
       "id": "photo-patan-durbar-square-durbar-square-patan-n-pal-8607410916",
@@ -2507,7 +2464,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/patan-durbar-square/durbar-square-patan-n-pal-8607410916-depth.png"
+      "depth": null
     },
     {
       "id": "photo-patan-durbar-square-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur",
@@ -2547,7 +2504,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/patan-durbar-square/mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pimbahal-pokhari-pimbahal-pokhari-patan-16507578860",
@@ -2587,7 +2544,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pimbahal-pokhari/pimbahal-pokhari-patan-16507578860-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pimbahal-pokhari-pimbal-pond-chabahal-patan-lalitpur-nepal-rajesh-dhungana-2",
@@ -2627,7 +2584,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pimbahal-pokhari/pimbal-pond-chabahal-patan-lalitpur-nepal-rajesh-dhungana-2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pimbahal-pokhari-pimbahal-pond-chandeswori-temple-and-phalcha",
@@ -2667,7 +2624,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pimbahal-pokhari/pimbahal-pond-chandeswori-temple-and-phalcha-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pimbahal-pokhari-pimbahal-pokhari-and-chaitya1",
@@ -2707,7 +2664,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pimbahal-pokhari/pimbahal-pokhari-and-chaitya1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sundari-chowk-tusa-hiti-sundari-chowk-water-spout-patan-durbar-square-pata",
@@ -2747,7 +2704,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sundari-chowk/tusa-hiti-sundari-chowk-water-spout-patan-durbar-square-pata-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sundari-chowk-model-of-krishna-mandir",
@@ -2787,7 +2744,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sundari-chowk/model-of-krishna-mandir-depth.png"
+      "depth": null
     },
     {
       "id": "photo-uku-bahal-courtyard-of-rudravarna-mahavihar-patan",
@@ -2827,7 +2784,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/uku-bahal/courtyard-of-rudravarna-mahavihar-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-uku-bahal-metal-statues-at-rudravarna-mahavihar-rudrabarna-mahabihar-0",
@@ -2867,7 +2824,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/uku-bahal/metal-statues-at-rudravarna-mahavihar-rudrabarna-mahabihar-0-depth.png"
+      "depth": null
     },
     {
       "id": "photo-uku-bahal-garuda-rudravarna-mahavihar-patan",
@@ -2907,7 +2864,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/uku-bahal/garuda-rudravarna-mahavihar-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-2015-earthquake-and-recovery-patan-durbar-square01",
@@ -2947,7 +2904,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/2015-earthquake-and-recovery/patan-durbar-square01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-2015-earthquake-and-recovery-patan-after-earthquake",
@@ -2987,7 +2944,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/2015-earthquake-and-recovery/patan-after-earthquake-depth.png"
+      "depth": null
     },
     {
       "id": "photo-2015-earthquake-and-recovery-destruction-of-heritage-and-culture",
@@ -3027,7 +2984,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/2015-earthquake-and-recovery/destruction-of-heritage-and-culture-depth.png"
+      "depth": null
     },
     {
       "id": "photo-2015-earthquake-and-recovery-reconstruction-of-one-of-temple-in-patan-durbarsuare-after-e",
@@ -3067,7 +3024,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/2015-earthquake-and-recovery/reconstruction-of-one-of-temple-in-patan-durbarsuare-after-e-depth.png"
+      "depth": null
     },
     {
       "id": "photo-2015-earthquake-and-recovery-psx-20190725-112318",
@@ -3107,7 +3064,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/2015-earthquake-and-recovery/psx-20190725-112318-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ashoka-stupas-of-patan-southern-ashoka-stupa-of-patan-city-nepal-01",
@@ -3147,7 +3104,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ashoka-stupas-of-patan/southern-ashoka-stupa-of-patan-city-nepal-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ashoka-stupas-of-patan-ashok-stupa",
@@ -3187,7 +3144,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ashoka-stupas-of-patan/ashok-stupa-depth.png"
+      "depth": null
     },
     {
       "id": "photo-guthi-bill-2019-guthi-bill-protest-7",
@@ -3227,7 +3184,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/guthi-bill-2019/guthi-bill-protest-7-depth.png"
+      "depth": null
     },
     {
       "id": "photo-guthi-bill-2019-guthi-bill-protest-asking-for-autonomy",
@@ -3267,7 +3224,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/guthi-bill-2019/guthi-bill-protest-asking-for-autonomy-depth.png"
+      "depth": null
     },
     {
       "id": "photo-guthi-bill-2019-rukshana-kapali-at-guthi-bill-protest",
@@ -3307,7 +3264,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/guthi-bill-2019/rukshana-kapali-at-guthi-bill-protest-depth.png"
+      "depth": null
     },
     {
       "id": "photo-history-of-lalitpur-patan-palace-03",
@@ -3347,7 +3304,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/history-of-lalitpur/patan-palace-03-depth.png"
+      "depth": null
     },
     {
       "id": "photo-history-of-lalitpur-lagan-thura-southern-stupa",
@@ -3387,7 +3344,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/history-of-lalitpur/lagan-thura-southern-stupa-depth.png"
+      "depth": null
     },
     {
       "id": "photo-history-of-lalitpur-patan-palace-and-durbar-square-12679602355",
@@ -3427,7 +3384,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/history-of-lalitpur/patan-palace-and-durbar-square-12679602355-depth.png"
+      "depth": null
     },
     {
       "id": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
@@ -3467,7 +3424,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mul-chowk-mul-chowk-royal-palace-patan-07",
@@ -3507,7 +3464,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mul-chowk/mul-chowk-royal-palace-patan-07-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kathmandu-valley-2009-03-kathmandu-08",
@@ -3547,7 +3504,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kathmandu-valley/2009-03-kathmandu-08-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lalitpur-city-patan-06-dachlandschaft-2007-gje",
@@ -3587,7 +3544,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lalitpur-city/patan-06-dachlandschaft-2007-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lalitpur-city-patan-nepal-23021586034",
@@ -3627,7 +3584,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lalitpur-city/patan-nepal-23021586034-depth.png"
+      "depth": null
     },
     {
       "id": "photo-licchavi-period-changu-narayan-garuda-narayana-62-west-manadeva-saeule-2013-",
@@ -3667,7 +3624,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/licchavi-period/changu-narayan-garuda-narayana-62-west-manadeva-saeule-2013--depth.png"
+      "depth": null
     },
     {
       "id": "photo-licchavi-period-changu-narayan-manadeva-saeule-02-2014-gje",
@@ -3707,7 +3664,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/licchavi-period/changu-narayan-manadeva-saeule-02-2014-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-malla-period-king-yog-narendra-malla-statue-pillar-patan-durbar-square-pa",
@@ -3747,7 +3704,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/malla-period/king-yog-narendra-malla-statue-pillar-patan-durbar-square-pa-depth.png"
+      "depth": null
     },
     {
       "id": "photo-malla-period-yog-narendra-malla-statue",
@@ -3787,7 +3744,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/malla-period/yog-narendra-malla-statue-depth.png"
+      "depth": null
     },
     {
       "id": "photo-srinivasa-malla-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur",
@@ -3827,7 +3784,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/srinivasa-malla/mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-siddhi-narasimha-malla-durbar-square-2010",
@@ -3867,7 +3824,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/siddhi-narasimha-malla/durbar-square-2010-depth.png"
+      "depth": null
     },
     {
       "id": "photo-siddhi-narasimha-malla-krishna-mandir-by-srijana-timsina",
@@ -3907,7 +3864,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/siddhi-narasimha-malla/krishna-mandir-by-srijana-timsina-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-era-nepal-bhasa-inscription-dated-nepal-sambat-902",
@@ -3947,7 +3904,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-era/nepal-bhasa-inscription-dated-nepal-sambat-902-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-era-nepal-lipi-inscription-1952",
@@ -3987,7 +3944,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-era/nepal-lipi-inscription-1952-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-era-nepal-sambat-1141-kachhala",
@@ -4027,7 +3984,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-era/nepal-sambat-1141-kachhala-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-people-celebration-of-janko-and-upanayana-08",
@@ -4067,7 +4024,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-people/celebration-of-janko-and-upanayana-08-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-people-celebration-of-janko-and-upanayana-13",
@@ -4107,7 +4064,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-people/celebration-of-janko-and-upanayana-13-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rana-period-primeminister-s-office-01",
@@ -4147,7 +4104,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rana-period/primeminister-s-office-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rana-period-hridaya-jail",
@@ -4227,7 +4184,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rana-period/mishra-and-hridaya-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rana-period-nag-bahal-courtyard-hiti-and-rana-building",
@@ -4267,7 +4224,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rana-period/nag-bahal-courtyard-hiti-and-rana-building-depth.png"
+      "depth": null
     },
     {
       "id": "photo-shah-unification-amar-chitrakar-portrait-of-king-prithvi-narayan-shah",
@@ -4387,7 +4344,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/shah-unification/patan-palace-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-shah-unification-bhaktapur-durbar-square-2014",
@@ -4427,7 +4384,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/shah-unification/bhaktapur-durbar-square-2014-depth.png"
+      "depth": null
     },
     {
       "id": "photo-malla-period-bhaktapur-durbar-square-02",
@@ -4467,7 +4424,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/malla-period/bhaktapur-durbar-square-02-depth.png"
+      "depth": null
     },
     {
       "id": "photo-shah-unification-kathmandu-durbar-square-16-mahavishnu-tauben-vishnu-pratapam",
@@ -4507,7 +4464,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/shah-unification/kathmandu-durbar-square-16-mahavishnu-tauben-vishnu-pratapam-depth.png"
+      "depth": null
     },
     {
       "id": "photo-harisiddhi-harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-dhungana-",
@@ -4547,7 +4504,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-dhungana--depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-community-olaofboysfromjyapucommunitypachalibhairav20181014-104702",
@@ -4587,7 +4544,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-day-yomari",
@@ -4627,7 +4584,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-day/yomari-depth.png"
+      "depth": null
     },
     {
       "id": "photo-thecho-village-balkumari-temple-thecho-godawari-municipility-lalitpur-nepal",
@@ -4667,7 +4624,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/thecho-village/balkumari-temple-thecho-godawari-municipility-lalitpur-nepal-depth.png"
+      "depth": null
     },
     {
       "id": "photo-thecho-village-buddha-pokharai-thecho-godawari-municipility-lalitpur-nepal-",
@@ -4707,7 +4664,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/thecho-village/buddha-pokharai-thecho-godawari-municipility-lalitpur-nepal--depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-era-sankhadhar-statue-scene-2",
@@ -4747,7 +4704,7 @@
       "curatedBy": "research agent (grpA)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-era/sankhadhar-statue-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-jatra-matsyendranath9",
@@ -4786,7 +4743,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-jatra/matsyendranath9-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-jatra-bungadyah-rath",
@@ -4825,7 +4782,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-jatra/bungadyah-rath-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-jatra-patan-36-festwagen-1976-gje",
@@ -4864,7 +4821,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-jatra/patan-36-festwagen-1976-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-jatra-bhoto-jatra2",
@@ -4904,7 +4861,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-jatra/bhoto-jatra2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-dance-mipwa-lakhey-patan-lalitpur",
@@ -4944,7 +4901,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-dance/mipwa-lakhey-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-dance-mipwa-lakhey-performing-at-patan-durbar-square2-lalitpur-nep",
@@ -4984,7 +4941,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-dance/mipwa-lakhey-performing-at-patan-durbar-square2-lalitpur-nep-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-dance-bhojpur-lakhe",
@@ -5024,7 +4981,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-dance/bhojpur-lakhe-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-dance-croud-durind-the-lakhe-dance",
@@ -5064,7 +5021,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-dance/croud-durind-the-lakhe-dance-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-legend-the-mask-of-expressions",
@@ -5104,7 +5061,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-legend/the-mask-of-expressions-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-legend-mipwa-lakhey-performing-patan-lalitpur",
@@ -5144,7 +5101,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-legend/mipwa-lakhey-performing-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhe-legend-lakhey-dance",
@@ -5184,7 +5141,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhe-legend/lakhey-dance-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yenya-indra-jatra-chariot-procession-indra-jatra-kathmandu-durbar-square",
@@ -5224,7 +5181,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yenya-indra-jatra/chariot-procession-indra-jatra-kathmandu-durbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yenya-indra-jatra-indra-god-indrajatra-maru-tole-hanumandhoka-kathmandu-nepal-",
@@ -5264,7 +5221,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yenya-indra-jatra/indra-god-indrajatra-maru-tole-hanumandhoka-kathmandu-nepal--depth.png"
+      "depth": null
     },
     {
       "id": "photo-yenya-indra-jatra-start-of-indra-jatra",
@@ -5304,7 +5261,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yenya-indra-jatra/start-of-indra-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yenya-indra-jatra-living-goddess-chariot-pulling-during-indra-jatra",
@@ -5344,7 +5301,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yenya-indra-jatra/living-goddess-chariot-pulling-during-indra-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yenya-indra-jatra-akash-bhairab-during-indra-jatra",
@@ -5384,7 +5341,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yenya-indra-jatra/akash-bhairab-during-indra-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pulukisi-pulu-kisi-dance",
@@ -5424,7 +5381,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pulukisi/pulu-kisi-dance-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pulukisi-pulukishi",
@@ -5464,7 +5421,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pulukisi/pulukishi-depth.png"
+      "depth": null
     },
     {
       "id": "photo-devi-pyakhan-devi-nach-di-pyakhan",
@@ -5504,7 +5461,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/devi-pyakhan/devi-nach-di-pyakhan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-legend-living-goddess-kumari-kathmandu",
@@ -5544,7 +5501,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-legend/living-goddess-kumari-kathmandu-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-legend-patan-kumari-2018-04-18",
@@ -5584,7 +5541,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": "child's personal name removed from the displayed caption",
-      "depth": "media/photos/kumari-legend/patan-kumari-2018-04-18-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-legend-la-kumari-de-patan-16453634058",
@@ -5624,7 +5581,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-legend/la-kumari-de-patan-16453634058-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-legend-patan-ratnakar-mahavihar-06-2015-gje",
@@ -5664,7 +5621,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-legend/patan-ratnakar-mahavihar-06-2015-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhoto-jatra-bhoto-jatra",
@@ -5704,7 +5661,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhoto-jatra/bhoto-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhoto-jatra-bhoto-jatra5",
@@ -5744,7 +5701,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhoto-jatra/bhoto-jatra5-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhoto-jatra-matsyendranath3",
@@ -5784,7 +5741,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhoto-jatra/matsyendranath3-depth.png"
+      "depth": null
     },
     {
       "id": "photo-seto-machhindranath-jatra-charriot-and-the-temple-of-annapurna",
@@ -5824,7 +5781,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/seto-machhindranath-jatra/charriot-and-the-temple-of-annapurna-depth.png"
+      "depth": null
     },
     {
       "id": "photo-seto-machhindranath-jatra-janabaha-durbar",
@@ -5864,7 +5821,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/seto-machhindranath-jatra/janabaha-durbar-depth.png"
+      "depth": null
     },
     {
       "id": "photo-seto-machhindranath-jatra-janabaha-asan",
@@ -5904,7 +5861,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/seto-machhindranath-jatra/janabaha-asan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-seto-machhindranath-jatra-katmandu-procession-4",
@@ -5944,7 +5901,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/seto-machhindranath-jatra/katmandu-procession-4-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bisket-jatra-bhairabhnath-and-bisket-jatra",
@@ -5984,7 +5941,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bisket-jatra/bhairabhnath-and-bisket-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bisket-jatra-bisket-jatra-chariot-bhaktapur",
@@ -6024,7 +5981,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bisket-jatra/bisket-jatra-chariot-bhaktapur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bisket-jatra-bisket-jatra-at-taumadhi",
@@ -6064,7 +6021,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bisket-jatra/bisket-jatra-at-taumadhi-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bisket-jatra-bhaktapur-nepal-bisket-jatra",
@@ -6104,7 +6061,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bisket-jatra/bhaktapur-nepal-bisket-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116064577",
@@ -6144,7 +6101,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gai-jatra-saparu/gai-jatra-kathmandu-nepal-5116064577-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116072471",
@@ -6184,7 +6141,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gai-jatra-saparu/gai-jatra-kathmandu-nepal-5116072471-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116045163",
@@ -6224,7 +6181,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gai-jatra-saparu/gai-jatra-kathmandu-nepal-5116045163-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116049257",
@@ -6264,7 +6221,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gai-jatra-saparu/gai-jatra-kathmandu-nepal-5116049257-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gai-jatra-saparu-gai-jatra-kathmandu-nepal-5116103935",
@@ -6304,7 +6261,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gai-jatra-saparu/gai-jatra-kathmandu-nepal-5116103935-depth.png"
+      "depth": null
     },
     {
       "id": "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-01",
@@ -6344,7 +6301,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/samyak-mahadan/d-pankara-mah-d-na-festival-2016-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-05",
@@ -6384,7 +6341,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/samyak-mahadan/d-pankara-mah-d-na-festival-2016-05-depth.png"
+      "depth": null
     },
     {
       "id": "photo-samyak-mahadan-d-pankara-mah-d-na-festival-2016-04",
@@ -6424,7 +6381,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/samyak-mahadan/d-pankara-mah-d-na-festival-2016-04-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp",
@@ -6464,7 +6421,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-janai-purnima-mela/kumbheshwor-mela-gp-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp3",
@@ -6504,7 +6461,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-janai-purnima-mela/kumbheshwor-mela-gp3-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp9",
@@ -6544,7 +6501,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-janai-purnima-mela/kumbheshwor-mela-gp9-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-kumbheshwor-patan",
@@ -6584,7 +6541,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-janai-purnima-mela/kumbheshwor-mela-kumbheshwor-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-janai-purnima-mela-kumbheshwor-mela-gp10",
@@ -6624,7 +6581,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-janai-purnima-mela/kumbheshwor-mela-gp10-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-punhi-yomari",
@@ -6664,7 +6621,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari-punhi/yomari-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-punhi-yomari-ready-to-cook",
@@ -6704,7 +6661,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari-punhi/yomari-ready-to-cook-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-punhi-yomari-punhi-offering",
@@ -6744,7 +6701,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari-punhi/yomari-punhi-offering-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-punhi-yomari-inside",
@@ -6784,7 +6741,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari-punhi/yomari-inside-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mohani-dashain-dasain-jamara",
@@ -6824,7 +6781,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mohani-dashain/dasain-jamara-depth.png"
+      "depth": null
     },
     {
       "id": "photo-holi-in-newar-tradition-preparing-for-holi-ritual-in-basantapur-durbar-square-5",
@@ -6864,7 +6821,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/holi-in-newar-tradition/preparing-for-holi-ritual-in-basantapur-durbar-square-5-depth.png"
+      "depth": null
     },
     {
       "id": "photo-holi-in-newar-tradition-preparing-for-holi-ritual-in-basantapur-durbar-square-4",
@@ -6904,7 +6861,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/holi-in-newar-tradition/preparing-for-holi-ritual-in-basantapur-durbar-square-4-depth.png"
+      "depth": null
     },
     {
       "id": "photo-holi-in-newar-tradition-preparing-for-holi-ritual-in-basantapur-durbar-square-2",
@@ -6944,7 +6901,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/holi-in-newar-tradition/preparing-for-holi-ritual-in-basantapur-durbar-square-2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-holi-in-newar-tradition-holi-at-basantapur-0272",
@@ -6984,7 +6941,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/holi-in-newar-tradition/holi-at-basantapur-0272-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swanti-tihar-dipawali-2013-of-kathmandu",
@@ -7024,7 +6981,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swanti-tihar/dipawali-2013-of-kathmandu-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swanti-tihar-kukur-tihar",
@@ -7064,7 +7021,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swanti-tihar/kukur-tihar-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swanti-tihar-laxmi-puja",
@@ -7104,7 +7061,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swanti-tihar/laxmi-puja-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swanti-tihar-bhai-tika-tihar",
@@ -7144,7 +7101,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swanti-tihar/bhai-tika-tihar-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sithi-nakha-wo-newari-lentil-pancakes",
@@ -7184,7 +7141,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sithi-nakha/wo-newari-lentil-pancakes-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sithi-nakha-sithi-nakha",
@@ -7224,7 +7181,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sithi-nakha/sithi-nakha-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nag-panchami-nag-panchami-at-nag-pokhari-naxal-kathmandu-nepal-070a0773",
@@ -7264,7 +7221,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nag-panchami/nag-panchami-at-nag-pokhari-naxal-kathmandu-nepal-070a0773-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nag-panchami-devotees-gathered-to-offer-prayers-during-nag-panchami-festi",
@@ -7304,7 +7261,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-panchami-festi-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nag-panchami-snake-poster-naga-panchami",
@@ -7344,7 +7301,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nag-panchami/snake-poster-naga-panchami-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nag-panchami-tray-snake-poster-naga-panchami",
@@ -7384,7 +7341,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nag-panchami/tray-snake-poster-naga-panchami-depth.png"
+      "depth": null
     },
     {
       "id": "photo-navadurga-dance-nava-durga-dance",
@@ -7424,7 +7381,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/navadurga-dance/nava-durga-dance-depth.png"
+      "depth": null
     },
     {
       "id": "photo-navadurga-dance-live-heritage-of-newar-nepal",
@@ -7464,7 +7421,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/navadurga-dance/live-heritage-of-newar-nepal-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kartik-nach-kartik-naach-32231763927",
@@ -7504,7 +7461,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kartik-nach/kartik-naach-32231763927-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kartik-nach-kartik-naach-47351359422",
@@ -7544,7 +7501,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kartik-nach/kartik-naach-47351359422-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kartik-nach-kartik-naach-47173446421",
@@ -7584,7 +7541,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kartik-nach/kartik-naach-47173446421-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kartik-nach-kartik-naach-46488801075",
@@ -7624,7 +7581,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kartik-nach/kartik-naach-46488801075-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mha-puja-mhapuja-mandala",
@@ -7664,7 +7621,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mha-puja/mhapuja-mandala-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mha-puja-mhapuja-mandala-mould",
@@ -7704,7 +7661,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mha-puja/mhapuja-mandala-mould-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mha-puja-mhapuja-bhoy",
@@ -7744,7 +7701,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mha-puja/mhapuja-bhoy-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-new-year-mhapuja-mandala",
@@ -7784,7 +7741,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-new-year/mhapuja-mandala-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swanti-tihar-mhapuja-mandala",
@@ -7824,7 +7781,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swanti-tihar/mhapuja-mandala-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-new-year-new-road-bhintuna-gate",
@@ -7864,7 +7821,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-new-year/new-road-bhintuna-gate-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-new-year-bhintuna-bunting",
@@ -7904,7 +7861,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-new-year/bhintuna-bunting-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gathamuga-charhe-ghantakarna",
@@ -7944,7 +7901,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gathamuga-charhe/ghantakarna-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gathamuga-charhe-ghantakarna-gathe-muga",
@@ -7984,7 +7941,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gathamuga-charhe/ghantakarna-gathe-muga-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gurumapa-legend-itum-bahal-17206387073",
@@ -8024,7 +7981,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gurumapa-legend/itum-bahal-17206387073-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gurumapa-legend-itum-baha-14cent",
@@ -8064,7 +8021,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gurumapa-legend/itum-baha-14cent-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gurumapa-legend-itum-bahal-17827250071",
@@ -8104,7 +8061,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gurumapa-legend/itum-bahal-17827250071-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-gunla-festival-at-swayambhunath-stupa",
@@ -8144,7 +8101,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla/gunla-festival-at-swayambhunath-stupa-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-gunla-bajan-swayambhu-scene-2",
@@ -8184,7 +8141,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla/gunla-bajan-swayambhu-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-dipankar-lagan-wk-scene-3",
@@ -8224,7 +8181,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla/dipankar-lagan-wk-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-gunla-bajan-2012",
@@ -8264,7 +8221,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla/gunla-bajan-2012-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pancha-dan-dipankar-asan-wk",
@@ -8304,7 +8261,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pancha-dan/dipankar-asan-wk-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pahan-charhe-pahachare-jatra",
@@ -8344,7 +8301,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pahan-charhe/pahachare-jatra-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-new-year-sankhadhar-statue-scene-1",
@@ -8384,7 +8341,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-new-year/sankhadhar-statue-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-janmashtami-patan-krishna-mandir-patan-durbar-square",
@@ -8424,7 +8381,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-janmashtami-patan/krishna-mandir-patan-durbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-krishna-janmashtami-patan-krishna-mandir-patan-sunita-1-scene-1",
@@ -8464,7 +8421,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/krishna-janmashtami-patan/krishna-mandir-patan-sunita-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-buddha-jayanti-swayambunath0651",
@@ -8504,7 +8461,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/buddha-jayanti/swayambunath0651-depth.png"
+      "depth": null
     },
     {
       "id": "photo-buddha-jayanti-dewa-chyake-scene-3",
@@ -8544,7 +8501,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/buddha-jayanti/dewa-chyake-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-legend-rato-machhindranath-temple-bungmati-lalitpur-nepal-rajesh-dh",
@@ -8584,7 +8541,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-rajesh-dh-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-legend-patan-38-festwagen-1976-gje-scene-5",
@@ -8624,7 +8581,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-legend/patan-38-festwagen-1976-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lalitpur-name-legend-kumbheshwor-mela-gp8-scene-1",
@@ -8664,7 +8621,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lalitpur-name-legend/kumbheshwor-mela-gp8-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lalitpur-name-legend-durbar-square-2010",
@@ -8704,7 +8661,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lalitpur-name-legend/durbar-square-2010-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sakimila-punhi-02",
@@ -8744,7 +8701,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sakimila-punhi/02-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sakimila-punhi-03-scene-1",
@@ -8784,7 +8741,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sakimila-punhi/03-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sakimila-punhi-01-scene-3",
@@ -8824,7 +8781,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sakimila-punhi/01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sakimila-punhi-04-scene-4",
@@ -8864,7 +8821,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sakimila-punhi/04-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swasthani-shree-panchami-sila-chahre-maha-shivaratri-celebrations-at-pashupatinath-temple-kathman-scene-4",
@@ -8904,7 +8861,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swasthani-shree-panchami-sila-chahre/maha-shivaratri-celebrations-at-pashupatinath-temple-kathman-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swasthani-shree-panchami-sila-chahre-sali-nadi-1-scene-2",
@@ -8944,7 +8901,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swasthani-shree-panchami-sila-chahre/sali-nadi-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-seasonal-folk-songs-04",
@@ -8984,7 +8941,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-seasonal-folk-songs/04-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-seasonal-folk-songs-tebaha-gunla-bajan",
@@ -9024,7 +8981,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-seasonal-folk-songs/tebaha-gunla-bajan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-asta-matrika-dance-patan-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-scene-1",
@@ -9064,7 +9021,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/asta-matrika-dance-patan/mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-asta-matrika-dance-patan-dashain-ghar-mool-chowk-patan-durbar-square-patan-lalitpur-n-scene-4",
@@ -9104,7 +9061,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/asta-matrika-dance-patan/dashain-ghar-mool-chowk-patan-durbar-square-patan-lalitpur-n-depth.png"
+      "depth": null
     },
     {
       "id": "photo-navadurga-dance-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-scene-3",
@@ -9144,7 +9101,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/navadurga-dance/mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-mohani-dashain-mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-scene-5",
@@ -9184,7 +9141,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/mohani-dashain/mool-chowk-main-courtyard-patan-durbar-square-patan-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-pancha-dan-dipankar-asan-wk-scene-3",
@@ -9224,7 +9181,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/pancha-dan/dipankar-asan-wk-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sikali-jatra-sikali-temple-khokana-lalitpur-scene-2",
@@ -9264,7 +9221,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sikali-jatra-sikali-temple-khokana-lalitpur",
@@ -9304,7 +9261,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-swasthani-shree-panchami-sila-chahre-maha-shivaratri-celebrations-at-pashupatinath-temple-kathman",
@@ -9344,7 +9301,7 @@
       "curatedBy": "research agent (grpB)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/swasthani-shree-panchami-sila-chahre/maha-shivaratri-celebrations-at-pashupatinath-temple-kathman-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-yomari",
@@ -9383,7 +9340,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari/yomari-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-yomari-inside",
@@ -9422,7 +9379,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari/yomari-inside-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-yomari-ready-to-cook",
@@ -9461,7 +9418,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari/yomari-ready-to-cook-depth.png"
+      "depth": null
     },
     {
       "id": "photo-yomari-yomari-punhi-offering",
@@ -9500,7 +9457,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/yomari/yomari-punhi-offering-depth.png"
+      "depth": null
     },
     {
       "id": "photo-samay-baji-samaya-baji",
@@ -9539,7 +9496,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/samay-baji/samaya-baji-depth.png"
+      "depth": null
     },
     {
       "id": "photo-samay-baji-samaya-baji1",
@@ -9579,7 +9536,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/samay-baji/samaya-baji1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-samay-baji-samaya-baji3",
@@ -9619,7 +9576,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/samay-baji/samaya-baji3-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bara-wo-bara-33428",
@@ -9659,7 +9616,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bara-wo/bara-33428-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bara-wo-bara-99226",
@@ -9699,7 +9656,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bara-wo/bara-99226-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lapte-leaf-plate-lapte-bhoye",
@@ -9739,7 +9696,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lapte-leaf-plate/lapte-bhoye-depth.png"
+      "depth": null
     },
     {
       "id": "photo-juju-dhau-making-of-juju-dhau-the-king-of-curds",
@@ -9779,7 +9736,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/juju-dhau/making-of-juju-dhau-the-king-of-curds-depth.png"
+      "depth": null
     },
     {
       "id": "photo-juju-dhau-juju-dhau",
@@ -9819,7 +9776,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/juju-dhau/juju-dhau-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kwati-a-bowl-of-kwati",
@@ -9859,7 +9816,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kwati/a-bowl-of-kwati-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kwati-kwati",
@@ -9899,7 +9856,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kwati/kwati-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kwati-kwati-03",
@@ -9939,7 +9896,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kwati/kwati-03-depth.png"
+      "depth": null
     },
     {
       "id": "photo-beaten-rice-baji-newari-khaja-set",
@@ -9979,7 +9936,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/beaten-rice-baji/newari-khaja-set-depth.png"
+      "depth": null
     },
     {
       "id": "photo-beaten-rice-baji-chiura",
@@ -10019,7 +9976,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/beaten-rice-baji/chiura-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dhau-baji-dahi-chiura",
@@ -10059,7 +10016,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dhau-baji/dahi-chiura-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ropain-transplanting-dahi-chiura",
@@ -10099,7 +10056,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ropain-transplanting/dahi-chiura-depth.png"
+      "depth": null
     },
     {
       "id": "photo-aila-aila",
@@ -10139,7 +10096,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/aila/aila-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ropain-transplanting-paddy-farming-at-sundarijal-2",
@@ -10179,7 +10136,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ropain-transplanting/paddy-farming-at-sundarijal-2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ropain-transplanting-paddy-farming-at-sundarijal-1",
@@ -10219,7 +10176,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ropain-transplanting/paddy-farming-at-sundarijal-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rice-cultivation-paddy-farming-at-sundarijal-2",
@@ -10259,7 +10216,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rice-cultivation/paddy-farming-at-sundarijal-2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-agriculture-bhaktapur-nepal-2016-31453984870",
@@ -10299,7 +10256,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-agriculture/bhaktapur-nepal-2016-31453984870-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-agriculture-bhaktapur-vanage",
@@ -10340,7 +10297,7 @@
       "creatorRaw": "This illustration was made by (User:Royonx) and released under the license(s) stated above. You are free to use it for any purpose as long as you credit me and follow the terms of the license. Example : © Michel Royon / Wikimedia Commons If you use this image outside of the Wikimedia projects, I would be happy to hear from you par courriel ( royonx gmail.com). Thanks ! Ce message en français",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-agriculture/bhaktapur-vanage-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-agriculture-bhaktapur-woman-sorting-rice-23440373162",
@@ -10380,7 +10337,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-agriculture/bhaktapur-woman-sorting-rice-23440373162-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rice-cultivation-n-pal-moisson",
@@ -10421,7 +10378,7 @@
       "creatorRaw": "This illustration was made by (User:Royonx) and released under the license(s) stated above. You are free to use it for any purpose as long as you credit me and follow the terms of the license. Example : © Michel Royon / Wikimedia Commons If you use this image outside of the Wikimedia projects, I would be happy to hear from you par courriel ( royonx gmail.com). Thanks ! Ce message en français",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rice-cultivation/n-pal-moisson-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rice-cultivation-paddy-fields-ghyampe-danda-bhaktapur",
@@ -10461,7 +10418,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rice-cultivation/paddy-fields-ghyampe-danda-bhaktapur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rice-cultivation-machindranath-wide",
@@ -10501,7 +10458,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rice-cultivation/machindranath-wide-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-wood-carving-patan-durbar-square-the-wooden-door-with-eyes-2023-img-01",
@@ -10541,7 +10498,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-wood-carving/patan-durbar-square-the-wooden-door-with-eyes-2023-img-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-wood-carving-hari-shankar-sattal-img-3003-18391720179",
@@ -10581,7 +10538,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-wood-carving/hari-shankar-sattal-img-3003-18391720179-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-wood-carving-artisan-sculpteur-sur-bois-changu-narayan-8571403247",
@@ -10621,7 +10578,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-wood-carving/artisan-sculpteur-sur-bois-changu-narayan-8571403247-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-wood-carving-carved-wooden-window-at-bhaktapur-nepal",
@@ -10661,7 +10618,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-wood-carving/carved-wooden-window-at-bhaktapur-nepal-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-mask-making-goddess-mahakali-nava-durga",
@@ -10701,7 +10658,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-mask-making/goddess-mahakali-nava-durga-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-mask-making-a-newar-g-th-actor-dressed-as-the-goddess-mahakali-performin",
@@ -10741,7 +10698,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-mask-making/a-newar-g-th-actor-dressed-as-the-goddess-mahakali-performin-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-mask-making-collection-of-traditional-nepalese-masks",
@@ -10781,7 +10738,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-mask-making/collection-of-traditional-nepalese-masks-depth.png"
+      "depth": null
     },
     {
       "id": "photo-paubha-painting-anonymous-painted-banner-paubha-of-goddess-ushnishavijaya-wi",
@@ -10941,7 +10898,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/repousse-metalwork/the-fierce-manifestation-of-the-hindu-god-shiva-known-as-bha-depth.png"
+      "depth": null
     },
     {
       "id": "photo-repousse-metalwork-janko-plaque",
@@ -10981,7 +10938,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/repousse-metalwork/janko-plaque-depth.png"
+      "depth": null
     },
     {
       "id": "photo-repousse-metalwork-patan-durbar-square-premises-2016-46",
@@ -11021,7 +10978,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/repousse-metalwork/patan-durbar-square-premises-2016-46-depth.png"
+      "depth": null
     },
     {
       "id": "photo-repousse-metalwork-patan-durbar-squar-img-3177",
@@ -11061,7 +11018,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/repousse-metalwork/patan-durbar-squar-img-3177-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhadgaule-topi-bhrigu-ram-shrestha",
@@ -11101,7 +11058,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhadgaule-topi/bhrigu-ram-shrestha-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-attire-patan-kumari-2018-04-18",
@@ -11141,7 +11098,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": "child's personal name removed from the displayed caption",
-      "depth": "media/photos/kumari-attire/patan-kumari-2018-04-18-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-attire-patan-kumari-crop-2018-04-18",
@@ -11181,7 +11138,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-attire/patan-kumari-crop-2018-04-18-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-male-newars-in-the-1860s-detail-from-portret-van-zes-newar-mannen",
@@ -11221,7 +11178,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-attire-male/newars-in-the-1860s-detail-from-portret-van-zes-newar-mannen-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-female-a-newar-woman-lacma-m-91-134",
@@ -11301,7 +11258,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-pottery/bhaktapur-toepferplatz-18-toepferscheibe-2013-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-pottery-bhaktapur-toepferplatz-14-toepferscheibe-2013-gje",
@@ -11341,7 +11298,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-pottery/bhaktapur-toepferplatz-14-toepferscheibe-2013-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-pottery-bhaktapur-toepferplatz-56-2015-gje",
@@ -11381,7 +11338,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-pottery/bhaktapur-toepferplatz-56-2015-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-pottery-bhaktapur-toepferplatz-54-frau-2015-gje",
@@ -11421,7 +11378,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-pottery/bhaktapur-toepferplatz-54-frau-2015-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-stone-carving-carving-at-patan-durbar-square-img-4341",
@@ -11461,7 +11418,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/stone-carving/carving-at-patan-durbar-square-img-4341-depth.png"
+      "depth": null
     },
     {
       "id": "photo-stone-carving-patan-museum-20180928-105944",
@@ -11501,7 +11458,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/stone-carving/patan-museum-20180928-105944-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lost-wax-metal-casting-idols-of-patan-museum-20180922-161701",
@@ -11541,7 +11498,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lost-wax-metal-casting/idols-of-patan-museum-20180922-161701-depth.png"
+      "depth": null
     },
     {
       "id": "photo-araniko-beijing-baitasi-2017-a",
@@ -11581,7 +11538,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/araniko/beijing-baitasi-2017-a-depth.png"
+      "depth": null
     },
     {
       "id": "photo-araniko-beijing-baitasi-2017-f",
@@ -11621,7 +11578,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/araniko/beijing-baitasi-2017-f-depth.png"
+      "depth": null
     },
     {
       "id": "photo-araniko-statue-of-araniko",
@@ -11661,7 +11618,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/araniko/statue-of-araniko-depth.png"
+      "depth": null
     },
     {
       "id": "photo-haku-patasi-newari-lady",
@@ -11701,7 +11658,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/haku-patasi/newari-lady-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-female-newa-dress",
@@ -11741,7 +11698,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-attire-female/newa-dress-depth.png"
+      "depth": null
     },
     {
       "id": "photo-haku-patasi-a-group-of-newa-woman",
@@ -11781,7 +11738,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/haku-patasi/a-group-of-newa-woman-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-female-a-group-of-newa-woman",
@@ -11821,7 +11778,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-attire-female/a-group-of-newa-woman-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-female-manandhar-women-in-kathmandu-circa-1890",
@@ -11861,7 +11818,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-attire-female/manandhar-women-in-kathmandu-circa-1890-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-male-manandhar-men-in-kathmandu-circa-1925",
@@ -11901,7 +11858,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-attire-male/manandhar-men-in-kathmandu-circa-1925-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-attire-kumari-vest-lacma-ac1992-177-1",
@@ -11941,7 +11898,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-attire/kumari-vest-lacma-ac1992-177-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-janku-attire-celebration-of-janko-and-upanayana-16",
@@ -11981,7 +11938,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/janku-attire/celebration-of-janko-and-upanayana-16-depth.png"
+      "depth": null
     },
     {
       "id": "photo-janku-attire-celebration-of-janko-and-upanayana-13",
@@ -12021,7 +11978,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/janku-attire/celebration-of-janko-and-upanayana-13-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ga-shawl-celebration-of-janko-and-upanayana-12",
@@ -12061,7 +12018,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ga-shawl/celebration-of-janko-and-upanayana-12-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ga-shawl-celebration-of-janko-and-upanayana-28",
@@ -12101,7 +12058,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ga-shawl/celebration-of-janko-and-upanayana-28-depth.png"
+      "depth": null
     },
     {
       "id": "photo-haku-patasi-celebration-of-janko-and-upanayana-15",
@@ -12141,7 +12098,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/haku-patasi/celebration-of-janko-and-upanayana-15-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-attire-female-celebration-of-janko-and-upanayana-22",
@@ -12181,7 +12138,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-attire-female/celebration-of-janko-and-upanayana-22-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newari-bhoj-lapte-bhoye",
@@ -12221,7 +12178,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newari-bhoj/lapte-bhoye-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newari-bhoj-traditional-newari-thali",
@@ -12261,7 +12218,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newari-bhoj/traditional-newari-thali-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-jewellery-met-dp335580",
@@ -12301,7 +12258,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-jewellery/met-dp335580-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-jewellery-met-15-95-81-82",
@@ -12341,7 +12298,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-jewellery/met-15-95-81-82-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lakhamari-lakha-mari",
@@ -12381,7 +12338,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/lakhamari/lakha-mari-depth.png"
+      "depth": null
     },
     {
       "id": "photo-alu-tama-aloo-tama",
@@ -12421,7 +12378,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/alu-tama/aloo-tama-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ghya-chaku-ghee-chaku",
@@ -12461,7 +12418,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ghya-chaku/ghee-chaku-depth.png"
+      "depth": null
     },
     {
       "id": "photo-sapu-mhicha-sapu-micha",
@@ -12501,7 +12458,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/sapu-mhicha/sapu-micha-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-buffalo-dishes-sapu-micha",
@@ -12541,7 +12498,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-buffalo-dishes/sapu-micha-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-bridal-attire-newa-bride",
@@ -12581,7 +12538,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-bridal-attire/newa-bride-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-bridal-attire-newar-bride-1941",
@@ -12621,7 +12578,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-bridal-attire/newar-bride-1941-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kwati-a-bowl-of-kwati-scene-3",
@@ -12661,7 +12618,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kwati/a-bowl-of-kwati-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-handloom-weaving-newar-women-weavers-1920s",
@@ -12701,7 +12658,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-handloom-weaving/newar-women-weavers-1920s-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-handloom-weaving-newar-women-weavers-1920s-scene-4",
@@ -12741,7 +12698,7 @@
       "curatedBy": "research agent (grpC)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-handloom-weaving/newar-women-weavers-1920s-depth.png"
+      "depth": null
     },
     {
       "id": "photo-takha-takha-5560bf",
@@ -12782,7 +12739,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC2)",
       "reviewNote": null,
-      "depth": "media/photos/takha/takha-5560bf-depth.png"
+      "depth": null
     },
     {
       "id": "photo-takha-takha-5560bf-scene-5",
@@ -12823,7 +12780,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC2)",
       "reviewNote": null,
-      "depth": "media/photos/takha/takha-5560bf-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-mural-painting-masan-bhairav-chandeshori-banepl-kavreplanchowk-nepa-a5c139",
@@ -12864,7 +12821,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC2)",
       "reviewNote": null,
-      "depth": "media/photos/newar-mural-painting/masan-bhairav-chandeshori-banepl-kavreplanchowk-nepa-a5c139-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-mural-painting-tolan-taktse-baha-d1d32c",
@@ -12905,7 +12862,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC2)",
       "reviewNote": null,
-      "depth": "media/photos/newar-mural-painting/tolan-taktse-baha-d1d32c-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kuber-singh-harati-mata-temple-swayambhu-swayambhu-kathmandu-nep-a5a2d8",
@@ -12946,7 +12903,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC2)",
       "reviewNote": null,
-      "depth": "media/photos/kuber-singh/harati-mata-temple-swayambhu-swayambhu-kathmandu-nep-a5a2d8-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kuber-singh-mahabuddha-patan-2016-04-10a-9d7709-scene-1",
@@ -12987,7 +12944,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (grpC2)",
       "reviewNote": null,
-      "depth": "media/photos/kuber-singh/mahabuddha-patan-2016-04-10a-9d7709-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dhime-musiker-nepal-02",
@@ -13026,7 +12983,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dhime/musiker-nepal-02-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dhime-14",
@@ -13065,7 +13022,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dhime/14-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-bajan-asan-bajan-wk",
@@ -13105,7 +13062,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla-bajan/asan-bajan-wk-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-bajan-gunla-bajan-swayambhu",
@@ -13145,7 +13102,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla-bajan/gunla-bajan-swayambhu-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gunla-bajan-tebaha-gunla-bajan",
@@ -13185,7 +13142,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gunla-bajan/tebaha-gunla-bajan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dha-gunla-bajan-2012",
@@ -13225,7 +13182,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dha/gunla-bajan-2012-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dha-gunla-drummer-wk",
@@ -13265,7 +13222,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dha/gunla-drummer-wk-depth.png"
+      "depth": null
     },
     {
       "id": "photo-prachalit-script-inscription-in-nepal-script-dated-nepal-era-821",
@@ -13305,7 +13262,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/prachalit-script/inscription-in-nepal-script-dated-nepal-era-821-depth.png"
+      "depth": null
     },
     {
       "id": "photo-prachalit-script-classical-newar-stone-inscription-from-bhaktapur",
@@ -13345,7 +13302,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/prachalit-script/classical-newar-stone-inscription-from-bhaktapur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-prachalit-script-bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank-sundari-",
@@ -13385,7 +13342,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/prachalit-script/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank-sundari--depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-bhasa-king-yaksha-malla-s-copperplate-inscription-newar-language-1",
@@ -13425,7 +13382,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-bhasa/king-yaksha-malla-s-copperplate-inscription-newar-language-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-bhasa-patan-palast-garten-16-stele-2015-gje",
@@ -13465,7 +13422,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-bhasa/patan-palast-garten-16-stele-2015-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-bhasa-nepal-bhasa-inscription-dated-nepal-sambat-902",
@@ -13505,7 +13462,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-bhasa/nepal-bhasa-inscription-dated-nepal-sambat-902-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-literature-folio-from-the-gopala-raj-vamsavali",
@@ -13545,7 +13502,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-literature/folio-from-the-gopala-raj-vamsavali-depth.png"
+      "depth": null
     },
     {
       "id": "photo-gyanmala-bhajan-anna-gyanmala",
@@ -13585,7 +13542,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/gyanmala-bhajan/anna-gyanmala-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-calendar-nepal-bhasa-inscription-dated-nepal-sambat-902",
@@ -13625,7 +13582,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-calendar/nepal-bhasa-inscription-dated-nepal-sambat-902-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ranjana-script-soyambhu-kathmandu-nepal-8528963265",
@@ -13665,7 +13622,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ranjana-script/soyambhu-kathmandu-nepal-8528963265-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhujimol-script-1374-ce-the-haramekhala-medical-manual-newar-language-bhujim",
@@ -13705,7 +13662,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhujimol-script/1374-ce-the-haramekhala-medical-manual-newar-language-bhujim-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhujimol-script-1407-ce-naradasmriti-hindu-law-manuscript-sanskrit-bhujimol-",
@@ -13785,7 +13742,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhujimol-script/grahas-seizers-six-folios-from-a-book-of-charms-lacma-m-82-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-literature-a-newar-language-palm-leaf-manuscript-written-in-bhujimol-an",
@@ -13945,7 +13902,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-shiva/kumbheshwor-mela-gp8-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-shiva-kumbheshwor-mela-gp3",
@@ -13985,7 +13942,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-shiva/kumbheshwor-mela-gp3-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-shiva-kumbheshwor-mela-gp10",
@@ -14025,7 +13982,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-shiva/kumbheshwor-mela-gp10-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-shiva-kumbheshwor-mela-kumbheshwor-patan",
@@ -14065,7 +14022,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-shiva/kumbheshwor-mela-kumbheshwor-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumbheshwar-shiva-kumbheshwor-mela-gp9",
@@ -14105,7 +14062,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumbheshwar-shiva/kumbheshwor-mela-gp9-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-of-patan-patan-kumari-2018-04-18",
@@ -14145,7 +14102,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": "child's personal name removed from the displayed caption",
-      "depth": "media/photos/kumari-of-patan/patan-kumari-2018-04-18-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-of-patan-patan-ratnakar-mahavihar-06-2015-gje",
@@ -14185,7 +14142,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-of-patan/patan-ratnakar-mahavihar-06-2015-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumari-of-patan-la-kumari-de-patan-16453634058",
@@ -14225,7 +14182,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/kumari-of-patan/la-kumari-de-patan-16453634058-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-machhindra-bahal-temple-patan",
@@ -14265,7 +14222,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/machhindra-bahal-temple-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-machhindranath-chariot",
@@ -14305,7 +14262,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/machhindranath-chariot-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-bungadyah-rath",
@@ -14345,7 +14302,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/bungadyah-rath-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-matsyendranath2",
@@ -14385,7 +14342,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/matsyendranath2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-bungamati-hauptplatz-rato-machhendranath-tempel-mit-bambusge",
@@ -14425,7 +14382,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/bungamati-hauptplatz-rato-machhendranath-tempel-mit-bambusge-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-rato-machhindranath-temple-machhendre-bahal-patan",
@@ -14465,7 +14422,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/rato-machhindranath-temple-machhendre-bahal-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-rato-machhindranath-bunga-dyah-rato-machhindranath-temple-machhendre-bahal-patan-scene-1",
@@ -14505,7 +14462,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/rato-machhindranath-bunga-dyah/rato-machhindranath-temple-machhendre-bahal-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-taleju-03-bhandarkhal-water-tank-and-taleju-temple-patan-durbar-squ",
@@ -14545,7 +14502,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/taleju/03-bhandarkhal-water-tank-and-taleju-temple-patan-durbar-squ-depth.png"
+      "depth": null
     },
     {
       "id": "photo-taleju-patan-kathmandu-5085051635",
@@ -14585,7 +14542,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/taleju/patan-kathmandu-5085051635-depth.png"
+      "depth": null
     },
     {
       "id": "photo-taleju-mul-chowk-patan-durbar-square2",
@@ -14625,7 +14582,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/taleju/mul-chowk-patan-durbar-square2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ajima-mother-goddesses-harati-mata-temple-swayambhu-swayambhu-kathmandu-nepal-rajes",
@@ -14665,7 +14622,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ajima-mother-goddesses/harati-mata-temple-swayambhu-swayambhu-kathmandu-nepal-rajes-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ajima-mother-goddesses-np-ktm-swayamb-harati-mandir",
@@ -14705,7 +14662,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ajima-mother-goddesses/np-ktm-swayamb-harati-mandir-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ajima-mother-goddesses-a-lentr-e-du-temple-dhariti-stupa-de-swayambhunath-843640131",
@@ -14745,7 +14702,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ajima-mother-goddesses/a-lentr-e-du-temple-dhariti-stupa-de-swayambhunath-843640131-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ajima-mother-goddesses-kurt-boeck-indien-nepal-306",
@@ -14785,7 +14742,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ajima-mother-goddesses/kurt-boeck-indien-nepal-306-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhairav-worship-batuk-bhairav-patan-lalitpur-nepal-rajesh-dhungana-2",
@@ -14825,7 +14782,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhairav-worship/batuk-bhairav-patan-lalitpur-nepal-rajesh-dhungana-2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhairav-worship-batuk-bhairav-sunday-afternoon-visit",
@@ -14865,7 +14822,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhairav-worship/batuk-bhairav-sunday-afternoon-visit-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhairav-worship-batuk-temple-god-batuk-bhairav-patan-lalitpur-nepal-rajesh-d",
@@ -14905,7 +14862,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhairav-worship/batuk-temple-god-batuk-bhairav-patan-lalitpur-nepal-rajesh-d-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bhusya-gaijatra103",
@@ -14945,7 +14902,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bhusya/gaijatra103-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-music-tradition-kartik-naach-2018-32639755027",
@@ -14985,7 +14942,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-music-tradition/kartik-naach-2018-32639755027-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-music-tradition-kartik-naach-40593482443",
@@ -15025,7 +14982,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-music-tradition/kartik-naach-40593482443-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-music-tradition-gunla-bajan-performance",
@@ -15065,7 +15022,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-music-tradition/gunla-bajan-performance-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dhime-baja-groups-musiker-nepal-01",
@@ -15105,7 +15062,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dhime-baja-groups/musiker-nepal-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ganesh-worship-patandhoka-ganesh-temple-patan-lalitpur-nepal-rajesh-dhungan",
@@ -15145,7 +15102,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ganesh-worship/patandhoka-ganesh-temple-patan-lalitpur-nepal-rajesh-dhungan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ganesh-worship-idol-of-ganesh-and-other-deities-swotha-patan",
@@ -15185,7 +15142,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ganesh-worship/idol-of-ganesh-and-other-deities-swotha-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ganesh-worship-patan-62-ganesha-heiligtum-2007-gje",
@@ -15225,7 +15182,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ganesh-worship/patan-62-ganesha-heiligtum-2007-gje-depth.png"
+      "depth": null
     },
     {
       "id": "photo-macha-janko-idol-of-ganesh-and-other-deities-swotha-patan",
@@ -15265,7 +15222,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/macha-janko/idol-of-ganesh-and-other-deities-swotha-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-macha-janko-in-patan-fourth-03",
@@ -15305,7 +15262,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/macha-janko/in-patan-fourth-03-depth.png"
+      "depth": null
     },
     {
       "id": "photo-vajracharya-priests-vajracharya-priests-patan",
@@ -15345,7 +15302,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/vajracharya-priests/vajracharya-priests-patan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-vajracharya-priests-vajracharya-priest",
@@ -15385,7 +15342,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/vajracharya-priests/vajracharya-priest-depth.png"
+      "depth": null
     },
     {
       "id": "photo-vajracharya-priests-five-gurjus",
@@ -15425,7 +15382,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/vajracharya-priests/five-gurjus-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-buddhism-newa-vajracharyas-at-boudhanath-stupa",
@@ -15465,7 +15422,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-buddhism/newa-vajracharyas-at-boudhanath-stupa-depth.png"
+      "depth": null
     },
     {
       "id": "photo-janku-ceremony-making-of-nava-ghraha-mandal-at-bhima-ratharohana-puja-by-th",
@@ -15505,7 +15462,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/janku-ceremony/making-of-nava-ghraha-mandal-at-bhima-ratharohana-puja-by-th-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-buddhism-pajaran2",
@@ -15545,7 +15502,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-buddhism/pajaran2-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-buddhism-paubha-waumha-tara",
@@ -15625,7 +15582,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/janku-ceremony/janko-plaque-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-calendar-mhapuja-mandala-mould",
@@ -15665,7 +15622,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-calendar/mhapuja-mandala-mould-depth.png"
+      "depth": null
     },
     {
       "id": "photo-hindu-buddhist-syncretism-3-buddha-and-shiva-linga-vajrayana-buddhism",
@@ -15705,7 +15662,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/hindu-buddhist-syncretism/3-buddha-and-shiva-linga-vajrayana-buddhism-depth.png"
+      "depth": null
     },
     {
       "id": "photo-hindu-buddhist-syncretism-2-buddha-and-shiva-linga-nepal-vajrayana-buddhism",
@@ -15745,7 +15702,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/hindu-buddhist-syncretism/2-buddha-and-shiva-linga-nepal-vajrayana-buddhism-depth.png"
+      "depth": null
     },
     {
       "id": "photo-theravada-revival-dharmakirti-vihar",
@@ -15785,7 +15742,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/theravada-revival/dharmakirti-vihar-depth.png"
+      "depth": null
     },
     {
       "id": "photo-theravada-revival-shri-kirti-vihar1",
@@ -15825,7 +15782,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/theravada-revival/shri-kirti-vihar1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-theravada-revival-ratna-vipassana-vihara",
@@ -15865,7 +15822,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/theravada-revival/ratna-vipassana-vihara-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-bhasa-revival-nisthananda-statue",
@@ -15905,7 +15862,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-bhasa-revival/nisthananda-statue-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-bhasa-revival-nisthananda-statue-scene-2",
@@ -15945,7 +15902,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-bhasa-revival/nisthananda-statue-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-bhasa-revival-mishra-and-hridaya",
@@ -15985,7 +15942,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-bhasa-revival/mishra-and-hridaya-depth.png"
+      "depth": null
     },
     {
       "id": "photo-theravada-revival-buddhist-monk-dhammalok-full-length",
@@ -16025,7 +15982,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/theravada-revival/buddhist-monk-dhammalok-full-length-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-heritage-preservation-patan-durbar-square-20171206-144458-01",
@@ -16065,7 +16022,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-heritage-preservation/patan-durbar-square-20171206-144458-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-heritage-preservation-building-after-earthquake-pathan-darbar-square",
@@ -16105,7 +16062,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-heritage-preservation/building-after-earthquake-pathan-darbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-heritage-preservation-bhai-dega-temple-under-reconstruction-patan-durbar-square",
@@ -16145,7 +16102,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-heritage-preservation/bhai-dega-temple-under-reconstruction-patan-durbar-square-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-heritage-preservation-patan-durbar-square-premises-2016-68",
@@ -16185,7 +16142,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-heritage-preservation/patan-durbar-square-premises-2016-68-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ihi-bel-bibaha-ihi-welcome-2011",
@@ -16225,7 +16182,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-depth.png"
+      "depth": null
     },
     {
       "id": "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4",
@@ -16265,7 +16222,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-identity-movement-jyapu-academy-lalitpur",
@@ -16305,7 +16262,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-identity-movement/jyapu-academy-lalitpur-depth.png"
+      "depth": null
     },
     {
       "id": "photo-jyapu-identity-movement-jyapu-pragya-bhavan",
@@ -16345,7 +16302,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/jyapu-identity-movement/jyapu-pragya-bhavan-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nasa-dyah-nrityanath-temple-bhaktapur-nepal-01",
@@ -16385,7 +16342,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nasa-dyah-musiker-nepal-02",
@@ -16425,7 +16382,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nasa-dyah/musiker-nepal-02-depth.png"
+      "depth": null
     },
     {
       "id": "photo-dyah-chhen-dyo-chhen-ganesh-gp-1",
@@ -16465,7 +16422,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/dyah-chhen/dyo-chhen-ganesh-gp-1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-calendar-nepal-lipi-inscription-1952",
@@ -16505,7 +16462,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-calendar/nepal-lipi-inscription-1952-depth.png"
+      "depth": null
     },
     {
       "id": "photo-nepal-sambat-calendar-nepal-sambat-1141-kachhala",
@@ -16545,7 +16502,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/nepal-sambat-calendar/nepal-sambat-1141-kachhala-depth.png"
+      "depth": null
     },
     {
       "id": "photo-shakya-community-golden-temple-hiranya-varna-mahavihar",
@@ -16585,7 +16542,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/shakya-community/golden-temple-hiranya-varna-mahavihar-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bare-chuyegu-courtyard-of-golden-temple",
@@ -16625,7 +16582,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bare-chuyegu/courtyard-of-golden-temple-depth.png"
+      "depth": null
     },
     {
       "id": "photo-bare-chuyegu-courtyard-of-golden-temple-scene-1",
@@ -16665,7 +16622,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/bare-chuyegu/courtyard-of-golden-temple-depth.png"
+      "depth": null
     },
     {
       "id": "photo-janku-ceremony-celebration-of-janko-and-upanayana-40",
@@ -16705,7 +16662,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/janku-ceremony/celebration-of-janko-and-upanayana-40-depth.png"
+      "depth": null
     },
     {
       "id": "photo-janku-ceremony-celebration-of-janko-and-upanayana-44",
@@ -16745,7 +16702,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/janku-ceremony/celebration-of-janko-and-upanayana-44-depth.png"
+      "depth": null
     },
     {
       "id": "photo-newar-buddhism-2015-03-30-04-15-nepal-926-patan-lalitpur-golden-temple-1676",
@@ -16785,7 +16742,7 @@
       "curatedBy": "research agent (grpD)",
       "kind": "photograph",
       "reviewNote": null,
-      "depth": "media/photos/newar-buddhism/2015-03-30-04-15-nepal-926-patan-lalitpur-golden-temple-1676-depth.png"
+      "depth": null
     },
     {
       "id": "photo-kumha-pyakhan-kumah-pyakhan-dance-754404",
@@ -16826,7 +16783,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (mainreview)",
       "reviewNote": null,
-      "depth": "media/photos/kumha-pyakhan/kumah-pyakhan-dance-754404-depth.png"
+      "depth": null
     },
     {
       "id": "photo-chatamari-meat-chatamari-9226e1",
@@ -16867,7 +16824,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (mainreview)",
       "reviewNote": null,
-      "depth": "media/photos/chatamari/meat-chatamari-9226e1-depth.png"
+      "depth": null
     },
     {
       "id": "photo-tayo-necklace-tayo-circa-19th-century-ce-shah-period-nepal-v-a-mus-c0f902",
@@ -16908,7 +16865,7 @@
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (mainreview)",
       "reviewNote": null,
-      "depth": "media/photos/tayo-necklace/tayo-circa-19th-century-ce-shah-period-nepal-v-a-mus-c0f902-depth.png"
+      "depth": null
     },
     {
       "id": "photo-lost-wax-metal-casting-bodhisattva-avalokiteshvara-seated-with-hand-b7afa8",
@@ -22312,6 +22269,252 @@
       "kind": "photograph",
       "authenticity": "authentic-photograph",
       "curatedBy": "research agent (r3b)",
+      "reviewNote": null,
+      "depth": null
+    },
+    {
+      "id": "photo-naykhin-naykhin-musicians-in-kathmandu-3c1048",
+      "entityId": "naykhin",
+      "role": "hero",
+      "caption": "Naykhin players in ceremonial dress lead the chariot procession of Kumari Jatra in Kathmandu (photo dated 19 September 2013). Kathmandu, not Patan.",
+      "files": {
+        "master": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-master.jpg",
+        "large": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-large.jpg",
+        "small": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-small.jpg"
+      },
+      "width": 1600,
+      "height": 1200,
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Naykhin musicians in Kathmandu.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naykhin_musicians_in_Kathmandu.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Naykhin_musicians_in_Kathmandu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Uray1130",
+      "credit": "Kamal Ratna Tuladhar",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenceKind": "CC BY-SA",
+      "attributionRequired": true,
+      "shareAlike": true,
+      "dateTaken": "2013-09-19",
+      "downloaded": "2026-12-22",
+      "modifications": [
+        "downloaded as Wikimedia standard-size thumbnail",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
+      ],
+      "scene": null,
+      "location": "Kathmandu (Kumari Jatra chariot procession)",
+      "identificationEvidence": "Commons description by the photographer: 'Naykhin musicians in ceremonial gowns lead the chariot procession of Kumari Jatra in Kathmandu, Nepal.' The drum played with a stick is visible; used on en.wikipedia 'Newar music'.",
+      "curationNote": null,
+      "kind": "photograph",
+      "authenticity": "authentic-photograph",
+      "curatedBy": "media agent r3c2 (media round 3)",
+      "reviewNote": null,
+      "depth": null
+    },
+    {
+      "id": "photo-khin-kartik-naach-2018-32639757867-9c306c",
+      "entityId": "khin",
+      "role": "hero",
+      "caption": "Drummers playing two-headed barrel drums, with a cymbal player, at Kartik Naach, November 2018. Wikipedia's list of Nepali instruments identifies these drums as yaaka khin.",
+      "files": {
+        "master": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-master.jpg",
+        "large": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-large.jpg",
+        "small": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-small.jpg"
+      },
+      "width": 1600,
+      "height": 1067,
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Kartik Naach 2018 (32639757867).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kartik_Naach_2018_(32639757867).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Kartik_Naach_2018_%2832639757867%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "S Pakhrin from DC, USA",
+      "credit": "Kartik Naach 2018",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "licenceKind": "CC BY",
+      "attributionRequired": true,
+      "shareAlike": false,
+      "dateTaken": "2018-11-21 10:16",
+      "downloaded": "2026-12-22",
+      "modifications": [
+        "downloaded as Wikimedia standard-size thumbnail",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
+      ],
+      "scene": null,
+      "location": "Kartik Naach performance (the photographer names only the event; Kartik Naach is staged in Patan Durbar Square)",
+      "identificationEvidence": "Photographer's title 'Kartik Naach 2018'; Commons categories Kartik dance, Drums of Nepal. A Commons crop of this photo is titled 'Cymbals accompanying Yaaka Khin drums at Kartik Naach 2018', and en.wikipedia 'List of Nepali musical instruments' shows this photo in the Yaaka khin row ('Double-headed drum ... hand-drummed ... can be called Dapa khin when played in Dapa bhajan').",
+      "curationNote": "Drum identification comes from Wikipedia editors, not the photographer; listed in PHOTO_REVIEW_QUEUE (r3c2).",
+      "kind": "photograph",
+      "authenticity": "authentic-photograph",
+      "curatedBy": "media agent r3c2 (media round 3)",
+      "reviewNote": null,
+      "depth": null
+    },
+    {
+      "id": "photo-ponga-kumah-pyakhan-dance-754404",
+      "entityId": "ponga",
+      "role": "gallery",
+      "caption": "Trumpeters play long straight trumpets on support poles behind a drummer and a Kumha Pyakhan dancer in Kathmandu, about 1988. Wikipedia's list of Nepali instruments identifies the trumpets as pongas.",
+      "files": {
+        "master": "media/photos/ponga/kumah-pyakhan-dance-754404-master.jpg",
+        "large": "media/photos/ponga/kumah-pyakhan-dance-754404-large.jpg",
+        "small": "media/photos/ponga/kumah-pyakhan-dance-754404-small.jpg"
+      },
+      "width": 750,
+      "height": 1070,
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Kumah pyakhan dance.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kumah_pyakhan_dance.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Kumah_pyakhan_dance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Kamal Ratna Tuladhar",
+      "credit": "Own work",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "licenceKind": "CC BY-SA",
+      "attributionRequired": true,
+      "shareAlike": true,
+      "dateTaken": "circa 1988date QS:P,+1988-00-00T00:00:00Z/9,P1480,Q5727902",
+      "downloaded": "2026-12-22",
+      "modifications": [
+        "downloaded as Wikimedia standard-size thumbnail",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
+      ],
+      "scene": null,
+      "location": "Kathmandu, about 1988 (not Patan)",
+      "identificationEvidence": "Photographer's description: 'A boy impersonating a deity performs the Kumha Pyakhan sacred dance to the accompaniment of a drummer and trumpet players in Kathmandu.' en.wikipedia 'List of Nepali musical instruments' uses it in the Ponga row: 'men play pongas, with rests anchored to their bodies'. Long straight trumpets resting on poles match the ponga description in the topic.",
+      "curationNote": "Same file already serves kumha-pyakhan. Trumpet identification as ponga is by Wikipedia editors; 750 px wide, gallery only. Listed in PHOTO_REVIEW_QUEUE (r3c2).",
+      "kind": "photograph",
+      "authenticity": "authentic-photograph",
+      "curatedBy": "media agent r3c2 (media round 3)",
+      "reviewNote": null,
+      "depth": null
+    },
+    {
+      "id": "photo-dapha-bhajan-poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b",
+      "entityId": "dapha-bhajan",
+      "role": "gallery",
+      "caption": "A page from a dapha songbook in the Asa Archives, with a poem attributed to Queen Briddhi Lakshmi of Bhaktapur. The manuscript is undated (Commons gives the 18th century); songbooks like this were copied and recopied.",
+      "files": {
+        "master": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-master.jpg",
+        "large": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-large.jpg",
+        "small": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-small.jpg"
+      },
+      "width": 960,
+      "height": 408,
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Poetry of Queen Briddhi Lakshmi from a Dapha Songbook.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poetry_of_Queen_Briddhi_Lakshmi_from_a_Dapha_Songbook.png",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Poetry_of_Queen_Briddhi_Lakshmi_from_a_Dapha_Songbook.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Unknown author",
+      "credit": "https://archive.org/details/2000_20250817_202508",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "licenceKind": "public-domain/CC0",
+      "attributionRequired": false,
+      "shareAlike": false,
+      "dateTaken": "18th centurydate QS:P,+1750-00-00T00:00:00Z/7",
+      "downloaded": "2026-12-22",
+      "modifications": [
+        "downloaded as Wikimedia standard-size thumbnail",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
+      ],
+      "scene": null,
+      "location": "Asa Archives, Kathmandu (manuscript; place of writing not stated)",
+      "identificationEvidence": "Commons description: 'This is taken from a Dapha songbook in the Asa Archives.' Nepal Bhasa description on the same page names the poem as by the queen (maharani) of Khwopa (Bhaktapur), Briddhi Lakshmi. Categories: Newar-language manuscripts, Poems written by Briddhi Lakshmi. Licence PD-Nepal; source archive.org/details/2000_20250817_202508.",
+      "curationNote": "Small scan (1095x465): gallery only. Shows a song text, not a performance.",
+      "kind": "artwork",
+      "authenticity": "reproduction-of-artwork",
+      "curatedBy": "media agent r3c2 (media round 3)",
+      "reviewNote": null,
+      "depth": null
+    },
+    {
+      "id": "photo-bansuri-newari-cultural-dress2-0327c7",
+      "entityId": "bansuri",
+      "role": "hero",
+      "caption": "Women and men in Newar dress play bansuri flutes with dhime drums, Lalitpur district, 18 May 2019.",
+      "files": {
+        "master": "media/photos/bansuri/newari-cultural-dress2-0327c7-master.jpg",
+        "large": "media/photos/bansuri/newari-cultural-dress2-0327c7-large.jpg",
+        "small": "media/photos/bansuri/newari-cultural-dress2-0327c7-small.jpg"
+      },
+      "width": 1600,
+      "height": 900,
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Newari cultural dress2.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newari_cultural_dress2.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Newari_cultural_dress2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Janak Bhatta",
+      "credit": "Own work",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenceKind": "CC BY-SA",
+      "attributionRequired": true,
+      "shareAlike": true,
+      "dateTaken": "2019-05-18 18:31:21",
+      "downloaded": "2026-12-22",
+      "modifications": [
+        "downloaded as Wikimedia standard-size thumbnail",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
+      ],
+      "scene": null,
+      "location": "Lalitpur district (venue not named by the photographer)",
+      "identificationEvidence": "Photographer's Commons description: 'Music performed by Newar community (Newari cultural dress) at Lalitpur district.' The flutes are side-blown bamboo bansuri; a crop of this same frame is titled 'Bamsuri (Nepali for Bansuri flute)' by the same photographer. Same event as the existing video vid-bansuri-ensemble-lalitpur-2019.",
+      "curationNote": null,
+      "kind": "photograph",
+      "authenticity": "authentic-photograph",
+      "curatedBy": "research agent (r3c)",
+      "reviewNote": null,
+      "depth": null
+    },
+    {
+      "id": "photo-bansuri-newari-cultural-dress3-df345c",
+      "entityId": "bansuri",
+      "role": "gallery",
+      "caption": "Bansuri players in Newar dress, with a drummer and a cymbal player, Lalitpur district, 18 May 2019.",
+      "files": {
+        "master": "media/photos/bansuri/newari-cultural-dress3-df345c-master.jpg",
+        "large": "media/photos/bansuri/newari-cultural-dress3-df345c-large.jpg",
+        "small": "media/photos/bansuri/newari-cultural-dress3-df345c-small.jpg"
+      },
+      "width": 1600,
+      "height": 900,
+      "source": "Wikimedia Commons",
+      "sourceTitle": "File:Newari cultural dress3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newari_cultural_dress3.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Newari_cultural_dress3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Janak Bhatta",
+      "credit": "Own work",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "licenceKind": "CC BY-SA",
+      "attributionRequired": true,
+      "shareAlike": true,
+      "dateTaken": "2019-05-18 18:31:51",
+      "downloaded": "2026-12-22",
+      "modifications": [
+        "downloaded as Wikimedia standard-size thumbnail",
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
+      ],
+      "scene": null,
+      "location": "Lalitpur district (venue not named by the photographer)",
+      "identificationEvidence": "Photographer's Commons description: 'Music performed by Newar community (Newari cultural dress) at Lalitpur district.' Side-blown bamboo flutes in the foreground; same event and photographer as the hero.",
+      "curationNote": null,
+      "kind": "photograph",
+      "authenticity": "authentic-photograph",
+      "curatedBy": "research agent (r3c)",
       "reviewNote": null,
       "depth": null
     }

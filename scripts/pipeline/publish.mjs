@@ -256,7 +256,7 @@ export function report() {
       tbl(['Asset type', 'Count', 'Provenance / method'], [
         ['Licensed images', provM.count, `Wikimedia Commons + AIC/CMA open access (CC0); ${Object.entries(provM.licences ?? {}).map(([l, n]) => `${l} ×${n}`).join(', ')}. Registry: manifests/MEDIA_PROVENANCE.json`],
         ['Topics with a hero photograph', `${withPhoto}/${k.entities.length}`, 'Others show a labelled generated reconstruction'],
-        ['Depth maps (living photographs)', provM.photos.filter(p => p.depth).length, 'Depth-Anything-V2-Small; animation labelled in UI'],
+        ['Moving photographs', 'pan and zoom only', 'The whole picture is zoomed and panned; nothing inside it is changed (depth parallax retired)'],
         ['Narration clips (English)', narrM.counts.en ?? 0, `Kokoro-82M, ${narrM.minutes.en ?? 0} min`],
         ['Narration clips (Nepali, draft translation)', narrM.counts.ne ?? 0, `ngo-nepali-tts-v1, ${narrM.minutes.ne ?? 0} min`],
         ['Narration clips (Nepal Bhasa, sourced text, unverified)', narrM.counts.new ?? 0, `facebook/mms-tts-new (CC BY-NC), ${narrM.minutes.new ?? 0} min`],

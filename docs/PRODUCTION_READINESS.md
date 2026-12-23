@@ -1,6 +1,6 @@
 # Production readiness
 
-**Verdict (2026-12-21): ready for a supervised pilot. Not ready for public opening.** The software is complete enough to judge; the missing parts need people, permissions or the real device. Numbers update in [reports/PRODUCTION_READINESS.md](../reports/PRODUCTION_READINESS.md).
+**Verdict (2026-12-23): ready for a supervised pilot. Not ready for public opening.** The software is complete enough to judge; the missing parts need people, permissions or the real device. Numbers update in [reports/PRODUCTION_READINESS.md](../reports/PRODUCTION_READINESS.md).
 
 ## Must be done before opening
 | # | What | Who | Why it cannot be done by software |
@@ -19,11 +19,12 @@
 |---|---|
 | Nepal Bhasa interface | 22 of 220 strings; the rest show Nepali, labelled |
 | Nepal Bhasa titles | 50 of 190 topics; an opening paragraph on 42 |
-| Nepali narration | Being generated; topics without it play English, labelled |
-| Story films | English 86 of 86; Nepali and Nepal Bhasa none |
-| Authentic photographs | 154 of 190 topics; the others show a labelled drawing |
-| Authentic video | 2 Newar music clips from Lalitpur. No festival, dance, cooking or craft video with a usable licence was found |
+| Nepali narration | 563 of 563 clips: synthetic Nepali voice of AI-drafted text, labelled, not reviewed |
+| Story films | English 86 of 86, Nepali being re-rendered; Nepal Bhasa none (needs human narration) |
+| Authentic photographs | 160 of 190 topics have a main photo (165 have at least one); 165 of 373 story scenes. The rest show a labelled drawing. Gaps and the searches tried are in `research/staging/photo-gaps-*.json` |
+| Authentic video | 2 Newar music clips from Lalitpur and 1 Kartik Naach performance (CC BY 2.0). No other festival, dance, cooking or craft video with a usable licence was found |
 | Recordings of single instruments | None verified. The app says so and stays silent |
+| Field recordings | 1: metal workers in Boudha (public domain), on the repoussé page only. Story backgrounds are synthetic and labelled: no licensed Patan festival recording exists online |
 | Human pronunciation of words | None |
 | Other languages | Packs with every string, narration and subtitle pass the gate and can be offered; see `production/LANGUAGE_COVERAGE.md` (generated, never edited by hand) |
 

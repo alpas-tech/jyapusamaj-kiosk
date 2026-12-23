@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-23",
   "sources": [
     {
       "id": "wikimedia-commons",
       "name": "Wikimedia Commons",
       "access": "MediaWiki API (imageinfo, extmetadata), standard thumbnail sizes, sequential with back-off",
       "terms": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
-      "images": 401
+      "images": 520
     },
     {
       "id": "aic",
       "name": "Art Institute of Chicago",
       "access": "Public API api.artic.edu + IIIF; only is_public_domain works",
       "terms": "https://www.artic.edu/open-access/open-access-images",
-      "images": 9
+      "images": 10
     },
     {
       "id": "cma",
@@ -27,7 +27,7 @@
       "name": "Internet Archive (radio aporee ::: maps collection)",
       "access": "advancedsearch + metadata API; direct download of the original file",
       "terms": "https://archive.org/about/terms.php",
-      "audio": 1
+      "audio": 2
     },
     {
       "id": "wellcome",
@@ -41,16 +41,16 @@
       "name": "Wikimedia Commons (video)",
       "access": "category listing + imageinfo; original file download",
       "terms": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
-      "videos": 2
+      "videos": 3
     },
     {
       "id": "project",
       "name": "Project-generated",
       "access": "local generators (TTS models, tools/ambient.py, scripts/lib/illustrate.mjs, tools/film.py)",
-      "narration": 855,
+      "narration": 5223,
       "beds": 4,
       "illustrations": 576,
-      "films": 86
+      "films": 172
     }
   ],
   "layout": {

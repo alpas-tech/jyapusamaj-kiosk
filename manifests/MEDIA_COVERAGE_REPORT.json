@@ -1,31 +1,31 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-23",
   "topics": 190,
   "totals": {
-    "authenticPhoto": 154,
-    "artworkOrObjectOnly": 1,
-    "photoGapDocumented": 35,
+    "authenticPhoto": 165,
+    "artworkOrObjectOnly": 2,
+    "photoGapDocumented": 23,
     "photoMissingUndocumented": 0,
     "narration": {
       "new": 42,
-      "ne": 102,
+      "ne": 190,
       "en": 190
     },
     "subtitlesAligned": {
       "new": 42,
-      "ne": 99,
+      "ne": 190,
       "en": 190
     },
     "storiesWithFilm": {
       "new": 0,
-      "ne": 0,
+      "ne": 86,
       "en": 86
     },
-    "authenticAudio": 4,
-    "authenticVideo": 3,
+    "authenticAudio": 6,
+    "authenticVideo": 4,
     "humanPronunciation": 0,
     "instrumentRecordings": 1,
-    "images": 414,
+    "images": 538,
     "lowResolutionImages": 16,
     "softImages": 3,
     "sameFileReuseGroups": 47
@@ -94,13 +94,13 @@
       "narrationNe": 7,
       "narrationEn": 7,
       "film": 3,
-      "authenticAudio": 0,
+      "authenticAudio": 1,
       "authenticVideo": 0
     },
     "cultural-preservation": {
       "topics": 4,
-      "authenticPhoto": 3,
-      "gapDocumented": 1,
+      "authenticPhoto": 4,
+      "gapDocumented": 0,
       "narrationNew": 0,
       "narrationNe": 4,
       "narrationEn": 4,
@@ -116,15 +116,15 @@
       "narrationNe": 11,
       "narrationEn": 11,
       "film": 9,
-      "authenticAudio": 0,
-      "authenticVideo": 0
+      "authenticAudio": 1,
+      "authenticVideo": 1
     },
     "festivals": {
       "topics": 27,
       "authenticPhoto": 25,
       "gapDocumented": 2,
       "narrationNew": 13,
-      "narrationNe": 23,
+      "narrationNe": 27,
       "narrationEn": 27,
       "film": 27,
       "authenticAudio": 0,
@@ -135,7 +135,7 @@
       "authenticPhoto": 6,
       "gapDocumented": 0,
       "narrationNew": 0,
-      "narrationNe": 3,
+      "narrationNe": 6,
       "narrationEn": 6,
       "film": 5,
       "authenticAudio": 0,
@@ -143,10 +143,10 @@
     },
     "food": {
       "topics": 23,
-      "authenticPhoto": 17,
-      "gapDocumented": 6,
+      "authenticPhoto": 18,
+      "gapDocumented": 5,
       "narrationNew": 3,
-      "narrationNe": 12,
+      "narrationNe": 23,
       "narrationEn": 23,
       "film": 5,
       "authenticAudio": 0,
@@ -157,7 +157,7 @@
       "authenticPhoto": 15,
       "gapDocumented": 0,
       "narrationNew": 3,
-      "narrationNe": 7,
+      "narrationNe": 15,
       "narrationEn": 15,
       "film": 6,
       "authenticAudio": 0,
@@ -168,7 +168,7 @@
       "authenticPhoto": 14,
       "gapDocumented": 0,
       "narrationNew": 6,
-      "narrationNe": 5,
+      "narrationNe": 14,
       "narrationEn": 14,
       "film": 8,
       "authenticAudio": 1,
@@ -176,10 +176,10 @@
     },
     "instruments": {
       "topics": 9,
-      "authenticPhoto": 3,
-      "gapDocumented": 6,
+      "authenticPhoto": 7,
+      "gapDocumented": 2,
       "narrationNew": 1,
-      "narrationNe": 0,
+      "narrationNe": 9,
       "narrationEn": 9,
       "film": 0,
       "authenticAudio": 1,
@@ -187,10 +187,10 @@
     },
     "jyapu-community": {
       "topics": 5,
-      "authenticPhoto": 4,
-      "gapDocumented": 1,
+      "authenticPhoto": 5,
+      "gapDocumented": 0,
       "narrationNew": 0,
-      "narrationNe": 0,
+      "narrationNe": 5,
       "narrationEn": 5,
       "film": 0,
       "authenticAudio": 0,
@@ -198,10 +198,10 @@
     },
     "language": {
       "topics": 4,
-      "authenticPhoto": 3,
-      "gapDocumented": 1,
+      "authenticPhoto": 4,
+      "gapDocumented": 0,
       "narrationNew": 3,
-      "narrationNe": 0,
+      "narrationNe": 4,
       "narrationEn": 4,
       "film": 1,
       "authenticAudio": 0,
@@ -210,9 +210,9 @@
     "music": {
       "topics": 7,
       "authenticPhoto": 4,
-      "gapDocumented": 3,
+      "gapDocumented": 2,
       "narrationNew": 2,
-      "narrationNe": 0,
+      "narrationNe": 7,
       "narrationEn": 7,
       "film": 0,
       "authenticAudio": 2,
@@ -220,10 +220,10 @@
     },
     "rituals": {
       "topics": 9,
-      "authenticPhoto": 4,
-      "gapDocumented": 5,
+      "authenticPhoto": 6,
+      "gapDocumented": 3,
       "narrationNew": 0,
-      "narrationNe": 0,
+      "narrationNe": 9,
       "narrationEn": 9,
       "film": 7,
       "authenticAudio": 0,
@@ -231,10 +231,10 @@
     },
     "scripts": {
       "topics": 4,
-      "authenticPhoto": 3,
-      "gapDocumented": 1,
+      "authenticPhoto": 4,
+      "gapDocumented": 0,
       "narrationNew": 2,
-      "narrationNe": 0,
+      "narrationNe": 4,
       "narrationEn": 4,
       "film": 0,
       "authenticAudio": 0,
@@ -245,7 +245,7 @@
       "authenticPhoto": 14,
       "gapDocumented": 1,
       "narrationNew": 3,
-      "narrationNe": 0,
+      "narrationNe": 15,
       "narrationEn": 15,
       "film": 5,
       "authenticAudio": 0,
@@ -255,12 +255,12 @@
   "requirementStatus": [
     {
       "requirement": "Authentic photograph per topic",
-      "status": "154/190",
+      "status": "165/190",
       "complete": false
     },
     {
       "requirement": "Authentic video (festivals, dances, music)",
-      "status": "2 licensed clip(s) on 3 topics; festival and dance footage: none licensed",
+      "status": "3 licensed clip(s) on 4 topics; festival and dance footage: none licensed",
       "complete": false
     },
     {
@@ -275,17 +275,17 @@
     },
     {
       "requirement": "Authentic soundscape",
-      "status": "1 field recording(s)",
+      "status": "2 field recording(s)",
       "complete": false
     },
     {
       "requirement": "Narration in all three languages",
-      "status": "new 42, ne 102, en 190 of 190",
+      "status": "new 42, ne 190, en 190 of 190",
       "complete": false
     },
     {
       "requirement": "Licence + provenance for every bundled asset",
-      "status": "414/414 images; 1 recordings",
+      "status": "538/538 images; 2 recordings",
       "complete": true
     }
   ],
@@ -349,7 +349,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -393,7 +393,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -540,7 +540,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -561,7 +561,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -603,7 +603,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -668,7 +668,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -882,7 +882,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -945,7 +945,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -966,7 +966,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -987,7 +987,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1051,7 +1051,7 @@
           "en": "aligned"
         },
         "story": "none",
-        "audio": "none",
+        "audio": "authentic-field-recording",
         "video": "none (no licensed footage)"
       },
       "missing": []
@@ -1113,7 +1113,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1134,7 +1134,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1144,7 +1144,7 @@
       "id": "saptapatal-pond",
       "category": "cultural-preservation",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
           "ne": "synthetic",
@@ -1155,13 +1155,11 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": [
-        "photo (gap-documented)"
-      ]
+      "missing": []
     },
     {
       "id": "asta-matrika-dance-patan",
@@ -1178,7 +1176,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1248,7 +1246,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1272,7 +1270,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1296,13 +1294,11 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
-        "audio": "none",
-        "video": "none (no licensed footage)"
+        "story": "film:ne,en",
+        "audio": "authentic (video soundtrack)",
+        "video": "authentic"
       },
-      "missing": [
-        "authentic video"
-      ]
+      "missing": []
     },
     {
       "id": "kumha-pyakhan",
@@ -1319,7 +1315,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1342,7 +1338,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1365,7 +1361,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1389,7 +1385,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1412,7 +1408,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1435,7 +1431,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1458,7 +1454,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1481,7 +1477,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1504,7 +1500,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1527,7 +1523,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1550,7 +1546,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1574,7 +1570,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1597,7 +1593,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1620,7 +1616,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1643,7 +1639,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1666,7 +1662,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1690,7 +1686,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1713,7 +1709,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1736,7 +1732,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1759,7 +1755,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1782,7 +1778,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1805,7 +1801,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1828,7 +1824,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1848,10 +1844,10 @@
         },
         "subtitles": {
           "new": "missing",
-          "ne": "not-aligned",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1874,7 +1870,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1889,15 +1885,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1920,7 +1916,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1935,15 +1931,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1966,7 +1962,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -1981,15 +1977,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2012,7 +2008,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2027,15 +2023,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2058,7 +2054,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2071,15 +2067,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2100,7 +2096,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2113,15 +2109,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2155,15 +2151,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2197,12 +2193,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2239,12 +2235,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2278,24 +2274,22 @@
       "id": "choila",
       "category": "food",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": [
-        "photo (gap-documented)"
-      ]
+      "missing": []
     },
     {
       "id": "dhau-baji",
@@ -2325,12 +2319,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2369,12 +2363,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2413,15 +2407,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2455,12 +2449,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2497,15 +2491,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2541,15 +2535,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2583,12 +2577,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2614,7 +2608,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2627,12 +2621,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2658,7 +2652,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2671,12 +2665,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2700,7 +2694,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2713,12 +2707,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2755,15 +2749,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2784,7 +2778,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2797,12 +2791,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2826,7 +2820,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2839,12 +2833,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2881,12 +2875,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2910,7 +2904,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2923,15 +2917,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -2965,12 +2959,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -2994,7 +2988,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3007,12 +3001,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3036,7 +3030,7 @@
           "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3049,15 +3043,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3091,12 +3085,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3117,7 +3111,7 @@
         },
         "subtitles": {
           "new": "missing",
-          "ne": "not-aligned",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3133,15 +3127,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3159,10 +3153,10 @@
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "not-aligned",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3175,12 +3169,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3196,15 +3190,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3217,15 +3211,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3238,15 +3232,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3259,12 +3253,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3277,24 +3271,22 @@
       "id": "bansuri",
       "category": "instruments",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
         "audio": "authentic (video soundtrack)",
         "video": "authentic"
       },
-      "missing": [
-        "photo (gap-documented)"
-      ]
+      "missing": []
     },
     {
       "id": "bhusya",
@@ -3303,12 +3295,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3326,12 +3318,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3349,12 +3341,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3369,15 +3361,15 @@
       "id": "khin",
       "category": "instruments",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3385,7 +3377,6 @@
         "video": "none (no licensed footage)"
       },
       "missing": [
-        "photo (gap-documented)",
         "instrument recording (none licensed)"
       ]
     },
@@ -3396,12 +3387,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3417,15 +3408,15 @@
       "id": "naykhin",
       "category": "instruments",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3433,7 +3424,6 @@
         "video": "none (no licensed footage)"
       },
       "missing": [
-        "photo (gap-documented)",
         "instrument recording (none licensed)"
       ]
     },
@@ -3441,15 +3431,15 @@
       "id": "ponga",
       "category": "instruments",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3457,7 +3447,6 @@
         "video": "none (no licensed footage)"
       },
       "missing": [
-        "photo (gap-documented)",
         "instrument recording (none licensed)"
       ]
     },
@@ -3468,12 +3457,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3492,12 +3481,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3513,12 +3502,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3534,12 +3523,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3552,24 +3541,22 @@
       "id": "jyapu-livelihoods-today",
       "category": "jyapu-community",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": [
-        "photo (gap-documented)"
-      ]
+      "missing": []
     },
     {
       "id": "thecho-village",
@@ -3578,12 +3565,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3596,15 +3583,15 @@
       "id": "nepal-bhasa-basic-vocabulary",
       "category": "language",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3612,7 +3599,6 @@
         "video": "none (no licensed footage)"
       },
       "missing": [
-        "photo (gap-documented)",
         "human Nepal Bhasa pronunciation (synthetic only)"
       ]
     },
@@ -3623,12 +3609,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3646,15 +3632,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3669,12 +3655,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3689,15 +3675,15 @@
       "id": "dapha-bhajan",
       "category": "music",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "artwork-or-object-only",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3705,7 +3691,7 @@
         "video": "none (no licensed footage)"
       },
       "missing": [
-        "photo (gap-documented)",
+        "photo (artwork-or-object-only)",
         "music recording (none licensed)"
       ]
     },
@@ -3716,12 +3702,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3737,12 +3723,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3760,12 +3746,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3783,12 +3769,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3807,12 +3793,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3831,12 +3817,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3852,15 +3838,15 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3875,15 +3861,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3896,12 +3882,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -3919,15 +3905,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3940,15 +3926,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -3958,24 +3944,22 @@
       "id": "kayta-puja",
       "category": "rituals",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": [
-        "photo (gap-documented)"
-      ]
+      "missing": []
     },
     {
       "id": "macha-janko",
@@ -3984,15 +3968,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -4005,12 +3989,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4025,24 +4009,22 @@
       "id": "newar-wedding",
       "category": "rituals",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": [
-        "photo (gap-documented)"
-      ]
+      "missing": []
     },
     {
       "id": "bhujimol-script",
@@ -4051,12 +4033,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4069,25 +4051,22 @@
       "id": "nepal-scripts-revival",
       "category": "scripts",
       "coverage": {
-        "photo": "gap-documented",
+        "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": [
-        "photo (gap-documented)",
-        "manuscript/inscription image"
-      ]
+      "missing": []
     },
     {
       "id": "prachalit-script",
@@ -4096,12 +4075,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4117,12 +4096,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4138,15 +4117,15 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -4159,12 +4138,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4180,12 +4159,12 @@
         "photo": "gap-documented",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4203,12 +4182,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4224,12 +4203,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4245,12 +4224,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4266,12 +4245,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4287,15 +4266,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -4308,15 +4287,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -4329,12 +4308,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4350,15 +4329,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -4371,12 +4350,12 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4392,12 +4371,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",
@@ -4413,15 +4392,15 @@
         "photo": "authentic",
         "narration": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "missing",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
-        "story": "film:en",
+        "story": "film:ne,en",
         "audio": "none",
         "video": "none (no licensed footage)"
       },
@@ -4434,12 +4413,12 @@
         "photo": "authentic",
         "narration": {
           "new": "synthetic",
-          "ne": "missing",
+          "ne": "synthetic",
           "en": "synthetic"
         },
         "subtitles": {
           "new": "aligned",
-          "ne": "missing",
+          "ne": "aligned",
           "en": "aligned"
         },
         "story": "none",

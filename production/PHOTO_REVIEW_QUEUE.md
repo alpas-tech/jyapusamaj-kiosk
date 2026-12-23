@@ -100,3 +100,18 @@ Non-Patan instances (stated in each caption and location): Kathmandu: nepal-bhas
 | navadurga-dance: `Nawa Durga Bhaktapur 1978.jpg`, `Navadurga.jpg` (2025) | **Not used**: the topic is Thecho; these are Bhaktapur or unplaced |
 
 Non-Patan instances (stated in each caption and location): Bhaktapur: kayta-puja, gai-jatra-saparu, pancha-dan, bisket-jatra. Kathmandu: seto-machhindranath-jatra, nag-panchami (Nag Pokhari), yenya-indra-jatra, pulukisi, kwati, yomari-punhi (one of two), samyak-mahadan (Bhuikhel, 1952 and 2002), gunla (Asan), lakhe-legend, pahan-charhe scene 2 (Nyata). Khokana: beaten-rice-baji, sikali-jatra. Bungamati: rato-machhindranath-legend.
+
+## Media round 3, agent r3c2 (instruments, music topics, field recordings and video)
+Records are in `research/staging/photos-r3c.json`, `audio-r3c.json` and `video-r3c.json`; gaps in `research/staging/media-gaps-r3c.json`. None of these has been reviewed by a human.
+
+| Item | Doubt |
+|---|---|
+| khin hero (`Kartik Naach 2018 (32639757867).jpg`, S Pakhrin) | The photographer names only the event. The drum name "yaaka khin" comes from a Commons crop title and from Wikipedia's "List of Nepali musical instruments", not from the photographer. A Newar musician should confirm the drums are khin (and which kind) |
+| ponga gallery (`Kumah pyakhan dance.jpg`, Kathmandu c. 1988) | The photographer says "trumpet players"; the name ponga comes from Wikipedia's instrument list. The long straight trumpets on support poles match the topic's description. Same file already serves kumha-pyakhan. Only 750 px wide |
+| naykhin hero (`Naykhin musicians in Kathmandu.jpg`, Kumari Jatra) | Identified by the photographer; Kathmandu, not Patan. The Commons date (19 Sept 2013) may be the upload date |
+| bansuri hero and gallery (`Newari cultural dress2/3.jpg`, Lalitpur district, 2019) | The photographer says Newar music in Lalitpur district but names no venue or group; the event looks like an indoor/marquee programme, not a festival |
+| dapha-bhajan gallery (dapha songbook page, Asa Archives) | Shows a song text, not a performance. Attribution of the poem to Queen Briddhi Lakshmi of Bhaktapur and the 18th-century date come from the Commons uploader |
+| ta: `Cymbals accompanying Yaaka Khin drums at Kartik Naach 2018.jpg` | **Not used.** Wikipedia's instrument list places it in the Tah row, but the Commons file says only "cymbals". A reviewer who can tell ta from bhusya could approve it |
+| dapha-bhajan: `Jagajyoti malla.jpg` | **Not used.** A painting "most probably" of King Jagajyoti Malla, "taken from a dapha manuscript"; both are the uploader's guesses |
+| kartik-nach video (`Kartik Naach video.ogv`, S Pakhrin) | Title names only the event; place (Patan Durbar Square) is inferred from the event and the frames, and the recording date is not stated (Flickr publication 7 April 2019). Some dancers look young; it is a public stage performance |
+| repoussé recording (radio aporee 22435, Boudha metal-workers, 2014) | Boudha, not Patan. The source does not say what was being made or by whom; the caption must not call it Newar or repoussé work. The recordist's licence is the Public Domain Mark (same recordist and project as the existing Patan thunderstorm) |

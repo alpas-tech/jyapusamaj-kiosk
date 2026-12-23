@@ -53,7 +53,9 @@ export function photos() {
       if (!r.licence || !r.sourceUrl) { problems.push({ id: r.id, problem: 'incomplete provenance' }); continue; }
       const depth = r.files.large.replace(/-large\.jpg$/, '-depth.png');
       // artworks and museum objects are never depth-animated: parallax would misrepresent a painting or a studio object photograph
-      ok.push({ ...r, depth: r.kind === 'photograph' && !r.noDepth && fs.existsSync(path.join(P.public, depth)) ? depth : null });
+      // depth parallax is retired (it warped faces); photos move only as one rigid picture, so no depth map is published
+      void depth;
+      ok.push({ ...r, depth: null });
     }
     const byEntity = {};
     for (const r of ok) {
