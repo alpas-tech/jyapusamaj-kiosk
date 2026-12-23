@@ -111,6 +111,23 @@
       }
     },
     {
+      "code": "id",
+      "file": "data/packs/id.json",
+      "format": 1,
+      "version": "673878abbf49",
+      "bytes": 1034584,
+      "sha256": "14965c53dfb1a5be5f1abfeb11d93face5240d6cd8e2178bd1e7a12523f46a3b",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
       "code": "es",
       "file": "data/packs/es.json",
       "format": 1,

@@ -12,7 +12,7 @@ Measured by `node scripts/run.mjs i18n:report` from the files on disk. A languag
 | Bengali (bn) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
 | Thai (th) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
 | Vietnamese (vi) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
-| Indonesian (id) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
+| Indonesian (id) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Arabic (ar) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
 | Spanish (es) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | French (fr) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
@@ -36,7 +36,7 @@ Three separate stages. Only the third makes a translation "reviewed", and only a
 | Bengali (bn) | not started | not started | not reviewed |
 | Thai (th) | not started | not started | not reviewed |
 | Vietnamese (vi) | not started | not started | not reviewed |
-| Indonesian (id) | not started | not started | not reviewed |
+| Indonesian (id) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Arabic (ar) | not started | not started | not reviewed |
 | Spanish (es) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 1 low-confidence subtitle alignments to listen to | not reviewed |
 | French (fr) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 0 low-confidence subtitle alignments to listen to | not reviewed |
