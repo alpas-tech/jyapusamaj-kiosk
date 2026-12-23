@@ -1,7 +1,7 @@
 // content:integrate | content:index | content:audit | coverage:report
 import fs from 'node:fs';
 import path from 'node:path';
-import { BED_BY_CATEGORY, rateOk } from './production.mjs';
+import { bedFor, rateOk } from './production.mjs';
 import { termId } from './voice.mjs';
 import { P, ROOT, CATEGORY_ORDER, readJSON, writeJSON, writeText, stage, walk, rel } from '../lib/common.mjs';
 
@@ -44,8 +44,9 @@ export function integrate() {
       // KIOSK_FILMS=none builds data for a device image without the rendered films (the story player is the film in every language)
       films: Object.fromEntries((process.env.KIOSK_FILMS === 'none' ? [] : ['new', 'ne', 'en']).map(l => { const f = path.join(P.media, 'films', l, `${s.id}.json`); if (!fs.existsSync(f)) return [l, null];
         const m = readJSON(f); return [l, fs.existsSync(path.join(P.public, m.file)) ? { file: m.file, duration: m.duration, width: m.width, subtitles: fs.existsSync(path.join(P.public, m.file.replace(/\.mp4$/, '.vtt'))) ? m.file.replace(/\.mp4$/, '.vtt') : null } : null]; }).filter(([, v]) => v)),
-      bed: (() => { const cat = all.find(x => x.id === s.entityId)?.category; const mood = BED_BY_CATEGORY[cat] ?? 'warm';
-        return fs.existsSync(path.join(P.media, 'beds', `${mood}.ogg`)) ? { file: `media/beds/${mood}.ogg`, mood, kind: 'original-synthetic-ambient' } : null; })(),
+      bed: (() => { const cat = all.find(x => x.id === s.entityId)?.category; const mood = bedFor(s.entityId, cat);
+        const kind = readJSON(path.join(ROOT, 'production/audio-src/beds/beds.json'), {})[mood]?.kind ?? 'original-synthetic-ambient';
+        return fs.existsSync(path.join(P.media, 'beds', `${mood}.ogg`)) ? { file: `media/beds/${mood}.ogg`, mood, kind } : null; })(),
       i18n: { ne: neS?.stories?.[s.id] ? { title: neS.stories[s.id].title, status: neS._meta.status } : null },
       scenes: s.scenes.map(sc => {
         const ne = neS?.stories?.[s.id]?.scenes?.[sc.audioId]; const pe = PH.byEntity[s.entityId];
@@ -72,6 +73,11 @@ export function integrate() {
         i18n: {
           ne: neE?.items?.[e.id] ? { title: neE.items[e.id].title, summary: neE.items[e.id].summary, status: neE._meta.status, long: neL?.topics?.[e.id] ?? null } : null,
           new: nwE?.items?.[e.id] ? { title: nwE.items[e.id].title, lead: nwE.items[e.id].lead ?? null, article: nwE.items[e.id].article, status: nwE._meta?.status ?? 'sourced-unverified' } : null,
+        },
+        // measured from what is actually published, so the status can never lag behind the translations
+        translationStatus: {
+          ne: neE?.items?.[e.id] ? (neL?.topics?.[e.id] ? 'draft-full-needs-native-review' : 'draft-summary-needs-native-review') : e.title.ne ? 'title-only' : 'not-started',
+          new: nwE?.items?.[e.id] ? (nwE.items[e.id].lead || nwE.items[e.id].article ? 'sourced-text-unverified' : 'sourced-title-unverified') : e.title.new ? 'sourced-title-unverified' : 'not-started',
         },
         storyId: stories.find(s => s.entityId === e.id)?.id ?? null,
         related: (graph.edges.filter(x => x.from === e.id && pubIds.has(x.to))).map(x => ({ id: x.to, relation: x.relation })),

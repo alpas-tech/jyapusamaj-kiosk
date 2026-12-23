@@ -216,6 +216,19 @@ export function subtitles() {
 export const BED_BY_CATEGORY = { festivals: 'dawn', dances: 'dawn', music: 'dawn', food: 'warm', clothing: 'warm', 'jyapu-community': 'warm',
   'community-institutions': 'warm', folklore: 'legend', history: 'legend', spirituality: 'legend', rituals: 'legend', 'heritage-sites': 'legend',
   'cultural-preservation': 'legend', craftsmanship: 'workshop', architecture: 'workshop', arts: 'workshop', agriculture: 'workshop', language: 'warm', scripts: 'warm', instruments: 'dawn' };
+// Generated sound of the place where the story happens (tools/ambient.py PLACES), chosen per topic. Never music: dances and
+// private rites keep the quiet mood beds above rather than a crowd or street that would misplace them.
+export const PLACE_BY_TOPIC = {
+  crowd: ['bhoto-jatra', 'bisket-jatra', 'rato-machhindranath-jatra', 'seto-machhindranath-jatra', 'yenya-indra-jatra', 'gai-jatra-saparu', 'ghode-jatra',
+    'holi-in-newar-tradition', 'krishna-janmashtami-patan', 'sikali-jatra', 'mataya', 'samyak-mahadan', 'pancha-dan', 'buddha-jayanti', 'lakhe-dance', 'pulukisi'],
+  night: ['kartik-nach', 'pahan-charhe', 'gathamuga-charhe', 'mha-puja', 'swanti-tihar', 'yomari-punhi', 'sakimila-punhi'],
+  water: ['saptapatal-pond', 'pimbahal-pokhari', 'kumbheshwar-janai-purnima-mela', 'kumbheshwar-shiva', 'sithi-nakha', 'nag-panchami'],
+  rain: ['ropain-transplanting', 'gunla'],
+  fields: ['rice-cultivation'],
+  town: ['patan-durbar-square', 'krishna-mandir', 'golden-temple-hiranya-varna-mahavihar', 'mahabouddha-temple', 'kirtipur', 'history-of-lalitpur', 'malla-period',
+    'siddhi-narasimha-malla', 'rana-period', 'newar-heritage-preservation', '2015-earthquake-and-recovery', 'guthi-system', 'guthi-bill-2019', 'nepal-sambat-era'],
+};
+export const bedFor = (entityId, category) => Object.entries(PLACE_BY_TOPIC).find(([, ids]) => ids.includes(entityId))?.[0] ?? BED_BY_CATEGORY[category] ?? 'warm';
 // ---------------------------------------------------------------- authentic video (licensed footage)
 // Original files stay untouched in production/video-src (re-downloadable: originalUrl + sha256). The kiosk copy is
 // H.264 High@4.1 (Rockchip hardware decode), ≤1080p, CRF 23 / ≤4.5 Mb/s, AAC 128k with the soundtrack level-matched

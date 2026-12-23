@@ -1,4 +1,52 @@
 {
+ "rain": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "generated-environmental-ambience",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)",
+  "note": "procedurally generated sound of a place; not a field recording and not music"
+ },
+ "water": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "generated-environmental-ambience",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)",
+  "note": "procedurally generated sound of a place; not a field recording and not music"
+ },
+ "fields": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "generated-environmental-ambience",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)",
+  "note": "procedurally generated sound of a place; not a field recording and not music"
+ },
+ "town": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "generated-environmental-ambience",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)",
+  "note": "procedurally generated sound of a place; not a field recording and not music"
+ },
+ "night": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "generated-environmental-ambience",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)",
+  "note": "procedurally generated sound of a place; not a field recording and not music"
+ },
+ "crowd": {
+  "seconds": 90.0,
+  "loop": true,
+  "kind": "generated-environmental-ambience",
+  "generator": "tools/ambient.py",
+  "licence": "Project original (CC0)",
+  "note": "procedurally generated sound of a place; not a field recording and not music"
+ },
  "warm": {
   "seconds": 90.0,
   "loop": true,

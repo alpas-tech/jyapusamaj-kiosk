@@ -1,120 +1,117 @@
 {
- "ran": "2026-12-23T07:38:23.353Z",
- "passed": 19,
+ "ran": "2026-12-23T07:55:51.980Z",
+ "passed": 22,
  "total": 22,
  "results": [
   {
-   "test": "attract to welcome to home, Nepal Bhasa by default",
+   "test": "the page holds no PIN, no admin screen and no way to unlock",
    "ok": true,
-   "ms": 9107
-  },
-  {
-   "test": "a broken recording does not hold the session open",
-   "ok": true,
-   "ms": 6508
+   "ms": 10066
   },
   {
    "test": "changing language keeps the topic",
    "ok": true,
-   "ms": 1803
-  },
-  {
-   "test": "no reset while narration plays; reset after it stops",
-   "ok": true,
-   "ms": 19897
-  },
-  {
-   "test": "changing language keeps the place in a story",
-   "ok": true,
-   "ms": 3429
+   "ms": 11394
   },
   {
    "test": "subtitles follow the narration clock",
    "ok": true,
-   "ms": 2059
-  },
-  {
-   "test": "the warning can be dismissed",
-   "ok": false,
-   "ms": 22698,
-   "error": "Waiting for selector `.sill` failed"
-  },
-  {
-   "test": "no reset while a video plays",
-   "ok": false,
-   "ms": 22696,
-   "error": "Waiting for selector `.sill` failed"
-  },
-  {
-   "test": "idle session warns, then resets everything",
-   "ok": false,
-   "ms": 22707,
-   "error": "Waiting for selector `.sill` failed"
-  },
-  {
-   "test": "the page holds no PIN, no admin screen and no way to unlock",
-   "ok": true,
-   "ms": 1256
+   "ms": 11569
   },
   {
    "test": "configuration from the native app is applied live",
    "ok": true,
-   "ms": 1775
+   "ms": 1593
+  },
+  {
+   "test": "changing language keeps the place in a story",
+   "ok": true,
+   "ms": 13050
   },
   {
    "test": "volume and mute reach the native app",
    "ok": true,
-   "ms": 2167
+   "ms": 2010
   },
   {
    "test": "native pause and resume hold the story",
    "ok": true,
-   "ms": 2430
+   "ms": 2752
   },
   {
    "test": "quiz can be finished",
    "ok": true,
-   "ms": 2361
+   "ms": 3170
   },
   {
    "test": "only one voice at a time",
    "ok": true,
-   "ms": 3477
+   "ms": 4601
   },
   {
    "test": "search finds a topic with the on-screen keyboard",
    "ok": true,
-   "ms": 1579
-  },
-  {
-   "test": "puzzle can be solved",
-   "ok": true,
-   "ms": 4084
-  },
-  {
-   "test": "an unknown address offers a way home",
-   "ok": true,
-   "ms": 655
+   "ms": 1696
   },
   {
    "test": "holding the mark for five seconds asks the native app, a short press does not",
    "ok": true,
-   "ms": 8389
+   "ms": 18306
+  },
+  {
+   "test": "an unknown address offers a way home",
+   "ok": true,
+   "ms": 1170
+  },
+  {
+   "test": "puzzle can be solved",
+   "ok": true,
+   "ms": 6301
   },
   {
    "test": "ordering game can be won",
    "ok": true,
-   "ms": 2914
+   "ms": 3649
   },
   {
    "test": "memory game can be won",
    "ok": true,
-   "ms": 13282
+   "ms": 14608
   },
   {
    "test": "works with the network cut after the first load",
    "ok": true,
-   "ms": 11859
+   "ms": 12790
+  },
+  {
+   "test": "attract to welcome to home, Nepal Bhasa by default",
+   "ok": true,
+   "ms": 1128
+  },
+  {
+   "test": "idle session warns, then resets everything",
+   "ok": true,
+   "ms": 6247
+  },
+  {
+   "test": "the warning can be dismissed",
+   "ok": true,
+   "ms": 4953
+  },
+  {
+   "test": "no reset while narration plays; reset after it stops",
+   "ok": true,
+   "ms": 12238
+  },
+  {
+   "test": "no reset while a video plays",
+   "ok": true,
+   "ms": 8685
+  },
+  {
+   "test": "a broken recording does not hold the session open",
+   "ok": true,
+   "ms": 6225
   }
  ]
 }

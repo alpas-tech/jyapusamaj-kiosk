@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T07:31:31.650Z",
+  "generated": "2026-12-23T07:52:35.802Z",
   "contentVersion": 192,
   "notice": "All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; some photographs drift slowly: the whole picture is zoomed and panned, nothing in it is changed, and it is not film footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.",
   "categories": [
@@ -3850,7 +3850,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -4289,7 +4289,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -4581,7 +4581,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -5056,7 +5056,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -5375,7 +5375,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -5801,8 +5801,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "courtyard",
@@ -6200,7 +6200,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -6654,7 +6654,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -7116,7 +7116,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -7540,7 +7540,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -7933,8 +7933,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "carved-window",
@@ -8341,7 +8341,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -8912,7 +8912,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -9441,7 +9441,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -9839,8 +9839,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "painting",
@@ -10337,7 +10337,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -10630,8 +10630,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "textile",
@@ -11050,8 +11050,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "garment-female",
@@ -11539,7 +11539,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -11843,7 +11843,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -12230,7 +12230,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -12737,8 +12737,8 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "garment-male",
@@ -13109,7 +13109,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -13407,7 +13407,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -13847,7 +13847,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -14289,8 +14289,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "ornament",
@@ -14775,7 +14775,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -15177,8 +15177,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "community-gathering",
@@ -15642,7 +15642,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -15974,8 +15974,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "community-gathering",
@@ -16326,7 +16326,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -16739,7 +16739,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -17237,7 +17237,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -17658,7 +17658,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -18121,7 +18121,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -18574,7 +18574,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -19058,7 +19058,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -19440,7 +19440,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -19855,7 +19855,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -20316,7 +20316,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -20801,7 +20801,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -21146,7 +21146,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -21512,8 +21512,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "dancers",
@@ -21767,7 +21767,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -22103,7 +22103,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -22479,7 +22479,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -22882,8 +22882,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "dancers",
@@ -23435,8 +23435,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "dancers",
@@ -23810,8 +23810,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "masked-dance",
@@ -24309,7 +24309,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -24655,7 +24655,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -25048,8 +25048,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "masked-dance",
@@ -25429,7 +25429,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -25881,8 +25881,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "chariot",
@@ -26315,7 +26315,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -26703,8 +26703,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "procession",
@@ -27230,7 +27230,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -27636,7 +27636,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -27968,8 +27968,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "musicians",
@@ -28520,7 +28520,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -29045,7 +29045,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -29476,7 +29476,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -30049,7 +30049,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -30449,8 +30449,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "ritual-offering",
@@ -31025,8 +31025,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "ritual-offering",
@@ -31464,7 +31464,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -31955,8 +31955,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "procession",
@@ -32413,8 +32413,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "procession",
@@ -32792,7 +32792,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -33255,8 +33255,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "chariot",
@@ -33883,8 +33883,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "ritual-offering",
@@ -34320,8 +34320,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "courtyard",
@@ -34771,8 +34771,8 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "chariot",
@@ -35217,7 +35217,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -35610,8 +35610,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "water-spout",
@@ -36034,8 +36034,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "lamp",
@@ -36513,8 +36513,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "calendar",
@@ -36980,8 +36980,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "procession",
@@ -37606,8 +37606,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -38105,8 +38105,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "storyteller",
@@ -38509,7 +38509,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -38923,8 +38923,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "masked-dance",
@@ -39348,7 +39348,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -39729,7 +39729,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -40070,8 +40070,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "not-started"
       },
       "visual": {
         "template": "storyteller",
@@ -40515,8 +40515,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "drink",
@@ -40841,7 +40841,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -41198,7 +41198,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -41634,7 +41634,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -42035,8 +42035,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -42392,7 +42392,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -42759,7 +42759,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -43091,7 +43091,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -43429,7 +43429,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -43713,8 +43713,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -44100,8 +44100,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -44426,8 +44426,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "food-plate",
@@ -44931,8 +44931,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -45229,7 +45229,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -45578,7 +45578,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -45971,8 +45971,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "community-gathering",
@@ -46426,7 +46426,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -46772,8 +46772,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "food-plate",
@@ -47273,8 +47273,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -47578,8 +47578,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -47893,7 +47893,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -48274,8 +48274,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "drink",
@@ -48625,8 +48625,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "food-item",
@@ -49127,8 +49127,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "mountain-valley",
@@ -49582,8 +49582,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "courtyard",
@@ -50088,7 +50088,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -50447,8 +50447,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "mountain-valley",
@@ -50861,8 +50861,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "mountain-valley",
@@ -51342,7 +51342,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -51842,7 +51842,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -52253,7 +52253,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -52721,7 +52721,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -53090,7 +53090,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -53483,7 +53483,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -53913,8 +53913,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "palace",
@@ -54548,7 +54548,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -55016,7 +55016,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -55405,8 +55405,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "courtyard",
@@ -55857,7 +55857,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -56429,7 +56429,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -56785,7 +56785,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -57262,7 +57262,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -57766,8 +57766,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "mountain-valley",
@@ -58170,8 +58170,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "map",
@@ -58648,7 +58648,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -59061,7 +59061,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -59629,8 +59629,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "calendar",
@@ -60173,8 +60173,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "community-gathering",
@@ -60660,7 +60660,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -61152,8 +61152,8 @@
       "confidence": "medium",
       "verification": "conflicting-sources",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "map",
@@ -61658,8 +61658,8 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "shikhara-temple",
@@ -62109,7 +62109,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -62418,8 +62418,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "wind-instrument",
@@ -62795,8 +62795,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "cymbals",
@@ -63168,7 +63168,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -63624,8 +63624,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "drum",
@@ -64058,7 +64058,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -64381,7 +64381,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -64726,8 +64726,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "drum",
@@ -65047,7 +65047,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -65351,7 +65351,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -65658,8 +65658,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "masked-dance",
@@ -66079,8 +66079,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "rice-field",
@@ -66548,7 +66548,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -66885,7 +66885,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -67314,8 +67314,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "procession",
@@ -67766,7 +67766,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -68205,8 +68205,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "manuscript",
@@ -68707,8 +68707,8 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "calendar",
@@ -69245,8 +69245,8 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "manuscript",
@@ -69722,8 +69722,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "musicians",
@@ -70117,7 +70117,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -70477,7 +70477,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -70897,8 +70897,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "musicians",
@@ -71215,7 +71215,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -71555,7 +71555,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -71908,8 +71908,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "musicians",
@@ -72377,8 +72377,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-title-unverified"
       },
       "visual": {
         "template": "ritual-offering",
@@ -72771,7 +72771,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -73195,7 +73195,7 @@
       "confidence": "high",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -73553,8 +73553,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "ritual-offering",
@@ -74023,7 +74023,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -74547,7 +74547,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -74977,7 +74977,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -75401,7 +75401,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -75782,7 +75782,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -76195,8 +76195,8 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "script",
@@ -76547,7 +76547,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -76849,7 +76849,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -77207,8 +77207,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "script",
@@ -77569,8 +77569,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "title-only"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "deity-shrine",
@@ -78063,7 +78063,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -78440,7 +78440,7 @@
       "confidence": "medium",
       "verification": "single-source",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -78694,7 +78694,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -79022,7 +79022,7 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -79421,7 +79421,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -79821,7 +79821,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "title-only",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -80251,7 +80251,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -80762,7 +80762,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -81200,7 +81200,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -81692,7 +81692,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -82192,7 +82192,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -82587,8 +82587,8 @@
       "confidence": "medium",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "pagoda-temple",
@@ -83013,7 +83013,7 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
+        "ne": "draft-full-needs-native-review",
         "new": "not-started"
       },
       "visual": {
@@ -83430,8 +83430,8 @@
       "confidence": "high",
       "verification": "corroborated",
       "translationStatus": {
-        "ne": "not-started",
-        "new": "not-started"
+        "ne": "draft-full-needs-native-review",
+        "new": "sourced-text-unverified"
       },
       "visual": {
         "template": "fire-ritual",
@@ -83790,9 +83790,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/workshop.ogg",
-        "mood": "workshop",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/fields.ogg",
+        "mood": "fields",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -84056,9 +84056,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/workshop.ogg",
-        "mood": "workshop",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/rain.ogg",
+        "mood": "rain",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -85182,9 +85182,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/warm.ogg",
-        "mood": "warm",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -86241,9 +86241,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -86507,9 +86507,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/water.ogg",
+        "mood": "water",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -87233,9 +87233,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -87662,9 +87662,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -88280,9 +88280,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -88467,9 +88467,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -88678,9 +88678,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -88913,9 +88913,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -89069,9 +89069,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -89304,9 +89304,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -89491,9 +89491,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -89623,9 +89623,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/rain.ogg",
+        "mood": "rain",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -89835,9 +89835,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -90070,9 +90070,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -90257,9 +90257,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/water.ogg",
+        "mood": "water",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -90516,9 +90516,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -90710,9 +90710,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -91139,9 +91139,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/water.ogg",
+        "mood": "water",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -91585,9 +91585,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -91772,9 +91772,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -91929,9 +91929,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -92195,9 +92195,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -92430,9 +92430,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -92617,9 +92617,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -92797,9 +92797,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -93015,9 +93015,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/water.ogg",
+        "mood": "water",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -93202,9 +93202,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -93672,9 +93672,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/crowd.ogg",
+        "mood": "crowd",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -93938,9 +93938,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/dawn.ogg",
-        "mood": "dawn",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/night.ogg",
+        "mood": "night",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -96389,9 +96389,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -96600,9 +96600,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -96811,9 +96811,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -97070,9 +97070,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -97305,9 +97305,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -97564,9 +97564,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/water.ogg",
+        "mood": "water",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -97799,9 +97799,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -98058,9 +98058,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -98293,9 +98293,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -98583,9 +98583,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -98849,9 +98849,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -99084,9 +99084,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -99609,9 +99609,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/town.ogg",
+        "mood": "town",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {
@@ -101730,9 +101730,9 @@
         }
       },
       "bed": {
-        "file": "media/beds/legend.ogg",
-        "mood": "legend",
-        "kind": "original-synthetic-ambient"
+        "file": "media/beds/water.ogg",
+        "mood": "water",
+        "kind": "generated-environmental-ambience"
       },
       "i18n": {
         "ne": {

@@ -44,7 +44,7 @@ function write(l, tr, list, k, extra = {}) {
   for (const x of list) { const s = tr.strings[x.id]; if (!s) continue; done++; if (x.key) ui[x.key] = s; else t[key(x.en)] = s; }
   const voice = voices(l.speech ?? l.code, k), need = clipIds(k), total = need.topics.length + need.scenes.length, spoken = Object.keys(voice).length, timed = Object.values(voice).filter(v => v.timing).length;
   const find = readJSON(path.join(P.content, 'translations/packs', l.code, 'readings.json'), null);
-  const body = { format: PACK_FORMAT, lang: l.code, review: tr.reviewedBy ? 'reviewed' : 'draft', ui, t, voice, ...(find ? { find: Object.fromEntries(Object.entries(find).map(([en, r]) => [key(en), r])) } : {}) };
+  const body = { format: PACK_FORMAT, lang: l.code, review: readJSON(path.join(P.content, 'translations/REVIEWS.json'), { languages: {} }).languages?.[l.code]?.reviewer ? 'reviewed' : 'draft', ui, t, voice, ...(find ? { find: Object.fromEntries(Object.entries(find).map(([en, r]) => [key(en), r])) } : {}) };
   const version = sha(JSON.stringify(body)).slice(0, 12); const json = JSON.stringify({ ...body, version });
   fs.mkdirSync(OUT, { recursive: true }); fs.writeFileSync(path.join(OUT, `${l.code}.json`), json);
   const font = extra.font === false ? null : fontFor(l, json);
@@ -75,18 +75,24 @@ export const report = () => stage('i18n:report', () => {
   const strs = e => { const s = k.stories.find(x => x.entityId === e.id); const quiz = k.quiz.filter(q => q.entityId === e.id);
     return { topic: [e.title.en, e.summary, e.description, e.culturalSignificance, e.facts[0], e.audiences.child, ...(e.process ?? []).flatMap(x => [x.step, x.detail]), ...e.hotspots.map(h => h.label)],
       story: s ? [s.title, ...s.scenes.flatMap(c => [c.heading, c.narration])] : [], quiz: quiz.flatMap(q => [q.q, ...q.options, q.explain]), captions: [e.photos.hero, ...e.photos.gallery, ...e.photos.scenes].filter(Boolean).map(p => p.caption) }; };
+  const REVIEWS = readJSON(path.join(P.content, 'translations/REVIEWS.json'), { languages: {} }), LOWCONF = readJSON(path.join(P.manifests, 'SUBTITLE_MANIFEST.json'), { lowConfidence: [] }).lowConfidence;
   for (const l of registry()) {
     if (l.core) continue; const tr = translation(l), info = idx.find(p => p.code === l.code); const kinds = {};
     for (const x of list) { const g = x.key ? 'interface' : x.kind; (kinds[g] ??= [0, 0])[1]++; if (tr?.strings[x.id]) kinds[g][0]++; }
     const v = tr ? voices(l.speech ?? l.code, k) : {}; const own = readJSON(path.join(P.content, 'translations/packs', l.code, 'terms.json'), {});
     const topics = tr ? k.entities.map(e => { const s = strs(e), n = a => { const u = a.filter(Boolean).filter(x => byEn.has(x)); return [u.filter(x => tr.strings[byEn.get(x).id]).length, u.length]; }; const need = [...ids.topics, ...ids.scenes].filter(([t]) => t === e.id);
       return { id: e.id, topic: n(s.topic), story: n(s.story), quiz: n(s.quiz), captions: n(s.captions), narration: [need.filter(([, c]) => v[c]).length, need.length] }; }) : [];
-    langs[l.code] = { name: l.en, engine: l.voice, status: info?.offered ? 'offered' : tr ? 'in preparation' : 'not started', review: tr?.reviewedBy ? 'reviewed' : tr ? 'AI draft, no human review' : null,
+    // Three separate review stages: AI translation, technical integration (measured), native-speaker review (named person only).
+    const nat = REVIEWS.languages?.[l.code] ?? null; const low = LOWCONF.filter(x => x.lang === (l.speech ?? l.code)).length;
+    const stages = { ai: tr ? `${tr.translator ?? 'AI draft'}${tr.derivedFrom ? `; converted from ${tr.derivedFrom} with OpenCC` : ''}` : 'not started',
+      technical: !tr ? 'not started' : info?.offered ? `complete: 100 % text, narration and subtitles; ${low} low-confidence subtitle alignments to listen to` : 'incomplete',
+      native: nat?.reviewer ? `reviewed by ${nat.reviewer} (${nat.role ?? 'reviewer'}), ${nat.date}: ${nat.scope}` : 'not reviewed' };
+    langs[l.code] = { name: l.en, engine: l.voice, status: info?.offered ? 'offered' : tr ? 'in preparation' : 'not started', review: nat?.reviewer ? 'native review recorded' : tr ? 'AI draft, no human review' : null, stages,
       strings: info?.coverage.strings ?? 0, narration: info?.coverage.narration ?? 0, subtitles: info?.coverage.subtitles ?? 0, terms: Object.keys(own).length, packBytes: info?.bytes ?? 0, kinds, topicsComplete: topics.filter(t => ['topic', 'story', 'quiz', 'captions', 'narration'].every(f => t[f][0] === t[f][1])).length, topics };
   }
   const terms = readJSON(path.join(P.content, 'i18n/terminology.json')).terms.length;
   writeJSON(path.join(P.manifests, 'LANGUAGE_COVERAGE.json'), { strings: list.length, terms, topics: k.entities.length, languages: langs });
   const pc = x => `${(x * 100).toFixed(1)} %`;
-  writeText(path.join(ROOT, 'production/LANGUAGE_COVERAGE.md'), `# Language coverage\n\nMeasured by \`node scripts/run.mjs i18n:report\` from the files on disk. A language is offered to visitors only at 100 % text, narration and subtitles.\n\n| Language | Status | Text (${list.length} strings) | Narration | Subtitles | Terms (${terms}) | Topics complete (${k.entities.length}) | Voice engine | Review |\n|---|---|---|---|---|---|---|---|---|\n${Object.entries(langs).map(([c, x]) => `| ${x.name} (${c}) | ${x.status} | ${pc(x.strings)} | ${pc(x.narration)} | ${pc(x.subtitles)} | ${x.terms} | ${x.topicsComplete} | ${x.engine ?? 'none verified'} | ${x.review ?? '-'} |`).join('\n')}\n\nNepal Bhasa, Nepali and English are core languages; see production/COVERAGE_REPORT.md.\n`);
+  writeText(path.join(ROOT, 'production/LANGUAGE_COVERAGE.md'), `# Language coverage\n\nMeasured by \`node scripts/run.mjs i18n:report\` from the files on disk. A language is offered to visitors only at 100 % text, narration and subtitles.\n\n| Language | Status | Text (${list.length} strings) | Narration | Subtitles | Terms (${terms}) | Topics complete (${k.entities.length}) | Voice engine | Review |\n|---|---|---|---|---|---|---|---|---|\n${Object.entries(langs).map(([c, x]) => `| ${x.name} (${c}) | ${x.status} | ${pc(x.strings)} | ${pc(x.narration)} | ${pc(x.subtitles)} | ${x.terms} | ${x.topicsComplete} | ${x.engine ?? 'none verified'} | ${x.review ?? '-'} |`).join('\n')}\n\n## Review stages\n\nThree separate stages. Only the third makes a translation \"reviewed\", and only a named person can complete it (\`content/translations/REVIEWS.json\`).\n\n| Language | 1. AI translation | 2. Technical integration (measured) | 3. Native-speaker review |\n|---|---|---|---|\n${Object.entries(langs).map(([c, x]) => `| ${x.name} (${c}) | ${x.stages.ai} | ${x.stages.technical} | ${x.stages.native} |`).join('\n')}\n\nNepal Bhasa, Nepali and English are core languages; see production/COVERAGE_REPORT.md. Nepal Bhasa text is sourced (not translated) and unverified; Nepali is an AI draft; neither has had native review.\n`);
   console.log(`  ${Object.values(langs).filter(x => x.status === 'offered').length} packs offered, ${Object.values(langs).filter(x => x.status === 'in preparation').length} in preparation`);
 });

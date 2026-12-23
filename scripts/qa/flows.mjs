@@ -36,8 +36,11 @@ const T = {
   'an unknown address offers a way home': async c => { const p = await open(c, 'no-such-page'); await p.waitForSelector('.center-panel a, .center-panel button'); },
   'works with the network cut after the first load': async c => { const p = await open(c, 'explore'); if (!fs.existsSync(path.join(ROOT, 'dist/sw.js'))) throw new Error('dist/sw.js is missing: the build did not finish'); await p.evaluate(() => navigator.serviceWorker?.ready.then(() => 1)); const out = []; p.on('request', q => { if (!q.url().startsWith(srv.url) && !/^(data|blob|chrome)/.test(q.url())) out.push(q.url()); }); for (const r of ['topic/yomari', 'map', 'calendar', 'credits', 'listen']) { await p.evaluate(r => { location.hash = '#/' + r; }, r); await sleep(500); } ok(!out.length, `outside requests: ${out.slice(0, 3)}`); },
 };
-const results = []; const q = Object.entries(T).filter(([n]) => n.includes(only));
+// Tests that rely on the 3-second idle timer run one at a time after the others: with five pages loading at once on a
+// busy machine, a page can take longer than the idle time to appear, and the kiosk then (correctly) resets before the test starts.
+const TIMED = /idle session|warning can be dismissed|no reset while|broken recording|attract to welcome/;
+const results = []; const all = Object.entries(T).filter(([n]) => n.includes(only)); const q = all.filter(([n]) => !TIMED.test(n)); const later = all.filter(([n]) => TIMED.test(n));
 const work = async () => { for (let j; (j = q.shift());) { const c = await br.createBrowserContext(); const t0 = Date.now(); let err = null; try { await j[1](c); } catch (e) { err = String(e.message).slice(0, 240); } results.push({ test: j[0], ok: !err, ms: Date.now() - t0, ...(err && { error: err }) }); console.log(`${err ? '✗' : '✓'} ${j[0]}${err ? `\n    ${err}` : ''}`); await c.close(); } };
-await Promise.all(Array.from({ length: 5 }, work)); await br.close(); srv.close();
+await Promise.all(Array.from({ length: 5 }, work)); q.push(...later); await work(); await br.close(); srv.close();
 fs.mkdirSync(path.join(ROOT, 'reports/qa'), { recursive: true }); if (!only) fs.writeFileSync(path.join(ROOT, 'reports/qa/flows.json'), JSON.stringify({ ran: new Date().toISOString(), passed: results.filter(r => r.ok).length, total: results.length, results }, null, 1));
 console.log(`${results.filter(r => r.ok).length}/${results.length} passed`); process.exit(results.every(r => r.ok) ? 0 : 1);

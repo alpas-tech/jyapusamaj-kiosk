@@ -78,7 +78,7 @@ Run each check on the real device at 1920×1080 with the real touch panel. Recor
 
 ## 7. Android-based Rockchip kiosks
 
-Android can't run the systemd unit. Use a kiosk-browser app that serves a local folder over `http://localhost`, with HTTP Range support, and point it at the copied `dist/`. Don't use `file://`: service workers, `fetch()` of JSON and Web Audio decoding all need an http origin. Verify the app on the device with the acceptance test in section 6. Remote-management features in such apps must stay off: the kiosk is offline by design.
+Use the project's own Android app (`android/`), not a third-party kiosk browser. It serves the content from local storage over its own localhost server with range requests, locks the device as device owner, and keeps the PIN and the staff area in native code only. Set up: `docs/ANDROID_KIOSK_PROVISIONING.md` and `docs/KIOSK_SETUP_GUIDE.md`. Content updates: `docs/CONTENT_UPDATE_GUIDE.md`. Before opening, run `docs/PHYSICAL_DEVICE_ACCEPTANCE.md` on the real device.
 
 ## 8. Public-release blockers that are not technical
 

@@ -1,0 +1,4 @@
+{
+  "_how": "Native-speaker review, recorded only by or for a named person who actually reviewed the text. Never fill this in for an AI or for an automated check. Fields per language: reviewer (name), role (e.g. native speaker, translator), date (YYYY-MM-DD), scope (what was read: interface, topics, stories, quiz, narration listening), notes. The kiosk labels a language 'draft translation' until its entry here covers the interface, topics and stories.",
+  "languages": {}
+}
