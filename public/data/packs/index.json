@@ -171,6 +171,23 @@
         "narration": 1,
         "subtitles": 1
       }
+    },
+    {
+      "code": "nl",
+      "file": "data/packs/nl.json",
+      "format": 1,
+      "version": "73a940450bf8",
+      "bytes": 1058056,
+      "sha256": "a463bd93e0bd1488490d94c4ddd165187eff6dfba0c8aa4ffe03114a6b53de4b",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
     }
   ]
 }
