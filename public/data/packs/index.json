@@ -111,6 +111,23 @@
       }
     },
     {
+      "code": "vi",
+      "file": "data/packs/vi.json",
+      "format": 1,
+      "version": "34d26f0efee5",
+      "bytes": 1226087,
+      "sha256": "2fbdc9c3c3962cef1d3434587a3ab9bde7b1a01e928b7381cc058e25e8e36dc0",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
       "code": "id",
       "file": "data/packs/id.json",
       "format": 1,
