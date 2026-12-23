@@ -196,6 +196,23 @@
       }
     },
     {
+      "code": "ru",
+      "file": "data/packs/ru.json",
+      "format": 1,
+      "version": "c8eb731b8ff0",
+      "bytes": 1661668,
+      "sha256": "6d736d3426d586abb24828537150231bd6f135e1d8e55767cc0d397e9e67d43d",
+      "offered": false,
+      "review": "draft",
+      "fonts": [],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
       "code": "nl",
       "file": "data/packs/nl.json",
       "format": 1,

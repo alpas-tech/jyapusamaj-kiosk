@@ -19,7 +19,7 @@ Measured by `node scripts/run.mjs i18n:report` from the files on disk. A languag
 | German (de) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Italian (it) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | Portuguese (Brazil) (pt) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
-| Russian (ru) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
+| Russian (ru) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Dutch (nl) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 
 ## Review stages
@@ -43,7 +43,7 @@ Three separate stages. Only the third makes a translation "reviewed", and only a
 | German (de) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Italian (it) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 0 low-confidence subtitle alignments to listen to | not reviewed |
 | Portuguese (Brazil) (pt) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 4 low-confidence subtitle alignments to listen to | not reviewed |
-| Russian (ru) | not started | not started | not reviewed |
+| Russian (ru) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Dutch (nl) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 
 Nepal Bhasa, Nepali and English are core languages; see production/COVERAGE_REPORT.md. Nepal Bhasa text is sourced (not translated) and unverified; Nepali is an AI draft; neither has had native review.
