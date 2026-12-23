@@ -1,7 +1,7 @@
 {
  "id": "story-araniko",
  "lang": "en",
- "hash": "92e29bef6a04",
+ "hash": "b87453a4d2ff",
  "file": "media/films/en/story-araniko.mp4",
  "duration": 58.9,
  "width": 1920,
@@ -9,5 +9,8 @@
  "subtitleCues": 26,
  "scenes": 5,
  "photographs": 5,
+ "artworks": 0,
+ "museumObjects": 0,
+ "reconstructions": 0,
  "bed": "media/beds/workshop.ogg"
 }
