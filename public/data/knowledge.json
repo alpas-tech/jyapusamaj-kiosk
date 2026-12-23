@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T05:22:54.351Z",
+  "generated": "2026-12-23T07:31:31.650Z",
   "contentVersion": 192,
   "notice": "All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; some photographs drift slowly: the whole picture is zoomed and panned, nothing in it is changed, and it is not film footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.",
   "categories": [
@@ -7658,7 +7658,11 @@
             "small": "media/photos/pati-rest-house/pati-at-chysal-lalitpur-682b88-small.jpg",
             "large": "media/photos/pati-rest-house/pati-at-chysal-lalitpur-682b88-large.jpg",
             "master": "media/photos/pati-rest-house/pati-at-chysal-lalitpur-682b88-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pati-rest-house/pati-at-chysal-lalitpur-682b88-master.webp",
+              "large": "media/photos/pati-rest-house/pati-at-chysal-lalitpur-682b88-large.webp",
+              "small": "media/photos/pati-rest-house/pati-at-chysal-lalitpur-682b88-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1064,
@@ -7679,7 +7683,11 @@
             "small": "media/photos/pati-rest-house/konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905-small.jpg",
             "large": "media/photos/pati-rest-house/konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905-large.jpg",
             "master": "media/photos/pati-rest-house/konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pati-rest-house/konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905-master.webp",
+              "large": "media/photos/pati-rest-house/konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905-large.webp",
+              "small": "media/photos/pati-rest-house/konti-sattal-baglamukhi-patan-lalitpur-kathmandu-nep-b1a905-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1368,
@@ -8049,7 +8057,11 @@
             "small": "media/photos/tiki-jhya-window/view-out-from-a-window-in-patan-966909-small.jpg",
             "large": "media/photos/tiki-jhya-window/view-out-from-a-window-in-patan-966909-large.jpg",
             "master": "media/photos/tiki-jhya-window/view-out-from-a-window-in-patan-966909-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/tiki-jhya-window/view-out-from-a-window-in-patan-966909-master.webp",
+              "large": "media/photos/tiki-jhya-window/view-out-from-a-window-in-patan-966909-large.webp",
+              "small": "media/photos/tiki-jhya-window/view-out-from-a-window-in-patan-966909-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -8070,7 +8082,11 @@
             "small": "media/photos/tiki-jhya-window/wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723-small.jpg",
             "large": "media/photos/tiki-jhya-window/wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723-large.jpg",
             "master": "media/photos/tiki-jhya-window/wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/tiki-jhya-window/wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723-master.webp",
+              "large": "media/photos/tiki-jhya-window/wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723-large.webp",
+              "small": "media/photos/tiki-jhya-window/wooden-window-ankhi-jhyal-bhaktapur-nepal-01-238723-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1064,
@@ -8474,7 +8490,11 @@
             "small": "media/photos/araniko/une-rue-de-pekin-96023f-small.jpg",
             "large": "media/photos/araniko/une-rue-de-pekin-96023f-large.jpg",
             "master": "media/photos/araniko/une-rue-de-pekin-96023f-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/araniko/une-rue-de-pekin-96023f-master.webp",
+              "large": "media/photos/araniko/une-rue-de-pekin-96023f-large.webp",
+              "small": "media/photos/araniko/une-rue-de-pekin-96023f-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 827,
@@ -8495,7 +8515,11 @@
             "small": "media/photos/araniko/2021-1-e200b6-small.jpg",
             "large": "media/photos/araniko/2021-1-e200b6-large.jpg",
             "master": "media/photos/araniko/2021-1-e200b6-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/araniko/2021-1-e200b6-master.webp",
+              "large": "media/photos/araniko/2021-1-e200b6-large.webp",
+              "small": "media/photos/araniko/2021-1-e200b6-small.webp"
+            },
             "depth": null,
             "w": 1074,
             "h": 1600,
@@ -8568,7 +8592,11 @@
             "small": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-small.jpg",
             "large": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-large.jpg",
             "master": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-master.webp",
+              "large": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-large.webp",
+              "small": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-small.webp"
+            },
             "depth": null,
             "w": 1283,
             "h": 1600,
@@ -9051,7 +9079,11 @@
             "small": "media/photos/newar-mask-making/processional-mask-of-hindu-deity-7ac586-small.jpg",
             "large": "media/photos/newar-mask-making/processional-mask-of-hindu-deity-7ac586-large.jpg",
             "master": "media/photos/newar-mask-making/processional-mask-of-hindu-deity-7ac586-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/newar-mask-making/processional-mask-of-hindu-deity-7ac586-master.webp",
+              "large": "media/photos/newar-mask-making/processional-mask-of-hindu-deity-7ac586-large.webp",
+              "small": "media/photos/newar-mask-making/processional-mask-of-hindu-deity-7ac586-small.webp"
+            },
             "depth": null,
             "w": 1188,
             "h": 1600,
@@ -9989,7 +10021,11 @@
             "small": "media/photos/paubha-painting/vasudhara-mandala-e3fb81-small.jpg",
             "large": "media/photos/paubha-painting/vasudhara-mandala-e3fb81-large.jpg",
             "master": "media/photos/paubha-painting/vasudhara-mandala-e3fb81-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/paubha-painting/vasudhara-mandala-e3fb81-master.webp",
+              "large": "media/photos/paubha-painting/vasudhara-mandala-e3fb81-large.webp",
+              "small": "media/photos/paubha-painting/vasudhara-mandala-e3fb81-small.webp"
+            },
             "depth": null,
             "w": 1357,
             "h": 1600,
@@ -10010,7 +10046,11 @@
             "small": "media/photos/paubha-painting/mandala-of-chandra-god-of-the-moon-4ed85a-small.jpg",
             "large": "media/photos/paubha-painting/mandala-of-chandra-god-of-the-moon-4ed85a-large.jpg",
             "master": "media/photos/paubha-painting/mandala-of-chandra-god-of-the-moon-4ed85a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/paubha-painting/mandala-of-chandra-god-of-the-moon-4ed85a-master.webp",
+              "large": "media/photos/paubha-painting/mandala-of-chandra-god-of-the-moon-4ed85a-large.webp",
+              "small": "media/photos/paubha-painting/mandala-of-chandra-god-of-the-moon-4ed85a-small.webp"
+            },
             "depth": null,
             "w": 1420,
             "h": 1600,
@@ -16887,7 +16927,11 @@
             "small": "media/photos/lost-wax-metal-casting/avalokiteshvara-the-bodhisattva-of-infinite--bcaa72-small.jpg",
             "large": "media/photos/lost-wax-metal-casting/avalokiteshvara-the-bodhisattva-of-infinite--bcaa72-large.jpg",
             "master": "media/photos/lost-wax-metal-casting/avalokiteshvara-the-bodhisattva-of-infinite--bcaa72-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/lost-wax-metal-casting/avalokiteshvara-the-bodhisattva-of-infinite--bcaa72-master.webp",
+              "large": "media/photos/lost-wax-metal-casting/avalokiteshvara-the-bodhisattva-of-infinite--bcaa72-large.webp",
+              "small": "media/photos/lost-wax-metal-casting/avalokiteshvara-the-bodhisattva-of-infinite--bcaa72-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 1600,
@@ -17342,7 +17386,11 @@
             "small": "media/photos/newar-handloom-weaving/cottage-industry-edee4c-small.jpg",
             "large": "media/photos/newar-handloom-weaving/cottage-industry-edee4c-large.jpg",
             "master": "media/photos/newar-handloom-weaving/cottage-industry-edee4c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/newar-handloom-weaving/cottage-industry-edee4c-master.webp",
+              "large": "media/photos/newar-handloom-weaving/cottage-industry-edee4c-large.webp",
+              "small": "media/photos/newar-handloom-weaving/cottage-industry-edee4c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 900,
@@ -20483,7 +20531,11 @@
             "small": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-small.jpg",
             "large": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-large.jpg",
             "master": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-master.webp",
+              "large": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-large.webp",
+              "small": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1080,
@@ -20868,7 +20920,11 @@
             "small": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-small.jpg",
             "large": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-large.jpg",
             "master": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-master.webp",
+              "large": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-large.webp",
+              "small": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-small.webp"
+            },
             "depth": null,
             "w": 1067,
             "h": 1600,
@@ -21191,7 +21247,11 @@
           "small": "media/photos/asta-matrika-dance-patan/kaumari-ga-pyakha-f9736c-small.jpg",
           "large": "media/photos/asta-matrika-dance-patan/kaumari-ga-pyakha-f9736c-large.jpg",
           "master": "media/photos/asta-matrika-dance-patan/kaumari-ga-pyakha-f9736c-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/asta-matrika-dance-patan/kaumari-ga-pyakha-f9736c-master.webp",
+            "large": "media/photos/asta-matrika-dance-patan/kaumari-ga-pyakha-f9736c-large.webp",
+            "small": "media/photos/asta-matrika-dance-patan/kaumari-ga-pyakha-f9736c-small.webp"
+          },
           "depth": null,
           "w": 1600,
           "h": 1067,
@@ -23004,7 +23064,11 @@
             "small": "media/photos/kartik-nach/kartik-naach-32231585887-c5ae54-small.jpg",
             "large": "media/photos/kartik-nach/kartik-naach-32231585887-c5ae54-large.jpg",
             "master": "media/photos/kartik-nach/kartik-naach-32231585887-c5ae54-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kartik-nach/kartik-naach-32231585887-c5ae54-master.webp",
+              "large": "media/photos/kartik-nach/kartik-naach-32231585887-c5ae54-large.webp",
+              "small": "media/photos/kartik-nach/kartik-naach-32231585887-c5ae54-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -23025,7 +23089,11 @@
             "small": "media/photos/kartik-nach/kartik-naach-32231450667-0c63cd-small.jpg",
             "large": "media/photos/kartik-nach/kartik-naach-32231450667-0c63cd-large.jpg",
             "master": "media/photos/kartik-nach/kartik-naach-32231450667-0c63cd-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kartik-nach/kartik-naach-32231450667-0c63cd-master.webp",
+              "large": "media/photos/kartik-nach/kartik-naach-32231450667-0c63cd-large.webp",
+              "small": "media/photos/kartik-nach/kartik-naach-32231450667-0c63cd-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -23046,7 +23114,11 @@
             "small": "media/photos/kartik-nach/kartik-dance-03-743efa-small.jpg",
             "large": "media/photos/kartik-nach/kartik-dance-03-743efa-large.jpg",
             "master": "media/photos/kartik-nach/kartik-dance-03-743efa-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kartik-nach/kartik-dance-03-743efa-master.webp",
+              "large": "media/photos/kartik-nach/kartik-dance-03-743efa-large.webp",
+              "small": "media/photos/kartik-nach/kartik-dance-03-743efa-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -23916,7 +23988,11 @@
             "small": "media/photos/lakhe-dance/mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2-small.jpg",
             "large": "media/photos/lakhe-dance/mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2-large.jpg",
             "master": "media/photos/lakhe-dance/mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/lakhe-dance/mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2-master.webp",
+              "large": "media/photos/lakhe-dance/mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2-large.webp",
+              "small": "media/photos/lakhe-dance/mipwa-lakhey-performing-in-the-dark-patan-lalitpur-1c2fb2-small.webp"
+            },
             "depth": null,
             "w": 1067,
             "h": 1600,
@@ -23937,7 +24013,11 @@
             "small": "media/photos/lakhe-dance/mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378-small.jpg",
             "large": "media/photos/lakhe-dance/mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378-large.jpg",
             "master": "media/photos/lakhe-dance/mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/lakhe-dance/mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378-master.webp",
+              "large": "media/photos/lakhe-dance/mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378-large.webp",
+              "small": "media/photos/lakhe-dance/mipwa-lakhey-performing6-patan-lalitpur-nepal-74e378-small.webp"
+            },
             "depth": null,
             "w": 1067,
             "h": 1600,
@@ -25112,7 +25192,11 @@
             "small": "media/photos/pulukisi/pulukisi-in-the-streets-371c34-small.jpg",
             "large": "media/photos/pulukisi/pulukisi-in-the-streets-371c34-large.jpg",
             "master": "media/photos/pulukisi/pulukisi-in-the-streets-371c34-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pulukisi/pulukisi-in-the-streets-371c34-master.webp",
+              "large": "media/photos/pulukisi/pulukisi-in-the-streets-371c34-large.webp",
+              "small": "media/photos/pulukisi/pulukisi-in-the-streets-371c34-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1086,
@@ -25483,7 +25567,11 @@
             "small": "media/photos/bhoto-jatra/bhoto-jatra-6d0700-small.jpg",
             "large": "media/photos/bhoto-jatra/bhoto-jatra-6d0700-large.jpg",
             "master": "media/photos/bhoto-jatra/bhoto-jatra-6d0700-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bhoto-jatra/bhoto-jatra-6d0700-master.webp",
+              "large": "media/photos/bhoto-jatra/bhoto-jatra-6d0700-large.webp",
+              "small": "media/photos/bhoto-jatra/bhoto-jatra-6d0700-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1286,
@@ -25504,7 +25592,11 @@
             "small": "media/photos/bhoto-jatra/bhoto-jatra4-020c1b-small.jpg",
             "large": "media/photos/bhoto-jatra/bhoto-jatra4-020c1b-large.jpg",
             "master": "media/photos/bhoto-jatra/bhoto-jatra4-020c1b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bhoto-jatra/bhoto-jatra4-020c1b-master.webp",
+              "large": "media/photos/bhoto-jatra/bhoto-jatra4-020c1b-large.webp",
+              "small": "media/photos/bhoto-jatra/bhoto-jatra4-020c1b-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1064,
@@ -25525,7 +25617,11 @@
             "small": "media/photos/bhoto-jatra/matsyendranath10-6984df-small.jpg",
             "large": "media/photos/bhoto-jatra/matsyendranath10-6984df-large.jpg",
             "master": "media/photos/bhoto-jatra/matsyendranath10-6984df-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bhoto-jatra/matsyendranath10-6984df-master.webp",
+              "large": "media/photos/bhoto-jatra/matsyendranath10-6984df-large.webp",
+              "small": "media/photos/bhoto-jatra/matsyendranath10-6984df-small.webp"
+            },
             "depth": null,
             "w": 1064,
             "h": 1600,
@@ -25931,7 +26027,11 @@
             "small": "media/photos/bisket-jatra/biskaa-jatra-celebration-903bb5-small.jpg",
             "large": "media/photos/bisket-jatra/biskaa-jatra-celebration-903bb5-large.jpg",
             "master": "media/photos/bisket-jatra/biskaa-jatra-celebration-903bb5-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bisket-jatra/biskaa-jatra-celebration-903bb5-master.webp",
+              "large": "media/photos/bisket-jatra/biskaa-jatra-celebration-903bb5-large.webp",
+              "small": "media/photos/bisket-jatra/biskaa-jatra-celebration-903bb5-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -25952,7 +26052,11 @@
             "small": "media/photos/bisket-jatra/biska-jatra-of-bhaktapur-7f4b3f-small.jpg",
             "large": "media/photos/bisket-jatra/biska-jatra-of-bhaktapur-7f4b3f-large.jpg",
             "master": "media/photos/bisket-jatra/biska-jatra-of-bhaktapur-7f4b3f-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bisket-jatra/biska-jatra-of-bhaktapur-7f4b3f-master.webp",
+              "large": "media/photos/bisket-jatra/biska-jatra-of-bhaktapur-7f4b3f-large.webp",
+              "small": "media/photos/bisket-jatra/biska-jatra-of-bhaktapur-7f4b3f-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -26776,7 +26880,11 @@
             "small": "media/photos/gai-jatra-saparu/gai-jatra-at-bhaktapur-9be1ee-small.jpg",
             "large": "media/photos/gai-jatra-saparu/gai-jatra-at-bhaktapur-9be1ee-large.jpg",
             "master": "media/photos/gai-jatra-saparu/gai-jatra-at-bhaktapur-9be1ee-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/gai-jatra-saparu/gai-jatra-at-bhaktapur-9be1ee-master.webp",
+              "large": "media/photos/gai-jatra-saparu/gai-jatra-at-bhaktapur-9be1ee-large.webp",
+              "small": "media/photos/gai-jatra-saparu/gai-jatra-at-bhaktapur-9be1ee-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -26797,7 +26905,11 @@
             "small": "media/photos/gai-jatra-saparu/people-watching-gai-jatra-at-bhaktapur-f5468b-small.jpg",
             "large": "media/photos/gai-jatra-saparu/people-watching-gai-jatra-at-bhaktapur-f5468b-large.jpg",
             "master": "media/photos/gai-jatra-saparu/people-watching-gai-jatra-at-bhaktapur-f5468b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/gai-jatra-saparu/people-watching-gai-jatra-at-bhaktapur-f5468b-master.webp",
+              "large": "media/photos/gai-jatra-saparu/people-watching-gai-jatra-at-bhaktapur-f5468b-large.webp",
+              "small": "media/photos/gai-jatra-saparu/people-watching-gai-jatra-at-bhaktapur-f5468b-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1280,
@@ -27287,7 +27399,11 @@
             "small": "media/photos/gathamuga-charhe/mi-pwa-lakhe-3456e8-small.jpg",
             "large": "media/photos/gathamuga-charhe/mi-pwa-lakhe-3456e8-large.jpg",
             "master": "media/photos/gathamuga-charhe/mi-pwa-lakhe-3456e8-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/gathamuga-charhe/mi-pwa-lakhe-3456e8-master.webp",
+              "large": "media/photos/gathamuga-charhe/mi-pwa-lakhe-3456e8-large.webp",
+              "small": "media/photos/gathamuga-charhe/mi-pwa-lakhe-3456e8-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1068,
@@ -28029,7 +28145,11 @@
             "small": "media/photos/gunla/asan-gunla-bajan-da4931-small.jpg",
             "large": "media/photos/gunla/asan-gunla-bajan-da4931-large.jpg",
             "master": "media/photos/gunla/asan-gunla-bajan-da4931-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/gunla/asan-gunla-bajan-da4931-master.webp",
+              "large": "media/photos/gunla/asan-gunla-bajan-da4931-large.webp",
+              "small": "media/photos/gunla/asan-gunla-bajan-da4931-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -28545,7 +28665,11 @@
             "small": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-1-bb7855-small.jpg",
             "large": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-1-bb7855-large.jpg",
             "master": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-1-bb7855-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-1-bb7855-master.webp",
+              "large": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-1-bb7855-large.webp",
+              "small": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-1-bb7855-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 748,
@@ -28566,7 +28690,11 @@
             "small": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-3-a271ae-small.jpg",
             "large": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-3-a271ae-large.jpg",
             "master": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-3-a271ae-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-3-a271ae-master.webp",
+              "large": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-3-a271ae-large.webp",
+              "small": "media/photos/holi-in-newar-tradition/mangal-bazar-during-holi-festival-3-a271ae-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 748,
@@ -29061,7 +29189,11 @@
             "small": "media/photos/krishna-janmashtami-patan/hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16-small.jpg",
             "large": "media/photos/krishna-janmashtami-patan/hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16-large.jpg",
             "master": "media/photos/krishna-janmashtami-patan/hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/krishna-janmashtami-patan/hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16-master.webp",
+              "large": "media/photos/krishna-janmashtami-patan/hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16-large.webp",
+              "small": "media/photos/krishna-janmashtami-patan/hindus-in-patan-durbar-square-for-shree-krishna-janm-785a16-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -29488,7 +29620,11 @@
             "small": "media/photos/kumbheshwar-janai-purnima-mela/crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577-small.jpg",
             "large": "media/photos/kumbheshwar-janai-purnima-mela/crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577-large.jpg",
             "master": "media/photos/kumbheshwar-janai-purnima-mela/crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kumbheshwar-janai-purnima-mela/crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577-master.webp",
+              "large": "media/photos/kumbheshwar-janai-purnima-mela/crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577-large.webp",
+              "small": "media/photos/kumbheshwar-janai-purnima-mela/crowd-surronding-pond-kumbheshwar-temple-janai-purni-a78577-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 900,
@@ -29509,7 +29645,11 @@
             "small": "media/photos/kumbheshwar-janai-purnima-mela/women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882-small.jpg",
             "large": "media/photos/kumbheshwar-janai-purnima-mela/women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882-large.jpg",
             "master": "media/photos/kumbheshwar-janai-purnima-mela/women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kumbheshwar-janai-purnima-mela/women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882-master.webp",
+              "large": "media/photos/kumbheshwar-janai-purnima-mela/women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882-large.webp",
+              "small": "media/photos/kumbheshwar-janai-purnima-mela/women-lighting-candles-kumbheshwar-temple-janai-purn-c0a882-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -29530,7 +29670,11 @@
             "small": "media/photos/kumbheshwar-janai-purnima-mela/crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0-small.jpg",
             "large": "media/photos/kumbheshwar-janai-purnima-mela/crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0-large.jpg",
             "master": "media/photos/kumbheshwar-janai-purnima-mela/crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kumbheshwar-janai-purnima-mela/crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0-master.webp",
+              "large": "media/photos/kumbheshwar-janai-purnima-mela/crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0-large.webp",
+              "small": "media/photos/kumbheshwar-janai-purnima-mela/crowd-queuing-kumbheshwar-temple-janai-purnima-e3a4b0-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -30457,7 +30601,11 @@
             "small": "media/photos/mha-puja/mha-pooja-food-ea47ca-small.jpg",
             "large": "media/photos/mha-puja/mha-pooja-food-ea47ca-large.jpg",
             "master": "media/photos/mha-puja/mha-pooja-food-ea47ca-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/mha-puja/mha-pooja-food-ea47ca-master.webp",
+              "large": "media/photos/mha-puja/mha-pooja-food-ea47ca-large.webp",
+              "small": "media/photos/mha-puja/mha-pooja-food-ea47ca-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -30478,7 +30626,11 @@
             "small": "media/photos/mha-puja/mhapuja-bwa-15f917-small.jpg",
             "large": "media/photos/mha-puja/mhapuja-bwa-15f917-large.jpg",
             "master": "media/photos/mha-puja/mhapuja-bwa-15f917-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/mha-puja/mhapuja-bwa-15f917-master.webp",
+              "large": "media/photos/mha-puja/mhapuja-bwa-15f917-large.webp",
+              "small": "media/photos/mha-puja/mhapuja-bwa-15f917-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 687,
@@ -31475,7 +31627,11 @@
             "small": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544-small.jpg",
             "large": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544-large.jpg",
             "master": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544-master.webp",
+              "large": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544-large.webp",
+              "small": "media/photos/nag-panchami/devotees-gathered-to-offer-prayers-during-nag-pancha-8d7544-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -31496,7 +31652,11 @@
             "small": "media/photos/nag-panchami/devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be-small.jpg",
             "large": "media/photos/nag-panchami/devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be-large.jpg",
             "master": "media/photos/nag-panchami/devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nag-panchami/devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be-master.webp",
+              "large": "media/photos/nag-panchami/devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be-large.webp",
+              "small": "media/photos/nag-panchami/devotee-offer-prayers-in-nag-panchami-festival-at-na-49d2be-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -32406,7 +32566,11 @@
             "small": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-small.jpg",
             "large": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-large.jpg",
             "master": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-master.webp",
+              "large": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-large.webp",
+              "small": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1143,
@@ -32761,7 +32925,11 @@
             "small": "media/photos/pancha-dan/pancha-dan-festival-in-nepal-4c016c-small.jpg",
             "large": "media/photos/pancha-dan/pancha-dan-festival-in-nepal-4c016c-large.jpg",
             "master": "media/photos/pancha-dan/pancha-dan-festival-in-nepal-4c016c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pancha-dan/pancha-dan-festival-in-nepal-4c016c-master.webp",
+              "large": "media/photos/pancha-dan/pancha-dan-festival-in-nepal-4c016c-large.webp",
+              "small": "media/photos/pancha-dan/pancha-dan-festival-in-nepal-4c016c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -33287,7 +33455,11 @@
             "small": "media/photos/rato-machhindranath-jatra/the-idol-of-rato-machhindranath-being-carried-from-t-5e3873-small.jpg",
             "large": "media/photos/rato-machhindranath-jatra/the-idol-of-rato-machhindranath-being-carried-from-t-5e3873-large.jpg",
             "master": "media/photos/rato-machhindranath-jatra/the-idol-of-rato-machhindranath-being-carried-from-t-5e3873-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rato-machhindranath-jatra/the-idol-of-rato-machhindranath-being-carried-from-t-5e3873-master.webp",
+              "large": "media/photos/rato-machhindranath-jatra/the-idol-of-rato-machhindranath-being-carried-from-t-5e3873-large.webp",
+              "small": "media/photos/rato-machhindranath-jatra/the-idol-of-rato-machhindranath-being-carried-from-t-5e3873-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -33308,7 +33480,11 @@
             "small": "media/photos/rato-machhindranath-jatra/rato-machindranath-jatra-1b9d5e-small.jpg",
             "large": "media/photos/rato-machhindranath-jatra/rato-machindranath-jatra-1b9d5e-large.jpg",
             "master": "media/photos/rato-machhindranath-jatra/rato-machindranath-jatra-1b9d5e-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rato-machhindranath-jatra/rato-machindranath-jatra-1b9d5e-master.webp",
+              "large": "media/photos/rato-machhindranath-jatra/rato-machindranath-jatra-1b9d5e-large.webp",
+              "small": "media/photos/rato-machhindranath-jatra/rato-machindranath-jatra-1b9d5e-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1060,
@@ -33381,7 +33557,11 @@
             "small": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-small.jpg",
             "large": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-large.jpg",
             "master": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-master.webp",
+              "large": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-large.webp",
+              "small": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 720,
@@ -34317,7 +34497,11 @@
             "small": "media/photos/samyak-mahadan/samyak-2002-511083-small.jpg",
             "large": "media/photos/samyak-mahadan/samyak-2002-511083-large.jpg",
             "master": "media/photos/samyak-mahadan/samyak-2002-511083-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/samyak-mahadan/samyak-2002-511083-master.webp",
+              "large": "media/photos/samyak-mahadan/samyak-2002-511083-large.webp",
+              "small": "media/photos/samyak-mahadan/samyak-2002-511083-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 1067,
@@ -34338,7 +34522,11 @@
             "small": "media/photos/samyak-mahadan/samyak-dyah-jatra-1952-94ba74-small.jpg",
             "large": "media/photos/samyak-mahadan/samyak-dyah-jatra-1952-94ba74-large.jpg",
             "master": "media/photos/samyak-mahadan/samyak-dyah-jatra-1952-94ba74-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/samyak-mahadan/samyak-dyah-jatra-1952-94ba74-master.webp",
+              "large": "media/photos/samyak-mahadan/samyak-dyah-jatra-1952-94ba74-large.webp",
+              "small": "media/photos/samyak-mahadan/samyak-dyah-jatra-1952-94ba74-small.webp"
+            },
             "depth": null,
             "w": 900,
             "h": 900,
@@ -34741,7 +34929,11 @@
             "small": "media/photos/seto-machhindranath-jatra/seto-machindranath-9ae0d1-small.jpg",
             "large": "media/photos/seto-machhindranath-jatra/seto-machindranath-9ae0d1-large.jpg",
             "master": "media/photos/seto-machhindranath-jatra/seto-machindranath-9ae0d1-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/seto-machhindranath-jatra/seto-machindranath-9ae0d1-master.webp",
+              "large": "media/photos/seto-machhindranath-jatra/seto-machindranath-9ae0d1-large.webp",
+              "small": "media/photos/seto-machhindranath-jatra/seto-machindranath-9ae0d1-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -34762,7 +34954,11 @@
             "small": "media/photos/seto-machhindranath-jatra/seto-machindranath-jatra-2082-b-s-d891e4-small.jpg",
             "large": "media/photos/seto-machhindranath-jatra/seto-machindranath-jatra-2082-b-s-d891e4-large.jpg",
             "master": "media/photos/seto-machhindranath-jatra/seto-machindranath-jatra-2082-b-s-d891e4-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/seto-machhindranath-jatra/seto-machindranath-jatra-2082-b-s-d891e4-master.webp",
+              "large": "media/photos/seto-machhindranath-jatra/seto-machindranath-jatra-2082-b-s-d891e4-large.webp",
+              "small": "media/photos/seto-machhindranath-jatra/seto-machindranath-jatra-2082-b-s-d891e4-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -35170,7 +35366,11 @@
             "small": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-a7cf1b-small.jpg",
             "large": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-a7cf1b-large.jpg",
             "master": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-a7cf1b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-a7cf1b-master.webp",
+              "large": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-a7cf1b-large.webp",
+              "small": "media/photos/sikali-jatra/sikali-temple-khokana-lalitpur-a7cf1b-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -36962,7 +37162,11 @@
             "small": "media/photos/yenya-indra-jatra/marking-of-indra-jatra-bf43db-small.jpg",
             "large": "media/photos/yenya-indra-jatra/marking-of-indra-jatra-bf43db-large.jpg",
             "master": "media/photos/yenya-indra-jatra/marking-of-indra-jatra-bf43db-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/yenya-indra-jatra/marking-of-indra-jatra-bf43db-master.webp",
+              "large": "media/photos/yenya-indra-jatra/marking-of-indra-jatra-bf43db-large.webp",
+              "small": "media/photos/yenya-indra-jatra/marking-of-indra-jatra-bf43db-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1068,
@@ -36983,7 +37187,11 @@
             "small": "media/photos/yenya-indra-jatra/indrajatra-dance-937c1c-small.jpg",
             "large": "media/photos/yenya-indra-jatra/indrajatra-dance-937c1c-large.jpg",
             "master": "media/photos/yenya-indra-jatra/indrajatra-dance-937c1c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/yenya-indra-jatra/indrajatra-dance-937c1c-master.webp",
+              "large": "media/photos/yenya-indra-jatra/indrajatra-dance-937c1c-large.webp",
+              "small": "media/photos/yenya-indra-jatra/indrajatra-dance-937c1c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -37575,7 +37783,11 @@
             "small": "media/photos/yomari-punhi/yomari-punhi-b96172-small.jpg",
             "large": "media/photos/yomari-punhi/yomari-punhi-b96172-large.jpg",
             "master": "media/photos/yomari-punhi/yomari-punhi-b96172-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/yomari-punhi/yomari-punhi-b96172-master.webp",
+              "large": "media/photos/yomari-punhi/yomari-punhi-b96172-large.webp",
+              "small": "media/photos/yomari-punhi/yomari-punhi-b96172-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -37596,7 +37808,11 @@
             "small": "media/photos/yomari-punhi/yomari-4-90541a-small.jpg",
             "large": "media/photos/yomari-punhi/yomari-4-90541a-large.jpg",
             "master": "media/photos/yomari-punhi/yomari-4-90541a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/yomari-punhi/yomari-4-90541a-master.webp",
+              "large": "media/photos/yomari-punhi/yomari-4-90541a-large.webp",
+              "small": "media/photos/yomari-punhi/yomari-4-90541a-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 720,
@@ -38840,7 +39056,11 @@
             "small": "media/photos/lakhe-legend/nepalese-lakhe-dancer-f1ed5a-small.jpg",
             "large": "media/photos/lakhe-legend/nepalese-lakhe-dancer-f1ed5a-large.jpg",
             "master": "media/photos/lakhe-legend/nepalese-lakhe-dancer-f1ed5a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/lakhe-legend/nepalese-lakhe-dancer-f1ed5a-master.webp",
+              "large": "media/photos/lakhe-legend/nepalese-lakhe-dancer-f1ed5a-large.webp",
+              "small": "media/photos/lakhe-legend/nepalese-lakhe-dancer-f1ed5a-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -38861,7 +39081,11 @@
             "small": "media/photos/lakhe-legend/newari-lakhe-dance-fd3c33-small.jpg",
             "large": "media/photos/lakhe-legend/newari-lakhe-dance-fd3c33-large.jpg",
             "master": "media/photos/lakhe-legend/newari-lakhe-dance-fd3c33-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/lakhe-legend/newari-lakhe-dance-fd3c33-master.webp",
+              "large": "media/photos/lakhe-legend/newari-lakhe-dance-fd3c33-large.webp",
+              "small": "media/photos/lakhe-legend/newari-lakhe-dance-fd3c33-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 783,
@@ -40000,7 +40224,11 @@
             "small": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df-small.jpg",
             "large": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df-large.jpg",
             "master": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df-master.webp",
+              "large": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df-large.webp",
+              "small": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-bungmati-lalitpur-nepal-r-abe0df-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1064,
@@ -40021,7 +40249,11 @@
             "small": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-patan-lalitpur-01-d35814-small.jpg",
             "large": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-patan-lalitpur-01-d35814-large.jpg",
             "master": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-patan-lalitpur-01-d35814-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-patan-lalitpur-01-d35814-master.webp",
+              "large": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-patan-lalitpur-01-d35814-large.webp",
+              "small": "media/photos/rato-machhindranath-legend/rato-machhindranath-temple-patan-lalitpur-01-d35814-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1064,
@@ -41109,7 +41341,11 @@
             "small": "media/photos/bara-wo/bara-72602-62f74b-small.jpg",
             "large": "media/photos/bara-wo/bara-72602-62f74b-large.jpg",
             "master": "media/photos/bara-wo/bara-72602-62f74b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bara-wo/bara-72602-62f74b-master.webp",
+              "large": "media/photos/bara-wo/bara-72602-62f74b-large.webp",
+              "small": "media/photos/bara-wo/bara-72602-62f74b-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1202,
@@ -41535,7 +41771,11 @@
             "small": "media/photos/beaten-rice-baji/-70267b-small.jpg",
             "large": "media/photos/beaten-rice-baji/-70267b-large.jpg",
             "master": "media/photos/beaten-rice-baji/-70267b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/beaten-rice-baji/-70267b-master.webp",
+              "large": "media/photos/beaten-rice-baji/-70267b-large.webp",
+              "small": "media/photos/beaten-rice-baji/-70267b-small.webp"
+            },
             "depth": null,
             "w": 1068,
             "h": 1600,
@@ -42245,7 +42485,11 @@
           "small": "media/photos/choila/chhwela-0217d7-small.jpg",
           "large": "media/photos/choila/chhwela-0217d7-large.jpg",
           "master": "media/photos/choila/chhwela-0217d7-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/choila/chhwela-0217d7-master.webp",
+            "large": "media/photos/choila/chhwela-0217d7-large.webp",
+            "small": "media/photos/choila/chhwela-0217d7-small.webp"
+          },
           "depth": null,
           "w": 960,
           "h": 638,
@@ -42267,7 +42511,11 @@
             "small": "media/photos/choila/yomari-chhoila-and-aalu-f2189d-small.jpg",
             "large": "media/photos/choila/yomari-chhoila-and-aalu-f2189d-large.jpg",
             "master": "media/photos/choila/yomari-chhoila-and-aalu-f2189d-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/choila/yomari-chhoila-and-aalu-f2189d-master.webp",
+              "large": "media/photos/choila/yomari-chhoila-and-aalu-f2189d-large.webp",
+              "small": "media/photos/choila/yomari-chhoila-and-aalu-f2189d-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 720,
@@ -42613,7 +42861,11 @@
             "small": "media/photos/dhau-baji/dhau-632ad2-small.jpg",
             "large": "media/photos/dhau-baji/dhau-632ad2-large.jpg",
             "master": "media/photos/dhau-baji/dhau-632ad2-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/dhau-baji/dhau-632ad2-master.webp",
+              "large": "media/photos/dhau-baji/dhau-632ad2-large.webp",
+              "small": "media/photos/dhau-baji/dhau-632ad2-small.webp"
+            },
             "depth": null,
             "w": 903,
             "h": 916,
@@ -42941,7 +43193,11 @@
             "small": "media/photos/ghya-chaku/chaku-and-laddu-edcf3c-small.jpg",
             "large": "media/photos/ghya-chaku/chaku-and-laddu-edcf3c-large.jpg",
             "master": "media/photos/ghya-chaku/chaku-and-laddu-edcf3c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/ghya-chaku/chaku-and-laddu-edcf3c-master.webp",
+              "large": "media/photos/ghya-chaku/chaku-and-laddu-edcf3c-large.webp",
+              "small": "media/photos/ghya-chaku/chaku-and-laddu-edcf3c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -42962,7 +43218,11 @@
             "small": "media/photos/ghya-chaku/chaku-np-6f12ce-small.jpg",
             "large": "media/photos/ghya-chaku/chaku-np-6f12ce-large.jpg",
             "master": "media/photos/ghya-chaku/chaku-np-6f12ce-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/ghya-chaku/chaku-np-6f12ce-master.webp",
+              "large": "media/photos/ghya-chaku/chaku-np-6f12ce-large.webp",
+              "small": "media/photos/ghya-chaku/chaku-np-6f12ce-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 899,
@@ -43590,7 +43850,11 @@
             "small": "media/photos/juju-dhau/ju-ju-dhau-5fb154-small.jpg",
             "large": "media/photos/juju-dhau/ju-ju-dhau-5fb154-large.jpg",
             "master": "media/photos/juju-dhau/ju-ju-dhau-5fb154-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/juju-dhau/ju-ju-dhau-5fb154-master.webp",
+              "large": "media/photos/juju-dhau/ju-ju-dhau-5fb154-large.webp",
+              "small": "media/photos/juju-dhau/ju-ju-dhau-5fb154-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -43611,7 +43875,11 @@
             "small": "media/photos/juju-dhau/juju-dhau-1-f6cfa4-small.jpg",
             "large": "media/photos/juju-dhau/juju-dhau-1-f6cfa4-large.jpg",
             "master": "media/photos/juju-dhau/juju-dhau-1-f6cfa4-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/juju-dhau/juju-dhau-1-f6cfa4-master.webp",
+              "large": "media/photos/juju-dhau/juju-dhau-1-f6cfa4-large.webp",
+              "small": "media/photos/juju-dhau/juju-dhau-1-f6cfa4-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -44313,7 +44581,11 @@
             "small": "media/photos/kwati/kwati-04-d04816-small.jpg",
             "large": "media/photos/kwati/kwati-04-d04816-large.jpg",
             "master": "media/photos/kwati/kwati-04-d04816-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kwati/kwati-04-d04816-master.webp",
+              "large": "media/photos/kwati/kwati-04-d04816-large.webp",
+              "small": "media/photos/kwati/kwati-04-d04816-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -44334,7 +44606,11 @@
             "small": "media/photos/kwati/buba-kwati-058379-small.jpg",
             "large": "media/photos/kwati/buba-kwati-058379-large.jpg",
             "master": "media/photos/kwati/buba-kwati-058379-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kwati/buba-kwati-058379-master.webp",
+              "large": "media/photos/kwati/buba-kwati-058379-large.webp",
+              "small": "media/photos/kwati/buba-kwati-058379-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 1280,
@@ -46682,7 +46958,11 @@
             "small": "media/photos/samay-baji/samaya-baji2-9e3b66-small.jpg",
             "large": "media/photos/samay-baji/samaya-baji2-9e3b66-large.jpg",
             "master": "media/photos/samay-baji/samaya-baji2-9e3b66-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/samay-baji/samaya-baji2-9e3b66-master.webp",
+              "large": "media/photos/samay-baji/samaya-baji2-9e3b66-large.webp",
+              "small": "media/photos/samay-baji/samaya-baji2-9e3b66-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 720,
@@ -48535,7 +48815,11 @@
             "small": "media/photos/yomari/yomari-double-6b137a-small.jpg",
             "large": "media/photos/yomari/yomari-double-6b137a-large.jpg",
             "master": "media/photos/yomari/yomari-double-6b137a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/yomari/yomari-double-6b137a-master.webp",
+              "large": "media/photos/yomari/yomari-double-6b137a-large.webp",
+              "small": "media/photos/yomari/yomari-double-6b137a-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -48959,7 +49243,11 @@
             "small": "media/photos/bungamati/bungamati-60-hauptplatz-2014-gje-2f3b12-small.jpg",
             "large": "media/photos/bungamati/bungamati-60-hauptplatz-2014-gje-2f3b12-large.jpg",
             "master": "media/photos/bungamati/bungamati-60-hauptplatz-2014-gje-2f3b12-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bungamati/bungamati-60-hauptplatz-2014-gje-2f3b12-master.webp",
+              "large": "media/photos/bungamati/bungamati-60-hauptplatz-2014-gje-2f3b12-large.webp",
+              "small": "media/photos/bungamati/bungamati-60-hauptplatz-2014-gje-2f3b12-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 892,
@@ -48980,7 +49268,11 @@
             "small": "media/photos/bungamati/bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c-small.jpg",
             "large": "media/photos/bungamati/bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c-large.jpg",
             "master": "media/photos/bungamati/bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bungamati/bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c-master.webp",
+              "large": "media/photos/bungamati/bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c-large.webp",
+              "small": "media/photos/bungamati/bungamati-hauptplatz-rato-machhendranath-tempel-dres-30b98c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -49446,7 +49738,11 @@
             "small": "media/photos/golden-temple-hiranya-varna-mahavihar/ceylon1961-082-hg-7aea7d-small.jpg",
             "large": "media/photos/golden-temple-hiranya-varna-mahavihar/ceylon1961-082-hg-7aea7d-large.jpg",
             "master": "media/photos/golden-temple-hiranya-varna-mahavihar/ceylon1961-082-hg-7aea7d-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/golden-temple-hiranya-varna-mahavihar/ceylon1961-082-hg-7aea7d-master.webp",
+              "large": "media/photos/golden-temple-hiranya-varna-mahavihar/ceylon1961-082-hg-7aea7d-large.webp",
+              "small": "media/photos/golden-temple-hiranya-varna-mahavihar/ceylon1961-082-hg-7aea7d-small.webp"
+            },
             "depth": null,
             "w": 1210,
             "h": 1600,
@@ -49467,7 +49763,11 @@
             "small": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-patan1-9ccc41-small.jpg",
             "large": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-patan1-9ccc41-large.jpg",
             "master": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-patan1-9ccc41-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-patan1-9ccc41-master.webp",
+              "large": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-patan1-9ccc41-large.webp",
+              "small": "media/photos/golden-temple-hiranya-varna-mahavihar/golden-temple-patan1-9ccc41-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -50705,7 +51005,11 @@
             "small": "media/photos/kirtipur/kirtipur-nepal-23636628701-c6efda-small.jpg",
             "large": "media/photos/kirtipur/kirtipur-nepal-23636628701-c6efda-large.jpg",
             "master": "media/photos/kirtipur/kirtipur-nepal-23636628701-c6efda-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kirtipur/kirtipur-nepal-23636628701-c6efda-master.webp",
+              "large": "media/photos/kirtipur/kirtipur-nepal-23636628701-c6efda-large.webp",
+              "small": "media/photos/kirtipur/kirtipur-nepal-23636628701-c6efda-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1080,
@@ -50726,7 +51030,11 @@
             "small": "media/photos/kirtipur/kirtipur-gate-8cb10a-small.jpg",
             "large": "media/photos/kirtipur/kirtipur-gate-8cb10a-large.jpg",
             "master": "media/photos/kirtipur/kirtipur-gate-8cb10a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kirtipur/kirtipur-gate-8cb10a-master.webp",
+              "large": "media/photos/kirtipur/kirtipur-gate-8cb10a-large.webp",
+              "small": "media/photos/kirtipur/kirtipur-gate-8cb10a-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 960,
@@ -50774,7 +51082,11 @@
             "small": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-small.jpg",
             "large": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-large.jpg",
             "master": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-master.webp",
+              "large": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-large.webp",
+              "small": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -51679,7 +51991,11 @@
             "small": "media/photos/kumbheshwar-temple/kumbeswar-temple-595512-small.jpg",
             "large": "media/photos/kumbheshwar-temple/kumbeswar-temple-595512-large.jpg",
             "master": "media/photos/kumbheshwar-temple/kumbeswar-temple-595512-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kumbheshwar-temple/kumbeswar-temple-595512-master.webp",
+              "large": "media/photos/kumbheshwar-temple/kumbeswar-temple-595512-large.webp",
+              "small": "media/photos/kumbheshwar-temple/kumbeswar-temple-595512-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -51700,7 +52016,11 @@
             "small": "media/photos/kumbheshwar-temple/bangalamukhi-temple-patan-img-5105-pano-97ef36-small.jpg",
             "large": "media/photos/kumbheshwar-temple/bangalamukhi-temple-patan-img-5105-pano-97ef36-large.jpg",
             "master": "media/photos/kumbheshwar-temple/bangalamukhi-temple-patan-img-5105-pano-97ef36-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kumbheshwar-temple/bangalamukhi-temple-patan-img-5105-pano-97ef36-master.webp",
+              "large": "media/photos/kumbheshwar-temple/bangalamukhi-temple-patan-img-5105-pano-97ef36-large.webp",
+              "small": "media/photos/kumbheshwar-temple/bangalamukhi-temple-patan-img-5105-pano-97ef36-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1165,
@@ -52075,7 +52395,11 @@
             "small": "media/photos/mahabouddha-temple/mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e-small.jpg",
             "large": "media/photos/mahabouddha-temple/mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e-large.jpg",
             "master": "media/photos/mahabouddha-temple/mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/mahabouddha-temple/mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e-master.webp",
+              "large": "media/photos/mahabouddha-temple/mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e-large.webp",
+              "small": "media/photos/mahabouddha-temple/mahaboudha-sundhara-patan-lalitpur-rajesh-dhungana-1-0b7e2e-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -52096,7 +52420,11 @@
             "small": "media/photos/mahabouddha-temple/mahabuddha-temple-patan-img-2881-17956875173-55a77f-small.jpg",
             "large": "media/photos/mahabouddha-temple/mahabuddha-temple-patan-img-2881-17956875173-55a77f-large.jpg",
             "master": "media/photos/mahabouddha-temple/mahabuddha-temple-patan-img-2881-17956875173-55a77f-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/mahabouddha-temple/mahabuddha-temple-patan-img-2881-17956875173-55a77f-master.webp",
+              "large": "media/photos/mahabouddha-temple/mahabuddha-temple-patan-img-2881-17956875173-55a77f-large.webp",
+              "small": "media/photos/mahabouddha-temple/mahabuddha-temple-patan-img-2881-17956875173-55a77f-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -52169,7 +52497,11 @@
             "small": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-small.jpg",
             "large": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-large.jpg",
             "master": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-master.webp",
+              "large": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-large.webp",
+              "small": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-small.webp"
+            },
             "depth": null,
             "w": 1067,
             "h": 1600,
@@ -53730,7 +54062,11 @@
             "small": "media/photos/patan-durbar-square/poo078-kathmandu-pathan-4d65d5-small.jpg",
             "large": "media/photos/patan-durbar-square/poo078-kathmandu-pathan-4d65d5-large.jpg",
             "master": "media/photos/patan-durbar-square/poo078-kathmandu-pathan-4d65d5-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/patan-durbar-square/poo078-kathmandu-pathan-4d65d5-master.webp",
+              "large": "media/photos/patan-durbar-square/poo078-kathmandu-pathan-4d65d5-large.webp",
+              "small": "media/photos/patan-durbar-square/poo078-kathmandu-pathan-4d65d5-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 900,
@@ -53751,7 +54087,11 @@
             "small": "media/photos/patan-durbar-square/kurt-boeck-indien-nepal-272a-19753c-small.jpg",
             "large": "media/photos/patan-durbar-square/kurt-boeck-indien-nepal-272a-19753c-large.jpg",
             "master": "media/photos/patan-durbar-square/kurt-boeck-indien-nepal-272a-19753c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/patan-durbar-square/kurt-boeck-indien-nepal-272a-19753c-master.webp",
+              "large": "media/photos/patan-durbar-square/kurt-boeck-indien-nepal-272a-19753c-large.webp",
+              "small": "media/photos/patan-durbar-square/kurt-boeck-indien-nepal-272a-19753c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 733,
@@ -53849,7 +54189,11 @@
             "small": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-small.jpg",
             "large": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-large.jpg",
             "master": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-master.webp",
+              "large": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-large.webp",
+              "small": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -54346,7 +54690,11 @@
             "small": "media/photos/pimbahal-pokhari/pimbahal-patan-9646463154-8c1e06-small.jpg",
             "large": "media/photos/pimbahal-pokhari/pimbahal-patan-9646463154-8c1e06-large.jpg",
             "master": "media/photos/pimbahal-pokhari/pimbahal-patan-9646463154-8c1e06-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pimbahal-pokhari/pimbahal-patan-9646463154-8c1e06-master.webp",
+              "large": "media/photos/pimbahal-pokhari/pimbahal-patan-9646463154-8c1e06-large.webp",
+              "small": "media/photos/pimbahal-pokhari/pimbahal-patan-9646463154-8c1e06-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -55653,7 +56001,11 @@
             "small": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-6-76c9cf-small.jpg",
             "large": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-6-76c9cf-large.jpg",
             "master": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-6-76c9cf-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-6-76c9cf-master.webp",
+              "large": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-6-76c9cf-large.webp",
+              "small": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-6-76c9cf-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -55674,7 +56026,11 @@
             "small": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-5-660c28-small.jpg",
             "large": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-5-660c28-large.jpg",
             "master": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-5-660c28-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-5-660c28-master.webp",
+              "large": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-5-660c28-large.webp",
+              "small": "media/photos/2015-earthquake-and-recovery/patan-durbar-sqaure-5-660c28-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -56624,7 +56980,11 @@
             "small": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-small.jpg",
             "large": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-large.jpg",
             "master": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-master.webp",
+              "large": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-large.webp",
+              "small": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 1600,
@@ -57153,7 +57513,11 @@
             "small": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.jpg",
             "large": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.jpg",
             "master": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.webp",
+              "large": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.webp",
+              "small": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.webp"
+            },
             "depth": null,
             "w": 1102,
             "h": 1600,
@@ -57964,7 +58328,11 @@
             "small": "media/photos/lalitpur-city/kurt-boeck-indien-nepal-271-286cb4-small.jpg",
             "large": "media/photos/lalitpur-city/kurt-boeck-indien-nepal-271-286cb4-large.jpg",
             "master": "media/photos/lalitpur-city/kurt-boeck-indien-nepal-271-286cb4-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/lalitpur-city/kurt-boeck-indien-nepal-271-286cb4-master.webp",
+              "large": "media/photos/lalitpur-city/kurt-boeck-indien-nepal-271-286cb4-large.webp",
+              "small": "media/photos/lalitpur-city/kurt-boeck-indien-nepal-271-286cb4-small.webp"
+            },
             "depth": null,
             "w": 1529,
             "h": 1600,
@@ -58842,7 +59210,11 @@
             "small": "media/photos/malla-period/necklace-inscribed-with-the-name-of-king-pra-623a65-small.jpg",
             "large": "media/photos/malla-period/necklace-inscribed-with-the-name-of-king-pra-623a65-large.jpg",
             "master": "media/photos/malla-period/necklace-inscribed-with-the-name-of-king-pra-623a65-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/malla-period/necklace-inscribed-with-the-name-of-king-pra-623a65-master.webp",
+              "large": "media/photos/malla-period/necklace-inscribed-with-the-name-of-king-pra-623a65-large.webp",
+              "small": "media/photos/malla-period/necklace-inscribed-with-the-name-of-king-pra-623a65-small.webp"
+            },
             "depth": null,
             "w": 843,
             "h": 715,
@@ -58915,7 +59287,11 @@
             "small": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.jpg",
             "large": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.jpg",
             "master": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.webp",
+              "large": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.webp",
+              "small": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.webp"
+            },
             "depth": null,
             "w": 1102,
             "h": 1600,
@@ -59405,7 +59781,11 @@
             "small": "media/photos/nepal-sambat-era/inscription-in-nepal-script-dated-nepal-era-821-51e2bc-small.jpg",
             "large": "media/photos/nepal-sambat-era/inscription-in-nepal-script-dated-nepal-era-821-51e2bc-large.jpg",
             "master": "media/photos/nepal-sambat-era/inscription-in-nepal-script-dated-nepal-era-821-51e2bc-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-sambat-era/inscription-in-nepal-script-dated-nepal-era-821-51e2bc-master.webp",
+              "large": "media/photos/nepal-sambat-era/inscription-in-nepal-script-dated-nepal-era-821-51e2bc-large.webp",
+              "small": "media/photos/nepal-sambat-era/inscription-in-nepal-script-dated-nepal-era-821-51e2bc-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -59426,7 +59806,11 @@
             "small": "media/photos/nepal-sambat-era/dhalasikwa-inscription-of-nepal-era-1021-6a8817-small.jpg",
             "large": "media/photos/nepal-sambat-era/dhalasikwa-inscription-of-nepal-era-1021-6a8817-large.jpg",
             "master": "media/photos/nepal-sambat-era/dhalasikwa-inscription-of-nepal-era-1021-6a8817-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-sambat-era/dhalasikwa-inscription-of-nepal-era-1021-6a8817-master.webp",
+              "large": "media/photos/nepal-sambat-era/dhalasikwa-inscription-of-nepal-era-1021-6a8817-large.webp",
+              "small": "media/photos/nepal-sambat-era/dhalasikwa-inscription-of-nepal-era-1021-6a8817-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -60450,7 +60834,11 @@
             "small": "media/photos/rana-period/jung-bahadur-6f336e-small.jpg",
             "large": "media/photos/rana-period/jung-bahadur-6f336e-large.jpg",
             "master": "media/photos/rana-period/jung-bahadur-6f336e-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rana-period/jung-bahadur-6f336e-master.webp",
+              "large": "media/photos/rana-period/jung-bahadur-6f336e-large.webp",
+              "small": "media/photos/rana-period/jung-bahadur-6f336e-small.webp"
+            },
             "depth": null,
             "w": 993,
             "h": 1600,
@@ -60523,7 +60911,11 @@
             "small": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-small.jpg",
             "large": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-large.jpg",
             "master": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-master.webp",
+              "large": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-large.webp",
+              "small": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 1532,
@@ -61418,7 +61810,11 @@
             "small": "media/photos/siddhi-narasimha-malla/krishna-mandir-patan-sunita-1-ea230e-small.jpg",
             "large": "media/photos/siddhi-narasimha-malla/krishna-mandir-patan-sunita-1-ea230e-large.jpg",
             "master": "media/photos/siddhi-narasimha-malla/krishna-mandir-patan-sunita-1-ea230e-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/siddhi-narasimha-malla/krishna-mandir-patan-sunita-1-ea230e-master.webp",
+              "large": "media/photos/siddhi-narasimha-malla/krishna-mandir-patan-sunita-1-ea230e-large.webp",
+              "small": "media/photos/siddhi-narasimha-malla/krishna-mandir-patan-sunita-1-ea230e-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -61466,7 +61862,11 @@
             "small": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-small.jpg",
             "large": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-large.jpg",
             "master": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-master.webp",
+              "large": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-large.webp",
+              "small": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -61812,7 +62212,11 @@
             "small": "media/photos/srinivasa-malla/treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47-small.jpg",
             "large": "media/photos/srinivasa-malla/treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47-large.jpg",
             "master": "media/photos/srinivasa-malla/treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/srinivasa-malla/treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47-master.webp",
+              "large": "media/photos/srinivasa-malla/treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47-large.webp",
+              "small": "media/photos/srinivasa-malla/treaty-between-pratap-malla-of-kantipur-and-srinivas-dd1d47-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 629,
@@ -62115,7 +62519,11 @@
           "small": "media/photos/bansuri/newari-cultural-dress2-0327c7-small.jpg",
           "large": "media/photos/bansuri/newari-cultural-dress2-0327c7-large.jpg",
           "master": "media/photos/bansuri/newari-cultural-dress2-0327c7-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/bansuri/newari-cultural-dress2-0327c7-master.webp",
+            "large": "media/photos/bansuri/newari-cultural-dress2-0327c7-large.webp",
+            "small": "media/photos/bansuri/newari-cultural-dress2-0327c7-small.webp"
+          },
           "depth": null,
           "w": 1600,
           "h": 900,
@@ -62137,7 +62545,11 @@
             "small": "media/photos/bansuri/newari-cultural-dress3-df345c-small.jpg",
             "large": "media/photos/bansuri/newari-cultural-dress3-df345c-large.jpg",
             "master": "media/photos/bansuri/newari-cultural-dress3-df345c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/bansuri/newari-cultural-dress3-df345c-master.webp",
+              "large": "media/photos/bansuri/newari-cultural-dress3-df345c-large.webp",
+              "small": "media/photos/bansuri/newari-cultural-dress3-df345c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 900,
@@ -63728,7 +64140,11 @@
           "small": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-small.jpg",
           "large": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-large.jpg",
           "master": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-master.webp",
+            "large": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-large.webp",
+            "small": "media/photos/khin/kartik-naach-2018-32639757867-9c306c-small.webp"
+          },
           "depth": null,
           "w": 1600,
           "h": 1067,
@@ -64396,7 +64812,11 @@
           "small": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-small.jpg",
           "large": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-large.jpg",
           "master": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-master.webp",
+            "large": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-large.webp",
+            "small": "media/photos/naykhin/naykhin-musicians-in-kathmandu-3c1048-small.webp"
+          },
           "depth": null,
           "w": 1600,
           "h": 1200,
@@ -64708,7 +65128,11 @@
           "small": "media/photos/ponga/kumah-pyakhan-dance-754404-small.jpg",
           "large": "media/photos/ponga/kumah-pyakhan-dance-754404-large.jpg",
           "master": "media/photos/ponga/kumah-pyakhan-dance-754404-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/ponga/kumah-pyakhan-dance-754404-master.webp",
+            "large": "media/photos/ponga/kumah-pyakhan-dance-754404-large.webp",
+            "small": "media/photos/ponga/kumah-pyakhan-dance-754404-small.webp"
+          },
           "depth": null,
           "w": 750,
           "h": 1070,
@@ -65354,7 +65778,11 @@
             "small": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3-small.jpg",
             "large": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3-large.jpg",
             "master": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3-master.webp",
+              "large": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3-large.webp",
+              "small": "media/photos/harisiddhi/harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-d-fcaed3-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -66551,7 +66979,11 @@
           "small": "media/photos/jyapu-livelihoods-today/majestic-khokana-e09052-small.jpg",
           "large": "media/photos/jyapu-livelihoods-today/majestic-khokana-e09052-large.jpg",
           "master": "media/photos/jyapu-livelihoods-today/majestic-khokana-e09052-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/jyapu-livelihoods-today/majestic-khokana-e09052-master.webp",
+            "large": "media/photos/jyapu-livelihoods-today/majestic-khokana-e09052-large.webp",
+            "small": "media/photos/jyapu-livelihoods-today/majestic-khokana-e09052-small.webp"
+          },
           "depth": null,
           "w": 1600,
           "h": 1008,
@@ -66573,7 +67005,11 @@
             "small": "media/photos/jyapu-livelihoods-today/bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f-small.jpg",
             "large": "media/photos/jyapu-livelihoods-today/bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f-large.jpg",
             "master": "media/photos/jyapu-livelihoods-today/bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/jyapu-livelihoods-today/bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f-master.webp",
+              "large": "media/photos/jyapu-livelihoods-today/bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f-large.webp",
+              "small": "media/photos/jyapu-livelihoods-today/bungamati-58-hauptplatz-dreschen-2014-gje-c6c60f-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -66594,7 +67030,11 @@
             "small": "media/photos/jyapu-livelihoods-today/bungamati-34-getreide-dreschen-2014-gje-d4b536-small.jpg",
             "large": "media/photos/jyapu-livelihoods-today/bungamati-34-getreide-dreschen-2014-gje-d4b536-large.jpg",
             "master": "media/photos/jyapu-livelihoods-today/bungamati-34-getreide-dreschen-2014-gje-d4b536-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/jyapu-livelihoods-today/bungamati-34-getreide-dreschen-2014-gje-d4b536-master.webp",
+              "large": "media/photos/jyapu-livelihoods-today/bungamati-34-getreide-dreschen-2014-gje-d4b536-large.webp",
+              "small": "media/photos/jyapu-livelihoods-today/bungamati-34-getreide-dreschen-2014-gje-d4b536-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -67414,7 +67854,11 @@
           "small": "media/photos/nepal-bhasa-basic-vocabulary/newar-language-stone-inscription-from-makhan-tole-of-bc1115-small.jpg",
           "large": "media/photos/nepal-bhasa-basic-vocabulary/newar-language-stone-inscription-from-makhan-tole-of-bc1115-large.jpg",
           "master": "media/photos/nepal-bhasa-basic-vocabulary/newar-language-stone-inscription-from-makhan-tole-of-bc1115-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/nepal-bhasa-basic-vocabulary/newar-language-stone-inscription-from-makhan-tole-of-bc1115-master.webp",
+            "large": "media/photos/nepal-bhasa-basic-vocabulary/newar-language-stone-inscription-from-makhan-tole-of-bc1115-large.webp",
+            "small": "media/photos/nepal-bhasa-basic-vocabulary/newar-language-stone-inscription-from-makhan-tole-of-bc1115-small.webp"
+          },
           "depth": null,
           "w": 1110,
           "h": 1600,
@@ -67436,7 +67880,11 @@
             "small": "media/photos/nepal-bhasa-basic-vocabulary/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1-small.jpg",
             "large": "media/photos/nepal-bhasa-basic-vocabulary/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1-large.jpg",
             "master": "media/photos/nepal-bhasa-basic-vocabulary/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-bhasa-basic-vocabulary/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1-master.webp",
+              "large": "media/photos/nepal-bhasa-basic-vocabulary/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1-large.webp",
+              "small": "media/photos/nepal-bhasa-basic-vocabulary/bhanakha-hiti-bhanakha-water-spout-bhandarkhal-tank--8921a1-small.webp"
+            },
             "depth": null,
             "w": 1413,
             "h": 1600,
@@ -67457,7 +67905,11 @@
             "small": "media/photos/nepal-bhasa-basic-vocabulary/kamalachhi-inscription-4a0bb4-small.jpg",
             "large": "media/photos/nepal-bhasa-basic-vocabulary/kamalachhi-inscription-4a0bb4-large.jpg",
             "master": "media/photos/nepal-bhasa-basic-vocabulary/kamalachhi-inscription-4a0bb4-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-bhasa-basic-vocabulary/kamalachhi-inscription-4a0bb4-master.webp",
+              "large": "media/photos/nepal-bhasa-basic-vocabulary/kamalachhi-inscription-4a0bb4-large.webp",
+              "small": "media/photos/nepal-bhasa-basic-vocabulary/kamalachhi-inscription-4a0bb4-small.webp"
+            },
             "depth": null,
             "w": 1231,
             "h": 1600,
@@ -68406,7 +68858,11 @@
             "small": "media/photos/nepal-sambat-calendar/asan-inscription-nepal-sambat-1044-c1a748-small.jpg",
             "large": "media/photos/nepal-sambat-calendar/asan-inscription-nepal-sambat-1044-c1a748-large.jpg",
             "master": "media/photos/nepal-sambat-calendar/asan-inscription-nepal-sambat-1044-c1a748-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-sambat-calendar/asan-inscription-nepal-sambat-1044-c1a748-master.webp",
+              "large": "media/photos/nepal-sambat-calendar/asan-inscription-nepal-sambat-1044-c1a748-large.webp",
+              "small": "media/photos/nepal-sambat-calendar/asan-inscription-nepal-sambat-1044-c1a748-small.webp"
+            },
             "depth": null,
             "w": 1200,
             "h": 1600,
@@ -68504,7 +68960,11 @@
             "small": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-small.jpg",
             "large": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-large.jpg",
             "master": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-master.webp",
+              "large": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-large.webp",
+              "small": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 1371,
@@ -69356,7 +69816,11 @@
           "small": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-small.jpg",
           "large": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-large.jpg",
           "master": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-master.webp",
+            "large": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-large.webp",
+            "small": "media/photos/dapha-bhajan/poetry-of-queen-briddhi-lakshmi-from-a-dapha-songboo-96039b-small.webp"
+          },
           "depth": null,
           "w": 960,
           "h": 408,
@@ -73739,7 +74203,11 @@
             "small": "media/photos/janku-ceremony/janku-festival-85af08-small.jpg",
             "large": "media/photos/janku-ceremony/janku-festival-85af08-large.jpg",
             "master": "media/photos/janku-ceremony/janku-festival-85af08-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/janku-ceremony/janku-festival-85af08-master.webp",
+              "large": "media/photos/janku-ceremony/janku-festival-85af08-large.webp",
+              "small": "media/photos/janku-ceremony/janku-festival-85af08-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 1440,
@@ -74197,7 +74665,11 @@
           "small": "media/photos/kayta-puja/ketya-jatra-in-bhaktapur-06-f4a982-small.jpg",
           "large": "media/photos/kayta-puja/ketya-jatra-in-bhaktapur-06-f4a982-large.jpg",
           "master": "media/photos/kayta-puja/ketya-jatra-in-bhaktapur-06-f4a982-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/kayta-puja/ketya-jatra-in-bhaktapur-06-f4a982-master.webp",
+            "large": "media/photos/kayta-puja/ketya-jatra-in-bhaktapur-06-f4a982-large.webp",
+            "small": "media/photos/kayta-puja/ketya-jatra-in-bhaktapur-06-f4a982-small.webp"
+          },
           "depth": null,
           "w": 1600,
           "h": 748,
@@ -74219,7 +74691,11 @@
             "small": "media/photos/kayta-puja/ketya-puja-bhaktapur-3-38f37b-small.jpg",
             "large": "media/photos/kayta-puja/ketya-puja-bhaktapur-3-38f37b-large.jpg",
             "master": "media/photos/kayta-puja/ketya-puja-bhaktapur-3-38f37b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kayta-puja/ketya-puja-bhaktapur-3-38f37b-master.webp",
+              "large": "media/photos/kayta-puja/ketya-puja-bhaktapur-3-38f37b-large.webp",
+              "small": "media/photos/kayta-puja/ketya-puja-bhaktapur-3-38f37b-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 748,
@@ -75429,7 +75905,11 @@
           "small": "media/photos/newar-wedding/newa-bride-1d073a-small.jpg",
           "large": "media/photos/newar-wedding/newa-bride-1d073a-large.jpg",
           "master": "media/photos/newar-wedding/newa-bride-1d073a-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/newar-wedding/newa-bride-1d073a-master.webp",
+            "large": "media/photos/newar-wedding/newa-bride-1d073a-large.webp",
+            "small": "media/photos/newar-wedding/newa-bride-1d073a-small.webp"
+          },
           "depth": null,
           "w": 1067,
           "h": 1600,
@@ -76150,7 +76630,11 @@
           "small": "media/photos/nepal-scripts-revival/anna-gyanmala-08f8c9-small.jpg",
           "large": "media/photos/nepal-scripts-revival/anna-gyanmala-08f8c9-large.jpg",
           "master": "media/photos/nepal-scripts-revival/anna-gyanmala-08f8c9-master.jpg",
-          "webp": null,
+          "webp": {
+            "master": "media/photos/nepal-scripts-revival/anna-gyanmala-08f8c9-master.webp",
+            "large": "media/photos/nepal-scripts-revival/anna-gyanmala-08f8c9-large.webp",
+            "small": "media/photos/nepal-scripts-revival/anna-gyanmala-08f8c9-small.webp"
+          },
           "depth": null,
           "w": 1280,
           "h": 1536,
@@ -76840,7 +77324,11 @@
             "small": "media/photos/ranjana-script/hohhot-dazhao-temple-bell-600c61-small.jpg",
             "large": "media/photos/ranjana-script/hohhot-dazhao-temple-bell-600c61-large.jpg",
             "master": "media/photos/ranjana-script/hohhot-dazhao-temple-bell-600c61-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/ranjana-script/hohhot-dazhao-temple-bell-600c61-master.webp",
+              "large": "media/photos/ranjana-script/hohhot-dazhao-temple-bell-600c61-large.webp",
+              "small": "media/photos/ranjana-script/hohhot-dazhao-temple-bell-600c61-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1060,
@@ -79907,7 +80395,11 @@
             "small": "media/photos/kumbheshwar-shiva/bangalamukhi-temple-patan-img-5099-458d76-small.jpg",
             "large": "media/photos/kumbheshwar-shiva/bangalamukhi-temple-patan-img-5099-458d76-large.jpg",
             "master": "media/photos/kumbheshwar-shiva/bangalamukhi-temple-patan-img-5099-458d76-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kumbheshwar-shiva/bangalamukhi-temple-patan-img-5099-458d76-master.webp",
+              "large": "media/photos/kumbheshwar-shiva/bangalamukhi-temple-patan-img-5099-458d76-large.webp",
+              "small": "media/photos/kumbheshwar-shiva/bangalamukhi-temple-patan-img-5099-458d76-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -80414,7 +80906,11 @@
             "small": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-917e91-small.jpg",
             "large": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-917e91-large.jpg",
             "master": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-917e91-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-917e91-master.webp",
+              "large": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-917e91-large.webp",
+              "small": "media/photos/nasa-dyah/nrityanath-temple-bhaktapur-nepal-01-917e91-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1064,
@@ -83854,7 +84350,11 @@
             "small": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-small.jpg",
             "large": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-large.jpg",
             "master": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-master.webp",
+              "large": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-large.webp",
+              "small": "media/photos/araniko/yuanemperoralbumkhubilaiportrait-9c01a4-small.webp"
+            },
             "depth": null,
             "w": 1283,
             "h": 1600,
@@ -85934,7 +86434,11 @@
             "small": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-small.jpg",
             "large": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-large.jpg",
             "master": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-master.webp",
+              "large": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-large.webp",
+              "small": "media/photos/newar-heritage-preservation/patan-durbar-historical-heritage-lalitpur-patan-kath-32719a-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1080,
@@ -86024,7 +86528,11 @@
             "small": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-small.jpg",
             "large": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-large.jpg",
             "master": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-master.webp",
+              "large": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-large.webp",
+              "small": "media/photos/saptapatal-pond/lagan-thura-southern-stupa-b4f15b-small.webp"
+            },
             "depth": null,
             "w": 1067,
             "h": 1600,
@@ -91129,7 +91637,11 @@
             "small": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-small.jpg",
             "large": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-large.jpg",
             "master": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-master.webp",
+              "large": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-large.webp",
+              "small": "media/photos/pahan-charhe/nyatamaru-ajima-pyakhan-4f9cca-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1143,
@@ -91555,7 +92067,11 @@
             "small": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-small.jpg",
             "large": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-large.jpg",
             "master": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-master.webp",
+              "large": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-large.webp",
+              "small": "media/photos/rato-machhindranath-jatra/the-chariot-of-red-machindranath-3561690028-b42e4b-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 720,
@@ -96105,7 +96621,11 @@
             "small": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-small.jpg",
             "large": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-large.jpg",
             "master": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-master.webp",
+              "large": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-large.webp",
+              "small": "media/photos/kirtipur/kirtipur-from-a-distance-14b19c-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -96571,7 +97091,11 @@
             "small": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-small.jpg",
             "large": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-large.jpg",
             "master": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-master.webp",
+              "large": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-large.webp",
+              "small": "media/photos/mahabouddha-temple/mahabodhi-temple-bodh-gaya-1-51a28e-small.webp"
+            },
             "depth": null,
             "w": 1067,
             "h": 1600,
@@ -96967,7 +97491,11 @@
             "small": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-small.jpg",
             "large": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-large.jpg",
             "master": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-master.webp",
+              "large": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-large.webp",
+              "small": "media/photos/patan-durbar-square/krishna-mandir-debris-973c30-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1200,
@@ -97637,7 +98165,11 @@
             "small": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-small.jpg",
             "large": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-large.jpg",
             "master": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-master.webp",
+              "large": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-large.webp",
+              "small": "media/photos/guthi-bill-2019/guthi-bill-protest-asserting-all-government-land-is--598678-small.webp"
+            },
             "depth": null,
             "w": 1280,
             "h": 1600,
@@ -97978,7 +98510,11 @@
             "small": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.jpg",
             "large": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.jpg",
             "master": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.webp",
+              "large": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.webp",
+              "small": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.webp"
+            },
             "depth": null,
             "w": 1102,
             "h": 1600,
@@ -98240,7 +98776,11 @@
             "small": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.jpg",
             "large": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.jpg",
             "master": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-master.webp",
+              "large": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.webp",
+              "small": "media/photos/malla-period/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.webp"
+            },
             "depth": null,
             "w": 1102,
             "h": 1600,
@@ -98565,7 +99105,11 @@
             "small": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-small.jpg",
             "large": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-large.jpg",
             "master": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-master.webp",
+              "large": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-large.webp",
+              "small": "media/photos/rana-period/jang-bahadur-rana-portrait-by-bhajuman-chitrakar-184-f0d91b-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 1532,
@@ -99172,7 +99716,11 @@
             "small": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-small.jpg",
             "large": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-large.jpg",
             "master": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-master.webp",
+              "large": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-large.webp",
+              "small": "media/photos/siddhi-narasimha-malla/kartik-naach-32231763927-57f638-small.webp"
+            },
             "depth": null,
             "w": 1600,
             "h": 1067,
@@ -99348,7 +99896,11 @@
             "small": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-small.jpg",
             "large": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-large.jpg",
             "master": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-master.jpg",
-            "webp": null,
+            "webp": {
+              "master": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-master.webp",
+              "large": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-large.webp",
+              "small": "media/photos/nepal-sambat-calendar/sankhadhar-statue-002b8d-small.webp"
+            },
             "depth": null,
             "w": 960,
             "h": 1371,

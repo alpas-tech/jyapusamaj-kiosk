@@ -12,6 +12,7 @@ import * as prod from './pipeline/production.mjs';
 import * as i18n from './pipeline/i18n.mjs';
 import * as qr from './pipeline/qr.mjs';
 import * as registry from './pipeline/registry.mjs';
+import * as storage from './pipeline/storage.mjs';
 
 const force = process.argv.includes('--force');
 const STAGES = {
@@ -32,6 +33,7 @@ const STAGES = {
   'audio:beds': prod.beds,
   'video:process': prod.videos,
   'media:qr': qr.qr,
+  'storage:report': storage.storage,
   'content:integrate': publish.integrate,
   'i18n:strings': i18n.strings,
   'i18n:packs': i18n.packs,
@@ -44,7 +46,7 @@ const STAGES = {
 };
 const ORDER = ['research:discover', 'research:ingest', 'research:validate', 'knowledge:build', 'knowledge:relationships',
   'content:generate', 'stories:generate', 'quizzes:generate', 'content:localize', 'assets:generate',
-  'voice:jobs', 'photos:register', 'audio:master', 'subtitles:align', 'audio:beds', 'video:process', 'media:qr', 'content:integrate', 'i18n:strings', 'i18n:packs', 'i18n:report', 'media:registry', 'content:index', 'content:audit', 'production:verify', 'coverage:report'];
+  'voice:jobs', 'photos:register', 'audio:master', 'subtitles:align', 'audio:beds', 'video:process', 'media:qr', 'content:integrate', 'i18n:strings', 'i18n:packs', 'i18n:report', 'media:registry', 'storage:report', 'content:index', 'content:audit', 'production:verify', 'coverage:report'];
 
 const name = process.argv[2];
 try {

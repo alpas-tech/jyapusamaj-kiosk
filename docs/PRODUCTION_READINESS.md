@@ -20,8 +20,8 @@
 | Nepal Bhasa interface | 22 of 220 strings; the rest show Nepali, labelled |
 | Nepal Bhasa titles | 50 of 190 topics; an opening paragraph on 42 |
 | Nepali narration | 563 of 563 clips: synthetic Nepali voice of AI-drafted text, labelled, not reviewed |
-| Story films | English 86 of 86, Nepali being re-rendered; Nepal Bhasa none (needs human narration) |
-| Authentic photographs | 160 of 190 topics have a main photo (165 have at least one); 165 of 373 story scenes. The rest show a labelled drawing. Gaps and the searches tried are in `research/staging/photo-gaps-*.json` |
+| Story films | The story player plays every story in every offered language from the shared photographs. Rendered films: English 86, Nepali 86; Nepal Bhasa none (needs human narration) |
+| Authentic photographs | 165 of 190 topics have a real cover photo; 165 of 373 story scenes. The rest show a labelled drawing. Gaps and the searches tried are in `research/staging/photo-gaps-*.json` |
 | Authentic video | 2 Newar music clips from Lalitpur and 1 Kartik Naach performance (CC BY 2.0). No other festival, dance, cooking or craft video with a usable licence was found |
 | Recordings of single instruments | None verified. The app says so and stays silent |
 | Field recordings | 1: metal workers in Boudha (public domain), on the repoussé page only. Story backgrounds are synthetic and labelled: no licensed Patan festival recording exists online |

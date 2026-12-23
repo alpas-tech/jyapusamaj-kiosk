@@ -11,7 +11,7 @@ export function verify() {
     const result = { ok: false, tested: [], routesVisited: 0, storiesPlayed: 0, consoleErrors: [], failures: [], missingFiles: [] };
     if (!process.env.VERIFY_ONLY) try {
       execSync('npx tsc -p tsconfig.json', { cwd: ROOT, stdio: 'pipe' });
-      execSync('npx vite build --logLevel error', { cwd: ROOT, stdio: 'pipe' });
+      execSync('npx vite build --logLevel error', { cwd: ROOT, stdio: 'pipe', env: { ...process.env, LINK_MEDIA: '1' } }); // links media instead of copying 5+ GB
       execSync('node scripts/pipeline/sw.mjs', { cwd: ROOT, stdio: 'inherit' });
     } catch (e) {
       result.error = `build failed: ${(e.stdout || e.stderr || e.message).toString().slice(0, 1500)}`;

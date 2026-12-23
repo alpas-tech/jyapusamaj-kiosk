@@ -1,7 +1,7 @@
 // Story player. One timeline per language: the lengths of the recorded scene narrations. Subtitles, lip sync,
 // picture changes and the seek bar all read the narration clock, so there are no estimated timings anywhere.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { fallback, useData, useT, useText, url, useLang, htmlLang } from '../data';
+import { useData, useT, useText, url, useLang, htmlLang } from '../data';
 import { go } from '../router';
 import { Btn, Icon, LangNote, LivingPhoto, Credit, Tx, mmss } from '../ui/kit';
 import { Seek, SPEEDS, VideoStage } from '../ui/Viewer';
@@ -44,7 +44,8 @@ function Player({ s }: { s: Story }) {
   useEffect(() => { const k = (ev: KeyboardEvent) => { wake(); if (ev.key === 'ArrowRight') next(); if (ev.key === 'ArrowLeft') prev(); if (ev.key === ' ') toggle(); if (ev.key === 'Escape') close(); }; addEventListener('keydown', k); return () => removeEventListener('keydown', k); });
   useEffect(() => { const f = () => setFull(!!document.fullscreenElement); document.addEventListener('fullscreenchange', f); return () => document.removeEventListener('fullscreenchange', f); }, []);
   const fail = () => { if (retry.current < 2) { retry.current++; pending.current = now; setTimeout(() => audio.current?.load(), 600); } else setBad(true); };
-  const fl = fallback(lang).find(l => s.films?.[l]);
+  // Only offer the rendered film when it is in the visitor's language; otherwise this player already is the film in their language.
+  const fl = s.films?.[lang] ? lang : undefined;
   if (film && fl) return <VideoStage films={{ title: tx.story(s).text, file: s.films[fl]!.file, subtitles: s.films[fl]!.subtitles, lang: fl }} onClose={() => setFilm(false)} />;
   const vis = sceneVisual(s, e, n); const heading = tx.heading(scene), title = tx.story(s); const tl = v?.lang ?? heading.lang; const text = tx.narrationIn(scene, tl);
   const inScene = pending.current ?? now;

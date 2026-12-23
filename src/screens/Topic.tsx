@@ -45,7 +45,7 @@ export function TopicScreen({ id, tab }: { id: string; tab?: string }) {
   const long = ti.text.length > (/[\u3000-\u9fff\uac00-\ud7af]/.test(ti.text) ? 16 : 30);
   const open = (x: string) => { history.replaceState(null, '', `#/topic/${e.id}/${x}`); dispatchEvent(new HashChangeEvent('hashchange')); };
   return <article className={`topic ${cur.wide ? 'topic-wide' : ''}`}>
-    {hero && <div className="tp-glow" aria-hidden="true" key={`g${hero.id}`}><img src={url(hero.small)} alt="" /></div>}
+    {hero && <div className="tp-glow" aria-hidden="true" key={`g${hero.id}`}><img src={url(hero.webp?.small ?? hero.small)} alt="" /></div>}
     <div className={`tp-photo ${hero ? '' : 'tp-drawn'}`}>
       <div className="tp-pic" key={hero?.id ?? 'none'}>{hero ? <LivingPhoto p={hero} playing={view === null && vid === null} /> : <><img className="tp-drawn-bg" src={url(e.illustration)} alt="" draggable={false} /><Cover e={e} eager /></>}</div>
       <div className="tp-shade" />

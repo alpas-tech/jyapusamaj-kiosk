@@ -8,6 +8,8 @@
 //        --out DIR              parent folder, for example a USB drive (default: build/content-package)
 //        --min-app N            lowest Android versionCode that may install it (default: 1)
 //        --since DIR|FILE       leave out files that this earlier package (or its manifest.json) already has
+//        --no-films             leave out the rendered story films (build the data with KIOSK_FILMS=none first)
+//        --webp-only            leave out JPEG photo derivatives that have a WebP twin (the kiosk WebView shows the WebP)
 //        --key FILE             private key (default: android/keys/content-signing.private.pem)
 //   node scripts/content-package.mjs verify DIR [--partial]     check signature and every hash
 //
@@ -27,7 +29,7 @@ const VERSION_RE = /^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$/;
 
 const [cmd, ...rest] = process.argv.slice(2);
 const opt = {}, args = [];
-const FLAGS = new Set(['partial', 'force']);
+const FLAGS = new Set(['partial', 'force', 'no-films', 'webp-only']);
 for (let i = 0; i < rest.length; i++) {
   if (!rest[i].startsWith('--')) { args.push(rest[i]); continue; }
   const k = rest[i].slice(2);
@@ -99,7 +101,8 @@ function walk(dir, base = '') {
   for (const e of fs.readdirSync(path.join(dir, base), { withFileTypes: true })) {
     if (e.name.startsWith('.')) continue;
     const rel = base ? `${base}/${e.name}` : e.name;
-    if (e.isDirectory()) out.push(...walk(dir, rel));
+    const isDir = e.isDirectory() || (e.isSymbolicLink() && fs.statSync(path.join(dir, rel)).isDirectory()); // the test build links media/
+    if (isDir) out.push(...walk(dir, rel));
     else if (e.isFile() && rel !== 'sw.js') out.push(rel); // the service worker is for the browser version only
   }
   return out;
@@ -131,11 +134,19 @@ async function build() {
     for (const e of JSON.parse(fs.readFileSync(f, 'utf8')).files) skip.add(e.sha256);
   }
 
+  // Device profiles: what is left out must also be absent from the data, or the kiosk would offer missing files.
+  const noFilms = !!opt['no-films'], webpOnly = !!opt['webp-only'];
+  if (noFilms && fs.readFileSync(path.join(dist, 'data/knowledge.json'), 'utf8').includes('"media/films/'))
+    die('--no-films: the data still lists the films. Rebuild with `KIOSK_FILMS=none node scripts/run.mjs content:integrate && npm run build`.');
+  const leaveOut = rel => (noFilms && rel.startsWith('media/films/')) ||
+    (webpOnly && /^media\/photos\/.+-(small|large|master)\.jpg$/.test(rel) && fs.existsSync(path.join(dist, rel.replace(/\.jpg$/, '.webp'))));
+
   fs.mkdirSync(out, { recursive: true });
-  const files = [], stored = new Set();
+  const files = [], stored = new Set(); let profileOut = 0;
   let total = 0, bytes = 0, linked = 0, copied = 0, omitted = 0;
   for (const rel of walk(dist).sort()) {
     if (!safePath(rel)) die(`Unsupported file name: ${rel}`);
+    if (leaveOut(rel)) { profileOut++; continue; }
     const src = path.join(dist, rel);
     const sha = await hashFile(src);
     const size = fs.statSync(src).size;
@@ -158,14 +169,14 @@ async function build() {
   }
   const manifest = Buffer.from(JSON.stringify({
     format: 1, product: PRODUCT, version, created: new Date().toISOString(), minAppVersion: minApp,
-    totalBytes: total, fileCount: files.length, partial: skip.size > 0, coverage: { ...coverage(dist), library: library(files) }, files,
+    totalBytes: total, fileCount: files.length, partial: skip.size > 0, profile: { films: !noFilms, jpegPhotos: !webpOnly }, coverage: { ...coverage(dist), library: library(files) }, files,
   }));
   fs.writeFileSync(path.join(out, 'manifest.json'), manifest);
   fs.writeFileSync(path.join(out, 'manifest.sig'), crypto.sign('sha256', manifest, key).toString('base64') + '\n'); // last: marks it complete
   if (!publicKeys().some(p => crypto.verify('sha256', manifest, p, crypto.sign('sha256', manifest, key))))
     console.warn('WARNING: this key does not match the public key compiled into the app; kiosks will refuse the package.');
   console.log(`${out}\n  version ${version}: ${files.length} files (${mb(total)}), ${stored.size} distinct, package size ${mb(bytes)}`);
-  console.log(`  ${linked} hard-linked, ${copied} copied, ${omitted} left out because of --since`);
+  console.log(`  ${linked} hard-linked, ${copied} copied, ${omitted} left out because of --since, ${profileOut} left out by the profile`);
 }
 
 function publicKeys() {

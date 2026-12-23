@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { fallback, useData, useT, useText, url, langName } from '../data';
 import { Btn, Chips, Cover, Icon, LangNote, Listen, Picture, Rail, ScreenHead, Tx, mmss, usePages } from '../ui/kit';
 import { PhotoViewer, RecordingCard, VideoStage } from '../ui/Viewer';
@@ -19,10 +19,12 @@ export function WatchScreen({ id }: { id?: string }) {
   const { k, storyById, byId } = useData(); const t = useT(); const tx = useText();
   const vids = useMemo(() => [...new Map(k.entities.flatMap(e => e.videos).map(v => [v.id, v])).values()], [k]); const films = k.stories.filter(s => s.films.new || s.films.ne || s.films.en); const { page, nav } = usePages(films, 8, '', 8);
   const v = vids.find(x => x.id === id); const s = id ? storyById.get(id) : undefined; const fl = s && fallback(tx.lang).find(l => s.films[l]);
+  // A rendered film exists only for some languages; elsewhere the story player is the film, in the visitor's own narration and subtitles.
+  useEffect(() => { if (s && !s.films[tx.lang]) location.replace(`#/story/${s.id}`); }, [s, tx.lang]);
   const close = () => go('watch');
   return <div className="watch"><ScreenHead title={t('watch')} />
     <section className="watch-real" data-stagger><header><h2>{t('authenticFootage')} <small>{vids.length}</small></h2></header>{vids.map(x => <a key={x.id} className="screenpic" href={href(`watch/${x.id}`)}><img src={url(x.poster)} alt="" /><span><Icon name="play" /><b>{tx.more(x.title).text}</b><small>{tx.more(x.place).text} · {mmss(x.duration)} · {x.creator}</small></span></a>)}<p className="muted">{t('watchNote')}</p></section>
-    <section className="watch-films"><header><h2>{t('storyFilms')} <small>{films.length}</small></h2>{nav}</header><div className="film-grid" data-stagger key={page[0]?.id}>{page.map(f => <a key={f.id} className="film" href={href(`watch/${f.id}`)}><Cover e={byId.get(f.entityId)!} sizes="460px" label={false} /><span><Icon name="play" /><Tx txt={tx.story(f)} as="b" /></span></a>)}</div></section>
+    <section className="watch-films"><header><h2>{t('storyFilms')} <small>{films.length}</small></h2>{nav}</header><div className="film-grid" data-stagger key={page[0]?.id}>{page.map(f => <a key={f.id} className="film" href={href(f.films[tx.lang] ? `watch/${f.id}` : `story/${f.id}`)}><Cover e={byId.get(f.entityId)!} sizes="460px" label={false} /><span><Icon name="play" /><Tx txt={tx.story(f)} as="b" /></span></a>)}</div></section>
     {v && <VideoStage v={v} onClose={close} />}{s && fl && <VideoStage films={{ title: tx.story(s).text, file: s.films[fl]!.file, subtitles: s.films[fl]!.subtitles, lang: fl }} onClose={close} />}</div>;
 }
 /** Two justified rows of photographs, browsed sideways like a wall in a gallery. */

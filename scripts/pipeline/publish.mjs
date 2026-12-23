@@ -41,7 +41,8 @@ export function integrate() {
 
     const stories = B('stories.json').filter(s => pubIds.has(s.entityId)).map(s => ({
       id: s.id, entityId: s.entityId, title: s.title, category: s.category, palette: s.palette,
-      films: Object.fromEntries(['new', 'ne', 'en'].map(l => { const f = path.join(P.media, 'films', l, `${s.id}.json`); if (!fs.existsSync(f)) return [l, null];
+      // KIOSK_FILMS=none builds data for a device image without the rendered films (the story player is the film in every language)
+      films: Object.fromEntries((process.env.KIOSK_FILMS === 'none' ? [] : ['new', 'ne', 'en']).map(l => { const f = path.join(P.media, 'films', l, `${s.id}.json`); if (!fs.existsSync(f)) return [l, null];
         const m = readJSON(f); return [l, fs.existsSync(path.join(P.public, m.file)) ? { file: m.file, duration: m.duration, width: m.width, subtitles: fs.existsSync(path.join(P.public, m.file.replace(/\.mp4$/, '.vtt'))) ? m.file.replace(/\.mp4$/, '.vtt') : null } : null]; }).filter(([, v]) => v)),
       bed: (() => { const cat = all.find(x => x.id === s.entityId)?.category; const mood = BED_BY_CATEGORY[cat] ?? 'warm';
         return fs.existsSync(path.join(P.media, 'beds', `${mood}.ogg`)) ? { file: `media/beds/${mood}.ogg`, mood, kind: 'original-synthetic-ambient' } : null; })(),
