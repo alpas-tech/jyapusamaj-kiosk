@@ -3,9 +3,10 @@ import { useData, useT, useText } from '../data';
 import { Btn, Credit, Listen, LivingPhoto, Paged, Picture, ScreenHead, Tx, LangNote, usePages, TopicTile } from '../ui/kit';
 import { Mark, Wordmark } from '../ui/Logo';
 import type { Photo } from '../types';
+import featured from '../../content/experience/featured.json';
 /** About Jyapu Samaj, from the researched topic. The Samaj's official emblem is not used: no authorised file has been supplied. */
 export function AboutScreen() {
-  const { byId } = useData(); const t = useT(); const tx = useText(); const e = byId.get('jyapu-samaj-lalitpur')!; const rel = ['jyapu-community', 'jyapu-museum-lalitpur', 'jyapu-day', 'jyapu-identity-movement'].map(x => byId.get(x)).filter(Boolean);
+  const { byId } = useData(); const t = useT(); const tx = useText(); const e = byId.get(featured.about.organisation)!; const rel = featured.about.related.map(x => byId.get(x)).filter(Boolean);
   return <div className="aboutp"><section className="about-t"><span className="eyebrow">{t('aboutSamaj')}</span><Tx txt={tx.title(e)} as="h1" /><Paged id="about"><Tx txt={tx.summary(e)} as="p" className="lead" /><Tx txt={tx.or(e.description, tx.long(e)?.description)} as="p" />{e.history && <><h3>{t('history')}</h3><p lang="en">{e.history}</p></>}{e.socialSignificance && <><h3>{t('significance')}</h3><p lang="en">{e.socialSignificance}</p></>}</Paged><LangNote txt={tx.summary(e)} /><Listen v={tx.voice(e.voice)} /><div className="row"><Btn icon="next" kind="primary" to={`topic/${e.id}`}>{t('enter')}</Btn><Btn icon="source" to="credits">{t('credits')}</Btn></div></section>
     <aside>{e.photos.hero && <div className="about-photo"><LivingPhoto p={e.photos.hero} playing /><div className="about-shade" /><div className="about-brand"><Mark /><Wordmark /></div><Credit p={e.photos.hero} animated /></div>}<div className="about-rel" data-stagger>{rel.map(r => <TopicTile key={r!.id} e={r!} />)}</div></aside></div>;
 }

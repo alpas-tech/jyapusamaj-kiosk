@@ -1,0 +1,7 @@
+{
+  "_note": "Featured topics chosen by the curators. Screens read these ids; a missing or unpublished id is skipped, never shown as an error. Change them here, not in the screen code.",
+  "journeys": { "explore": "patan-durbar-square", "stories": "newar-people", "timePlace": "bisket-jatra", "play": "newar-mask-making" },
+  "about": { "organisation": "jyapu-samaj-lalitpur", "related": ["jyapu-community", "jyapu-museum-lalitpur", "jyapu-day", "jyapu-identity-movement"] },
+  "puzzlePictures": ["newar-mask-making", "tiki-jhya-window", "yomari", "nepal-bhasa"],
+  "musicTradition": "newar-music-tradition"
+}

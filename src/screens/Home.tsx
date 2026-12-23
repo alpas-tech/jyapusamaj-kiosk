@@ -5,13 +5,14 @@ import { Btn, Icon, Tx, LangNote, LivingPhoto, Credit, Picture, useScene } from 
 import { href } from '../router';
 import scenes from '../../content/experience/scenes.json';
 import type { Entity, Photo } from '../types';
+import featured from '../../content/experience/featured.json';
 
 /** The four journeys of the museum. `p` is the topic whose photograph hangs on the card; `rooms` name what is inside. */
 export const JOURNEYS: { to: string; k: string; icon: string; p: string; rooms: string[] }[] = [
-  { to: 'explore', k: 'explore', icon: 'grid', p: 'patan-durbar-square', rooms: ['architectureDoor', 'musicDoor', 'foodDoor', 'clothingDoor'] },
-  { to: 'stories', k: 'stories', icon: 'story', p: 'newar-people', rooms: ['storyFilms', 'watch', 'listenDoor', 'photos'] },
-  { to: 'timeline', k: 'timePlace', icon: 'calendar', p: 'bisket-jatra', rooms: ['timeline', 'calendar', 'map'] },
-  { to: 'play', k: 'play_', icon: 'puzzle', p: 'newar-mask-making', rooms: ['quiz', 'language', 'scriptDoor'] },
+  { to: 'explore', k: 'explore', icon: 'grid', p: featured.journeys.explore, rooms: ['architectureDoor', 'musicDoor', 'foodDoor', 'clothingDoor'] },
+  { to: 'stories', k: 'stories', icon: 'story', p: featured.journeys.stories, rooms: ['storyFilms', 'watch', 'listenDoor', 'photos'] },
+  { to: 'timeline', k: 'timePlace', icon: 'calendar', p: featured.journeys.timePlace, rooms: ['timeline', 'calendar', 'map'] },
+  { to: 'play', k: 'play_', icon: 'puzzle', p: featured.journeys.play, rooms: ['quiz', 'language', 'scriptDoor'] },
 ];
 /** Earlier screens link to doors by key; they now open the journey that holds them. */
 export const DOORS = JOURNEYS.map(j => ({ ...j, size: 'm' as const }));

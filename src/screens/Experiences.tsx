@@ -5,6 +5,7 @@ import { Btn, Cover, Credit, Icon, LangNote, Listen, LivingPhoto, Picture, Rail,
 import { Anatomy, Steps } from '../ui/Anatomy';
 import { RecordingCard, VideoStage } from '../ui/Viewer';
 import type { Entity, VideoClip } from '../types';
+import featured from '../../content/experience/featured.json';
 const swap = (p: string) => { history.replaceState(null, '', '#/' + p); dispatchEvent(new HashChangeEvent('hashchange')); };
 const Title = ({ e }: { e: Entity }) => { const tx = useText(); const ti = tx.title(e); return <><Tx txt={ti} as="h1" />{ti.lang !== 'en' && ti.text !== e.title.en && <span className="alt" lang="en">{e.title.en}</span>}</>; };
 
@@ -20,7 +21,7 @@ export function ArchitectureScreen({ id }: { id?: string }) {
 /** Music: the instrument in a photograph card. Only documented recordings are played; nothing is imitated. */
 export function MusicScreen({ id }: { id?: string }) {
   const { k } = useData(); const t = useT(); const tx = useText(); const list = [...k.entities.filter(e => e.category === 'instruments'), ...k.entities.filter(e => e.category === 'music')]; const e = list.find(x => x.id === id) ?? list.find(x => x.id === 'dhime') ?? list[0]; const [vid, setVid] = useState<VideoClip | null>(null);
-  const tradition = k.entities.find(x => x.id === 'newar-music-tradition'); const vids = e.videos; const rec = e.recordings; const allVids = tradition?.videos ?? []; const photo = e.photos.hero; const none = !rec.length && !vids.length;
+  const tradition = k.entities.find(x => x.id === featured.musicTradition); const vids = e.videos; const rec = e.recordings; const allVids = tradition?.videos ?? []; const photo = e.photos.hero; const none = !rec.length && !vids.length;
   return <div className="music"><section className="music-main" key={e.id}>
     <div className={`music-obj ${photo ? '' : 'drawn'}`}>{photo ? <><Picture p={photo} eager /><span className="music-credit"><Credit p={photo} /></span></> : <><img src={url(e.illustration)} alt={e.visual.caption} /><small className="credit music-credit">{t('reconstruction')}</small></>}</div>
     <div className="music-text"><Title e={e} /><Tx txt={tx.summary(e)} as="p" className="clip" /><LangNote txt={tx.summary(e)} /><Listen v={tx.voice(e.voice)} />

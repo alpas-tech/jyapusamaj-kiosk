@@ -6,12 +6,13 @@ import { href } from '../router';
 import { url } from '../data';
 import type { Entity } from '../types';
 import detailed from '../../content/experience/puzzle.json';
+import featured from '../../content/experience/featured.json';
 const shuffle = <T,>(a: T[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 const GAMES = [['memory', 'photos'], ['puzzle', 'puzzle'], ['order', 'steps'], ['match', 'sound']] as const;
 
 /** The games room: four photograph cards and the quiz, one tap from each game. */
 export function PlayScreen({ game }: { game?: string }) {
-  const t = useT(); const { byId } = useData(); const pics = ['newar-mask-making', 'tiki-jhya-window', 'yomari', 'nepal-bhasa'];
+  const t = useT(); const { byId } = useData(); const pics = featured.puzzlePictures;
   if (game === 'memory') return <Memory />; if (game === 'puzzle') return <Puzzle />; if (game === 'order') return <Order />; if (game === 'match') return <Match />;
   return <div className="play"><ScreenHead title={t('play_')} />
     <div className="play-grid" data-stagger>
