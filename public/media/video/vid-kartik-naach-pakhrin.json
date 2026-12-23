@@ -1,0 +1,15 @@
+{
+  "sha256": "f6907896156b84f493c6ab249a321627129aea7aff3c0f1d6f262f18909edf43",
+  "duration": 81.5,
+  "width": 1920,
+  "height": 1080,
+  "gainDb": -5.48,
+  "inputLUFS": -12.52,
+  "outputLUFS": -18.08,
+  "outputTP": -3.85,
+  "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+  "modifications": [
+    "transcoded to H.264/AAC",
+    "audio static gain -5.48 dB + −1.5 dBTP limiter"
+  ]
+}
