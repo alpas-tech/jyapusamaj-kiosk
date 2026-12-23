@@ -145,6 +145,29 @@
       }
     },
     {
+      "code": "ar",
+      "file": "data/packs/ar.json",
+      "format": 1,
+      "version": "f4157b948f3e",
+      "bytes": 1390049,
+      "sha256": "66af416731e4415adaaf413a553731df2e978633d8b3f63c04e29bad52f3b10d",
+      "offered": false,
+      "review": "draft",
+      "fonts": [
+        {
+          "family": "Pack Text",
+          "file": "fonts/packs/ar.woff2",
+          "role": "text"
+        }
+      ],
+      "contentVersion": 192,
+      "coverage": {
+        "strings": 1,
+        "narration": 0,
+        "subtitles": 0
+      }
+    },
+    {
       "code": "es",
       "file": "data/packs/es.json",
       "format": 1,
