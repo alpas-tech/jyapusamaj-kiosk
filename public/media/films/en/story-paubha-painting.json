@@ -1,13 +1,16 @@
 {
  "id": "story-paubha-painting",
  "lang": "en",
- "hash": "1887255f2783",
+ "hash": "e1e3874a3b43",
  "file": "media/films/en/story-paubha-painting.mp4",
  "duration": 33.25,
  "width": 1920,
  "height": 1080,
  "subtitleCues": 17,
  "scenes": 4,
- "photographs": 4,
+ "photographs": 0,
+ "artworks": 4,
+ "museumObjects": 0,
+ "reconstructions": 0,
  "bed": "media/beds/workshop.ogg"
 }
