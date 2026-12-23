@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]; PUB = ROOT / "public"
 args = [a for a in sys.argv[1:] if not a.startswith("--")]; DRAFT = "--draft" in sys.argv
 LANG, ONLY = args[0], set(args[1:])
-RENDER_VERSION = 6  # bump when the renderer's output changes
+RENDER_VERSION = 7  # bump when the renderer's output changes
 W, H = (960, 540) if DRAFT else (1920, 1080); FPS = 30; XF = 1.0; TAIL = 1.2
 OUT = PUB / "media/films" / LANG; OUT.mkdir(parents=True, exist_ok=True)
 K = json.loads((PUB / "data/knowledge.json").read_text())
@@ -35,13 +35,23 @@ def cover(img, w, h, zoom):
     y, x = (r.shape[0] - h) // 2, (r.shape[1] - w) // 2
     return r[y:y + h, x:x + w]
 
+def frame_fit(img, w, h):
+    """The whole picture, never cropped: upright, square and drawn pictures sit over a soft, darkened fill of themselves."""
+    ih, iw = img.shape[:2]
+    if iw / ih >= 1.25: return cover(img, w, h, 1.0)
+    bg = cv2.GaussianBlur(cover(img, w // 4, h // 4, 1.0), (0, 0), 9); bg = cv2.resize(bg, (w, h), interpolation=cv2.INTER_LINEAR) * 0.42
+    s = min(w / iw, h * 0.94 / ih); fw, fh = int(iw * s), int(ih * s)
+    fg = cv2.resize(img, (fw, fh), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
+    out = bg.astype(np.uint8); y, x = (h - fh) // 2, (w - fw) // 2; out[y:y + fh, x:x + fw] = fg
+    return out
+
 class Shot:
     """One scene's moving picture: a slow push-in and drift of the whole, unaltered picture."""
     def __init__(self, photo, image, seed, dur):
         self.dur, self.seed = dur, seed
         if photo:
             src = cv2.imread(str(PUB / photo["master"]), cv2.IMREAD_COLOR)
-            self.img = cover(src, int(W * 1.12), int(H * 1.12), 1.0).astype(np.float32)
+            self.img = frame_fit(src, int(W * 1.12), int(H * 1.12)).astype(np.float32)
             d = None  # depth-map parallax removed (it warped faces and edges); the whole picture zooms and pans as one
             self.depth = (cover(d, int(W * 1.12), int(H * 1.12), 1.0).astype(np.float32) / 255 - 0.5) if d is not None else None
             self.kind = photo.get('kind') or 'photograph'
@@ -53,7 +63,7 @@ class Shot:
             png = Path(tempfile.gettempdir()) / f"recon-{hashlib.sha1(image.encode()).hexdigest()[:10]}.png"
             # Chrome renders the SVG exactly as the kiosk does (ImageMagick's MSVG renderer fails on some text runs)
             if not png.exists(): subprocess.run(["node", str(ROOT / "scripts/media/rasterize.mjs"), str(png), str(PUB / image.lstrip("/"))], check=True)
-            src = cv2.imread(str(png)); self.img = cover(src, int(W * 1.12), int(H * 1.12), 1.0).astype(np.float32); self.depth = None
+            src = cv2.imread(str(png)); self.img = frame_fit(src, int(W * 1.12), int(H * 1.12)).astype(np.float32); self.depth = None
             self.label = LABELS[LANG]['recon']; self.kind = 'reconstruction'
         h, w = self.img.shape[:2]
         self.gx, self.gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
@@ -111,7 +121,9 @@ for s in K["stories"]:
     shots = []
     for i, sc in enumerate(s["scenes"]):
         ph = sc.get("photo") or (pool[i % len(pool)] if pool else None)
-        shots.append(Shot(ph, sc["image"], i, durs[i]))
+        # never the same photograph twice in a row: the scene's own labelled drawing tells that part instead (as in the app)
+        if ph and not sc.get("photo") and shots and getattr(shots[-1], "pid", None) == ph.get("id") and sc.get("image"): ph = None
+        shots.append(Shot(ph, sc["image"], i, durs[i])); shots[-1].pid = ph.get("id") if ph else None
     tmp = Path(tempfile.mkdtemp(prefix="film-"))
     # --- picture
     enc = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",

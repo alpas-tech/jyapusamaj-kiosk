@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T07:52:35.802Z",
+  "generated": "2026-12-23T08:16:21.544Z",
   "contentVersion": 192,
   "notice": "All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; some photographs drift slowly: the whole picture is zoomed and panned, nothing in it is changed, and it is not film footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.",
   "categories": [
@@ -57484,31 +57484,6 @@
             "kind": "photograph"
           },
           {
-            "id": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
-            "small": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-small.jpg",
-            "large": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-large.jpg",
-            "master": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-master.jpg",
-            "webp": {
-              "master": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-master.webp",
-              "large": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-large.webp",
-              "small": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-small.webp"
-            },
-            "depth": null,
-            "w": 1600,
-            "h": 1067,
-            "caption": "Krishna Mandir, the stone temple built by King Siddhi Narasimha Malla, on Patan Durbar Square",
-            "captionNe": "राजा सिद्धि नरसिंह मल्लले बनाएको ढुङ्गाको मन्दिर कृष्ण मन्दिर, पाटन दरबार क्षेत्र",
-            "location": "Patan Durbar Square, Lalitpur",
-            "creator": "Abhishake Appy",
-            "licence": "CC BY-SA 4.0",
-            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_Mandir_@Patan_Durbar_Square.JPG",
-            "qr": "media/qr/2d030fcca915.svg",
-            "credit": "Abhishake Appy · CC BY-SA 4.0 · Wikimedia Commons",
-            "source": "Wikimedia Commons",
-            "kind": "photograph"
-          },
-          {
             "id": "photo-history-of-lalitpur-maharajadhiraja-prithivi-narayan-shah-cropped-a55418-scene-5",
             "small": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-small.jpg",
             "large": "media/photos/history-of-lalitpur/maharajadhiraja-prithivi-narayan-shah-cropped-a55418-large.jpg",
@@ -57532,6 +57507,31 @@
             "credit": "Unknown authorUnknown author · Public domain · Wikimedia Commons",
             "source": "Wikimedia Commons",
             "kind": "artwork"
+          },
+          {
+            "id": "photo-history-of-lalitpur-krishna-temple-at-patan-nepal-scene-3",
+            "small": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-small.jpg",
+            "large": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-large.jpg",
+            "master": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-master.jpg",
+            "webp": {
+              "master": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-master.webp",
+              "large": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-large.webp",
+              "small": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-small.webp"
+            },
+            "depth": null,
+            "w": 1024,
+            "h": 1365,
+            "caption": "Krishna Mandir on Patan Durbar Square, the stone temple built by King Siddhi Narasimha Malla",
+            "captionNe": null,
+            "location": "Patan Durbar Square, Lalitpur",
+            "creator": "Cheryl Marland",
+            "licence": "CC BY 2.0",
+            "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_temple_at_Patan_,_Nepal.jpg",
+            "qr": "media/qr/f6c735d153fb.svg",
+            "credit": "Cheryl Marland · CC BY 2.0 · Wikimedia Commons",
+            "source": "Wikimedia Commons",
+            "kind": "photograph"
           }
         ]
       },
@@ -98420,27 +98420,27 @@
           "narration": "In 1619 Siddhi Narasimha Malla declared Patan independent. He built the stone Krishna Mandir and wrote plays in Nepal Bhasa, before giving up his throne for a religious life.",
           "image": "/media/illustrations/scenes/story-history-of-lalitpur-3.svg",
           "photo": {
-            "id": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
-            "small": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-small.jpg",
-            "large": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-large.jpg",
-            "master": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-master.jpg",
+            "id": "photo-history-of-lalitpur-krishna-temple-at-patan-nepal-scene-3",
+            "small": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-small.jpg",
+            "large": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-large.jpg",
+            "master": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-master.jpg",
             "webp": {
-              "master": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-master.webp",
-              "large": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-large.webp",
-              "small": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-small.webp"
+              "master": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-master.webp",
+              "large": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-large.webp",
+              "small": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-small.webp"
             },
             "depth": null,
-            "w": 1600,
-            "h": 1067,
-            "caption": "Krishna Mandir, the stone temple built by King Siddhi Narasimha Malla, on Patan Durbar Square",
-            "captionNe": "राजा सिद्धि नरसिंह मल्लले बनाएको ढुङ्गाको मन्दिर कृष्ण मन्दिर, पाटन दरबार क्षेत्र",
+            "w": 1024,
+            "h": 1365,
+            "caption": "Krishna Mandir on Patan Durbar Square, the stone temple built by King Siddhi Narasimha Malla",
+            "captionNe": null,
             "location": "Patan Durbar Square, Lalitpur",
-            "creator": "Abhishake Appy",
-            "licence": "CC BY-SA 4.0",
-            "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_Mandir_@Patan_Durbar_Square.JPG",
-            "qr": "media/qr/2d030fcca915.svg",
-            "credit": "Abhishake Appy · CC BY-SA 4.0 · Wikimedia Commons",
+            "creator": "Cheryl Marland",
+            "licence": "CC BY 2.0",
+            "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_temple_at_Patan_,_Nepal.jpg",
+            "qr": "media/qr/f6c735d153fb.svg",
+            "credit": "Cheryl Marland · CC BY 2.0 · Wikimedia Commons",
             "source": "Wikimedia Commons",
             "kind": "photograph"
           },

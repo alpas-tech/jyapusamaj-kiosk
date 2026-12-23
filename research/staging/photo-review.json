@@ -60,6 +60,10 @@
     "photo-rato-machhindranath-bunga-dyah-matsyendranath2-scene-2": {
       "withdraw": true,
       "note": "Duplicate: same image (identical SHA-256) as scene 4 of the same story; detected by tools/imgcheck.py. Scene 2 falls back to a different gallery photo."
+    },
+    "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square": {
+      "withdraw": true,
+      "note": "misidentified on Commons: the picture shows Bhaktapur Durbar Square (Vatsala Durga shikhara and bell, Bhupatindra Malla column, Pashupatinath pagoda, Shiva Guest House sign), not Krishna Mandir in Patan. Found on frame review 2026-12-23."
     }
   }
 }

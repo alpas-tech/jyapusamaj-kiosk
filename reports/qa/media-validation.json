@@ -1,0 +1,59 @@
+{
+ "ran": "2026-12-23T08:10:18.874Z",
+ "stats": {
+  "narration": {
+   "clips": 5109,
+   "seconds": 76658.48499999952,
+   "byLang": {
+    "ne": {
+     "clips": 563,
+     "seconds": 8727.700000000008
+    },
+    "en": {
+     "clips": 563,
+     "seconds": 8829.650000000001
+    },
+    "new": {
+     "clips": 42,
+     "seconds": 399.36
+    },
+    "es": {
+     "clips": 563,
+     "seconds": 7680.474999999997
+    },
+    "fr": {
+     "clips": 563,
+     "seconds": 7901.22000000001
+    },
+    "hi": {
+     "clips": 563,
+     "seconds": 9844.625000000022
+    },
+    "it": {
+     "clips": 563,
+     "seconds": 8094.720000000001
+    },
+    "ja": {
+     "clips": 563,
+     "seconds": 9841.640000000023
+    },
+    "pt": {
+     "clips": 563,
+     "seconds": 7448.900000000007
+    },
+    "zh": {
+     "clips": 563,
+     "seconds": 7890.195
+    }
+   }
+  },
+  "films": {
+   "files": 172,
+   "seconds": 8632.72
+  },
+  "video": 3,
+  "recordings": 2,
+  "beds": 10
+ },
+ "issues": []
+}
