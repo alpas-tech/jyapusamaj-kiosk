@@ -1,7 +1,7 @@
 {
  "id": "story-rice-cultivation",
  "lang": "en",
- "hash": "35106b2cbd83",
+ "hash": "8979c8d89c26",
  "file": "media/films/en/story-rice-cultivation.mp4",
  "duration": 57.2,
  "width": 1920,
@@ -9,5 +9,8 @@
  "subtitleCues": 24,
  "scenes": 5,
  "photographs": 5,
+ "artworks": 0,
+ "museumObjects": 0,
+ "reconstructions": 0,
  "bed": "media/beds/workshop.ogg"
 }
