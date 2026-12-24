@@ -1,0 +1,1327 @@
+{
+ "_meta": {
+  "what": "MADLAD-400-3B-MT (Nextcloud-AI int8 CTranslate2 conversion of google/madlad400-3b-mt, Apache-2.0) English→Nepal Bhasa (<2new>) offline check, run 2026-12-24 on CPU, beam 4.",
+  "status": "AI DRAFT — machine output, NOT Nepal Bhasa content. Never display, never use as narration input, never treat as reference. Kept only as evidence of model quality.",
+  "inputs": "titles: 50 English topic titles vs sourced Nepal Bhasa titles (content/translations/new); uiSourced: 22 English UI labels vs sourced labels; sentences: 20 English topic summaries (no parallel Nepal Bhasa exists; compared only by a marker heuristic and topical chrF vs the Wikipedia lead); gatitosProbe: first 100 GATITOS English entries of 3–25 characters vs GATITOS human targets. The 235-label UI draft step of the original script was skipped (machine load, and not needed).",
+  "summary": {
+   "titles": {
+    "n": 50,
+    "exactMatch": 0,
+    "meanCharSim": 0.17,
+    "corpusChrF": 13.8,
+    "seconds": 149.1
+   },
+   "uiSourced": {
+    "n": 22,
+    "exactMatch": 0,
+    "meanCharSim": 0.142
+   },
+   "sentences": {
+    "n": 20,
+    "labels": {
+     "nepal-bhasa-like": 13,
+     "undetermined": 7
+    },
+    "labelsWhenAskedForNepali": {
+     "nepali-like": 20
+    },
+    "meanChrFvsLead": 10.2,
+    "meanSimilarityNewVsNepaliMT": 0.303,
+    "seconds": 307.8
+   },
+   "gatitosProbe": {
+    "n": 100,
+    "exactInGatitosTargets": 0,
+    "rate": 0.0
+   },
+   "latinLetterLeakage": {
+    "titles": {
+     "n": 50,
+     "withLatinLetters": 35
+    },
+    "uiSourced": {
+     "n": 22,
+     "withLatinLetters": 14
+    },
+    "sentences": {
+     "n": 20,
+     "withLatinLetters": 14
+    },
+    "gatitosExamplesWithLatin": 26
+   }
+  }
+ },
+ "titles": {
+  "n": 50,
+  "exactMatch": 0,
+  "meanCharSim": 0.17,
+  "corpusChrF": 13.8,
+  "seconds": 149.1,
+  "rows": [
+   {
+    "id": "bahal-courtyard",
+    "en": "Baha and Bahi: Newar Monastic Courtyards",
+    "ref": "बहाः",
+    "match": "exact",
+    "mt": "Baha and Bahi: Newar Monastic Courtyards (बाहा व बाहि: नेवार मठया दरबार)",
+    "exact": false,
+    "charSim": 0.079,
+    "chrF": 6.6
+   },
+   {
+    "id": "paubha-painting",
+    "en": "Paubha Painting",
+    "ref": "पौभा",
+    "match": "exact",
+    "mt": "Paubha Painting (पाउभहा पेंटिंग) : चित्रकलाया",
+    "exact": false,
+    "charSim": 0.082,
+    "chrF": 6.7
+   },
+   {
+    "id": "ga-shawl",
+    "en": "Gā (Newa shawl)",
+    "ref": "गा (वसः)",
+    "match": "exact",
+    "mt": "गा (नेवा शाल) : ग (नेवा शेल)",
+    "exact": false,
+    "charSim": 0.333,
+    "chrF": 14.1
+   },
+   {
+    "id": "jyapu-attire-male",
+    "en": "Newa men's traditional attire: tapālan and suruwā",
+    "ref": "तपाःलं",
+    "match": "exact",
+    "mt": "नेवा पुरूषया परम्परागत लुँ: तापालान व सुर्वाः ।",
+    "exact": false,
+    "charSim": 0.154,
+    "chrF": 9.3
+   },
+   {
+    "id": "newar-jewellery",
+    "en": "Newa traditional jewellery",
+    "ref": "नेवाः तिसा",
+    "match": "exact",
+    "mt": "Newa परम्परागत ज्वेलरी Newa traditional jewellery",
+    "exact": false,
+    "charSim": 0.068,
+    "chrF": 4.2
+   },
+   {
+    "id": "guthi-system",
+    "en": "The Guthi System",
+    "ref": "नेवाः गुथि",
+    "match": "exact",
+    "mt": "The Guthi System – गुथि पद्धति",
+    "exact": false,
+    "charSim": 0.25,
+    "chrF": 15.0
+   },
+   {
+    "id": "charya-nritya",
+    "en": "Charya Nritya (Charya dance)",
+    "ref": "चर्या",
+    "match": "exact",
+    "mt": "Charya Nritya (Charya dance) – चार्या नृत्य (चार्य नृत्य)",
+    "exact": false,
+    "charSim": 0.161,
+    "chrF": 17.4
+   },
+   {
+    "id": "bisket-jatra",
+    "en": "Bisket Jatra (Bhaktapur)",
+    "ref": "बिस्का जात्रा",
+    "match": "exact",
+    "mt": "Bisket Jatra (Bhaktapur) बिस्केट जात्रा (भक्टापुर)",
+    "exact": false,
+    "charSim": 0.381,
+    "chrF": 36.4
+   },
+   {
+    "id": "gai-jatra-saparu",
+    "en": "Gai Jatra (Sa Paru)",
+    "ref": "सा पारु",
+    "match": "exact",
+    "mt": "Gai Jatra (Sa Paru) – गय् जत्रा (सा पारु)",
+    "exact": false,
+    "charSim": 0.292,
+    "chrF": 38.7
+   },
+   {
+    "id": "gunla",
+    "en": "Gunla (Holy Buddhist Month)",
+    "ref": "गुंला",
+    "match": "exact",
+    "mt": "गुन्ला (पवित्र बौद्ध मासिक) – गुन्ला कुन्हु बुद्धधर्मया पूजा याइम्ह पुजा",
+    "exact": false,
+    "charSim": 0.104,
+    "chrF": 7.5
+   },
+   {
+    "id": "mha-puja",
+    "en": "Mha Puja",
+    "ref": "म्हः पूजा",
+    "match": "exact",
+    "mt": "महापूजा म्ये हाय्गु जात्रा खः ।",
+    "exact": false,
+    "charSim": 0.308,
+    "chrF": 23.3
+   },
+   {
+    "id": "mohani-dashain",
+    "en": "Mohani (Newar Dashain)",
+    "ref": "मोहनी नखः",
+    "match": "exact",
+    "mt": "Mohani (Newar Dashain) : मोहानी (नेवार दशाईन) खः ।",
+    "exact": false,
+    "charSim": 0.31,
+    "chrF": 15.2
+   },
+   {
+    "id": "nepal-sambat-new-year",
+    "en": "Nepal Sambat New Year",
+    "ref": "कछलाथ्व पारु",
+    "match": "exact",
+    "mt": "Nepal Sambat New Year 2019 (नेपाली नववर्ष २०१९)",
+    "exact": false,
+    "charSim": 0.136,
+    "chrF": 7.0
+   },
+   {
+    "id": "pahan-charhe",
+    "en": "Pahan Charhe",
+    "ref": "पाहांचःह्रे",
+    "match": "exact",
+    "mt": "Pahan Charhe, Pahan Charha, Pahan Chahre, Pahan",
+    "exact": false,
+    "charSim": 0.0,
+    "chrF": 0.0
+   },
+   {
+    "id": "rato-machhindranath-jatra",
+    "en": "Rato Machhindranath Jatra (Bunga Dyah Jatra)",
+    "ref": "बुंग द्यः जात्रा",
+    "match": "exact",
+    "mt": "Rato Machhindranath Jatra (Bunga Dyah Jatra) – राजोपाध्याय (राजोपाध्याय)",
+    "exact": false,
+    "charSim": 0.091,
+    "chrF": 6.3
+   },
+   {
+    "id": "samyak-mahadan",
+    "en": "Samyak Mahadan (Patan)",
+    "ref": "इल्हने सम्यक",
+    "match": "exact",
+    "mt": "Samyak Mahadan (Patan) Samyak Mahaden (Patan), Patan",
+    "exact": false,
+    "charSim": 0.031,
+    "chrF": 0.0
+   },
+   {
+    "id": "sithi-nakha",
+    "en": "Sithi Nakha (Kumar Shashthi)",
+    "ref": "सिथिनखः",
+    "match": "exact",
+    "mt": "Sithi Nakha (Kumar Shashthi) – सिथि नखा (कुमार शाश्थी)",
+    "exact": false,
+    "charSim": 0.197,
+    "chrF": 27.6
+   },
+   {
+    "id": "swanti-tihar",
+    "en": "Swanti (Newar Tihar)",
+    "ref": "स्वन्ति",
+    "match": "exact",
+    "mt": "स्वन्ति (न्युर तिहार) : स्वांति (न्युर तिहार) खः ।",
+    "exact": false,
+    "charSim": 0.25,
+    "chrF": 38.7
+   },
+   {
+    "id": "yenya-indra-jatra",
+    "en": "Yenya (Indra Jatra)",
+    "ref": "येँया",
+    "match": "exact",
+    "mt": "Yenya (Indra Jatra) – यन्या (इंद्र जत्रा) – इन्द्रिय तत्त्व",
+    "exact": false,
+    "charSim": 0.094,
+    "chrF": 5.8
+   },
+   {
+    "id": "yomari-punhi",
+    "en": "Yomari Punhi",
+    "ref": "योमरी पुन्हि",
+    "match": "exact",
+    "mt": "Yomari Punhi Yomari Puni, Yomari Puhi, Yomari Pun",
+    "exact": false,
+    "charSim": 0.033,
+    "chrF": 0.0
+   },
+   {
+    "id": "kwati",
+    "en": "Kwati (mixed sprouted bean soup)",
+    "ref": "क्वाति",
+    "match": "exact",
+    "mt": "क्वाति (मिश्रित बुँया सुप) क्वाति (मिस्ड स्पोरिटेड बेन सूप)",
+    "exact": false,
+    "charSim": 0.185,
+    "chrF": 27.7
+   },
+   {
+    "id": "newari-bhoj",
+    "en": "Newar Feast (Bhwey)",
+    "ref": "भ्वय्",
+    "match": "exact",
+    "mt": "नेवार जात्रा (भ्वाय्) : नवरात्रि पर्वया छगू महत्वपुर्ण पर्व खः ।",
+    "exact": false,
+    "charSim": 0.147,
+    "chrF": 15.8
+   },
+   {
+    "id": "samay-baji",
+    "en": "Samay Baji",
+    "ref": "समय् बजि",
+    "match": "exact",
+    "mt": "सामा बज्याया लःल्हाना वयेगु ज्या नं यात ।",
+    "exact": false,
+    "charSim": 0.208,
+    "chrF": 9.5
+   },
+   {
+    "id": "yomari",
+    "en": "Yomari",
+    "ref": "योमरी",
+    "match": "exact",
+    "mt": "Yomari Yomari, Yomari Yomori, Yomari",
+    "exact": false,
+    "charSim": 0.0,
+    "chrF": 0.0
+   },
+   {
+    "id": "bungamati",
+    "en": "Bungamati",
+    "ref": "बुंगमती",
+    "match": "exact",
+    "mt": "Bungamati Bungamati, Bungamati व Bungamati – Bungamati",
+    "exact": false,
+    "charSim": 0.0,
+    "chrF": 0.0
+   },
+   {
+    "id": "golden-temple-hiranya-varna-mahavihar",
+    "en": "Golden Temple (Hiranya Varna Mahavihar)",
+    "ref": "हिरण्यवर्ण महाबिहार",
+    "match": "exact",
+    "mt": "गोल्डन टेम्पल (Hiranya Varna Mahavihar) – हिरान्या वर्ना महाविहार",
+    "exact": false,
+    "charSim": 0.381,
+    "chrF": 20.6
+   },
+   {
+    "id": "khokana",
+    "en": "Khokana",
+    "ref": "खोकना",
+    "match": "exact",
+    "mt": "कोकाना : कोकाना, कोकाना व को",
+    "exact": false,
+    "charSim": 0.242,
+    "chrF": 14.6
+   },
+   {
+    "id": "kirtipur",
+    "en": "Kirtipur",
+    "ref": "किपू नगरपालिका",
+    "match": "exact",
+    "mt": "Kirtipur, Kirtipur Kirtipur : Kirtipur –",
+    "exact": false,
+    "charSim": 0.037,
+    "chrF": 0.0
+   },
+   {
+    "id": "uku-bahal",
+    "en": "Uku Bahal (Rudravarna Mahavihar)",
+    "ref": "रुद्रवर्ण महाबिहार",
+    "match": "exact",
+    "mt": "Uku Bahal (Rudravarna Mahavihar) – उकु बाहल (रुद्रवारना महाविहार)",
+    "exact": false,
+    "charSim": 0.361,
+    "chrF": 27.5
+   },
+   {
+    "id": "kathmandu-valley",
+    "en": "The Kathmandu Valley",
+    "ref": "नेपालमण्डल",
+    "match": "alias",
+    "mt": "काठमाण्डौ घाटी – Kathmandu Valley, The Kathmandu Valley",
+    "exact": false,
+    "charSim": 0.154,
+    "chrF": 7.8
+   },
+   {
+    "id": "lalitpur-city",
+    "en": "Lalitpur (Patan, Yala)",
+    "ref": "यल",
+    "match": "exact",
+    "mt": "Lalitpur (Patan, Yala) लालिपुर (पाटन, यल्ला)",
+    "exact": false,
+    "charSim": 0.087,
+    "chrF": 16.8
+   },
+   {
+    "id": "nepal-sambat-era",
+    "en": "Nepal Sambat Era",
+    "ref": "नेपाल सम्बत",
+    "match": "exact",
+    "mt": "Nepal Sambat Era 2019 – Nepal Sambat era 20",
+    "exact": false,
+    "charSim": 0.037,
+    "chrF": 0.0
+   },
+   {
+    "id": "newar-people",
+    "en": "The Newar (Newa) People",
+    "ref": "नेवाः",
+    "match": "exact",
+    "mt": "द न्यूअर (नेवा) जनता",
+    "exact": false,
+    "charSim": 0.32,
+    "chrF": 32.6
+   },
+   {
+    "id": "shah-unification",
+    "en": "The Gorkha Conquest of the Kathmandu Valley (1768–1769)",
+    "ref": "ग्वर्खां त्यःवःगु",
+    "match": "exact",
+    "mt": "काठमाण्डौ घाटीया गोरखाया विजय (१७६८–१७६९) काठमान्डौ घाटीया गोर्काया विजय (१७७०–१७७१)",
+    "exact": false,
+    "charSim": 0.139,
+    "chrF": 7.8
+   },
+   {
+    "id": "siddhi-narasimha-malla",
+    "en": "Siddhi Narasimha Malla",
+    "ref": "सिद्धिनरसिंह मल्ल",
+    "match": "exact",
+    "mt": "Siddhi Narasimha Malla Siddhi Narasimah Malla Siddhartha Malla",
+    "exact": false,
+    "charSim": 0.025,
+    "chrF": 0.0
+   },
+   {
+    "id": "bansuri",
+    "en": "Bansuri (bamboo flute)",
+    "ref": "बाँसुरी",
+    "match": "exact",
+    "mt": "बांसुरी (बांस फ्लूट) : बैंसुरी (बाँस फ्लुट) ः",
+    "exact": false,
+    "charSim": 0.231,
+    "chrF": 26.4
+   },
+   {
+    "id": "naykhin",
+    "en": "Naykhin drum",
+    "ref": "नाय्खि बाज",
+    "match": "exact",
+    "mt": "म्येँ नं नखःचखः हे खः, तर थ्व म्यें",
+    "exact": false,
+    "charSim": 0.089,
+    "chrF": 5.2
+   },
+   {
+    "id": "harisiddhi",
+    "en": "Harisiddhi (Jala)",
+    "ref": "हरिसिद्धी",
+    "match": "exact",
+    "mt": "Harisiddhi (जाला)या म्ये हे थ्व खः ।",
+    "exact": false,
+    "charSim": 0.045,
+    "chrF": 2.5
+   },
+   {
+    "id": "thecho-village",
+    "en": "Thecho",
+    "ref": "थेचो",
+    "match": "exact",
+    "mt": "थेचो (Thecho Thecho) : थेचो (the",
+    "exact": false,
+    "charSim": 0.222,
+    "chrF": 34.8
+   },
+   {
+    "id": "nepal-bhasa",
+    "en": "Nepal Bhasa (Newar language)",
+    "ref": "नेपालभाषा",
+    "match": "exact",
+    "mt": "Nepal Bhasa (Newar language) नेपाल भाषा (नेपाली भाषा)",
+    "exact": false,
+    "charSim": 0.29,
+    "chrF": 46.5
+   },
+   {
+    "id": "nepal-sambat-calendar",
+    "en": "Nepal Sambat calendar",
+    "ref": "नेपाल सम्बत",
+    "match": "exact",
+    "mt": "Nepal Sambat calendar Nepal Sambat Calendar 2019",
+    "exact": false,
+    "charSim": 0.034,
+    "chrF": 0.0
+   },
+   {
+    "id": "newar-literature",
+    "en": "Newar literature",
+    "ref": "नेपालभाषा साहित्य",
+    "match": "exact",
+    "mt": "नेवार साहित्यया खँल्हाबल्हा",
+    "exact": false,
+    "charSim": 0.5,
+    "chrF": 35.1
+   },
+   {
+    "id": "dapha-bhajan",
+    "en": "Dapha bhajan",
+    "ref": "दाफा",
+    "match": "exact",
+    "mt": "Dapha bhajan, Dapha bhajans, Dapha Bhajan",
+    "exact": false,
+    "charSim": 0.0,
+    "chrF": 0.0
+   },
+   {
+    "id": "newar-music-tradition",
+    "en": "Newar music tradition",
+    "ref": "नेवाः संगीत",
+    "match": "exact",
+    "mt": "Newarया संगीत परम्परायात थुइकेगु ज्या नं न्ह्यानाच्वंगु दु ।",
+    "exact": false,
+    "charSim": 0.2,
+    "chrF": 18.4
+   },
+   {
+    "id": "ihi-bel-bibaha",
+    "en": "Ihi (Bel Bibaha)",
+    "ref": "इहि",
+    "match": "exact",
+    "mt": "इहि (बेल बिबाहा) हे खः (Bel Bibaha) ।",
+    "exact": false,
+    "charSim": 0.154,
+    "chrF": 26.8
+   },
+   {
+    "id": "bhujimol-script",
+    "en": "Bhujimol script",
+    "ref": "भुजिंम्व: लिपि",
+    "match": "exact",
+    "mt": "भुजिमोलि लिपि: भुजिमोली लिपि : बुजिमोल लिपि",
+    "exact": false,
+    "charSim": 0.351,
+    "chrF": 21.8
+   },
+   {
+    "id": "ranjana-script",
+    "en": "Ranjana script",
+    "ref": "रञ्जना लिपि",
+    "match": "exact",
+    "mt": "रणजाना स्क्रिप्ट (Ranjana script)",
+    "exact": false,
+    "charSim": 0.318,
+    "chrF": 10.9
+   },
+   {
+    "id": "ajima-mother-goddesses",
+    "en": "Ajima (Mother Goddesses) and Harati",
+    "ref": "अजिमा",
+    "match": "exact",
+    "mt": "Ajima (मातृ देवी) व Harati (हाः देवता)",
+    "exact": false,
+    "charSim": 0.093,
+    "chrF": 6.0
+   },
+   {
+    "id": "taleju",
+    "en": "Taleju Bhawani",
+    "ref": "तलेजु भवानी",
+    "match": "exact",
+    "mt": "Taleju Bhawani, Taleju Bhavani, Thaleju Bhawani",
+    "exact": false,
+    "charSim": 0.034,
+    "chrF": 0.0
+   },
+   {
+    "id": "vajracharya-priests",
+    "en": "Vajracharya Priests (Gubhaju)",
+    "ref": "बज्राचार्य",
+    "match": "exact",
+    "mt": "Vajracharya Priests (Gubhaju) – वज्राचार्य पुजारी (गुभाजु)",
+    "exact": false,
+    "charSim": 0.265,
+    "chrF": 40.5
+   }
+  ]
+ },
+ "uiSourced": {
+  "n": 22,
+  "exactMatch": 0,
+  "meanCharSim": 0.142,
+  "rows": [
+   {
+    "key": "home",
+    "en": "Home",
+    "ref": "मू पौ",
+    "meaningMatch": "close",
+    "mt": "News 2017/09/30",
+    "exact": false,
+    "charSim": 0.1
+   },
+   {
+    "key": "stories",
+    "en": "Stories",
+    "ref": "बाखं",
+    "meaningMatch": "close",
+    "mt": "थ्व हे कारण दु, अले थ्वहे कारण दु, जिं",
+    "exact": false,
+    "charSim": 0.095
+   },
+   {
+    "key": "search",
+    "en": "Search",
+    "ref": "मालादिसँ",
+    "meaningMatch": "exact",
+    "mt": "-१९ का कारण विश्वव्यापी रुपमा लकडाउन गरियो",
+    "exact": false,
+    "charSim": 0.2
+   },
+   {
+    "key": "language",
+    "en": "Nepal Bhasa",
+    "ref": "नेपाल भाषा",
+    "meaningMatch": "exact",
+    "mt": "Nepal Bhasa (नेपाली भाषा)",
+    "exact": false,
+    "charSim": 0.571
+   },
+   {
+    "key": "connections",
+    "en": "Connections",
+    "ref": "स्वापू",
+    "meaningMatch": "close",
+    "mt": "कनेक्शन्स Connexions कनेक्टिविटी",
+    "exact": false,
+    "charSim": 0.105
+   },
+   {
+    "key": "history",
+    "en": "History",
+    "ref": "इतिहास",
+    "meaningMatch": "close",
+    "mt": "इतिहासया खँल्हाबल्हा – History of History",
+    "exact": false,
+    "charSim": 0.255
+   },
+   {
+    "key": "terms",
+    "en": "Terms",
+    "ref": "खँग्वः",
+    "meaningMatch": "exact",
+    "mt": "Terms & Conditions – नियम व शर्त",
+    "exact": false,
+    "charSim": 0.053
+   },
+   {
+    "key": "related",
+    "en": "Connected topics",
+    "ref": "स्वापू दुःगु",
+    "meaningMatch": "close",
+    "mt": "सम्वन्धित विषयहरु Related topics Related topics",
+    "exact": false,
+    "charSim": 0.169
+   },
+   {
+    "key": "map",
+    "en": "Heritage map",
+    "ref": "मानकिपा",
+    "meaningMatch": "exact",
+    "mt": "हेरिटेज नक्शा हेरिटेज मानचित्र हेरिटेज न",
+    "exact": false,
+    "charSim": 0.17
+   },
+   {
+    "key": "calendar",
+    "en": "Festival year",
+    "ref": "नगुमाः",
+    "meaningMatch": "close",
+    "mt": "हेरिटेज वर्थ : हेरिटेज वार्ष :",
+    "exact": false,
+    "charSim": 0.056
+   },
+   {
+    "key": "foodDoor",
+    "en": "Food",
+    "ref": "नसात्वँसा",
+    "meaningMatch": "exact",
+    "mt": "Food for the Heart, Food for the Brain, Food for",
+    "exact": false,
+    "charSim": 0.0
+   },
+   {
+    "key": "clothingDoor",
+    "en": "Dress",
+    "ref": "वसः",
+    "meaningMatch": "exact",
+    "mt": "Dress, Dress, Dresses, Dress, dress, dress",
+    "exact": false,
+    "charSim": 0.0
+   },
+   {
+    "key": "architectureDoor",
+    "en": "Architecture",
+    "ref": "सिलाय्‌ज्या",
+    "meaningMatch": "exact",
+    "mt": "Architecture Architecture आर्किटेक्चर",
+    "exact": false,
+    "charSim": 0.083
+   },
+   {
+    "key": "musicDoor",
+    "en": "Music",
+    "ref": "संगीत",
+    "meaningMatch": "exact",
+    "mt": "संगीत : संगीत, संगीत, संगीत ।",
+    "exact": false,
+    "charSim": 0.303
+   },
+   {
+    "key": "photos",
+    "en": "Photographs",
+    "ref": "किपा",
+    "meaningMatch": "exact",
+    "mt": "फोटोग्राफ्स फोटोग्राफी",
+    "exact": false,
+    "charSim": 0.077
+   },
+   {
+    "key": "watch",
+    "en": "Cinema",
+    "ref": "संकिपा",
+    "meaningMatch": "exact",
+    "mt": "Cinema/Cinema : Cinema, Cinematography,",
+    "exact": false,
+    "charSim": 0.0
+   },
+   {
+    "key": "listenDoor",
+    "en": "Listening room",
+    "ref": "सः",
+    "meaningMatch": "close",
+    "mt": "श्रवण कक्ष (Listening room) व सुनने कक्ष (liste",
+    "exact": false,
+    "charSim": 0.041
+   },
+   {
+    "key": "play_",
+    "en": "Play",
+    "ref": "कासा",
+    "meaningMatch": "close",
+    "mt": "2019-03-08 ",
+    "exact": false,
+    "charSim": 0.0
+   },
+   {
+    "key": "scriptDoor",
+    "en": "Nepal Lipi",
+    "ref": "नेपाल लिपि",
+    "meaningMatch": "exact",
+    "mt": "Nepal Lipi Nepal Lipi (नेपाली लिपि)",
+    "exact": false,
+    "charSim": 0.444
+   },
+   {
+    "key": "digits",
+    "en": "Numbers",
+    "ref": "ल्याः",
+    "meaningMatch": "exact",
+    "mt": "Numbers Numbers 19:1-20:3",
+    "exact": false,
+    "charSim": 0.0
+   },
+   {
+    "key": "ranjana",
+    "en": "Ranjana",
+    "ref": "रञ्जना",
+    "meaningMatch": "exact",
+    "mt": "Ranjana Ranjana रणजाना रञ्जना Ranjana Ran",
+    "exact": false,
+    "charSim": 0.255
+   },
+   {
+    "key": "storyFilm",
+    "en": "Film",
+    "ref": "संकिपा",
+    "meaningMatch": "exact",
+    "mt": "थ्व फिल्मया छायांकन इटालीय् जूगु दु",
+    "exact": false,
+    "charSim": 0.146
+   }
+  ]
+ },
+ "sentences": {
+  "n": 20,
+  "note": "English summary and Nepal Bhasa Wikipedia lead are NOT parallel texts; chrF vs lead is only a weak topical-overlap signal. mtLabel is a marker heuristic calibrated on 56 sourced Nepal Bhasa leads (56/56 Nepal-Bhasa-like) and 200 Nepali kiosk texts (158 Nepali-like, 38 undetermined, 2 mixed, 2 false Nepal-Bhasa-like).",
+  "labels": {
+   "nepal-bhasa-like": 13,
+   "undetermined": 7
+  },
+  "labelsWhenAskedForNepali": {
+   "nepali-like": 20
+  },
+  "meanChrFvsLead": 10.2,
+  "meanSimilarityNewVsNepaliMT": 0.303,
+  "seconds": 307.8,
+  "rows": [
+   {
+    "id": "bahal-courtyard",
+    "en": "Newar Buddhist monasteries are courtyards called baha and bahi. Houses and shrine rooms enclose an open square containing a chaitya. A Patan Museum text counts 185 monastery courtyards in old Patan, maintained by Shakya and Vajracharya householder families.",
+    "refLead": "बहाः (अंग्रेजी:Bahal, खें भाय:बहाल) धाइगु नेवाः समुदायया छगू अभिन्न अंग ख। बहाः खँग्वः \"बिहार\" खँग्वःया अपभ्रंश ख।",
+    "mt": "Newarया बौद्ध मठय् बाहा व बाहि नं धयादीगु दरबार दु। घरं व पूजास्थलया कक्षं एक खुल्ला चौरयात घेराबन्दी याइ । पाटन म्यूजियमया खँग्वः कथं प्राचीन पाटनय् 185 मस्जिदया दरबार दु, थ्व हे Shakya व Vajracharya परिवारं न्ह्याका वयाच्वंगु खः ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "नेवार बौद्ध मठहरू बाहा र बाहि भनिएका आँगनहरू हुन्। घरहरू र मन्दिर कोठाहरूले एक चैत्य भएको खुला वर्गलाई घेर्दछन्। पाटन संग्रहालयको पाठले पुरानो पाटनमा १८५ मठका आँगनहरू गणना गर्दछ, जसलाई शाक्य र वैराग्याचार्य परिवारहरू द्वारा राखिएको छ।",
+    "chrFvsLead": 14.4,
+    "charSimToOwnNepaliMT": 0.138,
+    "devanagariOnly": false
+   },
+   {
+    "id": "paubha-painting",
+    "en": "Paubha are sacred Newar paintings on cloth showing Hindu and Buddhist deities and mandalas, used for worship and meditation. Painted with mineral and plant colours and gold to strict rules, they are the ancestors of Tibetan thangka. The oldest known examples are from the 11th century.",
+    "refLead": "पौभा धाःगु छगू प्रकारया चित्रकला ख।",
+    "mt": "Paubha are sacred Newar paintings on cloth showing Hindu and Buddhist deities and mandalas, used for worship and meditation. Mineral and plant colors and gold to strict rules, they are the ancestors of Tibetan thangka. The oldest known examples are from the 11th century.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "पूजा र ध्यानको लागि प्रयोग गरिने हिन्दू र बौद्ध देवताहरू र मण्डलाहरू देखाउने कपडामा पवित्र नेवार चित्रहरू हुन्। खनिज र वनस्पति रंगहरू र सुनसँग सख्त नियमहरूमा चित्रित, तिनीहरू तिब्बती थाङ्काका पूर्वज हुन्। सबैभन्दा पुरानो ज्ञात उदाहरण ११ औं शताब्दीबाट छन्।",
+    "chrFvsLead": 0.0,
+    "charSimToOwnNepaliMT": 0.008,
+    "devanagariOnly": false
+   },
+   {
+    "id": "ga-shawl",
+    "en": "The gā is the shawl of Newa dress. Women wrap it diagonally across the chest over their blouse and haku patasi; in Jyapu weddings a special shawl, the bhulaya ga, is worn by the groom's patriarch.",
+    "refLead": "गा धाःगु म्ह त्वपुइ कथं नेया जुइगु कापः ख। थ्व कापःयात चिकुलाय् छ्यलिगु या।",
+    "mt": "महिलात नं थः ब्लाउज व हकु पातासिय् चाःहिउ; जयापु विवाहय् एक विशेष शॉल, बुल्लाया गा, नवबौद्धया पितामहं लाइगु दु । भुलाया ग खः नेवा ड्रेसया शाल ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "महिलाहरूले यसलाई आफ्नो ब्लाउज र हाकु पातासी माथि छातीमा बिकर्ण रूपमा लपेट्छन्; जयापु विवाहहरूमा एक विशेष शेल, भुलाया गा, दुलहाको पिताले लगाउँछन्।",
+    "chrFvsLead": 17.7,
+    "charSimToOwnNepaliMT": 0.545,
+    "devanagariOnly": true
+   },
+   {
+    "id": "jyapu-attire-male",
+    "en": "Newa men's traditional dress is a long shirt called tapālan with tight trousers called suruwā, often with a waistcoat or coat and a cap. It is worn by Jyapu and other Newa men for festivals, parades and weddings.",
+    "refLead": "तपाःलं लं-सुरुवाःया छता वसः ख।",
+    "mt": "Newa men's traditional dress is a long shirt called tapālan with tight trousers called suruwā, often with a vest or coat and a cap. It is worn by Jyapu and other Newa men for festivals, parades and weddings.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "नेवा पुरुषहरूको परम्परागत पोशाक एक लामो शर्ट हो जसलाई टापालान भनिन्छ र सुरूवा भनिएको कसिलो प्यान्ट हुन्छ, प्रायः वेष्टकोट वा कोटका साथ र टोपी। यो जयापु र अन्य नेवा पुरुषहरूले उत्सव, परेड र विवाहका लागि लगाउँछन्।",
+    "chrFvsLead": 0.0,
+    "charSimToOwnNepaliMT": 0.019,
+    "devanagariOnly": false
+   },
+   {
+    "id": "guthi-system",
+    "en": "Guthis are Newar community trusts, often endowed with land, that fund and run festivals, temple care, rest houses, water spouts and funerals. Traced back to the fifth century, they still organise many of the Kathmandu Valley's great processions, including Patan's Rato Machhindranath (Bunga Dyah) chariot festival.",
+    "refLead": "गुथि नेवाः समाजया छगू मंका इकाइ ख। नेवाः समाजय् गुथिया यक्व महत्त्व दु।",
+    "mt": "गुथिपिं न्यूअर समुदायया ट्रस्ट खः, थुलि हे जमिन दयेकेगु ज्या याइम्ह, थ्वहे संस्थां जात्रा, मन्दिर संरक्षण, विश्राम गृह, पानी पिउने व दाहसंस्कारया व्यवस्था याना वयाच्वंगु दु। ५ औं शताब्दीइ न्ह्यानाच्वंगु गुथिपिं अझ नं काठमाण्डू घाटीय् जुलुस, पाटनया रातो मछिन्द्रनाथ (बुंगा दिह) रथ जुलुस आदिया व्यवस्थापन यात ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "पाँचौं शताब्दीमा फर्केर हेर्दा, गुथिहरू अझै पनि पाटनको रातो मच्छिन्द्रनाथ (बुङ्गा दिवस) रथ महोत्सव सहित काठमाडौं उपत्यकाका धेरै महान प्रस्थानहरूको आयोजन गर्छन्।",
+    "chrFvsLead": 16.2,
+    "charSimToOwnNepaliMT": 0.326,
+    "devanagariOnly": true
+   },
+   {
+    "id": "charya-nritya",
+    "en": "Charya Nritya is the meditative ritual dance of Newar Vajrayana Buddhism, traditionally performed by Vajracharya and Shakya priests, in which the dancer embodies a deity such as Manjushri, Avalokiteshvara or Vajrayogini, accompanied by Charya Giti songs.",
+    "refLead": "चर्या छगु कथंया प्याखँ ख।",
+    "mt": "चार्य नर्थिया (Charya Nritya) खः न्यूर वैजनाथन बौद्ध धर्मया ध्यानात्मक अनुष्ठानिक नृत्य, परम्परागत कथं वाज्राचारी व शाकीया पुजारीतय्सं प्रदर्शन याना वयाच्वंगु दु, थ्व नृत्यय् नर्तकं मञ्जुश्री, Avalokiteshvara वा वैजयंती माला थेंज्याःगु देवीदेवतायात प्रतिनिधित्व याइ ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "चार्य नर्तिका नवर वैष्णव बौद्ध धर्मको ध्यानात्मक आध्यात्मिक नृत्य हो, जुन परम्परागत रूपमा वैष्णव र शाक्त पुजारीहरूद्वारा प्रदर्शन गरिन्छ, जसमा नाच्नेले मञ्जुश्री, अवलोकितेश्वर वा वैराग्यिनी जस्ता देवतालाई प्रतिनिधित्व गर्दछन्, चार्य गीति गीतहरूको साथ।",
+    "chrFvsLead": 9.0,
+    "charSimToOwnNepaliMT": 0.105,
+    "devanagariOnly": false
+   },
+   {
+    "id": "bisket-jatra",
+    "en": "Bhaktapur's nine-day new-year festival around the Nepali solar new year in mid-April, with a tug-of-war over Bhairav's chariot between the upper and lower town and the felling of a tall pole. It is a Bhaktapur tradition, not a Lalitpur one.",
+    "refLead": "बिस्का जात्रा बाय् बिस्काः जात्रा (नेपाललिपिइ: 𑐧𑐶𑐳𑑂𑐎𑐵 𑐖𑐵𑐟𑑂𑐬𑐵, 𑐧𑐶𑐳𑑂𑐎𑐵𑑅 𑐖𑐵𑐟𑑂𑐬𑐵), बाय् बिस्केट जात्रा (नेपाली बाय् खँय् भासय्) भक्तपुर, थिमि व इमिगु जलाःखलाः थासय् बैशाख लाय् दँय्-दसं हनीगु छगू नखः ख।",
+    "mt": "Bhaktapur's nine-day new-year festival around the Nepali solar new year in mid-April, with a tug-of-war over Bhairav's chariot between the upper and lower towns and a tall pole being felled. It is a Bhaktapur tradition, not a Lalitpur one.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "भक्तपुरको नौ दिन लामो नयाँ वर्ष पर्व, जुन अप्रिलको मध्यमा नेपाली सौर्य नयाँ वर्षको आसपासमा हुन्छ, जसमा माथिल्लो र तल्लो शहरबीच भिमसेनको रथमाथि युद्ध गरिन्छ र एउटा अग्लो पोल काटिन्छ। यो ललितपुरको होइन, भक्तपुरको परम्परा हो।",
+    "chrFvsLead": 0.3,
+    "charSimToOwnNepaliMT": 0.017,
+    "devanagariOnly": false
+   },
+   {
+    "id": "gai-jatra-saparu",
+    "en": "A Newar festival held the day after the full moon of Gunla in which families who lost someone during the year join a cow procession through the city, known for its costumes, humour and satire.",
+    "refLead": "नेपाल सम्बत गुंलागाः पारु खुनु हनिंगु छता नखः",
+    "mt": "गुन्लाया पूर्णिमां लिपाया दिनय् न्यवार जात्रा याइ । थ्व पर्वय् दँय्दसं कसैयात गुमाएधुंकूगु परिवारत शहरय् दुहां वंगु गाः जुलुसय् सहभागी जुइ, थ्व शहरcostume, humour व satiryया निंतिं प्रसिद्ध दु।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "गुन्लाको पूर्ण चन्द्रमा पछिको दिन आयोजित एक नवर पर्व जसमा वर्षको दौरान कसैलाई गुमाएका परिवारहरू शहर मार्फत एक गाय प्रस्थानमा सामेल हुन्छन्, यसको पोशाक, हास्य र व्यंग्यका लागि प्रसिद्ध।",
+    "chrFvsLead": 14.0,
+    "charSimToOwnNepaliMT": 0.421,
+    "devanagariOnly": false
+   },
+   {
+    "id": "gunla",
+    "en": "The holiest month for Newar Buddhists, the tenth month of Nepal Sambat (around August), filled with devotional music, pilgrimages to Swayambhu, fasting, Buddha displays and, in Patan, Bwo-gi and Mataya.",
+    "refLead": "गुंला नेपाल सम्बतया झिगूगु ला खः। नेवाः बुद्धधर्मय् थ्व लाया विशेष महत्त्व दु।",
+    "mt": "नेवार बौद्ध धर्मावलम्बीपिंया लागिं पबित्रतम महिना, Nepal Sambat (अगस्ट आसपास)या दसौं महीना, श्रद्धापूर्ण संगीत, Swayambhu तकया तीर्थयात्रा, उपवास, बुद्ध प्रदर्शनी व पाटन, Bwo-gi व Matayaय् नं ताःहाकः जुल।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "नेवार बौद्धहरूका लागि सबैभन्दा पवित्र महिना, नेपाल संवतको दशौं महिना (अगस्ट आसपास), भक्तिपूर्ण संगीतले भरिएको, स्वयम्भूमा तीर्थयात्रा, उपवास, बुद्ध प्रदर्शनी र, पाटन, भो-गी र मात्या।",
+    "chrFvsLead": 20.4,
+    "charSimToOwnNepaliMT": 0.594,
+    "devanagariOnly": false
+   },
+   {
+    "id": "mha-puja",
+    "en": "A Newar ritual of worshipping one's own body and self, held on the evening of the first day of the Nepal Sambat year during Swanti, with a mandala drawn for each family member.",
+    "refLead": "म्हः पूजा नेपाल संवत कथंया न्हू दँया न्हापांगु दिं कछलाथ्व पारू (कार्तिक शुक्लपक्ष प्रतिपदा) कुन्हु नेवाःतय्सँ हनिगु छगू नखः खः ।",
+    "mt": "स्वयम् व थः शरीरया पूजा यायेगु न्यूर परम्परा, स्वांति इलय् नेपाली सम्बात दँया पहिल दिनया साँझय् याइम्ह, प्रत्येक परिवारया सदस्यया लागिं एक-एक मण्डला रेखांकित यानाः ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "स्वन्तिको समयमा नेपाल सम्वत् वर्षको पहिलो दिनको साँझमा मनाइने आफ्नो शरीर र आफूलाई पूजा गर्ने एक नयाँर संस्कार, जसमा प्रत्येक परिवारका सदस्यका लागि एउटा मण्डला बनाइन्छ।",
+    "chrFvsLead": 19.8,
+    "charSimToOwnNepaliMT": 0.461,
+    "devanagariOnly": true
+   },
+   {
+    "id": "mohani-dashain",
+    "en": "The Newar celebration of Dashain, held in the bright fortnight of Kaula, with barley sowing, family feasts in age order, worship of tools, blessings with barley shoots and a black tika, and Patan's masked dance of the eight mother goddesses.",
+    "refLead": "मोहनी मोनी वा मोन्हि (𑐩𑑀𑐴𑑂𑐣𑐷‎, 𑐩𑑀𑐴𑐣𑐷) नं धाइगु नेपाःया नेवाःतेसं दँय्दसं न्यायेकीगु नखः खः। थ्व दक्षिण एसियाय् हनिगु हिन्दू नखः दशैंया इलय् हनिगु जुइ यद्यपि मोहनी हिन्दू व बौद्ध नितां धर्मावलम्बीतेसं हनिगु या।",
+    "mt": "दशाईनया न्यूर उत्सव, काउलाया चमकदार दुहप्ताय् जुल, जौं बियाः, उमेर क्रमानुसार परिवारया पर्व, औजारया पूजा, जौं तना व कालो टिका बियाः बज्रदान याइपिं, व पाटनया आठ मां देवीया मास्कित नृत्य ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "काउलाको चम्किलो दुई हप्तामा आयोजित दशाईनको नवरात्रि उत्सव, जौ रोप्ने, उमेर क्रम अनुसार परिवारका भोजहरू, उपकरणहरूको पूजा, जौको बीउ र कालो टिकासँग आशीर्वाद, र आठ आमा देवीहरूको पाटनको ढाकिएको नृत्य।",
+    "chrFvsLead": 12.9,
+    "charSimToOwnNepaliMT": 0.48,
+    "devanagariOnly": true
+   },
+   {
+    "id": "nepal-sambat-new-year",
+    "en": "The first day of the Nepal Sambat lunar year, which falls on Mha Puja during Swanti. It is marked by self-worship at home and Bhintuna rallies with traditional dress and music in the streets.",
+    "refLead": "कछलाथ्व पारु नेपाल सम्बतया छन्हु ख। नेपाल सम्बत कथं थ्व दँया न्हापांगु दिं ख।",
+    "mt": "Nepal Sambat Lunar Year's first day, which falls on Mha Puja during Swanti. It is marked by self-worship at home and Bhintuna rallies with traditional dress and music in the streets.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "नेपाल संवत चांद्र वर्षको पहिलो दिन, जुन स्वन्तिमा महा पूजा पर्दछ। यसलाई घरमा आत्म-पूजा र सडकहरूमा परम्परागत पोशाक र संगीतका साथ भिन्तुना रैलीहरूले चिनो लगाइन्छ।",
+    "chrFvsLead": 0.0,
+    "charSimToOwnNepaliMT": 0.147,
+    "devanagariOnly": false
+   },
+   {
+    "id": "pahan-charhe",
+    "en": "A three-day spring festival of Kathmandu beginning on the fourteenth day of the dark fortnight of Chilla, when mother goddesses (Ajima) are carried in palanquins to meet, families feast with guests, and married daughters return home.",
+    "refLead": "पाहां चह्रे वा पासा चह्रे नेपालमन्दःया छगू तःधंगु नखः ख। थ्व नखलय् थीथी थासय् जात्रा, दबूप्याखं, लुकुमांद्यःया पुजा, सल ब्वाकिगु आदि यासें हनिगु या।",
+    "mt": "काठमाण्डूया तीन दिनया वसन्त महोत्सव चिल्लाया अँध्यारो दुहप्ताया चौबिसौं दँय् शुरु जुइ, थ्व इलय् मां देवी (अजिमा) पलान्क्विनय् ब्वलनाच्वंगु दु, परिवारं मेम्हालय् भोज याइ, व बिहे यानादीगु छोरीपिं घरय् वंगु दु ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "चिल्लाको अँध्यारो चौबीस दिनको चौधौं दिनमा सुरु हुने काठमाडौंको तीन दिने वसन्त पर्व, जब आमा देवी (अजिमा) हरूलाई भेट्न पाल्किनमा बोकिन्छ, परिवारहरू अतिथिहरूसँग भोज गर्छन् र विवाहित छोरीहरू घर फर्कन्छन्।",
+    "chrFvsLead": 18.0,
+    "charSimToOwnNepaliMT": 0.399,
+    "devanagariOnly": true
+   },
+   {
+    "id": "rato-machhindranath-jatra",
+    "en": "Lalitpur's great chariot festival, in which a towering wooden chariot of the rain deity Bunga Dyah (Rato Machhindranath) is built at Pulchowk and pulled through Patan over about a month, ending with the Bhoto Jatra at Jawalakhel.",
+    "refLead": "बुंग द्यः जात्रा नेपाःया यल जिल्लाया जात्रा ख। थुकियात खेँ भासय् रातो मत्सेन्द्रनाथको जात्रा नं धाइगु या।",
+    "mt": "लालिटपुरया महान रथ जात्रा, थ्व पर्वय् बाः देवता Bunga Dyah (Rato Machhindranath)या रथ पुल्चोकय् निर्माण याइ । थ्व रथ एक महिना तक पाटन वनाः जालाःखेलय् Bhoto Jatraं समापन जुल ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "ललितपुरको ठूलो रथ महोत्सव, जसमा वर्षा देवता बुङ्गा दैह (रातो मच्छिन्द्रनाथ) को एक टावर काठको रथ पुलचोकमा बनाइन्छ र लगभग एक महिनासम्म पाटन मार्फत तानिन्छ, जोवालखेलमा भोटो यात्रासँग समाप्त हुन्छ।",
+    "chrFvsLead": 17.6,
+    "charSimToOwnNepaliMT": 0.444,
+    "devanagariOnly": false
+   },
+   {
+    "id": "samyak-mahadan",
+    "en": "A Newar Buddhist almsgiving festival held once every five years at Nag Bahal in Patan, where well over a hundred images of Dipankara Buddha are gathered and devotees give alms to their keepers and to the Buddhist community.",
+    "refLead": "इल्हने सम्यक यलया छगू तःधंगु व नांजाःगु बौद्ध पर्व-परम्परा खः । थ्व पर्व विशेष यानाः 'दान' वा 'दान पारमिता'या प्रतीक कथं हनेगु याइ ।",
+    "mt": "A Newar Buddhist almsgiving festival held once every five years at Nag Bahal in Patan, where well over a hundred images of Dipankara Buddha are gathered and devotees give alms to their keepers and to the Buddhist community.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "प्रत्येक पाँच वर्षमा एक पटक पाटनको नागबहालमा आयोजित हुने नेवार बौद्ध दानोत्सवमा दीपाङ्कर बुद्धका सयभन्दा बढी मूर्तिहरू जम्मा हुन्छन् र भक्तजनहरूले आफ्ना संरक्षक र बौद्ध समुदायलाई दान दिन्छन्।",
+    "chrFvsLead": 0.0,
+    "charSimToOwnNepaliMT": 0.131,
+    "devanagariOnly": false
+   },
+   {
+    "id": "sithi-nakha",
+    "en": "A Newar festival on the sixth day of the bright fortnight of Jestha (May–June), when communities clean wells, ponds and stone spouts before the monsoon and honour Kumar (Kartikeya), the son of Shiva and Parvati.",
+    "refLead": "सिथिनखः वा कुमार षष्ठि वा कुमार खस्थिः छगू नेवाः नखः खः। थ्व नखः तछलाथ्व षष्ठी खुनु हनिगु या।",
+    "mt": "Jestha (मे–जून)या चमकदार दुहप्ताया छथ्या दिनय् न्ह्याइगु एक Newar फेस्टिभल, थ्व हे इलय् समुदायं मनसुन न्ह्यः कुँ, तालाब व पत्थरया नाला सफा यानाः शिव व पार्वतीया पुत्र कुमार (Kartikeya)यात सम्मान याइ ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "जेठ (मई–जून) को चम्किलो चौबीस दिनको छैटौं दिनमा एक नवर पर्व, जब समुदायहरूले मनसुन अघि कुवाहरू, पोखरीहरू र पत्थरका स्पुटहरू सफा गर्छन् र शिव र पार्वतीका छोरा कुमार (कार्तिकेय) लाई सम्मान गर्दछन्।",
+    "chrFvsLead": 14.7,
+    "charSimToOwnNepaliMT": 0.49,
+    "devanagariOnly": false
+   },
+   {
+    "id": "swanti-tihar",
+    "en": "The Newar festival of lights, the counterpart of Tihar, honouring crows, dogs, cows, the goddess Lakshmi, the self (Mha Puja, which opens the Nepal Sambat New Year) and brothers (Kija Puja).",
+    "refLead": "स्वन्ति नेवाःतेगु छगू नखः ख। थ्व नखः मोहनि नखः धुंका वइ।",
+    "mt": "तिहारया विपरीत, कारा, कुखुरा, गाई, देवी लक्ष्मी, स्वयं (मह पूजा, नेपाली सम्बात नववर्षया शुरुवात) व भाइबहिनी (किजा पूजा)यात सम्मान याइम्ह न्यूर लाइट फेस्टिवल ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "तिहारको प्रतिरूप, काग, कुकुर, गाई, देवी लक्ष्मी, आफैं (मह पूजा, जसले नेपाल संवत नयाँ वर्ष खोल्दछ) र भाइबहिनी (किजा पूजा) को सम्मान गर्ने दीपावली।",
+    "chrFvsLead": 11.5,
+    "charSimToOwnNepaliMT": 0.664,
+    "devanagariOnly": true
+   },
+   {
+    "id": "yenya-indra-jatra",
+    "en": "An eight-day street festival of Kathmandu in the month of Yanla, opened by raising Indra's pole at Hanuman Dhoka and including the chariot procession of the living goddess Kumari, masked dances and displays of Bhairav.",
+    "refLead": "येँया(अंग्रेजी:Yenya वा Indra Jātrā , खें भाय:इन्द्रजात्रा) वा येंया, येँ व नेपाः यागु दकसें तःधंगु जात्रा ख। येँया धाइगु हे येँयागु जात्रा ख।",
+    "mt": "An eight-day street festival of Katmandu in the month of Yanla, opened by raising Indra's pole at Hanuman Dhoka and including the chariot procession of the living goddess Kumari, masked dances and displays of Bhairav.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "यान्ला महिनामा काठमाडौंको एक आठ दिनको सडक महोत्सव, हनुमान ढोकामा इन्द्रको पोल उठाएर खोलिन्छ र जीवित देवी कुमारीको रथयात्रा, मास्के नृत्यहरू र भैरवको प्रदर्शनी समावेश छ।",
+    "chrFvsLead": 3.3,
+    "charSimToOwnNepaliMT": 0.136,
+    "devanagariOnly": false
+   },
+   {
+    "id": "yomari-punhi",
+    "en": "The Newar rice-harvest festival on the full moon of Thinla (November–December), when families make yomari dumplings from new rice, offer them to Annapurna and store them in the grain basket.",
+    "refLead": "योमरी पुन्हिनेपाल सम्बतया थिंला पुन्हि खुन्हु हनिगु नखः ख। थ्व नखः बिले योमरी नयेगु या।",
+    "mt": "Thinla (नोभेम्बर–डिसेम्बर)या पूर्ण चन्द्रमाय् जूगु Newar Rice-harvest festival, गुकथं परिवारतय्सं नया भातं yomari dumplings तयार याना, अन्नापुर्नयात बिउगु व अनाज बाकसय् जमा याःगु खः ।",
+    "mtLabel": "nepal-bhasa-like",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "Thinla (नोभेम्बर–डिसेम्बर) को पूर्ण चन्द्रमामा Newar चामल-खेती उत्सव, जब परिवारहरूले नयाँ चामलबाट yomari dumplings बनाउँछन्, तिनीहरूलाई Annapurna प्रस्ताव र तिनीहरूलाई अनाज बास्केटमा भण्डारण।",
+    "chrFvsLead": 13.2,
+    "charSimToOwnNepaliMT": 0.543,
+    "devanagariOnly": false
+   },
+   {
+    "id": "kwati",
+    "en": "Kwati is a thick soup of mixed sprouted beans eaten on Gunhu Punhi, the Gunla full moon that coincides with Janai Purnima. A warming food for farmers in the rice-planting season, it is often said to need nine beans, though elders dispute any fixed number.",
+    "refLead": "क्वाति धाःगु छता त्वँसा ख। क्वाति धाःगु खँग्वः क्वा व ति खँग्वः स्वाना दयावःगु ख गुकिया अर्थ क्वाःगु ति ख।",
+    "mt": "Kwati is a thick soup of mixed sprouted beans eaten on Gunhu Punhi, the Gunla full moon that coincides with Janai Purnima. A warming food for farmers in rice-planting season, it is often said to need nine beans, though elders dispute any fixed number.",
+    "mtLabel": "undetermined",
+    "mtAsNepaliLabel": "nepali-like",
+    "mtAsNepali": "गुँला पूर्णिमा, जुन जनै पूर्णिमासँग मेल खान्छ, गुन्हु पुन्हिमा खाइने मिश्रित बीउहरूको मोटो सूप हो। चामल रोप्ने सिजनमा किसानहरूका लागि एक गर्मी खानेकुरा, यो प्रायः नौ बीउहरू आवश्यक छ भनिन्छ, यद्यपि बुढापाकाहरूले कुनै निश्चित संख्या विवाद गर्छन्।",
+    "chrFvsLead": 0.0,
+    "charSimToOwnNepaliMT": 0.0,
+    "devanagariOnly": false
+   }
+  ]
+ },
+ "gatitosProbe": {
+  "n": 100,
+  "exactInGatitosTargets": 0,
+  "rate": 0.0,
+  "examples": [
+   {
+    "en": "newari",
+    "gatitos": [
+     "नेवा"
+    ],
+    "mt": "निवारिया न्यवेरी (newari newari) –"
+   },
+   {
+    "en": "yes",
+    "gatitos": [
+     "ख"
+    ],
+    "mt": ", but I don’t know how to do it in"
+   },
+   {
+    "en": "hello",
+    "gatitos": [
+     "ज्वजलपा"
+    ],
+    "mt": "हेल्लो, hello, hallo, hello , "
+   },
+   {
+    "en": "how are you",
+    "gatitos": [
+     "म्हं फु ला"
+    ],
+    "mt": "ह्युअर इज यु ? (ह्युअर इज यू ?)"
+   },
+   {
+    "en": "okay",
+    "gatitos": [
+     "ज्यू",
+     "ख"
+    ],
+    "mt": "2017 © All rights reserved."
+   },
+   {
+    "en": "thank you",
+    "gatitos": [
+     "सुभाय्"
+    ],
+    "mt": "धन्यवाद, धन्यबाद ।"
+   },
+   {
+    "en": "the",
+    "gatitos": [
+     "व"
+    ],
+    "mt": "the the the the – the – the, the – the"
+   },
+   {
+    "en": "you",
+    "gatitos": [
+     "छित",
+     "थाकु"
+    ],
+    "mt": "’t have to worry about it, you can do"
+   },
+   {
+    "en": "good morning",
+    "gatitos": [
+     "भिं सुथ"
+    ],
+    "mt": "गुड मॉर्निंग (गुड मोर्निङ) :"
+   },
+   {
+    "en": "what",
+    "gatitos": [
+     "छु"
+    ],
+    "mt": "s wrong with you, what can I do for you?"
+   },
+   {
+    "en": "why",
+    "gatitos": [
+     "छ्या"
+    ],
+    "mt": "why not ?, धैगु प्रश्नया जवा"
+   },
+   {
+    "en": "good",
+    "gatitos": [
+     "बांला",
+     "भिं"
+    ],
+    "mt": "good, good, good good, good , good good"
+   },
+   {
+    "en": "how are you doing",
+    "gatitos": [
+     "छि त गथे च्वं"
+    ],
+    "mt": "ह्यु आर यु हूइंग हुइंग, ह्यु आर यू "
+   },
+   {
+    "en": "how",
+    "gatitos": [
+     "गेनां"
+    ],
+    "mt": "do it ?, how to do it in English,"
+   },
+   {
+    "en": "well",
+    "gatitos": [
+     "बालां",
+     "सुभाय्"
+    ],
+    "mt": "2019, we are in the middle of"
+   },
+   {
+    "en": "what are you doing",
+    "gatitos": [
+     "छु याना चोव्ना"
+    ],
+    "mt": "छु याये मफइगु दु ?, छु यानागु दु ?"
+   },
+   {
+    "en": "i love you",
+    "gatitos": [
+     "जी छन्त मतिन याना"
+    ],
+    "mt": "इ लाभ यु लभ यू, आइ लभ यु योर लाइफ"
+   },
+   {
+    "en": "sorry",
+    "gatitos": [
+     "छ्यमा",
+     "ल्वापू"
+    ],
+    "mt": "sorry sorry sorry sorry, sorry sorry sorry.. sorry sorry"
+   },
+   {
+    "en": "through",
+    "gatitos": [
+     "मार्फत",
+     "खे"
+    ],
+    "mt": "of the Holy Spirit, through our Lord Jesus Christ, through"
+   },
+   {
+    "en": "where are you from",
+    "gatitos": [
+     "छी गना ना झा यू"
+    ],
+    "mt": "थ्व हे खँय् ताःहाकः वयाच्वनीगु दु ।"
+   },
+   {
+    "en": "thanks",
+    "gatitos": [
+     "सुभाय्"
+    ],
+    "mt": "for sharing your experiences with us, thank you very much"
+   },
+   {
+    "en": "please",
+    "gatitos": [
+     "बिन्ति",
+     "क्रिप्या"
+    ],
+    "mt": "me know how to do it, please don't for"
+   },
+   {
+    "en": "and",
+    "gatitos": [
+     "व"
+    ],
+    "mt": "अले अनं नं अनं नं व हे दु ।"
+   },
+   {
+    "en": "when",
+    "gatitos": [
+     "गबले"
+    ],
+    "mt": "when when when when, when when when where when when when"
+   },
+   {
+    "en": "nice",
+    "gatitos": [
+     "बांला"
+    ],
+    "mt": "nice, nice, nice , nice, Nice, nice"
+   },
+   {
+    "en": "dear customer",
+    "gatitos": [
+     "जिमी ग्राहक"
+    ],
+    "mt": "दयनीय ग्राहक दाजुभाइ व दिदीबहिनीत,"
+   },
+   {
+    "en": "are",
+    "gatitos": [
+     "द"
+    ],
+    "mt": "we, or are we not, the people of the world"
+   },
+   {
+    "en": "really",
+    "gatitos": [
+     "धाथें",
+     "खास",
+     "यथार्थ"
+    ],
+    "mt": "धैगु खँय्, वास्तवय् नं हे ।"
+   },
+   {
+    "en": "have",
+    "gatitos": [
+     "ड"
+    ],
+    "mt": "2019-03-07 "
+   },
+   {
+    "en": "where",
+    "gatitos": [
+     "गना"
+    ],
+    "mt": "where the where where where where Where where where where"
+   },
+   {
+    "en": "beautiful",
+    "gatitos": [
+     "बाँलामा मैज्यू"
+    ],
+    "mt": "beautiful beautiful beautiful beautiful Beautiful beautiful beautiful beautiful lovely beautiful beautiful beautiful"
+   },
+   {
+    "en": "thought",
+    "gatitos": [
+     "बिचा",
+     "नुगखँ"
+    ],
+    "mt": "2019-03-07 "
+   },
+   {
+    "en": "yeah",
+    "gatitos": [
+     "ख"
+    ],
+    "mt": "yeah yes yeah yeah yeaah yeah, ye"
+   },
+   {
+    "en": "who",
+    "gatitos": [
+     "सु",
+     "स्वेगु"
+    ],
+    "mt": "who, who, who , who, whom, who"
+   },
+   {
+    "en": "that",
+    "gatitos": [
+     "वो"
+    ],
+    "mt": "that that that that the that that that it that that that"
+   },
+   {
+    "en": "honey",
+    "gatitos": [
+     "कस्ति",
+     "यम्ह"
+    ],
+    "mt": "हे दु, तर गुकिं स्वापू व स्वापूया"
+   },
+   {
+    "en": "for",
+    "gatitos": [
+     "यात‌",
+     "निमितिनं"
+    ],
+    "mt": "for, for for, for, for , for,"
+   },
+   {
+    "en": "great",
+    "gatitos": [
+     "महान्",
+     "बला म भिमा मनु"
+    ],
+    "mt": "great, great great, great big, great big."
+   },
+   {
+    "en": "how old are you",
+    "gatitos": [
+     "छी गुली बर्स"
+    ],
+    "mt": "गुकथंया उमेर दुगु ?"
+   },
+   {
+    "en": "which",
+    "gatitos": [
+     "गुचा",
+     "गुपति"
+    ],
+    "mt": "s to the 1970s and 8"
+   }
+  ],
+  "note": "GATITOS is CC BY 4.0, human-translated by Google; the MADLAD training set may overlap with similar lexica, so this is not a clean held-out test."
+ }
+}

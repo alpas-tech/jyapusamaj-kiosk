@@ -1,0 +1,177 @@
+{
+ "_meta": {
+  "what": "Experiment: re-synthesise 6 Nepal Bhasa topic leads with facebook/mms-tts-new sentence by sentence (ASCII colon after Devanagari spoken as visarga ः; best of 4 seeds per sentence chosen by MMS-1b-all `new` ASR CER; 0.35 s pauses) and compare with whole-text synthesis at the stored production seed. Run 2026-12-24, CPU.",
+  "topicsChosen": "the 4 topic leads that write visarga as an ASCII colon (bhujimol-script, bisket-jatra, lalitpur-city, nepal-bhasa) and the 2 other worst-scoring leads (dapha-bhajan, charya-nritya)",
+  "metric": "CER vs the lead text with ASCII colon mapped to ः, NFC, punctuation and spaces removed (slightly different from nb-asr-check.json, so baselines differ a little from the production-clip figures)",
+  "caveat": "Seeds were picked with the same ASR that scores the result, so the improvement is optimistic (selection bias). It shows the ASR hears these versions better, not that they sound right to a Newar listener. Audio stays in the scratchpad only; nothing replaced in public/media. Text is the sourced Nepal Bhasa Wikipedia lead (CC BY-SA 4.0), not machine text.",
+  "meanBaselineCER": 0.338,
+  "meanSentenceResynthCER": 0.28,
+  "improved": 5,
+  "n": 6,
+  "status": "automatic measurement; native review still required"
+ },
+ "results": [
+  {
+   "id": "bhujimol-script",
+   "file": "new-bhujimol-script.wav",
+   "text": "भुजिंम्व: लिपि। भुंजिम्वः लिपि नेपालभाषाया छगू लिपि ख। थ्व नेपाललिपिया दकलय् पुलांगु लिपि ख।",
+   "source": "Nepal Bhasa Wikipedia lead via content/translations/new/entities.json (CC BY-SA 4.0)",
+   "baselineWholeTextCER": 0.171,
+   "sampleCER": 0.224,
+   "sentences": [
+    {
+     "sentence": "भुजिंम्व: लिपि।",
+     "seed": 1039,
+     "cer": 0.462,
+     "asr": "हुजिम्‍ह लि दी"
+    },
+    {
+     "sentence": "भुंजिम्वः लिपि नेपालभाषाया छगू लिपि ख।",
+     "seed": 1123,
+     "cer": 0.219,
+     "asr": "भुं लिमवं लिपि निपाल बासाया छगू लिपि"
+    },
+    {
+     "sentence": "थ्व नेपाललिपिया दकलय् पुलांगु लिपि ख।",
+     "seed": 1194,
+     "cer": 0.129,
+     "asr": "थ्‍व नेपालिपियाः दकलय् पुलांगु लिपि"
+    }
+   ],
+   "seconds": 9.45
+  },
+  {
+   "id": "bisket-jatra",
+   "file": "new-bisket-jatra.wav",
+   "text": "बिस्का जात्रा। बिस्का जात्रा बाय् बिस्काः जात्रा (नेपाललिपिइ: 𑐧𑐶𑐳𑑂𑐎𑐵 𑐖𑐵𑐟𑑂𑐬𑐵, 𑐧𑐶𑐳𑑂𑐎𑐵𑑅 𑐖𑐵𑐟𑑂𑐬𑐵), बाय् बिस्केट जात्रा (नेपाली बाय् खँय् भासय्) भक्तपुर, थिमि व इमिगु जलाःखलाः थासय् बैशाख लाय् दँय्-दसं हनीगु छगू नखः ख।",
+   "source": "Nepal Bhasa Wikipedia lead via content/translations/new/entities.json (CC BY-SA 4.0)",
+   "baselineWholeTextCER": 0.304,
+   "sampleCER": 0.275,
+   "sentences": [
+    {
+     "sentence": "बिस्का जात्रा।",
+     "seed": 1013,
+     "cer": 0.167,
+     "asr": "बिस्का जा ता"
+    },
+    {
+     "sentence": "बिस्का जात्रा बाय् बिस्काः जात्रा (नेपाललिपिइ: 𑐧𑐶𑐳𑑂𑐎𑐵 𑐖𑐵𑐟𑑂𑐬𑐵, 𑐧𑐶𑐳𑑂𑐎𑐵𑑅 𑐖𑐵𑐟𑑂𑐬𑐵), बाय् बिस्केट जात्रा (नेपाली बाय् खँय् भासय्) भक्तपुर, थिमि व इमिगु जलाःखलाः थासय् बैशाख लाय् दँय्-दसं हनीगु छगू नखः ख।",
+     "seed": 1110,
+     "cer": 0.264,
+     "asr": "बिस्कां जात्रा बाय् बिस्काः जात्रा नेपालि पिय बाय् बिस्‍केक जात्रा नेपालि बाय् खँय् भासय् भक्तपुर थिमि व किमिगु जवाः खला थासय् बसात लाय् दँय् दँसं हनिगु छगू नखः"
+    }
+   ],
+   "seconds": 16.11
+  },
+  {
+   "id": "lalitpur-city",
+   "file": "new-lalitpur-city.wav",
+   "text": "यल। यल नेपा: देय् या राजधानी लिक्कसं च्वंगु व निगूगु तधंगु सहर ख: । थ्व सहर नेपाःगा: स्वनिग:या छगु सहर नं खः ।",
+   "source": "Nepal Bhasa Wikipedia lead via content/translations/new/entities.json (CC BY-SA 4.0)",
+   "baselineWholeTextCER": 0.282,
+   "sampleCER": 0.235,
+   "sentences": [
+    {
+     "sentence": "यल।",
+     "seed": 1026,
+     "cer": 0.5,
+     "asr": "ल"
+    },
+    {
+     "sentence": "यल नेपा: देय् या राजधानी लिक्कसं च्वंगु व निगूगु तधंगु सहर ख: ।",
+     "seed": 1110,
+     "cer": 0.2,
+     "asr": "बियं नेपा दे या राधानी लिक्‍कसं च्‍वंगु व निगूगु तधंगु सह खः"
+    },
+    {
+     "sentence": "थ्व सहर नेपाःगा: स्वनिग:या छगु सहर नं खः ।",
+     "seed": 1207,
+     "cer": 0.273,
+     "asr": "थ‍व शहर निपालाः स‍ुनिगःया छगू शहर नं खः"
+    }
+   ],
+   "seconds": 10.84
+  },
+  {
+   "id": "nepal-bhasa",
+   "file": "new-nepal-bhasa.wav",
+   "text": "नेपालभाषा। नेपालभाषा (नेपाल लिपिइ: 𑐣𑐾𑐥𑐵𑐮𑐨𑐵𑐲𑐵, मेमेगु नां: नेपा भाय्, नेवाः भाय्) नेपाःया छगू प्राचीन व मू भाषा खः। नेपालभाषाया वाङ्मय नेपाःया वाङ्मयय् अद्वितीय स्थान दु।",
+   "source": "Nepal Bhasa Wikipedia lead via content/translations/new/entities.json (CC BY-SA 4.0)",
+   "baselineWholeTextCER": 0.42,
+   "sampleCER": 0.29,
+   "sentences": [
+    {
+     "sentence": "नेपालभाषा।",
+     "seed": 1000,
+     "cer": 0.333,
+     "asr": "नेपाल ला"
+    },
+    {
+     "sentence": "नेपालभाषा (नेपाल लिपिइ: 𑐣𑐾𑐥𑐵𑐮𑐨𑐵𑐲𑐵, मेमेगु नां: नेपा भाय्, नेवाः भाय्) नेपाःया छगू प्राचीन व मू भाषा खः।",
+     "seed": 1136,
+     "cer": 0.28,
+     "asr": "नेपालगासा नेपाल लिपहे मेमेगु नां नेपा भाय् न्ेवाः भाय् न्ेपाया छःगू प्राचिन व मू भासय् खः"
+    },
+    {
+     "sentence": "नेपालभाषाया वाङ्मय नेपाःया वाङ्मयय् अद्वितीय स्थान दु।",
+     "seed": 1220,
+     "cer": 0.298,
+     "asr": "नेपाल भाःसाया वा मय नेपाःया वा मय अजुमितिइ स्‍थान दु"
+    }
+   ],
+   "seconds": 14.7
+  },
+  {
+   "id": "dapha-bhajan",
+   "file": "new-dapha-bhajan.wav",
+   "text": "दाफा। दाफा संगीत छगु प्रकारया नेवाः संगीत ख। थी-थी राग व तालय् आधारित जूगुलिं थ्व संगीतया विधा छता शास्त्रीय संगीत ख।",
+   "source": "Nepal Bhasa Wikipedia lead via content/translations/new/entities.json (CC BY-SA 4.0)",
+   "baselineWholeTextCER": 0.452,
+   "sampleCER": 0.333,
+   "sentences": [
+    {
+     "sentence": "दाफा।",
+     "seed": 1013,
+     "cer": 0.25,
+     "asr": "दाना"
+    },
+    {
+     "sentence": "दाफा संगीत छगु प्रकारया नेवाः संगीत ख।",
+     "seed": 1097,
+     "cer": 0.29,
+     "asr": "दाफा सनित छगू प्रकारया न्ेवाः सननित"
+    },
+    {
+     "sentence": "थी-थी राग व तालय् आधारित जूगुलिं थ्व संगीतया विधा छता शास्त्रीय संगीत ख।",
+     "seed": 1233,
+     "cer": 0.397,
+     "asr": "छी थी राग व तालय् आधारया जूगुलिं थ्‍व सन्‍दि तयाः बिनाःसताः शास्‍त्रीया सन्‍नित"
+    }
+   ],
+   "seconds": 12.72
+  },
+  {
+   "id": "charya-nritya",
+   "file": "new-charya-nritya.wav",
+   "text": "चर्या। चर्या छगु कथंया प्याखँ ख।",
+   "source": "Nepal Bhasa Wikipedia lead via content/translations/new/entities.json (CC BY-SA 4.0)",
+   "baselineWholeTextCER": 0.4,
+   "sampleCER": 0.32,
+   "sentences": [
+    {
+     "sentence": "चर्या।",
+     "seed": 1039,
+     "cer": 0.4,
+     "asr": "सर या"
+    },
+    {
+     "sentence": "चर्या छगु कथंया प्याखँ ख।",
+     "seed": 1123,
+     "cer": 0.3,
+     "asr": "चल‍या छगू कथंया प्‍याखं"
+    }
+   ],
+   "seconds": 4.33
+  }
+ ]
+}

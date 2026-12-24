@@ -1,0 +1,482 @@
+{
+ "_meta": {
+  "source": "Google SMOL dataset, GATITOS English→Newari lexicon (https://huggingface.co/datasets/google/smol, file gatitos/en_new.jsonl)",
+  "licence": "CC BY 4.0 (attribute Google, 'SMOL / GATITOS')",
+  "retrieved": "2026-12-23",
+  "status": "sourced-unverified, word-level, context-free — NOT for display",
+  "note": "Exact (case-insensitive) matches between kiosk English UI labels and GATITOS source entries. GATITOS entries are single words or short phrases translated out of context by contracted translators; sense can be wrong for a UI (e.g. 'Play' → कासा/प्याखँ/नाटक = game/dance/drama) and some targets look Nepali or Sanskrit rather than Nepal Bhasa (flags). Use only as reviewer input alongside the translatewiki values in content/translations/new/ui.json. Nothing was written by the build tooling.",
+  "counts": {
+   "gatitosEntries": 4001,
+   "uiStrings": 235,
+   "matched": 48,
+   "matchedWithoutSourcedValue": 38
+  }
+ },
+ "items": [
+  {
+   "key": "home",
+   "en": "Home",
+   "gatitos": [
+    "छे"
+   ],
+   "alreadySourced": "मू पौ",
+   "flags": []
+  },
+  {
+   "key": "quiz",
+   "en": "Quiz",
+   "gatitos": [
+    "प्रश्नोत्तरी",
+    "न्ह्यस लिस कासा"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "search",
+   "en": "Search",
+   "gatitos": [
+    "मालेउ"
+   ],
+   "alreadySourced": "मालादिसँ",
+   "flags": []
+  },
+  {
+   "key": "back",
+   "en": "Back",
+   "gatitos": [
+    "लिने"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "history",
+   "en": "History",
+   "gatitos": [
+    "बाखँ",
+    "इतिहास"
+   ],
+   "alreadySourced": "इतिहास",
+   "flags": []
+  },
+  {
+   "key": "practice",
+   "en": "Practice",
+   "gatitos": [
+    "प्रयाश"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "terms",
+   "en": "Terms",
+   "gatitos": [
+    "सर्त"
+   ],
+   "alreadySourced": "खँग्वः",
+   "flags": [
+    "Nepali spelling of 'condition'"
+   ]
+  },
+  {
+   "key": "listen",
+   "en": "Listen",
+   "gatitos": [
+    "न्यनेगु",
+    "तायेकेगु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "pause",
+   "en": "Pause",
+   "gatitos": [
+    "पज"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "where",
+   "en": "Where",
+   "gatitos": [
+    "गना"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "when",
+   "en": "Period",
+   "gatitos": [
+    "ई"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "next",
+   "en": "Next",
+   "gatitos": [
+    "मेगु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "previous",
+   "en": "Previous",
+   "gatitos": [
+    "न्हाप्पागु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "play",
+   "en": "Play",
+   "gatitos": [
+    "कासा",
+    "प्याखँ",
+    "नाटक"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "close",
+   "en": "Close",
+   "gatitos": [
+    "बन्द",
+    "तीगु",
+    "दिकेगु"
+   ],
+   "alreadySourced": null,
+   "flags": [
+    "identical to Nepali"
+   ]
+  },
+  {
+   "key": "scene",
+   "en": "Scene",
+   "gatitos": [
+    "दृश्य"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "question",
+   "en": "Question",
+   "gatitos": [
+    "न्ह्यस"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "correct",
+   "en": "Correct!",
+   "gatitos": [
+    "मिलेजु",
+    "ठिक"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "clear",
+   "en": "Clear",
+   "gatitos": [
+    "यचु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "meaning",
+   "en": "Meaning",
+   "gatitos": [
+    "माने",
+    "धायेगु",
+    "धागु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "start",
+   "en": "Start",
+   "gatitos": [
+    "छुना",
+    "ग्वये",
+    "ह"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "on",
+   "en": "On",
+   "gatitos": [
+    "अंके"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "off",
+   "en": "Off",
+   "gatitos": [
+    "तापा"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "kidsMode",
+   "en": "Kids",
+   "gatitos": [
+    "कय्‍गूचा"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "authenticFootage",
+   "en": "Video",
+   "gatitos": [
+    "भिडियो",
+    "संकिपा"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "architectureDoor",
+   "en": "Architecture",
+   "gatitos": [
+    "स्थापत्य",
+    "शिल्प विद्या",
+    "बनावट"
+   ],
+   "alreadySourced": "सिलाय्‌ज्या",
+   "flags": []
+  },
+  {
+   "key": "clothingDoor",
+   "en": "Dress",
+   "gatitos": [
+    "वस",
+    "तिये"
+   ],
+   "alreadySourced": "वसः",
+   "flags": []
+  },
+  {
+   "key": "delete",
+   "en": "Delete",
+   "gatitos": [
+    "मेटाउन"
+   ],
+   "alreadySourced": null,
+   "flags": [
+    "Nepali infinitive ending -उन"
+   ]
+  },
+  {
+   "key": "drawing",
+   "en": "Drawing",
+   "gatitos": [
+    "चित्र"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "enter",
+   "en": "Explore",
+   "gatitos": [
+    "न्हू न्हूगु ल्वीकेगु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "finish",
+   "en": "Finish",
+   "gatitos": [
+    "सिध्ल"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "foodDoor",
+   "en": "Food",
+   "gatitos": [
+    "नसा",
+    "नयेगु बस्तु"
+   ],
+   "alreadySourced": "नसात्वँसा",
+   "flags": []
+  },
+  {
+   "key": "mute",
+   "en": "Mute",
+   "gatitos": [
+    "मौन"
+   ],
+   "alreadySourced": null,
+   "flags": [
+    "Sanskrit/Nepali loan"
+   ]
+  },
+  {
+   "key": "volume",
+   "en": "Volume",
+   "gatitos": [
+    "ह्याका ट्यु"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "monthN",
+   "en": "Month",
+   "gatitos": [
+    "ला"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "musicDoor",
+   "en": "Music",
+   "gatitos": [
+    "संगीत"
+   ],
+   "alreadySourced": "संगीत",
+   "flags": []
+  },
+  {
+   "key": "play_",
+   "en": "Play",
+   "gatitos": [
+    "कासा",
+    "प्याखँ",
+    "नाटक"
+   ],
+   "alreadySourced": "कासा",
+   "flags": []
+  },
+  {
+   "key": "position",
+   "en": "Position",
+   "gatitos": [
+    "पद"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "reconstructionShort",
+   "en": "Drawing",
+   "gatitos": [
+    "चित्र"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "space",
+   "en": "Space",
+   "gatitos": [
+    "खाली थ्या"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "speed",
+   "en": "Speed",
+   "gatitos": [
+    "गति"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "storyFilm",
+   "en": "Film",
+   "gatitos": [
+    "चलचित्र",
+    "प्याख"
+   ],
+   "alreadySourced": "संकिपा",
+   "flags": []
+  },
+  {
+   "key": "tile",
+   "en": "Piece",
+   "gatitos": [
+    "टुक्रा"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "wellDone",
+   "en": "Well done!",
+   "gatitos": [
+    "बाँ ला त"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "story_",
+   "en": "Story",
+   "gatitos": [
+    "कथा",
+    "बाखह"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "allLanguages",
+   "en": "All",
+   "gatitos": [
+    "दक्व",
+    "सकलें",
+    "फुक्वंए"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "appearance",
+   "en": "Appearance",
+   "gatitos": [
+    "स्वरूप",
+    "उपस्थिति",
+    "रूप"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  },
+  {
+   "key": "themeDay",
+   "en": "Day",
+   "gatitos": [
+    "न्ही"
+   ],
+   "alreadySourced": null,
+   "flags": []
+  }
+ ]
+}

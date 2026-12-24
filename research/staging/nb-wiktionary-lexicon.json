@@ -1,0 +1,5179 @@
+{
+ "_meta": {
+  "source": "English Wiktionary (https://en.wiktionary.org), Category:Newar lemmas and Module:new-IPA",
+  "licence": "CC BY-SA 4.0 (Wiktionary text and Lua modules); attribute 'Wiktionary contributors'",
+  "retrieved": "2026-12-23",
+  "status": "rule-based, unverified",
+  "note": "ipa = output of Wiktionary's rule-based Module:new-IPA applied to the Devanagari spelling (template {{new-IPA|term}} expanded through the MediaWiki API). It is an automatic transcription of the written form, not a recorded or native-verified pronunciation, and does not model Lalitpur (Yala) variation. Glosses are copied from the Wiktionary entry's Newar section. Nothing here was written by the build tooling."
+ },
+ "registryTerms": {
+  "ज्यापू": {
+   "ipa": "[d͡ʑjapuː]",
+   "romanizedInRegistry": "Jyapu"
+  },
+  "तिकिझ्या:": {
+   "ipa": "[tikid͡ʑʱjaː]",
+   "romanizedInRegistry": "tikijhya"
+  },
+  "सँझ्या:": {
+   "ipa": "[sə̃d͡ʑʱjaː]",
+   "romanizedInRegistry": "sanjhya"
+  },
+  "गा:झ्या:": {
+   "ipa": "[ɡaːd͡ʑʱjaː]",
+   "romanizedInRegistry": "gajhya"
+  },
+  "पासुखा झ्या:": {
+   "ipa": "[pasukʰa d͡ʑʱjaː]",
+   "romanizedInRegistry": "pasukha jhya"
+  },
+  "लुँझ्याः": {
+   "ipa": "[lũd͡ʑʱjaː]",
+   "romanizedInRegistry": "lunjhya"
+  },
+  "पौभा": {
+   "ipa": "[pəubʱa]",
+   "romanizedInRegistry": "paubha"
+  },
+  "पुं": {
+   "ipa": "[pũː]",
+   "romanizedInRegistry": "Pun"
+  },
+  "गा": {
+   "ipa": "[ɡa]",
+   "romanizedInRegistry": "gā"
+  },
+  "हाकु पतासि": {
+   "ipa": "[haku pətasi]",
+   "romanizedInRegistry": "hāku patāsi"
+  },
+  "हाकु पर्सि": {
+   "ipa": "[haku pəɾsi]",
+   "romanizedInRegistry": "hāku parsi"
+  },
+  "मिसालं": {
+   "ipa": "[misalə̃ː]",
+   "romanizedInRegistry": "misālan"
+  },
+  "तपालं": {
+   "ipa": "[təpalə̃ː]",
+   "romanizedInRegistry": "tapālan"
+  },
+  "सुरुवा:": {
+   "ipa": "[suɾuwaː]",
+   "romanizedInRegistry": "suruwā"
+  },
+  "सँय कयता": {
+   "ipa": "[sə̃jə kəjəta]",
+   "romanizedInRegistry": "sayn kaytā"
+  },
+  "गुथि": {
+   "ipa": "[ɡutʰi]",
+   "romanizedInRegistry": "guthi"
+  },
+  "ज्यापु समाज यल": {
+   "ipa": "[d͡ʑjapu səmad͡ʑə jələ]",
+   "romanizedInRegistry": "Jyapu Samaj Yala"
+  },
+  "शैक्षिक व आर्थिक उन्नतिया प्रवर्धन, प्रविधियुक्त कृषि हस्तकला व पर्यटन": {
+   "ipa": "[səik̚t͡ɕʰjikə wɔ aɾtʰikə unnətija pɾəwɔɾdʱənə, pɾəwidʱijuktə kɾisi həstəkəla wɔ pəɾjəʈənə]",
+   "romanizedInRegistry": "Shaikshik va arthik unnatiya pravardhan, pravidhiyukta krishi hastakala va paryatan"
+  },
+  "कात्तिक प्याखं": {
+   "ipa": "[kattikə pjakʰə̃ː]",
+   "romanizedInRegistry": "kāttik pyākhaṃ"
+  },
+  "लाखे": {
+   "ipa": "[lakʰe]",
+   "romanizedInRegistry": "lākhe"
+  },
+  "झ्यालिंचा": {
+   "ipa": "[d͡ʑʱjalĩːt͡ɕa]",
+   "romanizedInRegistry": "jhyālinchā"
+  },
+  "पुलुकिसि": {
+   "ipa": "[pulukisi]",
+   "romanizedInRegistry": "Pulukisi"
+  },
+  "गुंला": {
+   "ipa": "[ɡũːla]",
+   "romanizedInRegistry": "Gunla"
+  },
+  "म्हपुजा": {
+   "ipa": "[mʱəpud͡ʑa]",
+   "romanizedInRegistry": "Mha Puja"
+  },
+  "खेलु इता:": {
+   "ipa": "[kʰelu itaː]",
+   "romanizedInRegistry": "khelu itah"
+  },
+  "क्वखा": {
+   "ipa": "[kwɔkʰa]",
+   "romanizedInRegistry": "kwakha"
+  },
+  "त:सिब्व": {
+   "ipa": "[təːsibwɔ]",
+   "romanizedInRegistry": "tahsibwa"
+  },
+  "नःलास्वने": {
+   "ipa": "[nəːlaswɔne]",
+   "romanizedInRegistry": "Nalaswane"
+  },
+  "स्याक्व त्याक्व": {
+   "ipa": "[sjakwɔ tjakwɔ]",
+   "romanizedInRegistry": "Syakwa Tyakwa"
+  },
+  "चालं": {
+   "ipa": "[t͡ɕalə̃ː]",
+   "romanizedInRegistry": "Chalan"
+  },
+  "पाया": {
+   "ipa": "[paja]",
+   "romanizedInRegistry": "Paya"
+  },
+  "कछला": {
+   "ipa": "[kət͡ɕʰəla]",
+   "romanizedInRegistry": "Kachhala"
+  },
+  "लुकु महाद्यः": {
+   "ipa": "[luku məhadjəː]",
+   "romanizedInRegistry": "Luku Mahadyah"
+  },
+  "द्यः ल्वाकेगु": {
+   "ipa": "[djəː lwakeɡu]",
+   "romanizedInRegistry": "Dyah Lwakegu"
+  },
+  "चतांमरि": {
+   "ipa": "[t͡ɕətãːməɾi]",
+   "romanizedInRegistry": "chatanmari"
+  },
+  "बुंग द्यः": {
+   "ipa": "[bũːɡə djəː]",
+   "romanizedInRegistry": "Bunga Dyah"
+  },
+  "सकि मना पुन्हि": {
+   "ipa": "[səki məna punʱi]",
+   "romanizedInRegistry": "Saki Mana Punhi"
+  },
+  "मूस्वां": {
+   "ipa": "[muːswãː]",
+   "romanizedInRegistry": "muswan"
+  },
+  "लक्ष्मी द्य:": {
+   "ipa": "[lək̚t͡ɕʰjmiː djəː]",
+   "romanizedInRegistry": "Lakshmi Dyah"
+  },
+  "सिला": {
+   "ipa": "[sila]",
+   "romanizedInRegistry": "Sila"
+  },
+  "सिला चह्रे": {
+   "ipa": "[sila t͡ɕəhɾe]",
+   "romanizedInRegistry": "Sila Charhe"
+  },
+  "सिला थ्व": {
+   "ipa": "[sila tʰwɔ]",
+   "romanizedInRegistry": "Sila Thwa"
+  },
+  "सिला गा": {
+   "ipa": "[sila ɡa]",
+   "romanizedInRegistry": "Sila Ga"
+  },
+  "गुरुमापा": {
+   "ipa": "[ɡuɾumapa]",
+   "romanizedInRegistry": "Gurumāpā"
+  },
+  "ललित": {
+   "ipa": "[ləlitə]",
+   "romanizedInRegistry": "Lalit"
+  },
+  "धौ": {
+   "ipa": "[dʱəu]",
+   "romanizedInRegistry": "dhau"
+  },
+  "क्वा": {
+   "ipa": "[kwa]",
+   "romanizedInRegistry": "kwa"
+  },
+  "ती": {
+   "ipa": "[tiː]",
+   "romanizedInRegistry": "ti"
+  },
+  "खेन": {
+   "ipa": "[kʰenə]",
+   "romanizedInRegistry": "khen"
+  },
+  "पालु": {
+   "ipa": "[palu]",
+   "romanizedInRegistry": "palu"
+  },
+  "इर्हमधे": {
+   "ipa": "[iɾʱəmədʱe]",
+   "romanizedInRegistry": "irhamadhe"
+  },
+  "एलमाधे": {
+   "ipa": "[eləmadʱe]",
+   "romanizedInRegistry": "elamadhe"
+  },
+  "थिंला": {
+   "ipa": "[tʰĩːla]",
+   "romanizedInRegistry": "Thinla"
+  },
+  "क्वबहा:": {
+   "ipa": "[kwɔbəhaː]",
+   "romanizedInRegistry": "Kwa Baha"
+  },
+  "किपू": {
+   "ipa": "[kipuː]",
+   "romanizedInRegistry": "Kipu"
+  },
+  "यल लायकु": {
+   "ipa": "[jələ lajəku]",
+   "romanizedInRegistry": "Yala Layaku"
+  },
+  "नेवाः": {
+   "ipa": "[newaː]",
+   "romanizedInRegistry": "Newa"
+  },
+  "भूस्याः": {
+   "ipa": "[bʱuːsjaː]",
+   "romanizedInRegistry": "bhusyāḥ"
+  },
+  "धिमय्": {
+   "ipa": "[dʱimɛː]",
+   "romanizedInRegistry": "dhimay"
+  },
+  "मा धिमे": {
+   "ipa": "[ma dʱime]",
+   "romanizedInRegistry": "mā dhime"
+  },
+  "पस्ता खिं": {
+   "ipa": "[pəsta kʰĩː]",
+   "romanizedInRegistry": "pastā khin"
+  },
+  "कोकिल मुहाली": {
+   "ipa": "[kokilə muhaliː]",
+   "romanizedInRegistry": "Kokil Muhaali"
+  },
+  "भमरा मुहाल": {
+   "ipa": "[bʱəməɾa muhalə]",
+   "romanizedInRegistry": "Bhamara muhali"
+  },
+  "रोशमुहाली": {
+   "ipa": "[ɾosəmuhaliː]",
+   "romanizedInRegistry": "Rosh muhaali"
+  },
+  "नाय खिं": {
+   "ipa": "[najə kʰĩː]",
+   "romanizedInRegistry": "nāy khin"
+  },
+  "पोंगा": {
+   "ipa": "[poːmɡa]",
+   "romanizedInRegistry": "pongā"
+  },
+  "ताः": {
+   "ipa": "[taː]",
+   "romanizedInRegistry": "tāḥ"
+  },
+  "महर्जन": {
+   "ipa": "[məhəɾd͡ʑənə]",
+   "romanizedInRegistry": "Maharjan"
+  },
+  "डंगोल": {
+   "ipa": "[ɖə̃ːɡolə]",
+   "romanizedInRegistry": "Dangol"
+  },
+  "ज्वजलपा": {
+   "ipa": "[d͡ʑwɔd͡ʑələpa]",
+   "romanizedInRegistry": "jwajalapā"
+  },
+  "लसकुस": {
+   "ipa": "[ləsəkusə]",
+   "romanizedInRegistry": "lasakusa"
+  },
+  "सुभाय्": {
+   "ipa": "[subʱæː]",
+   "romanizedInRegistry": "subhāy"
+  },
+  "म्हं फु ला?": {
+   "ipa": "[mʱə̃ː pʰu la?]",
+   "romanizedInRegistry": "mhaṅ phu lā?"
+  },
+  "तारेमाम": {
+   "ipa": "[taɾemamə]",
+   "romanizedInRegistry": "tāremāma"
+  },
+  "भवान सरन": {
+   "ipa": "[bʱəwanə səɾənə]",
+   "romanizedInRegistry": "bhavāna sarana"
+  },
+  "भिंतुना": {
+   "ipa": "[bʱĩːtuna]",
+   "romanizedInRegistry": "bhintunā"
+  },
+  "न्हू दँया भिंतुना": {
+   "ipa": "[nʱuː də̃ja bʱĩːtuna]",
+   "romanizedInRegistry": "nhū daṁyā bhintunā"
+  },
+  "छिगू नां छु ?": {
+   "ipa": "[t͡ɕʰiɡuː nãː t͡ɕʰu ?]",
+   "romanizedInRegistry": "chigū nāṅ chu?"
+  },
+  "जिगू नां ... खः।": {
+   "ipa": "[d͡ʑiɡuː nãː .. kʰəː ]",
+   "romanizedInRegistry": "jigū nāṅ ... khaḥ"
+  },
+  "बांलाः": {
+   "ipa": "[bãːlaː]",
+   "romanizedInRegistry": "bānlāḥ"
+  },
+  "पासा": {
+   "ipa": "[pasa]",
+   "romanizedInRegistry": "pāsā"
+  },
+  "थौं": {
+   "ipa": "[tʰəũː]",
+   "romanizedInRegistry": "thaun"
+  },
+  "कन्हय्": {
+   "ipa": "[kənʱɛː]",
+   "romanizedInRegistry": "kanhay"
+  },
+  "म्हिगः": {
+   "ipa": "[mʱiɡəː]",
+   "romanizedInRegistry": "mhigaḥ"
+  },
+  "ध्यबा": {
+   "ipa": "[dʱjəba]",
+   "romanizedInRegistry": "dhyabā"
+  },
+  "गुलि": {
+   "ipa": "[ɡuli]",
+   "romanizedInRegistry": "guli"
+  },
+  "जिं थू ।": {
+   "ipa": "[d͡ʑĩː tʰuː  ]",
+   "romanizedInRegistry": "jiṅ thū"
+  },
+  "जिं मस्यू ।": {
+   "ipa": "[d͡ʑĩː məsjuː  ]",
+   "romanizedInRegistry": "jiṅ masyū"
+  },
+  "प्वाः जायेक न": {
+   "ipa": "[pwaː d͡ʑajekə nə]",
+   "romanizedInRegistry": "pvāḥ jāyeka na"
+  },
+  "भिं चा": {
+   "ipa": "[bʱĩː t͡ɕa]",
+   "romanizedInRegistry": "bhiṅ cā"
+  },
+  "का बाय्": {
+   "ipa": "[ka bæː]",
+   "romanizedInRegistry": "kā bāy"
+  },
+  "ग्वहालि": {
+   "ipa": "[ɡwɔhali]",
+   "romanizedInRegistry": "gvahāli"
+  },
+  "छं नेवाः भाय् सः ला?": {
+   "ipa": "[t͡ɕʰə̃ː newaː bʱæː səː la?]",
+   "romanizedInRegistry": "chaṅ nevāḥ bhāy saḥ lā?"
+  },
+  "नेपालभाषा": {
+   "ipa": "[nepaləbʱasa]",
+   "romanizedInRegistry": "Nepālabhāṣā"
+  },
+  "नेपालवाच": {
+   "ipa": "[nepaləwat͡ɕə]",
+   "romanizedInRegistry": "Nepālavāca"
+  },
+  "नेवाः भाय्": {
+   "ipa": "[newaː bʱæː]",
+   "romanizedInRegistry": "nevāḥ bhāy"
+  },
+  "प्वँहेला": {
+   "ipa": "[pwɔ̃hela]",
+   "romanizedInRegistry": "Pwanhelā"
+  },
+  "चिला": {
+   "ipa": "[t͡ɕila]",
+   "romanizedInRegistry": "Chilā"
+  },
+  "चौला": {
+   "ipa": "[t͡ɕəula]",
+   "romanizedInRegistry": "Chaulā"
+  },
+  "बछला": {
+   "ipa": "[bət͡ɕʰəla]",
+   "romanizedInRegistry": "Bachhalā"
+  },
+  "तछला": {
+   "ipa": "[tət͡ɕʰəla]",
+   "romanizedInRegistry": "Tachhalā"
+  },
+  "दिला": {
+   "ipa": "[dila]",
+   "romanizedInRegistry": "Dilā"
+  },
+  "ञंला": {
+   "ipa": "[nə̃ːla]",
+   "romanizedInRegistry": "Yanlā"
+  },
+  "कौला": {
+   "ipa": "[kəula]",
+   "romanizedInRegistry": "Kaulā"
+  },
+  "अनला": {
+   "ipa": "[ənəla]",
+   "romanizedInRegistry": "Analā"
+  },
+  "द्यः ल्हाय्": {
+   "ipa": "[djəː lʱæː]",
+   "romanizedInRegistry": "dyaḥ lhāy"
+  },
+  "छुमा": {
+   "ipa": "[t͡ɕʰuma]",
+   "romanizedInRegistry": "chumā"
+  },
+  "आरती": {
+   "ipa": "[aɾətiː]",
+   "romanizedInRegistry": "ārati"
+  },
+  "बराह तयेगु": {
+   "ipa": "[bəɾahə təjeɡu]",
+   "romanizedInRegistry": "bahra tayegu"
+  },
+  "बराह चुयेगु": {
+   "ipa": "[bəɾahə t͡ɕujeɡu]",
+   "romanizedInRegistry": "bahra chuyegu"
+  },
+  "ईही": {
+   "ipa": "[iːhiː]",
+   "romanizedInRegistry": "Ihi"
+  },
+  "सनां गुठी": {
+   "ipa": "[sənãː ɡuʈʰiː]",
+   "romanizedInRegistry": "sanah guthi"
+  },
+  "न्हय्नुमा": {
+   "ipa": "[nʱɛːnuma]",
+   "romanizedInRegistry": "nhyenuma"
+  },
+  "अजिमा": {
+   "ipa": "[əd͡ʑima]",
+   "romanizedInRegistry": "Ajima"
+  }
+ },
+ "lemmas": {
+  "अं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mango"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ə̃ː]"
+  },
+  "अंग्रेजी": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "English {{gl|language}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ə̃ːɡɾed͡ʑiː]"
+  },
+  "इस्लाम": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Islam"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[islamə]"
+  },
+  "आलु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "plastic"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[alu]"
+  },
+  "अजा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "paternal grandfather"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əd͡ʑa]"
+  },
+  "कल": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "machine, device"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kələ]"
+  },
+  "आन्ध्रप्रदेश": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{tcl|new|Andhra Pradesh|id=Q1159}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[andʱɾəpɾədesə]"
+  },
+  "ओहायो": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "{{tcl|new|Ohio|id=Q1397}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ohajo]"
+  },
+  "अहङ्कार": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "pride, haughtiness",
+    "egotism, ahamkara"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əhəŋkaɾə]"
+  },
+  "अपा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "brick"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əpa]"
+  },
+  "कँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bronze"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kɛ̃ː]"
+  },
+  "कपाय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cotton"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəpæː]"
+  },
+  "अर्थपूर्ण": {
+   "pos": [
+    "Adjective"
+   ],
+   "glosses": [
+    "meaningful, expressive"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əɾtʰəpuːɾnə]"
+  },
+  "ईं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sickle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ĩː]"
+  },
+  "अल्याख": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|mathematics}} infinity"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əljakʰə]"
+  },
+  "अय्‌लाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "alcohol, distilled beverage"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɛːlaː]"
+  },
+  "कथु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "neck"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kətʰu]"
+  },
+  "उंथ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "camel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ũːtʰə]"
+  },
+  "आखः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "alphabet",
+    "letter (of the alphabet)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[akʰəː]"
+  },
+  "कवं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "skeleton"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəwɔ̃ː]"
+  },
+  "इखुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "swallow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ikʰũː]"
+  },
+  "इमा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "eagle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ima]"
+  },
+  "कय्‌मि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "magpie"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kɛːmi]"
+  },
+  "कल्किझंगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "drongo"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəlkid͡ʑʱə̃ːɡəː]"
+  },
+  "आइतबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Sunday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[aitəbaː]"
+  },
+  "अजि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "paternal grandmother"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əd͡ʑi]"
+  },
+  "अबु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "father"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əbu]"
+  },
+  "अम्पि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "spleen"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əmpi]"
+  },
+  "उसाँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "health"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[usæ̃ː]"
+  },
+  "आफ्वः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "blue lotus"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[apʰwɔː]"
+  },
+  "कपा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "forehead"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəpa]"
+  },
+  "आलुपहः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|physics}} plasticity"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[alupəhəː]"
+  },
+  "अम्बः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "gooseberry"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əmbəː]"
+  },
+  "इसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "raspberry"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[isi]"
+  },
+  "अलःमा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "castor oil plant"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ələːma]"
+  },
+  "कःनि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "maize"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəːni]"
+  },
+  "कस्ति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "honey"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəsti]"
+  },
+  "इमू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "ant"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[imuː]"
+  },
+  "कस्तिहा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "honeybee"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəstiha]"
+  },
+  "एला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cardamom"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ela]"
+  },
+  "अंगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wall"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ə̃ːɡəː]"
+  },
+  "अउल": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "malaria"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[əulə]"
+  },
+  "इहिपा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "marriage"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ihipa]"
+  },
+  "कताँमरी": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "doll"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kətãməɾiː]"
+  },
+  "कलाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wife"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kəlaː]"
+  },
+  "आम्पां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "anus"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ampãː]"
+  },
+  "ईलचं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "clock"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[iːlət͡ɕə̃ː]"
+  },
+  "आय्": {
+   "pos": [],
+   "glosses": [
+    "Used to represent the [æː] sound in Newar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[æː]"
+  },
+  "अय्": {
+   "pos": [],
+   "glosses": [
+    "Used to represent the [ɛː] sound in Newar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɛː]"
+  },
+  "एय्": {
+   "pos": [],
+   "glosses": [
+    "Used to represent the [eɛː] sound in Newar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[eɛː]"
+  },
+  "की": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "insect"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kiː]"
+  },
+  "कि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "grain"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ki]"
+  },
+  "क्षितिज": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "horizon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕʰitid͡ʑə]"
+  },
+  "काय": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "son"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kajə]"
+  },
+  "खा": {
+   "pos": [
+    "Noun",
+    "Noun"
+   ],
+   "glosses": [
+    "glass",
+    "chicken"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰa]"
+  },
+  "खि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "feces"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰi]"
+  },
+  "केब": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "garden"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kebə]"
+  },
+  "कुचाखापा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Dutch door"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kut͡ɕakʰapa]"
+  },
+  "क्वपुझ्याः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "dormer-window"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔpud͡ʑʱjaː]"
+  },
+  "क्वखः घाँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Bermuda grass"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔkʰəː ɡʱæ̃ː]"
+  },
+  "ख्वाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "face"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰwaː]"
+  },
+  "कापः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "textile"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kapəː]"
+  },
+  "खँग्वः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "word"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰə̃ɡwɔː]"
+  },
+  "खँत्वा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "phrase"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰə̃twa]"
+  },
+  "कुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|geometry}} angle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kũː]"
+  },
+  "खुकुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hexagon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰukũː]"
+  },
+  "गंल्वय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "tuberculosis"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡə̃ːlwɔɛː]"
+  },
+  "खिचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "dog"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰit͡ɕa]"
+  },
+  "किसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "elephant"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kisi]"
+  },
+  "क्वतः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "skull"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔtəː]"
+  },
+  "क्वँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bone"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔ̃ɛː]"
+  },
+  "कासा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sport, game"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kasa]"
+  },
+  "गसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "vehicle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡəsa]"
+  },
+  "क्वः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "crow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔː]"
+  },
+  "कुलांझंगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cuckoo"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kulãːd͡ʑʱə̃ːɡəː]"
+  },
+  "क्वँलःखा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "crane"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔ̃ləːkʰa]"
+  },
+  "खुसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "river"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰusi]"
+  },
+  "ख्वबि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "tear (from one's eyes)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰwɔbi]"
+  },
+  "किपू": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "Kirtipur"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kipuː]"
+  },
+  "किचः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "shadow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kit͡ɕəː]"
+  },
+  "किं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "fastener"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kĩː]"
+  },
+  "खिपः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "rope"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰipəː]"
+  },
+  "गालि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "fan (electrical or handheld)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡali]"
+  },
+  "गःपः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "neck"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡəːpəː]"
+  },
+  "गुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "forest"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡũː]"
+  },
+  "गल्छि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "canyon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡəlt͡ɕʰi]"
+  },
+  "गा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "trench"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡa]"
+  },
+  "गल्लिछि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "stream"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡəllit͡ɕʰi]"
+  },
+  "गुँजला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "volcano"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡũd͡ʑəla]"
+  },
+  "कुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "smoke"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kũ]"
+  },
+  "गसु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "etiquette"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡəsu]"
+  },
+  "ख्युं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "darkness"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰjũː]"
+  },
+  "क्वासि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "penis"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwasi]"
+  },
+  "खाता": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bed"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰata]"
+  },
+  "खाखिपः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "plumb bob"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰakʰipəː]"
+  },
+  "गिसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "scriber"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡisa]"
+  },
+  "कुँइँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "knife"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kũĩ]"
+  },
+  "क्वब्वाःलः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "waterfall"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kwɔbwaːləː]"
+  },
+  "ख्वल्चाघाँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "false daisy ({{taxfmt|Eclipta prostrata|species}})"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰwɔlt͡ɕaɡʱæ̃ː]"
+  },
+  "खँग्वःसफू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "dictionary"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kʰə̃ɡwɔːsəpʰuː]"
+  },
+  "ङ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|Dolakhae}} fish"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ŋə]"
+  },
+  "छ": {
+   "pos": [
+    "Numeral"
+   ],
+   "glosses": [
+    "one"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕʰə]"
+  },
+  "चिकित्सक": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "doctor"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕikitsəkə]"
+  },
+  "चा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "night"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕa]"
+  },
+  "चीन": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "China"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕiːnə]"
+  },
+  "घौ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hour"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡʱəu]"
+  },
+  "चि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "salt"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕi]"
+  },
+  "जि": {
+   "pos": [
+    "Pronoun"
+   ],
+   "glosses": [
+    "I"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑi]"
+  },
+  "जः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "light"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑəː]"
+  },
+  "छेँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "house"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕʰẽ]"
+  },
+  "घाँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "grass"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡʱæ̃ː]"
+  },
+  "च्वल्वहं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "flint, flintstone"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwɔlwɔhə̃ː]"
+  },
+  "चाकः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "circle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕakəː]"
+  },
+  "च्याकुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "octagon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕjakũː]"
+  },
+  "चिं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sign, symbol"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕĩː]"
+  },
+  "चिकुला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hemanta ('pre-winter')"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕikula]"
+  },
+  "च्वाम्वःसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "yak"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwamwɔːsa]"
+  },
+  "जवाःज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "animal husbandry"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑəwaːd͡ʑja]"
+  },
+  "घःचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wheel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡʱəːt͡ɕa]"
+  },
+  "च्वापुगुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mountain"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwapuɡũː]"
+  },
+  "ग्याना": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "fear"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡjana]"
+  },
+  "छ्यं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "head"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕʰjə̃ː]"
+  },
+  "छेंगू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "skin"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕʰẽɡuː]"
+  },
+  "गेँसु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "gravity"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡẽsu]"
+  },
+  "जिलंज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "digestion"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑilə̃ːd͡ʑja]"
+  },
+  "जलासें": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "kidney"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑəlasẽ]"
+  },
+  "जीस्वां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "jasmine flower"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑiːswãː]"
+  },
+  "चिकंसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "lychee"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕikə̃ːsi]"
+  },
+  "गुनकेरा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "daffodil"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡunəkeɾa]"
+  },
+  "चाकुहि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sweet potato"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕakuhi]"
+  },
+  "जाकि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "rice"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑaki]"
+  },
+  "जुजु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "king, monarch"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑud͡ʑu]"
+  },
+  "च्वये": {
+   "pos": [
+    "Verb",
+    "Noun"
+   ],
+   "glosses": [
+    "to write",
+    "book"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwɔje]"
+  },
+  "ग्वालि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "heel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡwali]"
+  },
+  "जुये": {
+   "pos": [
+    "Verb"
+   ],
+   "glosses": [
+    "to become"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑuje]"
+  },
+  "चासु": {
+   "pos": [
+    "Noun",
+    "Verb",
+    "Adjective"
+   ],
+   "glosses": [
+    "itch",
+    "to be itchy",
+    "itchy"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕasu]"
+  },
+  "चाःति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sweat"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕaːti]"
+  },
+  "च्वापुखु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "glacier"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwapukʰu]"
+  },
+  "च्वापुहुर": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "avalanche"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwapuhuɾə]"
+  },
+  "चाहिलिगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "travel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕahiliɡu]"
+  },
+  "च्वेगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "writing"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕweɡu]"
+  },
+  "च्वखँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "essay"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕwɔkʰə̃]"
+  },
+  "चिकं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "oil"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕikə̃ː]"
+  },
+  "ग्याये": {
+   "pos": [
+    "Verb"
+   ],
+   "glosses": [
+    "to fear"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡjaje]"
+  },
+  "छिगु": {
+   "pos": [
+    "Pronoun"
+   ],
+   "glosses": [
+    "your, yours"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕʰiɡu]"
+  },
+  "घाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "injury, wound"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡʱaː]"
+  },
+  "घः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|Khvapa}} injury, wound"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɡʱəː]"
+  },
+  "चुसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "knife"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕusi]"
+  },
+  "चिकित्सालय": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hospital"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕikitsaləjə]"
+  },
+  "चेष्टा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "action"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[t͡ɕesʈa]"
+  },
+  "ञ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|Kathmandu}} fish"
+   ],
+   "ipaTemplate": false,
+   "revid": null
+  },
+  "दिल्ली": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "{{tcl|new|Delhi|id=Q1353}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dilliː]"
+  },
+  "तरवार": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sword"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[təɾəwaɾə]"
+  },
+  "दाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "fat"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[daː]"
+  },
+  "ति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "liquid"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ti]"
+  },
+  "तं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "anger"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tə̃ː]"
+  },
+  "दबू प्याखं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "theatre (art form)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dəbuː pjakʰə̃ː]"
+  },
+  "तजिलजि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "culture"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[təd͡ʑiləd͡ʑi]"
+  },
+  "दबू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "theatre (structure)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dəbuː]"
+  },
+  "दबलि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "theatre (structure)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dəbəli]"
+  },
+  "झ्याः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "window"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱjaː]"
+  },
+  "तिसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "jewellery"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tisa]"
+  },
+  "थां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|architecture}} column"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tʰãː]"
+  },
+  "तःहाःनगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "comet"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[təːhaːnəɡu]"
+  },
+  "तिमिला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "the moon",
+    "a moon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[timila]"
+  },
+  "दथु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "center"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dətʰu]"
+  },
+  "तनेज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|mathematics}} addition"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[təned͡ʑja]"
+  },
+  "तछ्व": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "barley"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tət͡ɕʰwɔ]"
+  },
+  "त्वँसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "drink, beverage"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[twɔ̃sa]"
+  },
+  "तुयु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "white"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tuju]"
+  },
+  "ताल्ला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "summer"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[talla]"
+  },
+  "दुरु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "milk"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[duɾu]"
+  },
+  "दुगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "goat"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[duɡu]"
+  },
+  "तँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wool"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tɛ̃ː]"
+  },
+  "दिं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "day, from midnight to midnight"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dĩː]"
+  },
+  "दँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "year"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[də̃]"
+  },
+  "दुगःक्वँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "backbone, vertebral column"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[duɡəːkwɔ̃ɛː]"
+  },
+  "तीमा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|archery}} bow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tiːma]"
+  },
+  "झंगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bird"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱə̃ːɡəː]"
+  },
+  "झ्वलझंगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "owl"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱwɔləd͡ʑʱə̃ːɡəː]"
+  },
+  "तिँधुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "leopard"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tĩdʱũ]"
+  },
+  "तपाय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "ancestor"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[təpæː]"
+  },
+  "झ्वास्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "swamp"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱwasja]"
+  },
+  "ता": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bridge"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ta]"
+  },
+  "तिबः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "force"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tibəː]"
+  },
+  "थ्व": {
+   "pos": [
+    "Pronoun"
+   ],
+   "glosses": [
+    "this"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tʰwɔ]"
+  },
+  "ड्वाकु": {
+   "pos": [
+    "Adjective"
+   ],
+   "glosses": [
+    "big, large, great"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɖwaku]"
+  },
+  "तकुस्वां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "rhododendron"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[təkuswãː]"
+  },
+  "ताय्‌गःसिमा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "palm tree"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tæːɡəːsima]"
+  },
+  "तुकं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mustard plant"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tukə̃ː]"
+  },
+  "थिँभः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "lever"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tʰĩbʱəː]"
+  },
+  "तुति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "leg"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tuti]"
+  },
+  "दां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|money}} currency"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dãː]"
+  },
+  "दनासु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "consciousness"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dənasu]"
+  },
+  "तथ्याङ्क": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "statistics"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tətʰjaŋkə]"
+  },
+  "थाय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "place"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tʰæː]"
+  },
+  "झासु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "leisure"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱasu]"
+  },
+  "झिगु": {
+   "pos": [
+    "Pronoun"
+   ],
+   "glosses": [
+    "my, mine"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱiɡu]"
+  },
+  "तुपः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "gun"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[tupəː]"
+  },
+  "झ्वाला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "waterfall"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[d͡ʑʱwala]"
+  },
+  "धर्म": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "religion"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dʱəɾmə]"
+  },
+  "नगर": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "city, town"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəɡəɾə]"
+  },
+  "ने": {
+   "pos": [
+    "Numeral"
+   ],
+   "glosses": [
+    "two"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ne]"
+  },
+  "पञ्जाबी": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "Punjabi"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pənd͡ʑabiː]"
+  },
+  "निर्वाचन": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "election"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[niɾwat͡ɕənə]"
+  },
+  "नवःघाँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|botany}} mint"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəwɔːɡʱæ̃ː]"
+  },
+  "नँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "iron"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nə̃]"
+  },
+  "नगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "star"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəɡu]"
+  },
+  "दुरुल्वहं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "marble"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[duɾulwɔhə̃ː]"
+  },
+  "ध्वः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|geometry}} line"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dʱwɔː]"
+  },
+  "न्याकुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "pentagon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[njakũː]"
+  },
+  "न्हेकुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "heptagon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱekũː]"
+  },
+  "दुसे": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "millet"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[duse]"
+  },
+  "नसात्वँसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "food"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəsatwɔ̃sa]"
+  },
+  "न्ह्यापं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "ear"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱjapə̃ː]"
+  },
+  "न्ह्यापंपिलि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "eardrum"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱjapə̃ːpili]"
+  },
+  "न्हाय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "nose"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱæː]"
+  },
+  "नुगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "heart"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nuɡəː]"
+  },
+  "द्वहँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bull"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dwɔhə̃]"
+  },
+  "न्हु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "day, from midnight to midnight"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱu]"
+  },
+  "न्हेपु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "brain"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱepu]"
+  },
+  "पाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "axe"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[paː]"
+  },
+  "नहाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "body armor"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəhaː]"
+  },
+  "देय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "country"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[deɛː]"
+  },
+  "न्हिकांझंगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "owl"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱikãːd͡ʑʱə̃ːɡəː]"
+  },
+  "धुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "tiger"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dʱũ]"
+  },
+  "दुसिका": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "science"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dusika]"
+  },
+  "न्हि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "day, from sunrise to sunset"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱi]"
+  },
+  "नगुमां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "calendar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəɡumãː]"
+  },
+  "परमप्रभु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "God"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pəɾəməpɾəbʱu]"
+  },
+  "पलेस्वां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "water lily"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pəleswãː]"
+  },
+  "पलः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "spinach"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pələː]"
+  },
+  "नकिं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "nail (fastener)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəkĩː]"
+  },
+  "पाःलूगु समथर": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "inclined plane"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[paːluːɡu səmətʰəɾə]"
+  },
+  "न्वकू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wedge"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nwɔkuː]"
+  },
+  "नेवाः": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "{{tcl|new|Nepal|id=Q837}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[newaː]"
+  },
+  "न्या": {
+   "pos": [
+    "Numeral"
+   ],
+   "glosses": [
+    "five"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nja]"
+  },
+  "नये": {
+   "pos": [
+    "Verb"
+   ],
+   "glosses": [
+    "to eat"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəje]"
+  },
+  "ध्यबा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "money"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dʱjəba]"
+  },
+  "नखः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "festival"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nəkʰəː]"
+  },
+  "नुगःद्यः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "soul"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nuɡəːdjəː]"
+  },
+  "न्ह्यब्वसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "toy"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱjəbwɔsa]"
+  },
+  "पाहां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "guest"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pahãː]"
+  },
+  "द्यःख्यालः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "atheism"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[djəːkʰjaləː]"
+  },
+  "नां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "name",
+    "{{lb|new|grammar}} noun"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nãː]"
+  },
+  "ध्वायेज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "printing (books, paper, etc.)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dʱwajed͡ʑja]"
+  },
+  "पतिं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "finger"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pətĩː]"
+  },
+  "न्ह्याकं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mirror"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱjakə̃ː]"
+  },
+  "न्ह": {
+   "pos": [],
+   "glosses": [
+    "Used to represent the [nʱ] sound in Newar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[nʱə]"
+  },
+  "धिक्कार": {
+   "pos": [
+    "Adjective"
+   ],
+   "glosses": [
+    "vain, futile; contemptible"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[dʱikkaɾə]"
+  },
+  "भारत": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "{{tcl|new|India|id=Q668}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱaɾətə]"
+  },
+  "भाषा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "language"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱasa]"
+  },
+  "प्रवेग": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "acceleration"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pɾəweɡə]"
+  },
+  "पे": {
+   "pos": [
+    "Numeral"
+   ],
+   "glosses": [
+    "four"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pe]"
+  },
+  "बला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "arrow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bəla]"
+  },
+  "भाय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "language"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱæː]"
+  },
+  "प्याखं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "dance"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pjakʰə̃ː]"
+  },
+  "बनय्‌ज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "business"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bənɛːd͡ʑja]"
+  },
+  "बुसा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "face powder"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[busa]"
+  },
+  "फिगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "pebble"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰiɡəː]"
+  },
+  "फुति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{lb|new|geometry}} point"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰuti]"
+  },
+  "प्यकुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "quadrilateral"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pjəkũː]"
+  },
+  "बुलि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cereal (grain)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[buli]"
+  },
+  "बूबः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "legume"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[buːbəː]"
+  },
+  "बुँज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "agriculture"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bũd͡ʑja]"
+  },
+  "फइ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sheep"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰəi]"
+  },
+  "फा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "pig"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰa]"
+  },
+  "भुखाचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "donkey"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱukʰat͡ɕa]"
+  },
+  "फि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sand"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰi]"
+  },
+  "फिपू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mica"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰipuː]"
+  },
+  "बाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "week"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[baː]"
+  },
+  "पुलि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "knee"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[puli]"
+  },
+  "पुलिक्वँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "kneecap"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pulikwɔ̃ɛː]"
+  },
+  "बेला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "violin"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bela]"
+  },
+  "बाजं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "musical instrument"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bad͡ʑə̃ː]"
+  },
+  "फय्‌खः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "airplane"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰɛːkʰəː]"
+  },
+  "फय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wind"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰɛː]"
+  },
+  "बखुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "pigeon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bəkʰũː]"
+  },
+  "बःहँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "swan"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bəːhɛ̃ː]"
+  },
+  "ब्वह": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "heron"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bwɔhə]"
+  },
+  "बुधबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Wednesday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[budʱəbaː]"
+  },
+  "बिहिबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Thursday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bihibaː]"
+  },
+  "बमू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "carnivore"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bəmuː]"
+  },
+  "बंमेय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wild water buffalo"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bə̃ːmeɛː]"
+  },
+  "बहनि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "night"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bəhəni]"
+  },
+  "बःसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "peach"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bəːsi]"
+  },
+  "ब्यांपासि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "strawberry"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bjãːpasi]"
+  },
+  "पेच": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "screw"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pet͡ɕə]"
+  },
+  "भुतू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "kitchen"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱutuː]"
+  },
+  "बुँछुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "squirrel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bũt͡ɕʰũ]"
+  },
+  "भुखा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "earthquake"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱukʰa]"
+  },
+  "भातः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "husband"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱatəː]"
+  },
+  "बिदा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "holiday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bida]"
+  },
+  "बुखँपौ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "newspaper"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bukʰə̃pəu]"
+  },
+  "ब्वहः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "shoulder"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bwɔhəː]"
+  },
+  "प्वलाख": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "platinum"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pwɔlakʰə]"
+  },
+  "ब्यांचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "frog"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bjãːt͡ɕa]"
+  },
+  "भाय्‌लचं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "grammar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱæːlət͡ɕə̃ː]"
+  },
+  "फिसःबुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "desert"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[pʰisəːbũ]"
+  },
+  "बजि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "flattened rice, chiura"
+   ],
+   "ipaTemplate": false,
+   "revid": null
+  },
+  "महाराष्ट्र": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "{{tcl|new|Maharashtra|id=Q1191}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[məhaɾasʈɾə]"
+  },
+  "भूगोल": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "geography"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱuːɡolə]"
+  },
+  "माँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mother"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mã]"
+  },
+  "रङ्ग": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "color"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ɾəŋɡə]"
+  },
+  "लघ्वातु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "lithium"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ləɡʱwatu]"
+  },
+  "यानाति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "helium"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[janati]"
+  },
+  "मपउ": {
+   "pos": [
+    "Adjective"
+   ],
+   "glosses": [
+    "{{lb|new|Dolakha}} sick, ill"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[məpəu]"
+  },
+  "या": {
+   "pos": [
+    "Postposition"
+   ],
+   "glosses": [
+    "{{n-g|marks the genitive case}}:  of, belonging to"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ja]"
+  },
+  "मा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "plant"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ma]"
+  },
+  "ला": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "water"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[la]"
+  },
+  "लः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "water"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ləː]"
+  },
+  "मिपुचः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "society"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[miput͡ɕəː]"
+  },
+  "लहना": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "civilization"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ləhəna]"
+  },
+  "लइँचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "henna, mehndi ({{taxfmt|Lawsonia inermis|species}}) {{rfclarify|new|dye/plant/both?}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lə̃it͡ɕa]"
+  },
+  "भ्वं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "paper"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱwɔ̃ː]"
+  },
+  "म्हासु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "yellow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱasu]"
+  },
+  "भुयु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "gray"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱuju]"
+  },
+  "म्हुतु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mouth"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱutu]"
+  },
+  "मिखा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "eye"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mikʰa]"
+  },
+  "म्ये": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "song",
+    "music"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mje]"
+  },
+  "म्हुतुसि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "lip"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱutusi]"
+  },
+  "लाकां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "shoe"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lakãː]"
+  },
+  "मे": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "tongue"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[me]"
+  },
+  "भौ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cat"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱəu]"
+  },
+  "मचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "child"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mət͡ɕa]"
+  },
+  "म्हकुचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "organ"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱəkut͡ɕa]"
+  },
+  "लःखः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "ship"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ləːkʰəː]"
+  },
+  "भुलूखा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "owl"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱuluːkʰa]"
+  },
+  "म्ह्य्‌खा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "peacock"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱɛːkʰa]"
+  },
+  "मंगलबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Tuesday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mə̃ːɡələbaː]"
+  },
+  "माकःधुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "bear"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[makəːdʱũ]"
+  },
+  "मेय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "water buffalo"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[meɛː]"
+  },
+  "लायेलामा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "rainbow"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lajelama]"
+  },
+  "मतिना": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "love"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mətina]"
+  },
+  "म्वाय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "banana"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mwæː]"
+  },
+  "येत्": {
+   "pos": [
+    "Verb"
+   ],
+   "glosses": [
+    "to do"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[jet]"
+  },
+  "येँ": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "Kathmandu"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[jẽ]"
+  },
+  "मुगः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hammer"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[muɡəː]"
+  },
+  "मि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "fire"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mi]"
+  },
+  "मतैक्य": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "consensus, unanimity, concordance"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mətəikjə]"
+  },
+  "लगानी": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "investment"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ləɡaniː]"
+  },
+  "म्हगःस": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "dream"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱəɡəːsə]"
+  },
+  "मयैगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hatred"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[məjəiɡu]"
+  },
+  "मिजंमचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "boy, male child"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mid͡ʑə̃ːmət͡ɕa]"
+  },
+  "मिसामचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "girl, female child"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[misamət͡ɕa]"
+  },
+  "लँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "road"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lə̃]"
+  },
+  "भ्वय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "feast"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[bʱwɔɛː]"
+  },
+  "म्ह्याय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "daughter"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱjæː]"
+  },
+  "यासु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "verb"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[jasu]"
+  },
+  "म्ह": {
+   "pos": [],
+   "glosses": [
+    "Used to represent the [mʱ] sound in Newar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[mʱə]"
+  },
+  "सा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cattle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sa]"
+  },
+  "लैङ्गिक": {
+   "pos": [
+    "Adjective"
+   ],
+   "glosses": [
+    "sexual; phallic {{attention|new|Please check definitions}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ləiŋɡikə]"
+  },
+  "सिख धर्म": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "Sikhism; the Sikh religion"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sikʰə dʱəɾmə]"
+  },
+  "वा": {
+   "pos": [
+    "Noun",
+    "Noun"
+   ],
+   "glosses": [
+    "rain",
+    "tooth"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wa]"
+  },
+  "विडूर": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "beryllium"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wiɖuːɾə]"
+  },
+  "सः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sound"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səː]"
+  },
+  "संकिपा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "motion picture, movie",
+    "cinema"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sə̃ːkipa]"
+  },
+  "सिँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wood"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sĩ]"
+  },
+  "सिनःसिँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sandalwood"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sinəːsĩ]"
+  },
+  "समाःज्वलं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "makeup, cosmetics"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səmaːd͡ʑwɔlə̃ː]"
+  },
+  "वसः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "clothing"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wɔsəː]"
+  },
+  "लुँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "gold"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lũ]"
+  },
+  "वहः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "silver"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wɔhəː]"
+  },
+  "सीजः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "copper"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[siːd͡ʑəː]"
+  },
+  "ली": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "brass"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[liː]"
+  },
+  "सूर्द्य": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sun"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[suːɾdjə]"
+  },
+  "सफू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "book"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səpʰuː]"
+  },
+  "ल्वहं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "rock"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lwɔhə̃ː]"
+  },
+  "ल्वहंचा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "gravel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lwɔhə̃ːt͡ɕa]"
+  },
+  "सख्वाःल्वहं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "limestone"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səkʰwaːlwɔhə̃ː]"
+  },
+  "सफूधुकू": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "library"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səpʰuːdʱukuː]"
+  },
+  "ल्याःज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "mathematics"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ljaːd͡ʑja]"
+  },
+  "ल्याः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "number"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ljaː]"
+  },
+  "सुपाँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cloud"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[supæ̃ː]"
+  },
+  "वचु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "blue"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wɔt͡ɕu]"
+  },
+  "सर्गः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "sky"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səɾɡəː]"
+  },
+  "सियु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "brown"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[siju]"
+  },
+  "वांगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "green"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wãːɡu]"
+  },
+  "सँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "hair {{q|of the head}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sə̃]"
+  },
+  "सल": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "horse"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sələ]"
+  },
+  "वासा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "plough"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wasa]"
+  },
+  "ल्हाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "arm"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lʱaː]"
+  },
+  "ल्वाभः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "weapon"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lwabʱəː]"
+  },
+  "सल ब्वाकिगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "horse racing"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sələ bwakiɡu]"
+  },
+  "सँक्वः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "raven"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sə̃kwɔː]"
+  },
+  "शुक्रबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Friday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sukɾəbaː]"
+  },
+  "शनिबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Saturday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sənibaː]"
+  },
+  "सिन्हः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "tilak"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sinʱəː]"
+  },
+  "सी": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "wax"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[siː]"
+  },
+  "सन्त्रासि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "orange (fruit)"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səntɾasi]"
+  },
+  "सि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "fruit"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[si]"
+  },
+  "ल्ह्वकफाक": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "cholera"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lʱwɔkəpʰakə]"
+  },
+  "संक्रामक ल्वय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "infectious disease"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sə̃ːkɾaməkə lwɔɛː]"
+  },
+  "सलाइ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "match {{gloss|to strike fire with}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[səlai]"
+  },
+  "लेताईगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "happiness"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[letaiːɡu]"
+  },
+  "लुसाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "telescope"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lusaː]"
+  },
+  "लुमन्ति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "memory"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lumənti]"
+  },
+  "संदेय्": {
+   "pos": [
+    "Proper noun"
+   ],
+   "glosses": [
+    "Tibet"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sə̃ːdeɛː]"
+  },
+  "विचाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "thought, idea",
+    "belief"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[wit͡ɕaː]"
+  },
+  "ल्ह": {
+   "pos": [],
+   "glosses": [
+    "Used to represent the {{IPAchar|[lʱ]}} sound in Newar"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[lʱə]"
+  },
+  "हि": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "blood"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hi]"
+  },
+  "हा": {
+   "pos": [
+    "Noun",
+    "Noun"
+   ],
+   "glosses": [
+    "bee",
+    "root of a plant, tree, etc."
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[ha]"
+  },
+  "सो": {
+   "pos": [
+    "Numeral"
+   ],
+   "glosses": [
+    "{{cln|new|cardinal numbers}} three"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[so]"
+  },
+  "स्याउ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "apple"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sjau]"
+  },
+  "स्व": {
+   "pos": [
+    "Numeral"
+   ],
+   "glosses": [
+    "three"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[swɔ]"
+  },
+  "हेरा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "diamond"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[heɾa]"
+  },
+  "स्वकुं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "triangle"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[swɔkũː]"
+  },
+  "हाकु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "black"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[haku]"
+  },
+  "ह्यांगु": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "red"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hjãːɡu]"
+  },
+  "स्वँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "lung"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[swɔ̃]"
+  },
+  "ह्वज्या": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "irrigation"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hwɔd͡ʑja]"
+  },
+  "हताः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "war"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hətaː]"
+  },
+  "हँय्": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "duck"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hɛ̃ː]"
+  },
+  "सोमबाः": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "Monday"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[soməbaː]"
+  },
+  "हिति": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "faucet, tap"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hiti]"
+  },
+  "सें": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "liver"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sẽ]"
+  },
+  "स्वां": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "flower"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[swãː]"
+  },
+  "स्वांमा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "shrub"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[swãːma]"
+  },
+  "हथं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "soapberry"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hətʰə̃ː]"
+  },
+  "हिँकिं": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "screw"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hĩkĩː]"
+  },
+  "हासा": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "nanglo, a flat woven tray made of bamboo"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hasa]"
+  },
+  "हँ": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "chisel"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[hə̃]"
+  },
+  "स्याये": {
+   "pos": [
+    "Verb"
+   ],
+   "glosses": [
+    "to kill"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sjaje]"
+  },
+  "हलिम": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "world"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[həlimə]"
+  },
+  "स्वाने": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "stairs"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[swane]"
+  },
+  "𑐎𑐮": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "machine, device"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[kələ]"
+  },
+  "𑐳𑑄𑐳𑑂𑐎𑐺𑐟": {
+   "pos": [
+    "Noun"
+   ],
+   "glosses": [
+    "{{tcl|new|Sanskrit|id=Q11059}}"
+   ],
+   "ipaTemplate": true,
+   "revid": null,
+   "ipa": "[sə̃ːskɾitə]"
+  },
+  "◌᷻": {
+   "pos": [],
+   "glosses": [
+    "{{ng|Indicates that the carrier letter is to be ignored in reading.}}"
+   ],
+   "ipaTemplate": false,
+   "revid": null
+  }
+ }
+}
