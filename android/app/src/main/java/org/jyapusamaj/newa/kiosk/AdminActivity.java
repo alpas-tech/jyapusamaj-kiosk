@@ -224,9 +224,9 @@ public final class AdminActivity extends BaseActivity {
     private void staffLanguage() {
         LinearLayout c = ui.card(page, ui.s(R.string.staff_language));
         ui.choice(c, ui.s(R.string.staff_language), ui.s(R.string.staff_language_hint),
-                new String[] {ui.s(R.string.lang_en), ui.s(R.string.lang_ne)}, app.config().adminLang.equals("ne") ? 1 : 0, i -> {
+                KioskConfig.ADMIN_LANG_NAMES, Math.max(0, KioskConfig.adminLangIndex(app.config().adminLang)), i -> {
                     KioskConfig k = app.config();
-                    k.adminLang = i == 1 ? "ne" : "en";
+                    k.adminLang = KioskConfig.ADMIN_LANGS[i];
                     app.saveConfig(k);
                     recreate();
                 });

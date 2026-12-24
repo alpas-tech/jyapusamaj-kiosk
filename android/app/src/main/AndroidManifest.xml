@@ -21,7 +21,7 @@
         android:largeHeap="true"
         android:requestLegacyExternalStorage="true"
         android:resizeableActivity="false"
-        android:supportsRtl="false"
+        android:supportsRtl="true"
         android:theme="@style/Kiosk"
         android:usesCleartextTraffic="false">
 

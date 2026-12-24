@@ -58,7 +58,7 @@ public final class Ui {
 
     public static Context localized(Context base, String lang) {
         Configuration c = new Configuration(base.getResources().getConfiguration());
-        c.setLocale(new Locale(lang));
+        c.setLocale(Locale.forLanguageTag(lang));
         c.fontScale = 1f;
         return base.createConfigurationContext(c);
     }

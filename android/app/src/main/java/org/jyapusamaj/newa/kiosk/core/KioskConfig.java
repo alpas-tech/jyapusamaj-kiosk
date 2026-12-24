@@ -44,6 +44,10 @@ public final class KioskConfig {
     public boolean[] days = {true, true, true, true, true, true, true};
 
     // native only, not sent to the page
+    /** Staff-screen languages (Android resources values-XX) and their own names. Nepal Bhasa has no staff translation. */
+    public static final String[] ADMIN_LANGS = {"en", "ne", "es", "fr", "it", "pt", "de", "nl", "hi", "ja", "zh-CN", "zh-TW", "ko", "ru", "ar", "th", "vi", "id", "bn"};
+    public static final String[] ADMIN_LANG_NAMES = {"English", "नेपाली", "Español", "Français", "Italiano", "Português", "Deutsch", "Nederlands", "हिन्दी", "日本語", "简体中文", "繁體中文", "한국어", "Русский", "العربية", "ไทย", "Tiếng Việt", "Bahasa Indonesia", "বাংলা"};
+    public static int adminLangIndex(String l) { for (int i = 0; i < ADMIN_LANGS.length; i++) if (ADMIN_LANGS[i].equals(l)) return i; return -1; }
     public String adminLang = "en";
     public boolean setupComplete = false;
     /** Show the app shell from the APK when no content package is installed. */
@@ -75,7 +79,7 @@ public final class KioskConfig {
         boolean any = false;
         for (boolean d : days) any |= d;
         if (!any) scheduleEnabled = false; // a schedule without days would keep the kiosk closed for ever
-        if (!"ne".equals(adminLang)) adminLang = "en";
+        if (adminLangIndex(adminLang) < 0) adminLang = "en";
         return this;
     }
 
