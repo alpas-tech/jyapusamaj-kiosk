@@ -9,7 +9,7 @@ Measured by `node scripts/run.mjs i18n:report` from the files on disk. A languag
 | Chinese (Traditional) (zh-Hant) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | Japanese (ja) | offered | 100.0 % | 100.0 % | 100.0 % | 92 | 190 | kokoro | AI draft, no human review |
 | Korean (ko) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
-| Bengali (bn) | not started | 0.0 % | 0.0 % | 0.0 % | 0 | 0 | none verified | - |
+| Bengali (bn) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Thai (th) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Vietnamese (vi) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
 | Indonesian (id) | in preparation | 100.0 % | 0.0 % | 0.0 % | 92 | 0 | none verified | AI draft, no human review |
@@ -33,7 +33,7 @@ Three separate stages. Only the third makes a translation "reviewed", and only a
 | Chinese (Traditional) (zh-Hant) | OpenCC s2tw conversion of the zh-Hans draft; converted from zh-Hans with OpenCC | complete: 100 % text, narration and subtitles; 5 low-confidence subtitle alignments to listen to | not reviewed |
 | Japanese (ja) | Claude (AI draft from the English source text) | complete: 100 % text, narration and subtitles; 14 low-confidence subtitle alignments to listen to | not reviewed |
 | Korean (ko) | Claude (AI draft from the English source text) | incomplete | not reviewed |
-| Bengali (bn) | not started | not started | not reviewed |
+| Bengali (bn) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Thai (th) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Vietnamese (vi) | Claude (AI draft from the English source text) | incomplete | not reviewed |
 | Indonesian (id) | Claude (AI draft from the English source text) | incomplete | not reviewed |
