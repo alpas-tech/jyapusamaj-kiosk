@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-24T10:02:22.182Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "explore",
+   "name": "explore-de",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Ein Thema wählen"
+  },
+  {
+   "route": "about",
+   "name": "about-de",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Jyapu Samaj, Lalitpur (Yala)"
+  },
+  {
+   "route": "guides",
+   "name": "guides-de",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Begleiter"
+  },
+  {
+   "route": "topic/dhime",
+   "name": "topic_dhime-de",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Dhime-(Dhimay-)Trommel"
+  }
+ ]
+}

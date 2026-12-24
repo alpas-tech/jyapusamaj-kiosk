@@ -1,29 +1,40 @@
 {
- "date": "2026-12-23T08:19:07.219Z",
+ "date": "2026-12-24T10:03:55.045Z",
  "size": "1920x1080",
  "quality": "balanced",
  "report": [
   {
-   "route": "credits/photos",
-   "name": "credits_photos-new",
+   "route": "explore",
+   "name": "explore-new",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "स्रोत र श्रेय"
+   "title": "विषयवस्तु छान्नुहोस्"
   },
   {
-   "route": "credits/sources",
-   "name": "credits_sources-new",
+   "route": "guides",
+   "name": "guides-new",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "स्रोत र श्रेय"
+   "title": "सहयात्री"
+  },
+  {
+   "route": "watch",
+   "name": "watch-new",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "संकिपा"
   }
  ]
 }

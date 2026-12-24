@@ -43,5 +43,5 @@
 .dock .dock-end { padding-inline: 1rem 1.2rem; } .dock .lang-switch button { padding-inline: .95rem; } .dock .btn.quiet:not(.dock-end) { min-width: 3.4rem; padding-inline: .5rem; }
 [data-scale='1.3'] .dock-i { padding: 0 .42rem; } [data-scale='1.3'] .dock .lang-switch button { padding-inline: .6rem; } [data-scale='1.3'] .dock .dock-end { padding-inline: .8rem 1rem; }
 /* long section names (pack languages) wrap under the icon instead of widening the dock */
-.dock-i span { max-width: 6.4rem; white-space: normal; text-align: center; line-height: 1.08; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.dock-i span { max-width: 6.4rem; white-space: normal; text-align: center; line-height: 1.08; overflow-wrap: anywhere; hyphens: auto; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .dock-i { white-space: normal; }

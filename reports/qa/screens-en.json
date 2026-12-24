@@ -1,17 +1,18 @@
 {
- "date": "2026-12-21T08:35:52.585Z",
+ "date": "2026-12-24T10:03:50.939Z",
  "size": "1920x1080",
  "quality": "balanced",
  "report": [
   {
-   "route": "characters",
-   "name": "characters-en",
+   "route": "explore",
+   "name": "explore-en",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
-   "title": "Companions"
+   "fixed": [],
+   "title": "Choose a theme"
   },
   {
    "route": "guides",
@@ -21,17 +22,19 @@
    "out": [],
    "cut": [],
    "img": [],
+   "fixed": [],
    "title": "Companions"
   },
   {
-   "route": "guides/musician",
-   "name": "guides_musician-en",
+   "route": "watch",
+   "name": "watch-en",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
-   "title": "Dhime (Dhimay) drum"
+   "fixed": [],
+   "title": "Cinema"
   }
  ]
 }

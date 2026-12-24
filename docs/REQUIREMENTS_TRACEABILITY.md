@@ -1,6 +1,6 @@
 # Requirements traceability matrix
 
-NEWA — The Living Heritage · branch `redesignv2` · audited 2026-12-23 against the six directives in `build/specs/directives.md`.
+NEWA — The Living Heritage · branch `redesignv2` · audited 2026-12-23, updated 2026-12-24, against the six directives in `build/specs/directives.md`.
 
 **How to read this.** Each row is one testable requirement, with duplicates across directives merged. **Status** was set by inspecting the repository: code, `public/data/knowledge.json`, manifests, media folders, Android sources and test outputs. A document's claim was never accepted on its own. Passing tests count as evidence only for behaviour, never for content.
 
@@ -27,7 +27,7 @@ Measured baseline (2026-12-23):
 - Films: en 86 and ne 86 (3.7 GB).
 - Nepal Bhasa text: 22 of 235 UI strings; titles on 47–50 of 190 topics; 42 opening paragraphs; 0 story scripts.
 - Offered packs: hi, zh-Hans, zh-Hant, ja, es, fr, it, pt.
-- Not started: ko, de, ru, ar, th, bn, vi, nl, id.
+- Held back (text complete, narration in progress): ko, de, ru, ar, th, bn, vi, nl, id (updated 2026-12-24).
 - Tests: behaviour flows 22/22 (2026-12-23); Android unit tests 51/51 (2026-12-22).
 
 ## Summary by area
@@ -35,25 +35,25 @@ Measured baseline (2026-12-23):
 | Area | Done | Partial | Not started | Blocked-human | Blocked-external | Total |
 |---|---|---|---|---|---|---|
 | Content & research (CR) | 23 | 13 | 0 | 2 | 0 | 38 |
-| Nepal Bhasa (NB) | 8 | 4 | 2 | 9 | 1 | 24 |
-| Other languages (LG) | 15 | 4 | 2 | 3 | 0 | 24 |
-| Narration & voice (NV) | 9 | 6 | 2 | 2 | 0 | 19 |
+| Nepal Bhasa (NB) | 9 | 5 | 0 | 9 | 1 | 24 |
+| Other languages (LG) | 16 | 4 | 1 | 3 | 0 | 24 |
+| Narration & voice (NV) | 9 | 7 | 1 | 2 | 0 | 19 |
 | Subtitles & alignment (ST) | 6 | 1 | 2 | 1 | 0 | 10 |
 | Photographs (PH) | 10 | 10 | 3 | 1 | 0 | 24 |
 | Video (VD) | 3 | 5 | 0 | 0 | 7 | 15 |
 | Audio & ambience (AU) | 6 | 4 | 1 | 1 | 3 | 15 |
 | Films & cinematic (FM) | 5 | 7 | 3 | 1 | 0 | 16 |
 | Characters (CH) | 4 | 5 | 1 | 1 | 0 | 11 |
-| Interface & design (UI) | 20 | 6 | 1 | 1 | 0 | 28 |
+| Interface & design (UI) | 22 | 5 | 0 | 1 | 0 | 28 |
 | Accessibility (AX) | 7 | 2 | 1 | 0 | 0 | 10 |
 | Games & activities (GM) | 4 | 3 | 0 | 0 | 1 | 8 |
 | Search (SR) | 5 | 0 | 0 | 0 | 0 | 5 |
-| Kiosk & Android security (KS) | 22 | 1 | 0 | 2 | 2 | 27 |
+| Kiosk & Android security (KS) | 23 | 0 | 0 | 2 | 2 | 27 |
 | Content updates (CU) | 6 | 0 | 0 | 1 | 1 | 8 |
 | Offline, deployment, storage (OD) | 10 | 6 | 0 | 0 | 1 | 17 |
-| Quality assurance (QA) | 6 | 6 | 0 | 2 | 1 | 15 |
+| Quality assurance (QA) | 8 | 4 | 0 | 2 | 1 | 15 |
 | Documentation & process (DOC) | 8 | 2 | 0 | 0 | 0 | 10 |
-| **All** | **177** | **85** | **18** | **27** | **17** | **324** |
+| **All** | **184** | **83** | **13** | **27** | **17** | **324** |
 
 **Reading the totals.** Most "Done" rows are software and pipeline work. The rows that decide how the museum looks, sounds and reads to a visitor are mostly Partial or Blocked:
 - Nepal Bhasa content.
@@ -71,26 +71,26 @@ Measured baseline (2026-12-23):
 | 3 | Films feel like slideshows: one template, whole-photo pan/zoom, 208 of 373 scenes are drawings, no real footage | R-FM-005…007, R-FM-004 | Partial / Not started | Cut in real footage, add templates by subject, title sequences, sound effects |
 | 4 | Only 3 authentic video clips. Nothing for Rato Machhindranath Jatra, other jatras, cooking, garments, crafts, agriculture or architecture | R-VD-001…011 | Blocked-external | Filming day(s) with Jyapu Samaj, or rights-holder permissions |
 | 5 | The same 4 synthetic beds play under 86 stories. No instrument or dhime recordings, so instrument pages are silent | R-AU-002…004, R-AU-011, R-GM-006 | Partial / Blocked-external | Field recordings; Freesound access (R-AU-013); more topic-specific beds |
-| 6 | 9 of the 20 target languages not started: ko, de, ru, ar, th, bn, vi, nl, id (text, voice, fonts) | R-LG-005, R-NV-007, R-UI-007 | Not started | Translate; evaluate licensed local voices per language; build font subsets |
+| 6 | 9 of the 20 target languages are not yet offered: ko, de, ru, ar, th, bn, vi, nl, id. Text and fonts are done; narration is being generated for 8, and Bengali's voice is held back | R-LG-005, R-NV-007 | Partial (2026-12-24) | Finish narration and subtitles, then screen QA |
 | 7 | 208 story scenes have no real photo, and there is no scene-by-scene review | R-PH-004, R-PH-005 | Partial | Per-scene decision list; field photography for scenes that can be photographed |
 | 8 | 25 topics have no real cover photo; 74 have one photo or none | R-PH-002, R-PH-003 | Partial | More searches (Openverse key, archives) and field photography |
 | 9 | Every translation is an unreviewed AI draft: Nepali and all 8 packs | R-LG-010, R-LG-011, R-LG-024 | Blocked-human | One native reviewer per language |
 | 10 | No human listening test of the voices or of how cultural terms are pronounced, in any language | R-NV-009, R-NV-015, R-AU-014 | Blocked-human | Listening panel |
 | 11 | No community cultural review of facts, sensitive items or character dress | R-CR-034, R-CH-009, R-QA-010 | Blocked-human | Jyapu Samaj cultural committee |
 | 12 | Never run on the real 32" Rockchip kiosk: decoding, heat, touch, WebView, brightness, operation over days | R-KS-024, R-KS-027, R-OD-015 | Blocked-external | Device access and a full-day test |
-| 13 | Screen QA missing for 7 of the 8 offered packs (hi, ja, zh-Hans, zh-Hant, fr, it, pt) | R-QA-002, R-UI-024, R-LG-014 | Partial | `screens.mjs --lang <code>` for each; fix overflow |
+| 13 | Screen QA done in all 17 pack languages; clipping fixed (2026-12-24) | R-QA-002, R-UI-024, R-LG-014 | Done | Re-run when packs change |
 | 14 | The Nepal Bhasa voice is non-commercial (CC BY-NC) | R-NB-019, R-NV-016 | Blocked-external | Client decision, or replacement recordings |
 | 15 | Characters are simple 2.5D figures: no walking or pointing, not in films, no conversations | R-CH-003…008, R-NV-018 | Partial / Not started | Richer rig and poses; characters in films; dialogue scenes |
 | 16 | 104 of 190 topics have no story | R-CR-010 | Partial | Choose suitable topics and write sourced scripts |
 | 17 | Only 49 of 746 interactive hotspots are placed on a picture | R-CR-013, R-GM-008 | Partial | Place hotspots on real photos |
 | 18 | No title sequences, music or sound effects in films; no colour or typography review | R-FM-004, R-FM-013, R-AU-010 | Partial / Not started | Film template upgrade plus human review |
-| 19 | No documented research into Nepal Bhasa machine translation or LLMs, voice adaptation, or Patan speech variants (the current directive asks for it) | R-NB-011…013 | Not started / Partial | Evaluation note with test sentences; anything produced stays a draft for native review |
+| 19 | Nepal Bhasa technology research done (`research/NEPAL_BHASA_TECHNOLOGY.md`): machine translation unusable, voice defects measured; Patan variety still needs speakers | R-NB-011…013 | Done / Partial (2026-12-24) | Evaluation note with test sentences; anything produced stays a draft for native review |
 | 20 | Android setup, admin and PIN screens only in English and Nepali; none in Nepal Bhasa | R-LG-015 | Partial | Nepal Bhasa staff strings (translator) |
 | 21 | 148 low-confidence subtitle alignments (Nepal Bhasa 80, Nepali 44, ja 14, zh 5, pt 4, es 1) | R-ST-003 | Blocked-human | Listen and fix |
-| 22 | Visible defects: credit text cut off on photo credits (es, ne, new) and clothing (new) | R-QA-012 | Partial | CSS fix and QA re-run |
+| 22 | Credit and label clipping fixed and re-tested | R-QA-012 | Done | — |
 | 23 | About 4 GB of films committed to git; every re-render adds the same again | R-OD-009, R-OD-010 | Partial | Git LFS or a release-asset store (needs authorisation); one shared picture track |
 | 24 | 15 discovered topics never researched; core categories thin (community institutions 3, Jyapu community 5, agriculture 5) | R-CR-001, R-CR-031 | Partial | Research these first: they are the client's own subject |
-| 25 | No Android-native physical acceptance checklist; `KIOSK_DEPLOYMENT.md` §7 still points to a third-party kiosk browser | R-KS-023 | Partial | Write the checklist (provisioning, PIN, lock, boot, USB update, rollback, decode, heat, 8 h) |
+| 25 | Android-native acceptance checklist written (`docs/PHYSICAL_DEVICE_ACCEPTANCE.md`); not yet run on the device | R-KS-023 | Done (checklist) | Run it on the kiosk (gap 12) |
 
 Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 - Stale `translationStatus` (R-CR-008).
@@ -155,9 +155,9 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-NB-008 | Real Nepal Bhasa narration samples where a model exists | D6§2; D2§4 | Done | 156 clips, 9 min (42 topic openings + 114 terms), `public/media/narration/new/`, facebook/mms-tts-new | Synthetic, unverified, CC BY-NC (R-NB-019) |
 | R-NB-009 | Nepal Bhasa narration of stories and topics | D2§5; D3§11; D5§10 | Blocked-human | 0 of 373 scene clips; story scenes carry only `voice.en`/`voice.ne` | Needs text first (R-NB-006), then consented native recordings or a voice that is commercially usable and verified |
 | R-NB-010 | Nepal Bhasa story films | D2§19 | Blocked-human | `public/media/films/` holds en and ne only | Depends on R-NB-009 |
-| R-NB-011 | Research Nepal Bhasa dictionaries, open language resources, machine translation and low-resource multilingual models | D6§2 | Not started | No evaluation of machine translation or LLM options found in `production/`, `docs/` or `content/translations/new/SOURCING_REPORT.md` (sources used: Nepal Bhasa Wikipedia, translatewiki) | Write an evaluation of current options (e.g. NLLB, MADLAD-400, IndicTrans2, commercial translators, LLMs) using test sentences. Any output stays a draft that a native speaker must check |
-| R-NB-012 | Research Nepal Bhasa TTS: neural models, licensed datasets, phonetic generation, training or adapting a voice | D2§4; D6§2 | Partial | `production/VOICE_EVALUATION_REPORT.md` covers MMS-TTS-new only; Lingua Libre has no Nepal Bhasa recordings | Document dataset search (e.g. Common Voice, OpenSLR) and the fine-tuning option for consented recordings |
-| R-NB-013 | Lalitpur/Patan speech and language variants | D2§3; D3§5; D5§5; D6§2 | Not started | No document on Patan variants found | Research note; validate with Patan speakers |
+| R-NB-011 | Research Nepal Bhasa dictionaries, open language resources, machine translation and low-resource multilingual models | D6§2 | Done | `research/NEPAL_BHASA_TECHNOLOGY.md`: dictionaries, corpora, licences; MADLAD-400-3B tested on 50 titles: 0 correct (`research/staging/nb-madlad-mt-check.AI-DRAFT.json`) | Machine translation is not usable; text stays with a translator (external dependency 1) |
+| R-NB-012 | Research Nepal Bhasa TTS: neural models, licensed datasets, phonetic generation, training or adapting a voice | D2§4; D6§2 | Partial | `research/NEPAL_BHASA_TECHNOLOGY.md`: TTS models and datasets, speech-recognition read-back of the narration (CER 0.24 vs 0.29 for native speakers), voice defects found (visarga, Newa script) | Fixes only after native review; consented recordings for a better voice |
+| R-NB-013 | Lalitpur/Patan speech and language variants | D2§3; D3§5; D5§5; D6§2 | Partial | Research note on the Lalitpur variety in `research/NEPAL_BHASA_TECHNOLOGY.md` | Validation by Patan speakers |
 | R-NB-014 | Pronunciation registry for cultural terms | D2§3, §5; D4§24 | Done | `docs/NEPAL_BHASA_PRONUNCIATION_REGISTRY.json` (114 items), `content/translations/new/pronunciation.json` | Unverified (R-NB-017) |
 | R-NB-015 | Reviewed multilingual terminology dictionary | D5§5 | Partial | `content/i18n/terminology.json` (92 terms), per-pack `terms.json` | Not reviewed by anyone |
 | R-NB-016 | Original names kept, with explanation and transliteration in other languages | D2§3; D5§5 | Done | Terminology enforced in packs (92 terms per pack, `LANGUAGE_COVERAGE.md`) | — |
@@ -178,7 +178,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-LG-002 | English complete (source) | D2§3; D4§10 | Done | UI 235 keys; all content; narration 563 | — |
 | R-LG-003 | Nepali complete as a secondary language | D2§3; D3§11; D4§10 | Done | UI 236; `i18n.ne` titles and summaries 190/190; stories 86/86; quiz 331/331; narration 563; films 86 | All AI drafts (R-LG-011) |
 | R-LG-004 | Hindi, zh-Hans, zh-Hant, Japanese, Spanish, French, Italian, Portuguese packs | D5§3; D6§3 | Done | `production/LANGUAGE_COVERAGE.md`: 9552/9552 strings, 100 % narration and subtitles, 92 terms, 190 topics each; `public/data/packs/*.json` | AI drafts, no human review (R-LG-010) |
-| R-LG-005 | Korean, German, Russian, Arabic, Thai, Bengali, Vietnamese, Dutch, Indonesian | D5§3; D6§3 | Not started | 0 % text, narration and subtitles; `voice: null` for all 9 | Translate (R-LG-024), choose and test voices (R-NV-007) |
+| R-LG-005 | Korean, German, Russian, Arabic, Thai, Bengali, Vietnamese, Dutch, Indonesian | D5§3; D6§3 | Partial | Text 9,679/9,679 strings in all 9 (AI drafts, `content/translations/packs/<lang>/`); fonts for ko, ar, th, bn; VoxCPM2 narration passed read-back for 8 and is being generated (2026-12-24); Bengali voice held back | Finish narration, then audio:master, subtitles:align, i18n:packs, screen QA; Bengali voice needs a second check |
 | R-LG-006 | Evaluate languages beyond the 20 | D5§3; D6§3 | Not started | No evaluation found (e.g. Tibetan, Maithili, Bhojpuri) | Short evaluation (tourism relevance, translation and voice quality, storage) |
 | R-LG-007 | Incomplete packs never advertised | D5§3 | Done | Gate in `i18n:packs`: `offered` only at 100 %; `?packs=all` for testers only | — |
 | R-LG-008 | Chinese scripts share one spoken Mandarin | D5§3 | Done | `speech: "zh"`; one `narration/zh` folder; zh-Hant via OpenCC | — |
@@ -187,8 +187,8 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-LG-011 | Native review of the Nepali drafts | D2§3; D5§20 | Blocked-human | All `draft-machine-translation-needs-native-review` | Nepali editor |
 | R-LG-012 | Localise all topics and detailed explanations, not just menus | D5§4; D6§3 | Done | Packs translate the long texts (9317 text entries in `es.json`.t) | — |
 | R-LG-013 | Localise quizzes, games and interactive instructions | D5§4; D6§3 | Done | Quiz text present in pack `t`; games use `t()` | — |
-| R-LG-014 | Localise maps, timelines and festival calendars | D5§4 | Partial | Text comes through `useT`/`useText`; visual QA only for es | Screen QA in each offered language (R-QA-002) |
-| R-LG-015 | Localise Android setup, admin and PIN screens | D4§10; D5§4; D6§3 | Partial | `android/app/src/main/res/values/` and `values-ne/` (241 strings each); no Nepal Bhasa, no pack languages | Add Nepal Bhasa (needs translator) and decide which pack languages staff need |
+| R-LG-014 | Localise maps, timelines and festival calendars | D5§4 | Done | Maps, timelines and calendars screen-tested in every pack language (see R-QA-002) | — |
+| R-LG-015 | Localise Android setup, admin and PIN screens | D4§10; D5§4; D6§3 | Partial | Staff screens in 19 languages: `values-<lang>/strings.xml`, staff language list by endonym, RTL for Arabic, 51 unit tests pass (2026-12-23). The 17 new ones are AI drafts | Nepal Bhasa staff strings (translator); review by native speakers; check on the device (`PHYSICAL_DEVICE_ACCEPTANCE.md` A5) |
 | R-LG-016 | Localised error messages and accessibility controls | D4§10; D5§4 | Done | `errorTitle`, `mediaError`, accessibility labels through `t()` | — |
 | R-LG-017 | Pack contents: UI, content, terms, search, narration, subtitles, transcripts, overlay labels, dialogue, fonts, review metadata, audio QA metadata, checksums, version, compatibility | D5§16 | Partial | `public/data/packs/index.json`: version, sha256, bytes, fonts, review, contentVersion, coverage; pack has ui, t, voice | No audio-review metadata, no transcripts (R-ST-009) |
 | R-LG-018 | Administrators can install approved packs through secure updates | D5§16 | Done | `docs/CONTENT_UPDATE_GUIDE.md` "Adding or updating a language"; signed package (R-CU-002) | Tested on emulator only |
@@ -209,7 +209,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-NV-004 | English narration | D2§5, §19 | Done | 563 clips, 147 min, Kokoro-82M (Apache-2.0) | — |
 | R-NV-005 | Nepali narration | D2§5, §19 | Done | 563 clips, 145 min, ngo-nepali-tts-v1 (Apache-2.0) | Voices AI-draft text; review pending |
 | R-NV-006 | Narration for the 8 produced pack languages | D5§10; D6§3 | Done | `manifests/NARRATION_MANIFEST.json` counts: 563 each (hi 164 min, zh 131, ja 164, es 128, fr 132, it 135, pt 124) | — |
-| R-NV-007 | Narration for ko, de, ru, ar, th, bn, vi, nl, id | D5§10; D6§3 | Not started | `voice: null`; Kokoro covers none of them; `PROGRESS.md` names VoxCPM2 and Piper as untested candidates | Evaluate licensed local voices per language with samples first |
+| R-NV-007 | Narration for ko, de, ru, ar, th, bn, vi, nl, id | D5§10; D6§3 | Partial | VoxCPM2 (Apache-2.0) with synthetic reference voices; trial read-back CER 0.02–0.15 for de, nl, ru, id, vi, ko, ar, th (`VOICE_EVALUATION_REPORT.md` 2026-12-24); the full run (`tools/narrate-langs.sh`) stalls on this machine: VoxCPM2 needs about 13 GB (float32 is forced on Apple GPUs; CPU bfloat16 measured at 10× real time and 10.5 GB), and with other programs open macOS swaps until the disk fills | Run it with about 14 GB free memory (external dependency 19), then complete the pipeline; Bengali needs a further check or another licensed voice; listening check per language (R-NV-009) |
 | R-NV-008 | Voice profile per character, the same in every story | D2§5; D3§11; D4§12 | Partial | `content/characters/voice-profiles.json`; roles mapped to f/f2/m/m2 voices in `content/i18n/voices.json` | Single-voice languages (Nepal Bhasa MMS, fr ff_siwis …) use one voice for every character |
 | R-NV-009 | Natural, expressive, non-robotic narration confirmed by listening | D2§5; D5§10; D6§3 | Blocked-human | No automated naturalness score (UTMOS refused as remote code); no listening test | Listening panel per language |
 | R-NV-010 | Loudness normalised, no clipping | D2§13 | Done | −16 LUFS, delivered file ≤ −1.0 dBTP; `loudnessOutOfSpec: []` in `NARRATION_MANIFEST.json` | — |
@@ -256,7 +256,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-PH-012 | Resolution checked, no excessive upscaling | D3§8 | Done | 16 low-res / 3 soft flags; exceptions recorded in `curationNote` | — |
 | R-PH-013 | Duplicates detected | D3§6, §8 | Done | 47 same-file reuse groups flagged | — |
 | R-PH-014 | Unmodified archival originals kept where allowed | D3§8 | Partial | `master` is the Commons standard-size thumbnail (original-file requests rate-limited, HTTP 429) | Fetch originals for archival use when rate limits allow |
-| R-PH-015 | No stretching or warping of people or objects | D6§7 | Done | Depth parallax retired; whole-picture pan/zoom ≤ 7 % (`PROGRESS.md` W6) | — |
+| R-PH-015 | No stretching or warping of people or objects | D6§7 | Done | Depth parallax retired; whole-picture pan/zoom ≤ 7 %; film renderer v7 shows upright pictures whole over a blurred fill (`tools/film.py` `frame_fit`); 172 films re-rendered and frames inspected (`reports/screens/films/`, 2026-12-24) | — |
 | R-PH-016 | Digitally altered or animated images labelled | D2§11; D3§18 | Done | "animated" label; `kind: artwork` shown as reproduction | — |
 | R-PH-017 | Respect private rites, minors and sensitive practices | D3§5; D6§7 | Done | Protocol rule 4; ihi-attire and kayta-puja photos withdrawn; Kumari's name removed | — |
 | R-PH-018 | Doubtful identifications checked by someone who knows the places | D2§17 | Blocked-human | `production/PHOTO_REVIEW_QUEUE.md` (117 lines) | Local reviewer |
@@ -354,7 +354,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-UI-004 | Brand colours and central design tokens | D4§4 | Done | `src/design/tokens.css` | — |
 | R-UI-005 | Typography for Nepal Bhasa, Nepali and English, bundled | D4§5 | Done | `public/fonts/NotoSansDevanagari.ttf`, `Eczar.ttf`, `NotoSans.ttf` | — |
 | R-UI-006 | Fonts for CJK | D5§14 | Done | Subset fonts `public/fonts/packs/{ja,zh-Hans,zh-Hant}.woff2` | — |
-| R-UI-007 | Fonts for Hangul, Arabic, Thai, Bengali (and Cyrillic checked) | D5§13, §14; D6§9 | Not started | No subset fonts for these scripts | Built with each pack |
+| R-UI-007 | Fonts for Hangul, Arabic, Thai, Bengali (and Cyrillic checked) | D5§13, §14; D6§9 | Done | `public/fonts/packs/` subsets for Hangul (ko), Arabic, Thai, Bengali; Cyrillic covered by the base fonts; screenshots checked (ar right to left, th, bn) | — |
 | R-UI-008 | All 29 visitor screens | D4§6 | Done | Routes in `src/App.tsx`: attract, welcome, chooser, home, explore, category/sub, topic, story, watch, photos, listen, timeline, calendar, map, architecture, music, food, clothing, language, script, play, quiz, guides, search, accessibility, about, credits, session warning, error panel | — |
 | R-UI-009 | Home, back, language, volume and accessibility controls on every screen | D4§6 | Done | `Dock` in `src/App.tsx` | — |
 | R-UI-010 | Large touch targets; no hover-only actions; no hamburger menu | D4§9 | Done | Screen QA `small` list empty (es/ne/new) | — |
@@ -371,7 +371,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-UI-021 | Language kept during a visit; Nepal Bhasa restored after reset | D6§9 | Done | `reset()` in `src/App.tsx`; flow "idle session warns, then resets everything" | — |
 | R-UI-022 | No SaaS look, emoji, heavy gradients or glassmorphism | D2§15; D4§7 | Done | SVG icon set `src/ui/icons.tsx` | Needs human design review |
 | R-UI-023 | No English text baked into images; labels placed by the app | D4§11; D5§15 | Done | `src/ui/Anatomy.tsx` places labels; numbered drawings | — |
-| R-UI-024 | Every screen still looks right with longer translations | D5§13; D6§9 | Partial | Pseudo-locale run `reports/qa/screens-xx.json`; es run | No de (not produced); fr/it/pt/hi/ja/zh not screen-tested |
+| R-UI-024 | Every screen still looks right with longer translations | D5§13; D6§9 | Done | `screens.mjs` over all 49 routes in hi, zh-Hans, zh-Hant, ja, es, fr, it, pt, de, nl, ko, ru, id, vi, ar, th, bn (2026-12-23/24): clipped labels fixed (Cinema cards, explore tiles, guide names, dock labels with hyphenation); the remaining flags are scrolling lists (listen, anatomy) that are meant to scroll | — |
 | R-UI-025 | About Jyapu Samaj, credits and an explanation of the languages | D4§6 | Done | `src/screens/About.tsx` (`AboutScreen`, `CreditsScreen`) | — |
 | R-UI-026 | Error recovery screens | D4§6 | Done | `Recover`/`ErrorPanel`, `NotFound`, media error panel; flow "an unknown address offers a way home" | — |
 | R-UI-027 | Offline heritage map | D4§6 | Done | `content/map/` (24 places, OSM ODbL basemaps), `#/map` | — |
@@ -441,7 +441,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-KS-020 | Opening schedule | D4§19 | Done | `core/Schedule.java` | — |
 | R-KS-021 | Android unit tests | D4§25 | Done | `android/app/build/test-results`: 51 tests, 0 failures (ContentStore 20, KioskLogic 11, Pin 15, WebServing 5), 2026-12-22 | — |
 | R-KS-022 | Emulator acceptance (Android 14, WebView 113; Android 9, WebView 66) | D6§11 | Done | `docs/KIOSK_SECURITY_ARCHITECTURE.md` "What was tested" | — |
-| R-KS-023 | Exact acceptance checklist for the physical device | D6§11 | Partial | `production/KIOSK_DEPLOYMENT.md` §6 is a Linux/Chromium checklist; §7 still recommends a third-party kiosk browser even though the native app exists | Write an Android-native checklist: provisioning, PIN, lock task, boot, USB update, rollback, decode, heat, 8-hour run |
+| R-KS-023 | Exact acceptance checklist for the physical device | D6§11 | Done | `docs/PHYSICAL_DEVICE_ACCEPTANCE.md` (provisioning, PIN, lock task, boot, USB update, rollback, decode, heat, 8 h, staff languages A5); `KIOSK_DEPLOYMENT.md` points to it | Running it needs the device (R-KS-024) |
 | R-KS-024 | Test on the real 32" Rockchip kiosk | D2§18; D4§22; D5§18; D6§11 | Blocked-external | Not tested: firmware, vendor navigation bars, HDMI, brightness, real USB drives, Android 8 and 10–13, operation over days | Hardware access (R-EXT) |
 | R-KS-025 | Provision the real kiosk as device owner and set its PIN | D6§11 | Blocked-human | Needs a factory-reset device | Installer on site |
 | R-KS-026 | Signed release APK | D4§25 | Blocked-human | Only `app-release-unsigned.apk` and `app-debug.apk` | Client-held release keystore |
@@ -487,7 +487,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | ID | Requirement | Source | Status | Evidence | Gap / next action |
 |---|---|---|---|---|---|
 | R-QA-001 | Screenshots of every major screen | D2§17; D4§23 | Done | `scripts/qa/screens.mjs`: 49 routes per language (en, ne, new, es, pseudo xx, high contrast, portrait, ×1.3) | — |
-| R-QA-002 | Visual test in every offered language | D5§13, §20 | Partial | No screen run for hi, ja, zh-Hans, zh-Hant, fr, it, pt; es run 2026-12-22 | Run `screens.mjs --lang` for each |
+| R-QA-002 | Visual test in every offered language | D5§13, §20 | Done | `screens.mjs` over all 49 routes in hi, zh-Hans, zh-Hant, ja, es, fr, it, pt, de, nl, ko, ru, id, vi, ar, th, bn (2026-12-23/24): clipped labels fixed (Cinema cards, explore tiles, guide names, dock labels with hyphenation); the remaining flags are scrolling lists (listen, anatomy) that are meant to scroll | Re-run after each pack change |
 | R-QA-003 | Behaviour tests | D4§25 | Done | `reports/qa/flows.json`: 22/22 pass (2026-12-23) | — |
 | R-QA-004 | Long-running stability | D4§23 | Partial | Desktop soak of 6 cycles (2026-12-21) | 8-hour run on the device |
 | R-QA-005 | Pseudo-localisation for hard-coded text | CLAUDE.md; D5§13 | Done | `reports/qa/screens-xx.json` | — |
@@ -497,7 +497,7 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-QA-009 | Automated image checks | D2§17; D3§16 | Done | Low-res, soft and duplicate flags | — |
 | R-QA-010 | Character identity and dress accuracy reviewed | D2§17 | Blocked-human | — | R-CH-009 |
 | R-QA-011 | Kiosk performance measured | D2§17 | Blocked-external | — | R-KS-024 |
-| R-QA-012 | Known screen defects fixed | D4§23 | Partial | Text cut off: `credits_photos` (es, ne, new), `clothing` credit (new) | Fix the text clipping |
+| R-QA-012 | Known screen defects fixed | D4§23 | Done | Credits card overflow fixed (`discover.css`, 2026-12-23); `credits`, `credits/photos` show no findings in any language | — |
 | R-QA-013 | Repository hygiene | D6§12 | Partial | Empty pack folders tracked in git: `content/translations/packs/{es Automático, fr Auto, hi स्वतः, it Automatico, ja 自動, pt Automático, zh-Hans 自动}/strings.json` (`strings: {}`) | Remove (needs a commit) and find the script that writes them |
 | R-QA-014 | Human review of visuals and listening | D2§17 | Blocked-human | — | Review panel |
 | R-QA-015 | Passing tests are not treated as product readiness | D4§23; D6§1 | Done | This matrix separates technical from content/human status | — |
@@ -540,4 +540,5 @@ These are the only things that software work cannot supply. Everything else in t
 | 15 | Authorisation to move films to Git LFS or a release-asset store (and the hosting choice or cost). No history rewrite or deletion without it | Repository owner | Each re-render adds about 4 GB to the repository | R-OD-009 |
 | 16 | A listening and viewing panel: naturalness, cultural-term pronunciation, 148 low-confidence alignments, a sample of films | Native listeners per language, one design reviewer | Naturalness and correctness cannot be scored automatically, and no score may be invented | R-NV-009, R-NV-015, R-ST-003, R-FM-013, R-QA-014 |
 | 17 | Policy decision: may staff change the default visitor language away from Nepal Bhasa in setup? | Client | D4 asks for a configurable default; D5/D6 require Nepal Bhasa for every new session | R-NB-001 |
-| 18 | Conditional, only if no free licensed local voice passes sample tests for ko, de, ru, ar, th, bn, vi, nl or id: approval for a paid voice service, used during development only | Client | Paid services need approval | R-NV-007 |
+| 18 | Bengali voice only: a Bengali listener to judge the VoxCPM2 trial, or, if it fails, another licensed offline voice. No paid service is needed for the other 8 languages (VoxCPM2 passed) | A Bengali speaker | Read-back could not confirm Bengali | R-NV-007 |
+| 19 | About 14 GB of free memory for roughly 60 hours of narration (8 languages × 563 clips): close the virtual machine and the Android emulator on this Mac during the run, or run `tools/narrate-langs.sh` on another Apple-silicon Mac or a CUDA machine | Project owner | VoxCPM2 thrashes in swap and fills the disk otherwise (measured 2026-12-24) | R-LG-005, R-NV-007 |

@@ -121,3 +121,5 @@ The repaired example clip runs 30.5 s at 11.4 chars/s, with a mean alignment sco
 - Every language still needs a listening check by a native speaker (R-NV-009, R-NV-015).
 
 **Speed.** On this machine generation runs at about 2.5–3.8 times real time, so a full language (563 clips, about 2.5 h of speech) takes roughly 7–9 hours. One Thai run under heavy memory pressure (swap full) ran at 248 times real time, so narration runs only as the single heavy job and restarts every 40 clips to release memory (`tools/narrate-langs.sh`).
+
+**Memory (measured 2026-12-24).** VoxCPM2 uses about 13 GB on the Apple GPU, because the package forces float32 there (bfloat16 glitches). On the CPU with bfloat16 it ran at 10× real time and still peaked at 10.5 GB. With a virtual machine, an Android emulator and an IDE open on this 32 GB Mac, the full run made one clip in eight minutes while swap grew until the disk had under 2 GB free, so it was stopped. The run needs about 14 GB of free memory. `tools/narrate-langs.sh` resumes where it stopped and stops itself if free disk falls below 2 GB.

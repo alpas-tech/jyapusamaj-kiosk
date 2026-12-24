@@ -23,7 +23,7 @@ export function WatchScreen({ id }: { id?: string }) {
   useEffect(() => { if (s && !s.films[tx.lang]) location.replace(`#/story/${s.id}`); }, [s, tx.lang]);
   const close = () => go('watch');
   return <div className="watch"><ScreenHead title={t('watch')} />
-    <section className="watch-real" data-stagger><header><h2>{t('authenticFootage')} <small>{vids.length}</small></h2></header>{vids.map(x => <a key={x.id} className="screenpic" href={href(`watch/${x.id}`)}><img src={url(x.poster)} alt="" /><span><Icon name="play" /><b>{tx.more(x.title).text}</b><small>{tx.more(x.place).text} · {mmss(x.duration)} · {x.creator}</small></span></a>)}<p className="muted">{t('watchNote')}</p></section>
+    <section className="watch-real" data-stagger><header><h2>{t('authenticFootage')} <small>{vids.length}</small></h2></header>{vids.map(x => <a key={x.id} className="screenpic" href={href(`watch/${x.id}`)}><img src={url(x.poster)} alt="" /><span><Icon name="play" /><b>{tx.more(x.title).text}</b><small>{mmss(x.duration)} · {x.creator} · {tx.more(x.place).text}</small></span></a>)}<p className="muted">{t('watchNote')}</p></section>
     <section className="watch-films"><header><h2>{t('storyFilms')} <small>{films.length}</small></h2>{nav}</header><div className="film-grid" data-stagger key={page[0]?.id}>{page.map(f => <a key={f.id} className="film" href={href(f.films[tx.lang] ? `watch/${f.id}` : `story/${f.id}`)}><Cover e={byId.get(f.entityId)!} sizes="460px" label={false} /><span><Icon name="play" /><Tx txt={tx.story(f)} as="b" /></span></a>)}</div></section>
     {v && <VideoStage v={v} onClose={close} />}{s && fl && <VideoStage films={{ title: tx.story(s).text, file: s.films[fl]!.file, subtitles: s.films[fl]!.subtitles, lang: fl }} onClose={close} />}</div>;
 }

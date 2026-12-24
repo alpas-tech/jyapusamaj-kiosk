@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-24T10:02:28.811Z",
+ "size": "1920x1080",
+ "quality": "balanced",
+ "report": [
+  {
+   "route": "explore",
+   "name": "explore-ru",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Выберите тему"
+  },
+  {
+   "route": "guides",
+   "name": "guides-ru",
+   "errors": [],
+   "small": [],
+   "out": [],
+   "cut": [],
+   "img": [],
+   "fixed": [],
+   "title": "Спутники"
+  }
+ ]
+}

@@ -3,9 +3,11 @@
 /* tiles: rounded photographs with the title on a soft scrim */
 .tile { position: relative; overflow: hidden; isolation: isolate; display: block; border-radius: var(--r-lg); background: var(--surface-2); box-shadow: var(--e1); transition: transform var(--d) var(--ease); }
 .tile img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--d-slow) var(--ease); } .tile:active { transform: scale(.98); } .tile:active img { transform: scale(1.05); }
-.tile-t { position: absolute; inset: auto 0 0; padding: 4rem 1.3rem 1.1rem; background: linear-gradient(transparent, rgb(var(--scrim) / .86)); color: var(--on-photo); display: grid; gap: .1rem; } .tile-t b { font: 600 1.4rem/1.2 var(--display); } .tile-t small { font-size: var(--t-micro); color: rgb(255 249 241 / .75); }
+.tile-t { position: absolute; inset: auto 0 0; padding: 4rem 1.3rem 1.1rem; background: linear-gradient(transparent, rgb(var(--scrim) / .86)); color: var(--on-photo); display: grid; grid-template-columns: minmax(0, 1fr); gap: .1rem; } .tile-t b { font: 600 1.4rem/1.2 var(--display); overflow-wrap: anywhere; hyphens: auto; } .tile-t small { font-size: var(--t-micro); color: rgb(255 249 241 / .75); }
 .wall { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(6, 1fr); gap: 1rem; } .wall .tile-t b { font-size: 1.65rem; }
 .wall-0 { grid-area: 1/1/5/5; } .wall-1 { grid-area: 1/5/3/8; } .wall-2 { grid-area: 1/8/4/10; } .wall-3 { grid-area: 1/10/4/13; } .wall-4 { grid-area: 3/5/7/8; } .wall-5 { grid-area: 4/8/7/11; } .wall-6 { grid-area: 4/11/6/13; } .wall-7 { grid-area: 5/1/7/3; } .wall-8 { grid-area: 5/3/7/5; } .wall-9 { grid-area: 6/11/7/13; } .wall-9 .tile-t, .wall-6 .tile-t { padding-top: 1rem; }
+/* the shortest tile has room for two short lines: smaller type, so a two-line name (vi "Nghề thủ công") is not cut at the top */
+.wall-9 .tile-t { padding: .55rem 1.1rem .65rem; } .wall .wall-9 .tile-t b { font-size: 1.3rem; line-height: 1.1; }
 /* category: a photograph card beside a clean list */
 .category { display: grid; grid-template-columns: 40% minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 1.2rem; padding: 1.2rem var(--safe) 1rem; }
 .cat-hero { position: relative; overflow: hidden; isolation: isolate; border-radius: var(--r-lg); box-shadow: var(--e1); color: var(--on-photo); animation: fade var(--d-slow) both; } .cat-hero > img, .cat-hero > picture > img, .cat-hero .living img { width: 100%; height: 100%; object-fit: cover; }
