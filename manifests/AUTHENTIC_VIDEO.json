@@ -163,6 +163,72 @@
           "audio static gain -5.48 dB + −1.5 dBTP limiter"
         ]
       }
+    },
+    {
+      "id": "vid-sankhu-jatra-chiba-dya-2023",
+      "entityIds": [
+        "chaitya"
+      ],
+      "title": "Chiba Dya carried down to Sankhu",
+      "description": "A gilded portable chaitya (Chiba Dya) on a palanquin is carried by a crowd down the stone path from the Bajrayogini temple towards the town of Sankhu; young people walk ahead beating large barrel drums and cymbals, and many marchers wear T-shirts printed 'jhi sakwo'.",
+      "place": "Path from the Bajrayogini temple to Sankhu (Shankharapur, Kathmandu District), in the north-east of the Kathmandu Valley. Not Patan.",
+      "recorded": "2023-04-06 (Commons date of the recording)",
+      "creator": "MiraclePotato",
+      "source": "Wikimedia Commons (own work of the uploader)",
+      "sourceTitle": "File:Jatra Sankhu.webm",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jatra_Sankhu.webm",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jatra_Sankhu.webm",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "permissions": {
+        "commercial": true,
+        "modification": true,
+        "redistribution": true,
+        "attributionRequired": true,
+        "shareAlike": true
+      },
+      "sourceFile": {
+        "name": "Jatra_Sankhu.webm",
+        "format": "VP9 3840x2160 29.9 fps + Opus 48 kHz stereo, 25.8 s",
+        "bytes": 205055168,
+        "sha1": "c39ebeb09b9f7d4dcfedacd7d746f4244e0640e0",
+        "sha1MatchesCommons": true,
+        "sha256": "d4e0a8f167208fcef797e773a199db0daae357d26d649bdbafa56369151888fb",
+        "deleted": "after transcoding (disk budget); re-download from originalUrl"
+      },
+      "originalFile": "production/video-src/jatra-sankhu-chiba-dya.mp4",
+      "originalSha256": "014d44e5bb936a8284de4a60484fff22f5a86e86b9b838cc48b9de8537b2e937",
+      "originalNote": "Full-length H.264 High CRF 21 (≤10 Mb/s) 1920x1080 + AAC 160 kb/s transcode of the 4K source; original audio, no cut, no level change.",
+      "duration": 25.8,
+      "modifications": [
+        "downscaled 3840x2160 → 1920x1080",
+        "transcoded VP9/Opus → H.264/AAC 160 kb/s",
+        "no trim, no audio change"
+      ],
+      "downloaded": "2026-12-23",
+      "authenticity": "authentic-video",
+      "consent": "Public street procession filmed openly from the path; published by the videographer under CC BY-SA. Teenagers are among the drummers in a public festival role, not a private rite.",
+      "culturalContext": "A public jatra of the Newar town of Sankhu. Use on the chaitya topic (a chaitya carried in procession) and only with the caption naming Sankhu, never as Patan or as generic festival background.",
+      "identificationEvidence": "Commons title 'Jatra Sankhu' and uploader's description: 'Chiba Dya being carried down towards the town of Sankhu from the Bajrayogini temple.' Chiba is the Nepal Bhasa word for a chaitya. Frames (2, 9, 16, 23 s) show a gilded chaitya with a pinnacle on a carrying frame, a long stone path on a wooded hill, and the crowd; T-shirts read 'jhi sakwo'.",
+      "curatedBy": "media agent r4v",
+      "file": "media/video/vid-sankhu-jatra-chiba-dya-2023.mp4",
+      "poster": "media/video/vid-sankhu-jatra-chiba-dya-2023.jpg",
+      "bytes": 15013040,
+      "processing": {
+        "sha256": "014d44e5bb936a8284de4a60484fff22f5a86e86b9b838cc48b9de8537b2e937",
+        "duration": 25.81,
+        "width": 1920,
+        "height": 1080,
+        "gainDb": -6.19,
+        "inputLUFS": -11.81,
+        "outputLUFS": -17.97,
+        "outputTP": -4.94,
+        "codec": "H.264 High@4.1 CRF 23 ≤4.5 Mb/s + AAC-LC 128 kb/s",
+        "modifications": [
+          "transcoded to H.264/AAC",
+          "audio static gain -6.19 dB + −1.5 dBTP limiter"
+        ]
+      }
     }
   ]
 }

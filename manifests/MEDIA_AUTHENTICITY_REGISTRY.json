@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "classes": {
     "authentic-photograph": "Unaltered documentary photograph (resized/re-encoded only).",
     "authentic-photograph-shown-with-depth-parallax (modified display, labelled)": "Same photograph displayed with depth-based motion; labelled \"animated photograph\" wherever it moves.",
@@ -14,11 +14,11 @@
     "ai-generated-image": "None used."
   },
   "counts": {
-    "authentic-photograph": 503,
+    "authentic-photograph": 498,
     "reproduction-of-artwork": 23,
     "museum-object-photograph": 12,
     "authentic-field-recording": 2,
-    "authentic-video": 3,
+    "authentic-video": 4,
     "synthetic-speech:en": 563,
     "synthetic-speech:es": 563,
     "synthetic-speech:fr": 563,
@@ -29,7 +29,7 @@
     "synthetic-speech:new": 156,
     "synthetic-speech:pt": 563,
     "synthetic-speech:zh": 563,
-    "original-synthetic-ambient": 4,
+    "original-synthetic-ambient": 10,
     "original-production-from-licensed-photographs": 172,
     "programmatic-illustration (labelled reconstruction)": 576
   },
@@ -99,7 +99,6 @@
       "photo-history-of-lalitpur-patan-palace-03",
       "photo-history-of-lalitpur-lagan-thura-southern-stupa",
       "photo-history-of-lalitpur-patan-palace-and-durbar-square-12679602355",
-      "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
       "photo-mul-chowk-mul-chowk-royal-palace-patan-07",
       "photo-kathmandu-valley-2009-03-kathmandu-08",
       "photo-lalitpur-city-patan-06-dachlandschaft-2007-gje",
@@ -124,7 +123,6 @@
       "photo-malla-period-bhaktapur-durbar-square-02",
       "photo-shah-unification-kathmandu-durbar-square-16-mahavishnu-tauben-vishnu-pratapam",
       "photo-harisiddhi-harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-dhungana-",
-      "photo-jyapu-community-olaofboysfromjyapucommunitypachalibhairav20181014-104702",
       "photo-jyapu-day-yomari",
       "photo-thecho-village-balkumari-temple-thecho-godawari-municipility-lalitpur-nepal",
       "photo-thecho-village-buddha-pokharai-thecho-godawari-municipility-lalitpur-nepal-",
@@ -251,7 +249,6 @@
       "photo-samay-baji-samaya-baji",
       "photo-samay-baji-samaya-baji1",
       "photo-samay-baji-samaya-baji3",
-      "photo-bara-wo-bara-33428",
       "photo-bara-wo-bara-99226",
       "photo-lapte-leaf-plate-lapte-bhoye",
       "photo-juju-dhau-making-of-juju-dhau-the-king-of-curds",
@@ -406,8 +403,6 @@
       "photo-newar-heritage-preservation-building-after-earthquake-pathan-darbar-square",
       "photo-newar-heritage-preservation-bhai-dega-temple-under-reconstruction-patan-durbar-square",
       "photo-newar-heritage-preservation-patan-durbar-square-premises-2016-68",
-      "photo-ihi-bel-bibaha-ihi-welcome-2011",
-      "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4",
       "photo-jyapu-identity-movement-jyapu-academy-lalitpur",
       "photo-jyapu-identity-movement-jyapu-pragya-bhavan",
       "photo-nasa-dyah-nrityanath-temple-bhaktapur-nepal-01",
@@ -465,7 +460,6 @@
       "photo-juju-dhau-ju-ju-dhau-5fb154",
       "photo-juju-dhau-juju-dhau-1-f6cfa4",
       "photo-samay-baji-samaya-baji2-9e3b66",
-      "photo-bara-wo-bara-72602-62f74b",
       "photo-mha-puja-mha-pooja-food-ea47ca",
       "photo-bhoto-jatra-bhoto-jatra-6d0700",
       "photo-bhoto-jatra-bhoto-jatra4-020c1b",
@@ -537,7 +531,8 @@
       "photo-khin-kartik-naach-2018-32639757867-9c306c",
       "photo-ponga-kumah-pyakhan-dance-754404",
       "photo-bansuri-newari-cultural-dress2-0327c7",
-      "photo-bansuri-newari-cultural-dress3-df345c"
+      "photo-bansuri-newari-cultural-dress3-df345c",
+      "photo-history-of-lalitpur-krishna-temple-at-patan-nepal-scene-3"
     ],
     "reproduction-of-artwork": [
       "photo-rana-period-hridaya-jail",
@@ -585,7 +580,8 @@
     "authentic-video": [
       "vid-cultural-program-lalitpur-2014",
       "vid-bansuri-ensemble-lalitpur-2019",
-      "vid-kartik-naach-pakhrin"
+      "vid-kartik-naach-pakhrin",
+      "vid-sankhu-jatra-chiba-dya-2023"
     ],
     "synthetic-speech:en": [
       "en/story-2015-earthquake-and-recovery-1",
@@ -5831,6 +5827,12 @@
       "zh/topic-yomari-punhi"
     ],
     "original-synthetic-ambient": [
+      "bed-rain",
+      "bed-water",
+      "bed-fields",
+      "bed-town",
+      "bed-night",
+      "bed-crowd",
       "bed-warm",
       "bed-dawn",
       "bed-legend",

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "sources": [
     {
       "id": "wikimedia-commons",
       "name": "Wikimedia Commons",
       "access": "MediaWiki API (imageinfo, extmetadata), standard thumbnail sizes, sequential with back-off",
       "terms": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
-      "images": 520
+      "images": 515
     },
     {
       "id": "aic",
@@ -41,14 +41,14 @@
       "name": "Wikimedia Commons (video)",
       "access": "category listing + imageinfo; original file download",
       "terms": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
-      "videos": 3
+      "videos": 4
     },
     {
       "id": "project",
       "name": "Project-generated",
       "access": "local generators (TTS models, tools/ambient.py, scripts/lib/illustrate.mjs, tools/film.py)",
       "narration": 5223,
-      "beds": 4,
+      "beds": 10,
       "illustrations": 576,
       "films": 172
     }

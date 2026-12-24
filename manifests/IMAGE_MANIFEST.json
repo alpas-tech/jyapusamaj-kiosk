@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23",
-  "count": 538,
+  "generated": "2026-12-24",
+  "count": 533,
   "qualityNotes": {
     "lowResolution": [
       "photo-mha-puja-mhapuja-mandala",
@@ -2969,7 +2969,7 @@
       "role": "story",
       "scene": "story-patan-durbar-square-2",
       "kind": "photograph",
-      "caption": "Patan Durbar Square from the south entrance, with the stone Krishna Mandir of 1637 and Malla-era temples",
+      "caption": "Patan Durbar Square from the south entrance in 2013, with the octagonal stone Krishna temple (Chyasin Dega) and the palace on the right",
       "width": 1280,
       "height": 854,
       "files": {
@@ -4566,73 +4566,6 @@
       "creator": "Francisco Anzola",
       "licence": "CC BY 2.0",
       "licenceFamily": "CC BY 2.0",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG",
-        "WebP derivatives (same pixels)"
-      ]
-    },
-    {
-      "id": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
-      "entityId": "history-of-lalitpur",
-      "role": "story",
-      "scene": "story-history-of-lalitpur-3",
-      "kind": "photograph",
-      "caption": "Krishna Mandir, the stone temple built by King Siddhi Narasimha Malla, on Patan Durbar Square",
-      "width": 1600,
-      "height": 1067,
-      "files": {
-        "master": {
-          "path": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-master.jpg",
-          "bytes": 440230,
-          "sha256": "5bd7150d8fe53e950db8256a728036c6096d1a85114f04c1a36c39b561b7272b"
-        },
-        "large": {
-          "path": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-large.jpg",
-          "bytes": 260194,
-          "sha256": "49da1ca1a6fe6728d31aff5c7a4f3f28189a2a33a0b85f4f5ffd1213c6bfb5da"
-        },
-        "small": {
-          "path": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-small.jpg",
-          "bytes": 65356,
-          "sha256": "b5a54203ca1fe17da9a01c5b012e89e8c6483ad73ebb215b69de50119d26d8aa"
-        },
-        "masterWebp": {
-          "path": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-master.webp",
-          "bytes": 303518,
-          "sha256": "a0751c6ca7b8e594dabd07f12bcc23a2045763747d8a810d600aac28af39a15c"
-        },
-        "largeWebp": {
-          "path": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-large.webp",
-          "bytes": 198164,
-          "sha256": "40297552000ae3e8f17aba0c731b892af6a6674c9235ffed7c59f15987ac5bbb"
-        },
-        "smallWebp": {
-          "path": "media/photos/history-of-lalitpur/krishna-mandir-patan-durbar-square-small.webp",
-          "bytes": 55876,
-          "sha256": "ed1e715420ca225fcf4094585073a3f8bb37338cb720a6a31d31ec393a2a2f4a"
-        }
-      },
-      "depth": null,
-      "checks": {
-        "dhash": "ecb2b3928ca09094",
-        "sharpness": 993.8,
-        "meanLuma": 165,
-        "clippedDark": 0,
-        "clippedLight": 0,
-        "lowResolution": false,
-        "soft": false,
-        "sameFileAs": []
-      },
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_Mandir_@Patan_Durbar_Square.JPG",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Krishna_Mandir_%40Patan_Durbar_Square.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Abhishake Appy",
-      "licence": "CC BY-SA 4.0",
-      "licenceFamily": "CC BY-SA 4.0",
       "downloaded": "2026-12-20",
       "modifications": [
         "downloaded as Wikimedia standard-size thumbnail",
@@ -6467,73 +6400,6 @@
       ]
     },
     {
-      "id": "photo-jyapu-community-olaofboysfromjyapucommunitypachalibhairav20181014-104702",
-      "entityId": "jyapu-community",
-      "role": "hero",
-      "scene": null,
-      "kind": "photograph",
-      "caption": "Boys of the Jyapu community of Kathmandu at an Ola ceremony during the Pachali Bhairav festival, 2018",
-      "width": 1600,
-      "height": 960,
-      "files": {
-        "master": {
-          "path": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-master.jpg",
-          "bytes": 425452,
-          "sha256": "259d8312b31eb366b670db8d5a4ccfb468f4ef34269c39c92d1bc6b90f6ae8b1"
-        },
-        "large": {
-          "path": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-large.jpg",
-          "bytes": 239913,
-          "sha256": "0202653627c52ca1ccd40b9cbf7c732b37483d1769812f2f8946b8b6065190e0"
-        },
-        "small": {
-          "path": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-small.jpg",
-          "bytes": 56810,
-          "sha256": "ff9d3a96f947dbd44e3fc8874e125a951ae3b7e27bb7fec4930eefa0909ab50b"
-        },
-        "masterWebp": {
-          "path": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-master.webp",
-          "bytes": 258310,
-          "sha256": "e3e865366b9598f7db90533063b903bd4960367a8fb22efc5fc8586363591670"
-        },
-        "largeWebp": {
-          "path": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-large.webp",
-          "bytes": 160204,
-          "sha256": "59ddfcdb7c293b8289d9f9e5f42997faf017fd2d2fe38d40291ebf9637a0dec9"
-        },
-        "smallWebp": {
-          "path": "media/photos/jyapu-community/olaofboysfromjyapucommunitypachalibhairav20181014-104702-small.webp",
-          "bytes": 43648,
-          "sha256": "7a4e8c6b73e3d0b7927373b8fd9e15bc9a305899c5e62e33b25222080d6a1a98"
-        }
-      },
-      "depth": null,
-      "checks": {
-        "dhash": "2169292661612c68",
-        "sharpness": 500.4,
-        "meanLuma": 128.9,
-        "clippedDark": 0,
-        "clippedLight": 0.0165,
-        "lowResolution": false,
-        "soft": false,
-        "sameFileAs": []
-      },
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OlaOfboysfromJyapuCommunityPachaliBhairav20181014_104702.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/OlaOfboysfromJyapuCommunityPachaliBhairav20181014_104702.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Setoghoda",
-      "licence": "CC BY-SA 4.0",
-      "licenceFamily": "CC BY-SA 4.0",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG",
-        "WebP derivatives (same pixels)"
-      ]
-    },
-    {
       "id": "photo-jyapu-day-yomari",
       "entityId": "jyapu-day",
       "role": "hero",
@@ -6944,7 +6810,7 @@
       "role": "gallery",
       "scene": null,
       "kind": "photograph",
-      "caption": "The Bunga Dyah chariot in Patan in 1976, with men climbing its tall tower.",
+      "caption": "Two festival chariots of the Bunga Dyah (Rato Machhindranath) Jatra in Patan, 1976, with men climbing their towers",
       "width": 1051,
       "height": 1600,
       "files": {
@@ -13282,7 +13148,7 @@
       "role": "story",
       "scene": "story-rato-machhindranath-legend-5",
       "kind": "photograph",
-      "caption": "Patan's towering chariot of Rato Machhindranath (Bunga Dyah) in 1976.",
+      "caption": "The towering festival chariots of the Bunga Dyah (Rato Machhindranath) Jatra in Patan, 1976",
       "width": 1051,
       "height": 1600,
       "files": {
@@ -15040,73 +14906,6 @@
       ]
     },
     {
-      "id": "photo-bara-wo-bara-33428",
-      "entityId": "bara-wo",
-      "role": "hero",
-      "scene": null,
-      "kind": "photograph",
-      "caption": "Wo (bara), a savoury fried lentil cake of the Newar people",
-      "width": 1600,
-      "height": 1202,
-      "files": {
-        "master": {
-          "path": "media/photos/bara-wo/bara-33428-master.jpg",
-          "bytes": 560418,
-          "sha256": "bb960e83343a9e43f8dfd749b8c396186c7f743744aca7770d69b4bedbb7203d"
-        },
-        "large": {
-          "path": "media/photos/bara-wo/bara-33428-large.jpg",
-          "bytes": 302203,
-          "sha256": "1670ed070ee5a6620723fe7021030f9cee7f34614bd8739f4808a724b7057986"
-        },
-        "small": {
-          "path": "media/photos/bara-wo/bara-33428-small.jpg",
-          "bytes": 71434,
-          "sha256": "60e0bb28fb926422450a4074d5e0c751e06cd59424adb5ead4f7bb876d81f74a"
-        },
-        "masterWebp": {
-          "path": "media/photos/bara-wo/bara-33428-master.webp",
-          "bytes": 402238,
-          "sha256": "f0eff4337e12b422c77777e6868f565a6d4275a7d440c2c385668eb39f58eeb6"
-        },
-        "largeWebp": {
-          "path": "media/photos/bara-wo/bara-33428-large.webp",
-          "bytes": 221606,
-          "sha256": "40f3099715999c42f1b7f697965a4a6c38094bb0ae9f880f6787efdac9a25900"
-        },
-        "smallWebp": {
-          "path": "media/photos/bara-wo/bara-33428-small.webp",
-          "bytes": 58080,
-          "sha256": "b4a829be262de35b5f13e4338aed2d7bb6fb9b4e298f7bb416def85541c92baf"
-        }
-      },
-      "depth": null,
-      "checks": {
-        "dhash": "2640263369693556",
-        "sharpness": 594.6,
-        "meanLuma": 111.2,
-        "clippedDark": 0,
-        "clippedLight": 0.0001,
-        "lowResolution": false,
-        "soft": false,
-        "sameFileAs": []
-      },
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_(33428).jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bara_%2833428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Janak Bhatta",
-      "licence": "CC BY 4.0",
-      "licenceFamily": "CC BY 4.0",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG",
-        "WebP derivatives (same pixels)"
-      ]
-    },
-    {
       "id": "photo-bara-wo-bara-99226",
       "entityId": "bara-wo",
       "role": "gallery",
@@ -16129,7 +15928,7 @@
       "role": "hero",
       "scene": null,
       "kind": "photograph",
-      "caption": "A Newar woman in a black patasi spreads harvested grain to dry in a Bhaktapur square, November 2016",
+      "caption": "A woman spreads harvested grain to dry in Bhaktapur, November 2016",
       "width": 1600,
       "height": 1067,
       "files": {
@@ -16263,7 +16062,7 @@
       "role": "gallery",
       "scene": null,
       "kind": "photograph",
-      "caption": "A Bhaktapur woman sorting rice beside the Khauma stone spout",
+      "caption": "A Bhaktapur woman sorting rice beside a stone Nandi near Khauma, November 2015",
       "width": 1600,
       "height": 1200,
       "files": {
@@ -26126,144 +25925,6 @@
       ]
     },
     {
-      "id": "photo-ihi-bel-bibaha-ihi-welcome-2011",
-      "entityId": "ihi-bel-bibaha",
-      "role": "hero",
-      "scene": null,
-      "kind": "photograph",
-      "caption": "A Newar girl is welcomed home with a grain measure filled with rice after her Ihi ceremony, 2011",
-      "width": 1280,
-      "height": 1200,
-      "files": {
-        "master": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-master.jpg",
-          "bytes": 305912,
-          "sha256": "a46c8c2babe171598de9f17c8c16e486b67c0d1c9a35b2c772f055a4e72d5550"
-        },
-        "large": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-large.jpg",
-          "bytes": 280984,
-          "sha256": "7e1a5ab4a4f4094ee56ffe5e66c409db4796f65e6621c2707c2c98ee89064032"
-        },
-        "small": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-small.jpg",
-          "bytes": 105625,
-          "sha256": "e390774878954ca8ca0294856d9a982b5f289465fc51954633d0645fd2b431b0"
-        },
-        "masterWebp": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-master.webp",
-          "bytes": 190008,
-          "sha256": "61a18d97d9b6111788edd84c9b1f8bdc97a2648849c0b904985d0a91cb97bf04"
-        },
-        "largeWebp": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-large.webp",
-          "bytes": 205742,
-          "sha256": "aad24e7f5d4a889e65fb8db6b372bbcb3a6c32520f9dff334c84127ce9d75bf1"
-        },
-        "smallWebp": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-small.webp",
-          "bytes": 88854,
-          "sha256": "868897df06e7bf7ac3b70cf732d95dfeceabf917c2ac779bdae754875e85f48c"
-        }
-      },
-      "depth": null,
-      "checks": {
-        "dhash": "61c129a9a5c141c5",
-        "sharpness": 608.6,
-        "meanLuma": 105.5,
-        "clippedDark": 0.0112,
-        "clippedLight": 0.0314,
-        "lowResolution": false,
-        "soft": false,
-        "sameFileAs": [
-          "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4"
-        ]
-      },
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ihi_welcome_2011.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ihi_welcome_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Kamal Ratna Tuladhar",
-      "licence": "CC BY-SA 3.0",
-      "licenceFamily": "CC BY-SA 3.0",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG",
-        "WebP derivatives (same pixels)"
-      ]
-    },
-    {
-      "id": "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4",
-      "entityId": "ihi-bel-bibaha",
-      "role": "story",
-      "scene": "story-ihi-bel-bibaha-4",
-      "kind": "photograph",
-      "caption": "Family welcome at the door for a Newar girl after her Ihi ceremony",
-      "width": 1280,
-      "height": 1200,
-      "files": {
-        "master": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-master.jpg",
-          "bytes": 305912,
-          "sha256": "a46c8c2babe171598de9f17c8c16e486b67c0d1c9a35b2c772f055a4e72d5550"
-        },
-        "large": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-large.jpg",
-          "bytes": 280984,
-          "sha256": "7e1a5ab4a4f4094ee56ffe5e66c409db4796f65e6621c2707c2c98ee89064032"
-        },
-        "small": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-small.jpg",
-          "bytes": 105625,
-          "sha256": "e390774878954ca8ca0294856d9a982b5f289465fc51954633d0645fd2b431b0"
-        },
-        "masterWebp": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-master.webp",
-          "bytes": 190008,
-          "sha256": "61a18d97d9b6111788edd84c9b1f8bdc97a2648849c0b904985d0a91cb97bf04"
-        },
-        "largeWebp": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-large.webp",
-          "bytes": 205742,
-          "sha256": "aad24e7f5d4a889e65fb8db6b372bbcb3a6c32520f9dff334c84127ce9d75bf1"
-        },
-        "smallWebp": {
-          "path": "media/photos/ihi-bel-bibaha/ihi-welcome-2011-small.webp",
-          "bytes": 88854,
-          "sha256": "868897df06e7bf7ac3b70cf732d95dfeceabf917c2ac779bdae754875e85f48c"
-        }
-      },
-      "depth": null,
-      "checks": {
-        "dhash": "61c129a9a5c141c5",
-        "sharpness": 608.6,
-        "meanLuma": 105.5,
-        "clippedDark": 0.0112,
-        "clippedLight": 0.0314,
-        "lowResolution": false,
-        "soft": false,
-        "sameFileAs": [
-          "photo-ihi-bel-bibaha-ihi-welcome-2011"
-        ]
-      },
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ihi_welcome_2011.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ihi_welcome_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Kamal Ratna Tuladhar",
-      "licence": "CC BY-SA 3.0",
-      "licenceFamily": "CC BY-SA 3.0",
-      "downloaded": "2026-12-20",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG",
-        "WebP derivatives (same pixels)"
-      ]
-    },
-    {
       "id": "photo-jyapu-identity-movement-jyapu-academy-lalitpur",
       "entityId": "jyapu-identity-movement",
       "role": "hero",
@@ -30897,73 +30558,6 @@
       "creator": "Janak Bhatta",
       "licence": "CC BY-SA 4.0",
       "licenceFamily": "CC BY-SA 4.0",
-      "downloaded": "2026-12-22",
-      "modifications": [
-        "downloaded as Wikimedia standard-size thumbnail",
-        "resized",
-        "metadata stripped",
-        "re-encoded JPEG",
-        "WebP derivatives (same pixels)"
-      ]
-    },
-    {
-      "id": "photo-bara-wo-bara-72602-62f74b",
-      "entityId": "bara-wo",
-      "role": "gallery",
-      "scene": null,
-      "kind": "photograph",
-      "caption": "Bara (wo), lentil patties, on the griddle",
-      "width": 1600,
-      "height": 1202,
-      "files": {
-        "master": {
-          "path": "media/photos/bara-wo/bara-72602-62f74b-master.jpg",
-          "bytes": 361821,
-          "sha256": "573583359753074f819773319fbc18f5a5a65380bff0764f60cc00cadb20d32d"
-        },
-        "large": {
-          "path": "media/photos/bara-wo/bara-72602-62f74b-large.jpg",
-          "bytes": 228772,
-          "sha256": "ef9c8fac336b2c40149a25b0aa095f54b54da5d3fb4a94ef21f90409dd47aad8"
-        },
-        "small": {
-          "path": "media/photos/bara-wo/bara-72602-62f74b-small.jpg",
-          "bytes": 72119,
-          "sha256": "0ba089949b7db0f9d7b529d1c4d14cf31a562898cfb51bb46364e6c0fa47c00d"
-        },
-        "masterWebp": {
-          "path": "media/photos/bara-wo/bara-72602-62f74b-master.webp",
-          "bytes": 181874,
-          "sha256": "b1ddcc1d2afd13b1f93bcd778fa2572082b8c6e3c6ce3833705175a8899bebc2"
-        },
-        "largeWebp": {
-          "path": "media/photos/bara-wo/bara-72602-62f74b-large.webp",
-          "bytes": 134358,
-          "sha256": "eb67b0f58714f6d9c58d561b65f4357dafaef28cabe64f8c1cb50e74c4b94983"
-        },
-        "smallWebp": {
-          "path": "media/photos/bara-wo/bara-72602-62f74b-small.webp",
-          "bytes": 54062,
-          "sha256": "05b86c30fd7d2eef8f76d2a5c941b480df0d46549e20acaa99412520a2b88f29"
-        }
-      },
-      "depth": null,
-      "checks": {
-        "dhash": "a7303425292cce9c",
-        "sharpness": 283.6,
-        "meanLuma": 115.6,
-        "clippedDark": 0,
-        "clippedLight": 0.0002,
-        "lowResolution": false,
-        "soft": false,
-        "sameFileAs": []
-      },
-      "source": "Wikimedia Commons",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bara_(72602).jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Bara_%2872602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "creator": "Janak Bhatta",
-      "licence": "CC BY 4.0",
-      "licenceFamily": "CC BY 4.0",
       "downloaded": "2026-12-22",
       "modifications": [
         "downloaded as Wikimedia standard-size thumbnail",
@@ -36557,6 +36151,35 @@
         "metadata stripped",
         "re-encoded JPEG",
         "WebP derivatives (same pixels)"
+      ]
+    },
+    {
+      "id": "photo-history-of-lalitpur-krishna-temple-at-patan-nepal-scene-3",
+      "entityId": "history-of-lalitpur",
+      "role": "story",
+      "scene": "story-history-of-lalitpur-3",
+      "kind": "photograph",
+      "caption": "Krishna Mandir on Patan Durbar Square, the stone temple built by King Siddhi Narasimha Malla",
+      "width": 1024,
+      "height": 1365,
+      "files": {
+        "master": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-master.jpg",
+        "large": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-large.jpg",
+        "small": "media/photos/history-of-lalitpur/krishna-temple-at-patan-nepal-small.jpg"
+      },
+      "depth": null,
+      "checks": null,
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krishna_temple_at_Patan_,_Nepal.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Krishna_temple_at_Patan_%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Cheryl Marland",
+      "licence": "CC BY 2.0",
+      "licenceFamily": "CC BY 2.0",
+      "downloaded": "2026-12-20",
+      "modifications": [
+        "resized",
+        "metadata stripped",
+        "re-encoded JPEG"
       ]
     }
   ]

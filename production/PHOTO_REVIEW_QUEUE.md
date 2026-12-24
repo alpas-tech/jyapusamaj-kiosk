@@ -115,3 +115,11 @@ Records are in `research/staging/photos-r3c.json`, `audio-r3c.json` and `video-r
 | dapha-bhajan: `Jagajyoti malla.jpg` | **Not used.** A painting "most probably" of King Jagajyoti Malla, "taken from a dapha manuscript"; both are the uploader's guesses |
 | kartik-nach video (`Kartik Naach video.ogv`, S Pakhrin) | Title names only the event; place (Patan Durbar Square) is inferred from the event and the frames, and the recording date is not stated (Flickr publication 7 April 2019). Some dancers look young; it is a public stage performance |
 | repoussé recording (radio aporee 22435, Boudha metal-workers, 2014) | Boudha, not Patan. The source does not say what was being made or by whom; the caption must not call it Newar or repoussé work. The recordist's licence is the Public Domain Mark (same recordist and project as the existing Patan thunderstorm) |
+
+## Media round 4, agent r4v (video)
+Records are in `research/staging/video-r4v.json`; every search and rejection is in `research/staging/media-gaps-r4v.json`. Not reviewed by a human.
+
+| Item | Doubt |
+|---|---|
+| chaitya video (`Jatra Sankhu.webm`, MiraclePotato, 6 April 2023) | Sankhu, north-east Kathmandu Valley, not Patan. The uploader names only "Chiba Dya … carried down towards the town of Sankhu from the Bajrayogini temple"; the date matches the Chaitra full moon, but the source does not name the festival, so the caption says only "a jatra in Sankhu". The large barrel drums look like dhimay but are not named by the source, so the clip is **not** attached to dhime topics. A reviewer from Sankhu could confirm the festival name and the drums |
+| yomari-punhi: `尼泊尔民众庆祝尤麻瑞·普什节.webm` (China News Service) | **Not used.** Commons licence review is still pending, and the clip has burned-in Chinese captions and a logo. Kathmandu, not Patan |

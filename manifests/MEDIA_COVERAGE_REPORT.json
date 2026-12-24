@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "topics": 190,
   "totals": {
-    "authenticPhoto": 165,
+    "authenticPhoto": 163,
     "artworkOrObjectOnly": 2,
-    "photoGapDocumented": 23,
-    "photoMissingUndocumented": 0,
+    "photoGapDocumented": 24,
+    "photoMissingUndocumented": 1,
     "narration": {
       "new": 42,
       "ne": 190,
@@ -21,11 +21,11 @@
       "ne": 86,
       "en": 86
     },
-    "authenticAudio": 6,
-    "authenticVideo": 4,
+    "authenticAudio": 7,
+    "authenticVideo": 5,
     "humanPronunciation": 0,
     "instrumentRecordings": 1,
-    "images": 538,
+    "images": 533,
     "lowResolutionImages": 25,
     "softImages": 7,
     "sameFileReuseGroups": 58
@@ -50,8 +50,8 @@
       "narrationNe": 6,
       "narrationEn": 6,
       "film": 0,
-      "authenticAudio": 0,
-      "authenticVideo": 0
+      "authenticAudio": 1,
+      "authenticVideo": 1
     },
     "arts": {
       "topics": 4,
@@ -187,7 +187,7 @@
     },
     "jyapu-community": {
       "topics": 5,
-      "authenticPhoto": 5,
+      "authenticPhoto": 4,
       "gapDocumented": 0,
       "narrationNew": 0,
       "narrationNe": 5,
@@ -220,8 +220,8 @@
     },
     "rituals": {
       "topics": 9,
-      "authenticPhoto": 6,
-      "gapDocumented": 3,
+      "authenticPhoto": 5,
+      "gapDocumented": 4,
       "narrationNew": 0,
       "narrationNe": 9,
       "narrationEn": 9,
@@ -255,12 +255,12 @@
   "requirementStatus": [
     {
       "requirement": "Authentic photograph per topic",
-      "status": "165/190",
+      "status": "163/190",
       "complete": false
     },
     {
       "requirement": "Authentic video (festivals, dances, music)",
-      "status": "3 licensed clip(s) on 4 topics; festival and dance footage: none licensed",
+      "status": "4 licensed clip(s) on 5 topics; festival and dance footage: none licensed",
       "complete": false
     },
     {
@@ -285,7 +285,7 @@
     },
     {
       "requirement": "Licence + provenance for every bundled asset",
-      "status": "538/538 images; 2 recordings",
+      "status": "533/533 images; 2 recordings",
       "complete": true
     }
   ],
@@ -436,8 +436,8 @@
           "en": "aligned"
         },
         "story": "none",
-        "audio": "none",
-        "video": "none (no licensed footage)"
+        "audio": "authentic (video soundtrack)",
+        "video": "authentic"
       },
       "missing": []
     },
@@ -3499,7 +3499,7 @@
       "id": "jyapu-community",
       "category": "jyapu-community",
       "coverage": {
-        "photo": "authentic",
+        "photo": "missing",
         "narration": {
           "new": "missing",
           "ne": "synthetic",
@@ -3514,7 +3514,9 @@
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": []
+      "missing": [
+        "photo (missing)"
+      ]
     },
     {
       "id": "jyapu-day",
@@ -3902,7 +3904,7 @@
       "id": "ihi-bel-bibaha",
       "category": "rituals",
       "coverage": {
-        "photo": "authentic",
+        "photo": "gap-documented",
         "narration": {
           "new": "missing",
           "ne": "synthetic",
@@ -3917,7 +3919,9 @@
         "audio": "none",
         "video": "none (no licensed footage)"
       },
-      "missing": []
+      "missing": [
+        "photo (gap-documented)"
+      ]
     },
     {
       "id": "janku-ceremony",

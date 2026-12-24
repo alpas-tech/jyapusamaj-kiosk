@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "_note": "Traceability per topic: research source ids (see public/data/knowledge.json sources) → topic → images (IMAGE_MANIFEST ids) / recordings → narration per language → story and films → kiosk route.",
   "topics": [
     {
@@ -239,7 +239,9 @@
       ],
       "sceneImages": {},
       "recordings": [],
-      "videos": [],
+      "videos": [
+        "vid-sankhu-jatra-chiba-dya-2023"
+      ],
       "illustration": "/media/illustrations/chaitya.svg",
       "narration": {
         "new": null,
@@ -3465,11 +3467,8 @@
         "src-food-001",
         "src-food-024"
       ],
-      "hero": "photo-bara-wo-bara-33428",
-      "gallery": [
-        "photo-bara-wo-bara-99226",
-        "photo-bara-wo-bara-72602-62f74b"
-      ],
+      "hero": "photo-bara-wo-bara-99226",
+      "gallery": [],
       "sceneImages": {},
       "recordings": [],
       "videos": [],
@@ -4977,8 +4976,8 @@
       "sceneImages": {
         "story-history-of-lalitpur-1": "photo-history-of-lalitpur-lagan-thura-southern-stupa",
         "story-history-of-lalitpur-2": "photo-history-of-lalitpur-patan-palace-and-durbar-square-12679602355",
-        "story-history-of-lalitpur-3": "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
-        "story-history-of-lalitpur-5": "photo-history-of-lalitpur-maharajadhiraja-prithivi-narayan-shah-cropped-a55418-scene-5"
+        "story-history-of-lalitpur-5": "photo-history-of-lalitpur-maharajadhiraja-prithivi-narayan-shah-cropped-a55418-scene-5",
+        "story-history-of-lalitpur-3": "photo-history-of-lalitpur-krishna-temple-at-patan-nepal-scene-3"
       },
       "recordings": [],
       "videos": [],
@@ -5791,7 +5790,7 @@
         "src-hist-043",
         "src-hist-004"
       ],
-      "hero": "photo-jyapu-community-olaofboysfromjyapucommunitypachalibhairav20181014-104702",
+      "hero": null,
       "gallery": [],
       "sceneImages": {},
       "recordings": [],
@@ -6436,11 +6435,9 @@
         "src-rit-041",
         "src-cloth-009"
       ],
-      "hero": "photo-ihi-bel-bibaha-ihi-welcome-2011",
+      "hero": null,
       "gallery": [],
-      "sceneImages": {
-        "story-ihi-bel-bibaha-4": "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4"
-      },
+      "sceneImages": {},
       "recordings": [],
       "videos": [],
       "illustration": "/media/illustrations/ihi-bel-bibaha.svg",
@@ -6463,7 +6460,9 @@
           "en": "media/films/en/story-ihi-bel-bibaha.mp4"
         }
       },
-      "gaps": []
+      "gaps": [
+        "Deliberately not filled: children as subject of a private rite (protocol rule 4)."
+      ]
     },
     {
       "id": "janku-ceremony",

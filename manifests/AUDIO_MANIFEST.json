@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "_note": "All narration is synthetic speech and is labelled so on screen. Authentic recordings: only those in fieldRecordings. No licensed recordings of Newar instruments or human Nepal Bhasa pronunciation were found; those lists are empty by fact, not by omission.",
   "narration": [
     {
@@ -114233,6 +114233,96 @@
   ],
   "beds": [
     {
+      "id": "bed-rain",
+      "mood": "rain",
+      "file": "media/beds/rain.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "generated-environmental-ambience",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "note": "procedurally generated sound of a place; not a field recording and not music",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)",
+      "bytes": 1977329,
+      "authenticity": "original-synthetic-ambient"
+    },
+    {
+      "id": "bed-water",
+      "mood": "water",
+      "file": "media/beds/water.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "generated-environmental-ambience",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "note": "procedurally generated sound of a place; not a field recording and not music",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)",
+      "bytes": 999082,
+      "authenticity": "original-synthetic-ambient"
+    },
+    {
+      "id": "bed-fields",
+      "mood": "fields",
+      "file": "media/beds/fields.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "generated-environmental-ambience",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "note": "procedurally generated sound of a place; not a field recording and not music",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)",
+      "bytes": 1220024,
+      "authenticity": "original-synthetic-ambient"
+    },
+    {
+      "id": "bed-town",
+      "mood": "town",
+      "file": "media/beds/town.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "generated-environmental-ambience",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "note": "procedurally generated sound of a place; not a field recording and not music",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)",
+      "bytes": 1069174,
+      "authenticity": "original-synthetic-ambient"
+    },
+    {
+      "id": "bed-night",
+      "mood": "night",
+      "file": "media/beds/night.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "generated-environmental-ambience",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "note": "procedurally generated sound of a place; not a field recording and not music",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)",
+      "bytes": 2063781,
+      "authenticity": "original-synthetic-ambient"
+    },
+    {
+      "id": "bed-crowd",
+      "mood": "crowd",
+      "file": "media/beds/crowd.ogg",
+      "seconds": 90,
+      "loop": true,
+      "kind": "generated-environmental-ambience",
+      "generator": "tools/ambient.py",
+      "licence": "Project original (CC0)",
+      "note": "procedurally generated sound of a place; not a field recording and not music",
+      "loudnessTarget": -26,
+      "label": "original synthetic ambient bed (not traditional music)",
+      "bytes": 977897,
+      "authenticity": "original-synthetic-ambient"
+    },
+    {
       "id": "bed-warm",
       "mood": "warm",
       "file": "media/beds/warm.ogg",
@@ -114243,7 +114333,7 @@
       "licence": "Project original (CC0)",
       "loudnessTarget": -26,
       "label": "original synthetic ambient bed (not traditional music)",
-      "bytes": 1453893,
+      "bytes": 1480809,
       "authenticity": "original-synthetic-ambient"
     },
     {
@@ -114257,7 +114347,7 @@
       "licence": "Project original (CC0)",
       "loudnessTarget": -26,
       "label": "original synthetic ambient bed (not traditional music)",
-      "bytes": 1410421,
+      "bytes": 1399639,
       "authenticity": "original-synthetic-ambient"
     },
     {
@@ -114271,7 +114361,7 @@
       "licence": "Project original (CC0)",
       "loudnessTarget": -26,
       "label": "original synthetic ambient bed (not traditional music)",
-      "bytes": 1384160,
+      "bytes": 1382684,
       "authenticity": "original-synthetic-ambient"
     },
     {
@@ -114285,7 +114375,7 @@
       "licence": "Project original (CC0)",
       "loudnessTarget": -26,
       "label": "original synthetic ambient bed (not traditional music)",
-      "bytes": 1574050,
+      "bytes": 1514439,
       "authenticity": "original-synthetic-ambient"
     }
   ],

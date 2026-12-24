@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "_note": "Permissions as granted by each licence text. Attribution is rendered for every image (Credit line) and every recording; nothing whose licence could not be established is bundled.",
   "licences": [
     {
@@ -15,7 +15,7 @@
       "engine": null,
       "obligation": "Credit creator + licence on screen and in the About screen.",
       "counts": {
-        "images": 41,
+        "images": 42,
         "audio": 1
       },
       "assets": {
@@ -60,7 +60,8 @@
           "photo-lakhe-legend-nepalese-lakhe-dancer-f1ed5a",
           "photo-siddhi-narasimha-malla-kartik-naach-32231763927-57f638-scene-3",
           "photo-kirtipur-kirtipur-nepal-23636628701-c6efda",
-          "photo-khin-kartik-naach-2018-32639757867-9c306c"
+          "photo-khin-kartik-naach-2018-32639757867-9c306c",
+          "photo-history-of-lalitpur-krishna-temple-at-patan-nepal-scene-3"
         ],
         "audio": [
           "vid-kartik-naach-pakhrin"
@@ -81,8 +82,8 @@
       "engine": null,
       "obligation": "Credit creator + licence on screen (Credit line) and in the About screen; adapted derivatives (resized, WebP, film frames) are distributed under the same licence.",
       "counts": {
-        "images": 285,
-        "audio": 1
+        "images": 283,
+        "audio": 2
       },
       "assets": {
         "image": [
@@ -133,7 +134,6 @@
           "photo-guthi-bill-2019-guthi-bill-protest-asking-for-autonomy",
           "photo-guthi-bill-2019-rukshana-kapali-at-guthi-bill-protest",
           "photo-history-of-lalitpur-lagan-thura-southern-stupa",
-          "photo-history-of-lalitpur-krishna-mandir-patan-durbar-square",
           "photo-lalitpur-city-patan-06-dachlandschaft-2007-gje",
           "photo-licchavi-period-changu-narayan-garuda-narayana-62-west-manadeva-saeule-2013-",
           "photo-licchavi-period-changu-narayan-manadeva-saeule-02-2014-gje",
@@ -145,7 +145,6 @@
           "photo-malla-period-bhaktapur-durbar-square-02",
           "photo-shah-unification-kathmandu-durbar-square-16-mahavishnu-tauben-vishnu-pratapam",
           "photo-harisiddhi-harisiddhi-temple-harisiddhi-lalitpur-nepal-rajesh-dhungana-",
-          "photo-jyapu-community-olaofboysfromjyapucommunitypachalibhairav20181014-104702",
           "photo-thecho-village-balkumari-temple-thecho-godawari-municipility-lalitpur-nepal",
           "photo-thecho-village-buddha-pokharai-thecho-godawari-municipility-lalitpur-nepal-",
           "photo-rato-machhindranath-jatra-matsyendranath9",
@@ -373,7 +372,8 @@
           "photo-bansuri-newari-cultural-dress3-df345c"
         ],
         "audio": [
-          "vid-bansuri-ensemble-lalitpur-2019"
+          "vid-bansuri-ensemble-lalitpur-2019",
+          "vid-sankhu-jatra-chiba-dya-2023"
         ],
         "model": []
       }
@@ -425,7 +425,7 @@
       "engine": null,
       "obligation": "Credit creator + licence on screen (Credit line) and in the About screen; adapted derivatives (resized, WebP, film frames) are distributed under the same licence.",
       "counts": {
-        "images": 118,
+        "images": 116,
         "audio": 1
       },
       "assets": {
@@ -519,8 +519,6 @@
           "photo-theravada-revival-dharmakirti-vihar",
           "photo-theravada-revival-shri-kirti-vihar1",
           "photo-nepal-bhasa-revival-mishra-and-hridaya",
-          "photo-ihi-bel-bibaha-ihi-welcome-2011",
-          "photo-ihi-bel-bibaha-ihi-welcome-2011-scene-4",
           "photo-nasa-dyah-musiker-nepal-02",
           "photo-dyah-chhen-dyo-chhen-ganesh-gp-1",
           "photo-nepal-sambat-calendar-nepal-lipi-inscription-1952",
@@ -716,16 +714,14 @@
       "engine": null,
       "obligation": "Credit creator + licence on screen and in the About screen.",
       "counts": {
-        "images": 5,
+        "images": 3,
         "audio": 0
       },
       "assets": {
         "image": [
-          "photo-bara-wo-bara-33428",
           "photo-bara-wo-bara-99226",
           "photo-newar-wood-carving-patan-durbar-square-the-wooden-door-with-eyes-2023-img-01",
-          "photo-newar-wood-carving-carved-wooden-window-at-bhaktapur-nepal",
-          "photo-bara-wo-bara-72602-62f74b"
+          "photo-newar-wood-carving-carved-wooden-window-at-bhaktapur-nepal"
         ],
         "audio": [],
         "model": []
@@ -774,11 +770,17 @@
       "obligation": null,
       "counts": {
         "images": 0,
-        "audio": 4
+        "audio": 10
       },
       "assets": {
         "image": [],
         "audio": [
+          "bed-rain",
+          "bed-water",
+          "bed-fields",
+          "bed-town",
+          "bed-night",
+          "bed-crowd",
           "bed-warm",
           "bed-dawn",
           "bed-legend",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T08:23:48.681Z",
+  "generated": "2026-12-24T05:12:45.086Z",
   "contentVersion": 192,
   "notice": "All topics were compiled from cited public sources and have not yet been reviewed by Newa community cultural experts. Photographs are licensed from Wikimedia Commons and credited to their creators; images of historical objects and paintings come from the open-access (CC0) collections of the Art Institute of Chicago and the Cleveland Museum of Art and are labelled as museum objects or artwork reproductions; some photographs drift slowly: the whole picture is zoomed and panned, nothing in it is changed, and it is not film footage. Drawn illustrations are generated reconstructions. All narration is synthetic speech. Nepali text is a draft AI translation awaiting native review; Nepal Bhasa text comes from cited sources and awaits native-speaker verification.",
   "categories": [
@@ -6281,7 +6281,25 @@
         }
       },
       "recordings": [],
-      "videos": [],
+      "videos": [
+        {
+          "id": "vid-sankhu-jatra-chiba-dya-2023",
+          "title": "Chiba Dya carried down to Sankhu",
+          "description": "A gilded portable chaitya (Chiba Dya) on a palanquin is carried by a crowd down the stone path from the Bajrayogini temple towards the town of Sankhu; young people walk ahead beating large barrel drums and cymbals, and many marchers wear T-shirts printed 'jhi sakwo'.",
+          "file": "media/video/vid-sankhu-jatra-chiba-dya-2023.mp4",
+          "poster": "media/video/vid-sankhu-jatra-chiba-dya-2023.jpg",
+          "duration": 25.81,
+          "width": 1920,
+          "height": 1080,
+          "place": "Path from the Bajrayogini temple to Sankhu (Shankharapur, Kathmandu District), in the north-east of the Kathmandu Valley. Not Patan.",
+          "recorded": "2023-04-06 (Commons date of the recording)",
+          "creator": "MiraclePotato",
+          "licence": "CC BY-SA 4.0",
+          "source": "Wikimedia Commons (own work of the uploader)",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jatra_Sankhu.webm",
+          "qr": null
+        }
+      ],
       "photos": {
         "hero": {
           "id": "photo-chaitya-patan-durbar-square-img-4390",

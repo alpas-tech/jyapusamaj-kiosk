@@ -1,0 +1,59 @@
+[
+  { "entityId": "survey (all video topics)", "kind": "video",
+    "searched": [
+      "Commons category walks (MediaWiki API, depth 2–3): Videos from Nepal (+ Videos of 2015 from Nepal, Videos of Bhaktapur Durbar Square, Videos of Lukla Airport, COVID-19); Rato Machhindranath Jatra, Rato Machhendranath Jatra, Bisket Jatra (+ in Bhaktapur), Indra Jatra Festival in Kathmandu, Indra Jatra on Durbar Square, Kathmandu, Gai Jatra Festival, Bhoto Jatra (no category), Dhimay, Lakhey, Kartik dance, Newar culture (40 subcategories), Newar dance, Newari Food, Jatra, Nepal, Jatra of Nepal, Patan Durbar Square, Lalitpur District, Nepal, Festivals in Nepal, Music of Nepal, Dance of Nepal, Pottery in Nepal, Pottery Square, Bhaktapur: 376 categories walked in all",
+      "Commons Videos from Wiki Loves Folklore 2020–2026 and their by-country subcategories (only Nepal entries: Music Newari Culture/1 (already used or duplicate), Boudhanath flower offerings, Narayanhiti temple talk, and WLF 2025 Nepal: Budhanilkantha weddings, Bratabandha and a child's first-rice ceremony)",
+      "Commons list=allimages filename prefixes (no search engine needed): Rato, Machhindranath, Machindranath, Bisket, Biska, Indra Jatra, Indrajatra, Gai Jatra, Gaijatra, Bhoto, Jatra, Newar, Newari, Newa, Patan, Lalitpur, Bhaktapur, Kirtipur, Bungamati, Khokana, Sankhu, Thecho, Harisiddhi, Panauti, Thimi, Dhime, Dhimay, Lakhe, Yomari, Pulukisi, Kartik, Mahakali, Pottery, Paubha, Hiti, Samay, Chatamari, Bara, Haku, Kumari, Chariot, Durbar, Nyatapola, Dashain, Tihar, Swayambhu, Boudha, Kirtan, Bhajan, Mha, Kathmandu, Nepal, Nepali, WIKITONGUES/Wikitongues (no Nepal Bhasa speaker video; only Nepali, Doteli, Maithili), and Devanagari जात्रा, नेवा, पाटन, ललितपुर, भक्तपुर, काठमाडौं, मच्छिन्द्र, रातो, इन्द्र, गाईजात्रा, धिमे, लाखे, योमरी, बिस्का, नेपाल, येँया, स्वनि, नेपाः",
+      "Wikidata SPARQL: items in Nepal / Lalitpur / Newar ethnic group with a video (P10): none on Newar topics",
+      "Commons full-text search: 'filetype:video …' queries returned 'cirrussearch-too-busy' all afternoon; plain searches that got through: 'Newar video' (only the 3 known clips), 'Machhindranath video', 'Indra Jatra video' (0), 'Bisket', 'Gai Jatra', 'dhime', 'Lakhe' (top 100 hits: no video)",
+      "Internet Archive advancedsearch, mediatype:movies with and without licenseurl:*: Newar, Newari, Newa, Patan, Patan Nepal, Lalitpur, jatra, Kathmandu, Bhaktapur, Nepal, Nepal festival, Nepal dance, Nepal temple, Machhindranath OR Machindranath, Indra Jatra, नेवार, जात्रा, ललितपुर, नेवारी, Flickr-mirror items (identifier:Flickr-*) for Nepal place names",
+      "Vimeo search page (license=by): HTTP 403 to automated access; not bypassed",
+      "Openverse: not used (it indexes images and audio only, not video)",
+      "Smithsonian Open Access and Europeana: need an API key; not used. HAV Vienna (hav.univie.ac.at): photographs only (see photo lead below)"
+    ],
+    "reason": "Commons holds almost no video of Newar culture: apart from the three clips already in the kiosk, the only usable new file was File:Jatra Sankhu.webm (added). No licensed video of Rato Machhindranath, Bisket, Indra Jatra/Yenya, Gai Jatra, Bhoto Jatra, Lakhe, Pulukisi, Mahakali or Devi pyakhan, Newar cooking, haku patasi weaving, Patan architecture, valley rice farming, metalwork, wood carving, Thimi/Bhaktapur pottery or paubha painting was found." },
+
+  { "entityId": "yomari-punhi", "kind": "video",
+    "searched": ["Commons File:尼泊尔民众庆祝尤麻瑞·普什节.webm (China News Service, CC BY 3.0 per YouTube, imported with video2commons 2025-12-05)"],
+    "reason": "Rejected for now. Commons still shows 'License review needed (video)', so the licence is not verified. The clip also has burned-in Chinese captions and a 中新视频 logo on every shot, and is a news edit (Kathmandu, 4 Dec 2025: dhime drummers, girls dressed as Kumari, women making yomari at street stalls, musicians on Kathmandu Durbar Square). Could be reconsidered if a Commons reviewer confirms the licence, but the burned-in captions make it a poor fit for a 20-language kiosk." },
+
+  { "entityId": "rice-cultivation", "kind": "video",
+    "searched": ["Commons File:Threshing rice by hand 1920x1080.ogv (Brian Dell, PD-self, 2010, 6 s)"],
+    "reason": "Rejected: Kavrepalanchok District, outside the Kathmandu Valley, and nothing identifies the farmers as Newar/Jyapu. A generic 'women threshing rice in Nepal' clip would only look similar." },
+
+  { "entityId": "newar-handloom-weaving / haku-patasi", "kind": "video",
+    "searched": ["Commons File:Making handwoven DHAKA fabric in Nepal • ढाका.webm (Oxlaey, CC BY-SA 3.0 from Vimeo)"],
+    "reason": "Rejected: dhaka cloth on a punch-card loom; the film itself says the craft comes from the Limbu people of eastern Nepal. Not haku patasi, not identified as Newar." },
+
+  { "entityId": "2015-earthquake-and-recovery / kathmandu-valley", "kind": "video",
+    "searched": ["Commons File:Bhkt 01.ogv, File:Bhkt 02.ogv (Sadmadd, CC BY-SA 4.0, walk around Bhaktapur Durbar Square, 14 May 2015)", "File:कमलविनायक - कमलपोखरी.webm (Kamal Binayak pond, Bhaktapur, 640x360)", "File:AsanTol Kathmandu Nepal.webm (360° view of Asan, 32 s)"],
+    "reason": "Bhaktapur walks are 320x240 (unusable on a 1080p 32-inch screen) and their pages do not mention the earthquake. Kamal Binayak and Asan have no matching topic. Not used." },
+
+  { "entityId": "newar-pottery", "kind": "video",
+    "searched": ["Commons prefix Pottery (3746 files: PotteryShaping.ogv (2008, unplaced), Pottery_01 (Kerala), Pottery_1/02 (Ghana), Pottery making process / on porters wheel (Uganda))", "Category:Pottery in Nepal, Category:Pottery Square, Bhaktapur (no video)", "prefix Thimi (no video)"],
+    "reason": "No video of Thimi, Bhaktapur or Patan potters. Foreign pottery clips are not used." },
+
+  { "entityId": "dance topics (lakhe-dance, pulukisi, mahakali-pyakhan, devi-pyakhan)", "kind": "video",
+    "searched": ["Commons Category:Lakhey, Newar dance, Dance of Nepal; prefixes Lakhe, Pulukisi, Mahakali"],
+    "reason": "Only File:Bhairab Dance - Newari Cultural Dance.webm, which is in Ranipauwa, Pokhara (outside the valley; already rejected by r3c), and File:Khaijadi Bhajan.ogv (Phoolbari, not identified as Newar). Mahakali prefix gave only a Karnataka clip." },
+
+  { "entityId": "private rites (WLF 2025 Nepal)", "kind": "video",
+    "searched": ["Commons Category:Videos from Wiki Loves Folklore 2025 in Nepal"],
+    "reason": "Rejected: weddings, a Bratabandha and a child's first-rice ceremony at Budhanilkantha; private rites with children, not identified as Newar." },
+
+  { "entityId": "vajrayogini temple (no topic)", "kind": "video",
+    "searched": ["Internet Archive VajrayoginiTempleNew (Michal Ico, 2018)"],
+    "reason": "Rejected: no matching kiosk topic, and the uploader applied the Public Domain Mark to his own 2018 work, which is not a licence statement with a clear PD basis." },
+
+  { "entityId": "internet archive Nepal films", "kind": "video",
+    "searched": ["Internet Archive items with an allowed licenseurl for 'Nepal': Global Lives Project (Tsum Valley, CC BY 3.0), political documentaries (PDM), Gyani Maiya (feature film, CC BY-SA), Nepal AI summit", "Items with NC licences: dni.ncaa 'Documentation of Nepali Cuisine' vol. I–III (1998, CC BY-NC 4.0), 'Coverage of Buddha Neelkanta Temple and Swayambhunath' (CC BY-NC)"],
+    "reason": "Allowed-licence items are not Newar or valley culture; the 1998 Nepali-cuisine and Swayambhu films are CC BY-NC (not allowed)." },
+
+  { "entityId": "leads to request (not downloadable under our rules)", "kind": "video",
+    "searched": ["Internet Archive rato-machindranath-jatra (long Patan footage: Bungamati to Patan 2080, Mangal Bazar 2081), Seto-Machhindranath-Jatra, biska-jatra-bhaktapur, biska-jatra-thimi, biska-jatra-tokha, biska-jatra-bode, phutung-biska-jatra, BiskaBigen2073: all without licenseurl (found by r3c, rechecked)", "China News Service YouTube upload of Yomari Punhi 2025 (CC BY on YouTube; Commons review pending)"],
+    "reason": "Ask the Internet Archive uploaders to add a CC BY / CC BY-SA licence (or send their files with written permission), and ask a Commons licence reviewer to check the China News Service import. No YouTube files were downloaded." },
+
+  { "entityId": "photo lead for other agents (not video)", "kind": "photo",
+    "searched": ["HAV, University of Vienna (hav.univie.ac.at/collections/istb/): 'Nepal 2008: Newar Festivals' and 'Gunlā' sub-collections"],
+    "reason": "Not video, but a strong photo source: CC BY-SA 4.0 photographs by named students and staff (D. Huber, V. Angermeier, F. Gstöhl, S. Maier, M. Gaenszle), August 2008, Patan: Kumbheshvara Jatra (water jumping, return of the linga), Janai Purnima at Kumbheshvar, Krishna Jayanti on Patan Durbar Square, Krishna Jatra at Kwa Bahah, Mataya procession with musicians; plus Gai Jatra in Bhaktapur. Each item page has a download link and licence. Recommended for the photo agents (kumbheshwar-janai-purnima-mela, mataya, krishna-janmashtami-patan, gunla)." }
+]
