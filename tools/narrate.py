@@ -101,6 +101,23 @@ elif jobs and jobs[0]["voice"].get("engine") == "kokoro":  # language packs (con
         for s in [x for x in re.split(r"(?<=[。！？])|(?<=[.!?।])\s+", text) if x and x.strip()]:
             out += [np.concatenate([x.audio.numpy() for x in pipe(s.strip(), voice=voice["voice"], speed=0.95)]), np.zeros(int(24000 * 0.22), dtype=np.float32)]
         return np.concatenate(out[:-1]), 24000
+elif jobs and jobs[0]["voice"].get("engine") == "voxcpm":  # VoxCPM2 (Apache-2.0) for languages Kokoro lacks
+    # The timbre comes from a fixed reference clip per role key (production/audio-src/voice-refs/<key>.flac): synthetic
+    # Kokoro voices from this kiosk's own English narration, never a recording of a real person.
+    import re
+    from voxcpm import VoxCPM
+    tts = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False, local_files_only=True)
+    SR = tts.tts_model.sample_rate
+    REFS = ROOT / "production/audio-src/voice-refs"
+    ENGINE = "voxcpm2+ref" + hashlib.sha1(b"".join((REFS / f"{k}.flac").read_bytes() for k in ("f", "f2", "m", "m2"))).hexdigest()[:6]
+    def synth(text, voice, seed):
+        torch.manual_seed(seed); np.random.seed(seed % (2**32))
+        ref = str(REFS / f"{voice.get('voice') or 'f'}.flac")
+        out = []
+        for s in [x for x in re.split(r"(?<=[。！？])|(?<=[.!?।؟])\s+", text) if x and x.strip()]:
+            out += [np.asarray(tts.generate(text=s.strip(), reference_wav_path=ref, cfg_value=2.0, inference_timesteps=10), dtype=np.float32),
+                    np.zeros(int(SR * 0.22), dtype=np.float32)]
+        return np.concatenate(out[:-1]), SR
 else:
     sys.exit(f"no narration engine for {LANG}: see content/i18n/voices.json")
 

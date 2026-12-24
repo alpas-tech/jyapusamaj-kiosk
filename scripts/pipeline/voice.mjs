@@ -57,7 +57,7 @@ export function jobs() {
     for (const [speech, voices] of Object.entries(V.languages)) {
       const l = L.find(x => (x.speech ?? x.code) === speech && !x.derivedFrom); const t = l && tr(`packs/${l.code}`, 'strings.json')?.strings; if (!t) continue; out[speech] = [];
       const pv = ch => ({ character: ch, engine: voices.engine, code: voices.code, voice: voices[V.roles[ch]] }); const stop = /[.!?。！？؟।]$/;
-      for (const e of ents) { const a = t[sid(e.title.en)], b = t[sid(e.summary)]; if (a && b) out[speech].push({ id: derived[e.id].narration.id, kind: 'topic', entityId: e.id, text: clean(`${a}${stop.test(a) ? '' : ['hans', 'jpan'].includes(l.script) ? '。' : l.script === 'deva' ? '।' : '.'} ${b}`), voice: pv('guide') }); }
+      for (const e of ents) { const a = t[sid(e.title.en)], b = t[sid(e.summary)]; if (a && b) out[speech].push({ id: derived[e.id].narration.id, kind: 'topic', entityId: e.id, text: clean(`${a}${stop.test(a) ? '' : ['hans', 'jpan'].includes(l.script) ? '。' : l.script === 'deva' ? '।' : l.script === 'thai' ? '' : '.'} ${b}`), voice: pv('guide') }); }
       for (const s of stories) for (const sc of s.scenes) { const x = t[sid(sc.narration)]; if (x) out[speech].push({ id: sc.audioId, kind: 'scene', storyId: s.id, entityId: s.entityId, text: clean(x), voice: pv(narrator(s)) }); }
       console.log(`  ${speech}: ${out[speech].length} clips to speak`);
     }

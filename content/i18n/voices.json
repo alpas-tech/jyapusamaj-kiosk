@@ -1,21 +1,176 @@
 {
  "_note": "Synthetic stock voices per language. No identifiable person is imitated and nothing is cloned. 'samples' results come from tools/voice_samples.py (speech recognition reads the sample back); they measure intelligibility, not a native speaker's opinion.",
  "engines": {
-  "kokoro": {"model": "hexgrad/Kokoro-82M", "licence": "Apache-2.0", "commercial": true},
-  "mms-tts-new": {"model": "facebook/mms-tts-new", "licence": "CC-BY-NC-4.0", "commercial": false},
-  "ngo-nepali-tts-v1": {"model": "nepalgetonline/ngo-nepali-tts-v1", "licence": "Apache-2.0", "commercial": true}
+  "kokoro": {
+   "model": "hexgrad/Kokoro-82M",
+   "licence": "Apache-2.0",
+   "commercial": true
+  },
+  "mms-tts-new": {
+   "model": "facebook/mms-tts-new",
+   "licence": "CC-BY-NC-4.0",
+   "commercial": false
+  },
+  "ngo-nepali-tts-v1": {
+   "model": "nepalgetonline/ngo-nepali-tts-v1",
+   "licence": "Apache-2.0",
+   "commercial": true
+  },
+  "voxcpm": {
+   "model": "openbmb/VoxCPM2",
+   "licence": "Apache-2.0",
+   "commercial": true,
+   "note": "timbre from synthetic Kokoro reference clips in production/audio-src/voice-refs; no real person's voice"
+  }
  },
  "roles": {
   "_note": "f = female voice, m = male voice; a language with one voice uses it for every role",
-  "guide": "f", "grandfather": "m2", "grandmother": "f2", "musician": "m", "farmer": "m", "artisan": "m2", "explorerF": "f", "explorerM": "m"
+  "guide": "f",
+  "grandfather": "m2",
+  "grandmother": "f2",
+  "musician": "m",
+  "farmer": "m",
+  "artisan": "m2",
+  "explorerF": "f",
+  "explorerM": "m"
  },
  "languages": {
-  "hi": {"engine": "kokoro", "code": "h", "f": "hf_alpha", "f2": "hf_beta", "m": "hm_omega", "m2": "hm_psi"},
-  "zh": {"engine": "kokoro", "code": "z", "f": "zf_xiaoxiao", "f2": "zf_xiaoyi", "m": "zm_yunxi", "m2": "zm_yunjian"},
-  "ja": {"engine": "kokoro", "code": "j", "f": "jf_alpha", "f2": "jf_tebukuro", "m": "jm_kumo", "m2": "jm_kumo"},
-  "es": {"engine": "kokoro", "code": "e", "f": "ef_dora", "f2": "ef_dora", "m": "em_alex", "m2": "em_santa"},
-  "fr": {"engine": "kokoro", "code": "f", "f": "ff_siwis", "f2": "ff_siwis", "m": "ff_siwis", "m2": "ff_siwis"},
-  "it": {"engine": "kokoro", "code": "i", "f": "if_sara", "f2": "if_sara", "m": "im_nicola", "m2": "im_nicola"},
-  "pt": {"engine": "kokoro", "code": "p", "f": "pf_dora", "f2": "pf_dora", "m": "pm_alex", "m2": "pm_santa"}
+  "hi": {
+   "engine": "kokoro",
+   "code": "h",
+   "f": "hf_alpha",
+   "f2": "hf_beta",
+   "m": "hm_omega",
+   "m2": "hm_psi"
+  },
+  "zh": {
+   "engine": "kokoro",
+   "code": "z",
+   "f": "zf_xiaoxiao",
+   "f2": "zf_xiaoyi",
+   "m": "zm_yunxi",
+   "m2": "zm_yunjian"
+  },
+  "ja": {
+   "engine": "kokoro",
+   "code": "j",
+   "f": "jf_alpha",
+   "f2": "jf_tebukuro",
+   "m": "jm_kumo",
+   "m2": "jm_kumo"
+  },
+  "es": {
+   "engine": "kokoro",
+   "code": "e",
+   "f": "ef_dora",
+   "f2": "ef_dora",
+   "m": "em_alex",
+   "m2": "em_santa"
+  },
+  "fr": {
+   "engine": "kokoro",
+   "code": "f",
+   "f": "ff_siwis",
+   "f2": "ff_siwis",
+   "m": "ff_siwis",
+   "m2": "ff_siwis"
+  },
+  "it": {
+   "engine": "kokoro",
+   "code": "i",
+   "f": "if_sara",
+   "f2": "if_sara",
+   "m": "im_nicola",
+   "m2": "im_nicola"
+  },
+  "pt": {
+   "engine": "kokoro",
+   "code": "p",
+   "f": "pf_dora",
+   "f2": "pf_dora",
+   "m": "pm_alex",
+   "m2": "pm_santa"
+  },
+  "de": {
+   "engine": "voxcpm",
+   "code": "de",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "nl": {
+   "engine": "voxcpm",
+   "code": "nl",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "ko": {
+   "engine": "voxcpm",
+   "code": "ko",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "ru": {
+   "engine": "voxcpm",
+   "code": "ru",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "ar": {
+   "engine": "voxcpm",
+   "code": "ar",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "id": {
+   "engine": "voxcpm",
+   "code": "id",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "th": {
+   "engine": "voxcpm",
+   "code": "th",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "bn": {
+   "engine": "voxcpm",
+   "code": "bn",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  },
+  "vi": {
+   "engine": "voxcpm",
+   "code": "vi",
+   "f": "f",
+   "f2": "f2",
+   "m": "m",
+   "m2": "m2",
+   "status": "trial: needs a listening check by a speaker before the full run"
+  }
  }
 }
