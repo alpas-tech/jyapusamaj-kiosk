@@ -17,6 +17,7 @@ Before you start:
 | A2 | First-time setup | Start the app the first time | The setup screen asks for a new PIN before anything else; the exhibition does not start without one | Emulator; `PinTest` | |
 | A3 | Secure PIN creation | Try 1234, 0000, 1111, a 3-digit PIN, then a good PIN | Trivial and short PINs are refused with a reason; a good PIN is accepted | `PinTest.policyRefusesTrivialPins`, `policyChecksLengthAndDigits` | |
 | A4 | PIN not readable | `adb shell run-as` is blocked on release builds; check the staff area's diagnostics | No PIN or PIN hash is visible anywhere; the web page has no PIN code (`npm run qa:flows`, "the page holds no PIN") | `PinTest.storedFormHasNoPinAndNewSaltEachTime`, `copiedFileIsUselessWithoutTheDeviceKey` | |
+| A5 | Staff-screen languages | In setup, choose Arabic, then Thai, then Japanese, then English for the staff language | Every staff screen switches language; Arabic is laid out right to left; no text shows as boxes; the PIN screens stay usable in every language. The 17 new staff translations are AI drafts until a speaker of each language has reviewed them | `aapt2 dump configurations` lists 19 languages in the APK; unit tests | |
 
 ## B. Lock-down
 
