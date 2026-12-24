@@ -95,3 +95,29 @@ The repaired example clip runs 30.5 s at 11.4 chars/s, with a mean alignment sco
 - `content:audit` and the readiness report (`coverage:report`) recompute the rate from each clip's measured duration, not from the flag stored at generation.
 - The audit lists every out-of-bounds clip.
 - The forced-alignment score now serves as an automatic content check for every language that has an aligner.
+
+## Trial (2026-12-24): VoxCPM2 for de, nl, ru, id, vi, ko, ar, th, bn
+
+**Engine.** `openbmb/VoxCPM2` (Apache-2.0, commercial use allowed), run offline in `tools/narrate.py`. Each narrator role takes its timbre from a fixed reference clip in `production/audio-src/voice-refs/`. These are synthetic Kokoro clips from the kiosk's own English narration, so no real person's voice is cloned. Output is stored at 24 kHz.
+
+**Test.** Two clips per language: a long topic introduction (`topic-jyapu-agriculture`, 17–22 s, female guide) and a story scene (`story-araniko-2`, 10–13 s, male artisan). Each clip was read back by two offline speech recognisers and compared with the script. The table gives the character error rate (CER), with punctuation and case ignored. Raw results are in `reports/qa/voxcpm-trial-mms.json`.
+
+| Language | MMS-1b-all topic / scene | Whisper large-v3-turbo topic / scene | Decision |
+|---|---|---|---|
+| German | 0.105 / 0.014 | — | Use |
+| Dutch | 0.085 / 0.041 | — | Use |
+| Russian | 0.077 / 0.047 | — | Use |
+| Indonesian | 0.047 / 0.022 | — | Use |
+| Arabic | 0.038 / 0.044 | — | Use |
+| Vietnamese | 0.126 / 0.154 | 0.036 / 0.034 | Use |
+| Korean | 0.274 / 0.175 | 0.038 / 0.018 | Use (MMS is weak in Korean; Whisper reads it almost exactly) |
+| Thai | 0.041 / 0.109 | 0.036 / 0.141 | Use |
+| Bengali | 0.336 / 0.133 | not usable (Whisper wrote Devanagari) | **Held back.** MMS lost the opening words of the topic clip, and no second recogniser could confirm the text. Needs a further check: more clips, or a Bengali listener |
+
+**What the numbers say, and what they do not.**
+- A low error rate means the words can be recognised. It says nothing about naturalness, stress or how cultural terms are pronounced.
+- Most of the remaining errors are proper names: Jyapu, Newar, Phagpa, Kathmandu.
+- No naturalness score was computed and none is claimed.
+- Every language still needs a listening check by a native speaker (R-NV-009, R-NV-015).
+
+**Speed.** On this machine generation runs at about 2.5–3.8 times real time, so a full language (563 clips, about 2.5 h of speech) takes roughly 7–9 hours. One Thai run under heavy memory pressure (swap full) ran at 248 times real time, so narration runs only as the single heavy job and restarts every 40 clips to release memory (`tools/narrate-langs.sh`).

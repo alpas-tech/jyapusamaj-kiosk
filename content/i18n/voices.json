@@ -98,7 +98,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "nl": {
    "engine": "voxcpm",
@@ -107,7 +107,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "ko": {
    "engine": "voxcpm",
@@ -116,7 +116,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "ru": {
    "engine": "voxcpm",
@@ -125,7 +125,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "ar": {
    "engine": "voxcpm",
@@ -134,7 +134,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "id": {
    "engine": "voxcpm",
@@ -143,7 +143,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "th": {
    "engine": "voxcpm",
@@ -152,7 +152,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   },
   "bn": {
    "engine": "voxcpm",
@@ -161,7 +161,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "held back: Bengali read-back not confirmed (MMS CER 0.34 on the topic clip, no second recogniser); needs more clips or a Bengali listener"
   },
   "vi": {
    "engine": "voxcpm",
@@ -170,7 +170,7 @@
    "f2": "f2",
    "m": "m",
    "m2": "m2",
-   "status": "trial: needs a listening check by a speaker before the full run"
+   "status": "trial passed by speech-recognition read-back (production/VOICE_EVALUATION_REPORT.md, 2026-12-24); native listening check still required"
   }
  }
 }

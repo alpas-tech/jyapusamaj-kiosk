@@ -1,0 +1,110 @@
+{
+ "de/topic-jyapu-agriculture": {
+  "cer": 0.105,
+  "dur": 19.4,
+  "ref": "Landwirtschaft der Jyapu. Die Jyapu, die Bauerngemeinschaft der Newar, bauten den größten Teil des in Kathmandu verkauft",
+  "hyp": "die japu die bauerngemeinschaft der nua bauten den größten teil des in katmandu verkauften gemüses in einem intensiven a"
+ },
+ "de/story-araniko-2": {
+  "cer": 0.014,
+  "dur": 11.3,
+  "ref": "In Tibet überwachte Araniko den Bau der Stupa. Phagpa war so beeindruckt, dass er Araniko zu seinem Schüler machte und i",
+  "hyp": "in tibet überwachte araniko den bau der stupa fagpa war so beeindruckt dass er araniko zu seinem schüler machte und ihn "
+ },
+ "nl/topic-jyapu-agriculture": {
+  "cer": 0.085,
+  "dur": 20.5,
+  "ref": "Jyapu-landbouw. De Jyapu's, de Newar-landbouwgemeenschap, verbouwden het meeste van de groenten die in Kathmandu werden ",
+  "hyp": "dejesypus de nieuwar landbouwgemeenschap verbouwden het meeste van de groenten die in catmandu werden verkocht met een i"
+ },
+ "nl/story-araniko-2": {
+  "cer": 0.041,
+  "dur": 12.5,
+  "ref": "In Tibet hield Araniko toezicht op de bouw van de stoepa. Phagpa was zo onder de indruk dat hij Araniko tot zijn leerlin",
+  "hyp": "in tibet hield araniko tozicht op de bouw van de stopa fakpa was z onder de indruk dat hij araniko tot zijn leerling maa"
+ },
+ "ru/topic-jyapu-agriculture": {
+  "cer": 0.077,
+  "dur": 22.0,
+  "ref": "Земледелие джяпу. Джяпу, земледельческая община невар, выращивали большую часть овощей, продававшихся в Катманду, по инт",
+  "hyp": "иаджап земледельческая община невар выращивали большую часть овощей продававшихся в котманду по интенсивной системе на о"
+ },
+ "ru/story-araniko-2": {
+  "cer": 0.047,
+  "dur": 10.3,
+  "ref": "В Тибете Араники руководил строительством ступы. Пхагпа был так впечатлён, что сделал Араники своим учеником и отправил ",
+  "hyp": "в тибете ораники руководил строительством ступы фагпа был так впечатлен что сделал ораники своим учеником и отправил его"
+ },
+ "id/topic-jyapu-agriculture": {
+  "cer": 0.047,
+  "dur": 20.1,
+  "ref": "Pertanian Jyapu. Para Jyapu, komunitas petani Newar, menanam sebagian besar sayuran yang dijual di Kathmandu dengan sist",
+  "hyp": "prtaiappara japu komunitas petani nuar menanam sebagian besar sayuran yang dijual di katmandu dengan sistem intensif ber"
+ },
+ "id/story-araniko-2": {
+  "cer": 0.022,
+  "dur": 11.1,
+  "ref": "Di Tibet, Araniko mengawasi pembangunan stupa itu. Phagpa begitu terkesan sehingga ia menjadikan Araniko muridnya dan me",
+  "hyp": "di tibet araniko mengawasi pembangunan stupa itu fakpa begitu terkesan sehingga ia menjadikan araniko murid-nya dan meng"
+ },
+ "vi/topic-jyapu-agriculture": {
+  "cer": 0.126,
+  "dur": 17.2,
+  "ref": "Nghề nông của người Jyapu. Người Jyapu, cộng đồng nông dân Newar, đã trồng phần lớn rau bán ở Kathmandu bằng một hệ thốn",
+  "hyp": "nghề nôngcủa ngườigi-a- người gia-pu cộng động nông dân ni-ua đã trồng phần lớn gau bán ở cách man-đu bằng một hệ thống "
+ },
+ "vi/story-araniko-2": {
+  "cer": 0.154,
+  "dur": 10.6,
+  "ref": "Ở Tây Tạng, Araniko giám sát việc xây dựng bảo tháp. Phagpa ấn tượng đến mức nhận Araniko làm đệ tử và gửi ông đến triều",
+  "hyp": "ở tây tàng a-ra-ni-cô giám xách việc xây dựng bảo tháp phác pa ấn tường đến mức nhận a-ra-ni-cô làm đệ từ và gười ông đế"
+ },
+ "ko/topic-jyapu-agriculture": {
+  "cer": 0.274,
+  "dur": 20.6,
+  "ref": "자푸의 농사. 네와르 농경 공동체인 자푸는 카트만두에서 팔리는 채소 대부분을 벼농사 중심의 집약적 체계로 길러 냈습니다. 쿠 괭이로 손수 땅을 파고, 높은 두둑과 낮은 두둑을 만들고, 여러 작물을 섞어 심고, 씨앗을",
+  "hyp": "바잡프의 농사 내와르 농경 공동채인 잡푸은 같은만 두에서 팔리는 채소 대부분을 변능사 중심의 지백적 책개로 길러냈습니다 크 행위로 손수땅을 파고 높은 두둑과 나은 두둑을 만들고 여러 장물을 썩거입니고 시앗을 신중의 "
+ },
+ "ko/story-araniko-2": {
+  "cer": 0.175,
+  "dur": 12.4,
+  "ref": "티베트에서 아라니코는 스투파 건립을 감독했습니다. 파그파는 깊은 인상을 받아 아라니코를 제자로 삼고 중국의 황제 궁정으로 보냈습니다.",
+  "hyp": "티베트에서 아아니쿠는 스투파 걸립을 감독했습니다 바급파는 기은 인상을 받아 아란니쿠를 제자로 삼고 중국에 황제 공정으로 보냈습니다"
+ },
+ "ar/topic-jyapu-agriculture": {
+  "cer": 0.038,
+  "dur": 20.2,
+  "ref": "زراعة جيابو. كان الجيابو، المجتمع الزراعي النيواري، يزرعون معظم الخضروات المباعة في كاتماندو بنظام مكثّف قائم على الأرز:",
+  "hyp": "زراء جيابو كان الجيابو المجتمع الزراع النواري يزرعون معظم الخضروات المباعة في كاتماندو بنظام مكثف قائم على الأرز حفر يدو"
+ },
+ "ar/story-araniko-2": {
+  "cer": 0.044,
+  "dur": 11.9,
+  "ref": "في التبت أشرف أرانيكو على بناء الستوبا. وأعجب فاغبا به إلى حد أن جعله تلميذه وأرسله إلى بلاط الإمبراطور في الصين.",
+  "hyp": "فتف التبة أشرف أرانيكو على بناء استوبا وأعجب فاغبا به إلى حد أن جعله تلميذه وأرسله إلى بلاط الإمبراطور في الصين"
+ },
+ "th/topic-jyapu-agriculture": {
+  "cer": 0.041,
+  "dur": 21.1,
+  "ref": "การทำเกษตรของชยาปู ชยาปูซึ่งเป็นชุมชนเกษตรกรชาวเนวาร์ ปลูกผักส่วนใหญ่ที่ขายในกาฐมาณฑุด้วยระบบเข้มข้นที่เน้นข้าว ได้แก่ ก",
+  "hyp": "การทําเกษตรของชยาปูชยาปูซึ่งเป็นชุมชนเกษตรกรชาวเนวาปลูกผักส่วนใหญ่ที่ขายในการทมานทุด้วยระบบเข้มค้นที่เน้นข้าวได้แก่การขุ"
+ },
+ "th/story-araniko-2": {
+  "cer": 0.109,
+  "dur": 9.9,
+  "ref": "ในทิเบต อรนิโกควบคุมการก่อสร้างสถูป พักปาประทับใจมากจนรับอรนิโกเป็นศิษย์ และส่งเขาต่อไปยังราชสำนักของจักรพรรดิในจีน",
+  "hyp": "ในทิบเบดอรนิโกควบคุมการก่อสร้างสะถูปพักปาประทับใจมากจนรับอรนิโกเป็นศิทธยและส่งเขาต่อไปยังราชสํานักษของจักพัดิในจีน"
+ },
+ "bn/topic-jyapu-agriculture": {
+  "cer": 0.336,
+  "dur": 18.0,
+  "ref": "জ্যাপু কৃষি. নেওয়ার কৃষিজীবী সম্প্রদায় জ্যাপুরা কাঠমান্ডুতে বিক্রি হওয়া বেশিরভাগ সবজি ফলাত ধানভিত্তিক এক নিবিড় ব্যবস",
+  "hyp": "9010 ঘৃশজীবি সমপ্রদা় য0পুরা ক:ঠমাণডুতে বিকি হযা বেশিভাগ সবঝি ফল0ত ধানvিতি এ নিবিঢ বসথাএ কুকৌদাল দিে হতে খোডা উঞচ 1 9চ 2"
+ },
+ "bn/story-araniko-2": {
+  "cer": 0.133,
+  "dur": 12.2,
+  "ref": "তিব্বতে অরনিকো স্তূপ নির্মাণ তত্ত্বাবধান করলেন। ফাগপা এতটাই মুগ্ধ হলেন যে অরনিকোকে নিজের শিষ্য করে নিলেন এবং তাঁকে চীনে ",
+  "hyp": "তিব্বতে ণিক স্টুপ নির্মাণ তত্ত্ববধান করলেন শ্গপা এটাই মুখধালেন যে র নিককে নিজের শিষ্য করে নিলেন এবং তাঙকে চীনে সম্রাটের "
+ }
+}

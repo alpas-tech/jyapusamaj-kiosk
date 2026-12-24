@@ -117,7 +117,11 @@ elif jobs and jobs[0]["voice"].get("engine") == "voxcpm":  # VoxCPM2 (Apache-2.0
         for s in [x for x in re.split(r"(?<=[。！？])|(?<=[.!?।؟])\s+", text) if x and x.strip()]:
             out += [np.asarray(tts.generate(text=s.strip(), reference_wav_path=ref, cfg_value=2.0, inference_timesteps=10), dtype=np.float32),
                     np.zeros(int(SR * 0.22), dtype=np.float32)]
-        return np.concatenate(out[:-1]), SR
+        # stored at 24 kHz, like the Kokoro and Qwen sources of the other languages: 48 kHz WAV sources would need about
+        # 0.9 GB per language, and speech loses little above 12 kHz
+        from scipy.signal import resample_poly
+        a = np.concatenate(out[:-1])
+        return (resample_poly(a, 24000, SR).astype(np.float32), 24000) if SR != 24000 else (a, SR)
 else:
     sys.exit(f"no narration engine for {LANG}: see content/i18n/voices.json")
 

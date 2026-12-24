@@ -1,6 +1,6 @@
 # Media validation
 
-Run 2026-12-23 by `node scripts/qa/media-validate.mjs`. Every file is decoded with ffprobe; subtitles are parsed.
+Run 2026-12-24 by `node scripts/qa/media-validate.mjs`. Every file is decoded with ffprobe; subtitles are parsed.
 
 | Media | Files | Hours |
 |---|---|---|
@@ -16,7 +16,7 @@ Run 2026-12-23 by `node scripts/qa/media-validate.mjs`. Every file is decoded wi
 | · pt | 563 | 2.1 |
 | · zh | 563 | 2.2 |
 | Story films | 172 | 2.4 |
-| Licensed videos | 3 | |
+| Licensed videos | 4 | |
 | Field recordings | 2 | |
 | Ambience beds in use | 10 | |
 
