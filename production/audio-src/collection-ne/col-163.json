@@ -1,0 +1,18 @@
+{
+ "id": "col-163",
+ "hash": "1ca8d4457b7c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7405,
+ "text": "पौकलः। बैठक भएको तर समाउने बिड नभएको वेतले भनेको पुजा भाँडा",
+ "seconds": 6.64,
+ "charsPerSec": 8.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

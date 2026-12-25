@@ -1,0 +1,18 @@
+{
+ "id": "col-323",
+ "hash": "9c35c01fe173",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7454,
+ "text": "चिलं। गाँजा तान्न प्रयोग गरिने चिलिम (माटोको सानो पातामा गोलको आगो बालेर नली जस्तोमा गाँजा भरी तलबाट धुँवा तातिने)",
+ "seconds": 9.76,
+ "charsPerSec": 11.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

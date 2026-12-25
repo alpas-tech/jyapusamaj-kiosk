@@ -1,0 +1,18 @@
+{
+ "id": "col-111",
+ "hash": "f507710a4f5c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7318,
+ "text": "थ्वं थल, धाला। बिचको १ तहमा बुट्टा भएको जाँड राख्ने भाँडा",
+ "seconds": 5.2,
+ "charsPerSec": 10.96,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

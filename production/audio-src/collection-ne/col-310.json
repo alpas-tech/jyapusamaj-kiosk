@@ -1,0 +1,18 @@
+{
+ "id": "col-310",
+ "hash": "0079e8a1abbc",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7568,
+ "text": "सिजः पाल्चा। तामाको बत्ती बाल्ने पाला",
+ "seconds": 3.6,
+ "charsPerSec": 10.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

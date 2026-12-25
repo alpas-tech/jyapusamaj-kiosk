@@ -1,0 +1,18 @@
+{
+ "id": "col-99",
+ "hash": "9841cc7f32b4",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7826,
+ "text": "भ्यगः। भोज भतेरमा तःखा , सन्या खुना जमाउन, नुहाउन लुगा धुन प्रयोग गरिने माटोको भाँडा",
+ "seconds": 7.28,
+ "charsPerSec": 11.54,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

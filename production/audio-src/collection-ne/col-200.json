@@ -1,0 +1,18 @@
+{
+ "id": "col-200",
+ "hash": "2ee2566888ab",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7285,
+ "text": "सिँउगः लुसि। बैठक सहित भएको चिउरा कुट्ने काठको ओखल",
+ "seconds": 4.96,
+ "charsPerSec": 10.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

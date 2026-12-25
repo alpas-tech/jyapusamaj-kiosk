@@ -1,0 +1,18 @@
+{
+ "id": "col-61",
+ "hash": "770d3766f033",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7282,
+ "text": "खाः दलू। झुण्ड्याउने दलू",
+ "seconds": 2.72,
+ "charsPerSec": 8.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

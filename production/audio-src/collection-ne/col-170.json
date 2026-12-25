@@ -1,0 +1,18 @@
+{
+ "id": "col-170",
+ "hash": "b533b30b1580",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7399,
+ "text": "तिकलः। निगालोले बनेको बीड समेत भएको ठुलो पुजा गर्ने भाँडा",
+ "seconds": 4.64,
+ "charsPerSec": 12.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

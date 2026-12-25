@@ -1,0 +1,18 @@
+{
+ "id": "col-80",
+ "hash": "6201e46fa11e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7050,
+ "text": "चा करुवा। बिर्को सहितको पानी राख्ने माटोको बुट्टेदार करुवा",
+ "seconds": 5.76,
+ "charsPerSec": 10.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

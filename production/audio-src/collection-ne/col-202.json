@@ -1,0 +1,18 @@
+{
+ "id": "col-202",
+ "hash": "42f73d81bb86",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7345,
+ "text": "सिँकतांमरि। काठको खेलौना पुतली",
+ "seconds": 3.12,
+ "charsPerSec": 9.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

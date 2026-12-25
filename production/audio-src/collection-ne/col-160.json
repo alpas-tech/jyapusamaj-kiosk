@@ -1,0 +1,18 @@
+{
+ "id": "col-160",
+ "hash": "b646d786dc05",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7174,
+ "text": "सनः, सन्द। वेतबाट निर्मित बिर्को भएको सन्दुक",
+ "seconds": 5.36,
+ "charsPerSec": 8.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

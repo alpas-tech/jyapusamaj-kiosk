@@ -1,0 +1,18 @@
+{
+ "id": "col-42",
+ "hash": "c69566e43323",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7916,
+ "text": "खाय्कुलिं। विभिन्न संस्कारहरुमा गरिने पुजामा पानि भरेर राख्ने सानो भाँडा",
+ "seconds": 6.64,
+ "charsPerSec": 10.84,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

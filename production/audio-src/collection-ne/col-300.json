@@ -1,0 +1,18 @@
+{
+ "id": "col-300",
+ "hash": "88f13ae5d9df",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7355,
+ "text": "घ्यः देवाः। \"लक्ष्मीलाल फसिको सरनः\" अभिलेख अंकित भएको घिउ राखेर बाल्ने दियो",
+ "seconds": 6.88,
+ "charsPerSec": 10.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "col-213",
+ "hash": "ac51e5612890",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7011,
+ "text": "सुका न्वः, खोना न्वः। नोल",
+ "seconds": 3.12,
+ "charsPerSec": 8.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

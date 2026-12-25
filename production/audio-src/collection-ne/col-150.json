@@ -1,0 +1,18 @@
+{
+ "id": "col-150",
+ "hash": "1c9e121f9a80",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7194,
+ "text": "पँयागु फँ। बाँसबाट निर्मित पाथी",
+ "seconds": 3.44,
+ "charsPerSec": 9.01,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

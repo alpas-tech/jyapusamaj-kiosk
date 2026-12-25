@@ -1,0 +1,18 @@
+{
+ "id": "col-339",
+ "hash": "268b47f20daa",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7779,
+ "text": "माँ ताः। भोटे ताल्चा",
+ "seconds": 1.84,
+ "charsPerSec": 10.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

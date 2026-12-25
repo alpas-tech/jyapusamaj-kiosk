@@ -1,0 +1,18 @@
+{
+ "id": "col-180",
+ "hash": "85a6f2c2a601",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7221,
+ "text": "कुलिं। काठको २ माने माना",
+ "seconds": 2.96,
+ "charsPerSec": 8.11,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

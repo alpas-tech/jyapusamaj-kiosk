@@ -1,0 +1,18 @@
+{
+ "id": "col-123",
+ "hash": "81ccaee5c45c",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7795,
+ "text": "चीग्वःगु भ्यलु क्वं। भाँडाको बिचमा ५ वटा नागको टाउकोको फण भएको भैरवको मुखाकृतिमा रहेको मुकुटको दाँया बाँया स-साना ध्वजाले सजिएको २ वटा नाग पनि रहेको बिशेष भैरव देवताको लागि जाँड बनाउने सानो घ्याम्पो",
+ "seconds": 17.0,
+ "charsPerSec": 11.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

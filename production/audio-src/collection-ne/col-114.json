@@ -1,0 +1,18 @@
+{
+ "id": "col-114",
+ "hash": "1d7c7cb1f36f",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7278,
+ "text": "चाघः। पिउने पानी राख्ने माटोको गाग्री",
+ "seconds": 3.6,
+ "charsPerSec": 10.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "col-127",
+ "hash": "ff0d367da5d5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7806,
+ "text": "तःग्वःगु कुलिं। बिशेष जाँड बनाउनको लागि प्रयोग गरिनुको साथसाथै अन्न आदि भण्डारण गरिने घ्याम्पो",
+ "seconds": 10.0,
+ "charsPerSec": 9.4,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

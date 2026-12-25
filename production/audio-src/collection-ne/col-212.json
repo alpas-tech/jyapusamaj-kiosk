@@ -1,0 +1,18 @@
+{
+ "id": "col-212",
+ "hash": "fbefc87b6fc0",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7335,
+ "text": "चौ खमू। गोलाकार खर्पन",
+ "seconds": 2.72,
+ "charsPerSec": 7.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "col-281",
+ "hash": "b0685b8a9d22",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7971,
+ "text": "पन्यू, चतं। भात पस्किन प्रयोग गरिने पन्यू",
+ "seconds": 4.0,
+ "charsPerSec": 10.25,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

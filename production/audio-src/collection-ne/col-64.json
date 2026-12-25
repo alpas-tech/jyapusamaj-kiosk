@@ -1,0 +1,18 @@
+{
+ "id": "col-64",
+ "hash": "f7affd4219e5",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7379,
+ "text": "चा भाजं। रोटी पकाउन प्रयोग गरिने गोलाकार माटोको तावा",
+ "seconds": 5.36,
+ "charsPerSec": 9.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

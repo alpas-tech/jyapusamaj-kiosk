@@ -1,0 +1,18 @@
+{
+ "id": "col-242",
+ "hash": "1b53b5720b68",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7551,
+ "text": "मानो। तामाको माना",
+ "seconds": 2.4,
+ "charsPerSec": 7.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}
