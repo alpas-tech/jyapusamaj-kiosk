@@ -1,0 +1,19 @@
+{
+ "id": "col-216",
+ "hash": "376e5d405969",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7683,
+ "text": "Ja Si. Copper pot for cooking meat curry during feast",
+ "seconds": 3.825,
+ "charsPerSec": 13.86,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

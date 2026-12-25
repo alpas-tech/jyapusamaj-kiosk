@@ -1,0 +1,19 @@
+{
+ "id": "col-100",
+ "hash": "a932167f40a6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7321,
+ "text": "Picha. Decorative jwellery box",
+ "seconds": 2.875,
+ "charsPerSec": 10.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

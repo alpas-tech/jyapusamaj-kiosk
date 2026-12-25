@@ -1,0 +1,19 @@
+{
+ "id": "col-151",
+ "hash": "53fd54a7bb29",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7687,
+ "text": "Pa Yagu Thala. Bamboo basket with cover to keep beaten rice",
+ "seconds": 4.475,
+ "charsPerSec": 13.18,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

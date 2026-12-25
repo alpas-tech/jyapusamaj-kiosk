@@ -1,0 +1,19 @@
+{
+ "id": "col-203",
+ "hash": "300da3dbbb4c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7137,
+ "text": "Sinbatta. Wooden box",
+ "seconds": 2.15,
+ "charsPerSec": 9.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

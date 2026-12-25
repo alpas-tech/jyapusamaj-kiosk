@@ -1,0 +1,19 @@
+{
+ "id": "col-180",
+ "hash": "203cd758214f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7796,
+ "text": "Kuli. Wooden measuring pot containing about 1 liter",
+ "seconds": 3.975,
+ "charsPerSec": 12.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -18,6 +18,9 @@ export function qr() {
     for (const f of fs.readdirSync(P.staging).filter(f => /^(video|audio)-.*\.json$/.test(f))) for (const r of readJSON(path.join(P.staging, f))) if (ok(r.sourceUrl)) urls.add(r.sourceUrl);
     // the visitor's-language Wikipedia article for cited English Wikipedia sources (scripts/media/langlinks.mjs)
     for (const v of Object.values(readJSON(path.join(P.staging, 'wikipedia-langlinks.json'), { articles: {} }).articles)) for (const l of Object.values(v)) if (ok(l.url)) urls.add(l.url);
+    // the Jyapu Samaj Museum's own online record of every collection object (scripts/media/jyapu-museum.mjs)
+    const col = readJSON(path.join(P.content, 'collection/objects.json'), { objects: [] });
+    if (ok(col.source?.url)) urls.add(col.source.url); for (const o of col.objects) if (ok(o.sourceUrl)) urls.add(o.sourceUrl);
     const dir = path.join(P.public, 'media/qr'); fs.mkdirSync(dir, { recursive: true });
     const map = {}; let made = 0;
     for (const u of [...urls].sort()) {

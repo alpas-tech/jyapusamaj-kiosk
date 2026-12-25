@@ -1,0 +1,19 @@
+{
+ "id": "col-15",
+ "hash": "126f975816bc",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7193,
+ "text": "Pan Cha. Clay used in making potteries and frying syabaji and gofuki",
+ "seconds": 5.275,
+ "charsPerSec": 12.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

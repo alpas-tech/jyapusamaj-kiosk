@@ -21,8 +21,11 @@ ONLY = set(a for a in sys.argv[2:] if not a.startswith("--"))
 # --max-new=N: exit after N newly generated clips (exit code 3 = more work left). Long MPS runs accumulate memory
 # (observed: ~40 GB swap after 3.5 h with two shards), so tools/narrate-loop.sh restarts the process in batches.
 MAX_NEW = int(next((a.split("=")[1] for a in sys.argv[2:] if a.startswith("--max-new=")), "0"))
-jobs = json.loads((ROOT / f"build/narration-jobs-{LANG}.json").read_text())
-OUT = ROOT / "production/audio-src" / LANG; OUT.mkdir(parents=True, exist_ok=True)
+# --jobs=<file> --out=<dir>: another job list with its own output folder (the museum collection: collection:build writes
+# build/narration-jobs-collection-<lang>.json, clips go to production/audio-src/collection-<lang>)
+ARG = lambda n: next((x.split("=", 1)[1] for x in sys.argv[2:] if x.startswith(f"--{n}=")), None)
+jobs = json.loads((ROOT / (ARG("jobs") or f"build/narration-jobs-{LANG}.json")).read_text())
+OUT = ROOT / (ARG("out") or f"production/audio-src/{LANG}"); OUT.mkdir(parents=True, exist_ok=True)
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
 # plausible chars/second (incl. spaces) per language; outside → retry
 # ne: natural narration measured at ~11–13 chars/s; above ~15.5 the Qwen3-TTS fine-tune has dropped words (found by

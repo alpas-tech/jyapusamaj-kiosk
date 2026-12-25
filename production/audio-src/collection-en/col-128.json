@@ -1,0 +1,19 @@
+{
+ "id": "col-128",
+ "hash": "c37db5651e88",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7365,
+ "text": "Aga. Large earthen-jar for storing drinking water",
+ "seconds": 3.7,
+ "charsPerSec": 13.24,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

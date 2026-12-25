@@ -1,0 +1,19 @@
+{
+ "id": "col-251",
+ "hash": "c4850020452b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7948,
+ "text": "Anti. Brass jar to serve local wine during feast",
+ "seconds": 3.775,
+ "charsPerSec": 12.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

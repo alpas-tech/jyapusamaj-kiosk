@@ -1,0 +1,19 @@
+{
+ "id": "col-233",
+ "hash": "5ed7081e26ec",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7667,
+ "text": "Li Dala. Basket shaped brass container used to keep bitten rice",
+ "seconds": 4.625,
+ "charsPerSec": 13.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

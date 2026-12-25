@@ -16,3 +16,16 @@
 :root[data-theme=day] .journey-icon .icon { color: #F1CE8C; }
 .journey-t b { font: 600 1.75rem/1.15 var(--display); } .journey-t small { font-size: .98rem; color: rgb(255 249 241 / .78); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .journey > .icon { width: 2.6rem; height: 2.6rem; padding: .55rem; border-radius: var(--pill); background: rgb(255 255 255 / .16); flex: none; margin-inline-start: .6rem; transition: transform var(--d) var(--spring); } .journey:active > .icon { transform: translateX(.3rem); }
+
+/* a museum object in the hero: its photograph whole on a dark mount, the catalogue's words beside it */
+.home-obj { position: absolute; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); background: radial-gradient(120% 140% at 80% 50%, #3a2a22, #17110e 70%); animation: fade var(--d-slow) var(--ease) both; }
+.home-obj-pic { grid-column: 2; display: grid; place-items: center; padding: 2rem 3rem 2rem 1rem; min-height: 0; }
+.home-obj-pic img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 1.5rem 2.5rem rgb(0 0 0 / .45)); border-radius: .4rem; }
+.home-obj-t { grid-column: 1; grid-row: 1; position: relative; inset: auto; align-self: end; width: auto; margin: 0 2rem 2.8rem 3.2rem; }
+.home-obj-kicker { display: inline-flex; align-items: center; gap: .5rem; padding: .35rem .9rem; border-radius: var(--pill); background: rgb(255 255 255 / .1); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .2); font-size: 1rem; font-weight: 600; color: #F1CE8C; margin-bottom: .8rem; }
+.home-obj-kicker .icon { width: 1.2rem; height: 1.2rem; }
+.home-obj-t h1.obj-name { display: grid; -webkit-line-clamp: unset; overflow: visible; }
+.home-obj-t h1.obj-name > span { font: 600 4.2rem/1.08 var(--display); }
+.home-obj-t h1.obj-name small { font-size: 1.6rem; color: rgb(255 249 241 / .75); }
+.home-obj-src { display: inline-flex; align-items: center; gap: .4rem; font-size: .9rem; color: rgb(255 249 241 / .6); margin-top: .4rem; }
+.home-dots i.col { background: rgb(241 206 140 / .5); } .home-dots i.col.on { background: #F1CE8C; }

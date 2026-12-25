@@ -1,0 +1,19 @@
+{
+ "id": "col-149",
+ "hash": "b9e0c7c3df4c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7885,
+ "text": "Pa Yagu Pochaya. Bamboo cover",
+ "seconds": 2.725,
+ "charsPerSec": 10.64,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

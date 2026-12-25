@@ -1,0 +1,19 @@
+{
+ "id": "col-63",
+ "hash": "f3d8d3a1e8d3",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7369,
+ "text": "Earthen oven",
+ "seconds": 1.725,
+ "charsPerSec": 6.96,
+ "attempts": 1,
+ "rateCheck": "fail",
+ "tries": 2,
+ "generated": "2026-12-25"
+}

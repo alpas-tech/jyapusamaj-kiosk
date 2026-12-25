@@ -1,0 +1,19 @@
+{
+ "id": "col-87",
+ "hash": "eb4c5156b3db",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7926,
+ "text": "Pa. Earthen tub to keep oil lamps",
+ "seconds": 2.525,
+ "charsPerSec": 13.07,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

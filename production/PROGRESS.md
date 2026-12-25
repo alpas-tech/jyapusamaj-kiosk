@@ -51,3 +51,13 @@ Per language: batches 01-04 → 05-17 → merge → `voice:jobs` → `tools/narr
 Order: es, hi, fr, ja, it, pt, zh-Hans (zh-Hant with OpenCC), then de, ko, ru, ar, nl, id, vi, th, bn.
 State 2026-12-24: text complete in all 20 languages (9,679 strings; AI drafts); screen QA done in all 17 packs. VoxCPM2 passed the read-back trial for de, nl, ru, id, vi, ko, ar, th; Bengali held back (`VOICE_EVALUATION_REPORT.md`). The full narration (`tools/narrate-langs.sh de ko ru nl ar th vi id`, resumable, disk watchdog) needs about 14 GB of free memory: with the VM and the Android emulator open it thrashed and swap filled the disk, so it was stopped after 1 of 563 German clips.
 Nepali narration is done; films re-render without depth (version 6), which also replaces the old burned-in credit in `story-rice-cultivation`.
+
+## Museum collection (2026-12-25)
+
+The project owner asked for the Jyapu Samaj Museum's online catalogue (https://museum.jyapusamaj.org.np/) to be the kiosk's main feature.
+- Import: `node scripts/media/jyapu-museum.mjs` (polite, resumable; originals in `production/collection-src/`, gitignored) → `content/collection/objects.json`: 489 objects, 1,046 photographs, 44 objects without one.
+- The catalogue's text is **Nepali with an English gloss**, not Nepal Bhasa; object names mix Nepal Bhasa and Nepali and are not tagged as either. Shown as written; fallbacks labelled.
+- `node scripts/run.mjs collection:build` (after `content:integrate`) → `public/data/collection.json`, WebP photos in `public/media/collection/` (28 MB), readings in `public/media/collection/audio/`, `production/COLLECTION_TOPIC_LINKS.md`.
+- Screens: `#/collection`, `#/collection/<catalogue id>`; first in the dock after Home; the home hero opens on an object; search includes objects; Credits name the catalogue.
+- Readings (synthetic, labelled): English 279/279 done. Nepali running in batches of 25: `tools/narrate.py ne --jobs=build/narration-jobs-collection-ne.json --out=production/audio-src/collection-ne --max-new=25`, repeated while it exits with code 3; then `collection:build` again.
+- Open: written permission from Jyapu Samaj (dependency 20), link review, AI drafts of the English glosses for the packs.

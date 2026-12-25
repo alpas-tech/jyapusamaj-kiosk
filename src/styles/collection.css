@@ -1,0 +1,74 @@
+/* ---------- the Jyapu Samaj Museum collection ---------- */
+/* Catalogue photographs are shown whole (contain) on a quiet mount: objects are never cropped, stretched or warped. */
+.obj-name { display: grid; gap: .1rem; min-width: 0; }
+.obj-name > span { overflow-wrap: anywhere; }
+.obj-name small { font: 400 var(--t-small)/1.25 var(--body); color: var(--ink-3); overflow-wrap: anywhere; }
+.obj-nopic { display: grid; place-items: center; align-content: center; gap: .8rem; width: 100%; height: 100%; color: var(--ink-3); text-align: center; padding: 1rem; }
+.obj-nopic .icon { width: 3rem; height: 3rem; opacity: .55; }
+
+/* the room: seven columns of object cards, paged */
+.collection { display: flex; flex-direction: column; gap: .9rem; }
+.collection .screen-head p { max-width: 62rem; }
+.collection .chips i { font-style: normal; font-variant-numeric: tabular-nums; opacity: .62; margin-inline-start: .35rem; }
+.obj-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-auto-rows: minmax(0, 1fr); gap: 1rem; }
+.obj-card { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: 0; overflow: hidden; border-radius: var(--r); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line), var(--e1); color: var(--ink); transition: transform var(--d) var(--ease); }
+.obj-card:active { transform: scale(.97); }
+.obj-pic { position: relative; min-height: 0; background: var(--surface-2); padding: .5rem; }
+.obj-pic img { width: 100%; height: 100%; object-fit: contain; }
+.obj-pic em { position: absolute; inset-block-end: .45rem; inset-inline-end: .45rem; display: inline-flex; align-items: center; gap: .25rem; padding: .15rem .55rem; border-radius: var(--pill); background: rgb(var(--scrim) / .62); color: var(--on-photo); font: 600 .85rem var(--body); font-style: normal; }
+.obj-pic em .icon { width: .95rem; height: .95rem; }
+.obj-t { display: grid; gap: .2rem; padding: .55rem .8rem .7rem; min-width: 0; }
+.obj-t .obj-name > span { font: 600 1.2rem/1.2 var(--display); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+.obj-t .obj-name small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.obj-mat { font-size: .9rem; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.obj-foot { gap: 1rem; }
+.obj-src { display: inline-flex; align-items: center; gap: .5rem; min-width: 0; font-size: var(--t-small); color: var(--ink-3); }
+.obj-src .icon { flex: none; width: 1.1rem; height: 1.1rem; }
+.obj-foot .obj-src { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* one object: the photograph on one side, the catalogue record on the other */
+.object { display: grid !important; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem !important; }
+.obj-stage { min-height: 0; display: flex; flex-direction: column; gap: .8rem; }
+.obj-big { position: relative; flex: 1; min-height: 0; display: grid; place-items: center; padding: 1.2rem; border-radius: var(--r-lg); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line), var(--e1); overflow: hidden; }
+.obj-big img { width: 100%; height: 100%; object-fit: contain; animation: fade var(--d-slow) var(--ease) both; }
+.obj-zoom { position: absolute; inset-block-end: 1rem; inset-inline-end: 1rem; width: 3.2rem; height: 3.2rem; display: grid; place-items: center; border-radius: 50%; background: rgb(var(--scrim) / .55); color: var(--on-photo); }
+.obj-zoom .icon { width: 1.4rem; height: 1.4rem; }
+.obj-thumbs { display: flex; gap: .6rem; height: 6.2rem; flex: none; overflow-x: auto; }
+.obj-thumbs button { flex: none; width: 7.4rem; height: 100%; padding: .3rem; border-radius: var(--r); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line); }
+.obj-thumbs button.on { box-shadow: inset 0 0 0 3px var(--accent); }
+.obj-thumbs img { width: 100%; height: 100%; object-fit: contain; }
+.obj-info { min-height: 0; min-width: 0; display: flex; flex-direction: column; gap: .7rem; overflow-y: auto; padding-inline-end: .4rem; }
+.obj-kicker { display: inline-flex; align-items: center; gap: .5rem; font-size: var(--t-small); font-weight: 600; color: var(--accent-text, var(--accent)); letter-spacing: .02em; }
+.obj-kicker .icon { width: 1.2rem; height: 1.2rem; }
+.obj-info h1.obj-name > span { font: 600 3rem/1.1 var(--display); }
+.obj-info h1.obj-name small { font-size: 1.4rem; }
+.obj-label { font-size: .9rem; color: var(--ink-3); margin-block-start: -.4rem; }
+.obj-desc { font-size: 1.35rem; line-height: 1.5; white-space: pre-line; max-width: 46rem; }
+.obj-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .3rem 0; }
+.obj-facts > div { padding: .7rem 1rem; border-radius: var(--r); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); min-width: 0; }
+.obj-facts dt { font-size: .85rem; font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; }
+.obj-facts dd { display: grid; gap: .1rem; margin: .15rem 0 0; font-size: 1.15rem; overflow-wrap: anywhere; }
+.obj-facts dd small { font-size: .9rem; color: var(--ink-3); }
+.obj-rel h2 { font-size: var(--t-small); font-weight: 600; color: var(--ink-3); margin-block-end: .5rem; }
+.obj-rel > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .7rem; }
+.obj-reltile { height: 8.5rem; }
+.obj-foot2 { display: flex; align-items: center; gap: 1rem; margin-block-start: auto; }
+.obj-foot2 .obj-src { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+.obj-foot2 .obj-src small { grid-column: 2; font-size: .85rem; }
+.obj-nav { display: flex; justify-content: space-between; gap: .6rem; border-block-start: 1px solid var(--line); padding-block-start: .6rem; }
+.obj-nav .btn { min-width: 0; max-width: 40%; overflow: hidden; white-space: nowrap; } .obj-nav .obj-name { overflow: hidden; }
+.obj-nav .obj-name { text-align: start; } .obj-nav .obj-name small { display: none; }
+.obj-nav .obj-name > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* home: the collection leads the journeys, wider, with real objects from the catalogue */
+.journeys:has(.journey-col) { grid-template-columns: minmax(0, 1.45fr) repeat(4, minmax(0, 1fr)); }
+.journey-col { background: var(--surface-2); }
+.journey-mosaic { position: absolute; inset: 0; z-index: -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; padding: .6rem; background: var(--surface-2); }
+.journey-mosaic img { width: 100%; height: 100%; object-fit: contain; border-radius: calc(var(--r) - .3rem); background: rgb(255 255 255 / .04); }
+.journey-mosaic::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(var(--scrim) / 0) 20%, rgb(var(--scrim) / .9) 92%); }
+
+/* search: museum objects among the results, shown whole */
+.index-obj { display: grid; place-items: center; background: var(--surface-2); }
+.index-obj img { object-fit: contain !important; padding: .25rem; }
+.index-obj > .icon { width: 2rem; height: 2rem; color: var(--ink-3); }
+.index-t b small { font: 400 .9rem var(--body); color: var(--ink-3); }

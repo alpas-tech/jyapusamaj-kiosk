@@ -1,0 +1,19 @@
+{
+ "id": "col-222",
+ "hash": "2b3fa04622e8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7906,
+ "text": "Gha. Brass vessel to store water",
+ "seconds": 2.8,
+ "charsPerSec": 11.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

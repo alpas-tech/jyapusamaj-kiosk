@@ -1,0 +1,19 @@
+{
+ "id": "col-160",
+ "hash": "a41b3d5353cb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7754,
+ "text": "Bamboo box with cover. Bamboo box with cover",
+ "seconds": 3.525,
+ "charsPerSec": 12.48,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

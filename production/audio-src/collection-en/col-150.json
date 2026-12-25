@@ -1,0 +1,19 @@
+{
+ "id": "col-150",
+ "hash": "a6b51eec9c0d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7109,
+ "text": "Pa Yagu Pha. Measuring pot containing about 4 liters",
+ "seconds": 4.275,
+ "charsPerSec": 12.16,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

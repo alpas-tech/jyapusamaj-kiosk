@@ -1,0 +1,19 @@
+{
+ "id": "col-99",
+ "hash": "1f5b83165f25",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7555,
+ "text": "Bhyaga. Container for coagulate ta kha",
+ "seconds": 3.35,
+ "charsPerSec": 11.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

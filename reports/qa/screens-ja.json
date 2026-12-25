@@ -1,29 +1,29 @@
 {
- "date": "2026-12-23T08:33:26.669Z",
+ "date": "2026-12-25T03:36:53.812Z",
  "size": "1920x1080",
  "quality": "balanced",
  "report": [
   {
-   "route": "credits/photos",
-   "name": "credits_photos-ja",
+   "route": "collection",
+   "name": "collection-ja",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "出典とクレジット"
+   "title": "ジャプ・サマジ博物館の収蔵品 489"
   },
   {
-   "route": "topic/patan-durbar-square",
-   "name": "topic_patan-durbar-square-ja",
+   "route": "collection/250",
+   "name": "collection_250-ja",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "パタン・ダルバール広場"
+   "title": "ताै ख्वला\nTau Khwala"
   }
  ]
 }

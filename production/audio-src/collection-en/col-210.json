@@ -1,0 +1,19 @@
+{
+ "id": "col-210",
+ "hash": "26c492d33c76",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7726,
+ "text": "Bakuchu Khamu. A small hanging basket",
+ "seconds": 3.15,
+ "charsPerSec": 11.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

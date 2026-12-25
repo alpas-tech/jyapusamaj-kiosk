@@ -1,0 +1,18 @@
+{
+ "id": "col-2",
+ "hash": "1e34e78ef249",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7403,
+ "text": "सियूचा। घर, आँगन, चुलो, दैलो आदि स्थान पोत्नको लागि प्रयोग गरिने एक प्रकारको माटो",
+ "seconds": 9.36,
+ "charsPerSec": 8.65,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

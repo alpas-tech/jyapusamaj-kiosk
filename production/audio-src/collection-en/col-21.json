@@ -1,0 +1,19 @@
+{
+ "id": "col-21",
+ "hash": "377bb06a4a0b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7154,
+ "text": "Candle Stand. Peacock shaped candle stand",
+ "seconds": 3.475,
+ "charsPerSec": 11.8,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

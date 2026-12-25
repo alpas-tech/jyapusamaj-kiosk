@@ -1,0 +1,19 @@
+{
+ "id": "col-166",
+ "hash": "586530b1dd8e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7610,
+ "text": "Paukala. Bamboo ritual basket with stand",
+ "seconds": 3.3,
+ "charsPerSec": 12.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

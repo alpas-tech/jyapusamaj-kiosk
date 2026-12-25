@@ -1,0 +1,33 @@
+{
+  "_note": "Links from collection objects to kiosk topics that a name match made but that are wrong. Key: catalogue id; value: topic ids to drop. See production/COLLECTION_TOPIC_LINKS.md.",
+  "block": {
+    "368": [
+      "nepal-bhasa-basic-vocabulary"
+    ],
+    "339": [
+      "ta"
+    ],
+    "340": [
+      "ta"
+    ],
+    "341": [
+      "ta"
+    ],
+    "342": [
+      "ta"
+    ],
+    "343": [
+      "ta"
+    ],
+    "344": [
+      "ta"
+    ],
+    "346": [
+      "ta"
+    ]
+  },
+  "_why": {
+    "368": "पासा here is the object's name (wood; likely dice), not the word 'friend'",
+    "339-346": "iron objects; ताः here is not the bronze cymbals (likely lock and key, ताःचा) — a reviewer should confirm"
+  }
+}

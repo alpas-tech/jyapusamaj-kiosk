@@ -1,0 +1,19 @@
+{
+ "id": "col-118",
+ "hash": "3c56aed6847a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7296,
+ "text": "Vessel for millet fermentation",
+ "seconds": 2.4,
+ "charsPerSec": 12.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

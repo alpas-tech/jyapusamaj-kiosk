@@ -1,0 +1,19 @@
+{
+ "id": "col-220",
+ "hash": "0ed3e0a171a4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7821,
+ "text": "Kopara. A brass container to be used as urinal",
+ "seconds": 3.7,
+ "charsPerSec": 12.43,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

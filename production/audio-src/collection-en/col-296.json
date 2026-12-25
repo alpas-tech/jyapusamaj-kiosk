@@ -1,0 +1,19 @@
+{
+ "id": "col-296",
+ "hash": "498fda608a90",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7849,
+ "text": "Chiga Karuwa. Narrow-necked bronze pot with a spout",
+ "seconds": 3.775,
+ "charsPerSec": 13.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

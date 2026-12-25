@@ -21,6 +21,7 @@ import { LanguageScreen, ScriptScreen } from './screens/Letters';
 import { PlayScreen, QuizScreen } from './screens/Play';
 import { GuidesScreen, ConnectionsScreen, SearchScreen, CharactersScreen } from './screens/Discover';
 import { AboutScreen, CreditsScreen } from './screens/About';
+import { CollectionScreen, ObjectScreen } from './screens/Collection';
 
 /** Nepal Bhasa, Nepali and English one tap away; in a pack language the pill holds Nepal Bhasa and the visitor's language, the rest are first in the chooser. */
 export function LangSwitch() {
@@ -57,13 +58,15 @@ function AdminMark() {
  *  a slim row of tabs above the dock moves between them. Everything stays in the lower part of the screen, within reach. */
 const SECTIONS: { id: string; icon: string; k: string; to: string; rooms: { to: string; k: string; icon: string }[] }[] = [
   { id: 'home', icon: 'home', k: 'home', to: '', rooms: [] },
+  // the Jyapu Samaj Museum's own collection: the kiosk's main room, first after home
+  { id: 'collection', icon: 'vessel', k: 'collection', to: 'collection', rooms: [] },
   { id: 'themes', icon: 'grid', k: 'explore', to: 'explore', rooms: [{ to: 'explore', k: 'explore', icon: 'grid' }, { to: 'architecture', k: 'architectureDoor', icon: 'temple' }, { to: 'music', k: 'musicDoor', icon: 'drum' }, { to: 'food', k: 'foodDoor', icon: 'bowl' }, { to: 'clothing', k: 'clothingDoor', icon: 'dress' }, { to: 'guides', k: 'guides', icon: 'guide' }] },
   { id: 'stories', icon: 'story', k: 'stories', to: 'stories', rooms: [{ to: 'stories', k: 'storyFilms', icon: 'story' }, { to: 'watch', k: 'watch', icon: 'film' }, { to: 'listen', k: 'listenDoor', icon: 'listen' }, { to: 'photos', k: 'photos', icon: 'photos' }] },
   { id: 'time', icon: 'calendar', k: 'timePlace', to: 'timeline', rooms: [{ to: 'timeline', k: 'timeline', icon: 'timeline' }, { to: 'calendar', k: 'calendar', icon: 'calendar' }, { to: 'map', k: 'map', icon: 'map' }] },
   { id: 'play', icon: 'puzzle', k: 'play_', to: 'play', rooms: [{ to: 'play', k: 'play_', icon: 'puzzle' }, { to: 'quiz', k: 'quiz', icon: 'quiz' }, { to: 'language', k: 'language', icon: 'sound' }, { to: 'script', k: 'scriptDoor', icon: 'pen' }] },
   { id: 'search', icon: 'search', k: 'search', to: 'search', rooms: [] },
 ];
-const SECTION_OF: Record<string, string> = { '': 'home', home: 'home', explore: 'themes', category: 'themes', topic: 'themes', architecture: 'themes', music: 'themes', food: 'themes', clothing: 'themes', guides: 'themes', characters: 'themes', connections: 'themes',
+const SECTION_OF: Record<string, string> = { '': 'home', home: 'home', collection: 'collection', explore: 'themes', category: 'themes', topic: 'themes', architecture: 'themes', music: 'themes', food: 'themes', clothing: 'themes', guides: 'themes', characters: 'themes', connections: 'themes',
   stories: 'stories', story: 'stories', watch: 'stories', listen: 'stories', photos: 'stories', timeline: 'time', calendar: 'time', map: 'time', play: 'play', quiz: 'play', language: 'play', script: 'play', search: 'search' };
 function Rooms({ page }: { page?: string }) {
   const t = useT(); const sec = SECTIONS.find(s => s.id === SECTION_OF[page ?? '']);
@@ -101,6 +104,7 @@ function screenFor(r: string[]): ReactNode {
   const [page, a, b] = r;
   switch (page) {
     case undefined: case 'home': return <Home />;
+    case 'collection': return a ? <ObjectScreen n={a} /> : <CollectionScreen />;
     case 'explore': return <Explore />;
     case 'category': return <CategoryScreen id={a} sub={b} />;
     case 'topic': return <TopicScreen id={a} tab={b} />;

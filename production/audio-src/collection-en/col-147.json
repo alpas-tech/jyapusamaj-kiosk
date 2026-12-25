@@ -1,0 +1,19 @@
+{
+ "id": "col-147",
+ "hash": "b8034e1bdc96",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7254,
+ "text": "Bamboo basket. Oval shaped open basket",
+ "seconds": 3.65,
+ "charsPerSec": 10.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

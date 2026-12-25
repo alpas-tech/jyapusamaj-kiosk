@@ -1,0 +1,19 @@
+{
+ "id": "col-92",
+ "hash": "311c266d00c7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7777,
+ "text": "Dhau Bhyaga. Earthen tub to coagulate, freeze the yoghurt",
+ "seconds": 4.45,
+ "charsPerSec": 12.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

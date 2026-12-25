@@ -1,0 +1,18 @@
+{
+ "id": "col-4",
+ "hash": "1effe0f340fe",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7726,
+ "text": "गथिचा। नुहाउनको लागि प्रयोग गरिने एक प्रकारको माटो",
+ "seconds": 5.84,
+ "charsPerSec": 8.56,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "col-43",
+ "hash": "201865455172",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7648,
+ "text": "Khaykuli. Water pot with a spout used in religious functions",
+ "seconds": 4.3,
+ "charsPerSec": 13.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

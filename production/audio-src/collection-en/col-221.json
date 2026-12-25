@@ -1,0 +1,19 @@
+{
+ "id": "col-221",
+ "hash": "8a6cdb7dd5f6",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7867,
+ "text": "Karuwa. Narrow-necked bronze pot with a spout",
+ "seconds": 3.225,
+ "charsPerSec": 13.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

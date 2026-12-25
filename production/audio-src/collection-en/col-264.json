@@ -1,0 +1,19 @@
+{
+ "id": "col-264",
+ "hash": "7e09f7fe63e4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7333,
+ "text": "Amkhora. Narrow-necked bronze pot used to drink water",
+ "seconds": 3.875,
+ "charsPerSec": 13.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

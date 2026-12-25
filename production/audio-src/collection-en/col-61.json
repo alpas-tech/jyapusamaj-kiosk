@@ -1,0 +1,19 @@
+{
+ "id": "col-61",
+ "hash": "a80d4900a313",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7242,
+ "text": "Kha Dalu. Hanging dalu",
+ "seconds": 2.325,
+ "charsPerSec": 9.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

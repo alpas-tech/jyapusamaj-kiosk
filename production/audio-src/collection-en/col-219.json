@@ -1,0 +1,19 @@
+{
+ "id": "col-219",
+ "hash": "f57e3cfb4304",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7098,
+ "text": "Tepa. Copper container for storing grains",
+ "seconds": 3.2,
+ "charsPerSec": 12.81,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

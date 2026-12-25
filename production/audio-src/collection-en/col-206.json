@@ -1,0 +1,19 @@
+{
+ "id": "col-206",
+ "hash": "8784126a3cc7",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7220,
+ "text": "Laltin. German made Lantern",
+ "seconds": 2.475,
+ "charsPerSec": 10.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

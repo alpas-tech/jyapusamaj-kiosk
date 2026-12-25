@@ -1,0 +1,19 @@
+{
+ "id": "col-292",
+ "hash": "12736b024cd2",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7141,
+ "text": "Kala. Ritual bronze tray",
+ "seconds": 2.425,
+ "charsPerSec": 9.9,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "col-50",
+ "hash": "19c0b18580e4",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7383,
+ "text": "Sukunda. Ritual oil lamp to light at the beginning of auspicious occasions",
+ "seconds": 5.175,
+ "charsPerSec": 14.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

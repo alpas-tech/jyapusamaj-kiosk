@@ -1,0 +1,19 @@
+{
+ "id": "col-69",
+ "hash": "5bc5919e055c",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7116,
+ "text": "Pa Twa. Bamboo roller to roll out the bread",
+ "seconds": 3.275,
+ "charsPerSec": 13.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

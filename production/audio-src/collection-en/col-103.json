@@ -1,0 +1,19 @@
+{
+ "id": "col-103",
+ "hash": "9dd11455fd38",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7123,
+ "text": "Sanda Hapa Ya Sanda. A box made of cane and leather with iron lock",
+ "seconds": 4.825,
+ "charsPerSec": 13.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

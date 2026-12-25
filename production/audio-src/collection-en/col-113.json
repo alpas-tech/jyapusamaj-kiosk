@@ -1,0 +1,19 @@
+{
+ "id": "col-113",
+ "hash": "bf908da14c61",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7414,
+ "text": "Dubali. Earthen pot used in making local wine",
+ "seconds": 3.55,
+ "charsPerSec": 12.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "col-96",
+ "hash": "bc3286a02747",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7064,
+ "text": "Vala Bhyaga. Earthen container for keeping food items during feast",
+ "seconds": 4.75,
+ "charsPerSec": 13.89,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

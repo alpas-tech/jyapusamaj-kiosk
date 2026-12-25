@@ -1,0 +1,19 @@
+{
+ "id": "col-49",
+ "hash": "c8a58bd61d60",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7514,
+ "text": "Sali, Kisali. Wine jar used in times of feast",
+ "seconds": 3.725,
+ "charsPerSec": 12.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

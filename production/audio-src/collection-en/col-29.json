@@ -1,0 +1,19 @@
+{
+ "id": "col-29",
+ "hash": "b5fae1abb3d1",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7333,
+ "text": "Dhalcha. Decorative clay pitcher used in offering local beer to the gods",
+ "seconds": 5.2,
+ "charsPerSec": 13.85,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

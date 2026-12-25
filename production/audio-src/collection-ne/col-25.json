@@ -1,0 +1,18 @@
+{
+ "id": "col-25",
+ "hash": "b0c794a99c7e",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7432,
+ "text": "माकः दलू। तेल हाल्ने ठाउँमा खाल्डो भएको, गाजल बनाउन, मोहनी (कालो टिका ) आदि बनाउन प्रयोग गरिने बाँदर आकृतिको दलू",
+ "seconds": 14.0,
+ "charsPerSec": 8.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,18 @@
+{
+ "id": "col-11",
+ "hash": "dcc02483a258",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7756,
+ "text": "भाला छीगु चा। भाँडाकुँडा बनाउन प्रयोग गरिने एक प्रकारको कालो माटो",
+ "seconds": 5.76,
+ "charsPerSec": 11.28,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

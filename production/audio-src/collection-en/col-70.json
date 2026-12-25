@@ -1,0 +1,19 @@
+{
+ "id": "col-70",
+ "hash": "b9be6a37e77b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7381,
+ "text": "Mari Kelegu Twaka. Earthen pan with stand for rolling bread",
+ "seconds": 4.6,
+ "charsPerSec": 12.83,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "col-215",
+ "hash": "d71727e7f86f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7334,
+ "text": "Sija Gha. Copper vessel to store drinking water",
+ "seconds": 3.65,
+ "charsPerSec": 12.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

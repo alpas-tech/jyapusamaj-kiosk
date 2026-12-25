@@ -1,0 +1,19 @@
+{
+ "id": "col-226",
+ "hash": "580b60976bbb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7675,
+ "text": "Jug. Brass bucket",
+ "seconds": 2.15,
+ "charsPerSec": 7.91,
+ "attempts": 1,
+ "rateCheck": "fail",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

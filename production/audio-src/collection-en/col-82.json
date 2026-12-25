@@ -1,0 +1,19 @@
+{
+ "id": "col-82",
+ "hash": "af10b4240401",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7782,
+ "text": "Kapa. Clay covers of cooking pot",
+ "seconds": 2.775,
+ "charsPerSec": 11.53,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

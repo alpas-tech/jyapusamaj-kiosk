@@ -1,0 +1,19 @@
+{
+ "id": "col-105",
+ "hash": "47cefa841c67",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7292,
+ "text": "Dhala. Decorative local beer container",
+ "seconds": 3.175,
+ "charsPerSec": 11.97,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

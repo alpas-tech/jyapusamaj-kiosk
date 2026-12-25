@@ -1,0 +1,19 @@
+{
+ "id": "col-108",
+ "hash": "4c39a34f6250",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7395,
+ "text": "So Ma. A pot with a spout to serve local beer",
+ "seconds": 3.475,
+ "charsPerSec": 12.95,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

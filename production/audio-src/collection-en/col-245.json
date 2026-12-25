@@ -1,0 +1,19 @@
+{
+ "id": "col-245",
+ "hash": "5ed1332b1930",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7919,
+ "text": "Kisti. Brass Tray",
+ "seconds": 2.175,
+ "charsPerSec": 7.82,
+ "attempts": 1,
+ "rateCheck": "fail",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

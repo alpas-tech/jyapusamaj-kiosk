@@ -1,0 +1,19 @@
+{
+ "id": "col-126",
+ "hash": "31af08792a06",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7623,
+ "text": "Koh. Large earthen-jar for storing grains, water etc.",
+ "seconds": 4.45,
+ "charsPerSec": 11.91,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

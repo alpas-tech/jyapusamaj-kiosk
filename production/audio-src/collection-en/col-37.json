@@ -1,0 +1,19 @@
+{
+ "id": "col-37",
+ "hash": "4d7a8f45504d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7475,
+ "text": "La Kuli Cha. Water pot used in religious functions",
+ "seconds": 3.925,
+ "charsPerSec": 12.74,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

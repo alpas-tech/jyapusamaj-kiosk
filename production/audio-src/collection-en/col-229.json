@@ -1,0 +1,19 @@
+{
+ "id": "col-229",
+ "hash": "df77f4783604",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7678,
+ "text": "Li Bata. Brass container used in ritual function",
+ "seconds": 3.975,
+ "charsPerSec": 12.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

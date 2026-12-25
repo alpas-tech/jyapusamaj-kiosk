@@ -33,6 +33,20 @@ node scripts/run.mjs i18n:packs                 # public/data/packs/<lang>.json 
 node scripts/run.mjs i18n:report                # production/LANGUAGE_COVERAGE.md
 ```
 
+### Updating the museum collection
+The Collection room shows the Jyapu Samaj Museum's own online catalogue (https://museum.jyapusamaj.org.np/). When the museum adds or corrects objects there, refresh the kiosk copy before `npm run build`:
+
+```sh
+node scripts/media/jyapu-museum.mjs             # fetches only what is new; cached pages and photos stay in production/collection-src/
+node scripts/run.mjs media:qr                   # a scannable code for each object's online record
+node scripts/run.mjs collection:build           # public/data/collection.json, WebP photos, narration jobs
+# readings of new descriptions (synthetic voices), then collection:build again to encode them:
+tools/.venv/bin/python tools/narrate.py en --jobs=build/narration-jobs-collection-en.json --out=production/audio-src/collection-en
+tools/.venv/bin/python tools/narrate.py ne --jobs=build/narration-jobs-collection-ne.json --out=production/audio-src/collection-ne
+```
+
+To refetch a corrected object, delete its `production/collection-src/html/item-<id>.html` first. The text is shown exactly as the catalogue writes it; correct it in the museum's catalogue, not in the kiosk. Links from objects to kiosk topics are listed in `production/COLLECTION_TOPIC_LINKS.md`; a wrong link is blocked in `content/collection/link-overrides.json`.
+
 Only packs whose text, narration and subtitles are complete are marked `offered`, and only those appear in the manifest's `coverage.languages` and in the kiosk's settings. A smaller `--since` package that carries just a new pack, its fonts and its narration is enough for a kiosk that already has the previous version.
 
 ## On the USB drive

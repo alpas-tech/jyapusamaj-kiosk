@@ -1,0 +1,19 @@
+{
+ "id": "col-23",
+ "hash": "37d9d2561a88",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7137,
+ "text": "Vyan Dalu. Frog shaped oil lamp used in making kajal",
+ "seconds": 4.175,
+ "charsPerSec": 12.46,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

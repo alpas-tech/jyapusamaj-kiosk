@@ -1,0 +1,19 @@
+{
+ "id": "col-253",
+ "hash": "1211b4fa83ba",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7154,
+ "text": "Kya Bata. A dinner plate for feeding postnatal woman",
+ "seconds": 3.8,
+ "charsPerSec": 13.68,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

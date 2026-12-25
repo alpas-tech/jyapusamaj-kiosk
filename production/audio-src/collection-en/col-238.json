@@ -1,0 +1,19 @@
+{
+ "id": "col-238",
+ "hash": "7cdb99f34e8f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7465,
+ "text": "Dhala. Pot with a makara, used to serve local wine",
+ "seconds": 3.9,
+ "charsPerSec": 12.82,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

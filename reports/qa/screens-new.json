@@ -1,40 +1,18 @@
 {
- "date": "2026-12-24T10:03:55.045Z",
+ "date": "2026-12-25T03:11:43.941Z",
  "size": "1920x1080",
  "quality": "balanced",
  "report": [
   {
-   "route": "explore",
-   "name": "explore-new",
+   "route": "home",
+   "name": "home-new",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "विषयवस्तु छान्नुहोस्"
-  },
-  {
-   "route": "guides",
-   "name": "guides-new",
-   "errors": [],
-   "small": [],
-   "out": [],
-   "cut": [],
-   "img": [],
-   "fixed": [],
-   "title": "सहयात्री"
-  },
-  {
-   "route": "watch",
-   "name": "watch-new",
-   "errors": [],
-   "small": [],
-   "out": [],
-   "cut": [],
-   "img": [],
-   "fixed": [],
-   "title": "संकिपा"
+   "title": "ताकिचा कमेरोTaki Cha"
   }
  ]
 }

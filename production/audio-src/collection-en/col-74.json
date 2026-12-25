@@ -1,0 +1,19 @@
+{
+ "id": "col-74",
+ "hash": "d5094c2d9cde",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7668,
+ "text": "Ghanta. Decorative clay bell",
+ "seconds": 2.575,
+ "charsPerSec": 10.87,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

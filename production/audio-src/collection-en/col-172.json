@@ -1,0 +1,19 @@
+{
+ "id": "col-172",
+ "hash": "f8e8f5b35196",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7206,
+ "text": "Tikala. Bamboo ritual basket",
+ "seconds": 2.775,
+ "charsPerSec": 10.09,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

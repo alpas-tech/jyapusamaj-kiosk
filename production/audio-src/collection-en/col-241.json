@@ -1,0 +1,19 @@
+{
+ "id": "col-241",
+ "hash": "80e98a7ec834",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7155,
+ "text": "Kasa Ri. Brass vessel with handle used to cook meat",
+ "seconds": 3.9,
+ "charsPerSec": 13.08,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

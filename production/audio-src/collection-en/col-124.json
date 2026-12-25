@@ -1,0 +1,19 @@
+{
+ "id": "col-124",
+ "hash": "71cd95ab143d",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7896,
+ "text": "Tepa. Large earthen-jar for storing grains, water etc.",
+ "seconds": 4.525,
+ "charsPerSec": 11.93,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

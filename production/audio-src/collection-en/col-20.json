@@ -1,0 +1,19 @@
+{
+ "id": "col-20",
+ "hash": "ceded04d1802",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7394,
+ "text": "Candle Stand. Clay stand for the candles",
+ "seconds": 3.25,
+ "charsPerSec": 12.31,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

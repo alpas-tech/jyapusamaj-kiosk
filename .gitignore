@@ -16,3 +16,5 @@ tools/fonts-src/*.ttf
 public/data/packs/xx.json
 public/fonts/packs/*.key
 reports/screens-dev/
+
+production/collection-src/

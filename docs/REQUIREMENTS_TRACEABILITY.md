@@ -1,6 +1,6 @@
 # Requirements traceability matrix
 
-NEWA — The Living Heritage · branch `redesignv2` · audited 2026-12-23, updated 2026-12-24, against the six directives in `build/specs/directives.md`.
+NEWA — The Living Heritage · branch `redesignv2` · audited 2026-12-23, updated 2026-12-25, against the six directives in `build/specs/directives.md`.
 
 **How to read this.** Each row is one testable requirement, with duplicates across directives merged. **Status** was set by inspecting the repository: code, `public/data/knowledge.json`, manifests, media folders, Android sources and test outputs. A document's claim was never accepted on its own. Passing tests count as evidence only for behaviour, never for content.
 
@@ -52,8 +52,9 @@ Measured baseline (2026-12-23):
 | Content updates (CU) | 6 | 0 | 0 | 1 | 1 | 8 |
 | Offline, deployment, storage (OD) | 10 | 6 | 0 | 0 | 1 | 17 |
 | Quality assurance (QA) | 8 | 4 | 0 | 2 | 1 | 15 |
+| Museum collection (MC) | 6 | 2 | 1 | 2 | 1 | 12 |
 | Documentation & process (DOC) | 8 | 2 | 0 | 0 | 0 | 10 |
-| **All** | **184** | **83** | **13** | **27** | **17** | **324** |
+| **All** | **190** | **85** | **14** | **29** | **18** | **336** |
 
 **Reading the totals.** Most "Done" rows are software and pipeline work. The rows that decide how the museum looks, sounds and reads to a visitor are mostly Partial or Blocked:
 - Nepal Bhasa content.
@@ -517,6 +518,25 @@ Housekeeping issues that do not reach visitors but mislead staff and reviewers:
 | R-DOC-009 | `main` untouched; work on redesignv2 | D6§12; CLAUDE.md | Done | `main` at b39b7bae "Return main to the previous design"; current branch redesignv2 | — |
 | R-DOC-010 | Work committed in verified milestones | D6§12 | Done | e.g. "Story films re-rendered without depth parallax, part 1–10 of 10" | — |
 
+## 20. Museum collection (MC)
+
+Added 2026-12-25 at the project owner's request: the Jyapu Samaj Museum's own online catalogue (https://museum.jyapusamaj.org.np/) becomes the kiosk's main feature.
+
+| ID | Requirement | Source | Status | Evidence (inspected 2026-12-25) | Gap / next action |
+|---|---|---|---|---|---|
+| R-MC-001 | Every object and field of the museum catalogue in the kiosk | Owner 2026-12-25 | Done | `content/collection/objects.json`: 489 of the 489 objects the catalogue states, with accession no., material, measurement, weight, condition and description where the catalogue has them; 1,046 photographs (44 objects have none in the catalogue) | Refresh with `scripts/media/jyapu-museum.mjs` when the museum adds objects (`docs/CONTENT_UPDATE_GUIDE.md`) |
+| R-MC-002 | The collection is the main highlight | Owner 2026-12-25 | Done | First dock section after Home; the home hero opens on a museum object and alternates objects with topic scenes; a wide collection card leads the journeys (`src/screens/Home.tsx`, screenshots `reports/screens/home-*.jpg`) | — |
+| R-MC-003 | Text shown as the museum wrote it, with its real language named | CLAUDE.md; D6§2 | Done | Nepali and the museum's English gloss split mechanically, never rewritten; Nepali is labelled Nepali (never Nepal Bhasa) with the fallback note in Nepal Bhasa and pack languages; object names are shown untagged because the catalogue mixes Nepal Bhasa and Nepali names | — |
+| R-MC-004 | Photographs whole, never cropped or stretched | D6§7 | Done | `object-fit: contain` on every collection picture; WebP derivatives keep the aspect ratio (`scripts/pipeline/collection.mjs`); checked on screenshots | — |
+| R-MC-005 | Online resources while the kiosk stays offline | Owner 2026-12-25; CLAUDE.md | Done | A scannable code for every object's online record and for the catalogue (`media:qr`, 489 + 1 codes) | — |
+| R-MC-006 | Audio for every object | Owner 2026-12-25 | Partial | Synthetic readings of the catalogue's own text, labelled: English 279 of 279 objects with an English description; Nepali in progress (476 jobs, ngo-nepali-tts-v1); read-back CER en 0–0.07, ne 0.14–0.25 on a sample | Finish the Nepali run; native listening check; no recordings of the objects exist |
+| R-MC-007 | Video for objects | Owner 2026-12-25 | Partial | The museum has no video. Object pages link to related topics' story films and licensed footage, on an exact-name match only: 11 objects linked (`production/COLLECTION_TOPIC_LINKS.md`), 8 wrong matches blocked (`content/collection/link-overrides.json`) | A reviewer to confirm links and suggest more; footage of objects in use would need field production (dependency 9) |
+| R-MC-008 | Search finds museum objects | D4 | Done | `SearchScreen` scores object names, materials and descriptions in Nepali and English | — |
+| R-MC-009 | Catalogue text in the pack languages | D5 | Not started | Pack visitors see the museum's English gloss, labelled; 24 interface strings drafted in all 17 packs | AI drafts of the English glosses (about 600 short strings), labelled as drafts |
+| R-MC-010 | Nepal Bhasa descriptions of the objects | CLAUDE.md | Blocked-human | The catalogue has none; we may not write Nepal Bhasa | Nepal Bhasa translator (dependency 1) |
+| R-MC-011 | Permission to show the museum's catalogue text and photographs | D6§4; CLAUDE.md (media rules, Jyapu Samaj identity) | Blocked-external | Used at the project owner's request; the website states no licence; recorded as `permission-pending` in the data and in Credits | Written permission from Jyapu Samaj (dependency 20) |
+| R-MC-012 | Object-to-topic links and doubtful names reviewed | D6§1 | Blocked-human | 11 links listed for review; the iron ताः objects were unlinked from the cymbals topic as doubtful | Someone from the museum or the cultural committee (dependency 6) |
+
 ## External dependencies
 
 These are the only things that software work cannot supply. Everything else in this matrix can go ahead without them.
@@ -542,3 +562,4 @@ These are the only things that software work cannot supply. Everything else in t
 | 17 | Policy decision: may staff change the default visitor language away from Nepal Bhasa in setup? | Client | D4 asks for a configurable default; D5/D6 require Nepal Bhasa for every new session | R-NB-001 |
 | 18 | Bengali voice only: a Bengali listener to judge the VoxCPM2 trial, or, if it fails, another licensed offline voice. No paid service is needed for the other 8 languages (VoxCPM2 passed) | A Bengali speaker | Read-back could not confirm Bengali | R-NV-007 |
 | 19 | About 14 GB of free memory for roughly 60 hours of narration (8 languages × 563 clips): close the virtual machine and the Android emulator on this Mac during the run, or run `tools/narrate-langs.sh` on another Apple-silicon Mac or a CUDA machine | Project owner | VoxCPM2 thrashes in swap and fills the disk otherwise (measured 2026-12-24) | R-LG-005, R-NV-007 |
+| 20 | Written permission from Jyapu Samaj to show the museum catalogue's text and photographs in the kiosk (the website states no licence) | Jyapu Samaj (museum) | The kiosk distributes the catalogue; public access is not a licence | R-MC-011 |

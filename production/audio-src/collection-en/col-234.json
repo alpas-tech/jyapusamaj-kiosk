@@ -1,0 +1,19 @@
+{
+ "id": "col-234",
+ "hash": "98fda50e4ad0",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7057,
+ "text": "Phiudani. Spitting bowl",
+ "seconds": 2.0,
+ "charsPerSec": 11.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

@@ -1,0 +1,19 @@
+{
+ "id": "col-208",
+ "hash": "b775a9d16991",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7196,
+ "text": "Laltin. Lantern with glass",
+ "seconds": 2.425,
+ "charsPerSec": 10.72,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

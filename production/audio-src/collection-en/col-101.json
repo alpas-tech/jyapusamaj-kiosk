@@ -1,0 +1,19 @@
+{
+ "id": "col-101",
+ "hash": "cb8c2a66a610",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7578,
+ "text": "Sana, Sanda. inscribed decorative box",
+ "seconds": 3.35,
+ "charsPerSec": 11.04,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

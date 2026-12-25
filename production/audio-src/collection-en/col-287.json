@@ -1,0 +1,19 @@
+{
+ "id": "col-287",
+ "hash": "f1e19a089556",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7543,
+ "text": "Tapke. A pot for warming milk",
+ "seconds": 2.375,
+ "charsPerSec": 12.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

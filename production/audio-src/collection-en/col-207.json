@@ -1,0 +1,19 @@
+{
+ "id": "col-207",
+ "hash": "53033dfb6a51",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7213,
+ "text": "Laltin. Lantern",
+ "seconds": 2.175,
+ "charsPerSec": 6.9,
+ "attempts": 1,
+ "rateCheck": "fail",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

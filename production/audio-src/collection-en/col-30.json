@@ -1,0 +1,19 @@
+{
+ "id": "col-30",
+ "hash": "f04dd8a8b57a",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7015,
+ "text": "Anti. Decorative pot with a spout to offer local wine in the ritual functions",
+ "seconds": 5.5,
+ "charsPerSec": 14.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

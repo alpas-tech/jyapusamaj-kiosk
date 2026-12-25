@@ -1,0 +1,19 @@
+{
+ "id": "col-1",
+ "hash": "48d048705994",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7873,
+ "text": "Ka Cha. A kind of clay to be used as traditional source of manure for agro-farming",
+ "seconds": 5.65,
+ "charsPerSec": 14.51,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

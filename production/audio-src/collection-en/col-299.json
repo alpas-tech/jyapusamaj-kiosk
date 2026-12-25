@@ -1,0 +1,19 @@
+{
+ "id": "col-299",
+ "hash": "b9bd7ae0501b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7639,
+ "text": "Kalasha. Holy pitcher used in ritual function inscribed as \"Tha:3 Sivaleda 1 II\"",
+ "seconds": 6.6,
+ "charsPerSec": 12.12,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

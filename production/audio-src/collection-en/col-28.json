@@ -1,0 +1,19 @@
+{
+ "id": "col-28",
+ "hash": "9f065ca1174b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7534,
+ "text": "Dhalcha. Earthen pot with a spout used in offering local beer to the gods",
+ "seconds": 5.0,
+ "charsPerSec": 14.6,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

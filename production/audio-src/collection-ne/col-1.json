@@ -1,0 +1,18 @@
+{
+ "id": "col-1",
+ "hash": "9296e460dfdc",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7454,
+ "text": "कँचा। उपत्यकामा कृषि कार्य गर्दा मलको रुपमा प्रयोग गरिने एक प्रकारको माटो",
+ "seconds": 6.56,
+ "charsPerSec": 11.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

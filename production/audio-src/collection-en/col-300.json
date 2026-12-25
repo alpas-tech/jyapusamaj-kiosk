@@ -1,0 +1,19 @@
+{
+ "id": "col-300",
+ "hash": "58484518e493",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7815,
+ "text": "Ghya Deva. Butter lamp inscribed as \"Laxmi Lal Phasiko Sarana :\"",
+ "seconds": 5.275,
+ "charsPerSec": 12.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

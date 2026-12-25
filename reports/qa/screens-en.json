@@ -1,40 +1,29 @@
 {
- "date": "2026-12-24T10:03:50.939Z",
+ "date": "2026-12-25T03:40:23.641Z",
  "size": "1920x1080",
  "quality": "balanced",
  "report": [
   {
-   "route": "explore",
-   "name": "explore-en",
+   "route": "topic/2015-earthquake-and-recovery",
+   "name": "topic_2015-earthquake-and-recovery-en",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "Choose a theme"
+   "title": "The 2015 Earthquake and Patan's Heritage Recovery"
   },
   {
-   "route": "guides",
-   "name": "guides-en",
+   "route": "topic/sundari-chowk",
+   "name": "topic_sundari-chowk-en",
    "errors": [],
    "small": [],
    "out": [],
    "cut": [],
    "img": [],
    "fixed": [],
-   "title": "Companions"
-  },
-  {
-   "route": "watch",
-   "name": "watch-en",
-   "errors": [],
-   "small": [],
-   "out": [],
-   "cut": [],
-   "img": [],
-   "fixed": [],
-   "title": "Cinema"
+   "title": "Sundari Chowk and Tusha Hiti"
   }
  ]
 }

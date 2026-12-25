@@ -1,0 +1,19 @@
+{
+ "id": "col-123",
+ "hash": "85fa1e093905",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7773,
+ "text": "ChigwaGu Byaluko. Decorative small earthen-jar used in making local beer for Bhairavaa",
+ "seconds": 6.55,
+ "charsPerSec": 13.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

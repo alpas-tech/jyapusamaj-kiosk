@@ -1,0 +1,19 @@
+{
+ "id": "col-4",
+ "hash": "2360b1443a9b",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7065,
+ "text": "Gathi Cha. Clay used in shower",
+ "seconds": 2.825,
+ "charsPerSec": 10.62,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

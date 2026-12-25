@@ -1,0 +1,19 @@
+{
+ "id": "col-136",
+ "hash": "211d18253391",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7568,
+ "text": "Pa Kapa. A flat circular earthen cover",
+ "seconds": 3.35,
+ "charsPerSec": 11.34,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

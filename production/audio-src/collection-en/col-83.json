@@ -1,0 +1,19 @@
+{
+ "id": "col-83",
+ "hash": "b0e0c818a062",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7692,
+ "text": "Ka Ni Bhaja. Earthen pot for parching",
+ "seconds": 3.05,
+ "charsPerSec": 12.13,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

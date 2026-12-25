@@ -1,0 +1,19 @@
+{
+ "id": "col-115",
+ "hash": "e1b4772ce1e8",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7887,
+ "text": "Cha Gha. Earthen water pitcher",
+ "seconds": 2.675,
+ "charsPerSec": 11.21,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

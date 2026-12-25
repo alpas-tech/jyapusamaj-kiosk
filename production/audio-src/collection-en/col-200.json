@@ -1,0 +1,19 @@
+{
+ "id": "col-200",
+ "hash": "4199e1408dbb",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7463,
+ "text": "Sin Uga Lusi. Small mortar for flattening rice",
+ "seconds": 3.775,
+ "charsPerSec": 12.19,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

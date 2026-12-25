@@ -1,0 +1,19 @@
+{
+ "id": "col-240",
+ "hash": "7d97e16cb727",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7828,
+ "text": "Tapa. A ritual copper vessel used to keep water",
+ "seconds": 3.65,
+ "charsPerSec": 12.88,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

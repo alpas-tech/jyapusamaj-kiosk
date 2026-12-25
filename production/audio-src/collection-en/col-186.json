@@ -1,0 +1,19 @@
+{
+ "id": "col-186",
+ "hash": "4bda9f8ab531",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7093,
+ "text": "Sinthala. Wooden container",
+ "seconds": 2.525,
+ "charsPerSec": 10.3,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

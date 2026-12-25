@@ -1,0 +1,19 @@
+{
+ "id": "col-242",
+ "hash": "ddc31fd0761e",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7309,
+ "text": "Mano. Measuring pot containing about 4 liters",
+ "seconds": 3.625,
+ "charsPerSec": 12.41,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

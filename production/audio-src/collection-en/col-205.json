@@ -1,0 +1,19 @@
+{
+ "id": "col-205",
+ "hash": "70a0e8a65e90",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7699,
+ "text": "Sinmata Stand. Wooden stand",
+ "seconds": 2.7,
+ "charsPerSec": 10.0,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

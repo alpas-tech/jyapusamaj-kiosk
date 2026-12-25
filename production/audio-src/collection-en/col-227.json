@@ -1,0 +1,19 @@
+{
+ "id": "col-227",
+ "hash": "0b092d537b71",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7172,
+ "text": "Gwa Bata. Brass container used in ritual function",
+ "seconds": 4.025,
+ "charsPerSec": 12.17,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}

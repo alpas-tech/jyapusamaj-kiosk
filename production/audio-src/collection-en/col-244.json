@@ -1,0 +1,19 @@
+{
+ "id": "col-244",
+ "hash": "2db683f9257f",
+ "lang": "en",
+ "engine": "kokoro-82m",
+ "voice": {
+  "character": "guide",
+  "voice": "af_heart",
+  "speed": 0.95
+ },
+ "seed": 7920,
+ "text": "Kaya Bhu. Bronze plate used to have food",
+ "seconds": 3.15,
+ "charsPerSec": 12.7,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-25"
+}
