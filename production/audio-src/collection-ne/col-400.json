@@ -1,0 +1,18 @@
+{
+ "id": "col-400",
+ "hash": "a2dbadb2f297",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7432,
+ "text": "फ्यलू। तुकिमा धागो बेर्नको लागि लाछि अड्काउने काठले बनेको सामान",
+ "seconds": 6.0,
+ "charsPerSec": 10.5,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-27"
+}

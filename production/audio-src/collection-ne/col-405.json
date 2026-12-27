@@ -1,0 +1,18 @@
+{
+ "id": "col-405",
+ "hash": "47eef8a9945a",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7825,
+ "text": "तिर। शिकारमा प्रयोग हुने तिर",
+ "seconds": 3.2,
+ "charsPerSec": 8.75,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-27"
+}
