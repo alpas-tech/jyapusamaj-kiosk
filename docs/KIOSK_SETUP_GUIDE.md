@@ -46,9 +46,52 @@ After five wrong entries you have to wait: 30 seconds at first, then longer. A r
 - **Clock:** the kiosk is offline. Check the clock every few months under Opening hours.
 - **Cleaning:** switch the panel off first, because touches count as visitors.
 
-## Use Android normally for a while
+## Leave kiosk mode and turn it on again
 
-Security and system → **Leave kiosk mode** → PIN. Android Settings opens. The device is **not protected** now. Restart it, or open the app and choose **Turn kiosk mode on**, when you are done.
+In kiosk mode visitors cannot leave the exhibition: Home, Back, Recents, the status bar and the power menu are blocked. Staff leave kiosk mode for maintenance, such as Android settings, Wi-Fi for an update or a check of the panel.
+
+### Leave kiosk mode
+
+1. Hold the **top-left corner** of the screen for 5 seconds. This works even when the exhibition is frozen. Tapping the logo in the exhibition also opens the PIN screen.
+2. Enter the staff PIN.
+3. Open **Security and system**.
+4. Under **Kiosk mode**, press **Leave kiosk mode**.
+5. Read the message and press **Continue**.
+6. Enter the PIN **again**. Leaving kiosk mode always asks for it a second time.
+7. Android Settings opens. Home, Back, Recents and the status bar work normally.
+
+**The device is not protected now.** Do not leave it alone in front of visitors.
+
+### Turn kiosk mode on again
+
+Choose one of these:
+
+- **Restart the device.** Kiosk mode always comes back after a restart, so switching the power off at closing time is enough.
+- **From the app, without a restart:**
+  1. Open the **NEWA** app from the Android app list.
+  2. Hold the top-left corner for 5 seconds and enter the PIN.
+  3. Open **Security and system** and press **Turn kiosk mode on**.
+  4. The exhibition returns and is locked straight away.
+
+### Check that it is locked
+
+- Staff area → Overview → **Kiosk mode** says "Kiosk mode is on and locked".
+- Swipe up from the bottom edge and press where Home would be: the exhibition stays on the screen.
+
+### Do not confuse it with "Give up device owner"
+
+**Security and system → Take out of service → Give up device owner** is permanent. Kiosk mode then stays off even after a restart, and setting it up again needs a computer (`npm run kiosk:install`, see [ANDROID_KIOSK_PROVISIONING.md](ANDROID_KIOSK_PROVISIONING.md)). Use it only before uninstalling the app or retiring the device. For maintenance, always use **Leave kiosk mode**.
+
+### If it does not work
+
+| Problem | What to do |
+|---|---|
+| The corner does nothing | Hold it for a full 5 seconds without moving. Touch exactly the top-left corner of the picture |
+| "Too many wrong entries. Try again in …" | Wait. Restarting does not shorten it. The wait grows from 30 seconds to 60 minutes |
+| PIN lost | There is no master PIN and no recovery. Factory reset the device and set it up again (provisioning guide, "Lost PIN") |
+| No **Leave kiosk mode** button, only **Turn kiosk mode on** | Kiosk mode is already off |
+| "Screen pinning only" | The app is not device owner, so the device is not fully locked. See the provisioning guide |
+| The staff area closed by itself | It closes after 5 minutes without a touch. Open it again with the corner and the PIN |
 
 ## When something is wrong
 
