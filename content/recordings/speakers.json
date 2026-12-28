@@ -1,0 +1,5 @@
+{
+ "_note": "One entry per person who records for the kiosk. 'credit' is shown in the kiosk exactly as written: use only what the speaker chose (a full name, a first name or 'Volunteer, Lalitpur'). Store no phone numbers, addresses or other personal details here: the signed consent form stays on paper with Jyapu Samaj and is referred to by 'form'. Set 'withdrawn': true if the speaker withdraws consent; the next pipeline run removes their voice and restores the synthetic one.",
+ "_example": { "id": "spk-01", "credit": "Name as the speaker wants it shown", "languages": ["new", "ne"], "consent": { "signed": "2027-01-15", "scope": ["kiosk-exhibition"], "form": "Jyapu Samaj consent form no. 001" }, "withdrawn": false },
+ "speakers": []
+}

@@ -1,5 +1,10 @@
 // Ambient bed engine: gapless Web Audio loops with crossfades and ducking under narration.
 import { url } from '../data';
+import { getConfig } from '../core/store';
+/** The bed to play, or null. Generated ambience plays only when the kiosk config switches it on (off by default);
+ *  a real field recording always may. */
+export const allowedBed = (b: { file: string; kind: string } | null | undefined): string | null =>
+  b && (getConfig().media.ambience || !/synthetic|generated/i.test(b.kind)) ? b.file : null;
 let ctx: AudioContext | null = null; let master: GainNode | null = null;
 let current: { file: string; src: AudioBufferSourceNode; g: GainNode } | null = null;
 const buffers = new Map<string, Promise<AudioBuffer>>();

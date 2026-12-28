@@ -250,4 +250,8 @@
         <item>金曜日</item>
         <item>土曜日</item>
     </string-array>
+    <string name="media_ambience">生成された背景音</string>
+    <string name="media_ambience_hint">オフ:実際の現地録音のみ再生します。オンのとき、生成音には表示が付きます。</string>
+    <string name="media_characters">イラストのナレーター</string>
+    <string name="media_characters_hint">オフ:ナレーションの横にシンプルな記号を表示します。</string>
 </resources>

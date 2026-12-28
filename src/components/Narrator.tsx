@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useT } from '../data';
+import { useConfig } from '../core/store';
+import { Icon } from '../ui/icons';
 
 /** 2.5D vector narrator bust: breathing, blinking, head motion and lip sync driven by forced-alignment visemes.
  *  Original fictional characters (content/characters/characters.json) — not likenesses of real people. */
@@ -25,7 +27,14 @@ const VIS: Record<string, [number, number, number, number, number]> = {
   O: [6.5, 7, 1, 0, 0], F: [10.5, 2, 0, 1, 0], L: [10.5, 5, 0.2, 1, 1], S: [11.5, 2.2, 0, 1, 0],
 };
 
-export function Narrator({ who, getTime, visemes, speaking, label }:
+type NarratorProps = { who: string; getTime: () => number; visemes: [number, string][] | null; speaking: boolean; label?: string };
+/** The drawn narrator figure, or (default) a plain symbol: the figures are drawings, so they appear only when the
+ *  kiosk config switches them on. */
+export function Narrator(p: NarratorProps) {
+  return useConfig().media.characters ? <NarratorFigure {...p} /> : <Icon name="guide" />;
+}
+
+function NarratorFigure({ who, getTime, visemes, speaking, label }:
   { who: string; getTime: () => number; visemes: [number, string][] | null; speaking: boolean; label?: string }) {
   const t = useT(); const L = LOOKS[who] ?? LOOKS.guide;
   const root = useRef<SVGSVGElement>(null);

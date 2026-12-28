@@ -250,4 +250,8 @@
         <item>Friday</item>
         <item>Saturday</item>
     </string-array>
+    <string name="media_ambience">Generated background sound</string>
+    <string name="media_ambience_hint">Off: only real field recordings play. Generated ambience is labelled when on.</string>
+    <string name="media_characters">Drawn narrator figures</string>
+    <string name="media_characters_hint">Off: a plain symbol is shown beside the narration.</string>
 </resources>

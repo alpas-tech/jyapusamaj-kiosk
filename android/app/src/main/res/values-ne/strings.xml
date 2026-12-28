@@ -250,4 +250,8 @@
         <item>शुक्रबार</item>
         <item>शनिबार</item>
     </string-array>
+    <string name="media_ambience">बनाइएको पृष्ठभूमि आवाज</string>
+    <string name="media_ambience_hint">बन्द: वास्तविक फिल्ड रेकर्डिङ मात्र बज्छ। खोलेको बेला बनाइएको आवाजमा लेबल हुन्छ।</string>
+    <string name="media_characters">चित्रित वाचक पात्र</string>
+    <string name="media_characters_hint">बन्द: वाचनको छेउमा साधारण चिह्न देखिन्छ।</string>
 </resources>

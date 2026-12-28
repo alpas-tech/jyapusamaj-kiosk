@@ -250,4 +250,8 @@
         <item>Sexta-feira</item>
         <item>Sábado</item>
     </string-array>
+    <string name="media_ambience">Som de fundo gerado</string>
+    <string name="media_ambience_hint">Desligado: só tocam gravações de campo reais. O som gerado é identificado quando ligado.</string>
+    <string name="media_characters">Figuras de narrador desenhadas</string>
+    <string name="media_characters_hint">Desligado: aparece um símbolo simples ao lado da narração.</string>
 </resources>

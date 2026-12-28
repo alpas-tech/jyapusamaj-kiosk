@@ -1,7 +1,8 @@
 /** Language code from content/i18n/languages.json. 'new', 'ne' and 'en' are core; the others are packs. */
 export type Lang = string;
 export type L10n = { en: string; ne: string | null; new: string | null };
-export interface Voice { audio: string; subtitles: string | null; timing: string | null; duration: number; label: string; voice: string | null }
+/** label: 'recorded-voice' (a consenting person, credited as speaker) or 'synthetic-voice…' */
+export interface Voice { audio: string; subtitles: string | null; timing: string | null; duration: number; label: string; voice: string | null; speaker?: string | null }
 export type Voices = Partial<Record<Lang, Voice>>;
 export interface Photo {
   id: string; small: string; large: string; master: string; webp: { master: string; large: string; small: string } | null; depth: string | null; w: number; h: number;

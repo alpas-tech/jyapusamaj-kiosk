@@ -6,16 +6,19 @@ import { fold } from '../i18n/keyboards';
 import { Narrator, LOOKS } from '../components/Narrator';
 import { href } from '../router';
 import G from '../../content/experience/guides.json';
+import { useConfig } from '../core/store';
 import { useCollection, useTwo } from '../core/collection';
 
 /** Companions: choose who walks with you; each leads a path of six places and speaks at every stop. */
 export function GuidesScreen({ who }: { who?: string }) {
   const { byId } = useData(); const t = useT(); const tx = useText(); const g = G.guides.find(x => x.who === who); const [i, setI] = useState(0); useEffect(() => setI(0), [who]); const idle = () => 0;
+  // without the drawn figures, each companion's arch shows a real photograph from the first topic on their walk that has one
+  const figures = useConfig().media.characters; const face = (w: string, topics: string[]) => { const f = topics.map(x => byId.get(x)).find(x => x?.photos.hero); return figures || !f ? <Narrator who={w} getTime={idle} visemes={null} speaking={false} /> : <Cover e={f} sizes="240px" />; };
   if (!g) return <div className="guides"><ScreenHead title={t('guides')} lede={t('guidesLede')} />
-    <div className="guide-grid" data-stagger>{G.guides.map(x => <a key={x.who} href={href(`guides/${x.who}`)} className="guide"><span className="niche"><Narrator who={x.who} getTime={idle} visemes={null} speaking={false} /></span><span className="guide-t"><b>{t('char_' + x.who)}</b><small>{t('path_' + x.who)}</small></span><span className="guide-go"><Icon name="next" /></span></a>)}</div></div>;
+    <div className="guide-grid" data-stagger>{G.guides.map(x => <a key={x.who} href={href(`guides/${x.who}`)} className="guide"><span className="niche">{face(x.who, x.topics)}</span><span className="guide-t"><b>{t('char_' + x.who)}</b><small>{t('path_' + x.who)}</small></span><span className="guide-go"><Icon name="next" /></span></a>)}</div></div>;
   const path = g.topics.map(x => byId.get(x)!).filter(Boolean); const n = Math.min(i, path.length - 1); const e = path[n]; const v = tx.voice(e.voice);
   return <div className="walk"><div className="walk-pic" key={e.id}><Cover e={e} eager />{e.photos.hero && <Credit p={e.photos.hero} />}</div>
-    <section className="walk-t" key={`t${e.id}`}><a className="walk-who" href={href('guides')}><span className="niche"><Narrator who={g.who} getTime={idle} visemes={null} speaking={false} /></span><span><b>{t('char_' + g.who)}</b><small>{t('path_' + g.who)}</small></span></a>
+    <section className="walk-t" key={`t${e.id}`}><a className="walk-who" href={href('guides')}><span className="niche">{face(g.who, g.topics)}</span><span><b>{t('char_' + g.who)}</b><small>{t('path_' + g.who)}</small></span></a>
       <small className="eyebrow">{n + 1} / {path.length}</small><Tx txt={tx.title(e)} as="h1" /><Tx txt={tx.summary(e)} as="p" className="walk-sum" /><LangNote txt={tx.summary(e)} /><Listen v={v} />
       <div className="row"><Btn icon="next" kind="primary" to={`topic/${e.id}`}>{t('enter')}</Btn>{e.storyId && <Btn icon="story" to={`story/${e.storyId}`}>{t('watchStory')}</Btn>}</div></section>
     <nav className="path"><ol>{path.map((p, m) => <li key={p.id} className={m === n ? 'on' : m < n ? 'done' : ''}><button onClick={() => setI(m)} aria-current={m === n ? 'step' : undefined}><span className="path-pic"><Cover e={p} sizes="160px" label={false} /></span><Tx txt={tx.title(p)} /></button></li>)}</ol>

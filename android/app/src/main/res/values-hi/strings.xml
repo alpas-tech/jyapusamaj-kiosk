@@ -250,4 +250,8 @@
         <item>शुक्रवार</item>
         <item>शनिवार</item>
     </string-array>
+    <string name="media_ambience">बनाई गई पृष्ठभूमि ध्वनि</string>
+    <string name="media_ambience_hint">बंद: केवल असली फ़ील्ड रिकॉर्डिंग बजती हैं। चालू होने पर बनाई गई ध्वनि पर लेबल रहता है।</string>
+    <string name="media_characters">चित्रित कथावाचक पात्र</string>
+    <string name="media_characters_hint">बंद: कथन के पास एक सादा चिह्न दिखता है।</string>
 </resources>

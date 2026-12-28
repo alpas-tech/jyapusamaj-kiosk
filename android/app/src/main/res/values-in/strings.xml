@@ -250,4 +250,8 @@
         <item>Jumat</item>
         <item>Sabtu</item>
     </string-array>
+    <string name="media_ambience">Suara latar buatan</string>
+    <string name="media_ambience_hint">Mati: hanya rekaman lapangan asli yang diputar. Suara buatan diberi label saat menyala.</string>
+    <string name="media_characters">Tokoh narator bergambar</string>
+    <string name="media_characters_hint">Mati: simbol sederhana ditampilkan di samping narasi.</string>
 </resources>

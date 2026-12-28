@@ -250,4 +250,8 @@
         <item>Vendredi</item>
         <item>Samedi</item>
     </string-array>
+    <string name="media_ambience">Fond sonore généré</string>
+    <string name="media_ambience_hint">Désactivé : seuls de vrais enregistrements de terrain sont joués. Le son généré est signalé lorsqu’il est activé.</string>
+    <string name="media_characters">Personnages narrateurs dessinés</string>
+    <string name="media_characters_hint">Désactivé : un simple symbole s’affiche à côté de la narration.</string>
 </resources>

@@ -90,7 +90,7 @@ export function registry() {
     const audio = {
       narration: narr.clips.map(c => ({ id: c.id, lang: c.lang, file: c.file, bytes: size(c.file), duration: c.duration, engine: c.engine, modelLicence: c.modelLicence,
         voice: c.voice?.character ?? null, loudness: c.loudness, charsPerSec: c.charsPerSec, alignment: low.has(`${c.lang}/${c.id}`) ? 'low-confidence' : 'aligned',
-        authenticity: 'synthetic-speech', label: c.label })),
+        authenticity: c.label === 'recorded-voice' ? 'human-recording-with-consent' : 'synthetic-speech', speaker: c.speaker ?? null, label: c.label })),
       beds: audioLic.beds.map(b => ({ ...b, bytes: size(b.file), authenticity: 'original-synthetic-ambient' })),
       fieldRecordings: audioLic.licensedRecordings.map(r => ({ id: r.id, entityIds: r.entityIds, file: r.file, bytes: size(r.file), duration: r.duration, place: r.place, recorded: r.recorded,
         recordist: r.recordist, licence: r.licence, processing: r.processing, originalFile: r.originalFile, originalSha256: r.originalSha256, authenticity: r.authenticity })),

@@ -38,6 +38,9 @@ public final class KioskConfig {
     public boolean captions = true;
     public String quality = "balanced";
     public String theme = "day";
+    /** Generated media shown to visitors; off by default (real recordings and photographs only). */
+    public boolean mediaAmbience = false;
+    public boolean mediaCharacters = false;
     public boolean scheduleEnabled = false;
     public String open = "09:00";
     public String close = "17:00";
@@ -107,6 +110,7 @@ public final class KioskConfig {
                 .put("accessibility", new JSONObject().put("textScale", textScale).put("highContrast", highContrast)
                         .put("reducedMotion", reducedMotion).put("captions", captions))
                 .put("quality", quality).put("theme", theme)
+                .put("media", new JSONObject().put("ambience", mediaAmbience).put("characters", mediaCharacters))
                 .put("schedule", new JSONObject().put("enabled", scheduleEnabled).put("open", open).put("close", close)
                         .put("days", daysJson()));
     }
@@ -162,6 +166,11 @@ public final class KioskConfig {
         }
         c.quality = o.optString("quality", c.quality);
         c.theme = o.optString("theme", c.theme);
+        JSONObject m = o.optJSONObject("media");
+        if (m != null) {
+            c.mediaAmbience = m.optBoolean("ambience", c.mediaAmbience);
+            c.mediaCharacters = m.optBoolean("characters", c.mediaCharacters);
+        }
         JSONObject s = o.optJSONObject("schedule");
         if (s != null) {
             c.scheduleEnabled = s.optBoolean("enabled");

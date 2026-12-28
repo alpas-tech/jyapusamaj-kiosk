@@ -1,0 +1,5 @@
+{
+ "_note": "One line per recorded take in use. id and scriptHash are copied from production/recording-kit/scripts-<lang>.csv; the audio file is production/recordings-src/<lang>/<id>.wav. checkedBy: the native speaker who listened to the take and confirmed it matches the script (required for Nepal Bhasa before public release).",
+ "_example": { "id": "col-16", "lang": "ne", "speaker": "spk-01", "scriptHash": "0123456789ab", "recorded": "2027-01-15", "checkedBy": null },
+ "takes": []
+}

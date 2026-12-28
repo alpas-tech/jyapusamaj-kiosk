@@ -250,4 +250,8 @@
         <item>শুক্রবার</item>
         <item>শনিবার</item>
     </string-array>
+    <string name="media_ambience">তৈরি করা পটভূমির শব্দ</string>
+    <string name="media_ambience_hint">বন্ধ: শুধু আসল মাঠ-রেকর্ডিং বাজে। চালু থাকলে তৈরি শব্দে লেবেল থাকে।</string>
+    <string name="media_characters">আঁকা বর্ণনাকারী চরিত্র</string>
+    <string name="media_characters_hint">বন্ধ: বর্ণনার পাশে একটি সাধারণ চিহ্ন দেখায়।</string>
 </resources>

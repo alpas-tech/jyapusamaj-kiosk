@@ -6,7 +6,7 @@ import { Icon } from './icons';
 import { LivingPhoto, Picture, Credit, Tx, LangNote, Subtitle, loadTiming, useAudioClock, type Timing } from '../components/media';
 import { Narrator } from '../components/Narrator';
 import { href } from '../router';
-import { useSettings } from '../core/store';
+import { useSettings, useConfig } from '../core/store';
 import scenes from '../../content/experience/scenes.json';
 
 export const mmss = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
@@ -90,8 +90,8 @@ export function Sheet({ title, onClose, children, className = '' }: { title: str
 export const ScreenHead = ({ title, lede, children }: { title: ReactNode; lede?: ReactNode; children?: ReactNode }) => <header className="screen-head"><div><h1>{title}</h1>{lede && <p>{lede}</p>}</div>{children}</header>;
 
 // ---- narration with the lip-synced narrator --------------------------------------------------------------------
-export function Listen({ v, big = false }: { v: { audio: string; timing: string | null; duration: number; voice: string | null; lang: Lang } | null; big?: boolean }) {
-  const t = useT(); const { lang } = useLang(); const { captions } = useSettings(); const audio = useRef<HTMLAudioElement>(null); const now = useAudioClock(audio);
+export function Listen({ v, big = false }: { v: { audio: string; timing: string | null; duration: number; voice: string | null; lang: Lang; label?: string; speaker?: string | null } | null; big?: boolean }) {
+  const t = useT(); const figures = useConfig().media.characters; const { lang } = useLang(); const { captions } = useSettings(); const audio = useRef<HTMLAudioElement>(null); const now = useAudioClock(audio);
   const [on, setOn] = useState(false); const [timing, setTiming] = useState<Timing | null>(null); const [bad, setBad] = useState(false);
   useEffect(() => { setTiming(null); setBad(false); setOn(false); loadTiming(v?.timing ?? null).then(setTiming); return () => audio.current?.pause(); }, [v?.audio]);
   if (!v) return null;
@@ -101,7 +101,7 @@ export function Listen({ v, big = false }: { v: { audio: string; timing: string 
     <button className="listen-b" onClick={toggle} aria-pressed={on} disabled={bad}>
       <span className="medal">{v.voice ? <Narrator who={v.voice} getTime={() => audio.current?.currentTime ?? 0} visemes={timing?.visemes ?? null} speaking={on} /> : <Icon name="listen" />}</span>
       <span className="listen-t"><b><Icon name={on ? 'pause' : 'play'} />{bad ? t('mediaError') : on ? t('pause') : t('listen')} <i>{mmss(on || now ? now : v.duration)}</i></b>
-        <small>{v.voice && t('char_' + v.voice)} · {t('syntheticVoice')}{v.lang !== lang && <> · {langName(v.lang)}</>}</small></span>
+        <small>{v.label === 'recorded-voice' ? <>{v.speaker && <>{v.speaker} · </>}{t('recordedVoice')}</> : <>{figures && v.voice && <>{t('char_' + v.voice)} · </>}{t('syntheticVoice')}</>}{v.lang !== lang && <> · {langName(v.lang)}</>}</small></span>
       <span className="bar"><i style={{ width: `${Math.min(100, now / v.duration * 100)}%` }} /></span>
     </button>
     {on && captions && <div className="listen-sub"><Subtitle timing={timing} now={now} lang={v.lang} /></div>}

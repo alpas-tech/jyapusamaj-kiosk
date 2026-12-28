@@ -4,7 +4,7 @@ import { useData, useText, url } from '../data';
 import { useConfig, gain } from '../core/store';
 import { Icon, LivingPhoto, Credit, Tx, useScene } from '../ui/kit';
 import { Mark, Wordmark, NewaWord } from '../ui/Logo';
-import { playBed, stopBed } from '../components/bed';
+import { playBed, stopBed, allowedBed } from '../components/bed';
 import scenes from '../../content/experience/scenes.json';
 import type { Entity, Photo, VideoClip } from '../types';
 type Item = { kind: 'brand' } | { kind: 'photo'; e: Entity; p: Photo; text: boolean } | { kind: 'video'; v: VideoClip };
@@ -23,7 +23,7 @@ export function Attract({ onBegin }: { onBegin: () => void }) {
   useEffect(() => { const id = setTimeout(() => setI(n => n + 1), secs * 1000); return () => clearTimeout(id); }, [i, cfg.attract.secondsPerItem]);
   // The two authentic clips are music videos: they play with their own sound when the operator allows it.
   useEffect(() => { const v = video.current; if (!v) return; v.muted = !cfg.attract.sound; v.volume = Math.min(1, cfg.attract.volume / 100 * (gain() || 1)); v.play().catch(() => { v.muted = true; v.play().catch(() => setI(n => n + 1)); }); }, [i]);
-  useEffect(() => { if (cfg.attract.sound && it.kind !== 'video') playBed(k.stories.find(s => s.bed?.mood === 'courtyard')?.bed?.file ?? k.stories[0]?.bed?.file ?? null); else stopBed(); }, [it.kind === 'video', cfg.attract.sound]);
+  useEffect(() => { if (cfg.attract.sound && it.kind !== 'video') playBed(allowedBed(k.stories.find(s => s.bed?.mood === 'courtyard')?.bed ?? k.stories[0]?.bed)); else stopBed(); }, [it.kind === 'video', cfg.attract.sound]);
   useEffect(() => { const f = () => onBegin(); addEventListener('keydown', f); return () => { removeEventListener('keydown', f); stopBed(); }; }, []);
   const go = () => { stopBed(); onBegin(); };
   return <button className={`attract at-${it.kind} ${it.kind === 'photo' && it.text ? 'has-text' : ''}`} onClick={go} aria-label="NEWA — touch to begin">

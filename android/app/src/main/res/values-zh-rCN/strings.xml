@@ -250,4 +250,8 @@
         <item>星期五</item>
         <item>星期六</item>
     </string-array>
+    <string name="media_ambience">生成的背景声</string>
+    <string name="media_ambience_hint">关闭:只播放真实的现场录音。开启时,生成的声音会有标注。</string>
+    <string name="media_characters">绘制的讲解员形象</string>
+    <string name="media_characters_hint">关闭:讲解旁显示一个简单图标。</string>
 </resources>

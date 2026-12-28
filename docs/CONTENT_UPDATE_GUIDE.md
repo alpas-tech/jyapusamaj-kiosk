@@ -62,6 +62,11 @@ USB drive
 - FAT32 is the safest format. Folder at the top level, not inside another one and not zipped.
 - Eject the drive properly. Then you can check the copy with `verify /Volumes/USB/newa-content-…`
 
+### Real voices, sound and video
+Synthetic voices are replaced by people, one recording at a time: the kit is in `production/recording-kit/` (scripts per language, recording guide, consent form, field-sound and museum-shoot guides). Each take is listed in `content/recordings/takes.json`, the speaker once in `content/recordings/speakers.json`, and `node scripts/run.mjs recordings:intake` puts valid takes in place (status in `production/RECORDINGS_STATUS.md`). Re-run `recordings:kit` after texts change, so the scripts and their hashes stay current.
+
+Generated ambience and the drawn narrator figures are **off by default**; staff area → Visitor → "Generated background sound" / "Drawn narrator figures" switches them on.
+
 ### Through Google Drive
 Drive only carries the package; the kiosk installs it into its own storage and plays from there, never from Drive.
 

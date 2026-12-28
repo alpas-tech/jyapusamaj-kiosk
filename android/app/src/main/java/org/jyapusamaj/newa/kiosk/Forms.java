@@ -108,6 +108,8 @@ final class Forms {
                 v -> edit(k -> k.idleSeconds = v));
         ui.stepper(card, ui.s(R.string.warn_time), ui.s(R.string.warn_hint), c.warnSeconds, 5, 60, 5, this::seconds,
                 v -> edit(k -> k.warnSeconds = v));
+        ui.toggle(card, ui.s(R.string.media_ambience), ui.s(R.string.media_ambience_hint), c.mediaAmbience, v -> edit(k -> k.mediaAmbience = v));
+        ui.toggle(card, ui.s(R.string.media_characters), ui.s(R.string.media_characters_hint), c.mediaCharacters, v -> edit(k -> k.mediaCharacters = v));
     }
 
     private String seconds(int s) {

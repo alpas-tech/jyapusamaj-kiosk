@@ -250,4 +250,8 @@
         <item>วันศุกร์</item>
         <item>วันเสาร์</item>
     </string-array>
+    <string name="media_ambience">เสียงพื้นหลังที่สร้างขึ้น</string>
+    <string name="media_ambience_hint">ปิด: เล่นเฉพาะเสียงบันทึกภาคสนามจริง เมื่อเปิด เสียงที่สร้างขึ้นจะมีป้ายกำกับ</string>
+    <string name="media_characters">ตัวละครผู้บรรยายแบบวาด</string>
+    <string name="media_characters_hint">ปิด: แสดงสัญลักษณ์เรียบ ๆ ข้างการบรรยาย</string>
 </resources>

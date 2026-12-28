@@ -250,4 +250,8 @@
         <item>Пятница</item>
         <item>Суббота</item>
     </string-array>
+    <string name="media_ambience">Сгенерированный фоновый звук</string>
+    <string name="media_ambience_hint">Выкл.: звучат только настоящие полевые записи. Сгенерированный звук помечается, когда включён.</string>
+    <string name="media_characters">Нарисованные фигуры рассказчиков</string>
+    <string name="media_characters_hint">Выкл.: рядом с рассказом показывается простой значок.</string>
 </resources>

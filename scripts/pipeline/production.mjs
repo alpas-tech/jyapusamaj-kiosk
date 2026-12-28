@@ -17,7 +17,7 @@ export const PACKS = Object.keys(readJSON(path.join(P.content, 'i18n/voices.json
 const SPOKEN = [...LANGS, ...PACKS];
 // plausible speaking rate, chars/s incl. spaces (must match tools/narrate.py RATE). ne above ~15.5 = dropped words
 export const RATE = { en: [8, 22], ne: [7, 15.5], new: [4, 22], zh: [2.5, 7.5], ja: [3.5, 10], ko: [3, 10], th: [6, 20] };
-export const rateOk = c => (c.chars ?? 99) < 10 || (c.charsPerSec >= (RATE[c.lang] ?? [7, 22])[0] && c.charsPerSec <= (RATE[c.lang] ?? [7, 22])[1]); // display priority: Nepal Bhasa → Nepali → English
+export const rateOk = c => c.label === 'recorded-voice' || (c.chars ?? 99) < 10 || (c.charsPerSec >= (RATE[c.lang] ?? [7, 22])[0] && c.charsPerSec <= (RATE[c.lang] ?? [7, 22])[1]); // display priority: Nepal Bhasa → Nepali → English
 const pubUrl = f => path.relative(P.public, f).split(path.sep).join('/');
 
 async function pool(items, n, fn) {
@@ -134,13 +134,15 @@ export function audioMaster() {
     await pool(clips, Math.max(2, os.cpus().length - 4), async ({ lang, meta }) => {
       const file = path.join(NAR, lang, `${meta.id}.m4a`); fs.mkdirSync(path.dirname(file), { recursive: true });
       const p = prev.get(`${lang}/${meta.id}`);
-      let loud = p?.hash === meta.hash && p.duration === meta.seconds && fs.existsSync(file) && p.loudness?.measured === 'delivered-file' && p.loudness.outputTP <= TARGET.TP + 0.5 && Math.abs(p.loudness.outputLUFS - TARGET.I) <= 1 ? p.loudness : null;
+      let loud = p?.hash === meta.hash && p?.takeSha256 === meta.takeSha256 && p.duration === meta.seconds && fs.existsSync(file) && p.loudness?.measured === 'delivered-file' && p.loudness.outputTP <= TARGET.TP + 0.5 && Math.abs(p.loudness.outputLUFS - TARGET.I) <= 1 ? p.loudness : null;
       if (!loud) { loud = await master(path.join(SRC, lang, `${meta.id}.wav`), file, meta.seconds); made++; }
       out.push({
         id: meta.id, lang, hash: meta.hash, file: pubUrl(file), duration: meta.seconds, engine: meta.engine, voice: meta.voice,
         rateCheck: meta.rateCheck, charsPerSec: meta.charsPerSec, chars: meta.text?.length ?? null, loudness: loud,
-        label: { en: 'synthetic-voice', ne: 'synthetic-voice-draft-translation', new: 'synthetic-voice-unverified-nepal-bhasa' }[lang] ?? 'synthetic-voice-draft-translation',
-        modelLicence: { 'kokoro-82m': 'Apache-2.0', 'ngo-nepali-tts-v1': 'Apache-2.0', 'mms-tts-new': 'CC-BY-NC-4.0' }[meta.engine.split('+')[0]],
+        ...(meta.engine === 'human-recording'
+          ? { label: 'recorded-voice', speaker: meta.speaker ?? null, recorded: meta.recorded ?? null, takeSha256: meta.takeSha256 } // a consenting person (recordings:intake)
+          : { label: { en: 'synthetic-voice', ne: 'synthetic-voice-draft-translation', new: 'synthetic-voice-unverified-nepal-bhasa' }[lang] ?? 'synthetic-voice-draft-translation',
+              modelLicence: { 'kokoro-82m': 'Apache-2.0', 'ngo-nepali-tts-v1': 'Apache-2.0', 'mms-tts-new': 'CC-BY-NC-4.0' }[meta.engine.split('+')[0]] }),
       });
     });
     out.sort((a, b) => (a.lang + a.id).localeCompare(b.lang + b.id));

@@ -250,4 +250,8 @@
         <item>Thứ sáu</item>
         <item>Thứ bảy</item>
     </string-array>
+    <string name="media_ambience">Âm nền được tạo</string>
+    <string name="media_ambience_hint">Tắt: chỉ phát bản thu thực địa thật. Khi bật, âm được tạo sẽ có nhãn.</string>
+    <string name="media_characters">Nhân vật người kể được vẽ</string>
+    <string name="media_characters_hint">Tắt: hiện một biểu tượng đơn giản bên cạnh lời kể.</string>
 </resources>

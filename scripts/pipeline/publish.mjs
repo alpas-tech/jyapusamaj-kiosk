@@ -32,7 +32,7 @@ export function integrate() {
     const narr = new Map(M('NARRATION_MANIFEST.json', { clips: [] }).clips.map(c => [`${c.lang}/${c.id}`, c]));
     const voiced = id => Object.fromEntries(['new', 'ne', 'en'].map(l => { const c = narr.get(`${l}/${id}`); if (!c) return [l, null];
       const base = c.file.replace(/\.m4a$/, ''); const timed = fs.existsSync(path.join(P.public, `${base}.timing.json`));
-      return [l, { audio: c.file, subtitles: timed ? `${base}.vtt` : null, timing: timed ? `${base}.timing.json` : null, duration: c.duration, label: c.label, voice: c.voice?.character ?? null }]; })
+      return [l, { audio: c.file, subtitles: timed ? `${base}.vtt` : null, timing: timed ? `${base}.timing.json` : null, duration: c.duration, label: c.label, voice: c.voice?.character ?? null, ...(c.speaker ? { speaker: c.speaker } : {}) }]; })
       .filter(([, v]) => v));
     const T = (lang, f) => { const p = path.join(P.content, 'translations', lang, f); return fs.existsSync(p) ? readJSON(p) : null; };
     const neS = T('ne', 'stories.json'), neE = T('ne', 'entities.json'), neQ = T('ne', 'quizzes.json'), neC = T('ne', 'categories.json'), neSub = T('ne', 'subcategories.json'), neL = T('ne', 'long.json'), nwE0 = T('new', 'entities.json');

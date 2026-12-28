@@ -18,3 +18,6 @@ public/fonts/packs/*.key
 reports/screens-dev/
 
 production/collection-src/
+
+# original voice recordings of identifiable people: private Drive backup, not GitHub (production/recording-kit/README.md)
+production/recordings-src/

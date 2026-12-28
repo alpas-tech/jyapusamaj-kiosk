@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import crypto from 'node:crypto';
 import { P, ROOT, readJSON, writeJSON, writeText, stage } from '../lib/common.mjs';
 import { qrFile } from './qr.mjs';
 
@@ -73,14 +74,19 @@ export function build() {
       const jobs = cat.objects.filter(o => o.description[l]).map(o => ({ id: `col-${o.catalogueId}`, kind: 'collection', text: say(l === 'ne' ? `${o.name.native ?? o.name.raw}। ${o.description.ne}` : `${o.name.latin ? o.name.latin + '. ' : ''}${o.description.en}`), voice }));
       writeJSON(path.join(P.build, `narration-jobs-collection-${l}.json`), jobs);
       const src = path.join(ROOT, `production/audio-src/collection-${l}`), dst = path.join(OUT, 'audio', l); fs.mkdirSync(dst, { recursive: true });
+      // encoded from which source: content hash, not file dates (a restored synthetic clip is older than the recording it replaces)
+      const madeF = path.join(P.build, `collection-audio-${l}.json`), made = readJSON(madeF, {});
       for (const j of jobs) {
         const wav = path.join(src, `${j.id}.wav`), meta = readJSON(path.join(src, `${j.id}.json`), null), out = path.join(dst, `${j.id}.m4a`);
         if (!fs.existsSync(wav) || meta?.text !== j.text) continue;
-        if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(wav).mtimeMs)
-          execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '48000', '-ac', '1', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', out]);
+        const h = crypto.createHash('sha1').update(fs.readFileSync(wav)).digest('hex');
+        if (!fs.existsSync(out) || made[j.id] !== h) made[j.id] = h, execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=9', '-ar', '48000', '-ac', '1', '-c:a', 'aac', '-b:a', '96k', '-movflags', '+faststart', out]);
         const o = objects.find(x => x.id === `jsm-${j.id.slice(4)}`);
-        (o.voice ??= {})[l] = { audio: `media/collection/audio/${l}/${j.id}.m4a`, subtitles: null, timing: null, duration: meta.seconds, label: 'synthetic-voice', voice: voice.character ?? null, engine: meta.engine, rateCheck: meta.rateCheck };
+        const human = meta.engine === 'human-recording'; // placed by recordings:intake
+        (o.voice ??= {})[l] = { audio: `media/collection/audio/${l}/${j.id}.m4a`, subtitles: null, timing: null, duration: meta.seconds, label: human ? 'recorded-voice' : 'synthetic-voice',
+          voice: human ? null : voice.character ?? null, ...(human ? { speaker: meta.speaker ?? null } : {}), engine: meta.engine, rateCheck: meta.rateCheck };
       }
+      writeJSON(madeF, made);
     }
     const counts = Object.fromEntries(GROUPS.map(([g]) => [g, objects.filter(o => o.groups.includes(g)).length]));
     writeJSON(path.join(P.data, 'collection.json'), { source: { ...cat.source, qr: qrFile(cat.source.url) }, language: cat.language, rights: cat.rights, groups: counts, objects });

@@ -8,8 +8,8 @@ import { Seek, SPEEDS, VideoStage } from '../ui/Viewer';
 import { quality, Subtitle, loadTiming, useAudioClock, Picture, type Timing } from '../components/media';
 import { Narrator } from '../components/Narrator';
 import { LangSwitch, VolumeControl, NotFound } from '../App';
-import { set, useSettings } from '../core/store';
-import { playBed, duck, stopBed } from '../components/bed';
+import { set, useSettings, useConfig } from '../core/store';
+import { playBed, duck, stopBed, allowedBed } from '../components/bed';
 import type { Photo, Story, Entity } from '../types';
 
 // A scene shows its own photograph; otherwise one of the topic's, but never the picture of the scene before: then the scene's
@@ -36,7 +36,7 @@ function Player({ s }: { s: Story }) {
   const [sp, setSp] = useState(0); const [bad, setBad] = useState(false); const [ui, setUi] = useState(true); const [left, setLeft] = useState(RETURN); const [film, setFilm] = useState(false); const [full, setFull] = useState(false);
   const audio = useRef<HTMLAudioElement>(null); const now = useAudioClock(audio); const pending = useRef<number | null>(null); const hide = useRef<number>(); const retry = useRef(0);
   const voices = useMemo(() => s.scenes.map(sc => tx.voice(sc.voice)), [s, lang]); const starts = useMemo(() => { let a = 0; return voices.map(v => { const x = a; a += v?.duration ?? 6; return x; }); }, [voices]);
-  const total = starts[starts.length - 1] + (voices[voices.length - 1]?.duration ?? 6); const v = voices[n]; const scene = s.scenes[n];
+  const total = starts[starts.length - 1] + (voices[voices.length - 1]?.duration ?? 6); const v = voices[n]; const scene = s.scenes[n]; const figures = useConfig().media.characters; const rec = (v as any)?.label === 'recorded-voice';
   // Changing language keeps the scene and the same fraction of it; each language has its own measured length.
   const frac = useRef(0); const lastLang = useRef(lang); if (v && lastLang.current === lang) frac.current = Math.min(.98, now / v.duration);
   useEffect(() => { if (lastLang.current !== lang) { lastLang.current = lang; pending.current = frac.current * (voices[n]?.duration ?? 0); } }, [lang]);
@@ -45,7 +45,7 @@ function Player({ s }: { s: Story }) {
   useEffect(() => { const a = audio.current; if (!a) return; a.playbackRate = SPEEDS[sp]; if (playing && !ended) a.play().catch(() => setPlaying(false)); else a.pause(); }, [playing, ended, sp]);
   // The next scene's sound is fetched before it is needed.
   useEffect(() => { const x = voices[n + 1]; if (x) { fetch(url(x.audio)).catch(() => {}); loadTiming(x.timing); } }, [n, voices]);
-  useEffect(() => { playBed(s.bed?.file ?? null); return () => { stopBed(); }; }, [s.id]); useEffect(() => { duck(playing && !ended); }, [playing, ended]);
+  useEffect(() => { playBed(allowedBed(s.bed)); return () => { stopBed(); }; }, [s.id]); useEffect(() => { duck(playing && !ended); }, [playing, ended]);
   const close = () => go(`topic/${e.id}`);
   useEffect(() => { if (!ended) return; setLeft(RETURN); const id = setInterval(() => setLeft(x => { if (x <= 1) { clearInterval(id); close(); } return x - 1; }), 1000); return () => clearInterval(id); }, [ended]);
   const wake = () => { setUi(true); clearTimeout(hide.current); hide.current = window.setTimeout(() => setUi(false), 5000); }; useEffect(() => { wake(); return () => clearTimeout(hide.current); }, []);
@@ -70,8 +70,8 @@ function Player({ s }: { s: Story }) {
       <div className="story-title"><Tx txt={title} as="span" className="kicker" /><Tx key={`${n}${heading.lang}`} txt={heading} as="h1" />
         <div className="story-scenes">{s.scenes.map((sc, i) => <button key={sc.n} className={i < n || ended ? 'done' : i === n ? 'on' : ''} onClick={() => { to(i); setPlaying(true); }} aria-label={`${t('scene')} ${i + 1}`} aria-current={i === n ? 'step' : undefined}><i style={i === n && !ended ? { width: `${sceneDur ? Math.min(100, inScene / sceneDur * 100) : 0}%` } : undefined} /></button>)}<span className="story-n">{t('scene')} {n + 1} / {ns}</span></div></div>
       <LangSwitch /></header>
-    <div className="story-prov">{vis.photo ? <><Tx txt={tx.or(vis.photo.caption, vis.photo.captionNe)} className="story-cap" /><Credit p={vis.photo} animated={!reduced && quality() !== 'low'} /></> : <span>{t('reconstruction')}</span>}{s.bed && <span className="credit">{t('bedSynthetic')}</span>}</div>
-    {v?.voice && <div className="story-who"><span className="medal medal-xl"><Narrator who={v.voice} getTime={() => audio.current?.currentTime ?? 0} visemes={timing?.visemes ?? null} speaking={playing && !ended} /></span><span><b>{t('char_' + v.voice)}</b><small>{t('syntheticVoice')}</small><LangNote txt={{ lang: v.lang, status: v.lang === 'en' ? 'source' : v.lang === 'new' ? 'sourced-unverified' : 'draft' }} /></span></div>}
+    <div className="story-prov">{vis.photo ? <><Tx txt={tx.or(vis.photo.caption, vis.photo.captionNe)} className="story-cap" /><Credit p={vis.photo} animated={!reduced && quality() !== 'low'} /></> : <span>{t('reconstruction')}</span>}{allowedBed(s.bed) && <span className="credit">{t('bedSynthetic')}</span>}</div>
+    {v?.voice && <div className="story-who"><span className="medal medal-xl"><Narrator who={v.voice} getTime={() => audio.current?.currentTime ?? 0} visemes={timing?.visemes ?? null} speaking={playing && !ended} /></span><span><b>{rec ? (v as any).speaker ?? t('recordedVoice') : figures ? t('char_' + v.voice) : t('syntheticVoice')}</b>{(rec || figures) && <small>{rec ? t('recordedVoice') : t('syntheticVoice')}</small>}<LangNote txt={{ lang: v.lang, status: v.lang === 'en' ? 'source' : v.lang === 'new' ? 'sourced-unverified' : 'draft' }} /></span></div>}
     {captions && !ended && !bad && <div className="story-sub">{timing ? <Subtitle timing={timing} now={now} lang={tl} /> : !playing && <p className="subtitle" lang={htmlLang(tl)}>{text}</p>}</div>}
     {bad && <div className="story-end"><h2>{t('mediaError')}</h2><p lang={htmlLang(tl)}>{text}</p><div className="row"><Btn icon="replay" kind="glass big" onClick={() => { retry.current = 0; setBad(false); audio.current?.load(); }}>{t('tryAgain')}</Btn><Btn icon="next" kind="primary big" onClick={next}>{t('next')}</Btn></div></div>}
     {ended && <div className="story-end"><Tx txt={title} as="h2" /><div className="row"><Btn icon="replay" kind="primary big" onClick={toggle}>{t('replay')}</Btn><Btn icon="info" kind="glass big" onClick={close}>{t('readMore')}</Btn>{e.quiz.length > 0 && <Btn icon="quiz" kind="glass big" to={`quiz/${e.id}`}>{t('takeQuiz')}</Btn>}</div><small className="story-count"><i style={{ ['--p' as string]: left / RETURN }} />{t('returning')} {left}</small></div>}

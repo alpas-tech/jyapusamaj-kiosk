@@ -137,6 +137,8 @@ for idx, j in enumerate(jobs):
     k = key(j); meta_f = OUT / f"{j['id']}.json"; wav_f = OUT / f"{j['id']}.wav"
     if meta_f.exists() and wav_f.exists():
         pm = json.loads(meta_f.read_text())
+        if pm.get("engine") == "human-recording":  # a consenting person's recording, placed by `recordings:intake`: never overwrite
+            skipped += 1; continue
         if pm.get("hash") == k and (RATE[0] <= pm.get("charsPerSec", 0) <= RATE[1] or len(j["text"]) < 10):
             skipped += 1; continue
         if pm.get("hash") == k and pm.get("tries", 1) >= 2:  # failed the rate check in two full runs (8 seeds): keep, flag, move on

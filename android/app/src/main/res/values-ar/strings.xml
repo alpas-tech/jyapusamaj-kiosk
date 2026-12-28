@@ -250,4 +250,8 @@
         <item>الجمعة</item>
         <item>السبت</item>
     </string-array>
+    <string name="media_ambience">صوت خلفية مُولَّد</string>
+    <string name="media_ambience_hint">عند الإيقاف: تُشغَّل التسجيلات الميدانية الحقيقية فقط. يُوسَم الصوت المُولَّد عند تشغيله.</string>
+    <string name="media_characters">شخصيات الراوي المرسومة</string>
+    <string name="media_characters_hint">عند الإيقاف: يظهر رمز بسيط بجانب السرد.</string>
 </resources>

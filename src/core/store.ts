@@ -8,6 +8,9 @@ export interface KioskConfig {
   defaultLang: Lang; volume: number; maxVolume: number; idleSeconds: number; warnSeconds: number;
   attract: { enabled: boolean; sources: ('videos' | 'photos' | 'features')[]; secondsPerItem: number; sound: boolean; volume: number };
   accessibility: { textScale: number; highContrast: boolean; reducedMotion: boolean; captions: boolean };
+  /** Generated media the visitor sees by default. Off: real photographs and recordings only, generated ambience silent and
+   *  the drawn narrator figures replaced by a plain symbol. The kiosk config (staff area) can switch them on. */
+  media: { ambience: boolean; characters: boolean };
   quality?: 'high' | 'balanced' | 'low'; theme?: ThemeMode; schedule?: { enabled: boolean; open: string; close: string; days: number[] };
 }
 interface Bridge { getConfig(): string; setVolume(v: number): void; heartbeat(j: string): void; logError(j: string): void; requestAdmin(): void; sessionReset(): void }
@@ -17,11 +20,12 @@ const DEFAULTS: KioskConfig = {
   defaultLang: 'new', volume: 80, maxVolume: 100, idleSeconds: 90, warnSeconds: 20,
   attract: { enabled: true, sources: ['videos', 'photos', 'features'], secondsPerItem: 9, sound: true, volume: 40 },
   accessibility: { textScale: 1, highContrast: false, reducedMotion: matchMedia('(prefers-reduced-motion: reduce)').matches, captions: true },
+  media: { ambience: false, characters: false },
 };
 function readConfig(): KioskConfig {
   let c: Partial<KioskConfig> = {};
   try { const n = native(); if (n) c = JSON.parse(n.getConfig()); } catch (e) { console.warn('kiosk config unreadable, using defaults', e); }
-  return { ...DEFAULTS, ...c, attract: { ...DEFAULTS.attract, ...c.attract }, accessibility: { ...DEFAULTS.accessibility, ...c.accessibility } };
+  return { ...DEFAULTS, ...c, attract: { ...DEFAULTS.attract, ...c.attract }, accessibility: { ...DEFAULTS.accessibility, ...c.accessibility }, media: { ...DEFAULTS.media, ...c.media } };
 }
 export interface Settings { volume: number; muted: boolean; textScale: number; contrast: boolean; reduced: boolean; captions: boolean; theme: ThemeMode }
 const initial = (c: KioskConfig): Settings => ({ volume: c.volume, muted: false, textScale: c.accessibility.textScale, contrast: c.accessibility.highContrast, reduced: c.accessibility.reducedMotion, captions: c.accessibility.captions, theme: c.theme ?? 'day' });

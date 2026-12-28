@@ -250,4 +250,8 @@
         <item>금요일</item>
         <item>토요일</item>
     </string-array>
+    <string name="media_ambience">생성된 배경음</string>
+    <string name="media_ambience_hint">끄기: 실제 현장 녹음만 재생합니다. 켜면 생성된 소리에 표시가 붙습니다.</string>
+    <string name="media_characters">그림 해설자 캐릭터</string>
+    <string name="media_characters_hint">끄기: 해설 옆에 단순한 기호가 표시됩니다.</string>
 </resources>

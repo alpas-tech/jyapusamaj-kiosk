@@ -250,4 +250,8 @@
         <item>Vrijdag</item>
         <item>Zaterdag</item>
     </string-array>
+    <string name="media_ambience">Gegenereerd achtergrondgeluid</string>
+    <string name="media_ambience_hint">Uit: alleen echte veldopnamen klinken. Gegenereerd geluid wordt gemarkeerd als het aan staat.</string>
+    <string name="media_characters">Getekende vertellersfiguren</string>
+    <string name="media_characters_hint">Uit: naast de vertelling staat een eenvoudig symbool.</string>
 </resources>
