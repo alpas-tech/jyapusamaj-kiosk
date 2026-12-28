@@ -92,7 +92,7 @@ public final class App extends Application {
     }
 
     // ---- where the content lives ------------------------------------------------------------------------------------
-    // Android 11+ with "All files access": in shared storage (/sdcard/NEWA-kiosk-content), which Android keeps when the
+    // Android 11+ with "All files access", Android 8 to 10 with the storage write permission: in shared storage (/sdcard/NEWA-kiosk-content), which Android keeps when the
     // app is uninstalled, so a reinstalled app finds the content again. Otherwise, and whenever content is already
     // installed privately, in app-private storage. Settings and the PIN always stay private and are not kept.
 
@@ -102,7 +102,9 @@ public final class App extends Application {
 
     /** Null when shared storage cannot be used. */
     public File sharedRoot() {
-        return Build.VERSION.SDK_INT >= 30 && Environment.isExternalStorageManager()
+        boolean ok = Build.VERSION.SDK_INT >= 30 ? Environment.isExternalStorageManager()
+                : checkSelfPermission(android.Manifest.permission.WRITE_EXTERNAL_STORAGE) == android.content.pm.PackageManager.PERMISSION_GRANTED;
+        return ok && Environment.MEDIA_MOUNTED.equals(Environment.getExternalStorageState())
                 ? new File(Environment.getExternalStorageDirectory(), "NEWA-kiosk-content") : null;
     }
 

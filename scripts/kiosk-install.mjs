@@ -77,7 +77,9 @@ if (!owner && !flag('--no-lock') && (apk || installed)) {
   else if (/users/.test(r)) fail('The kiosk has more than one user. Remove the other users or factory reset, then run again.');
   else fail(`Could not lock the kiosk (device owner):\n${r}\nWithout it the kiosk is only pinned, which is not enough for a public place.`);
 } else if (owner) say('  ✓ already locked as the kiosk app');
+// storage: reading USB drives, and keeping the content in shared storage so that it survives reinstalling the app
 if (sdkInt >= 30) { sh(`appops set --uid ${PKG} MANAGE_EXTERNAL_STORAGE allow`); sh('appops write-settings'); }
+else for (const p of ['READ_EXTERNAL_STORAGE', 'WRITE_EXTERNAL_STORAGE']) sh(`pm grant ${PKG} android.permission.${p}`);
 
 // ---- content: a tar stream into the app's own incoming folder (adb push into it fails on Android 11+)
 sh(`am start -n ${PKG}/.KioskActivity`); // the app must have run once so that its folder exists

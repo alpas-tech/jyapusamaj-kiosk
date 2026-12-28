@@ -7,6 +7,9 @@
     <!-- Reading signed update packages from a USB drive. -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
     <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ScopedStorage" />
+    <!-- Android 8 to 10: keeping the content in shared storage, so that it survives reinstalling the app (Android 11+ uses
+         MANAGE_EXTERNAL_STORAGE for this). Granted by the app itself as device owner, or by `npm run kiosk:install`. -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" tools:ignore="ScopedStorage" />
 
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
 

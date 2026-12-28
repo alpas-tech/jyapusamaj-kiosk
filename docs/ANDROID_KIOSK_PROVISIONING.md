@@ -170,17 +170,17 @@ A computer does not help: Android refuses to clear or uninstall the device-owner
 
 ## Reinstall the app without losing the content
 
-On Android 11 and newer, with "All files access" allowed (step 3, or `npm run kiosk:install`), the content is kept in `/sdcard/NEWA-kiosk-content/`. Android does not delete that folder when the app is uninstalled, so a reinstall needs no content copy.
+With the storage permission (Android 11 and newer: "All files access", step 3; Android 8 to 10: storage write permission, granted by the app itself as device owner), the content is kept in `/sdcard/NEWA-kiosk-content/`. `npm run kiosk:install` grants both kinds. Android does not delete that folder when the app is uninstalled, so a reinstall needs no content copy.
 
 1. Staff area → Security and system → **Give up device owner**. A device-owner app cannot be uninstalled otherwise.
 2. `adb uninstall org.jyapusamaj.newa.kiosk`
-3. `npm run kiosk:install -- --app-only`. This installs the app, makes it device owner and allows "All files access" again.
+3. `npm run kiosk:install -- --app-only`. This installs the app, makes it device owner and grants the storage permission again.
 4. On the screen the app shows "Checking the exhibition content" while it checks every kept file against the signed package (a few minutes). Then the exhibition starts.
 5. Settings and the PIN are **not** kept (they never leave app-private storage), so go through the setup again. The content step shows the version as already installed.
 
 If a kept file is missing or changed, the content is not used and the event log says so. Install the package again: only the damaged files are copied.
 
-A **factory reset** erases the kept content too. On Android 8 to 10 the content stays in app-private storage and is removed with the app.
+A **factory reset** erases the kept content too.
 An update with the same key (`adb install -r`) never needs any of this: settings, PIN and content all stay.
 
 ## Take out of service

@@ -70,6 +70,9 @@ public final class KioskPolicy {
         if (!isOwner() || Build.VERSION.SDK_INT > 32) return;
         quietly("storage permission", () -> dpm.setPermissionGrantState(admin, app.getPackageName(),
                 Manifest.permission.READ_EXTERNAL_STORAGE, DevicePolicyManager.PERMISSION_GRANT_STATE_GRANTED));
+        // Android 8 to 10: writing shared storage keeps the content when the app is reinstalled (App.sharedRoot)
+        if (Build.VERSION.SDK_INT <= 29) quietly("storage write permission", () -> dpm.setPermissionGrantState(admin, app.getPackageName(),
+                Manifest.permission.WRITE_EXTERNAL_STORAGE, DevicePolicyManager.PERMISSION_GRANT_STATE_GRANTED));
     }
 
     /** Undoes apply(), so that staff get a normal Android device. */
