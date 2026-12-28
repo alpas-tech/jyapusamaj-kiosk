@@ -1,0 +1,18 @@
+{
+ "id": "col-480",
+ "hash": "d057c8533f28",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7530,
+ "text": "मगःखिं। दाफा भजनमा, बाँसुरी बजाउँदा हातले बजाइने सानो आकारको खिं",
+ "seconds": 6.72,
+ "charsPerSec": 9.52,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-28"
+}

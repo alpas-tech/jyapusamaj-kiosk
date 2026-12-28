@@ -1,0 +1,18 @@
+{
+ "id": "col-450",
+ "hash": "d04198423e41",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7960,
+ "text": "ढाका तपुलि। ढाका टोपी",
+ "seconds": 2.56,
+ "charsPerSec": 8.2,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-28"
+}

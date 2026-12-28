@@ -1,0 +1,18 @@
+{
+ "id": "col-423",
+ "hash": "3bb55cc11d12",
+ "lang": "ne",
+ "engine": "ngo-nepali-tts-v1",
+ "voice": {
+  "character": "guide",
+  "voice": "nepal_female"
+ },
+ "seed": 7028,
+ "text": "बाह्रालं। गुफा राखेर निकाल्दा लगाइदिने तासको चोलो",
+ "seconds": 5.2,
+ "charsPerSec": 9.42,
+ "attempts": 1,
+ "rateCheck": "pass",
+ "tries": 1,
+ "generated": "2026-12-28"
+}
