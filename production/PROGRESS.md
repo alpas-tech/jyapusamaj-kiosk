@@ -67,3 +67,8 @@ The project owner asked for the Jyapu Samaj Museum's online catalogue (https://m
 - Recording intake `recordings:intake` (`scripts/pipeline/recordings.mjs`): a consented human take replaces its synthetic clip, the synthetic one kept aside in `synthetic/` and restored if consent is withdrawn or the script changes. Labels `recorded-voice` + speaker credit through audio:master, publish, registry and collection; the app shows "Recorded voice" (new UI key in all packs). `narrate.py` never overwrites a human take. Tested end to end with a stand-in take and reverted byte-identical; the test caught collection audio being re-encoded by file date, now by content hash.
 - Recording kit `recordings:kit` → `production/recording-kit/`: scripts-new.csv 156, scripts-ne.csv 1039 (476 objects), scripts-en.csv 842 (279 objects), README, consent form draft, FIELD_SOUND.md, MUSEUM_SHOOT.md. Original takes are gitignored (`production/recordings-src/`, private Drive backup).
 - Not done: no real recordings exist yet; films still carry the synthetic narration until re-rendered after recordings arrive.
+
+## Release 1.0.0 (2026-12-28)
+- Release signing key created (`android/keys/newa-release.jks`, PKCS12, RSA 4096, CN=NEWA Living Heritage Kiosk; passwords in gitignored `android/keystore.properties`). Owner must keep two offline backups with the content-signing key.
+- `./gradlew testDebugUnitTest lintDebug assembleRelease`: tests pass, lint 10 warnings and no errors; APK 63 MB, signature verified with apksigner (cert SHA-256 9b837b18…b67da), not debuggable, no films or narration inside.
+- Delivery folder `build/release/newa-kiosk-1.0.0/` (APK, sha256, INSTALL.txt) next to `build/content-package/newa-content-2026.12.28.2.zip`. Not yet installed on the real kiosk.

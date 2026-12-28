@@ -20,7 +20,7 @@ echo "sdk.dir=/path/to/Android/sdk" > local.properties    # once
 ./gradlew testDebugUnitTest lintDebug assembleRelease
 ```
 
-The result is in `android/app/build/outputs/apk/release/`. It is about 42 MB and contains the page, texts and small photographs, but no films or narration.
+The result is in `android/app/build/outputs/apk/release/`. It is about 63 MB (1.0.0) and contains the page, texts, small photographs and the collection data, but no films or narration.
 
 **Signing.** Without a keystore the APK is unsigned and cannot be installed. Create one once:
 
@@ -36,6 +36,8 @@ storePassword=…
 keyAlias=newa
 keyPassword=…
 ```
+
+**This project's key exists** (created 2026-12-28): `android/keys/newa-release.jks`, passwords in `android/keystore.properties`, certificate SHA-256 `9b837b186338fe3b894e4bcb9e4aac306724cfc2ea453e9c38586b7da66b67da`. Both files are gitignored. Keep two offline backups of them together with `android/keys/content-signing.private.pem`.
 
 `storeFile` is relative to `android/`. Keep an offline backup of the keystore **and** of `android/keys/content-signing.private.pem`. With a different keystore, updates are refused and each kiosk needs a factory reset. Raise `versionCode` in `android/app/build.gradle` for each release.
 
