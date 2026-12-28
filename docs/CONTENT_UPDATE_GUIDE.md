@@ -67,7 +67,19 @@ Synthetic voices are replaced by people, one recording at a time: the kit is in 
 
 Generated ambience and the drawn narrator figures are **off by default**; staff area → Visitor → "Generated background sound" / "Drawn narrator figures" switches them on.
 
+### Simplest: one command, no Google Drive
+From the computer that built the package (no download, zip or Drive login):
+
+```sh
+npm run kiosk:install                  # kiosk on a USB cable: checks it, installs or updates the app, locks it on first install, sends the content
+npm run kiosk:usb -- /Volumes/<drive>  # or: copy the content to a USB drive, check every file on it, eject
+```
+
+Then on the kiosk: staff area → Content → **Install** (the PIN is always needed to change content). `kiosk:install` takes `--app-only`, `--content-only` and `--no-lock` (test boards only).
+
 ### Through Google Drive
+Only when the package has to travel to another computer first.
+
 Drive only carries the package; the kiosk installs it into its own storage and plays from there, never from Drive.
 
 ```sh

@@ -44,7 +44,9 @@
     "qa:screens": "node scripts/qa/screens.mjs",
     "media:commons": "node scripts/media/commons.mjs",
     "kiosk:serve": "node scripts/kiosk-server.mjs dist 8080",
-    "kiosk:package": "node scripts/kiosk-package.mjs"
+    "kiosk:package": "node scripts/kiosk-package.mjs",
+    "kiosk:install": "node scripts/kiosk-install.mjs",
+    "kiosk:usb": "node scripts/kiosk-usb.mjs"
   },
   "description": "Offline museum kiosk on Newa civilization, Jyapu heritage, Lalitpur and Jyapu Samaj",
   "dependencies": {

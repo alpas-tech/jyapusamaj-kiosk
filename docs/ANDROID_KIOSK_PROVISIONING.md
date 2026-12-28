@@ -43,6 +43,15 @@ keyPassword=…
 
 Do not put a debug build in a public place: it allows web debugging.
 
+## Shortcut: one command
+
+After step 2 below (factory reset, no account, USB debugging on), `npm run kiosk:install` does steps 3 and 4 from this computer:
+- it checks the Android version, screen density, WebView and free storage;
+- it installs the app and makes it device owner;
+- it allows USB drives and sends the newest content package.
+
+Then finish step 5 on the screen. Written 2026-12-28; not yet run against a real kiosk, so read its messages and fall back to the manual steps below if one fails.
+
 ## 2. Prepare the device
 
 1. Factory reset. In the Android setup, **add no account** and skip Wi-Fi.
