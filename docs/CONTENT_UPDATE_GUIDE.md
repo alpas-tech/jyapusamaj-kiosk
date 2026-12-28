@@ -62,6 +62,19 @@ USB drive
 - FAT32 is the safest format. Folder at the top level, not inside another one and not zipped.
 - Eject the drive properly. Then you can check the copy with `verify /Volumes/USB/newa-content-…`
 
+### Through Google Drive
+Drive only carries the package; the kiosk installs it into its own storage and plays from there, never from Drive.
+
+```sh
+cd build/content-package
+zip -0 -r -q newa-content-<date>.zip newa-content-<date>        # one uncompressed file instead of ~24,000
+shasum -a 256 newa-content-<date>.zip > newa-content-<date>.zip.sha256
+```
+
+1. Upload the `.zip` and the `.sha256` file to the project's Drive folder (private until Jyapu Samaj has given written permission for the catalogue).
+2. On the computer at the site, download both, check `shasum -a 256 -c newa-content-<date>.zip.sha256`, unzip, and copy the folder `newa-content-<date>` to the top level of the USB drive.
+3. Run `verify` on the copy if Node.js is available, then install on the kiosk as below.
+
 ## On the kiosk
 
 1. Plug in the drive.
