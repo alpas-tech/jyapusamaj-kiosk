@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Uit: alleen echte veldopnamen klinken. Gegenereerd geluid wordt gemarkeerd als het aan staat.</string>
     <string name="media_characters">Getekende vertellersfiguren</string>
     <string name="media_characters_hint">Uit: naast de vertelling staat een eenvoudig symbool.</string>
+    <string name="checking_content_title">Inhoud van de tentoonstelling wordt gecontroleerd</string>
+    <string name="checking_content_body">De app is opnieuw geïnstalleerd en controleert elk bestand dat op de kiosk is gevonden. De tentoonstelling start over een paar minuten vanzelf.</string>
 </resources>

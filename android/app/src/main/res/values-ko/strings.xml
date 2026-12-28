@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">끄기: 실제 현장 녹음만 재생합니다. 켜면 생성된 소리에 표시가 붙습니다.</string>
     <string name="media_characters">그림 해설자 캐릭터</string>
     <string name="media_characters_hint">끄기: 해설 옆에 단순한 기호가 표시됩니다.</string>
+    <string name="checking_content_title">전시 콘텐츠를 확인하는 중</string>
+    <string name="checking_content_body">앱이 다시 설치되어 키오스크에서 찾은 모든 파일을 확인하고 있습니다. 몇 분 후 전시가 자동으로 시작됩니다.</string>
 </resources>

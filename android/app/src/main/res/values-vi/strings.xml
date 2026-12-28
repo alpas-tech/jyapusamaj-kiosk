@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Tắt: chỉ phát bản thu thực địa thật. Khi bật, âm được tạo sẽ có nhãn.</string>
     <string name="media_characters">Nhân vật người kể được vẽ</string>
     <string name="media_characters_hint">Tắt: hiện một biểu tượng đơn giản bên cạnh lời kể.</string>
+    <string name="checking_content_title">Đang kiểm tra nội dung triển lãm</string>
+    <string name="checking_content_body">Ứng dụng vừa được cài lại và đang kiểm tra từng tệp tìm thấy trên ki-ốt. Triển lãm sẽ tự bắt đầu sau vài phút.</string>
 </resources>

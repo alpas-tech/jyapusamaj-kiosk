@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Desligado: só tocam gravações de campo reais. O som gerado é identificado quando ligado.</string>
     <string name="media_characters">Figuras de narrador desenhadas</string>
     <string name="media_characters_hint">Desligado: aparece um símbolo simples ao lado da narração.</string>
+    <string name="checking_content_title">A verificar o conteúdo da exposição</string>
+    <string name="checking_content_body">A aplicação foi reinstalada e está a verificar cada ficheiro encontrado no quiosque. A exposição começa sozinha dentro de alguns minutos.</string>
 </resources>

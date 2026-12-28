@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Disattivato: si sentono solo vere registrazioni sul campo. Il suono generato è segnalato quando è attivo.</string>
     <string name="media_characters">Figure dei narratori disegnate</string>
     <string name="media_characters_hint">Disattivato: accanto alla narrazione compare un semplice simbolo.</string>
+    <string name="checking_content_title">Controllo dei contenuti della mostra</string>
+    <string name="checking_content_body">L’app è stata reinstallata e sta controllando ogni file trovato sul chiosco. La mostra partirà da sola tra pochi minuti.</string>
 </resources>

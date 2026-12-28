@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">关闭:只播放真实的现场录音。开启时,生成的声音会有标注。</string>
     <string name="media_characters">绘制的讲解员形象</string>
     <string name="media_characters_hint">关闭:讲解旁显示一个简单图标。</string>
+    <string name="checking_content_title">正在检查展览内容</string>
+    <string name="checking_content_body">应用已重新安装,正在检查在信息亭上找到的每个文件。几分钟后展览会自动开始。</string>
 </resources>

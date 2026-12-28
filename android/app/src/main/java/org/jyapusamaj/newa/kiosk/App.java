@@ -4,6 +4,8 @@ import android.app.Application;
 import android.content.Context;
 import android.content.Intent;
 import android.media.AudioManager;
+import android.os.Build;
+import android.os.Environment;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Process;
@@ -47,7 +49,7 @@ public final class App extends Application {
     public PinVault vault;
     public AdminSession session;
     public CrashLoop crashes;
-    public ContentStore store;
+    public volatile ContentStore store;
     public ContentTasks tasks;
     public KioskPolicy policy;
 
@@ -83,10 +85,62 @@ public final class App extends Application {
                 new RateLimiter(TextStore.file(new File(dir, "pin-attempts.json")), clock));
         session = new AdminSession(clock);
         loadConfig();
-        store = new ContentStore(new File(getFilesDir(), "content"), trustedKeys(), BuildConfig.VERSION_CODE, null);
+        store = openStore();
         tasks = new ContentTasks(this);
         policy = new KioskPolicy(this);
         log.add("INFO", "app", "started " + BuildConfig.VERSION_NAME + " (" + BuildConfig.VERSION_CODE + "), boot " + clock.bootCount());
+    }
+
+    // ---- where the content lives ------------------------------------------------------------------------------------
+    // Android 11+ with "All files access": in shared storage (/sdcard/NEWA-kiosk-content), which Android keeps when the
+    // app is uninstalled, so a reinstalled app finds the content again. Otherwise, and whenever content is already
+    // installed privately, in app-private storage. Settings and the PIN always stay private and are not kept.
+
+    private File privateRoot() {
+        return new File(getFilesDir(), "content");
+    }
+
+    /** Null when shared storage cannot be used. */
+    public File sharedRoot() {
+        return Build.VERSION.SDK_INT >= 30 && Environment.isExternalStorageManager()
+                ? new File(Environment.getExternalStorageDirectory(), "NEWA-kiosk-content") : null;
+    }
+
+    private static boolean hasContent(File root) {
+        return new File(root, "state.json").exists();
+    }
+
+    private ContentStore openStore() {
+        File shared = sharedRoot();
+        File root = shared != null && !hasContent(privateRoot()) ? shared : privateRoot();
+        return new ContentStore(root, trustedKeys(), BuildConfig.VERSION_CODE, null);
+    }
+
+    /** Moves to shared storage once "All files access" is granted, as long as nothing is installed privately. */
+    public synchronized void refreshStoreLocation() {
+        File shared = sharedRoot();
+        if (shared == null || store.root().equals(shared) || hasContent(privateRoot()) || store.isBusy()) return;
+        store = new ContentStore(shared, trustedKeys(), BuildConfig.VERSION_CODE, null);
+        log.add("INFO", "content", "content kept in shared storage from now on (survives reinstalling the app)");
+    }
+
+    private File adoptedMarker() {
+        return new File(getNoBackupFilesDir(), "content-adopted");
+    }
+
+    /** True when content in shared storage was installed before this app was (re)installed and has not been checked yet. */
+    public boolean needsAdoption() {
+        File shared = sharedRoot();
+        return shared != null && store.root().equals(shared) && store.activeId() != null && !adoptedMarker().exists();
+    }
+
+    /** This app has installed or fully checked the shared content: trust it from now on. */
+    public void markAdopted() {
+        try {
+            Io.writeAtomic(adoptedMarker(), store.activeId() == null ? "" : store.activeId());
+        } catch (IOException e) {
+            log.add("ERROR", "content", "cannot record the content check: " + e);
+        }
     }
 
     private List<PublicKey> trustedKeys() {

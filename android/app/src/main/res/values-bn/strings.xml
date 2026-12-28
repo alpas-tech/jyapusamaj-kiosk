@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">বন্ধ: শুধু আসল মাঠ-রেকর্ডিং বাজে। চালু থাকলে তৈরি শব্দে লেবেল থাকে।</string>
     <string name="media_characters">আঁকা বর্ণনাকারী চরিত্র</string>
     <string name="media_characters_hint">বন্ধ: বর্ণনার পাশে একটি সাধারণ চিহ্ন দেখায়।</string>
+    <string name="checking_content_title">প্রদর্শনীর বিষয়বস্তু পরীক্ষা করা হচ্ছে</string>
+    <string name="checking_content_body">অ্যাপটি আবার ইনস্টল হয়েছে এবং কিয়স্কে পাওয়া প্রতিটি ফাইল পরীক্ষা করছে। কয়েক মিনিটের মধ্যে প্রদর্শনী নিজে থেকেই শুরু হবে।</string>
 </resources>

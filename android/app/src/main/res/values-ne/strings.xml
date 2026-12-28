@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">बन्द: वास्तविक फिल्ड रेकर्डिङ मात्र बज्छ। खोलेको बेला बनाइएको आवाजमा लेबल हुन्छ।</string>
     <string name="media_characters">चित्रित वाचक पात्र</string>
     <string name="media_characters_hint">बन्द: वाचनको छेउमा साधारण चिह्न देखिन्छ।</string>
+    <string name="checking_content_title">प्रदर्शनीको सामग्री जाँच हुँदैछ</string>
+    <string name="checking_content_body">एप फेरि इन्स्टल भएको छ र किओस्कमा भेटिएका सबै फाइल जाँच्दैछ। केही मिनेटमा प्रदर्शनी आफैँ सुरु हुन्छ।</string>
 </resources>

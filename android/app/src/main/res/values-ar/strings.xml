@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">عند الإيقاف: تُشغَّل التسجيلات الميدانية الحقيقية فقط. يُوسَم الصوت المُولَّد عند تشغيله.</string>
     <string name="media_characters">شخصيات الراوي المرسومة</string>
     <string name="media_characters_hint">عند الإيقاف: يظهر رمز بسيط بجانب السرد.</string>
+    <string name="checking_content_title">جارٍ فحص محتوى المعرض</string>
+    <string name="checking_content_body">أُعيد تثبيت التطبيق وهو يفحص كل ملف وجده على الجهاز. يبدأ المعرض تلقائيًا خلال دقائق.</string>
 </resources>

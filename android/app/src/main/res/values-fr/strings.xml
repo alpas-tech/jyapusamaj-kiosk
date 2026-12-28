@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Désactivé : seuls de vrais enregistrements de terrain sont joués. Le son généré est signalé lorsqu’il est activé.</string>
     <string name="media_characters">Personnages narrateurs dessinés</string>
     <string name="media_characters_hint">Désactivé : un simple symbole s’affiche à côté de la narration.</string>
+    <string name="checking_content_title">Vérification du contenu de l’exposition</string>
+    <string name="checking_content_body">L’application a été réinstallée et vérifie chaque fichier trouvé sur la borne. L’exposition démarrera d’elle-même dans quelques minutes.</string>
 </resources>

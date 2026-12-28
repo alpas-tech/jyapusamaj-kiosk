@@ -170,6 +170,7 @@ public final class ContentStore {
         }
     }
 
+    public File root() { return root; }
     public synchronized String activeId() { return active; }
     public synchronized String previousId() { return previous; }
     /** True until the active version has proved itself by sending heartbeats. */

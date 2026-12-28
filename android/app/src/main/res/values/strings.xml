@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Off: only real field recordings play. Generated ambience is labelled when on.</string>
     <string name="media_characters">Drawn narrator figures</string>
     <string name="media_characters_hint">Off: a plain symbol is shown beside the narration.</string>
+    <string name="checking_content_title">Checking the exhibition content</string>
+    <string name="checking_content_body">The app was installed again and is checking every file it found on the kiosk. The exhibition starts by itself in a few minutes.</string>
 </resources>

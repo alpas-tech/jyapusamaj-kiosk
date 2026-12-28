@@ -221,6 +221,11 @@ public final class KioskActivity extends BaseActivity implements WebHost.Listene
         app.worker.execute(() -> {
             ContentStore.Loaded l = null;
             try {
+                app.refreshStoreLocation();
+                if (app.needsAdoption() && !adopt(seq)) {
+                    app.main.post(() -> { if (seq == loadSeq && !isDestroyed()) showPage(null); });
+                    return;
+                }
                 if (app.store.beginAttempt()) app.log.add("ERROR", "content", "new version did not start; went back to the previous one");
                 l = app.store.loadActive();
             } catch (IOException e) {
@@ -231,6 +236,25 @@ public final class KioskActivity extends BaseActivity implements WebHost.Listene
                 if (seq == loadSeq && !isDestroyed()) showPage(got);
             }, Math.max(0, notBefore - SystemClock.elapsedRealtime()));
         });
+    }
+
+    /** After a reinstall: checks every file of the content found in shared storage before it is used (a few minutes).
+     *  Damaged or missing files: the content is not used; installing the package again repairs it. */
+    private boolean adopt(int seq) {
+        app.main.post(() -> { if (seq == loadSeq && !isDestroyed()) showMessage(R.string.checking_content_title, R.string.checking_content_body, false, false); });
+        try {
+            ContentStore.IntegrityReport r = app.store.verifyActive((phase, done, total) -> seq == loadSeq);
+            if (r.ok()) {
+                app.markAdopted();
+                app.log.add("INFO", "content", "content kept from before the reinstall: all " + r.checked + " files checked");
+                return true;
+            }
+            app.log.add("ERROR", "content", "content kept from before the reinstall is damaged (" + r.missing.size() + " missing, "
+                    + r.corrupt.size() + " changed): install the package again");
+        } catch (IOException e) {
+            app.log.add("ERROR", "content", "cannot check the kept content: " + e);
+        }
+        return false;
     }
 
     private void showPage(ContentStore.Loaded l) {

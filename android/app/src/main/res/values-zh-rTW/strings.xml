@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">關閉:只播放真實的現場錄音。開啟時,生成的聲音會有標註。</string>
     <string name="media_characters">繪製的講解員形象</string>
     <string name="media_characters_hint">關閉:講解旁顯示一個簡單圖示。</string>
+    <string name="checking_content_title">正在檢查展覽內容</string>
+    <string name="checking_content_body">應用程式已重新安裝,正在檢查在資訊站上找到的每個檔案。幾分鐘後展覽會自動開始。</string>
 </resources>

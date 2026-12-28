@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">ปิด: เล่นเฉพาะเสียงบันทึกภาคสนามจริง เมื่อเปิด เสียงที่สร้างขึ้นจะมีป้ายกำกับ</string>
     <string name="media_characters">ตัวละครผู้บรรยายแบบวาด</string>
     <string name="media_characters_hint">ปิด: แสดงสัญลักษณ์เรียบ ๆ ข้างการบรรยาย</string>
+    <string name="checking_content_title">กำลังตรวจสอบเนื้อหานิทรรศการ</string>
+    <string name="checking_content_body">แอปถูกติดตั้งใหม่และกำลังตรวจสอบทุกไฟล์ที่พบในตู้ นิทรรศการจะเริ่มเองในไม่กี่นาที</string>
 </resources>

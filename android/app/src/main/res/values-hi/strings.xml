@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">बंद: केवल असली फ़ील्ड रिकॉर्डिंग बजती हैं। चालू होने पर बनाई गई ध्वनि पर लेबल रहता है।</string>
     <string name="media_characters">चित्रित कथावाचक पात्र</string>
     <string name="media_characters_hint">बंद: कथन के पास एक सादा चिह्न दिखता है।</string>
+    <string name="checking_content_title">प्रदर्शनी की सामग्री जाँची जा रही है</string>
+    <string name="checking_content_body">ऐप फिर से इंस्टॉल हुआ है और कियोस्क पर मिली हर फ़ाइल जाँच रहा है। कुछ मिनट में प्रदर्शनी अपने-आप शुरू होगी।</string>
 </resources>

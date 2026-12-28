@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">オフ:実際の現地録音のみ再生します。オンのとき、生成音には表示が付きます。</string>
     <string name="media_characters">イラストのナレーター</string>
     <string name="media_characters_hint">オフ:ナレーションの横にシンプルな記号を表示します。</string>
+    <string name="checking_content_title">展示コンテンツを確認しています</string>
+    <string name="checking_content_body">アプリが再インストールされ、キオスク内で見つかったすべてのファイルを確認しています。数分で展示が自動的に始まります。</string>
 </resources>

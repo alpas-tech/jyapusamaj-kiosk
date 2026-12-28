@@ -75,7 +75,9 @@ public final class ContentTasks {
 
     public void startImport(Found f) {
         start(Kind.IMPORT, s -> {
+            app.refreshStoreLocation();
             ContentStore.Loaded l = app.store.install(new ContentStore.DirSource(f.dir, f.incoming), progress(s));
+            app.markAdopted(); // installed by this app: every file was checked
             if (f.incoming) Io.deleteTree(f.dir);
             s.detail = l.manifest.version;
             contentChanged();

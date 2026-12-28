@@ -254,4 +254,6 @@
     <string name="media_ambience_hint">Desactivado: solo suenan grabaciones de campo reales. El sonido generado se indica cuando está activado.</string>
     <string name="media_characters">Figuras de narrador dibujadas</string>
     <string name="media_characters_hint">Desactivado: se muestra un símbolo sencillo junto a la narración.</string>
+    <string name="checking_content_title">Comprobando el contenido de la exposición</string>
+    <string name="checking_content_body">La aplicación se ha vuelto a instalar y está comprobando cada archivo que encontró en el quiosco. La exposición empezará sola en unos minutos.</string>
 </resources>
